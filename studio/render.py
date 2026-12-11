@@ -81,6 +81,8 @@ def frame_specs(slug: str) -> list[dict]:
                 if not asset_path(slug, clip):
                     raise FileNotFoundError(f"Thiếu clip '{clip}'")
                 c["rect"] = list(CLIP_RECT)
+                if asset_path(slug, clip).suffix not in VIDEO_EXT and any(w in str(c.get("tag", "")) for w in ("영상", "動画", "▶")):
+                    c.pop("tag")                        # ảnh tĩnh thay video: không gắn nhãn "video"
             if c.get("asset"):
                 c["src"] = _url(slug, c.pop("asset"))
             for k in ("left", "right"):
@@ -116,6 +118,35 @@ def _plates(slug: str, ids: set[str], page) -> dict[str, str]:
     return out
 
 
+def _still_path(slug: str, aid: str) -> Path:
+    """Thẻ clip mà không có video (chỉ có ảnh/hình vẽ): ảnh rõ nét đúng cỡ khung, dùng thay video."""
+    src = asset_path(slug, aid)
+    h = hashlib.sha1(f"{_file_key(src)}|{CLIP_RECT}".encode()).hexdigest()[:10]
+    return project.pdir(slug) / "frames" / "bg" / f"still_{aid}_{h}.png"
+
+
+def _make_still(slug: str, aid: str, browser) -> Path:
+    from PIL import Image, ImageOps
+
+    out = _still_path(slug, aid)
+    if out.is_file():
+        return out
+    out.parent.mkdir(parents=True, exist_ok=True)
+    src, (w, h) = asset_path(slug, aid), CLIP_RECT[2:]
+    if src.suffix == ".svg":                     # hình vẽ: trình duyệt vẽ đúng cỡ khung
+        import base64
+        pg = browser.new_page(viewport={"width": w, "height": h})
+        data = "data:image/svg+xml;base64," + base64.b64encode(src.read_bytes()).decode()   # trang trống không đọc được file://
+        pg.set_content(f'<html><body style="margin:0;background:#fff"><img src="{data}" '
+                       f'style="width:{w}px;height:{h}px;object-fit:cover;display:block"></body></html>')
+        pg.wait_for_timeout(200)
+        pg.screenshot(path=str(out))
+        pg.close()
+    else:
+        ImageOps.fit(Image.open(src).convert("RGB"), (w, h), Image.LANCZOS).save(out)
+    return out
+
+
 def frames(slug: str, only: list[str] | None = None) -> list[dict]:
     from playwright.sync_api import sync_playwright
 
@@ -136,6 +167,9 @@ def frames(slug: str, only: list[str] | None = None) -> list[dict]:
         page = br.new_page(viewport={"width": 1920, "height": 1080})
         page.goto((TEMPLATES / "frame.html").resolve().as_uri())
         plates = _plates(slug, {s["bg"] for s in specs if s["bg"]}, page)
+        for cid in {s["clip"] for s in specs if s.get("clip")}:
+            if asset_path(slug, cid).suffix not in VIDEO_EXT:
+                _make_still(slug, cid, br)
         for n, s in enumerate(todo, 1):
             page.evaluate("b => window.renderBeat(b)", s["beat"])
             page.screenshot(path=s["png"], omit_background=True)
@@ -147,6 +181,9 @@ def frames(slug: str, only: list[str] | None = None) -> list[dict]:
         s["plate"] = plates.get(s["bg"], "")
         if s.get("clip"):
             src = asset_path(slug, s["clip"])
+            if src.suffix not in VIDEO_EXT:
+                s["clip_poster"] = str(_still_path(slug, s["clip"]))
+                continue
             s["clip_poster"] = str(stock.poster(src, fdir / "bg" / f"poster_{s['clip']}_end.jpg", at=max(stock.duration(src) - 0.2, 0)))
     if not only:
         project.save(slug, "frames/frames.json", specs)
@@ -183,7 +220,10 @@ def _bg_segment(slug: str, bg: str, plate: str, nframes: int, k: int, clip: str 
     sdir = project.pdir(slug) / "frames" / "bg"
     src = asset_path(slug, bg) if bg else None
     csrc = asset_path(slug, clip) if clip else None
-    key = (f"once|{BG_FILTER}|{_file_key(src) if src else 'none'}|{Path(plate).name if plate else ''}|{nframes}|{k % 2}"
+    still = csrc is not None and csrc.suffix not in VIDEO_EXT
+    if still:                                    # thẻ clip không có video: ảnh rõ nét trong khung
+        csrc = _still_path(slug, clip)
+    key =(f"once|{BG_FILTER}|{_file_key(src) if src else 'none'}|{Path(plate).name if plate else ''}|{nframes}|{k % 2}"
            f"|{_file_key(csrc) if csrc else ''}|{CLIP_RECT}")
     out = sdir / f"seg_{hashlib.sha1(key.encode()).hexdigest()[:12]}.mp4"
     if out.is_file():
@@ -205,9 +245,13 @@ def _bg_segment(slug: str, bg: str, plate: str, nframes: int, k: int, clip: str 
         base_vf = cmd.pop(i + 1) if i is not None else "null"
         if i is not None:
             cmd.pop(i)
-        cmd += ["-i", str(csrc), "-filter_complex",
-                f"[0:v]{base_vf}[b];[1:v]fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},"
-                f"tpad=stop_mode=clone:stop_duration={nframes / FPS + 1:.2f}[c];[b][c]overlay={x}:{y}"]
+        if still:
+            cmd += ["-loop", "1", "-framerate", str(FPS), "-i", str(csrc), "-filter_complex",
+                    f"[0:v]{base_vf}[b];[1:v]scale={w}:{h}[c];[b][c]overlay={x}:{y}"]
+        else:
+            cmd += ["-i", str(csrc), "-filter_complex",
+                    f"[0:v]{base_vf}[b];[1:v]fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},"
+                    f"tpad=stop_mode=clone:stop_duration={nframes / FPS + 1:.2f}[c];[b][c]overlay={x}:{y}"]
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *cmd, *enc], check=True)
     return out
 

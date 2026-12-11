@@ -246,7 +246,8 @@ def beats(slug: str, need_assets: bool = True) -> list[Issue]:
                     iss.append(("error", ln["id"], "thẻ clip đứng một mình (khung video + chú thích đã chiếm cả màn)"))
                 ap = render.asset_path(slug, c.get("asset", "")) if need_assets and c.get("asset") else None
                 if ap and ap.suffix not in render.VIDEO_EXT:
-                    iss.append(("error", ln["id"], f"thẻ clip cần video (.mp4), '{c['asset']}' là {ap.suffix}"))
+                    iss.append(("warn", ln["id"], f"thẻ clip không có video: '{c['asset']}' là {ap.suffix}, "
+                                                  "khung hiện ảnh tĩnh rõ nét (nên tìm video thật nếu có)"))
             for aid in render.card_assets(c) if need_assets else []:
                 if not render.asset_path(slug, aid):
                     iss.append(("error", ln["id"], f"thiếu asset '{aid}'"))
