@@ -70,7 +70,7 @@ phase('Report')
 const rep = await agent(
   `${RUN} Run \`${S} status ${slug} --status done --stage done\`. Then collect for the owner's report: title (upload/title.txt), `
   + 'duration, the reviewer scores and verdict from review.json, low-confidence facts from facts.json, the share of real pictures '
-  + '(stock assets / all used assets in beats.json), and the YouTube CC BY credits count. Return it as short JSON-like text.',
+  + '(stock assets / all used assets in beats.json), and the YouTube CC BY credits count, and (from `studio queue` and each upload) which videos still have a dry placeholder voice. Return it as short JSON-like text.',
   { label: 'report', phase: 'Report', effort: 'low' })
 tally('report')
 log(`${slug} done. STOP: the next video starts only after the owner approves this one.`)

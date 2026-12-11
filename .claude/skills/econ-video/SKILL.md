@@ -32,7 +32,10 @@ A video's files live in `data/studio/<slug>/`; its deliverable is `data/studio/<
   ("duyệt video N"). Approving a rule, a fix or a feature is not approving a video.
 - **Work end to end alone.** Take a video from the list item to the upload folder without asking
   the owner for intermediate decisions; decide yourself and report what you decided.
-- **Voice:** run `studio tts` dry until the owner asks for ai33.
+- **Voice:** TTS (ai33) is not integrated yet: every video is rendered `--dry` until the owner
+  supplies the key and asks for it. Every report lists the videos still on a dry voice. Once ai33
+  is on, re-voice and re-render each of them (`studio tts <slug>`, `studio produce <slug>`), QA,
+  and re-deliver.
 - **Report** in Vietnamese. Besides section 3's items, give the tokens the video cost: the sum of
   every agent's tokens for that video (research, script, reviews, visuals, footage, drawing),
   broken down by stage.
