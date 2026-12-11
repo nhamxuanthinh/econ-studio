@@ -8,7 +8,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from . import checks, langs, package, project, render, sources, stock, tts
+from . import checks, langs, media_list, package, project, render, sources, stock, tts
 from .config import FONTS, LIBRARY, S
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -188,6 +188,7 @@ def cmd_produce(a):
     render.video(a.slug)
     render.thumbnail(a.slug)
     package.build(a.slug)
+    print("media list:", media_list.build(a.slug))
     sheets = render.sheet(a.slug)
     print("sheet QA:", ", ".join(str(s) for s in sheets))
     return cmd_verify(a)
@@ -196,7 +197,7 @@ def cmd_produce(a):
 def cmd_verify(a):
     up = project.pdir(a.slug) / "upload"
     ok = True
-    for f in ("video.mp4", "thumbnail.jpg", "title.txt", "description.txt", "tags.txt", "pinned_comment.txt", "upload.json"):
+    for f in ("video.mp4", "thumbnail.jpg", "title.txt", "description.txt", "tags.txt", "pinned_comment.txt", "upload.json", "media.html"):
         p = up / f
         print(f"  {f}: {p.stat().st_size:,} B" if p.is_file() else f"  {f}: THIẾU")
         ok &= p.is_file()
@@ -256,6 +257,7 @@ def main(argv=None):
     p = sp.add_parser("frames"); p.add_argument("slug"); p.add_argument("--only", nargs="*"); p.set_defaults(fn=lambda a: print(len(render.frames(a.slug, a.only)), "khung"))
     p = sp.add_parser("sheet"); p.add_argument("slug"); p.set_defaults(fn=lambda a: print("\n".join(map(str, render.sheet(a.slug)))))
     p = sp.add_parser("thumb"); p.add_argument("slug"); p.set_defaults(fn=lambda a: print(render.thumbnail(a.slug)))
+    p = sp.add_parser("media-list", help="upload/media.html: ảnh/clip thật hiện trong khung (không tính nền)"); p.add_argument("slugs", nargs="+"); p.set_defaults(fn=lambda a: [print(media_list.build(s_)) for s_ in a.slugs] and None)
     p = sp.add_parser("voice-all"); p.add_argument("slugs", nargs="*"); p.add_argument("--no-render", action="store_true"); p.set_defaults(fn=cmd_voice_all)
     p = sp.add_parser("produce"); p.add_argument("slug"); p.add_argument("--dry", action="store_true"); p.add_argument("--retts", action="store_true"); p.set_defaults(fn=cmd_produce)
     p = sp.add_parser("verify"); p.add_argument("slug"); p.set_defaults(fn=cmd_verify)

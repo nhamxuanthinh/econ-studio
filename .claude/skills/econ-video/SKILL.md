@@ -93,8 +93,9 @@ Each stage ends on its gate. Pass the slug in every agent prompt; agents know th
    Run footage first, then the draw batches (they include footage's fallbacks). Gate: `studio assets <slug>` exits 0
    and `studio check <slug> beats package` OK.
 6. **tts** — `studio tts <slug>` (ai33, a few minutes; reruns reuse finished tasks, never pay twice).
-7. **render** — `studio produce <slug>`. It renders frames, video, thumbnail, upload texts and
-   prints QA sheet paths. Look at every sheet and at `upload/thumbnail.jpg` (Read the images).
+7. **render** — `studio produce <slug>`. It renders frames, video, thumbnail, upload texts,
+   `upload/media.html` (every licensed real photo/clip shown in a card, not backgrounds, with
+   timestamps, lines and credits; `studio media-list <slug>` rebuilds it alone) and prints QA sheet paths. Look at every sheet and at `upload/thumbnail.jpg` (Read the images).
    Fix what you see: overflowing or overlapping text, an empty or wrong card, a picture that does
    not match its line, the same frame repeated, and any real picture that breaks
    `references/picture-source.md` (foreign text, a face in a story role, a readable price behind a
@@ -108,7 +109,8 @@ Each stage ends on its gate. Pass the slug in every agent prompt; agents know th
 After the loop, report per video: title, duration, the upload folder path, the reviewer's scores,
 and anything the owner should know (failed videos with reasons, low-confidence facts, assets you
 reinterpreted). Upload folders hold: `video.mp4`, `thumbnail.jpg`, `title.txt`, `description.txt`,
-`tags.txt`, `pinned_comment.txt`, `upload.json`. On YouTube the owner ticks "altered or synthetic
+`tags.txt`, `pinned_comment.txt`, `upload.json`, `media.html`. Give the owner the `media.html` path
+and how many real clips and photos it lists. On YouTube the owner ticks "altered or synthetic
 content" because the voice is AI.
 
 ## Agent hand-offs
