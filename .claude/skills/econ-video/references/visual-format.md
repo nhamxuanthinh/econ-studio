@@ -76,8 +76,16 @@ Two cards side by side: an asset card (sticker/character) plus a data card works
 ### Source: real footage or drawing
 
 Each asset carries `source`: `stock` (free-license footage/photo found by `econ-footage`) or `draw`
-(SVG by `econ-illustrator`). Real footage is what keeps a 20-minute video from looking flat; the
-reference channel runs darkened real footage behind every card.
+(SVG by `econ-illustrator`). The picture must show what the line says; real or drawn comes second.
+
+- **Mix:** real pictures carry 50–70% of the background screen time; drawings carry the rest.
+  Under 40% real, a 20-minute video looks flat; over 80% usually means shots forced onto lines they
+  do not fit.
+- **Real** suits a generic, filmable subject: a dairy aisle, cows in a barn, a container port, a
+  factory floor, an office.
+- **Draw** suits what no stock shot shows exactly: the fictional characters, Korean history or
+  nostalgia (a 1980s alley), objects with Korean text, and ideas (a one-way road for a price that
+  only rises, gears, scales). A fitting drawing beats a near-miss photo.
 
 - **background** → `stock`: a video clip, or a real photo when a photo shows the line better (a
   specific place, a document, a product shelf); the renderer blurs and darkens both and pans a

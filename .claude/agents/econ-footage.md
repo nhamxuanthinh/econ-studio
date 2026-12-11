@@ -29,7 +29,9 @@ on Windows or `.venv/bin/python -m studio …` on macOS/Linux.
    rules below.
 
 A pick passes when:
-- it shows the brief, and sits right for the viewer's country (Korean or Japanese street, shop,
+- it shows the subject of the brief itself, not a neighbour of it (milking cups are not a milk
+  tank; a generic factory is not an ice-cream line). A near miss is a no-match: the producer
+  draws it instead; and sits right for the viewer's country (Korean or Japanese street, shop,
   farm); a generic close-up (cows, grain, coins, hands, ship, factory line) is fine anywhere;
 - backgrounds are landscape; a clip has at least 6 s of usable shot with a calm camera and no strong action
   that pulls the eye from the cards;
