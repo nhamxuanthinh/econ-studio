@@ -242,3 +242,47 @@ def test_tts_parallel_retry_and_dry_to_real(data, monkeypatch):
     created.clear()
     tts.synthesize("t", dry=False)                             # chạy lại: không gửi task mới
     assert created == []
+
+
+def test_align_snaps_lines_to_pauses(tmp_path):
+    """Giọng đọc nhanh chậm không đều + ngắt ở dấu phẩy dài hơn ngắt cuối câu: mốc câu vẫn đúng."""
+    import wave
+    import numpy as np
+    from studio import align
+
+    sr = 16000
+    texts = ["첫째, 바다 건너에서 정해지는 값입니다.", "김을 먹는 나라는 많습니다.", "기르는 나라는 몇 안 됩니다.",
+             "우리나라 김은, 세계 시장의 칠십 퍼센트 이상을 차지해요.", "나머지 큰 축이 일본과 중국이죠.",
+             "그런데 일본 바다가 데워졌습니다.", "자랄 시간이 짧아진 거죠.", "그러자, 일본 김 도매값이 치솟았습니다."]
+    jitter = [1.2, 0.8, 1.15, 0.85, 1.25, 0.9, 0.75, 1.1]              # tốc độ đọc từng câu
+    pauses = [0.35, 0.2, 0.5, 0.18, 0.4, 0.22, 0.3]                     # ngắt cuối câu (có cái rất ngắn)
+    rng = np.random.default_rng(1)
+    parts, truth, t = [np.zeros(int(0.15 * sr))], [], 0.15
+
+    def speech(sec):
+        n = int(sec * sr)
+        return (0.3 * np.sin(2 * np.pi * 180 * np.arange(n) / sr) * (0.6 + 0.4 * rng.random(n))).astype(np.float32)
+
+    for i, (txt, j) in enumerate(zip(texts, jitter)):
+        truth.append(t)
+        sec = align.weight(txt) * 0.07 * j
+        if "," in txt:                                                   # ngắt ở dấu phẩy: 0.45 s
+            k = txt.index(",") / len(txt)
+            for piece in (speech(sec * k), np.zeros(int(0.45 * sr)), speech(sec * (1 - k))):
+                parts.append(piece); t += len(piece) / sr
+        else:
+            parts.append(speech(sec)); t += sec
+        if i < len(pauses):
+            parts.append(np.zeros(int(pauses[i] * sr))); t += pauses[i]
+    parts.append(np.zeros(int(0.4 * sr)))
+    a = np.concatenate(parts) + rng.normal(0, 0.002, sum(len(p) for p in parts))
+    f = tmp_path / "s.wav"
+    with wave.open(str(f), "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes((np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes())
+    dur = len(a) / sr
+    starts, info = align.boundaries(dur, texts, align.silences(f))
+    errs = [abs(p - q) for p, q in zip(starts[1:], truth[1:])]
+    assert max(errs) < 0.15, (errs, info)
+    old = [dur * sum(map(align.weight, texts[:i])) / sum(map(align.weight, texts)) for i in range(1, len(texts))]
+    assert max(abs(p - q) for p, q in zip(old, truth[1:])) > 0.3      # cách chia theo chữ cũ thì lệch

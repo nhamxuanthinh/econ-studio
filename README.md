@@ -99,6 +99,13 @@ Chưa có key ai33 thì video dựng với giọng thử (`--dry`, khoảng lặ
 `studio voice-all` lồng tiếng thật cho MỌI video còn giọng thử cùng lúc (gửi hết task ai33 trước,
 tải song song, task lỗi tự gửi lại một lần), rồi dựng lại từng video.
 
+Giọng đọc quyết định độ dài video. Mỗi đoạn kịch bản là một file audio; mốc từng câu (chuyển hình +
+phụ đề) được canh theo chỗ ngắt thật trong audio (`studio/align.py`: dò khoảng lặng, ghép theo độ
+dài câu tỉ lệ số chữ + số dấu phẩy; có transcript ai33 thì dùng làm mốc). `studio tts` in số ranh
+giới khớp chỗ ngắt. Đo độ chính xác: `tools/make_align_lines.ps1` (giọng Windows) rồi
+`tools/eval_align.py` / `tools/eval_tts_pipeline.py` — hiện 864/864 ranh giới lệch ≤ 0,06 s
+(cách chia theo chữ cũ: lệch tới 1,3 s ở đoạn dài).
+
 Chống lộ key: `.env` nằm trong `.gitignore`; `tools/check_secrets.py` quét mọi file được track,
 chạy trong test và trong hook trước commit. Sau khi clone, bật hook một lần:
 `git config core.hooksPath tools/hooks`.

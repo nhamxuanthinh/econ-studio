@@ -21,7 +21,7 @@ from pathlib import Path
 
 import httpx
 
-from . import langs, project
+from . import align, langs, project
 from .config import S
 
 PREFIXES = ("elevenlabs_", "minimax_", "clone_", "edge_", "kokoro_", "vbee_", "fishaudio_")
@@ -64,7 +64,7 @@ def _create(text: str, voice_id: str, code: str) -> str:
         raise RuntimeError(f"STUDIO_VOICE_ID_{code.upper()} chưa đặt hoặc thiếu prefix (elevenlabs_...). "
                            f"Tra bằng: python -m studio voices --lang {code}")
     data = {"voice_id": voice_id, "text": text, "speed": str(min(max(S.tts_speed, .5), 1.5)),
-            "with_transcript": "false"}
+            "with_transcript": "true"}
     body = _req("POST", S.ai33_base_url + S.ai33_tts_path, headers=_headers(), data=data).json()
     if not body.get("success") or not body.get("task_id"):
         raise RuntimeError(f"ai33 không trả task_id: {body}")
@@ -121,10 +121,35 @@ def line_tts(line: dict) -> str:
 
 
 def _weight(text: str) -> float:
-    """Trọng số thời lượng: ký tự không tính khoảng trắng + nghỉ ở dấu câu."""
-    w = len(re.sub(r"\s", "", text))
-    w += 3 * len(re.findall(r"[.?!…]", text)) + 1.5 * len(re.findall(r"[,·]", text))
-    return max(w, 1)
+    return align.weight(text)
+
+
+def _cues(meta: dict) -> list[list]:
+    """Mốc transcript ai33 trả kèm (nếu có): [[start, end, text]] — dùng làm mốc tin cậy khi canh câu.
+    Tên trường chưa chốt trong tài liệu ai33 (giống yt_pipeline): thử SRT dạng chữ rồi dạng URL."""
+    def srt(text: str) -> list[list]:
+        out = []
+        for block in re.split(r"\n\s*\n", text.strip()):
+            rows = [r for r in block.splitlines() if r.strip()]
+            i = next((k for k, r in enumerate(rows) if "-->" in r), None)
+            if i is None:
+                continue
+            a, b = (x.strip().replace(",", ".") for x in rows[i].split("-->"))
+            sec = lambda x: sum(float(p) * m for p, m in zip(reversed(x.split(":")), (1, 60, 3600)))
+            out.append([sec(a), sec(b), " ".join(rows[i + 1:]).strip()])
+        return out
+    for k in ("transcript", "srt", "subtitle"):
+        v = meta.get(k)
+        if isinstance(v, str) and "-->" in v:
+            return srt(v)
+    for k in ("transcript_url", "srt_url", "subtitle_url", "vtt_url"):
+        v = meta.get(k)
+        if isinstance(v, str) and v.startswith("http"):
+            try:
+                return srt(_download(v).decode("utf-8", "ignore"))
+            except Exception:  # noqa: BLE001 - transcript chỉ là phụ
+                return []
+    return []
 
 
 def _sections(slug: str, dry: bool) -> list[tuple[dict, str, str]]:
@@ -181,6 +206,9 @@ def _fetch(slug: str, sec: dict, text: str, key: str, lock) -> None:
     raw.write_bytes(_download(url))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-ac", "1", "-ar", "44100", str(wav)], check=True)
     raw.unlink()
+    cues = _cues(payload.get("metadata") or {})
+    if cues:
+        (adir / f"{sec['id']}.{key}.cues.json").write_text(json.dumps(cues, ensure_ascii=False), encoding="utf-8")
     with lock:
         tasks = json.loads(tasks_f.read_text(encoding="utf-8"))
         tasks[key]["credit_cost"] = payload.get("credit_cost")
@@ -214,20 +242,25 @@ def synthesize(slug: str, dry: bool = False, workers: int = 6) -> dict:
     gap = adir / "gap.wav"
     _silence(gap, S.section_gap)
 
-    timeline, parts, t, credits = [], [], 0.0, 0.0
+    timeline, parts, t, credits, stats = [], [], 0.0, 0.0, []
     for sec, _, key in secs:
         wav = adir / f"{sec['id']}.{key}.wav"
         if not dry:
             credits += float((tasks.get(key) or {}).get("credit_cost") or 0)
         d = duration(wav)
-        weights = [_weight(line_tts(ln)) for ln in sec["lines"]]
-        total = sum(weights)
-        cur = t
-        for ln, w in zip(sec["lines"], weights):
-            seg = d * w / total
-            timeline.append({"line": ln["id"], "section": sec["id"], "start": round(cur, 3),
-                             "end": round(cur + seg, 3)})
-            cur += seg
+        texts = [line_tts(ln) for ln in sec["lines"]]
+        if dry:                                     # khoảng lặng: chia theo chữ
+            w = [_weight(x) for x in texts]
+            starts = [d * sum(w[:i]) / sum(w) for i in range(len(w))]
+        else:                                       # giọng thật: canh theo chỗ ngắt trong audio
+            cf = adir / f"{sec['id']}.{key}.cues.json"
+            anchors = [c[0] for c in json.loads(cf.read_text(encoding="utf-8"))] if cf.is_file() else None
+            starts, st = align.boundaries(d, texts, align.silences(wav), anchors)
+            stats.append({"section": sec["id"], **st})
+        for i, ln in enumerate(sec["lines"]):
+            end = starts[i + 1] if i + 1 < len(starts) else d
+            timeline.append({"line": ln["id"], "section": sec["id"], "start": round(t + starts[i], 3),
+                             "end": round(t + end, 3)})
         parts += [wav, gap]
         t += d + S.section_gap
 
@@ -238,5 +271,9 @@ def synthesize(slug: str, dry: bool = False, workers: int = 6) -> dict:
                     "-i", str(lst), "-af", "loudnorm=I=-16:TP=-1.5:LRA=7", "-ar", "44100",
                     str(narration)], check=True)
     info = {"duration": round(t, 2), "lines": timeline, "dry": dry, "credits": credits}
+    if stats:
+        info["align"] = {"boundaries": sum(x["snapped"] + x["unsnapped"] for x in stats),
+                         "on_pause": sum(x["snapped"] for x in stats),
+                         "guessed": [x["section"] for x in stats if x["unsnapped"]], "sections": stats}
     project.save(slug, "audio/timeline.json", info)
     return info

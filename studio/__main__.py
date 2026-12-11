@@ -137,6 +137,10 @@ def cmd_stock_pick(a):
 def cmd_tts(a):
     info = tts.synthesize(a.slug, dry=a.dry)
     print(f"audio {info['duration'] / 60:.1f} phút, {len(info['lines'])} câu, credit {info['credits']}")
+    if info.get("align"):
+        al = info["align"]
+        print(f"canh câu: {al['on_pause']}/{al['boundaries']} ranh giới khớp chỗ ngắt trong audio"
+              + (f"; đoán (không thấy chỗ ngắt) ở đoạn {', '.join(al['guessed'])}" if al["guessed"] else ""))
 
 
 def cmd_voice_all(a):
