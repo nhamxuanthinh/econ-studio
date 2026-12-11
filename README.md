@@ -81,6 +81,20 @@ Dây chuyền làm video giải thích kinh tế cho người lớn tuổi theo 
 tích ở `data/analysis/report.html`). Thị trường: `ko` (Hàn, khuôn gốc) và `ja` (Nhật, bản chuyển
 thể). Trong Claude Code, gõ: `làm video từ danh sách D:\...\list.md` (skill `econ-video`).
 
+**Key (chỉ để trong `.env`, KHÔNG BAO GIỜ commit):**
+
+| Biến | Dùng cho | Lấy ở đâu |
+|---|---|---|
+| `AI33_API_KEY` | giọng đọc AI (TTS) | https://ai33.pro (đăng nhập → API key) |
+| `PIXABAY_API_KEY` | video + ảnh free license | https://pixabay.com/api/docs/ (đăng nhập, key hiện ngay trong trang) |
+| `PEXELS_API_KEY` | video + ảnh free license | https://www.pexels.com/api/ (Get Started → tạo key) |
+
+Openverse (ảnh) và YouTube Creative Commons (clip) không cần key.
+
+Chống lộ key: `.env` nằm trong `.gitignore`; `tools/check_secrets.py` quét mọi file được track,
+chạy trong test và trong hook trước commit. Sau khi clone, bật hook một lần:
+`git config core.hooksPath tools/hooks`.
+
 1. Sao chép `.env.example` → `.env`, điền `AI33_API_KEY`, chọn giọng bằng
    `.venv\Scripts\python -m studio voices --lang ko` (hoặc `ja`) rồi điền `STUDIO_VOICE_ID_KO` /
    `STUDIO_VOICE_ID_JA`. Điền `PEXELS_API_KEY` / `PIXABAY_API_KEY` (miễn phí) để dùng video và ảnh

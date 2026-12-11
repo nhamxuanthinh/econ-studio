@@ -1,0 +1,4 @@
+#!/bin/sh
+# Chặn commit có key. Cài: git config core.hooksPath tools/hooks
+py=.venv/Scripts/python; [ -x "$py" ] || py=.venv/bin/python; [ -x "$py" ] || py=python
+exec "$py" tools/check_secrets.py --staged

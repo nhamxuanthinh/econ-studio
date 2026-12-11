@@ -202,3 +202,13 @@ def test_stock_library_roundtrip(data, monkeypatch, tmp_path):
     assert (tmp_path / "lib" / "sticker__holstein-cow__pixabay_1_cut.png").is_file()
     stock.lib_save("a", "cow", adir / "cow.png", {**rec, "provider": "openverse"}, "openverse-9")  # cùng nội dung
     assert len(stock.lib_search("cow")) == 1
+
+
+def test_no_secrets_tracked():
+    import importlib.util
+    from pathlib import Path
+    p = Path(__file__).resolve().parents[1] / "tools" / "check_secrets.py"
+    spec = importlib.util.spec_from_file_location("check_secrets", p)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    assert m.problems() == []
