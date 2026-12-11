@@ -18,8 +18,8 @@ const CARDS = {
       ${c.sub ? `<div class="sub">${esc(c.sub)}</div>` : ""}</div>`,
 
   vs: (c, i) => `<div>${c.title ? `<div class="vs-title">${label(c.title)}</div>` : ""}
-      <div class="card vs ${tilt(i)}">
-      ${["left", "right"].map(k => { const s = c[k] || {}; return `<div class="side ${k}">
+      <div class="card vs ${tilt(i)} ${c.left?.src || c.right?.src ? "with-pic" : ""}">
+      ${["left", "right"].map(k => { const s = c[k] || {}; return `<div class="side ${k}">${s.src ? `<img class="pic" src="${s.src}">` : ""}
         <div class="k">${esc(s.label)}</div><div class="v fit">${esc(s.value)}</div>${s.mark ? `<div class="m">${mark(s.mark)}</div>` : ""}</div>`; }).join('<div class="mid">VS</div>')}
       </div></div>`,
 

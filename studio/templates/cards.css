@@ -74,6 +74,9 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: #111; 
 .vs .side .k { font: 40px var(--body); color: var(--muted); }
 .vs .side .v { font: 92px/1.05 var(--display); color: var(--ink); white-space: nowrap; max-width: 620px; }
 .vs .side .m { font: 70px/1 var(--display); }
+.vs .side .pic { height: 260px; max-width: 100%; object-fit: contain; align-self: center;
+  filter: drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(0 8px 10px rgba(0,0,0,.25)); }
+.vs.with-pic .side .v { font-size: 76px; }
 .vs .side.right .v { color: var(--orange); }
 .vs .mid { align-self: center; font: 64px var(--display); color: #fff; background: var(--red); width: 110px; height: 110px; border-radius: 50%;
   display: grid; place-items: center; margin: 0 -55px; z-index: 2; box-shadow: 0 6px 16px rgba(0,0,0,.35); }

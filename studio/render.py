@@ -25,6 +25,12 @@ def asset_path(slug: str, asset_id: str) -> Path | None:
     return None
 
 
+def card_assets(c: dict) -> list[str]:
+    """Mọi asset một thẻ dùng: c.asset và, với thẻ vs, ảnh của từng bên (left.asset / right.asset)."""
+    out = [c.get("asset")] + [(c.get(k) or {}).get("asset") for k in ("left", "right") if isinstance(c.get(k), dict)]
+    return [a for a in out if a]
+
+
 def _url(slug: str, asset_id: str | None) -> str:
     if not asset_id:
         return ""
@@ -71,6 +77,11 @@ def frame_specs(slug: str) -> list[dict]:
             c = dict(c)
             if c.get("asset"):
                 c["src"] = _url(slug, c.pop("asset"))
+            for k in ("left", "right"):
+                if isinstance(c.get(k), dict) and c[k].get("asset"):
+                    side = dict(c[k])
+                    side["src"] = _url(slug, side.pop("asset"))
+                    c[k] = side
             cards.append(c)
         end = tl["lines"][i + 1]["start"] if i + 1 < len(tl["lines"]) else tl["duration"] + 1.5
         specs.append({"line": ln["id"], "start": item["start"], "dur": round(end - item["start"], 3), "bg": bg,

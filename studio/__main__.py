@@ -107,7 +107,7 @@ def cmd_assets(a):
             need[x["id"]] = x
     except FileNotFoundError:
         pass
-    used = {bt.get("bg") for bt in b["beats"] if bt.get("bg")} | {c["asset"] for bt in b["beats"] for c in bt.get("cards") or [] if c.get("asset")}
+    used = {bt.get("bg") for bt in b["beats"] if bt.get("bg")} | {a for bt in b["beats"] for c in bt.get("cards") or [] for a in render.card_assets(c)}
     try:
         used |= set(project.load(a.slug, "package.json").get("thumbnail", {}).get("images", []))
     except FileNotFoundError:

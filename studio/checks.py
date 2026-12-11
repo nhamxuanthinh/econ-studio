@@ -241,8 +241,9 @@ def beats(slug: str, need_assets: bool = True) -> list[Issue]:
                 continue
             if t in ASSET_CARDS and not c.get("asset"):
                 iss.append(("error", ln["id"], f"thẻ {t} cần asset"))
-            if need_assets and c.get("asset") and not render.asset_path(slug, c["asset"]):
-                iss.append(("error", ln["id"], f"thiếu asset '{c['asset']}'"))
+            for aid in render.card_assets(c) if need_assets else []:
+                if not render.asset_path(slug, aid):
+                    iss.append(("error", ln["id"], f"thiếu asset '{aid}'"))
             shown = _nums(" ".join(str(v) for k, v in _flat(c) if k not in ("asset", "type", "value_pct")))
             bad = sorted(n for n in shown - allowed if len(n) > 1 or n not in "0123456789")
             if bad:
@@ -250,7 +251,7 @@ def beats(slug: str, need_assets: bool = True) -> list[Issue]:
         if need_assets and bt.get("bg") and not render.asset_path(slug, bt["bg"]):
             iss.append(("error", ln["id"], f"thiếu nền '{bt['bg']}'"))
     if need_assets:   # số vẽ trong hình = số liệu không kiểm chứng (giá trên tem, %, năm)
-        ids = {bt.get("bg") for bt in b.get("beats", [])} | {c.get("asset") for bt in b.get("beats", []) for c in bt.get("cards") or []}
+        ids = {bt.get("bg") for bt in b.get("beats", [])} | {a for bt in b.get("beats", []) for c in bt.get("cards") or [] for a in render.card_assets(c)}
         for aid in sorted(i for i in ids if i):
             ap = render.asset_path(slug, aid)
             if ap and ap.suffix == ".svg":
@@ -271,8 +272,9 @@ def beats(slug: str, need_assets: bool = True) -> list[Issue]:
     for bt in b.get("beats", []):          # câu có số: ảnh thật chỉ khi đã xác nhận không mang giá/nhãn/số (plain)
         if re.search(r"\d", lines_txt.get(bt["line"], "")):
             for c in bt.get("cards") or []:
-                if c.get("asset") and srcs.get(c["asset"]) == "stock" and c["asset"] not in plain:
-                    iss.append(("error", bt["line"], f"câu có số liệu: ảnh thật '{c['asset']}' cần \"plain\": true "
+                for aid in render.card_assets(c):
+                  if srcs.get(aid) == "stock" and aid not in plain:
+                    iss.append(("error", bt["line"], f"câu có số liệu: ảnh thật '{aid}' cần \"plain\": true "
                                                      "(đã xem: không giá, nhãn, con số) hoặc đổi sang hình vẽ"))
     share = real_share(slug, b)
     if share is not None and not 0.4 <= share <= 0.8:
@@ -313,7 +315,7 @@ def licenses_issues(slug: str, b: dict) -> list[Issue]:
 
     iss: list[Issue] = []
     lic = stock.licenses(slug)
-    card_ids = {c.get("asset") for bt in b.get("beats", []) for c in bt.get("cards") or []}
+    card_ids = {a for bt in b.get("beats", []) for c in bt.get("cards") or [] for a in render.card_assets(c)}
     ids = {bt.get("bg") for bt in b.get("beats", [])} | card_ids
     try:
         ids |= set(project.load(slug, "package.json").get("thumbnail", {}).get("images", []))

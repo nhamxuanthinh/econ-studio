@@ -30,7 +30,7 @@ into a picture: `stat` for one number, `vs` for then/now, `bars` for 3-5 values,
 | type | fields |
 |---|---|
 | stat | label, value, unit, sub |
-| vs | title, left {label, value, mark}, right {label, value, mark}; mark ✓ ✕ ↑ ↓ |
+| vs | title, left {label, value, mark, asset}, right {label, value, mark, asset}; mark ✓ ✕ ↑ ↓. `asset` (optional) puts a picture above each side: use it whenever the line compares two things that can be seen (domestic vs imported pack, fresh vs old 김, big farm vs small farm); both sides get one or neither |
 | donut | value (0-100), display ("62%" or "넷 중 셋"), label, sub |
 | gauge | value (0-100), label, left, right |
 | bars | title, unit, items [{label, value, display?, highlight?}] (2-5) |
