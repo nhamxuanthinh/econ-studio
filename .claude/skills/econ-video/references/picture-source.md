@@ -11,14 +11,14 @@ Every asset in `beats.json` → `assets` carries `source`:
 
 1. **Fit.** The picture shows what the line says. Real or drawn comes second.
 2. **Can a camera film it?** The subject is a generic, present-day thing anyone could shoot (a dairy
-   aisle, cows in a barn, a port, a factory floor, an office, a highway) → real.
+   aisle, cows in a barn, a port, a factory floor, an office, a highway) → real. The country it was
+   filmed in does not matter: a Western barn, shop or port illustrates a Korean line as well, since
+   the picture only has to show the thing the line names.
 3. **Can it only be drawn?** → drawing:
    - the fictional characters and anything showing them;
    - the past or a memory with no matching footage (a 1980s Korean alley, a milkman at the gate);
    - an object or sign carrying text in the video's language (a Korean milk carton, a price tag,
      a 우유·유제품 aisle sign, a Korean newspaper, won notes);
-   - a place whose Korean or Japanese look matters to the line (a Korean school's milk program, a
-     Korean meeting with a price chart);
    - an idea (a one-way road for a price that only rises, gears, scales, a barrier opening).
 4. **Lines that state a number → drawing for every sharp picture.** On a line whose text holds a
    figure (price, %, tonnes, a year), stickers, polaroids and scenes are drawn: a real photo can
@@ -26,7 +26,7 @@ Every asset in `beats.json` → `assets` carries `source`:
    a stock card asset on such a line. The blurred background may stay real only when it shows no
    price, label or countable quantity (a herd, a ship, a road: fine; a priced shelf: draw).
 5. **Near miss = drawing.** A real shot of a neighbour of the subject (milking cups for a milk tank,
-   a generic factory for an ice-cream line, a Western barn for a Korean farm closing) is a no-match.
+   a generic factory for an ice-cream line) is a no-match. Another country is not a near miss.
    A fitting drawing beats it.
 
 ## 2. Video or photo (for a real picture)
@@ -53,7 +53,7 @@ Every asset in `beats.json` → `assets` carries `source`:
 
 | kind | default | real when | draw when |
 |---|---|---|---|
-| background | by the test above | generic filmable scene | character's home, the past, Korean-specific place, an idea |
+| background | by the test above | generic filmable scene | character's home, the past, an idea |
 | sticker | draw | a generic real object, cut out (cow, coins, cheese, ship, truck) | text in the video's language, a specific local package, an icon or idea |
 | character | draw, always | never | always |
 | polaroid | either | a real place or thing shown sharply (backgrounds are blurred): a farm, a port, a shelf | it shows a character or the past |
@@ -65,14 +65,14 @@ Every asset in `beats.json` → `assets` carries `source`:
   CC BY, and YouTube videos whose owner set "Creative Commons Attribution" (`stock-pick` reads the
   license from the video page and refuses any other). Nothing from image search, standard-license
   YouTube, news sites or social media: cutting a clip short does not make it licensed.
-- YouTube CC is the source for Korea- or Japan-specific scenes stock lacks (a Korean farm, market,
-  street). Its clips often carry burned-in subtitles, channel logos and vlogger faces: take only a
+- YouTube CC widens the pool when Pixabay and Pexels lack the subject. Its clips often carry burned-in subtitles, channel logos and vlogger faces: take only a
   stretch free of them.
 - A video is used as an excerpt **under 6 s**: `stock-pick` cuts it to 5.9 s, it plays once, then
   the background holds its last frame. The gate rejects longer clips.
 - A recognizable face never plays a fictional or negative role (a "bankrupt farmer", a "greedy
   dealer"); people in real pictures are small, from behind, or hands only.
-- No readable text in another language, no brand logo as the subject, no watermark.
+- No large readable text as the subject (a sign, a headline), no brand logo as the subject, no
+  watermark. Small incidental text in the scene is fine.
 - Every downloaded file has its record in `licenses/` (written by `stock-pick` only). CC BY credits
   are printed in the description automatically.
 

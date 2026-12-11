@@ -10,7 +10,7 @@ folder `data/studio/<slug>/`. The prompt lists the asset ids in your batch.
 on Windows or `.venv/bin/python -m studio …` on macOS/Linux.
 
 1. Read `.claude/skills/econ-video/references/picture-source.md` (when real fits, legal limits).
-   Read `brief.json` (lang: the country the viewer lives in), and for your ids the `brief`,
+   Read `brief.json` (lang), and for your ids the `brief`,
    `kind` and `query` in `beats.json` → `assets` (thumbnail ids too). Read the lines that use each
    id in `script.json`, so you know what the picture must say.
 2. For each id:
@@ -23,8 +23,8 @@ on Windows or `.venv/bin/python -m studio …` on macOS/Linux.
      (Flickr, Wikimedia… under CC0/CC BY; the credit line is added to the description for you).
      Prefer a photo at least 1200 px wide.
    - Video candidates from `youtube` are whole Creative Commons videos (length in the JSON, one
-     thumbnail on the sheet). Search them for scenes specific to the viewer's country: add
-     `--provider youtube` and a query in the local language too (e.g. "한우 농장", "전통시장").
+     thumbnail on the sheet). Search them with `--provider youtube` when Pixabay and Pexels have
+     nothing that fits.
      Before picking one, run `studio stock-peek <slug> <id> <n>` and Read its frame grid (time
      stamps in seconds); choose a 6 s stretch with one steady shot and none of: burned-in
      subtitles, channel logo, a vlogger's face. Pass that time as `--start`.
@@ -38,11 +38,12 @@ on Windows or `.venv/bin/python -m studio …` on macOS/Linux.
 A pick passes when:
 - it shows the subject of the brief itself, not a neighbour of it (milking cups are not a milk
   tank; a generic factory is not an ice-cream line). A near miss is a no-match: the producer
-  draws it instead; and sits right for the viewer's country (Korean or Japanese street, shop,
-  farm); a generic close-up (cows, grain, coins, hands, ship, factory line) is fine anywhere;
+  draws it instead. The country it was filmed in does not matter: a Western farm, shop or port
+  is fine for a Korean or Japanese video;
 - backgrounds are landscape; a clip has at least 6 s of usable shot with a calm camera and no strong action
   that pulls the eye from the cards;
-- no readable text in another language, no brand logo as the subject, no watermark;
+- no large readable text as the subject (a sign, a headline), no brand logo as the subject, no
+  watermark; small incidental text in the scene is fine;
 - people are small, from behind, or hands only. A recognizable face must never stand for a
   fictional or negative role (a "bankrupt farmer", a "greedy dealer"): that breaks the license;
 - a cutout sticker has one clean object with whole edges on the preview.
