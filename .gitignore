@@ -11,3 +11,5 @@ __pycache__/
 .env
 !data/analysis/channel_scan/
 data/analysis/channel_scan/*/
+!data/analysis/channel_scan/*.md
+!data/analysis/channel_scan/*.tsv
