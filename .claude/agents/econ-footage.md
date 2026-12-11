@@ -1,6 +1,6 @@
 ---
 name: econ-footage
-description: Find free-license real footage and photos (Pexels, Pixabay) for a batch of econ-video assets marked source stock — search, look, pick, cut out stickers, record licenses.
+description: Find free-license real footage and photos (Pixabay, Pexels, Openverse) for a batch of econ-video assets marked source stock — search, look, pick, cut out stickers, record licenses.
 tools: Read, Write, Edit, Bash, Glob, Grep
 ---
 
@@ -14,9 +14,13 @@ on Windows or `.venv/bin/python -m studio …` on macOS/Linux.
    id in `script.json`, so you know what the picture must say.
 2. For each id:
    - `studio stock-search <slug> <id> --q "<english query>" --kind video` for a background,
-     `--kind photo` for sticker, polaroid and thumb.
+     `--kind photo` for sticker, polaroid and thumb. A background may also be a photo: when no clip
+     fits after two queries, or a photo shows the brief better, search `--kind photo` and pick a
+     landscape photo at least 1600 px wide.
    - Read the contact sheet image it prints. Candidates are numbered on the sheet; the JSON gives
-     size and, for video, length in seconds.
+     provider, size and, for video, length in seconds. Photos come from Pixabay and Openverse
+     (Flickr, Wikimedia… under CC0/CC BY; the credit line is added to the description for you).
+     Prefer a photo at least 1200 px wide.
    - Pick the candidate that shows the brief, then `studio stock-pick <slug> <id> <n>`; add
      `--cutout` for a sticker; for video add `--start <s>` when the good part starts later.
    - Nothing fits → search again with another wording (up to 3 queries per id).
@@ -26,8 +30,8 @@ on Windows or `.venv/bin/python -m studio …` on macOS/Linux.
 A pick passes when:
 - it shows the brief, and sits right for the viewer's country (Korean or Japanese street, shop,
   farm); a generic close-up (cows, grain, coins, hands, ship, factory line) is fine anywhere;
-- backgrounds are landscape, at least 10 s long, calm camera, no strong action that pulls the eye
-  from the cards;
+- backgrounds are landscape; a clip is at least 10 s long with a calm camera and no strong action
+  that pulls the eye from the cards;
 - no readable text in another language, no brand logo as the subject, no watermark;
 - people are small, from behind, or hands only. A recognizable face must never stand for a
   fictional or negative role (a "bankrupt farmer", a "greedy dealer"): that breaks the license;

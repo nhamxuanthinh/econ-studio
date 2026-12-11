@@ -79,7 +79,9 @@ Each asset carries `source`: `stock` (free-license footage/photo found by `econ-
 (SVG by `econ-illustrator`). Real footage is what keeps a 20-minute video from looking flat; the
 reference channel runs darkened real footage behind every card.
 
-- **background** → `stock` video by default (the renderer blurs and darkens it). Write `query` in
+- **background** → `stock`: a video clip, or a real photo when a photo shows the line better (a
+  specific place, a document, a product shelf); the renderer blurs and darkens both and pans a
+  photo slowly. Aim for roughly two thirds video, one third photo. Write `query` in
   English, concrete and filmable: "supermarket dairy aisle", "dairy cows barn morning",
   "container ship port aerial", "milk bottling factory line". Change background every 15–25 s, so a
   video needs 30–50 background ids; repeat one only after a gap.
@@ -88,7 +90,9 @@ reference channel runs darkened real footage behind every card.
   Korean newspaper) → `draw`.
 - **character** (any named, fictional person) → always `draw`. A real stranger's photo must never
   play the fictional 순자 할머니 or a "struggling farmer".
-- **polaroid** → `stock` photo for a place or thing ("1980s Seoul street" rarely exists; a "dairy
+- **polaroid** → the way to show a real photo sharply on screen (backgrounds are blurred): use it
+  wherever a real picture illustrates the line — a farm, a factory, a port, a store shelf. `stock`
+  photo for a place or thing ("1980s Seoul street" rarely exists; a "dairy
   farm aerial" does); `draw` when it shows the fictional character.
 - **thumb** → `stock` photo when a real photo of the hero object exists, else `draw`.
 

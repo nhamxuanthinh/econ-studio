@@ -95,8 +95,11 @@ def build(slug: str) -> dict:
     from . import stock
     used = stock.licenses(slug)
     if used:
-        provs = sorted({{"pexels": "Pexels", "pixabay": "Pixabay"}.get(x["provider"], x["provider"]) for x in used.values()})
+        provs = sorted({{"pexels": "Pexels", "pixabay": "Pixabay", "openverse": "Openverse"}.get(x["provider"], x["provider"])
+                        for x in used.values()})
         d.append(ui["stock"].format(providers=", ".join(provs)))
+        for attr in sorted({x["attribution"] for x in used.values() if x.get("attribution")}):
+            d.append(f"  {dot} {attr}")         # CC BY: bắt buộc ghi công
     d.append(ui["nums"])
     if p.get("disclaimer_extra"):
         d.append(f"{dot} {p['disclaimer_extra']}")

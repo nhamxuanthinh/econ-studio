@@ -7,6 +7,8 @@
 
 Key: PEXELS_API_KEY, PIXABAY_API_KEY trong .env. Cả hai cho dùng thương mại, không bắt buộc ghi công;
 cấm dùng ảnh người nhận diện được trong ngữ cảnh tiêu cực/sai lệch và cấm bán lại nguyên file.
+Openverse (không cần key, chỉ ảnh): chỉ lấy CC0 / Public Domain / CC BY (thương mại + sửa đổi được);
+CC BY bắt buộc ghi công -> licenses.json có "attribution", mô tả video in ra.
 """
 from __future__ import annotations
 
@@ -21,13 +23,16 @@ from . import project
 LICENSES = {
     "pexels": ("Pexels License", "https://www.pexels.com/license/"),
     "pixabay": ("Pixabay Content License", "https://pixabay.com/service/license-summary/"),
+    "openverse": ("", ""),            # theo từng ảnh
 }
+NO_KEY = {"openverse"}
+OV_LICENSES = "cc0,pdm,by"            # bỏ BY-SA (ràng buộc share-alike), NC, ND
 UA = {"User-Agent": "studio-stock/1.0"}
 MAX_CLIP = 30.0          # giây: đủ cho một đoạn nền, file nhỏ
 
 
 def keys() -> dict[str, str]:
-    return {p: os.environ.get(f"{p.upper()}_API_KEY", "") for p in LICENSES}
+    return {p: os.environ.get(f"{p.upper()}_API_KEY", "") for p in LICENSES if p not in NO_KEY}
 
 
 # --------------------------------------------------------------------------- #
@@ -86,7 +91,29 @@ def _pixabay(q: str, kind: str, n: int, key: str, client) -> list[dict]:
             for p in r.json().get("hits", [])]
 
 
-SEARCH = {"pexels": _pexels, "pixabay": _pixabay}
+def _openverse(q: str, kind: str, n: int, key: str, client) -> list[dict]:
+    if kind == "video":
+        return []
+    r = client.get("https://api.openverse.org/v1/images/", headers=UA,
+                   params={"q": q, "page_size": n, "license": OV_LICENSES, "mature": "false"})
+    r.raise_for_status()
+    out = []
+    for p in r.json().get("results", []):
+        lic = (p.get("license") or "").lower()
+        ver = p.get("license_version") or ""
+        name = {"cc0": "CC0 1.0", "pdm": "Public Domain Mark 1.0"}.get(lic, f"CC {lic.upper()} {ver}".strip())
+        attr = "" if lic in ("cc0", "pdm") else \
+            f'"{p.get("title") or "photo"}" by {p.get("creator") or "unknown"}, {name} ({p.get("foreign_landing_url", "")})'
+        out.append({"provider": "openverse", "source_id": p["id"], "page_url": p.get("foreign_landing_url", ""),
+                    "author": p.get("creator") or "unknown", "author_url": p.get("creator_url") or "",
+                    "preview": p.get("thumbnail") or p.get("url"), "download": p.get("url"),
+                    "width": p.get("width"), "height": p.get("height"), "alt": p.get("title", ""),
+                    "license_name": name, "license_url": p.get("license_url", ""), "attribution": attr,
+                    "upstream": p.get("source", "")})
+    return out
+
+
+SEARCH = {"pexels": _pexels, "pixabay": _pixabay, "openverse": _openverse}
 
 
 def search(slug: str, asset: str, q: str, kind: str, n: int = 8, providers: list[str] | None = None) -> dict:
@@ -94,14 +121,16 @@ def search(slug: str, asset: str, q: str, kind: str, n: int = 8, providers: list
     import httpx
 
     ks = keys()
-    providers = [p for p in (providers or list(SEARCH)) if ks.get(p)]
+    providers = [p for p in (providers or list(SEARCH)) if p in NO_KEY or ks.get(p)]
+    if kind == "video":
+        providers = [p for p in providers if p not in NO_KEY]
     if not providers:
-        raise RuntimeError("Chưa có PEXELS_API_KEY hoặc PIXABAY_API_KEY trong .env")
+        raise RuntimeError("Chưa có PEXELS_API_KEY hoặc PIXABAY_API_KEY trong .env (video cần một trong hai)")
     cands, errors = [], {}
     with httpx.Client(timeout=30, follow_redirects=True) as c:
         for p in providers:
             try:
-                cands += SEARCH[p](q, kind, n, ks[p], c)
+                cands += SEARCH[p](q, kind, n, ks.get(p, ""), c)
             except Exception as e:  # noqa: BLE001 - một nguồn lỗi thì vẫn dùng nguồn kia
                 errors[p] = str(e)[:200]
         for i, x in enumerate(cands, 1):
@@ -181,8 +210,10 @@ def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 
     lic = licenses(slug)
     name, url = LICENSES[x["provider"]]
     lic[asset] = {"provider": x["provider"], "source_id": x["source_id"], "page_url": x["page_url"],
-                  "author": x["author"], "author_url": x.get("author_url", ""), "license": name,
-                  "license_url": url, "query": x.get("query", ""), "file": out.name, "kind": x["kind"]}
+                  "author": x["author"], "author_url": x.get("author_url", ""),
+                  "license": x.get("license_name") or name, "license_url": x.get("license_url") or url,
+                  "attribution": x.get("attribution", ""), "upstream": x.get("upstream", ""),
+                  "query": x.get("query", ""), "file": out.name, "kind": x["kind"]}
     _save_licenses(slug, lic)
     return out
 
