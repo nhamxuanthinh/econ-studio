@@ -51,6 +51,17 @@ a time. Before each stage run `studio status <slug> --status running --stage <st
 stage is already past resumes there. A stage that still fails after its retry budget →
 `studio status <slug> --status failed --error "<why>"` and move to the next video.
 
+## Workflows (the fixed, repeatable path)
+
+Section 2 is also saved as workflows in `.claude/workflows/`; prefer them when the owner has asked
+for workflows. Each takes `args`:
+- `econ-video` `{slug, dry}` — one whole video, gates included, ends with a report and STOPS.
+  Before it: `studio add` / `studio next` to get the slug; after it: report to the owner, wait.
+- `econ-assets` `{slug}` — only the pictures stage (footage + drawings + gate).
+- `econ-render` `{slug, dry}` — only render + sheet QA + fixes, up to 3 rounds.
+`dry` defaults to true (voice stays dry until the owner asks for ai33). A workflow that throws has
+marked the video failed; read its error, fix, and resume with `resumeFromRunId`.
+
 ## 2. One video
 
 Each stage ends on its gate. Pass the slug in every agent prompt; agents know their references.

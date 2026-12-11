@@ -81,6 +81,10 @@ Dây chuyền làm video giải thích kinh tế cho người lớn tuổi theo 
 tích ở `data/analysis/report.html`). Thị trường: `ko` (Hàn, khuôn gốc) và `ja` (Nhật, bản chuyển
 thể). Trong Claude Code, gõ: `làm video từ danh sách D:\...\list.md` (skill `econ-video`).
 
+**Workflow** (`.claude/workflows/`, Claude Code tự nhận khi mở repo): `econ-video` làm trọn một
+video rồi dừng chờ duyệt; `econ-assets` chỉ tìm/vẽ hình; `econ-render` chỉ dựng + soát + sửa.
+Trong Claude Code: "chạy workflow econ-video cho 03-ko".
+
 **Key (chỉ để trong `.env`, KHÔNG BAO GIỜ commit):**
 
 | Biến | Dùng cho | Lấy ở đâu |
