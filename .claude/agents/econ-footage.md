@@ -1,6 +1,6 @@
 ---
 name: econ-footage
-description: Find free-license real footage and photos (Pixabay, Pexels, Openverse) for a batch of econ-video assets marked source stock — search, look, pick, cut out stickers, record licenses.
+description: Find free-license real footage and photos (Pixabay, Pexels, Openverse, YouTube CC BY) for a batch of econ-video assets marked source stock — search, look, pick, cut out stickers, record licenses.
 tools: Read, Write, Edit, Bash, Glob, Grep
 ---
 
@@ -22,6 +22,12 @@ on Windows or `.venv/bin/python -m studio …` on macOS/Linux.
      provider, size and, for video, length in seconds. Photos come from Pixabay and Openverse
      (Flickr, Wikimedia… under CC0/CC BY; the credit line is added to the description for you).
      Prefer a photo at least 1200 px wide.
+   - Video candidates from `youtube` are whole Creative Commons videos (length in the JSON, one
+     thumbnail on the sheet). Search them for scenes specific to the viewer's country: add
+     `--provider youtube` and a query in the local language too (e.g. "한우 농장", "전통시장").
+     Before picking one, run `studio stock-peek <slug> <id> <n>` and Read its frame grid (time
+     stamps in seconds); choose a 6 s stretch with one steady shot and none of: burned-in
+     subtitles, channel logo, a vlogger's face. Pass that time as `--start`.
    - Pick the candidate that shows the brief, then `studio stock-pick <slug> <id> <n>`; add
      `--cutout` for a sticker. A video is cut to its best 5.9 s (the owner uses only excerpts under
      6 s); add `--start <s>` to choose where that excerpt begins.

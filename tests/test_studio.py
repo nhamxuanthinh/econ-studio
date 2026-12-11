@@ -150,6 +150,14 @@ def test_stock_license_gate(data, monkeypatch):
     assert any("video chỉ dùng làm nền" in i[2] for i in checks.licenses_issues("v", beats))
     monkeypatch.setattr(stock, "duration", lambda p: 12.0)
     assert any("< 6 s" in i[2] for i in checks.licenses_issues("v", beats))
+    monkeypatch.setattr(stock, "duration", lambda p: 5.9)
+    beats["beats"][0]["cards"].pop()
+    lic["bg_farm"].update(provider="youtube", license="Standard YouTube License")
+    stock._save_licenses("v", lic)
+    assert any("Creative Commons" in i[2] for i in checks.licenses_issues("v", beats))
+    lic["bg_farm"].update(license="CC BY 3.0", attribution='"t" by c, CC BY 3.0 (u)')
+    stock._save_licenses("v", lic)
+    assert checks.licenses_issues("v", beats) == []
 
 
 def test_number_line_needs_drawn_picture(data):

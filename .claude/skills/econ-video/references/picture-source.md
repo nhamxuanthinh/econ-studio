@@ -62,7 +62,12 @@ Every asset in `beats.json` → `assets` carries `source`:
 ## 5. Legal limits (never waived)
 
 - Sources: Pixabay and Pexels (their own licenses), Openverse photos under CC0, Public Domain or
-  CC BY only. Nothing from image search, YouTube, news sites or social media.
+  CC BY, and YouTube videos whose owner set "Creative Commons Attribution" (`stock-pick` reads the
+  license from the video page and refuses any other). Nothing from image search, standard-license
+  YouTube, news sites or social media: cutting a clip short does not make it licensed.
+- YouTube CC is the source for Korea- or Japan-specific scenes stock lacks (a Korean farm, market,
+  street). Its clips often carry burned-in subtitles, channel logos and vlogger faces: take only a
+  stretch free of them.
 - A video is used as an excerpt **under 6 s**: `stock-pick` cuts it to 5.9 s, it plays once, then
   the background holds its last frame. The gate rejects longer clips.
 - A recognizable face never plays a fictional or negative role (a "bankrupt farmer", a "greedy
@@ -73,4 +78,5 @@ Every asset in `beats.json` → `assets` carries `source`:
 
 ## 6. Without a stock key
 
-`studio doctor` shows no PIXABAY/PEXELS key → every asset is `draw`, and the mix rule is waived.
+`studio doctor` shows no PIXABAY/PEXELS key → photos come from Openverse and clips from YouTube CC
+only; when those give nothing that fits, the asset is `draw`.

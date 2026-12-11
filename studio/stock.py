@@ -9,6 +9,9 @@ Key: PEXELS_API_KEY, PIXABAY_API_KEY trong .env. Cả hai cho dùng thương m�
 cấm dùng ảnh người nhận diện được trong ngữ cảnh tiêu cực/sai lệch và cấm bán lại nguyên file.
 Openverse (không cần key, chỉ ảnh): chỉ lấy CC0 / Public Domain / CC BY (thương mại + sửa đổi được);
 CC BY bắt buộc ghi công -> licenses.json có "attribution", mô tả video in ra.
+YouTube (không cần key, chỉ video): chỉ video chủ kênh đặt "Creative Commons Attribution" (CC BY 3.0).
+Giấy phép đọc lại từ trang video lúc chọn; video giấy phép thường bị từ chối. Video dài nên agent
+xem `stock-peek` (lưới khung hình có mốc giây) rồi chọn --start.
 """
 from __future__ import annotations
 
@@ -24,8 +27,11 @@ LICENSES = {
     "pexels": ("Pexels License", "https://www.pexels.com/license/"),
     "pixabay": ("Pixabay Content License", "https://pixabay.com/service/license-summary/"),
     "openverse": ("", ""),            # theo từng ảnh
+    "youtube": ("CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/"),
 }
-NO_KEY = {"openverse"}
+NO_KEY = {"openverse", "youtube"}
+YT_CC_FILTER = "EgIwAQ%253D%253D"     # bộ lọc "Creative Commons" của trang tìm kiếm YouTube
+YT_MAX_LEN = 1800                     # giây: bỏ video dài hơn 30 phút (xem trước quá nặng)
 OV_LICENSES = "cc0,pdm,by"            # bỏ BY-SA (ràng buộc share-alike), NC, ND
 UA = {"User-Agent": "studio-stock/1.0"}
 MAX_CLIP = 5.9           # giây: chủ kênh chỉ dùng trích đoạn video ngắn hơn 6 s (giảm rủi ro pháp lý)
@@ -114,7 +120,101 @@ def _openverse(q: str, kind: str, n: int, key: str, client) -> list[dict]:
     return out
 
 
-SEARCH = {"pexels": _pexels, "pixabay": _pixabay, "openverse": _openverse}
+def _yt_opts(**kw) -> dict:
+    return {"quiet": True, "no_warnings": True, "noprogress": True, "js_runtimes": {"node": {}}, **kw}
+
+
+def _youtube(q: str, kind: str, n: int, key: str, client) -> list[dict]:
+    if kind != "video":
+        return []
+    import urllib.parse
+
+    import yt_dlp
+
+    url = f"https://www.youtube.com/results?search_query={urllib.parse.quote(q)}&sp={YT_CC_FILTER}"
+    with yt_dlp.YoutubeDL(_yt_opts(extract_flat=True, playlistend=n * 2)) as y:
+        res = y.extract_info(url, download=False) or {}
+    out = []
+    for e in res.get("entries") or []:
+        dur = e.get("duration") or 0
+        if not e.get("id") or not dur or dur > YT_MAX_LEN:
+            continue
+        out.append({"provider": "youtube", "source_id": e["id"], "page_url": f"https://www.youtube.com/watch?v={e['id']}",
+                    "author": e.get("channel") or e.get("uploader") or "", "author_url": e.get("channel_url") or "",
+                    "preview": f"https://i.ytimg.com/vi/{e['id']}/hqdefault.jpg", "download": "",
+                    "width": None, "height": None, "duration": int(dur), "alt": (e.get("title") or "")[:80],
+                    "title": e.get("title") or ""})
+        if len(out) >= n:
+            break
+    return out
+
+
+def yt_license(video_id: str) -> dict:
+    """Đọc giấy phép trên trang video. Chỉ nhận Creative Commons Attribution."""
+    import yt_dlp
+
+    with yt_dlp.YoutubeDL(_yt_opts(skip_download=True)) as y:
+        info = y.extract_info(f"https://www.youtube.com/watch?v={video_id}", download=False)
+    lic = info.get("license") or ""
+    if "creative commons" not in lic.lower():
+        raise ValueError(f"video {video_id} không phải Creative Commons (license: {lic or 'Standard YouTube License'})")
+    return {"title": info.get("title") or "", "channel": info.get("channel") or info.get("uploader") or "",
+            "channel_url": info.get("channel_url") or "", "height": info.get("height")}
+
+
+def _yt_download(video_id: str, out: Path, section: tuple[float, float] | None, height: int) -> Path:
+    import yt_dlp
+    from yt_dlp.utils import download_range_func
+
+    o = _yt_opts(format=f"bv*[height<={height}][ext=mp4]/bv*[height<={height}]/b[height<={height}]/b",
+                 outtmpl=str(out.with_suffix("")) + ".%(ext)s")
+    if section:
+        o.update(download_ranges=download_range_func(None, [section]), force_keyframes_at_cuts=True)
+    with yt_dlp.YoutubeDL(o) as y:
+        info = y.extract_info(f"https://www.youtube.com/watch?v={video_id}", download=True)
+    return Path(info["requested_downloads"][0]["filepath"])
+
+
+def peek(slug: str, asset: str, n: int, every: float = 0.0) -> dict:
+    """Video YouTube dài: tải bản 360p, ghép lưới khung hình có mốc giây để chọn --start."""
+    from PIL import Image, ImageDraw, ImageFont
+
+    cdir = project.pdir(slug) / "stock" / "cand"
+    x = next((c for c in json.loads((cdir / f"{asset}.json").read_text(encoding="utf-8")) if c["n"] == n), None)
+    if not x or x["provider"] != "youtube":
+        raise ValueError(f"ứng viên {n} của {asset} không phải video YouTube")
+    yt_license(x["source_id"])
+    raw = project.pdir(slug) / "stock" / "raw" / f"youtube_{x['source_id']}_360.mp4"
+    raw.parent.mkdir(parents=True, exist_ok=True)
+    if not raw.is_file():
+        got = _yt_download(x["source_id"], raw, None, 360)
+        if got != raw:
+            got.replace(raw)
+    dur = duration(raw)
+    step = every or max(4.0, round(dur / 40))
+    times = [t for t in range(0, int(dur - 1), int(step))][:60]
+    w, h, cols = 320, 180, 6
+    img = Image.new("RGB", (cols * w, ((len(times) + cols - 1) // cols) * h), "#222")
+    d = ImageDraw.Draw(img)
+    try:
+        font = ImageFont.truetype("arial.ttf", 26)
+    except OSError:
+        font = ImageFont.load_default()
+    tmp = raw.parent / "_peek.jpg"
+    for i, t in enumerate(times):
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(t), "-i", str(raw), "-frames:v", "1",
+                        "-vf", f"scale={w}:{h}", str(tmp)], check=True)
+        X, Y = (i % cols) * w, (i // cols) * h
+        img.paste(Image.open(tmp).convert("RGB"), (X, Y))
+        d.rectangle([X + 2, Y + 2, X + 80, Y + 32], fill="#000")
+        d.text((X + 6, Y + 4), f"{t}s", fill="#ffd400", font=font)
+    tmp.unlink(missing_ok=True)
+    out = cdir / f"{asset}_peek{n}.jpg"
+    img.save(out, quality=85)
+    return {"sheet": str(out), "duration": dur, "step": step}
+
+
+SEARCH = {"pexels": _pexels, "pixabay": _pixabay, "openverse": _openverse, "youtube": _youtube}
 
 
 def search(slug: str, asset: str, q: str, kind: str, n: int = 8, providers: list[str] | None = None) -> dict:
@@ -124,9 +224,9 @@ def search(slug: str, asset: str, q: str, kind: str, n: int = 8, providers: list
     ks = keys()
     providers = [p for p in (providers or list(SEARCH)) if p in NO_KEY or ks.get(p)]
     if kind == "video":
-        providers = [p for p in providers if p not in NO_KEY]
+        providers = [p for p in providers if p != "openverse"]
     if not providers:
-        raise RuntimeError("Chưa có PEXELS_API_KEY hoặc PIXABAY_API_KEY trong .env (video cần một trong hai)")
+        raise RuntimeError("Không có nguồn nào dùng được cho loại này")
     cands, errors = [], {}
     with httpx.Client(timeout=30, follow_redirects=True) as c:
         for p in providers:
@@ -199,8 +299,20 @@ def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 
         raise ValueError(f"không có ứng viên số {n} cho {asset}")
     adir = project.pdir(slug) / "assets"
     adir.mkdir(parents=True, exist_ok=True)
+    src_start = start
     raw = project.pdir(slug) / "stock" / "raw" / f"{x['provider']}_{x['source_id']}{'.mp4' if x['kind'] == 'video' else '.img'}"
     raw.parent.mkdir(parents=True, exist_ok=True)
+    if x["provider"] == "youtube":
+        meta = yt_license(x["source_id"])                # đọc lại giấy phép ngay lúc tải
+        x["attribution"] = (f'"{meta["title"]}" by {meta["channel"]}, CC BY 3.0 '
+                            f'(https://www.youtube.com/watch?v={x["source_id"]})')
+        x["license_name"] = "CC BY 3.0 (YouTube Creative Commons Attribution)"
+        raw = raw.with_name(f"youtube_{x['source_id']}_{start:.0f}.mp4")
+        if not raw.is_file():
+            got = _yt_download(x["source_id"], raw, (start, start + MAX_CLIP + 1), 1080)
+            if got != raw:
+                got.replace(raw)
+        start = 0.0 if raw.is_file() else start
     if not raw.is_file():
         with httpx.Client(timeout=300, follow_redirects=True) as c, c.stream("GET", x["download"], headers=UA) as r:
             r.raise_for_status()
@@ -221,7 +333,7 @@ def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 
                   "license": x.get("license_name") or name, "license_url": x.get("license_url") or url,
                   "attribution": x.get("attribution", ""), "upstream": x.get("upstream", ""),
                   "query": x.get("query", ""), "file": out.name, "kind": x["kind"],
-                  **({"start": start, "seconds": duration(out)} if x["kind"] == "video" else {})}
+                  **({"start": src_start, "seconds": duration(out)} if x["kind"] == "video" else {})}
     d = project.pdir(slug) / "licenses"
     d.mkdir(parents=True, exist_ok=True)
     (d / f"{asset}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")

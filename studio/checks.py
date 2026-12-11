@@ -327,6 +327,8 @@ def licenses_issues(slug: str, b: dict) -> list[Issue]:
             iss.append(("error", aid, "video chỉ dùng làm nền (bg), không đặt trong thẻ"))
         x = lic.get(aid) or {}
         miss = [k for k in ("provider", "page_url", "author", "license") if not x.get(k)]
+        if x.get("provider") == "youtube" and not ("CC BY" in x.get("license", "") and x.get("attribution")):
+            iss.append(("error", aid, "video YouTube phải là Creative Commons Attribution và có dòng ghi công"))
         if miss or x.get("file") != ap.name:
             iss.append(("error", aid, f"file tải về thiếu giấy phép trong licenses/ ({', '.join(miss) or 'file không khớp'}): "
                                       "chỉ dùng file lấy qua `studio stock pick`"))
