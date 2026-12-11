@@ -1,59 +1,28 @@
 {
- "round": 2,
- "scores": {
-  "hook": 9,
-  "structure": 9,
-  "accuracy": 8,
-  "fairness": 8,
-  "language": 8,
-  "packaging": 8,
-  "policy": 9
- },
+ "round": 1,
+ "scores": {"hook": 9, "structure": 8, "accuracy": 8, "fairness": 9, "language": 8, "packaging": 8, "policy": 9},
  "verdict": "pass",
- "checked_sources": [
-  "f01", "f02", "f03", "f07", "f08", "f09", "f10", "f11", "f12", "f13", "f14", "f15", "f16", "f17", "f18", "f19",
-  "f20", "f21", "f22", "f23", "f24", "f25", "f26", "f27", "f28", "f29", "f30", "f31", "f32", "f33", "f36",
-  "f40", "f41", "f42", "f43", "f44", "f45", "f46", "f47", "f49", "f53", "f60", "f61", "f62", "f63", "f64",
-  "f65", "f66", "f67", "f68", "f69", "f71", "f72", "f73", "f74", "f75", "f76", "f77", "f78"
- ],
- "rules": {
-  "Ti1": 1, "Ti2": 1, "Ti3": 1, "Ti4": 1, "Ti5": 1,
-  "Th1": 1, "Th2": 1, "Th3": 1, "Th4": 1, "Th5": 1,
-  "H1": 1, "H2": 1, "H3": 1, "H4": 1, "H5": 1
- },
+ "checked_sources": ["f01", "f02", "f03", "f04", "f05", "f07", "f08", "f09", "f10", "f11", "f13", "f14", "f15", "f16", "f17", "f18", "f19", "f20", "f21", "f22", "f23", "f24", "f25", "f26", "f27", "f28", "f29", "f30", "f31", "f32", "f33", "f35", "f36", "f40", "f41", "f42", "f43", "f44", "f45", "f46", "f47", "f49", "f50", "f51", "f52", "f53", "f55", "f56", "f57", "f58", "f59", "f60", "f61", "f62", "f63", "f64", "f65", "f66", "f67", "f68", "f69", "f70", "f71", "f72", "f73", "f74", "f75", "f76", "f77", "f78"],
+ "rules": {"Ti1": 1, "Ti2": 1, "Ti3": 1, "Ti4": 1, "Ti5": 1, "Th1": 1, "Th2": 1, "Th3": 1, "Th4": 1, "Th5": 1,
+           "H1": 1, "H2": 1, "H3": 1, "H4": 1, "H5": 1},
  "evidence": {
-  "hook": "H 5/5. s01-01 vật + giá (1,515원, f02 khớp SBS Biz live); s01-04/05 '11억 달러 넘게… 약 1조 6천억 원' (f01 khớp finance-scope live: 11억3000만달러, 약 1조6600억원) nên lời hứa '1조' của tiêu đề có trong hook; s01-06 30% (f11 khớp seoul.co.kr: +30.1%); s01-08 '거의 50%' (f03 khớp YTN). Nghịch lý xong trước 0:30; câu thú nhận s01-10/11; HALF-RIGHT s01-14, PROMISE s01-15 (~50 s); ký ức nướng 김 s01-16; hứa kiểm tra 김 trong chạn s01-17, trả ở s11-12~14.",
-  "structure": "13 phần đúng thứ tự single (hook, context, character, term, 3 point, twist, fair, worry, tips, ending, cta); script/package --draft: OK. '바닥값' 9 lần. Mỗi point có bridge (s05-38/39, s06-33/34, s07-32). Mâu thuẫn round 1 đã gỡ: s06-22/23 nối vụ 2026 được mùa với phiên đấu giá tệ; s05-35/36 báo trước nghiên cứu KMI và s09-03~06 trả lời. Ending về bà 정옥 và câu '이제 김도 아껴 먹어요'.",
-  "accuracy": "Không còn lỗi error. Đã mở trực tiếp f01, f02, f03, f11, f40, f45/f46/f47, f49, f76, f77, f78 (live) và đối chiếu các quote khác với sources/ đã lưu. f76 khớp [해수부 설명] '(10월~1월 2주) 14.4% 증가'; f77 khớp Herald 'retail prices do not move by the same margin when wholesale prices rise or fall' (không nói hướng); f78 khớp MT 26/11/2025 '지난해 원료 가격 부담으로 10~20%가량'. f12 không còn dùng trong script. Trừ điểm: s07-30 nói hướng (lên dễ, xuống khó) mà f77 không nói; s09-09 gán lý do không có trong nguồn cho lời ngành; s07-05 thiếu năm.",
-  "fairness": "Đủ các tranh cãi (cấm xuất khẩu s09-07~11, trung gian ăn chênh s09-12~17, TQ/Nhật vét sạch s09-18~20, 김 Trung Quốc s09-21~23, kim loại nặng/vi nhựa s09-24~28). s09-13~15 nay vừa không bênh doanh nghiệp vừa không buộc tội; twist s08-09~12 nêu lý do tăng giá của hãng (f78) và nói rõ không có số lợi nhuận. 'Không ai có lỗi' s04-11, s09-29. f74 nay là '일부 보도', disclaimer khớp.",
-  "language": "해요체/합니다체 đúng, câu ngắn, 'A가 아니라 B' 1 lần (s05-30). tts đã sửa (s06-08 '이 도에서 사 도', s11-09 '두 배에서 네 배'); 24.1엔 và chuỗi % ở fair đã bỏ. Còn: s08-05 câu thiếu chủ ngữ rõ ('눈에 띄게 큰 건…'); s07-05 '1월 중순' thay cho 'tuần 2 tháng 1' chấp nhận được.",
-  "packaging": "Ti 5/5 và Th 5/5 như round 1. Tiêu đề '수출 1조 넘는데' nay được hook nói ra (s01-05). line1 '\"바다에선 버린다던데\"' khác quote tiêu đề, line2 10 ký tự, tag '열 장에 1,515원?!' khớp s01-01. Summary và disclaimer_extra khớp thân bài (đã ghi 1,438 khác cách điều tra, '일부 보도').",
-  "policy": "Nhân vật hư cấu được nói rõ (s03-03); không người thật riêng tư; không lời khuyên tài chính/y tế ngoài thường thức. Twist không nêu tên hãng, nêu lý do hãng tự đưa (원료값 부담) và nói rõ không có số lợi nhuận (s08-12)."
+  "hook": "H1: s01-01 '마른김 10장에 1,515원' (vật + tiền, câu đầu). H2: nghịch lý xong ở s01-07 (~115 ký tự, ~21 s). H3: s01-12 '대체 왜 ... 걸까요?' ở ~39 s, trước đó 2 số vĩ mô (xuất khẩu 11억 달러/1조6천억, sản lượng +30%). H4: s01-16 ký ức quét dầu nướng từng lá ở ~55 s. H5: s01-17 hứa cách kiểm tra 김 trong chạn bằng màu ở ~59 s, được giữ ở s11-12..14. Có lời thú nhận (s01-10/11), HALF-RIGHT (s01-14), PROMISE (s01-15, ~51 s).",
+  "structure": "Đủ thứ tự hook→context→character→term→point×3→twist→fair→worry→tips→ending→cta; tổng 5,748 ký tự ≈ 17.7 phút. Mỗi point kết bằng bridge (s05-38/39, s06-33/34, s07-33). '바닥값' lặp 8 lần (s04-08, s04-12, s05-37, s06-32, s07-32, s12-05, s12-12...). Ending quay lại 정옥 할머니 ở mart và câu '이제 김도 아껴 먹어요'. Lệch nhẹ: context chiếm 6-16% (khung 5-12%), point 1 bắt đầu ở 28% (khung ~40%).",
+  "accuracy": "Đã mở URL của 70 fact (gồm mọi fact sau số ở hook, 3 point và tips); mọi số khớp nguồn: 1,515원 (SBS Biz), 11억3000만 달러/1조6600억 (파이낸스스코프), 30.1% (서울신문), '50% 가까이' (YTN), 5,989t/874원/635원/2700㏊/50% (서울신문), 6,649→12,023원 (SBS Biz), 1.44도/61.6% (헤럴드), 20여일 (서울신문), 11일/59만1000원/2934→2195 (광주일보), 1.8℃ và 0.42–0.73일 (Herald EN), 5.94 tỷ lá/¥24.1 (ANN), 14,874t & 'lần đầu' (머니투데이), KMI và 5,874/10,375/9,600 (Herald), 14.4% & 1,562→1,436 (korea.kr), 1,036→1,470 (SBS Biz), 1,438원/+5.3% (금시세 KAMIS), 56만6000원 (MTN, 신안군수협), mẹo bảo quản/màu (경향신문). Gán nguồn đúng: s05-19 là 수산정책관 해수부; s07-30 là kênh KTV (không phải Bộ). Còn vài câu không số nói rộng hơn nguồn (s05-14, s06-31, s08-05/11, s09-05, s09-17) — xem issues.",
+  "fairness": "Đoạn FAIR s09 nêu đủ 5 tranh cãi của người xem: cấm xuất khẩu (s09-07..11), lãi quá mức của chế biến/trung gian (s09-12..17, không cáo buộc), 'TQ-Nhật vét sạch' (s09-18..20), 김 TQ trộn (s09-21..23), kim loại nặng/vi nhựa (s09-24..28). Phản biện KMI được đặt trước ở s05-35 và nêu đầy đủ. Số yếu được hedge: f74 '일부 보도... 정확한 통계는 아니니' (s05-22/23), truyền thuyết tên 김 (s03-15), dự báo 2100 '추정'. 'Không ai một mình có lỗi': s04-10/11, s09-29, s12-03.",
+  "language": "해요체 xen 합니다체 tự nhiên, câu ngắn (không câu nào > 48 ký tự), số đổi ra lượng đời thường (5만 포대, 축구장 3,800개, 네 집 중 한 집, 한 장에 150원). 'A가 아니라 B' 3 lần. Mọi dòng có chữ số đều có tts đọc đúng (천오백십오 원, 일 점 사사 도, 이 도에서 사 도, 십일 일, 오십구만 천 원, 이억 천만 속). Câu thiếu chủ ngữ ở s09-22.",
+  "packaging": "Tiêu đề 40 ký tự, mở bằng trích '이제 김도 아껴 먹어요' (11 ký tự, phán quyết của người mua), '김' trong 15 ký tự đầu, một số (1조), kết '김값만 안 내리는 진짜 이유'; thân bài giữ lời hứa. Thumbnail: một cảnh liền, một bó 마른김 chiếm >1/3 khung, tay bà cụ đang quét dầu (hành động lên vật), nắng sáng ấm; line1 '\"바다에선 버린다던데\"' khác trích của tiêu đề, line2 10 ký tự, tag '열 장에 1,515원?!' mang số won. 19 tag, hashtag đầu #김. Ti 5/5, Th 5/5.",
+  "policy": "Nhân vật 박정옥 할머니 được nói rõ là hư cấu (s03-03, có '가상'); thương hiệu Bibigo/CJ được nói ẩn danh ('한 대기업 김 브랜드', '큰 업체') và chỉ theo số đã đưa tin; không cáo buộc găm hàng/lãi quá mức (s09-13); mẹo mua/bảo quản là thường thức, có nguồn."
  },
  "issues": [
-  {"severity": "error", "status": "resolved", "line": "s07-05", "problem": "Round 1: '물김이 25% 더 났습니다' lấy số của báo bị 해수부 bác (f12).", "fix": "Đã sửa: dùng f76 (14.4%, số của Bộ), f12 ghi đúng là lời báo và không dùng."},
-  {"severity": "error", "status": "resolved", "line": "s07-15", "problem": "Round 1: '1.5배' lấy từ [기사 내용] của f12.", "fix": "Đã sửa: '그 전해보다 50%쯤', facts f43."},
-  {"severity": "error", "status": "resolved", "line": "s05-24", "problem": "Round 1: dùng f33 ngược nghĩa nguồn làm bằng chứng 'giá sàn'.", "fix": "Đã sửa: s05-24 '도매 쪽 숫자도 한번 보시죠', s05-31 '나란히 움직였어요', s05-32/33 gắn f10 như lời giải thích, s05-35/36 báo trước nghiên cứu ngược lại."},
-  {"severity": "warn", "status": "resolved", "line": "s05-22", "problem": "Round 1: f74 gọi nhầm là '업계 추산'.", "fix": "Đã sửa thành '일부 보도에선…'; disclaimer_extra khớp. (Nên sửa thêm note của f74 trong facts.json vẫn còn ghi '업계 추산'.)"},
-  {"severity": "warn", "status": "resolved", "line": "s07-26", "problem": "Round 1: so f49 với f02 khác thước đo ra 'giảm 5%'.", "fix": "Đã sửa: s07-26~28 bỏ 5%, nói rõ cách điều tra khác."},
-  {"severity": "warn", "status": "resolved", "line": "s07-18", "problem": "Round 1: tuyên bố tốc độ lên/xuống khác nhau không có fact.", "fix": "Đã sửa: s07-18/19 dẫn KMI (f77) đúng nghĩa trung tính '폭이 다르다'."},
-  {"severity": "warn", "status": "resolved", "line": "s09-13", "problem": "Round 1: '확인된 증거는 아직 없습니다' phủ định không căn cứ.", "fix": "Đã sửa: s09-13~15 '단정할 자료는 찾지 못했습니다' + KMI bất đối xứng (f77)."},
-  {"severity": "warn", "status": "resolved", "line": "s08-11", "problem": "Round 1: twist ngụ ý hãng lớn trục lợi.", "fix": "Đã sửa: s08-09 thêm lý do 원료값 부담 (f78), s08-11/12 nói rõ chỉ là số bán, không có số lợi nhuận."},
-  {"severity": "warn", "status": "resolved", "line": "s11-06", "problem": "Round 1 (s11-05): mẹo mua mùa 햇김 hứa quá dữ liệu.", "fix": "Đã thêm s11-06 '올해 1월처럼 오히려 오른 해도 있으니, 두세 곳 값을 견줘 보고 사세요.'"},
-  {"severity": "warn", "status": "resolved", "line": "s10-08", "problem": "Round 1: '첫 위판' sai, đó là giá bình quân mùa.", "fix": "Đã sửa: '위판값도 지금까지… 평균', s10-09 '한 수협 기준'."},
-  {"severity": "warn", "status": "resolved", "line": "s09-22", "problem": "Round 1 (s09-20): '주로 김가루 같은 대량 용도' nói như sự thật hiện tại.", "fix": "Đã sửa: '2024년엔 관세를 낮춰, 김가루 같은 대량 용도에 쓰게 했죠.'"},
-  {"severity": "warn", "status": "resolved", "line": "s09-25", "problem": "Round 1 (s09-23): gộp 'năm mưa nhiều thì thu hồi'.", "fix": "Đã tách: s09-25 thu hồi vì cadmium, s09-26 mưa nhiều tích kim loại nặng."},
-  {"severity": "warn", "status": "resolved", "line": "s06-31", "problem": "Round 1 (s06-29): 'giá đó thành bậc sàn mới' không có fact.", "fix": "Đã sửa: '흉년에 한번 뛴 값은, 풍년이 와도 잘 안 내려옵니다.' (f53, f10)."},
-  {"severity": "warn", "status": "resolved", "line": "s06-22", "problem": "Round 1 (s06-21): mâu thuẫn với vụ 2026 được mùa.", "fix": "Đã thêm s06-22/23 (f46)."},
-  {"severity": "warn", "status": "resolved", "line": "s02-09", "problem": "Round 1: thiếu mốc thời gian.", "fix": "Đã sửa: '1년 전 같은 달엔…'."},
-  {"severity": "warn", "status": "resolved", "line": "s05-04", "problem": "Round 1: không gắn fact.", "fix": "Đã gắn f71."},
-  {"severity": "warn", "status": "resolved", "line": "s05-08", "problem": "Round 1: 24.1엔 và chuỗi % dày ở fair.", "fix": "Đã sửa: s05-08 '치솟았습니다', s09-19/20 nói bằng lời."},
-  {"severity": "warn", "status": "resolved", "line": "s06-08", "problem": "Round 1: tts '이에서 사 도' / '이에서 사 배'.", "fix": "Đã sửa s06-08 và s11-09."},
-  {"severity": "warn", "status": "resolved", "line": "title", "problem": "Round 1: '1조' trong tiêu đề không có trong thân bài.", "fix": "Đã thêm s01-05 '우리 돈으로 약 1조 6천억 원입니다.' (f01)."},
-  {"severity": "warn", "status": "open", "line": "s07-30", "problem": "'오르는 문은 넓고, 내려오는 문은 좁습니다' nói một quy luật có hướng (lên dễ, xuống khó) ở thì hiện tại và gắn f77, nhưng f77/Herald chỉ nói giá bán lẻ không đi cùng biên độ khi giá buôn lên HAY xuống, không nói hướng nào nhanh hơn (đã mở lại bài live). Dữ liệu người xem vừa nghe (f53: 12 tháng tăng liền, giảm một tháng; f02: kỷ lục mới 1/2026 dù được mùa; f46/f49: 2026 đi ngang) ủng hộ ẩn dụ như MÔ TẢ quá khứ gần, không như kết luận của nghiên cứu. Không phải error vì là tóm tắt hình ảnh của các số đã nói, nhưng câu dạng quy luật + tag f77 khiến người nghe tưởng KMI kết luận vậy.", "fix": "Giữ ẩn dụ nhưng neo vào quá khứ đã kể và bỏ f77: '지난 2년 김값은, 오르는 문은 넓고 내려오는 문은 좁았습니다.' (facts f53, f02, f46). Như vậy s07-18/19 vẫn là lời KMI trung tính, còn s07-30 là nhận xét từ số đã nói."},
-  {"severity": "warn", "status": "open", "line": "s09-09", "problem": "'밖에 파는 값과 안에서 파는 값이 거의 같거든요' dùng '거든요' làm lý do cho lời ngành ở s09-08 (f31), nhưng nguồn f31 (MT) không nêu lý do đó; và lập luận 'giá bằng nhau nên cấm xuất khẩu không giúp' không tự hiển nhiên với người nghe.", "fix": "Tách nguồn ra: 's09-09 → 수출 값과 국내 값이 나란히 움직였다는 정부 자료도 있어요.' (facts f33), hoặc bỏ s09-09 vì s09-03~06 đã nói ý này."},
-  {"severity": "warn", "status": "open", "line": "s07-05", "problem": "Câu đứng ngay sau s07-02/03 ('2024년… 허가했어요') nên '1월 중순까지' không rõ là năm nào; nguồn f76 là vụ 2025, tính đến tuần 2 tháng 1/2025.", "fix": "'날씨까지 도와, 이듬해 1월 중순까지 물김이 14.4% 더 났어요.' (tts: 날씨까지 도와, 이듬해 일월 중순까지 물김이 십사 점 사 퍼센트 더 났어요.)"},
-  {"severity": "warn", "status": "open", "line": "s08-05", "problem": "'눈에 띄게 큰 건 이름난 조미김 회사들입니다.' thiếu cái gì lớn (lợi? doanh số?), nghe như hãng lớn được lợi rõ ràng, trái tinh thần s08-12.", "fix": "'눈에 띄게 늘어난 건 이름난 조미김 회사들의 판매량입니다.'"},
-  {"severity": "warn", "status": "open", "line": "s07-22", "problem": "'햇김이 풀리면 조금 내려오긴 합니다' không gắn fact (máy không kiểm câu không số).", "fix": "Gắn facts f53 (2/2025 giảm xuống 1,438원 sau 12 tháng tăng) và f60."}
+  {"severity": "warn", "line": "s08-05", "problem": "'눈에 띄게 늘어난 건 이름난 조미김 회사들의 판매량' và s08-11 '큰 조미김 회사 쪽이 크게 늘었습니다' khái quát lên nhiều hãng từ số của MỘT thương hiệu (f73, Bibigo); s08-05 và s08-11 không gắn fact.", "fix": "s08-05: '눈에 띄게 늘어난 건 조미김 판매입니다.' (facts f73,f40); s08-11: '적어도 이 브랜드 판매량과 조미김 수출로 보면, 조미김 쪽이 크게 늘었습니다.' (facts f73,f40)"},
+  {"severity": "warn", "line": "s09-17", "problem": "f68 (뉴데일리 6/2026) là kế hoạch: '합동 현장점검을 주기적으로 실시하고 ... 기술 개발도 추진한다'; câu nói như việc đang diễn ra ('하고 있어요'). s09-27 cũng vậy ('개발하고 있습니다').", "fix": "s09-17: '정부는 사재기를 막으려 합동 점검을 주기적으로 하겠다고 밝혔어요.'; s09-27: '정부는 중금속을 줄이는 가공 기술 개발도 추진하겠다고 했습니다.'"},
+  {"severity": "warn", "line": "s05-14", "problem": "'이렇게 사 간 마른김은 그 나라에서 다시 가공됩니다' không gắn fact nào; quote đã lưu của f28/f29 không nói điều này (bài 머니투데이 có nói: xuất nguyên liệu 마른김 cho nhà máy của hãng Hàn ở nước ngoài, và TQ/Thái dùng làm 김밥·초밥김).", "fix": "Thêm fact mới từ bài 머니투데이 2025-11-26 với quote '김밥, 초밥용 김에 한국산 마른김을 많이 활용하면서' / '해외로 진출한 국내 식품업체로의 원료(마른김) 수출 증가', rồi viết: '이렇게 사 간 마른김은 그 나라 공장에서 김밥김, 초밥김으로 다시 만들어집니다.' và gắn id đó."},
+  {"severity": "warn", "line": "s06-31", "problem": "'흉년에 한번 뛴 값은, 풍년이 와도 잘 안 내려옵니다' ngụ ý biển Hàn mất mùa làm giá nhảy, nhưng không fact nào nói Hàn mất mùa năm 2024; giá nhảy do Nhật/TQ mất mùa (f10, f71), còn sản lượng Hàn 2025 tăng 30% (f11). Gắn f53 (chuỗi giá) không chứng minh 'mất mùa'.", "fix": "'남의 바다 흉년에 한번 뛴 값은, 우리 바다에 풍년이 와도 잘 안 내려옵니다.' facts f10,f11,f53"},
+  {"severity": "warn", "line": "s07-15", "problem": "'마른김 값은 그 전해보다 50%쯤' dùng f43 (bài bình luận 서울신문, confidence medium, không nói là giá bán lẻ hay bán buôn). Số đo cùng thời điểm có nguồn chính: bán lẻ tháng 1,036→1,470원 (+42%, f53), bán buôn gần gấp đôi (f15). Người xem sẽ hiểu là giá ở cửa hàng.", "fix": "Hoặc hedge rõ: '한 신문 집계로는, 마른김 값이 그 전해보다 50%쯤 올라 있었습니다.' hoặc thêm derived fact từ f53 ((1470-1036)/1036*100 = 41.9) và nói '마른김 가게 값은 그 전해보다 40% 넘게 올라 있었습니다.'"},
+  {"severity": "warn", "line": "s09-05", "problem": "Nguồn (Herald về KMI) nói 'no sustained pattern of consumer prices rising in step with export growth'; câu '수출이 늘 때마다 소비자 값이 따라 오르는 모습은 없었답니다' mạnh hơn (như thể không bao giờ cùng tăng).", "fix": "'수출이 늘 때 소비자 값이 꾸준히 따라 오르는 모습은 찾지 못했답니다.'"},
+  {"severity": "warn", "line": "s09-08", "problem": "'업계에서도 ... 봅니다' nói như quan điểm của cả ngành, nhưng f31 là lời một người trong ngành thực phẩm không nêu tên.", "fix": "'업계 한 관계자도 수출을 막아선 풀기 어렵다고 했어요.'"},
+  {"severity": "warn", "line": "s09-22", "problem": "Câu thiếu chủ ngữ ('관세를 낮춰' — thuế của cái gì?) và đứng ngay sau '싼 중국산 김' nên nghe như chính phủ hạ thuế cho 김 Trung Quốc; f66 chỉ nói 김 nhập khẩu nói chung.", "fix": "'2024년엔 수입 김 관세를 낮춰, 주로 김가루 같은 대량 용도에 쓰이게 했죠.'"},
+  {"severity": "warn", "line": "structure", "problem": "Context (s02) chiếm 6-16% thời lượng (khung 5-12%) và point 1 bắt đầu ở 28% thay vì ~40%; context có hai câu tóm lại trùng ý (s02-24/25 nhắc lại cả ba điều lạ ngay sau khi kể).", "fix": "Bỏ s02-17 (con số 2,930만 장/ngày, đã có 107억 장 và 1.8배) và gộp s02-24/25/26 thành một câu: '이 세 가지가 오늘 이야기의 실마리입니다.'"}
  ]
 }

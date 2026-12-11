@@ -15,7 +15,7 @@
      "label": "마른김 10장",
      "value": "1,515",
      "unit": "원",
-     "sub": "2026년 1월 하순"
+     "sub": "올해 1월 하순"
     }
    ]
   },
@@ -37,15 +37,11 @@
    "source": "2026년 1월 · 파이낸스스코프",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "cargo_ship",
-     "tag": "K-김 수출"
-    },
-    {
-     "type": "headline",
-     "outlet": "파이낸스스코프",
-     "title": "김 수출, 역대 최고치 경신",
-     "date": "2026년 1월"
+     "type": "clip",
+     "asset": "clip_container_loading",
+     "label": "K-김 수출",
+     "caption": "김 수출, 역대 최대",
+     "tag": "실제 영상"
     }
    ]
   },
@@ -54,11 +50,16 @@
    "source": "2026년 1월 · 파이낸스스코프",
    "cards": [
     {
+     "type": "sticker",
+     "asset": "cargo_ship",
+     "tag": "K-김 수출"
+    },
+    {
      "type": "stat",
      "label": "작년 김 수출",
      "value": "11억",
      "unit": "달러+",
-     "sub": "한 해 동안"
+     "sub": "역대 최대"
     }
    ]
   },
@@ -76,7 +77,7 @@
      "label": "우리 돈으로",
      "value": "약 1조 6천억",
      "unit": "원",
-     "sub": ""
+     "sub": "작년 김 수출"
     }
    ]
   },
@@ -86,22 +87,15 @@
    "source": "2026년 2월 · 서울신문",
    "cards": [
     {
-     "type": "bars",
-     "title": "김 양식 생산량",
-     "unit": "만 톤",
-     "items": [
-      {
-       "label": "2024년",
-       "value": 55,
-       "display": "55"
-      },
-      {
-       "label": "2025년",
-       "value": 71,
-       "display": "71",
-       "highlight": true
-      }
-     ]
+     "type": "polaroid",
+     "asset": "laver_on_ropes",
+     "caption": "바다에서 거둔 김"
+    },
+    {
+     "type": "big",
+     "text": "30%+",
+     "color": "yellow",
+     "sub": "1년 새 거둔 김"
     }
    ]
   },
@@ -110,13 +104,13 @@
    "source": "2026년 2월 · SBS Biz",
    "cards": [
     {
-     "type": "polaroid",
-     "asset": "korean_meal_table",
-     "caption": "우리 밥상 김"
+     "type": "sticker",
+     "asset": "gim_pack_ko",
+     "tag": "우리 밥상 김"
     },
     {
      "type": "note",
-     "text": "많이 거두고\n많이 팔았는데"
+     "text": "그런데 밥상 김은\n제일 비싸졌다"
     }
    ]
   },
@@ -127,8 +121,8 @@
     {
      "type": "stat",
      "label": "2024년 초보다",
-     "value": "거의 50",
-     "unit": "% ↑",
+     "value": "거의 +50",
+     "unit": "%",
      "sub": "마른김 소매값"
     }
    ]
@@ -138,29 +132,33 @@
    "source": "2026년 6월 · 머니투데이",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "price_up_arrow",
-     "tag": "아직 그대로"
-    },
-    {
-     "type": "note",
-     "text": "지금까지\n거의 안 내려와요"
+     "type": "vs",
+     "title": "마른김 10장, 내려왔나?",
+     "left": {
+      "label": "올해 1월 하순",
+      "value": "1,515원",
+      "mark": "↑"
+     },
+     "right": {
+      "label": "지금",
+      "value": "거의 그대로"
+     }
     }
    ]
   },
   {
    "line": "s01-10",
-   "bg": "bg_korean_kitchen",
+   "bg": "bg_jeongok_home",
    "cards": [
     {
      "type": "character",
      "asset": "char_jeongok_worried",
      "name": "정옥 할머니 (가상)",
-     "tag": "김 아껴 먹는 중"
+     "tag": "일흔둘"
     },
     {
      "type": "note",
-     "text": "\"이제 김도\n아껴 먹어요\""
+     "text": "김도\n아껴 먹는 요즘"
     }
    ]
   },
@@ -174,7 +172,7 @@
     },
     {
      "type": "note",
-     "text": "그때나\n한 봉지 뜯지요"
+     "text": "그럴 때나\n한 봉지"
     }
    ]
   },
@@ -185,7 +183,7 @@
      "type": "big",
      "text": "왜?",
      "color": "yellow",
-     "sub": "많이 거두는데 안 내려오는 김값"
+     "sub": "많이 거두는데 안 내려오는 값"
     }
    ]
   },
@@ -196,11 +194,11 @@
     {
      "type": "sticker",
      "asset": "globe_arrows",
-     "tag": "외국에서 다 사 간다?"
+     "tag": "수출 탓?"
     },
     {
      "type": "note",
-     "text": "흔히들\n수출 탓"
+     "text": "외국에서\n다 사 간다?"
     }
    ]
   },
@@ -210,8 +208,8 @@
     {
      "type": "big",
      "text": "½",
-     "color": "cyan",
-     "sub": "맞는 말, 그런데 절반만"
+     "color": "white",
+     "sub": "절반만 맞습니다"
     }
    ]
   },
@@ -219,13 +217,22 @@
    "line": "s01-15",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "magnifier",
-     "tag": "남은 절반은?"
-    },
-    {
-     "type": "note",
-     "text": "오늘 차례로\n짚어 봅니다"
+     "type": "checklist",
+     "title": "남은 절반은?",
+     "items": [
+      {
+       "text": "바다 건너 값",
+       "mark": "?"
+      },
+      {
+       "text": "데워지는 바다",
+       "mark": "?"
+      },
+      {
+       "text": "바다와 밥상 사이",
+       "mark": "?"
+      }
+     ]
     }
    ]
   },
@@ -236,11 +243,12 @@
     {
      "type": "polaroid",
      "asset": "gim_toasting_green",
-     "caption": "한 장씩 굽던 김"
+     "caption": "그 김, 기억나요?"
     },
     {
-     "type": "note",
-     "text": "기름 바르고\n소금 뿌리고"
+     "type": "sticker",
+     "asset": "oil_brush",
+     "tag": "기름 바르고"
     }
    ]
   },
@@ -250,11 +258,11 @@
     {
      "type": "sticker",
      "asset": "gim_color_compare",
-     "tag": "색 하나로"
+     "tag": "묵은 김?"
     },
     {
      "type": "note",
-     "text": "댁의 김,\n묵은 김일까?"
+     "text": "색 하나로\n가려내기"
     }
    ]
   },
@@ -263,10 +271,13 @@
    "bg": "bg_fishing_village_harbor",
    "cards": [
     {
-     "type": "big",
-     "text": "세 가지",
-     "color": "yellow",
-     "sub": "먼저 이상한 일부터"
+     "type": "sticker",
+     "asset": "magnifier",
+     "tag": "이상한 일"
+    },
+    {
+     "type": "note",
+     "text": "이상한 일\n세 가지"
     }
    ]
   },
@@ -276,13 +287,8 @@
     {
      "type": "big",
      "text": "첫째",
-     "color": "yellow",
-     "sub": "바닷가에서"
-    },
-    {
-     "type": "sticker",
-     "asset": "fishing_boat",
-     "tag": "산지 바닷가"
+     "color": "cyan",
+     "sub": "바닷가에서 벌어진 일"
     }
    ]
   },
@@ -292,10 +298,10 @@
    "source": "2025년 2월 · 서울신문",
    "cards": [
     {
-     "type": "headline",
-     "outlet": "서울신문",
-     "title": "산지 위판장, 물김 대량 폐기",
-     "date": "2025년 2월"
+     "type": "polaroid",
+     "asset": "discarded_laver",
+     "caption": "버려진 물김",
+     "tag": "작년 1월"
     }
    ]
   },
@@ -303,11 +309,13 @@
    "line": "s02-04",
    "cards": [
     {
-     "type": "clip",
-     "asset": "bg_laver_harvest_winter",
-     "label": "물김",
-     "caption": "바다에서 막 건진\n생김",
-     "tag": "▶ 영상"
+     "type": "sticker",
+     "asset": "wet_laver_pile",
+     "tag": "물김"
+    },
+    {
+     "type": "note",
+     "text": "말리기 전\n막 건진 생김"
     }
    ]
   },
@@ -316,11 +324,10 @@
    "source": "2025년 2월 · 서울신문",
    "cards": [
     {
-     "type": "stat",
-     "label": "한 달 동안 버려진 물김",
-     "value": "5,989",
-     "unit": "톤",
-     "sub": "2025년 1월"
+     "type": "big",
+     "text": "5,989톤",
+     "color": "red",
+     "sub": "한 달 동안 버려진 물김"
     }
    ]
   },
@@ -335,7 +342,7 @@
     },
     {
      "type": "stat",
-     "label": "120kg 포대로 치면",
+     "label": "120kg 포대로",
      "value": "약 5만",
      "unit": "포대",
      "sub": ""
@@ -347,11 +354,16 @@
    "source": "2025년 2월 · 서울신문",
    "cards": [
     {
+     "type": "sticker",
+     "asset": "wet_laver_pile",
+     "tag": "물김 1kg"
+    },
+    {
      "type": "stat",
      "label": "물김 1kg 위판값",
      "value": "874",
      "unit": "원",
-     "sub": "45% 떨어졌어요"
+     "sub": "45% ↓"
     }
    ]
   },
@@ -363,11 +375,11 @@
     {
      "type": "sticker",
      "asset": "gim_bundle_sok",
-     "tag": "마른김 한 속"
+     "tag": "마른김 도매"
     },
     {
      "type": "note",
-     "text": "같은 달\n오히려 뛰었다"
+     "text": "같은 달,\n오히려 뛰었다"
     }
    ]
   },
@@ -377,10 +389,10 @@
    "cards": [
     {
      "type": "stat",
-     "label": "1년 전 같은 달 · 한 속",
+     "label": "1년 전 마른김 한 속(100장)",
      "value": "6,649",
      "unit": "원",
-     "sub": "마른김 도매값"
+     "sub": "도매값"
     }
    ]
   },
@@ -393,11 +405,10 @@
      "title": "마른김 한 속 도매값",
      "left": {
       "label": "1년 전",
-      "value": "6,649원",
-      "mark": "✓"
+      "value": "6,649원"
      },
      "right": {
-      "label": "2025년 1월",
+      "label": "작년 1월",
       "value": "1만 2,023원",
       "mark": "↑"
      }
@@ -408,14 +419,20 @@
    "line": "s02-11",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "wet_laver_pile",
-     "tag": "바다: 남아서 버림"
-    },
-    {
-     "type": "sticker",
-     "asset": "price_tag_won",
-     "tag": "가게: 비싸짐"
+     "type": "vs",
+     "title": "같은 김, 다른 처지",
+     "left": {
+      "label": "바다",
+      "value": "남아서 버림",
+      "mark": "✕",
+      "asset": "wet_laver_pile"
+     },
+     "right": {
+      "label": "가게",
+      "value": "비싸짐",
+      "mark": "↑",
+      "asset": "gim_pack_ko"
+     }
     }
    ]
   },
@@ -426,13 +443,8 @@
     {
      "type": "big",
      "text": "둘째",
-     "color": "yellow",
+     "color": "cyan",
      "sub": "바다 건너 일본"
-    },
-    {
-     "type": "sticker",
-     "asset": "japan_flag_icon",
-     "tag": "일본"
     }
    ]
   },
@@ -440,22 +452,25 @@
    "line": "s02-13",
    "cards": [
     {
-     "type": "clip",
-     "asset": "bg_japan_nori_farm",
-     "label": "일본 김 양식장",
-     "caption": "일본도 김을\n기르는 나라",
-     "tag": "▶ 영상"
+     "type": "sticker",
+     "asset": "onigiri",
+     "tag": "주먹밥"
+    },
+    {
+     "type": "sticker",
+     "asset": "sushi_maki",
+     "tag": "초밥"
     }
    ]
   },
   {
    "line": "s02-14",
-   "source": "2026년 3월 · 요미우리신문",
+   "source": "2026년 3월 · Asia News Network",
    "cards": [
     {
      "type": "sticker",
      "asset": "japan_flag_icon",
-     "tag": "일본 김"
+     "tag": "일본"
     },
     {
      "type": "stat",
@@ -468,19 +483,18 @@
   },
   {
    "line": "s02-15",
-   "source": "2026년 3월 · 요미우리신문",
+   "source": "2026년 3월 · Asia News Network",
    "cards": [
     {
      "type": "vs",
      "title": "일본 김 생산",
      "left": {
       "label": "2001년도",
-      "value": "기준",
-      "mark": "✓"
+      "value": "그 두 배쯤"
      },
      "right": {
       "label": "2024년도",
-      "value": "절반 수준",
+      "value": "약 59억 4천만 장",
       "mark": "↓"
      }
     }
@@ -488,13 +502,13 @@
   },
   {
    "line": "s02-16",
-   "bg": "bg_cargo_ship_loading",
+   "bg": "bg_container_terminal",
    "source": "2026년 2월 · YTN",
    "cards": [
     {
      "type": "sticker",
-     "asset": "korea_flag_icon",
-     "tag": "우리 김"
+     "asset": "cargo_ship",
+     "tag": "작년 수출"
     },
     {
      "type": "stat",
@@ -510,51 +524,42 @@
    "source": "2026년 2월 · YTN",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "calendar_draw",
-     "tag": "하루에"
-    },
-    {
-     "type": "stat",
-     "label": "하루에",
-     "value": "약 2,930만",
-     "unit": "장",
-     "sub": "바다를 건너간 셈"
+     "type": "big",
+     "text": "2,930만",
+     "color": "yellow",
+     "sub": "하루에 바다를 건너간 김 (장)"
     }
    ]
   },
   {
    "line": "s02-18",
-   "source": "2026년 2월 · YTN",
+   "source": "2026년 2월 · YTN / Asia News Network",
    "cards": [
     {
-     "type": "bars",
-     "title": "김, 몇 장일까? (약 1.8배)",
-     "unit": "억 장",
-     "items": [
-      {
-       "label": "일본 1년 생산",
-       "value": 59,
-       "display": "59"
-      },
-      {
-       "label": "우리 수출",
-       "value": 107,
-       "display": "107",
-       "highlight": true
-      }
-     ]
+     "type": "vs",
+     "title": "우리 수출 = 일본 생산의 약 1.8배",
+     "left": {
+      "label": "일본이 기른 김",
+      "value": "약 59억 장",
+      "asset": "japan_flag_icon"
+     },
+     "right": {
+      "label": "우리가 판 김",
+      "value": "107억 장",
+      "mark": "↑",
+      "asset": "korea_flag_icon"
+     }
     }
    ]
   },
   {
    "line": "s02-19",
-   "bg": "bg_gim_factory_line",
+   "bg": "bg_snack_factory_packaging",
    "cards": [
     {
      "type": "big",
      "text": "셋째",
-     "color": "yellow",
+     "color": "cyan",
      "sub": "수출되는 김의 모양"
     }
    ]
@@ -578,8 +583,13 @@
    "source": "2025년 11월 · 머니투데이",
    "cards": [
     {
+     "type": "sticker",
+     "asset": "gim_bundle_sok",
+     "tag": "마른김"
+    },
+    {
      "type": "stat",
-     "label": "마른김 수출 (작년 1~9월)",
+     "label": "작년 1~9월 마른김 수출",
      "value": "1만 4,874",
      "unit": "톤",
      "sub": ""
@@ -592,40 +602,38 @@
    "cards": [
     {
      "type": "vs",
-     "title": "작년 1~9월 수출",
+     "title": "작년 1~9월 수출량",
      "left": {
+      "label": "조미김",
+      "value": "1만 4,459톤",
+      "asset": "seasoned_gim_sheets"
+     },
+     "right": {
       "label": "마른김",
       "value": "1만 4,874톤",
       "mark": "↑",
       "asset": "gim_sheets_stack"
-     },
-     "right": {
-      "label": "조미김",
-      "value": "앞질렀다",
-      "mark": "↓",
-      "asset": "seasoned_gim_sheets"
      }
     }
    ]
   },
   {
    "line": "s02-23",
+   "bg": "bg_korean_kitchen",
    "cards": [
     {
      "type": "sticker",
-     "asset": "gim_sheets_stack",
-     "tag": "바로 그 마른김"
+     "asset": "kimbap_roll",
+     "tag": "김밥 김"
     },
     {
-     "type": "sticker",
-     "asset": "kimbap_roll",
-     "tag": "김밥용"
+     "type": "note",
+     "text": "우리가 사다\n굽는 그 김"
     }
    ]
   },
   {
    "line": "s02-24",
-   "bg": "bg_laver_rafts_dawn",
    "cards": [
     {
      "type": "checklist",
@@ -637,7 +645,7 @@
       },
       {
        "text": "일본 김은 줄었다",
-       "mark": "↓"
+       "mark": "✓"
       }
      ]
     }
@@ -656,11 +664,11 @@
       },
       {
        "text": "일본 김은 줄었다",
-       "mark": "↓"
+       "mark": "✓"
       },
       {
-       "text": "마른김이 바다를 건너간다",
-       "mark": "↑"
+       "text": "우리 마른김이 바다를 건넌다",
+       "mark": "✓"
       }
      ]
     }
@@ -672,11 +680,11 @@
     {
      "type": "sticker",
      "asset": "magnifier",
-     "tag": "오늘의 실마리"
+     "tag": "실마리"
     },
     {
      "type": "note",
-     "text": "이 세 가지가\n실마리"
+     "text": "오늘 이야기의\n실마리 셋"
     }
    ]
   },
@@ -686,7 +694,7 @@
    "cards": [
     {
      "type": "note",
-     "text": "오늘의\n주인공"
+     "text": "한 분을\n소개합니다"
     }
    ]
   },
@@ -697,7 +705,7 @@
      "type": "character",
      "asset": "char_jeongok_smile",
      "name": "박정옥 할머니 (가상)",
-     "tag": "올해 일흔둘"
+     "tag": "일흔둘"
     }
    ]
   },
@@ -705,8 +713,14 @@
    "line": "s03-03",
    "cards": [
     {
+     "type": "character",
+     "asset": "char_jeongok_think",
+     "name": "정옥 할머니 (가상)",
+     "tag": "가상 인물"
+    },
+    {
      "type": "note",
-     "text": "여러 사례로 만든\n가상의 인물"
+     "text": "여러 사례로\n만든 인물"
     }
    ]
   },
@@ -717,12 +731,7 @@
     {
      "type": "polaroid",
      "asset": "fishing_village",
-     "caption": "바닷가 마을"
-    },
-    {
-     "type": "character",
-     "asset": "char_jeongok_smile",
-     "name": "정옥 할머니 (가상)",
+     "caption": "바닷가 마을",
      "tag": "어린 시절"
     }
    ]
@@ -731,9 +740,9 @@
    "line": "s03-05",
    "cards": [
     {
-     "type": "polaroid",
-     "asset": "traditional_market_seaweed",
-     "caption": "시장의 생김"
+     "type": "sticker",
+     "asset": "gim_bundle_sok",
+     "tag": "김 한 톳"
     },
     {
      "type": "note",
@@ -752,7 +761,7 @@
     },
     {
      "type": "note",
-     "text": "부엌 가득\n고소한 냄새"
+     "text": "저녁상 전,\n고소한 냄새"
     }
    ]
   },
@@ -780,9 +789,8 @@
      "tag": "석쇠"
     },
     {
-     "type": "sticker",
-     "asset": "yeontan_briquette",
-     "tag": "연탄불"
+     "type": "note",
+     "text": "석쇠에 올려\n연탄불에"
     }
    ]
   },
@@ -790,21 +798,23 @@
    "line": "s03-09",
    "cards": [
     {
-     "type": "polaroid",
-     "asset": "gim_toasting_green",
-     "caption": "파래지면 뒤집기"
+     "type": "clip",
+     "asset": "clip_gim_toasting",
+     "label": "김 굽기",
+     "caption": "파랗게 변하는 순간 얼른 뒤집기",
+     "tag": "실제 영상"
     }
    ]
   },
   {
    "line": "s03-10",
-   "source": "2024년 5월 · 주간동아",
+   "source": "2024년 5월 · 경향신문",
    "cards": [
     {
      "type": "big",
      "text": "1990년대",
-     "color": "cyan",
-     "sub": "집집마다 직접 구웠어요"
+     "color": "yellow",
+     "sub": "대부분 집에서 이렇게 구웠어요"
     }
    ]
   },
@@ -812,8 +822,14 @@
    "line": "s03-11",
    "cards": [
     {
+     "type": "character",
+     "asset": "char_jeongok_smile",
+     "name": "정옥 할머니 (가상)",
+     "tag": "그 시절"
+    },
+    {
      "type": "note",
-     "text": "기억하시는 분\n많으시죠?"
+     "text": "기억하시는\n분 많죠?"
     }
    ]
   },
@@ -822,11 +838,10 @@
    "bg": "bg_joseon_palace",
    "cards": [
     {
-     "type": "clip",
-     "asset": "bg_joseon_palace",
-     "label": "옛이야기",
-     "caption": "전해지는\n이야기 하나",
-     "tag": "▶ 영상"
+     "type": "big",
+     "text": "옛이야기",
+     "color": "white",
+     "sub": "전해지는 이야기 하나"
     }
    ]
   },
@@ -845,7 +860,11 @@
     {
      "type": "sticker",
      "asset": "gim_name_scroll",
-     "tag": "'김'이라는 이름"
+     "tag": "'김'"
+    },
+    {
+     "type": "note",
+     "text": "만든 사람의\n성을 따서"
     }
    ]
   },
@@ -853,8 +872,10 @@
    "line": "s03-15",
    "cards": [
     {
-     "type": "note",
-     "text": "어디까지나\n전해지는 이야기"
+     "type": "big",
+     "text": "전설",
+     "color": "white",
+     "sub": "기록은 아니에요"
     }
    ]
   },
@@ -875,11 +896,6 @@
      "type": "polaroid",
      "asset": "korean_meal_table",
      "caption": "사계절 밥상"
-    },
-    {
-     "type": "sticker",
-     "asset": "gim_sheets_stack",
-     "tag": "김은 언제나"
     }
    ]
   },
@@ -887,15 +903,8 @@
    "line": "s03-18",
    "cards": [
     {
-     "type": "character",
-     "asset": "char_jeongok_cook",
-     "name": "정옥 할머니 (가상)",
-     "tag": "주말엔 김밥"
-    },
-    {
-     "type": "sticker",
-     "asset": "kimbap_roll",
-     "tag": "손주들 김밥"
+     "type": "scene",
+     "asset": "grandkids_kimbap"
     }
    ]
   },
@@ -907,7 +916,7 @@
      "type": "character",
      "asset": "char_jeongok_worried",
      "name": "정옥 할머니 (가상)",
-     "tag": "김 진열대 앞"
+     "tag": "마트 김 진열대"
     }
    ]
   },
@@ -917,15 +926,14 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "price_tag_won",
+     "asset": "gim_pack_ko",
      "tag": "마른김 열 장"
     },
     {
-     "type": "stat",
-     "label": "마른김 열 장",
-     "value": "1,515",
-     "unit": "원",
-     "sub": ""
+     "type": "big",
+     "text": "1,515원",
+     "color": "red",
+     "sub": "마른김 열 장"
     }
    ]
   },
@@ -934,11 +942,16 @@
    "source": "2026년 2월 · SBS Biz",
    "cards": [
     {
+     "type": "sticker",
+     "asset": "gim_sheets_stack",
+     "tag": "한 장"
+    },
+    {
      "type": "stat",
      "label": "한 장에",
      "value": "150",
-     "unit": "원 넘게",
-     "sub": "약 151.5원"
+     "unit": "원+",
+     "sub": ""
     }
    ]
   },
@@ -948,25 +961,26 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "gim_pack_ko",
+     "asset": "gim_bundle_sok",
      "tag": "100장 한 속"
     },
     {
      "type": "stat",
-     "label": "100장 한 속이면",
+     "label": "100장 한 속",
      "value": "약 1만 5천",
-     "unit": "원어치",
+     "unit": "원",
      "sub": ""
     }
    ]
   },
   {
    "line": "s03-23",
+   "bg": "bg_mart_seasoned_gim",
    "cards": [
     {
      "type": "sticker",
      "asset": "dosirak_gim_pack",
-     "tag": "조미김 도시락김"
+     "tag": "도시락김"
     }
    ]
   },
@@ -974,14 +988,18 @@
    "line": "s03-24",
    "cards": [
     {
-     "type": "character",
-     "asset": "char_jeongok_think",
-     "name": "정옥 할머니 (가상)",
-     "tag": "고민 중"
-    },
-    {
-     "type": "note",
-     "text": "구운 걸 살까,\n내가 구울까"
+     "type": "vs",
+     "title": "할머니의 고민",
+     "left": {
+      "label": "구운 조미김",
+      "value": "사 먹을까",
+      "asset": "seasoned_gim_sheets"
+     },
+     "right": {
+      "label": "마른김",
+      "value": "내가 구울까",
+      "asset": "gim_bundle_sok"
+     }
     }
    ]
   },
@@ -989,14 +1007,14 @@
    "line": "s03-25",
    "cards": [
     {
-     "type": "headline",
-     "outlet": "TV 뉴스",
-     "title": "김 수출 '대박'… 역대 최대",
-     "date": ""
+     "type": "character",
+     "asset": "char_jeongok_think",
+     "name": "정옥 할머니 (가상)",
+     "tag": "궁금증"
     },
     {
      "type": "note",
-     "text": "우리는 왜\n비싸게 먹지?"
+     "text": "수출 대박인데\n왜 비싸지?"
     }
    ]
   },
@@ -1004,14 +1022,13 @@
    "line": "s03-26",
    "cards": [
     {
-     "type": "character",
-     "asset": "char_jeongok_smile",
-     "name": "정옥 할머니 (가상)",
-     "tag": "끝에서 다시"
+     "type": "sticker",
+     "asset": "gim_pack_ko",
+     "tag": "할머니의 물음"
     },
     {
      "type": "note",
-     "text": "이 물음,\n끝에서 다시"
+     "text": "끝에서\n다시 만나요"
     }
    ]
   },
@@ -1035,7 +1052,7 @@
     },
     {
      "type": "note",
-     "text": "보통은\n값이 내려가죠"
+     "text": "보통 값은\n내려간다"
     }
    ]
   },
@@ -1049,7 +1066,7 @@
     },
     {
      "type": "note",
-     "text": "김값 밑에\n판자 하나"
+     "text": "김값 밑에\n단단한 판자"
     }
    ]
   },
@@ -1067,23 +1084,27 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "wet_laver_pile",
+     "asset": "price_down_stop",
      "tag": "풍년이 들어도"
     },
     {
      "type": "note",
-     "text": "값은 판자 위에서\n멈춰요"
+     "text": "값은 판자 위에서\n멈춘다"
     }
    ]
   },
   {
    "line": "s04-06",
-   "bg": "bg_cargo_ship_sea",
+   "bg": "bg_ocean_cargo_aerial",
    "cards": [
     {
      "type": "sticker",
      "asset": "globe_arrows",
-     "tag": "우리 바다만이 아니다"
+     "tag": "바다 건너"
+    },
+    {
+     "type": "note",
+     "text": "바다 건너서도\n정해진다"
     }
    ]
   },
@@ -1092,12 +1113,12 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "dollar_bills",
+     "asset": "cargo_ship",
      "tag": "바다 건너 손님"
     },
     {
      "type": "note",
-     "text": "손님 값 따라\n판자가 높아져요"
+     "text": "손님 값 따라\n판자가 높아짐"
     }
    ]
   },
@@ -1107,7 +1128,7 @@
     {
      "type": "term",
      "term": "바닥값",
-     "gloss": "풍년이 들어도 김값이 그 아래로 잘 안 내려가는 바닥",
+     "gloss": "풍년이 들어도 김값이 그 아래로는 잘 안 내려가게 받치는 판자 같은 값",
      "label": "오늘의 말"
     }
    ]
@@ -1119,22 +1140,22 @@
      "type": "big",
      "text": "바닥값",
      "color": "yellow",
-     "sub": "김값의"
+     "sub": "풍년에도 안 꺼지는 판자"
     }
    ]
   },
   {
    "line": "s04-10",
-   "bg": "bg_seaweed_buoys_sea",
+   "bg": "bg_laver_rafts_dawn",
    "cards": [
-    {
-     "type": "note",
-     "text": "누가 일부러\n깐 판자? ✕"
-    },
     {
      "type": "sticker",
      "asset": "wooden_plank",
-     "tag": "저절로 깔린 판자"
+     "tag": "판자"
+    },
+    {
+     "type": "note",
+     "text": "누가 일부러\n깐 게 아니에요"
     }
    ]
   },
@@ -1142,13 +1163,9 @@
    "line": "s04-11",
    "cards": [
     {
-     "type": "note",
-     "text": "아무도\n잘못하지 않았는데"
-    },
-    {
      "type": "sticker",
      "asset": "price_up_arrow",
-     "tag": "판자가 조금씩"
+     "tag": "조금씩 올라온 판자"
     }
    ]
   },
@@ -1158,25 +1175,37 @@
     {
      "type": "sticker",
      "asset": "gears_three",
-     "tag": "톱니바퀴 세 개"
+     "tag": "톱니 세 개"
     },
     {
-     "type": "big",
-     "text": "셋",
-     "color": "cyan",
-     "sub": "바닥값을 끌어올린 톱니"
+     "type": "checklist",
+     "title": "바닥값을 올린 톱니",
+     "items": [
+      {
+       "text": "바다 건너 값",
+       "mark": "?"
+      },
+      {
+       "text": "데워지는 바다",
+       "mark": "?"
+      },
+      {
+       "text": "바다와 밥상 사이",
+       "mark": "?"
+      }
+     ]
     }
    ]
   },
   {
    "line": "s05-01",
-   "bg": "bg_ocean_cargo_aerial",
+   "bg": "bg_idea_price_arrows",
    "cards": [
     {
      "type": "big",
      "text": "첫째",
-     "color": "yellow",
-     "sub": "바다 건너에서 정해지는 값"
+     "color": "cyan",
+     "sub": "일본·중국이 정하는 판자"
     }
    ]
   },
@@ -1186,7 +1215,7 @@
     {
      "type": "sticker",
      "asset": "globe_arrows",
-     "tag": "먹는 나라는 많아도"
+     "tag": "김 먹는 나라"
     },
     {
      "type": "note",
@@ -1196,25 +1225,25 @@
   },
   {
    "line": "s05-03",
-   "source": "2024년 11월 · 정책브리핑",
+   "source": "2024년 11월 · 대한민국 정책브리핑",
    "cards": [
     {
      "type": "sticker",
      "asset": "korea_flag_icon",
-     "tag": "우리 김"
+     "tag": "한국 김"
     },
     {
      "type": "donut",
      "value": 70,
      "display": "70%+",
      "label": "세계 김 시장 속 우리 김",
-     "sub": ""
+     "sub": "70% 이상"
     }
    ]
   },
   {
    "line": "s05-04",
-   "source": "2024년 5월 · 주간동아",
+   "source": "2024년 5월 · 경향신문",
    "cards": [
     {
      "type": "sticker",
@@ -1239,27 +1268,22 @@
     },
     {
      "type": "note",
-     "text": "일본 바다가\n데워졌어요"
+     "text": "바다가\n데워졌다"
     }
    ]
   },
   {
    "line": "s05-06",
-   "source": "2026년 3월 · 요미우리신문",
+   "source": "2026년 3월 · Asia News Network",
    "cards": [
     {
-     "type": "timeline",
-     "title": "일본 김 양식",
-     "items": [
-      {
-       "when": "예전",
-       "text": "찬물 오면 시작"
-      },
-      {
-       "when": "요즘",
-       "text": "한 달가량 늦게"
-      }
-     ]
+     "type": "sticker",
+     "asset": "calendar_draw",
+     "tag": "양식 시작"
+    },
+    {
+     "type": "note",
+     "text": "한 달가량\n늦게 시작"
     }
    ]
   },
@@ -1267,55 +1291,46 @@
    "line": "s05-07",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "calendar_draw",
-     "tag": "자랄 시간 ↓"
-    },
-    {
-     "type": "note",
-     "text": "자랄 시간이\n짧아졌어요"
+     "type": "big",
+     "text": "짧아진 철",
+     "color": "red",
+     "sub": "김이 자랄 시간이 줄었어요"
     }
    ]
   },
   {
    "line": "s05-08",
-   "source": "2026년 3월 · 요미우리신문",
+   "source": "2026년 3월 · Asia News Network",
    "cards": [
     {
      "type": "sticker",
-     "asset": "gim_sheets_stack",
+     "asset": "onigiri",
      "tag": "일본 김"
     },
     {
-     "type": "big",
-     "text": "↑↑",
-     "color": "red",
-     "sub": "일본 김 도매값"
+     "type": "headline",
+     "outlet": "요미우리신문",
+     "title": "일본 김 도매값 사상 최고",
+     "date": "2026년 3월"
     }
    ]
   },
   {
    "line": "s05-09",
-   "source": "2026년 3월 · 요미우리신문",
+   "source": "2026년 3월 · Asia News Network",
    "cards": [
     {
-     "type": "vs",
-     "title": "일본 김 도매값",
-     "left": {
-      "label": "2020년도",
-      "value": "기준",
-      "mark": "✓"
-     },
-     "right": {
-      "label": "2024년도",
-      "value": "두 배+",
-      "mark": "↑"
-     }
+     "type": "stat",
+     "label": "2020년도보다",
+     "value": "2배+",
+     "unit": "",
+     "sub": "일본 김 도매값, 사상 최고"
     }
    ]
   },
   {
    "line": "s05-10",
+   "bg": "bg_cargo_ship_loading",
    "cards": [
     {
      "type": "sticker",
@@ -1324,20 +1339,22 @@
     },
     {
      "type": "note",
-     "text": "모자라니\n우리 김으로"
+     "text": "자기 바다에서\n모자라니"
     }
    ]
   },
   {
    "line": "s05-11",
-   "bg": "bg_container_port",
    "source": "2025년 11월 · 머니투데이",
    "cards": [
     {
-     "type": "big",
-     "text": "어디로?",
-     "color": "yellow",
-     "sub": "작년 1~9월 마른김을 사 간 곳"
+     "type": "sticker",
+     "asset": "gim_bundle_sok",
+     "tag": "마른김"
+    },
+    {
+     "type": "note",
+     "text": "작년 1~9월\n사 간 곳은?"
     }
    ]
   },
@@ -1347,7 +1364,7 @@
    "cards": [
     {
      "type": "bars",
-     "title": "마른김 수출 (작년 1~9월)",
+     "title": "작년 1~9월 마른김 수출",
      "unit": "톤",
      "items": [
       {
@@ -1375,7 +1392,7 @@
    "cards": [
     {
      "type": "bars",
-     "title": "마른김 수출 (작년 1~9월)",
+     "title": "작년 1~9월 마른김 수출",
      "unit": "톤",
      "items": [
       {
@@ -1405,11 +1422,13 @@
   },
   {
    "line": "s05-14",
+   "bg": "bg_snack_factory_packaging",
    "cards": [
     {
      "type": "polaroid",
      "asset": "gim_processing_plant",
-     "caption": "그 나라에서 다시 가공"
+     "caption": "다시 가공",
+     "tag": "그 나라에서"
     }
    ]
   },
@@ -1418,7 +1437,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "dollar_bills",
+     "asset": "price_up_arrow",
      "tag": "수출 값 ↑"
     },
     {
@@ -1429,12 +1448,16 @@
   },
   {
    "line": "s05-16",
-   "bg": "bg_idea_price_arrows",
    "source": "2026년 2월 · 뉴스1",
    "cards": [
     {
+     "type": "sticker",
+     "asset": "gim_sheets_stack",
+     "tag": "수출 김"
+    },
+    {
      "type": "stat",
-     "label": "김 수출 단가 (작년)",
+     "label": "작년 김 수출 단가",
      "value": "29.8",
      "unit": "달러/kg",
      "sub": ""
@@ -1446,21 +1469,16 @@
    "source": "2026년 2월 · 뉴스1",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "price_up_arrow",
-     "tag": "수출 단가"
-    },
-    {
-     "type": "stat",
-     "label": "1년 새",
-     "value": "약 32",
-     "unit": "% ↑",
-     "sub": ""
+     "type": "big",
+     "text": "+32%",
+     "color": "red",
+     "sub": "1년 새 수출 단가"
     }
    ]
   },
   {
    "line": "s05-18",
+   "bg": "bg_research_desk",
    "cards": [
     {
      "type": "sticker",
@@ -1469,7 +1487,7 @@
     },
     {
      "type": "note",
-     "text": "여기서\n꼭 짚을 것 하나"
+     "text": "여기서\n꼭 하나"
     }
    ]
   },
@@ -1479,7 +1497,7 @@
     {
      "type": "headline",
      "outlet": "뉴스1",
-     "title": "해수부 \"오른 수출 단가, 국내값에 반영\"",
+     "title": "해수부 \"수출 값, 국내 값에 반영\"",
      "date": "2026년 2월"
     }
    ]
@@ -1489,18 +1507,13 @@
    "source": "2026년 2월 · 뉴스1",
    "cards": [
     {
-     "type": "timeline",
-     "title": "김값이 안 내려가는 길",
-     "items": [
-      {
-       "when": "하나",
-       "text": "경쟁국 생산 ↓"
-      },
-      {
-       "when": "둘",
-       "text": "수출 값 ↑"
-      }
-     ]
+     "type": "sticker",
+     "asset": "japan_flag_icon",
+     "tag": "경쟁국"
+    },
+    {
+     "type": "note",
+     "text": "경쟁국 생산 ↓\n수출 값 ↑"
     }
    ]
   },
@@ -1509,22 +1522,13 @@
    "source": "2026년 2월 · 뉴스1",
    "cards": [
     {
-     "type": "timeline",
-     "title": "김값이 안 내려가는 길",
-     "items": [
-      {
-       "when": "하나",
-       "text": "경쟁국 생산 ↓"
-      },
-      {
-       "when": "둘",
-       "text": "수출 값 ↑"
-      },
-      {
-       "when": "셋",
-       "text": "국내 값에 그대로"
-      }
-     ]
+     "type": "sticker",
+     "asset": "balance_scale",
+     "tag": "국내 값에 반영"
+    },
+    {
+     "type": "note",
+     "text": "쉽게 안\n내려간다"
     }
    ]
   },
@@ -1533,8 +1537,10 @@
    "source": "2026년 2월 · 위드뉴스",
    "cards": [
     {
-     "type": "note",
-     "text": "셋 중 하나 이상?\n(일부 보도)"
+     "type": "big",
+     "text": "셋 중 하나",
+     "color": "white",
+     "sub": "바다 건너가는 우리 김 · 일부 보도"
     }
    ]
   },
@@ -1542,10 +1548,8 @@
    "line": "s05-23",
    "cards": [
     {
-     "type": "big",
-     "text": "?",
-     "color": "white",
-     "sub": "정확한 통계는 아니에요"
+     "type": "note",
+     "text": "정확한 통계는\n아니에요"
     }
    ]
   },
@@ -1554,62 +1558,64 @@
    "bg": "bg_gim_wholesale_store",
    "cards": [
     {
-     "type": "note",
-     "text": "도매 쪽\n숫자도 보시죠"
+     "type": "sticker",
+     "asset": "gim_bundle_sok",
+     "tag": "도매 한 속"
     }
    ]
   },
   {
    "line": "s05-25",
-   "source": "2026년 8월 · 헤럴드경제",
+   "source": "2026년 8월 · The Herald Business",
    "cards": [
     {
      "type": "stat",
-     "label": "마른김 한 속 · 국내 (2023년)",
+     "label": "2023년 국내 값 (한 속)",
      "value": "5,874",
      "unit": "원",
-     "sub": "도매"
+     "sub": "마른김 도매"
     }
    ]
   },
   {
    "line": "s05-26",
-   "source": "2026년 8월 · 헤럴드경제",
+   "source": "2026년 8월 · The Herald Business",
    "cards": [
     {
      "type": "vs",
-     "title": "2023년 · 마른김 한 속",
+     "title": "2023년 마른김 한 속",
      "left": {
-      "label": "국내",
-      "value": "5,874원",
-      "mark": "✓",
-      "asset": "korea_flag_icon"
+      "label": "국내 값",
+      "value": "5,874원"
      },
      "right": {
-      "label": "수출",
-      "value": "5,924원",
-      "mark": "✓",
-      "asset": "cargo_ship"
+      "label": "수출 값",
+      "value": "5,924원"
      }
     }
    ]
   },
   {
    "line": "s05-27",
-   "source": "2026년 8월 · 헤럴드경제",
+   "source": "2026년 8월 · The Herald Business",
    "cards": [
     {
+     "type": "sticker",
+     "asset": "price_up_arrow",
+     "tag": "이듬해"
+    },
+    {
      "type": "stat",
-     "label": "이듬해 국내 값 · 한 속",
+     "label": "2024년 국내 값 (한 속)",
      "value": "1만 375",
      "unit": "원",
-     "sub": "2024년"
+     "sub": ""
     }
    ]
   },
   {
    "line": "s05-28",
-   "source": "2026년 8월 · 헤럴드경제",
+   "source": "2026년 8월 · The Herald Business",
    "cards": [
     {
      "type": "big",
@@ -1621,7 +1627,7 @@
   },
   {
    "line": "s05-29",
-   "source": "2026년 8월 · 헤럴드경제",
+   "source": "2026년 8월 · The Herald Business",
    "cards": [
     {
      "type": "bars",
@@ -1629,22 +1635,22 @@
      "unit": "원",
      "items": [
       {
-       "label": "국내 2023",
+       "label": "2023 국내",
        "value": 5874,
        "display": "5,874"
       },
       {
-       "label": "수출 2023",
+       "label": "2023 수출",
        "value": 5924,
        "display": "5,924"
       },
       {
-       "label": "국내 2024",
+       "label": "2024 국내",
        "value": 10375,
        "display": "1만 375"
       },
       {
-       "label": "수출 2024",
+       "label": "2024 수출",
        "value": 9600,
        "display": "9,600",
        "highlight": true
@@ -1658,28 +1664,24 @@
    "bg": "bg_gim_factory_line",
    "cards": [
     {
-     "type": "polaroid",
-     "asset": "gim_processing_plant",
-     "caption": "공장·도매의 값"
+     "type": "sticker",
+     "asset": "factory_icon",
+     "tag": "공장·도매"
     },
     {
      "type": "note",
-     "text": "밥상 봉지 값이\n아니에요"
+     "text": "밥상 봉지 값 ✕\n공장·도매 값"
     }
    ]
   },
   {
    "line": "s05-31",
-   "source": "2026년 8월 · 헤럴드경제",
+   "source": "2026년 8월 · The Herald Business",
    "cards": [
     {
      "type": "sticker",
      "asset": "parallel_lines_chart",
-     "tag": "국내 값 · 수출 값"
-    },
-    {
-     "type": "note",
-     "text": "나란히\n움직였어요"
+     "tag": "나란히 움직인 두 값"
     }
    ]
   },
@@ -1688,11 +1690,19 @@
    "source": "2026년 2월 · 뉴스1",
    "cards": [
     {
-     "type": "stat",
-     "label": "밖에서 한 속에",
-     "value": "1만",
-     "unit": "원 안팎",
-     "sub": "수출 값"
+     "type": "vs",
+     "title": "밖에서 한 속에 1만 원 안팎이면",
+     "left": {
+      "label": "밖에서",
+      "value": "1만 원 안팎",
+      "asset": "cargo_ship"
+     },
+     "right": {
+      "label": "안에서",
+      "value": "더 싸게?",
+      "mark": "✕",
+      "asset": "gim_bundle_sok"
+     }
     }
    ]
   },
@@ -1701,8 +1711,13 @@
    "source": "2026년 2월 · 뉴스1",
    "cards": [
     {
+     "type": "sticker",
+     "asset": "balance_scale",
+     "tag": "장사"
+    },
+    {
      "type": "note",
-     "text": "안에서 더 싸게?\n드물죠"
+     "text": "더 싸게\n팔 곳 드물다"
     }
    ]
   },
@@ -1710,25 +1725,22 @@
    "line": "s05-34",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "korean_won_coins",
-     "tag": "장사의 이치"
-    },
-    {
-     "type": "note",
-     "text": "욕심이라기보다\n장사가 원래"
+     "type": "big",
+     "text": "장사",
+     "color": "white",
+     "sub": "욕심이라기보다 원래 그래요"
     }
    ]
   },
   {
    "line": "s05-35",
    "bg": "bg_research_desk",
-   "source": "2026년 8월 · 헤럴드경제",
+   "source": "2026년 8월 · The Herald Business",
    "cards": [
     {
      "type": "headline",
      "outlet": "헤럴드경제",
-     "title": "\"수출 늘어도 소비자값 따라 오르진 않아\"",
+     "title": "\"수출 탓\"… 다르게 보는 연구",
      "date": "2026년 8월"
     }
    ]
@@ -1738,7 +1750,7 @@
    "cards": [
     {
      "type": "note",
-     "text": "그 이야기는\n뒤에서"
+     "text": "반론은\n뒤에서"
     }
    ]
   },
@@ -1748,18 +1760,17 @@
     {
      "type": "sticker",
      "asset": "gears_three",
-     "tag": "첫 번째 톱니"
+     "tag": "톱니 1"
     },
     {
-     "type": "big",
-     "text": "첫째",
-     "color": "cyan",
-     "sub": "바닥값의 톱니"
+     "type": "note",
+     "text": "바다 건너 값"
     }
    ]
   },
   {
    "line": "s05-38",
+   "bg": "bg_korea_coast_sea",
    "cards": [
     {
      "type": "note",
@@ -1769,28 +1780,23 @@
   },
   {
    "line": "s05-39",
-   "bg": "bg_korea_coast_sea",
    "cards": [
     {
      "type": "sticker",
      "asset": "thermometer",
      "tag": "우리 바다도"
-    },
-    {
-     "type": "note",
-     "text": "똑같이\n데워지고 있어요"
     }
    ]
   },
   {
    "line": "s06-01",
-   "bg": "bg_laver_farm_aerial",
+   "bg": "bg_summer_sea_heat",
    "cards": [
     {
      "type": "big",
      "text": "둘째",
-     "color": "yellow",
-     "sub": "데워지는 우리 바다"
+     "color": "cyan",
+     "sub": "김은 찬물 바다풀"
     }
    ]
   },
@@ -1799,10 +1805,10 @@
    "cards": [
     {
      "type": "clip",
-     "asset": "bg_laver_farm_aerial",
-     "label": "김 양식장",
-     "caption": "찬물에서 자라는\n겨울 바다풀",
-     "tag": "▶ 영상"
+     "asset": "clip_seaweed_underwater",
+     "label": "겨울 바다풀",
+     "caption": "찬물에서만 크는 김",
+     "tag": "실제 영상"
     }
    ]
   },
@@ -1812,7 +1818,7 @@
    "cards": [
     {
      "type": "timeline",
-     "title": "56년 동안",
+     "title": "우리 바다 겉물 온도",
      "items": [
       {
        "when": "1968년",
@@ -1820,7 +1826,7 @@
       },
       {
        "when": "2023년",
-       "text": "겉물 온도 ↑"
+       "text": "56년 뒤"
       }
      ]
     }
@@ -1831,11 +1837,16 @@
    "source": "2025년 8월 · 헤럴드경제",
    "cards": [
     {
+     "type": "sticker",
+     "asset": "thermometer",
+     "tag": "겉물 온도"
+    },
+    {
      "type": "stat",
-     "label": "우리 바다 겉물 온도",
+     "label": "56년 새 수온",
      "value": "+1.44",
      "unit": "도",
-     "sub": "1968~2023년"
+     "sub": ""
     }
    ]
   },
@@ -1845,7 +1856,7 @@
    "cards": [
     {
      "type": "bars",
-     "title": "56년간 바다 온도 상승",
+     "title": "56년 수온 상승",
      "unit": "도",
      "items": [
       {
@@ -1870,11 +1881,11 @@
     {
      "type": "sticker",
      "asset": "calendar_draw",
-     "tag": "씨 붙이는 날 →"
+     "tag": "씨앗 붙이는 날"
     },
     {
      "type": "note",
-     "text": "물이 따뜻하면\n날이 밀려요"
+     "text": "물이 따뜻하면\n날이 밀린다"
     }
    ]
   },
@@ -1884,11 +1895,8 @@
     {
      "type": "polaroid",
      "asset": "laver_seeding_nets",
-     "caption": "채묘"
-    },
-    {
-     "type": "note",
-     "text": "채묘 = 김발에\n포자 붙이기"
+     "caption": "채묘",
+     "tag": "김발에 포자"
     }
    ]
   },
@@ -1904,8 +1912,8 @@
     {
      "type": "stat",
      "label": "2024년 전남 바다",
-     "value": "2~4",
-     "unit": "도 ↑",
+     "value": "+2~4",
+     "unit": "도",
      "sub": "평년보다"
     }
    ]
@@ -1917,71 +1925,72 @@
     {
      "type": "sticker",
      "asset": "calendar_draw",
-     "tag": "채묘 늦어짐"
+     "tag": "채묘"
     },
     {
-     "type": "stat",
-     "label": "채묘",
-     "value": "20일가량",
-     "unit": "늦게",
-     "sub": "평년보다"
+     "type": "big",
+     "text": "+20일",
+     "color": "red",
+     "sub": "채묘가 늦어졌어요"
     }
    ]
   },
   {
    "line": "s06-10",
-   "bg": "bg_idea_calendar_sea",
-   "source": "2026년 12월 · 헤럴드경제",
+   "source": "2026년 12월 · The Herald Business",
    "cards": [
     {
      "type": "headline",
-     "outlet": "국립수산과학원",
-     "title": "김 채묘 가능일, 해마다 늦어져",
-     "date": "2026년"
+     "outlet": "헤럴드경제",
+     "title": "김 씨앗 붙이는 날, 해마다 늦어져",
+     "date": "2026년 12월"
     }
-   ]
+   ],
+   "bg": "bg_research_desk"
   },
   {
    "line": "s06-11",
-   "source": "2026년 12월 · 헤럴드경제",
+   "source": "2026년 12월 · The Herald Business",
    "cards": [
     {
-     "type": "timeline",
-     "title": "김 씨앗 붙일 수 있는 첫날",
-     "items": [
-      {
-       "when": "20년 전",
-       "text": "시월 초"
-      },
-      {
-       "when": "지금",
-       "text": "시월 중순"
-      }
-     ]
+     "type": "sticker",
+     "asset": "calendar_draw",
+     "tag": "씨앗 붙이는 가장 이른 날"
+    },
+    {
+     "type": "note",
+     "text": "해마다\n조금씩 늦게"
     }
    ]
   },
   {
    "line": "s06-12",
-   "source": "2026년 12월 · 헤럴드경제",
+   "source": "2026년 12월 · The Herald Business",
    "cards": [
     {
-     "type": "big",
-     "text": "+1주",
-     "color": "cyan",
-     "sub": "일주일쯤 밀렸어요"
+     "type": "vs",
+     "title": "일주일쯤 밀린 셈",
+     "left": {
+      "label": "20년 전",
+      "value": "시월 초"
+     },
+     "right": {
+      "label": "지금",
+      "value": "시월 중순"
+     }
     }
    ]
   },
   {
    "line": "s06-13",
+   "bg": "bg_laver_harvest_winter",
    "cards": [
     {
-     "type": "gauge",
-     "value": 20,
-     "label": "거두는 날",
-     "left": "줄어듦",
-     "right": "넉넉"
+     "type": "clip",
+     "asset": "clip_laver_harvest",
+     "label": "김 수확",
+     "caption": "늦게 심으면 거두는 날도 줄어요",
+     "tag": "실제 영상"
     }
    ]
   },
@@ -2003,18 +2012,22 @@
    "source": "2026년 6월 · 세계일보",
    "cards": [
     {
-     "type": "vs",
-     "title": "김 기르는 날",
-     "left": {
-      "label": "지금",
-      "value": "약 150일",
-      "mark": "✓"
-     },
-     "right": {
-      "label": "2100년",
-      "value": "100일 미만",
-      "mark": "↓"
-     }
+     "type": "bars",
+     "title": "김 기를 수 있는 날",
+     "unit": "일",
+     "items": [
+      {
+       "label": "지금",
+       "value": 150,
+       "display": "약 150"
+      },
+      {
+       "label": "2100년",
+       "value": 100,
+       "display": "100 미만",
+       "highlight": true
+      }
+     ]
     }
    ]
   },
@@ -2024,11 +2037,13 @@
    "source": "2025년 11월 · 광주일보",
    "cards": [
     {
-     "type": "clip",
-     "asset": "bg_summer_sea_heat",
-     "label": "작년 여름 · 진도",
-     "caption": "고수온 특보가\n길게 이어졌어요",
-     "tag": "▶ 영상"
+     "type": "sticker",
+     "asset": "heat_warning_sign",
+     "tag": "진도 앞바다"
+    },
+    {
+     "type": "note",
+     "text": "고수온 특보\n길게 이어져"
     }
    ]
   },
@@ -2042,11 +2057,11 @@
      "items": [
       {
        "when": "7월 9일",
-       "text": "시작"
+       "text": "특보 시작"
       },
       {
        "when": "9월 16일",
-       "text": "끝 · 11일 더 길게"
+       "text": "특보 끝, 전년보다 11일 길게"
       }
      ]
     }
@@ -2059,11 +2074,11 @@
     {
      "type": "sticker",
      "asset": "wet_laver_pile",
-     "tag": "어민들 말"
+     "tag": "김 품질 ↓"
     },
     {
      "type": "note",
-     "text": "김 품질이\n떨어졌어요"
+     "text": "어민들:\n품질 떨어져"
     }
    ]
   },
@@ -2076,6 +2091,10 @@
      "type": "sticker",
      "asset": "laver_sack_draw",
      "tag": "물김 한 포대"
+    },
+    {
+     "type": "note",
+     "text": "작년 11월\n진도 위판장"
     }
    ]
   },
@@ -2088,11 +2107,10 @@
      "title": "진도 물김 한 포대 최고가",
      "left": {
       "label": "1년 전",
-      "value": "108만 원",
-      "mark": "✓"
+      "value": "108만 원"
      },
      "right": {
-      "label": "2025년 11월",
+      "label": "작년 11월",
       "value": "59만 1천 원",
       "mark": "↓"
      }
@@ -2105,11 +2123,7 @@
     {
      "type": "polaroid",
      "asset": "fisher_hands_laver",
-     "caption": "어민의 손"
-    },
-    {
-     "type": "note",
-     "text": "마음은\n타들어 가요"
+     "caption": "타는 어민 마음"
     }
    ]
   },
@@ -2118,19 +2132,19 @@
    "source": "2026년 6월 · 머니투데이",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "gim_sheets_stack",
-     "tag": "결국 넉넉히"
+     "type": "polaroid",
+     "asset": "laver_harvest_boat",
+     "caption": "결국 넉넉히"
     }
    ]
   },
   {
    "line": "s06-23",
+   "bg": "bg_stormy_sea",
    "cards": [
     {
-     "type": "polaroid",
-     "asset": "rough_sea_waves",
-     "caption": "흔들리는 바다"
+     "type": "note",
+     "text": "시작부터\n흔들리는 바다"
     }
    ]
   },
@@ -2139,11 +2153,9 @@
    "bg": "bg_empty_harbor_boats",
    "cards": [
     {
-     "type": "clip",
-     "asset": "bg_empty_harbor_boats",
-     "label": "김 어가",
-     "caption": "바다를 떠나는\n집이 늘었어요",
-     "tag": "▶ 영상"
+     "type": "polaroid",
+     "asset": "empty_boats_harbor",
+     "caption": "바다를 떠나는 집"
     }
    ]
   },
@@ -2152,8 +2164,13 @@
    "source": "2025년 11월 · 광주일보",
    "cards": [
     {
+     "type": "sticker",
+     "asset": "jeonnam_map",
+     "tag": "전남 김 어가"
+    },
+    {
      "type": "stat",
-     "label": "전남 김 어가 (2021년)",
+     "label": "2021년 전남 김 어가",
      "value": "2,934",
      "unit": "곳",
      "sub": ""
@@ -2190,21 +2207,20 @@
    "cards": [
     {
      "type": "donut",
-     "value": 25.2,
-     "display": "네 집 중 한 집",
-     "label": "손을 놓은 어가",
-     "sub": ""
+     "value": 25,
+     "display": "넷 중 하나",
+     "label": "손을 놓은 김 어가",
+     "sub": "네 집 중 한 집꼴"
     }
    ]
   },
   {
    "line": "s06-28",
-   "bg": "bg_laver_harvest_winter",
+   "bg": "bg_laver_farm_aerial",
    "cards": [
     {
-     "type": "polaroid",
-     "asset": "laver_harvest_boat",
-     "caption": "풍년도 있어요"
+     "type": "note",
+     "text": "늘 흉년은\n아닙니다"
     }
    ]
   },
@@ -2212,13 +2228,10 @@
    "line": "s06-29",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "gim_bundle_sok",
-     "tag": "작년엔 풍년"
-    },
-    {
-     "type": "note",
-     "text": "크게\n풍년 든 해"
+     "type": "big",
+     "text": "풍년",
+     "color": "yellow",
+     "sub": "작년처럼 크게 든 해도"
     }
    ]
   },
@@ -2226,21 +2239,24 @@
    "line": "s06-30",
    "cards": [
     {
-     "type": "big",
-     "text": "들쭉날쭉",
-     "color": "cyan",
-     "sub": "해마다 달라요"
+     "type": "polaroid",
+     "asset": "rough_sea_waves",
+     "caption": "들쭉날쭉"
     }
    ]
   },
   {
    "line": "s06-31",
-   "bg": "bg_idea_floor_board",
    "source": "2025년 3월 · SBS Biz",
    "cards": [
     {
-     "type": "scene",
-     "asset": "floor_price_plank"
+     "type": "sticker",
+     "asset": "price_up_arrow",
+     "tag": "한번 뛴 값"
+    },
+    {
+     "type": "note",
+     "text": "풍년에도\n잘 안 내려옴"
     }
    ]
   },
@@ -2250,13 +2266,11 @@
     {
      "type": "sticker",
      "asset": "gears_three",
-     "tag": "두 번째 톱니"
+     "tag": "톱니 2"
     },
     {
-     "type": "big",
-     "text": "둘째",
-     "color": "cyan",
-     "sub": "바닥값의 톱니"
+     "type": "note",
+     "text": "데워지는 바다"
     }
    ]
   },
@@ -2267,7 +2281,7 @@
      "type": "big",
      "text": "?",
      "color": "yellow",
-     "sub": "이상하지 않으세요?"
+     "sub": "풍년인데 왜?"
     }
    ]
   },
@@ -2275,19 +2289,24 @@
    "line": "s06-34",
    "cards": [
     {
+     "type": "sticker",
+     "asset": "gim_pack_ko",
+     "tag": "풍년에도"
+    },
+    {
      "type": "note",
-     "text": "풍년에도\n안 내려온 김값"
+     "text": "김값은\n안 내려왔다"
     }
    ]
   },
   {
    "line": "s07-01",
-   "bg": "bg_gim_processing_machine",
+   "bg": "bg_idea_bottleneck",
    "cards": [
     {
      "type": "big",
      "text": "셋째",
-     "color": "yellow",
+     "color": "cyan",
      "sub": "바다와 밥상 사이 좁은 문"
     }
    ]
@@ -2297,23 +2316,24 @@
    "source": "2025년 2월 · 서울신문",
    "cards": [
     {
-     "type": "headline",
-     "outlet": "서울신문",
-     "title": "정부, 김 신규 양식장 면허 허가",
-     "date": "2024년"
+     "type": "polaroid",
+     "asset": "laver_on_ropes",
+     "caption": "새 양식장",
+     "tag": "2024년"
     }
    ]
   },
   {
    "line": "s07-03",
+   "bg": "bg_seaweed_buoys_sea",
    "source": "2025년 2월 · 서울신문",
    "cards": [
     {
      "type": "stat",
-     "label": "새 김 양식장",
+     "label": "새로 허가한 양식장",
      "value": "2,700",
      "unit": "ha",
-     "sub": "2024년 허가"
+     "sub": "2024년"
     }
    ]
   },
@@ -2337,15 +2357,19 @@
   },
   {
    "line": "s07-05",
-   "bg": "bg_laver_rafts_dawn",
    "source": "2025년 2월 · 서울신문",
    "cards": [
     {
+     "type": "sticker",
+     "asset": "wet_laver_pile",
+     "tag": "물김"
+    },
+    {
      "type": "stat",
-     "label": "물김 생산 (이듬해 1월 중순까지)",
+     "label": "물김 생산",
      "value": "+14.4",
      "unit": "%",
-     "sub": "날씨까지 도와"
+     "sub": "이듬해 1월 중순까지"
     }
    ]
   },
@@ -2354,18 +2378,25 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "wet_laver_pile",
-     "tag": "오래 못 둬요"
+     "asset": "laver_sack_draw",
+     "tag": "물김"
+    },
+    {
+     "type": "note",
+     "text": "물김은\n오래 못 둔다"
     }
    ]
   },
   {
    "line": "s07-07",
+   "bg": "bg_gim_processing_machine",
    "cards": [
     {
-     "type": "polaroid",
-     "asset": "gim_drying_racks",
-     "caption": "씻고·펴고·말리고"
+     "type": "clip",
+     "asset": "clip_gim_drying",
+     "label": "가공",
+     "caption": "물김 → 마른김, 가공 공장에서",
+     "tag": "실제 영상"
     }
    ]
   },
@@ -2376,7 +2407,7 @@
     {
      "type": "sticker",
      "asset": "factory_icon",
-     "tag": "마른김 가공"
+     "tag": "가공 업체"
     },
     {
      "type": "stat",
@@ -2394,22 +2425,16 @@
     {
      "type": "polaroid",
      "asset": "small_gim_workshop",
-     "caption": "작고 흩어진 공장"
+     "caption": "작고 흩어진"
     }
    ]
   },
   {
    "line": "s07-10",
-   "bg": "bg_idea_bottleneck",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "factory_icon",
-     "tag": "말릴 공장"
-    },
-    {
-     "type": "note",
-     "text": "물김이 몰려와도\n공장이 모자라요"
+     "type": "scene",
+     "asset": "bottleneck_funnel"
     }
    ]
   },
@@ -2418,7 +2443,7 @@
    "cards": [
     {
      "type": "checklist",
-     "title": "공장을 늘리려면",
+     "title": "공장이 늘려면",
      "items": [
       {
        "text": "기계",
@@ -2438,12 +2463,13 @@
   },
   {
    "line": "s07-12",
+   "bg": "bg_fishing_village_harbor",
    "source": "2025년 2월 · 서울신문",
    "cards": [
     {
      "type": "polaroid",
      "asset": "discarded_laver",
-     "caption": "공장이 없어 버려짐"
+     "caption": "공장이 없어서"
     }
    ]
   },
@@ -2453,16 +2479,16 @@
    "cards": [
     {
      "type": "vs",
-     "title": "같은 때",
+     "title": "같은 김, 다른 처지",
      "left": {
       "label": "물김",
-      "value": "남아서 버림",
+      "value": "버려짐",
       "mark": "✕",
       "asset": "wet_laver_pile"
      },
      "right": {
       "label": "마른김",
-      "value": "수요 못 따라감",
+      "value": "모자람",
       "mark": "↑",
       "asset": "gim_bundle_sok"
      }
@@ -2471,15 +2497,19 @@
   },
   {
    "line": "s07-14",
-   "bg": "bg_gim_wholesale_store",
    "source": "2025년 2월 · 서울신문",
    "cards": [
     {
+     "type": "sticker",
+     "asset": "laver_sack_draw",
+     "tag": "작년 1월 중순"
+    },
+    {
      "type": "stat",
-     "label": "물김 1kg (작년 1월 중순)",
+     "label": "물김 1kg",
      "value": "635",
      "unit": "원",
-     "sub": "위판값"
+     "sub": "작년 1월 중순"
     }
    ]
   },
@@ -2488,32 +2518,26 @@
    "source": "2025년 2월 · 서울신문",
    "cards": [
     {
-     "type": "vs",
-     "title": "작년 1월 중순",
-     "left": {
-      "label": "물김 1kg",
-      "value": "635원",
-      "mark": "↓",
-      "asset": "wet_laver_pile"
-     },
-     "right": {
-      "label": "마른김 값",
-      "value": "+50%",
-      "mark": "↑",
-      "asset": "gim_bundle_sok"
-     }
+     "type": "big",
+     "text": "+50%",
+     "color": "red",
+     "sub": "그런데 마른김 값은"
     }
    ]
   },
   {
    "line": "s07-16",
+   "bg": "bg_gim_factory_line",
    "source": "2024년 10월 · 뉴데일리경제",
    "cards": [
     {
-     "type": "headline",
-     "outlet": "뉴데일리경제",
-     "title": "정부, 마른김 업체 조직화·규모화 검토",
-     "date": "2024년"
+     "type": "sticker",
+     "asset": "factory_icon",
+     "tag": "작은 업체"
+    },
+    {
+     "type": "note",
+     "text": "묶고 키우는\n방안 검토"
     }
    ]
   },
@@ -2527,26 +2551,26 @@
     },
     {
      "type": "note",
-     "text": "싼 물김이\n밥상까지 못 와요"
+     "text": "밥상까지\n문이 좁다"
     }
    ]
   },
   {
    "line": "s07-18",
    "bg": "bg_research_desk",
-   "source": "2026년 8월 · 헤럴드경제",
+   "source": "2026년 8월 · The Herald Business",
    "cards": [
     {
      "type": "headline",
      "outlet": "헤럴드경제",
-     "title": "국책 연구 \"도매값 오를 때·내릴 때 소매값 폭 달라\"",
+     "title": "도매값 오를 때·내릴 때 다르다",
      "date": "2026년 8월"
     }
    ]
   },
   {
    "line": "s07-19",
-   "source": "2026년 8월 · 헤럴드경제",
+   "source": "2026년 8월 · The Herald Business",
    "cards": [
     {
      "type": "sticker",
@@ -2557,14 +2581,20 @@
   },
   {
    "line": "s07-20",
+   "bg": "bg_mart_gim_shelf",
    "source": "2025년 3월 · SBS Biz",
    "cards": [
     {
+     "type": "sticker",
+     "asset": "gim_pack_ko",
+     "tag": "마른김 10장"
+    },
+    {
      "type": "stat",
-     "label": "마른김 열 장 월평균 (2024년 1월)",
+     "label": "2024년 1월 마른김 10장",
      "value": "1,036",
      "unit": "원",
-     "sub": ""
+     "sub": "월평균"
     }
    ]
   },
@@ -2574,11 +2604,10 @@
    "cards": [
     {
      "type": "vs",
-     "title": "마른김 열 장 월평균",
+     "title": "12개월 내리 올라",
      "left": {
       "label": "2024년 1월",
-      "value": "1,036원",
-      "mark": "✓"
+      "value": "1,036원"
      },
      "right": {
       "label": "12개월 뒤",
@@ -2590,17 +2619,16 @@
   },
   {
    "line": "s07-22",
-   "bg": "bg_laver_harvest_winter",
    "source": "2025년 3월 · SBS Biz",
    "cards": [
     {
      "type": "sticker",
-     "asset": "gim_sheets_stack",
+     "asset": "gim_pack_ko",
      "tag": "햇김"
     },
     {
      "type": "note",
-     "text": "조금은\n내려와요"
+     "text": "햇김 풀리면\n조금 내려와요"
     }
    ]
   },
@@ -2609,22 +2637,34 @@
    "source": "2026년 2월 · SBS Biz",
    "cards": [
     {
-     "type": "stat",
-     "label": "올해 1월 하순 · 열 장",
-     "value": "1,515",
-     "unit": "원",
-     "sub": "다시 최고"
+     "type": "timeline",
+     "title": "마른김 10장 값",
+     "items": [
+      {
+       "when": "2024년 1월",
+       "text": "1,036원"
+      },
+      {
+       "when": "12개월 뒤",
+       "text": "1,470원"
+      },
+      {
+       "when": "올해 1월 하순",
+       "text": "1,515원, 최고"
+      }
+     ]
     }
    ]
   },
   {
    "line": "s07-24",
+   "bg": "bg_laver_rafts_dawn",
    "source": "2026년 6월 · 머니투데이",
    "cards": [
     {
      "type": "big",
      "text": "2년 연속",
-     "color": "cyan",
+     "color": "yellow",
      "sub": "물김이 잘 났어요"
     }
    ]
@@ -2634,31 +2674,33 @@
    "source": "2026년 6월 · 머니투데이",
    "cards": [
     {
-     "type": "gauge",
-     "value": 50,
-     "label": "마른김 값 · 보합세",
-     "left": "내림",
-     "right": "오름"
+     "type": "polaroid",
+     "asset": "traditional_market_seaweed",
+     "caption": "제자리걸음"
+    },
+    {
+     "type": "note",
+     "text": "정부 평가:\n보합세"
     }
    ]
   },
   {
    "line": "s07-26",
-   "bg": "bg_mart_gim_shelf",
-   "source": "2026년 12월 · KAMIS 조사",
+   "bg": "bg_traditional_market",
+   "source": "2026년 12월 · 금시세닷컴",
    "cards": [
     {
      "type": "stat",
-     "label": "이달 시세 · 마른김 열 장",
+     "label": "이달 10일 마른김 10장",
      "value": "1,438",
      "unit": "원",
-     "sub": ""
+     "sub": "시세 조사"
     }
    ]
   },
   {
    "line": "s07-27",
-   "source": "2026년 12월 · KAMIS 조사",
+   "source": "2026년 12월 · 금시세닷컴",
    "cards": [
     {
      "type": "note",
@@ -2672,37 +2714,43 @@
    "cards": [
     {
      "type": "vs",
-     "title": "마른김 열 장",
+     "title": "마른김 10장",
      "left": {
       "label": "1월 최고",
-      "value": "1,515원",
-      "mark": "↑"
+      "value": "1,515원"
      },
      "right": {
-      "label": "이달",
-      "value": "1,438원",
-      "mark": "↓"
+      "label": "이달 10일",
+      "value": "1,438원"
      }
     }
    ]
   },
   {
    "line": "s07-29",
-   "source": "2026년 2월 · 정책브리핑",
+   "source": "2026년 12월 · 금시세닷컴",
    "cards": [
     {
      "type": "sticker",
-     "asset": "korean_won_coins",
-     "tag": "물가"
-    },
-    {
-     "type": "note",
-     "text": "물가·인건비도\n함께 올라"
+     "asset": "price_tag_won",
+     "tag": "1년 전보다 조금 ↑"
     }
    ]
   },
   {
    "line": "s07-30",
+   "source": "2026년 2월 · 대한민국 정책브리핑",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "정책브리핑(KTV)",
+     "title": "물가·인건비 오른 것도 한몫",
+     "date": "2026년 2월"
+    }
+   ]
+  },
+  {
+   "line": "s07-31",
    "bg": "bg_idea_floor_board",
    "source": "2025년 3월 · SBS Biz",
    "cards": [
@@ -2713,41 +2761,39 @@
    ]
   },
   {
-   "line": "s07-31",
+   "line": "s07-32",
    "cards": [
     {
      "type": "sticker",
      "asset": "gears_three",
-     "tag": "세 번째 톱니"
+     "tag": "톱니 3"
     },
     {
-     "type": "big",
-     "text": "셋째",
-     "color": "cyan",
-     "sub": "바닥값의 톱니"
+     "type": "note",
+     "text": "좁은 가공의 문"
     }
    ]
   },
   {
-   "line": "s07-32",
+   "line": "s07-33",
    "cards": [
     {
      "type": "big",
      "text": "누가?",
      "color": "yellow",
-     "sub": "이 사이에서 웃는 사람"
+     "sub": "이 사이에서 웃는 사람은"
     }
    ]
   },
   {
    "line": "s08-01",
-   "bg": "bg_snack_factory_packaging",
+   "bg": "bg_mart_seasoned_gim",
    "cards": [
     {
      "type": "big",
      "text": "반전",
      "color": "red",
-     "sub": "이야기가 뒤집혀요"
+     "sub": "이야기가 조금 뒤집혀요"
     }
    ]
   },
@@ -2761,7 +2807,7 @@
     },
     {
      "type": "note",
-     "text": "어민이\n웃었을까?"
+     "text": "값이 올랐으니\n웃었을까?"
     }
    ]
   },
@@ -2769,15 +2815,15 @@
    "line": "s08-03",
    "cards": [
     {
-     "type": "big",
-     "text": "↑↓",
-     "color": "cyan",
-     "sub": "물김 값은 오르락내리락"
+     "type": "polaroid",
+     "asset": "laver_harvest_boat",
+     "caption": "오르락내리락"
     }
    ]
   },
   {
    "line": "s08-04",
+   "bg": "bg_empty_harbor_boats",
    "cards": [
     {
      "type": "polaroid",
@@ -2786,29 +2832,30 @@
     },
     {
      "type": "note",
-     "text": "네 집 중\n한 집꼴로 ↓"
+     "text": "네 집 중\n한 집꼴로 줄어"
     }
    ]
   },
   {
    "line": "s08-05",
-   "bg": "bg_mart_seasoned_gim",
    "cards": [
     {
      "type": "sticker",
-     "asset": "dosirak_gim_pack",
+     "asset": "brand_gim_box",
      "tag": "이름난 조미김"
     }
    ]
   },
   {
    "line": "s08-06",
+   "bg": "bg_snack_factory_packaging",
    "source": "2026년 6월 · 세계일보",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "brand_gim_box",
-     "tag": "한 대기업 김 브랜드"
+     "type": "headline",
+     "outlet": "세계일보",
+     "title": "대기업 김 브랜드 판매량 급증",
+     "date": "2026년 6월"
     }
    ]
   },
@@ -2827,7 +2874,7 @@
        "display": "1,726"
       },
       {
-       "label": "작년",
+       "label": "2025년",
        "value": 5253,
        "display": "5,253",
        "highlight": true
@@ -2844,59 +2891,65 @@
      "type": "big",
      "text": "3배+",
      "color": "red",
-     "sub": "판매량"
+     "sub": "세 배가 넘어요"
     }
    ]
   },
   {
    "line": "s08-09",
-   "source": "2024년 5월 · 주간동아",
+   "source": "2024년 5월 · 경향신문",
    "cards": [
+    {
+     "type": "sticker",
+     "asset": "brand_gim_box",
+     "tag": "큰 업체"
+    },
     {
      "type": "stat",
      "label": "2024년 5월 김 값 인상",
      "value": "평균 11.1",
      "unit": "%",
-     "sub": "원료값 부담"
+     "sub": ""
     }
    ]
   },
   {
    "line": "s08-10",
-   "source": "2026년 11월 · 해양수산부",
+   "source": "2026년 11월 · 대한민국 정책브리핑",
    "cards": [
     {
-     "type": "vs",
-     "title": "올해 1~10월 수출",
-     "left": {
-      "label": "김 전체",
-      "value": "+0.7%",
-      "mark": "✓"
-     },
-     "right": {
-      "label": "조미김",
-      "value": "+8.7%",
-      "mark": "↑"
-     }
+     "type": "sticker",
+     "asset": "cargo_ship",
+     "tag": "조미김 수출"
+    },
+    {
+     "type": "stat",
+     "label": "올해 1~10월 조미김 수출",
+     "value": "+8.7",
+     "unit": "%",
+     "sub": ""
     }
-   ]
+   ],
+   "bg": "bg_container_port"
   },
   {
    "line": "s08-11",
    "cards": [
     {
-     "type": "checklist",
+     "type": "vs",
      "title": "판매량으로 보면",
-     "items": [
-      {
-       "text": "어가: 줄었다",
-       "mark": "↓"
-      },
-      {
-       "text": "큰 조미김 회사: 크게 늘었다",
-       "mark": "↑"
-      }
-     ]
+     "left": {
+      "label": "어민",
+      "value": "어가 ↓",
+      "mark": "↓",
+      "asset": "fishing_boat"
+     },
+     "right": {
+      "label": "큰 조미김 회사",
+      "value": "판매량 ↑",
+      "mark": "↑",
+      "asset": "brand_gim_box"
+     }
     }
    ]
   },
@@ -2904,10 +2957,13 @@
    "line": "s08-12",
    "cards": [
     {
-     "type": "big",
-     "text": "???",
-     "color": "white",
-     "sub": "이익은 확인된 숫자가 없어요"
+     "type": "sticker",
+     "asset": "magnifier",
+     "tag": "이익은?"
+    },
+    {
+     "type": "note",
+     "text": "확인된 숫자\n없어요"
     }
    ]
   },
@@ -2927,37 +2983,38 @@
    "cards": [
     {
      "type": "note",
-     "text": "수출이 김값을\n올렸다? 반대 의견"
+     "text": "반대 의견도\n있어요"
     }
    ]
   },
   {
    "line": "s09-03",
-   "source": "2026년 8월 · 헤럴드경제",
+   "bg": "bg_research_desk",
+   "source": "2026년 8월 · The Herald Business",
    "cards": [
     {
      "type": "headline",
-     "outlet": "한국해양수산개발원",
-     "title": "김 수출과 소비자 가격, 20년 자료 분석",
+     "outlet": "헤럴드경제",
+     "title": "KMI, 수출과 김값 관계 따져 보니",
      "date": "2026년 8월"
     }
    ]
   },
   {
    "line": "s09-04",
-   "source": "2026년 8월 · 헤럴드경제",
+   "source": "2026년 8월 · The Herald Business",
    "cards": [
     {
      "type": "timeline",
-     "title": "달마다 따져 본 자료",
+     "title": "한국해양수산개발원 분석",
      "items": [
       {
        "when": "2005년",
-       "text": "부터"
+       "text": "달마다 자료"
       },
       {
        "when": "2025년",
-       "text": "까지"
+       "text": "까지 따져 봄"
       }
      ]
     }
@@ -2965,45 +3022,28 @@
   },
   {
    "line": "s09-05",
-   "source": "2026년 8월 · 헤럴드경제",
+   "source": "2026년 8월 · The Herald Business",
    "cards": [
     {
-     "type": "vs",
-     "title": "수출이 늘 때",
-     "left": {
-      "label": "수출",
-      "value": "늘어남",
-      "mark": "↑"
-     },
-     "right": {
-      "label": "소비자 값",
-      "value": "따라 오름 ✕",
-      "mark": "✕"
-     }
+     "type": "big",
+     "text": "✕",
+     "color": "red",
+     "sub": "수출 ↑ → 소비자 값 ↑ 패턴 없음"
     }
    ]
   },
   {
    "line": "s09-06",
-   "source": "2026년 8월 · 헤럴드경제",
+   "source": "2026년 8월 · The Herald Business",
    "cards": [
     {
-     "type": "checklist",
-     "title": "가게 값을 좌우하는 것",
-     "items": [
-      {
-       "text": "도매값",
-       "mark": "✓"
-      },
-      {
-       "text": "파는 방식",
-       "mark": "✓"
-      },
-      {
-       "text": "수출",
-       "mark": "✕"
-      }
-     ]
+     "type": "sticker",
+     "asset": "gim_pack_ko",
+     "tag": "가게 값"
+    },
+    {
+     "type": "note",
+     "text": "도매값과\n파는 방식"
     }
    ]
   },
@@ -3015,6 +3055,10 @@
      "type": "sticker",
      "asset": "stop_sign_export",
      "tag": "수출을 막자?"
+    },
+    {
+     "type": "note",
+     "text": "수출을\n막자?"
     }
    ]
   },
@@ -3023,31 +3067,25 @@
    "source": "2025년 11월 · 머니투데이",
    "cards": [
     {
-     "type": "headline",
-     "outlet": "머니투데이",
-     "title": "업계 \"수출 막아선 김값 못 풀어\"",
-     "date": "2025년"
+     "type": "note",
+     "text": "업계도\n막아선 어렵다"
     }
    ]
   },
   {
    "line": "s09-09",
-   "source": "2026년 8월 · 헤럴드경제",
+   "source": "2026년 8월 · The Herald Business",
    "cards": [
     {
      "type": "sticker",
      "asset": "parallel_lines_chart",
      "tag": "나란히 움직인 두 값"
-    },
-    {
-     "type": "note",
-     "text": "정부 자료"
     }
    ]
   },
   {
    "line": "s09-10",
-   "source": "2026년 11월 · 해양수산부",
+   "source": "2026년 11월 · 대한민국 정책브리핑",
    "cards": [
     {
      "type": "stat",
@@ -3062,10 +3100,13 @@
    "line": "s09-11",
    "cards": [
     {
-     "type": "big",
-     "text": "그대로",
-     "color": "yellow",
-     "sub": "크게 안 내린 김값"
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "김값"
+    },
+    {
+     "type": "note",
+     "text": "크게 안\n내렸어요"
     }
    ]
   },
@@ -3074,13 +3115,10 @@
    "bg": "bg_gim_wholesale_store",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "comment_bubbles",
-     "tag": "\"폭리 아냐?\""
-    },
-    {
-     "type": "note",
-     "text": "가공 업체·중간상\n폭리?"
+     "type": "big",
+     "text": "폭리?",
+     "color": "red",
+     "sub": "가공 업체와 중간상?"
     }
    ]
   },
@@ -3088,33 +3126,39 @@
    "line": "s09-13",
    "cards": [
     {
-     "type": "big",
-     "text": "근거?",
-     "color": "white",
-     "sub": "폭리라 단정할 자료는 없어요"
+     "type": "note",
+     "text": "폭리라 단정할\n자료는 없음"
     }
    ]
   },
   {
    "line": "s09-14",
-   "source": "2026년 8월 · 헤럴드경제",
+   "source": "2026년 8월 · The Herald Business",
    "cards": [
     {
      "type": "sticker",
      "asset": "up_big_down_small",
-     "tag": "같은 폭 ✕"
+     "tag": "다른 폭"
     }
    ]
   },
   {
    "line": "s09-15",
-   "source": "2026년 8월 · 헤럴드경제",
+   "source": "2026년 8월 · The Herald Business",
    "cards": [
     {
-     "type": "headline",
-     "outlet": "헤럴드경제",
-     "title": "국책 연구 \"소매값, 도매값 따라 같은 폭으로 안 움직여\"",
-     "date": "2026년 8월"
+     "type": "checklist",
+     "title": "국책 연구에서도 확인",
+     "items": [
+      {
+       "text": "도매값 ↑ → 가게 값 크게 ↑",
+       "mark": "✓"
+      },
+      {
+       "text": "도매값 ↓ → 가게 값 조금 ↓",
+       "mark": "✓"
+      }
+     ]
     }
    ]
   },
@@ -3123,8 +3167,9 @@
    "source": "2024년 10월 · 뉴데일리경제",
    "cards": [
     {
-     "type": "scene",
-     "asset": "bottleneck_funnel"
+     "type": "polaroid",
+     "asset": "small_gim_workshop",
+     "caption": "작은 공장 병목"
     }
    ]
   },
@@ -3142,11 +3187,12 @@
   },
   {
    "line": "s09-18",
+   "bg": "bg_cargo_ship_sea",
    "cards": [
     {
      "type": "big",
      "text": "½",
-     "color": "cyan",
+     "color": "white",
      "sub": "절반쯤 맞는 말"
     }
    ]
@@ -3157,28 +3203,24 @@
    "cards": [
     {
      "type": "bars",
-     "title": "작년 수출량 비중",
+     "title": "작년 김 수출 물량 비중",
      "unit": "%",
      "items": [
       {
        "label": "일본",
-       "value": 18.6,
-       "display": "18.6"
+       "value": 18.6
       },
       {
        "label": "중국",
-       "value": 17.5,
-       "display": "17.5"
+       "value": 17.5
       },
       {
        "label": "태국",
-       "value": 13.6,
-       "display": "13.6"
+       "value": 13.6
       },
       {
        "label": "미국",
-       "value": 13.3,
-       "display": "13.3"
+       "value": 13.3
       }
      ]
     }
@@ -3189,13 +3231,19 @@
    "source": "2026년 2월 · SBS Biz",
    "cards": [
     {
+     "type": "sticker",
+     "asset": "globe_arrows",
+     "tag": "고르게 나눠 감"
+    },
+    {
      "type": "note",
-     "text": "한 나라가 다\n쓸어 가진 않아요"
+     "text": "한 나라가\n다 쓸어 가진 않아요"
     }
    ]
   },
   {
    "line": "s09-21",
+   "bg": "bg_traditional_market",
    "cards": [
     {
      "type": "sticker",
@@ -3204,7 +3252,7 @@
     },
     {
      "type": "note",
-     "text": "싼 중국산\n섞이지 않나?"
+     "text": "싼 중국산\n섞일까?"
     }
    ]
   },
@@ -3215,7 +3263,11 @@
     {
      "type": "sticker",
      "asset": "tariff_down",
-     "tag": "관세 ↓ · 김가루용"
+     "tag": "관세 인하"
+    },
+    {
+     "type": "note",
+     "text": "김가루 같은\n대량 용도"
     }
    ]
   },
@@ -3225,7 +3277,7 @@
     {
      "type": "sticker",
      "asset": "origin_label",
-     "tag": "원산지 표시 확인"
+     "tag": "원산지 표시"
     }
    ]
   },
@@ -3234,11 +3286,8 @@
    "bg": "bg_food_lab",
    "cards": [
     {
-     "type": "clip",
-     "asset": "bg_food_lab",
-     "label": "안전 걱정",
-     "caption": "짧게\n짚고 갑니다",
-     "tag": "▶ 영상"
+     "type": "note",
+     "text": "안전 걱정도\n짧게"
     }
    ]
   },
@@ -3249,7 +3298,7 @@
     {
      "type": "sticker",
      "asset": "recall_notice",
-     "tag": "카드뮴 검출 회수"
+     "tag": "카드뮴 회수"
     }
    ]
   },
@@ -3260,7 +3309,7 @@
     {
      "type": "polaroid",
      "asset": "heavy_rain_sea",
-     "caption": "비가 많이 오면"
+     "caption": "비 많이 오면"
     }
    ]
   },
@@ -3271,7 +3320,7 @@
     {
      "type": "polaroid",
      "asset": "lab_testing",
-     "caption": "중금속 줄이는 기술"
+     "caption": "중금속 줄이기"
     }
    ]
   },
@@ -3281,7 +3330,11 @@
     {
      "type": "sticker",
      "asset": "microplastics",
-     "tag": "아직 믿을 숫자 없음"
+     "tag": "미세플라스틱"
+    },
+    {
+     "type": "note",
+     "text": "믿을 만한\n숫자는 아직"
     }
    ]
   },
@@ -3306,14 +3359,19 @@
     {
      "type": "big",
      "text": "걱정 둘",
-     "color": "red",
-     "sub": "그래도 남는"
+     "color": "yellow",
+     "sub": "그래도 남는 걱정"
     }
    ]
   },
   {
    "line": "s10-02",
    "cards": [
+    {
+     "type": "sticker",
+     "asset": "gim_bundle_sok",
+     "tag": "마른김"
+    },
     {
      "type": "note",
      "text": "하나,\n모자랄 김"
@@ -3339,16 +3397,15 @@
    "cards": [
     {
      "type": "vs",
-     "title": "마른김, 한 해",
+     "title": "마른김, 찾는 양과 만드는 양",
      "left": {
+      "label": "해마다 생산",
+      "value": "1억 5000만 속"
+     },
+     "right": {
       "label": "2030년 수요",
       "value": "2억 1000만 속",
       "mark": "↑"
-     },
-     "right": {
-      "label": "우리 생산",
-      "value": "1억 5000만 속",
-      "mark": "↓"
      }
     }
    ]
@@ -3358,9 +3415,9 @@
    "cards": [
     {
      "type": "big",
-     "text": "모자라요",
+     "text": "부족",
      "color": "red",
-     "sub": "찾는 양이 만드는 양을 넘어요"
+     "sub": "찾는 사람이 만드는 양을 넘어요"
     }
    ]
   },
@@ -3369,17 +3426,15 @@
    "bg": "bg_korea_coast_sea",
    "cards": [
     {
-     "type": "clip",
-     "asset": "bg_stormy_sea",
-     "label": "남는 걱정 둘",
-     "caption": "또 하나는\n바다",
-     "tag": "▶ 영상"
+     "type": "sticker",
+     "asset": "thermometer",
+     "tag": "또 하나, 바다"
     }
    ]
   },
   {
    "line": "s10-07",
-   "source": "2026년 12월 · 헤럴드경제",
+   "source": "2026년 12월 · The Herald Business",
    "cards": [
     {
      "type": "stat",
@@ -3393,32 +3448,31 @@
   {
    "line": "s10-08",
    "bg": "bg_fish_auction_floor",
-   "source": "2026년 11월 · MTN",
+   "source": "2026년 11월 · MTN 머니투데이방송",
    "cards": [
     {
      "type": "sticker",
      "asset": "laver_sack_draw",
-     "tag": "물김 120kg"
+     "tag": "새 철 물김"
     },
     {
      "type": "stat",
-     "label": "새 철 물김 120kg 평균 위판값",
+     "label": "물김 위판값 (120kg)",
      "value": "56만 6천",
      "unit": "원",
-     "sub": ""
+     "sub": "평균"
     }
    ]
   },
   {
    "line": "s10-09",
-   "source": "2026년 11월 · MTN",
+   "source": "2026년 11월 · MTN 머니투데이방송",
    "cards": [
     {
-     "type": "stat",
-     "label": "작년보다",
-     "value": "+1만 2천",
-     "unit": "원",
-     "sub": "한 수협 기준"
+     "type": "big",
+     "text": "+1만2천",
+     "color": "red",
+     "sub": "작년보다 (원, 한 수협 기준)"
     }
    ]
   },
@@ -3427,11 +3481,11 @@
    "source": "2025년 8월 · 헤럴드경제",
    "cards": [
     {
-     "type": "donut",
-     "value": 61.6,
-     "display": "최대 61.6%↓",
-     "label": "2100년 김 생산",
-     "sub": "추정"
+     "type": "stat",
+     "label": "2100년 김 생산 (추정)",
+     "value": "최대 -61.6",
+     "unit": "%",
+     "sub": "부경대 연구"
     }
    ]
   },
@@ -3440,8 +3494,13 @@
    "bg": "bg_korean_kitchen",
    "cards": [
     {
+     "type": "polaroid",
+     "asset": "rice_seaweed_hands",
+     "caption": "김에 싼 밥"
+    },
+    {
      "type": "note",
-     "text": "이게 왜\n우리 일이냐면요"
+     "text": "우리 밥상 일"
     }
    ]
   },
@@ -3464,9 +3523,9 @@
    "line": "s10-13",
    "cards": [
     {
-     "type": "polaroid",
-     "asset": "korean_meal_table",
-     "caption": "김 빠진 날은 없죠"
+     "type": "sticker",
+     "asset": "gim_sheets_stack",
+     "tag": "매일 밥상"
     }
    ]
   },
@@ -3476,16 +3535,36 @@
    "source": "2026년 6월 · 머니투데이",
    "cards": [
     {
-     "type": "stat",
-     "label": "2028년까지 마른김 보관 창고",
-     "value": "약 30",
-     "unit": "%",
-     "sub": "한 해 마른김의"
+     "type": "donut",
+     "value": 30,
+     "display": "약 30%",
+     "label": "한 해 마른김을 보관할 창고",
+     "sub": "2028년까지"
     }
    ]
   },
   {
    "line": "s10-15",
+   "source": "2026년 6월 · 머니투데이",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "정부 계획",
+     "items": [
+      {
+       "text": "보관 창고 늘리기",
+       "mark": "✓"
+      },
+      {
+       "text": "정부 비축 품목에 넣기",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s10-16",
    "cards": [
     {
      "type": "sticker",
@@ -3494,31 +3573,43 @@
     },
     {
      "type": "note",
-     "text": "풍년엔 쌓고\n흉년엔 풀고"
+     "text": "풍년에 쌓고\n흉년에 풀기"
     }
    ]
   },
   {
    "line": "s11-01",
-   "bg": "bg_traditional_market",
+   "bg": "bg_kitchen_cupboard",
    "cards": [
     {
-     "type": "clip",
-     "asset": "bg_traditional_market",
-     "label": "우리가 할 수 있는 일",
-     "caption": "세 가지만\n기억하세요",
-     "tag": "▶ 영상"
+     "type": "checklist",
+     "title": "이번 주 할 일",
+     "items": [
+      {
+       "text": "햇김 철에 사기",
+       "mark": "✓"
+      },
+      {
+       "text": "마른김 직접 굽기",
+       "mark": "✓"
+      },
+      {
+       "text": "찬장 김 확인",
+       "mark": "✓"
+      }
+     ]
     }
    ]
   },
   {
    "line": "s11-02",
+   "bg": "bg_traditional_market",
    "cards": [
     {
      "type": "big",
      "text": "하나",
-     "color": "yellow",
-     "sub": "햇김 철에 사세요"
+     "color": "cyan",
+     "sub": "겨울~이른 봄"
     }
    ]
   },
@@ -3526,28 +3617,24 @@
    "line": "s11-03",
    "cards": [
     {
-     "type": "timeline",
-     "title": "햇김 철",
-     "items": [
-      {
-       "when": "겨울",
-       "text": "새 김이 풀려요"
-      },
-      {
-       "when": "이른 봄",
-       "text": "마른김으로 나와요"
-      }
-     ]
+     "type": "polaroid",
+     "asset": "gim_drying_racks",
+     "caption": "햇김 철"
     }
    ]
   },
   {
    "line": "s11-04",
-   "source": "2025년 1월 · 해양수산부",
+   "source": "2025년 1월 · 대한민국 정책브리핑",
    "cards": [
     {
+     "type": "sticker",
+     "asset": "gim_pack_ko",
+     "tag": "작년 1월"
+    },
+    {
      "type": "stat",
-     "label": "작년 1월 · 마른김 열 장",
+     "label": "작년 1월 마른김 10장",
      "value": "1,562",
      "unit": "원",
      "sub": ""
@@ -3556,15 +3643,14 @@
   },
   {
    "line": "s11-05",
-   "source": "2025년 1월 · 해양수산부",
+   "source": "2025년 1월 · 대한민국 정책브리핑",
    "cards": [
     {
      "type": "vs",
-     "title": "작년 1월, 일주일 새",
+     "title": "마른김 10장, 일주일 새",
      "left": {
       "label": "처음",
-      "value": "1,562원",
-      "mark": "✓"
+      "value": "1,562원"
      },
      "right": {
       "label": "일주일 뒤",
@@ -3579,18 +3665,13 @@
    "source": "2026년 2월 · SBS Biz",
    "cards": [
     {
-     "type": "checklist",
-     "title": "사기 전에",
-     "items": [
-      {
-       "text": "두세 곳 값 견주기",
-       "mark": "✓"
-      },
-      {
-       "text": "올해 1월처럼 오른 해도",
-       "mark": "↑"
-      }
-     ]
+     "type": "sticker",
+     "asset": "magnifier",
+     "tag": "값 견주기"
+    },
+    {
+     "type": "note",
+     "text": "두세 곳\n값 견주기"
     }
    ]
   },
@@ -3601,19 +3682,19 @@
     {
      "type": "sticker",
      "asset": "discount_sign",
-     "tag": "수산물 할인 행사"
+     "tag": "할인 행사"
     }
    ]
   },
   {
    "line": "s11-08",
-   "bg": "bg_jeongok_kitchen",
+   "bg": "bg_modern_kitchen_pan",
    "cards": [
     {
      "type": "big",
      "text": "둘",
-     "color": "yellow",
-     "sub": "마른김 한 속, 직접 굽기"
+     "color": "cyan",
+     "sub": "마른김 사서 직접 굽기"
     }
    ]
   },
@@ -3627,8 +3708,7 @@
      "left": {
       "label": "마른김",
       "value": "기준",
-      "mark": "✓",
-      "asset": "gim_sheets_stack"
+      "asset": "gim_bundle_sok"
      },
      "right": {
       "label": "조미김",
@@ -3661,30 +3741,47 @@
     {
      "type": "big",
      "text": "셋",
-     "color": "yellow",
+     "color": "cyan",
      "sub": "찬장 김 봉지 꺼내기"
     }
    ]
   },
   {
    "line": "s11-12",
-   "source": "2024년 5월 · 주간동아",
+   "source": "2024년 5월 · 경향신문",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "gim_sheets_stack",
-     "tag": "좋은 김: 윤기·진한 색"
+     "type": "checklist",
+     "title": "좋은 김",
+     "items": [
+      {
+       "text": "윤기가 돈다",
+       "mark": "✓"
+      },
+      {
+       "text": "색이 진하다",
+       "mark": "✓"
+      },
+      {
+       "text": "향이 진하다",
+       "mark": "✓"
+      }
+     ]
     }
    ]
   },
   {
    "line": "s11-13",
-   "source": "2024년 5월 · 주간동아",
+   "source": "2024년 5월 · 경향신문",
    "cards": [
     {
      "type": "sticker",
      "asset": "gim_color_compare",
      "tag": "붉은빛 = 묵은 김"
+    },
+    {
+     "type": "note",
+     "text": "붉은빛 =\n묵은 김"
     }
    ]
   },
@@ -3693,63 +3790,55 @@
    "cards": [
     {
      "type": "note",
-     "text": "처음 약속한\n확인법!"
+     "text": "처음에 약속한\n확인법"
     }
    ]
   },
   {
    "line": "s11-15",
-   "source": "2024년 5월 · 주간동아",
+   "source": "2024년 5월 · 경향신문",
    "cards": [
+    {
+     "type": "sticker",
+     "asset": "gim_pack_ko",
+     "tag": "밀봉된 김"
+    },
     {
      "type": "stat",
      "label": "밀봉된 김",
      "value": "6개월~1년",
      "unit": "",
-     "sub": "보통 이만큼 가요"
+     "sub": "보통"
     }
-   ]
+   ],
+   "bg": "bg_korean_kitchen"
   },
   {
    "line": "s11-16",
-   "source": "2024년 5월 · 주간동아",
+   "source": "2024년 5월 · 경향신문",
    "cards": [
     {
-     "type": "vs",
-     "title": "김 보관 기간",
-     "left": {
-      "label": "밀봉",
-      "value": "6개월~1년",
-      "mark": "✓",
-      "asset": "airtight_container"
-     },
-     "right": {
-      "label": "뜯은 김",
-      "value": "일주일 안",
-      "mark": "↓",
-      "asset": "gim_sheets_stack"
-     }
+     "type": "big",
+     "text": "일주일",
+     "color": "yellow",
+     "sub": "뜯은 김은 일주일 안에"
     }
    ]
   },
   {
    "line": "s11-17",
-   "source": "2024년 5월 · 주간동아",
+   "source": "2024년 5월 · 경향신문",
    "cards": [
     {
      "type": "sticker",
      "asset": "airtight_container",
-     "tag": "밀폐 용기 + 방습제"
-    },
-    {
-     "type": "note",
-     "text": "남으면"
+     "tag": "방습제 + 밀폐 용기"
     }
    ]
   },
   {
    "line": "s11-18",
-   "source": "2024년 5월 · 주간동아",
+   "source": "2024년 5월 · 경향신문",
    "cards": [
     {
      "type": "sticker",
@@ -3758,7 +3847,7 @@
     },
     {
      "type": "note",
-     "text": "꼭 싸서\n맛·향 그대로"
+     "text": "꼭 싸서\n냉동실에"
     }
    ]
   },
@@ -3770,7 +3859,7 @@
      "type": "character",
      "asset": "char_jeongok_smile",
      "name": "정옥 할머니 (가상)",
-     "tag": "다시 마트에서"
+     "tag": "다시 마트"
     }
    ]
   },
@@ -3778,8 +3867,14 @@
    "line": "s12-02",
    "cards": [
     {
+     "type": "character",
+     "asset": "char_jeongok_think",
+     "name": "정옥 할머니 (가상)",
+     "tag": "이제 압니다"
+    },
+    {
      "type": "note",
-     "text": "이제 할머니는\n압니다"
+     "text": "이제\n압니다"
     }
    ]
   },
@@ -3787,18 +3882,8 @@
    "line": "s12-03",
    "cards": [
     {
-     "type": "checklist",
-     "title": "김이 비싼 건",
-     "items": [
-      {
-       "text": "누구 하나의 욕심",
-       "mark": "✕"
-      },
-      {
-       "text": "여러 톱니가 맞물린 구조",
-       "mark": "✓"
-      }
-     ]
+     "type": "note",
+     "text": "누구 하나의\n욕심만은 아니다"
     }
    ]
   },
@@ -3806,20 +3891,20 @@
    "line": "s12-04",
    "cards": [
     {
-     "type": "timeline",
+     "type": "checklist",
      "title": "세 톱니",
      "items": [
       {
-       "when": "하나",
-       "text": "바다 건너 값"
+       "text": "바다 건너 값",
+       "mark": "✓"
       },
       {
-       "when": "둘",
-       "text": "데워지는 바다"
+       "text": "데워지는 바다",
+       "mark": "✓"
       },
       {
-       "when": "셋",
-       "text": "좁은 가공의 문"
+       "text": "좁은 가공의 문",
+       "mark": "✓"
       }
      ]
     }
@@ -3836,18 +3921,18 @@
   },
   {
    "line": "s12-06",
-   "bg": "bg_laver_harvest_winter",
+   "bg": "bg_jeongok_kitchen",
    "cards": [
     {
      "type": "character",
-     "asset": "char_jeongok_think",
+     "asset": "char_jeongok_smile",
      "name": "정옥 할머니 (가상)",
-     "tag": "햇김 철엔 한 속"
+     "tag": "이번 겨울"
     },
     {
      "type": "sticker",
      "asset": "gim_bundle_sok",
-     "tag": "마른김 한 속"
+     "tag": "햇김 한 속"
     }
    ]
   },
@@ -3861,7 +3946,7 @@
     },
     {
      "type": "sticker",
-     "asset": "oil_brush",
+     "asset": "perilla_oil_bottle",
      "tag": "반은 들기름"
     }
    ]
@@ -3877,12 +3962,13 @@
   },
   {
    "line": "s12-09",
-   "bg": "bg_modern_kitchen_pan",
    "cards": [
     {
-     "type": "polaroid",
-     "asset": "gim_in_pan",
-     "caption": "프라이팬에 한 장씩"
+     "type": "clip",
+     "asset": "clip_pan_toasting",
+     "label": "프라이팬",
+     "caption": "연탄불은 없어도, 그 냄새는 그대로",
+     "tag": "실제 영상"
     }
    ]
   },
@@ -3897,24 +3983,24 @@
     },
     {
      "type": "note",
-     "text": "\"이제 김도\n아껴 먹어요\""
+     "text": "같은 말,\n다른 마음"
     }
    ]
   },
   {
    "line": "s12-11",
-   "bg": "bg_jeongok_kitchen",
    "cards": [
     {
      "type": "big",
-     "text": "알고 아낌",
-     "color": "cyan",
-     "sub": "이제는, 알고 아낍니다"
+     "text": "알고 아껴",
+     "color": "yellow",
+     "sub": "다만 이제는"
     }
    ]
   },
   {
    "line": "s12-12",
+   "bg": "bg_laver_rafts_dawn",
    "cards": [
     {
      "type": "sticker",
@@ -3932,8 +4018,12 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "gim_sheets_stack",
+     "asset": "gim_pack_ko",
      "tag": "올겨울 김 봉지"
+    },
+    {
+     "type": "note",
+     "text": "오늘 이야기\n떠올리기"
     }
    ]
   },
@@ -3943,9 +4033,9 @@
    "cards": [
     {
      "type": "big",
-     "text": "오늘의 질문",
+     "text": "Q",
      "color": "yellow",
-     "sub": ""
+     "sub": "오늘의 질문"
     }
    ]
   },
@@ -3955,8 +4045,8 @@
     {
      "type": "question",
      "q": "김, 여러분 댁은 어떻게 드세요?",
-     "a": "마른김 사서 직접 굽는다",
-     "b": "편하게 조미김을 산다"
+     "a": "직접 굽는다",
+     "b": "조미김을 산다"
     }
    ]
   },
@@ -3964,15 +4054,13 @@
    "line": "s13-03",
    "cards": [
     {
-     "type": "big",
-     "text": "A",
-     "color": "yellow",
-     "sub": "마른김 사서 직접 굽기"
+     "type": "sticker",
+     "asset": "gim_bundle_sok",
+     "tag": "A"
     },
     {
-     "type": "sticker",
-     "asset": "gim_sheets_stack",
-     "tag": "마른김"
+     "type": "note",
+     "text": "A\n직접 굽는다"
     }
    ]
   },
@@ -3980,21 +4068,18 @@
    "line": "s13-04",
    "cards": [
     {
-     "type": "big",
-     "text": "B",
-     "color": "cyan",
-     "sub": "편하게 조미김"
+     "type": "sticker",
+     "asset": "seasoned_gim_sheets",
+     "tag": "B"
     },
     {
-     "type": "sticker",
-     "asset": "dosirak_gim_pack",
-     "tag": "조미김"
+     "type": "note",
+     "text": "B\n조미김을 산다"
     }
    ]
   },
   {
    "line": "s13-05",
-   "bg": "bg_seaweed_buoys_sea",
    "cards": [
     {
      "type": "sticker",
@@ -4028,207 +4113,15 @@
    "line": "s13-08",
    "cards": [
     {
-     "type": "note",
-     "text": "다음 이야기에서\n또 뵙겠습니다"
+     "type": "big",
+     "text": "또 만나요",
+     "color": "yellow",
+     "sub": "정옥 할머니와 함께"
     }
    ]
   }
  ],
  "assets": [
-  {
-   "id": "bg_container_port",
-   "kind": "background",
-   "source": "stock",
-   "query": "container port cranes aerial",
-   "brief": "cảng container lớn nhìn từ trên cao, cần cẩu bốc container lên tàu, trời sáng; không chữ lớn"
-  },
-  {
-   "id": "bg_laver_farm_aerial",
-   "kind": "background",
-   "source": "stock",
-   "query": "seaweed farm aerial rows buoys",
-   "brief": "trang trại nuôi rong biển trên biển nhìn từ flycam: hàng hàng lưới/phao thẳng tắp trên mặt nước xanh xám mùa đông"
-  },
-  {
-   "id": "bg_korean_kitchen",
-   "kind": "background",
-   "source": "stock",
-   "query": "home kitchen table morning sunlight",
-   "brief": "bếp gia đình buổi sáng, bàn ăn gỗ, nồi cơm, ánh nắng qua cửa sổ; không người hoặc chỉ thấy tay"
-  },
-  {
-   "id": "bg_cargo_ship_sea",
-   "kind": "background",
-   "source": "stock",
-   "query": "cargo ship sailing open sea",
-   "brief": "tàu chở hàng lớn chạy trên biển khơi, sóng trắng, nhìn từ xa"
-  },
-  {
-   "id": "bg_fishing_village_harbor",
-   "kind": "background",
-   "source": "stock",
-   "query": "small fishing village harbor boats",
-   "brief": "làng chài ven biển: cảng nhỏ, thuyền đánh cá neo đậu, đồi thấp phía sau"
-  },
-  {
-   "id": "bg_fish_auction_floor",
-   "kind": "background",
-   "source": "stock",
-   "query": "fish auction market floor crates",
-   "brief": "sàn đấu giá hải sản ở cảng cá: nền xi măng ướt, thùng nhựa, sọt, người ở xa/quay lưng; không bảng giá rõ"
-  },
-  {
-   "id": "bg_japan_nori_farm",
-   "kind": "background",
-   "source": "stock",
-   "query": "nori seaweed farm poles sea",
-   "brief": "vùng nuôi rong nori ven biển (Nhật hoặc nơi khác): cọc tre, lưới rong trên mặt biển nông, thuyền nhỏ"
-  },
-  {
-   "id": "bg_cargo_ship_loading",
-   "kind": "background",
-   "source": "stock",
-   "query": "container ship loading crane",
-   "brief": "tàu container đang được xếp hàng ở bến, cần cẩu chuyển container, chiều muộn"
-  },
-  {
-   "id": "bg_gim_factory_line",
-   "kind": "background",
-   "source": "draw",
-   "brief": "dây chuyền nhà máy chế biến rong biển: băng chuyền chạy với những lá rong đen vuông, công nhân chỉ thấy tay/quay lưng"
-  },
-  {
-   "id": "bg_laver_rafts_dawn",
-   "kind": "background",
-   "source": "stock",
-   "query": "seaweed farm buoys sunrise sea",
-   "brief": "bè nuôi rong và phao tròn trên biển lúc bình minh, mặt nước phản chiếu cam vàng"
-  },
-  {
-   "id": "bg_joseon_palace",
-   "kind": "background",
-   "source": "stock",
-   "query": "gyeongbokgung palace",
-   "brief": "cung điện cổ Joseon (mái ngói cong, cột đỏ) như Gyeongbokgung, trời xanh, không đông người"
-  },
-  {
-   "id": "bg_seaweed_buoys_sea",
-   "kind": "background",
-   "source": "stock",
-   "query": "aquaculture buoys calm sea",
-   "brief": "hàng phao nuôi trồng thủy sản nổi trên biển yên, cận cảnh trung bình, sóng nhẹ"
-  },
-  {
-   "id": "bg_ocean_cargo_aerial",
-   "kind": "background",
-   "source": "stock",
-   "query": "cargo ship ocean aerial top view",
-   "brief": "flycam nhìn từ trên xuống một tàu container trên biển xanh thẳm"
-  },
-  {
-   "id": "bg_research_desk",
-   "kind": "background",
-   "source": "stock",
-   "query": "documents charts desk research",
-   "brief": "bàn làm việc có tài liệu, biểu đồ in trên giấy, kính và bút; chữ nhỏ không đọc được"
-  },
-  {
-   "id": "bg_korea_coast_sea",
-   "kind": "background",
-   "source": "stock",
-   "query": "coast waves rocks aerial",
-   "brief": "bờ biển đá với sóng vỗ, biển xanh dưới nắng, nhìn từ trên cao"
-  },
-  {
-   "id": "bg_laver_nets_sea",
-   "kind": "background",
-   "source": "stock",
-   "query": "seaweed farming nets sea surface",
-   "brief": "lưới nuôi rong (김발) căng trên mặt biển giữa các cọc/phao, cận cảnh mặt nước"
-  },
-  {
-   "id": "bg_summer_sea_heat",
-   "kind": "background",
-   "source": "stock",
-   "query": "hot summer sea sun glare",
-   "brief": "biển mùa hè nắng gắt, mặt nước lấp lánh chói, không khí oi, đường chân trời mờ"
-  },
-  {
-   "id": "bg_empty_harbor_boats",
-   "kind": "background",
-   "source": "stock",
-   "query": "quiet harbor moored fishing boats",
-   "brief": "bến cảng cá vắng lặng, thuyền nhỏ neo im, không người, chiều xám"
-  },
-  {
-   "id": "bg_laver_harvest_winter",
-   "kind": "background",
-   "source": "stock",
-   "query": "seaweed harvest boat winter",
-   "brief": "thuyền thu hoạch rong biển mùa đông, máy kéo lưới rong lên thuyền, chỉ thấy người nhỏ/quay lưng"
-  },
-  {
-   "id": "bg_gim_processing_machine",
-   "kind": "background",
-   "source": "draw",
-   "brief": "máy chế biến rong khô: các tấm lá rong vuông được ép, sấy, chạy qua máy; tiếng máy"
-  },
-  {
-   "id": "bg_snack_factory_packaging",
-   "kind": "background",
-   "source": "stock",
-   "query": "food packaging line factory",
-   "brief": "dây chuyền đóng gói thực phẩm trong nhà máy lớn, băng chuyền với túi nhỏ, không logo"
-  },
-  {
-   "id": "bg_container_terminal",
-   "kind": "background",
-   "source": "stock",
-   "query": "container terminal stacks",
-   "brief": "bãi container cao tầng nhiều màu ở cảng, xe nâng di chuyển"
-  },
-  {
-   "id": "bg_cold_storage_warehouse",
-   "kind": "background",
-   "source": "stock",
-   "query": "cold storage warehouse pallets",
-   "brief": "kho lạnh lớn với kệ pallet cao, hơi lạnh, đèn trắng"
-  },
-  {
-   "id": "bg_food_lab",
-   "kind": "background",
-   "source": "stock",
-   "query": "food laboratory testing samples",
-   "brief": "phòng thí nghiệm thực phẩm: ống nghiệm, pipet, tay đeo găng; không thấy mặt"
-  },
-  {
-   "id": "bg_stormy_sea",
-   "kind": "background",
-   "source": "stock",
-   "query": "stormy sea dark waves",
-   "brief": "biển tối sầm trước bão, sóng lớn, mây đen nặng"
-  },
-  {
-   "id": "bg_traditional_market",
-   "kind": "background",
-   "source": "stock",
-   "query": "traditional market street stalls",
-   "brief": "phố chợ truyền thống có mái che, các sạp hàng đồ khô, người đi xa mờ"
-  },
-  {
-   "id": "bg_kitchen_cupboard",
-   "kind": "background",
-   "source": "stock",
-   "query": "kitchen pantry cupboard shelves",
-   "brief": "tủ bếp mở với các hũ, hộp đồ khô xếp trên kệ"
-  },
-  {
-   "id": "bg_modern_kitchen_pan",
-   "kind": "background",
-   "source": "stock",
-   "query": "frying pan gas stove kitchen",
-   "brief": "chảo đặt trên bếp gas lửa xanh trong bếp gia đình, hơi nóng bốc nhẹ"
-  },
   {
    "id": "bg_mart_gim_shelf",
    "kind": "background",
@@ -4236,94 +4129,18 @@
    "brief": "quầy rong biển trong siêu thị Hàn: kệ treo các gói 김 xanh lá/đỏ, biển chữ '김' lớn trên kệ, thẻ giá trống (không số), sàn sáng"
   },
   {
-   "id": "bg_memory_kitchen_yeontan",
+   "id": "gim_pack_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "gói 마른김 siêu thị Hàn: túi nhựa trong thấy lá rong đen, nhãn đỏ chữ '마른김' to, không số"
+  },
+  {
+   "id": "bg_container_port",
    "kind": "background",
-   "source": "draw",
-   "brief": "căn bếp nhà quê Hàn những năm 1980: bếp than tổ ong (연탄) đỏ lửa, vỉ nướng, mâm gỗ thấp, cửa giấy, ánh đèn vàng ấm, khói nhẹ — cảm giác ký ức"
-  },
-  {
-   "id": "bg_gim_wholesale_store",
-   "kind": "background",
-   "source": "draw",
-   "brief": "cửa hàng bán buôn rong biển ở chợ Hàn: chồng các bó 마른김 (bó 100 lá) cao, thùng carton, biển hiệu '김' trên mái, thẻ giá trống"
-  },
-  {
-   "id": "bg_jeongok_home",
-   "kind": "background",
-   "source": "draw",
-   "brief": "phòng khách căn hộ nhỏ của bà 정옥: sàn gỗ, bàn ăn thấp, tủ có ảnh gia đình, chậu cây, rèm cửa kem, ánh chiều ấm"
-  },
-  {
-   "id": "bg_memory_seaside_village",
-   "kind": "background",
-   "source": "draw",
-   "brief": "làng chài ven biển Hàn thời xưa (thập niên 1960): mái nhà thấp, dàn phơi rong trên khung tre, thuyền gỗ, biển xanh — tông màu ký ức hơi ngả vàng"
-  },
-  {
-   "id": "bg_idea_floor_board",
-   "kind": "background",
-   "source": "draw",
-   "brief": "hình ý tưởng: một tấm ván gỗ dày nằm ngang giữa khung, phía trên là đường giá màu đỏ đi xuống rồi dừng lại chạm tấm ván, nền giấy kem; không chữ số"
-  },
-  {
-   "id": "bg_idea_price_arrows",
-   "kind": "background",
-   "source": "draw",
-   "brief": "hình ý tưởng: bản đồ thế giới phẳng màu nhạt, các mũi tên tàu hàng từ Hàn Quốc sang Nhật, Trung Quốc, Thái Lan, Nga; mũi tên giá màu đỏ đi lên; không chữ số"
-  },
-  {
-   "id": "bg_idea_calendar_sea",
-   "kind": "background",
-   "source": "draw",
-   "brief": "hình ý tưởng: tờ lịch to (không số) dựng trên mặt biển, các ô ngày được tô dịch sang phải, nhiệt kế đỏ bên cạnh, biển xanh ấm"
-  },
-  {
-   "id": "bg_idea_bottleneck",
-   "kind": "background",
-   "source": "draw",
-   "brief": "hình ý tưởng: núi rong tươi (물김) xanh đen đổ vào một cái phễu lớn có cổ rất hẹp, phía dưới vài lá rong khô vuông rơi ra; nền xưởng mờ"
-  },
-  {
-   "id": "bg_mart_seasoned_gim",
-   "kind": "background",
-   "source": "draw",
-   "brief": "kệ siêu thị Hàn bày đầy hộp 조미김 và dải 도시락김 nhiều màu, biển '조미김' trên kệ, thẻ giá trống; nhãn hiệu tưởng tượng, không logo thật"
-  },
-  {
-   "id": "bg_idea_scale",
-   "kind": "background",
-   "source": "draw",
-   "brief": "hình ý tưởng: cán cân lớn hai đĩa trên nền giấy kem, một đĩa là thùng hàng xuất khẩu, đĩa kia là gói rong biển, cân gần thăng bằng"
-  },
-  {
-   "id": "bg_jeongok_kitchen",
-   "kind": "background",
-   "source": "draw",
-   "brief": "bếp căn hộ của bà 정옥: bếp gas, chảo, kệ có chai dầu tía tô, hũ muối, cửa sổ nhìn ra phố Hàn, ánh sáng ấm"
-  },
-  {
-   "id": "char_jeongok_smile",
-   "kind": "character",
-   "source": "draw",
-   "brief": "박정옥 할머니 (bà cụ Hàn 72 tuổi, tóc bạc ngắn uốn nhẹ, áo khoác chần bông đỏ đô, khăn len kem quàng cổ, kính gọng tròn), đứng thẳng, xách túi đi chợ vải hoa, cười hiền"
-  },
-  {
-   "id": "char_jeongok_worried",
-   "kind": "character",
-   "source": "draw",
-   "brief": "박정옥 할머니 (bà cụ Hàn 72 tuổi, tóc bạc ngắn uốn nhẹ, áo khoác chần bông đỏ đô, khăn len kem quàng cổ, kính gọng tròn), cầm một gói 마른김 trước mặt, nhìn chăm chăm, mày nhíu, miệng méo xuống — lo lắng vì giá"
-  },
-  {
-   "id": "char_jeongok_think",
-   "kind": "character",
-   "source": "draw",
-   "brief": "박정옥 할머니 (bà cụ Hàn 72 tuổi, tóc bạc ngắn uốn nhẹ, áo khoác chần bông đỏ đô, khăn len kem quàng cổ, kính gọng tròn), một tay chống cằm, tay kia cầm gói rong, mắt nhìn lên suy nghĩ, túi vải hoa khoác vai"
-  },
-  {
-   "id": "char_jeongok_cook",
-   "kind": "character",
-   "source": "draw",
-   "brief": "박정옥 할머니 (bà cụ Hàn 72 tuổi, tóc bạc ngắn uốn nhẹ, áo khoác chần bông đỏ đô, khăn len kem quàng cổ, kính gọng tròn) đeo thêm tạp dề kem, tay cầm chổi nhỏ quét dầu lên lá rong khô, mỉm cười mãn nguyện"
+   "source": "stock",
+   "query": "container port cranes aerial",
+   "brief": "cảng container lớn nhìn từ trên cao, cần cẩu bốc container lên tàu, trời sáng; không chữ lớn",
+   "plain": true
   },
   {
    "id": "cargo_ship",
@@ -4334,6 +4151,61 @@
    "plain": true
   },
   {
+   "id": "clip_container_loading",
+   "kind": "clip",
+   "source": "stock",
+   "query": "container ship loading crane port",
+   "plain": true,
+   "brief": "video <6 s: cần cẩu xếp container lên tàu ở cảng, nhìn trung cảnh; không logo, không chữ lớn"
+  },
+  {
+   "id": "korean_won_notes",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "xấp tiền giấy won Hàn (tờ 5만 màu vàng cam, tờ 1만 xanh lá) vẽ phẳng, không chữ số rõ"
+  },
+  {
+   "id": "bg_laver_farm_aerial",
+   "kind": "background",
+   "source": "stock",
+   "brief": "trang trại nuôi rong biển trên biển nhìn từ flycam: hàng hàng lưới/phao thẳng tắp trên mặt nước xanh xám mùa đông",
+   "plain": true
+  },
+  {
+   "id": "laver_on_ropes",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "seaweed growing on ropes",
+   "brief": "rong biển xanh đen mọc dày bám trên dây/lưới dưới mặt nước lạnh",
+   "plain": true
+  },
+  {
+   "id": "korean_meal_table",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "korean home meal rice side dishes seaweed",
+   "brief": "mâm cơm gia đình: chén cơm trắng, canh, vài món phụ, lá rong khô trên đĩa nhỏ, nhìn từ trên",
+   "plain": true
+  },
+  {
+   "id": "price_tag_won",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thẻ giá siêu thị Hàn màu vàng viền đỏ, ký hiệu ₩ lớn, không chữ số, dây treo"
+  },
+  {
+   "id": "bg_jeongok_home",
+   "kind": "background",
+   "source": "draw",
+   "brief": "phòng khách căn hộ nhỏ của bà 정옥: sàn gỗ, bàn ăn thấp, tủ có ảnh gia đình, chậu cây, rèm cửa kem, ánh chiều ấm"
+  },
+  {
+   "id": "char_jeongok_worried",
+   "kind": "character",
+   "source": "draw",
+   "brief": "박정옥 할머니 (bà cụ Hàn 72 tuổi, tóc bạc ngắn uốn nhẹ, áo khoác chần bông đỏ đô, khăn len kem quàng cổ, kính gọng tròn), cầm một gói 마른김 trước mặt, nhìn chăm chăm, mày nhíu, miệng méo xuống — lo lắng vì giá"
+  },
+  {
    "id": "kimbap_roll",
    "kind": "sticker",
    "source": "stock",
@@ -4341,24 +4213,107 @@
    "brief": "đĩa/khoanh kimbap cuộn rong biển, mặt cắt thấy cơm và nhân nhiều màu"
   },
   {
-   "id": "fishing_boat",
+   "id": "bg_cargo_ship_sea",
+   "kind": "background",
+   "source": "stock",
+   "query": "cargo ship sailing open sea",
+   "brief": "tàu chở hàng lớn chạy trên biển khơi, sóng trắng, nhìn từ xa",
+   "plain": true
+  },
+  {
+   "id": "globe_arrows",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "quả địa cầu với các mũi tên đi từ Hàn Quốc ra nhiều nước, tàu hàng nhỏ trên đường mũi tên"
+  },
+  {
+   "id": "bg_memory_kitchen_yeontan",
+   "kind": "background",
+   "source": "draw",
+   "brief": "căn bếp nhà quê Hàn những năm 1980: bếp than tổ ong (연탄) đỏ lửa, vỉ nướng, mâm gỗ thấp, cửa giấy, ánh đèn vàng ấm, khói nhẹ — cảm giác ký ức"
+  },
+  {
+   "id": "gim_toasting_green",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "toasting seaweed over flame",
+   "brief": "lá rong khô được hơ nướng trên lửa/vỉ, đổi màu xanh, chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "oil_brush",
    "kind": "sticker",
    "source": "stock",
-   "query": "small fishing boat isolated",
-   "brief": "thuyền đánh cá nhỏ màu trắng-xanh, nhìn ngang, nguyên chiếc",
+   "query": "pastry brush oil",
+   "brief": "chổi quét dầu nhà bếp đầu cọ thấm dầu bóng",
    "plain": true
+  },
+  {
+   "id": "gim_color_compare",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hai lá rong khô cạnh nhau: trái đen ánh xanh bóng (dấu ✓ xanh), phải ngả đỏ tím xỉn (dấu ✕ đỏ)"
+  },
+  {
+   "id": "bg_fishing_village_harbor",
+   "kind": "background",
+   "source": "stock",
+   "query": "small fishing village harbor boats",
+   "brief": "làng chài ven biển: cảng nhỏ, thuyền đánh cá neo đậu, đồi thấp phía sau",
+   "plain": true
+  },
+  {
+   "id": "magnifier",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "kính lúp tay cầm gỗ, mặt kính sáng",
+   "query": "magnifying glass isolated",
+   "plain": true
+  },
+  {
+   "id": "bg_fish_auction_floor",
+   "kind": "background",
+   "source": "draw",
+   "brief": "sàn đấu giá hải sản ở cảng cá: nền xi măng ướt, thùng nhựa, sọt, người ở xa/quay lưng; không bảng giá rõ; không thẻ giá, không bảng giá, không chữ số nhìn thấy"
+  },
+  {
+   "id": "discarded_laver",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "bến cảng Hàn: hàng chục bao lưới rong tươi bị bỏ đống, xe tải nhỏ đổ rong xuống — cảnh không có cảnh quay khớp"
   },
   {
    "id": "wet_laver_pile",
    "kind": "sticker",
    "source": "draw",
-   "brief": "đống rong biển tươi (물김) xanh đen ướt bóng trong rổ nhựa hoặc trên tay"
+   "brief": "đống rong biển tươi (물김) xanh đen ướt bóng trong rổ nhựa hoặc trên tay",
+   "plain": true
+  },
+  {
+   "id": "laver_sack_draw",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bao lưới lớn (loại 120kg) chứa rong tươi xanh đen ướt, buộc miệng, không chữ số"
+  },
+  {
+   "id": "bg_gim_wholesale_store",
+   "kind": "background",
+   "source": "draw",
+   "brief": "cửa hàng bán buôn rong biển ở chợ Hàn: chồng các bó 마른김 (bó 100 lá) cao, thùng carton, biển hiệu '김' trên mái, thẻ giá trống"
   },
   {
    "id": "gim_bundle_sok",
    "kind": "sticker",
    "source": "draw",
    "brief": "một bó rong biển khô xếp chồng dày (bó 100 lá), buộc dây/giấy, màu đen ánh xanh, không nhãn"
+  },
+  {
+   "id": "bg_japan_nori_farm",
+   "kind": "background",
+   "source": "stock",
+   "query": "nori seaweed farm poles sea",
+   "brief": "vùng nuôi rong nori ven biển (Nhật hoặc nơi khác): cọc tre, lưới rong trên mặt biển nông, thuyền nhỏ",
+   "plain": true
   },
   {
    "id": "onigiri",
@@ -4376,10 +4331,37 @@
    "brief": "vài khoanh sushi maki cuộn rong biển xếp hàng"
   },
   {
-   "id": "seasoned_gim_sheets",
+   "id": "japan_flag_icon",
    "kind": "sticker",
    "source": "draw",
-   "brief": "lá rong biển tẩm dầu đã nướng cắt miếng vuông nhỏ, bóng dầu, rắc muối, không bao bì"
+   "brief": "lá cờ Nhật cắm trên cán nhỏ, bay nhẹ"
+  },
+  {
+   "id": "bg_container_terminal",
+   "kind": "background",
+   "source": "stock",
+   "query": "container terminal stacks",
+   "brief": "bãi container cao tầng nhiều màu ở cảng, xe nâng di chuyển"
+  },
+  {
+   "id": "korea_flag_icon",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "lá cờ Hàn Quốc (태극기) cắm trên cán nhỏ, bay nhẹ"
+  },
+  {
+   "id": "bg_snack_factory_packaging",
+   "kind": "background",
+   "source": "draw",
+   "brief": "dây chuyền đóng gói thực phẩm trong nhà máy lớn, băng chuyền với túi nhỏ, không logo"
+  },
+  {
+   "id": "seasoned_gim_sheets",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "lá rong biển tẩm dầu đã nướng cắt miếng vuông nhỏ, bóng dầu, rắc muối, không bao bì",
+   "query": "seasoned roasted seaweed snack sheets",
+   "plain": true
   },
   {
    "id": "gim_sheets_stack",
@@ -4390,19 +4372,51 @@
    "plain": true
   },
   {
+   "id": "bg_korean_kitchen",
+   "kind": "background",
+   "source": "stock",
+   "query": "home kitchen table morning sunlight",
+   "brief": "bếp gia đình buổi sáng, bàn ăn gỗ, nồi cơm, ánh nắng qua cửa sổ; không người hoặc chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "char_jeongok_smile",
+   "kind": "character",
+   "source": "draw",
+   "brief": "박정옥 할머니 (bà cụ Hàn 72 tuổi, tóc bạc ngắn uốn nhẹ, áo khoác chần bông đỏ đô, khăn len kem quàng cổ, kính gọng tròn), đứng thẳng, xách túi đi chợ vải hoa, cười hiền"
+  },
+  {
+   "id": "char_jeongok_think",
+   "kind": "character",
+   "source": "draw",
+   "brief": "박정옥 할머니 (bà cụ Hàn 72 tuổi, tóc bạc ngắn uốn nhẹ, áo khoác chần bông đỏ đô, khăn len kem quàng cổ, kính gọng tròn), một tay chống cằm, tay kia cầm gói rong, mắt nhìn lên suy nghĩ, túi vải hoa khoác vai"
+  },
+  {
+   "id": "bg_memory_seaside_village",
+   "kind": "background",
+   "source": "draw",
+   "brief": "làng chài ven biển Hàn thời xưa (thập niên 1960): mái nhà thấp, dàn phơi rong trên khung tre, thuyền gỗ, biển xanh — tông màu ký ức hơi ngả vàng"
+  },
+  {
+   "id": "fishing_village",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "làng chài Hàn Quốc thập niên 1960: nhà mái tranh/ngói thấp, thuyền gỗ kéo lên bãi, giàn tre phơi lá rong biển (김) vuông đen dưới nắng đông; tông màu ấm hơi phai như ký ức"
+  },
+  {
+   "id": "traditional_market_seaweed",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "market stall dried seaweed",
+   "brief": "sạp chợ bán rong biển khô xếp thành chồng, người bán chỉ thấy tay",
+   "plain": true
+  },
+  {
    "id": "perilla_oil_bottle",
    "kind": "sticker",
    "source": "stock",
    "query": "sesame oil glass bottle",
    "brief": "chai thủy tinh dầu tía tô/dầu mè màu hổ phách, không nhãn hoặc nhãn trơn",
-   "plain": true
-  },
-  {
-   "id": "oil_brush",
-   "kind": "sticker",
-   "source": "stock",
-   "query": "pastry brush oil",
-   "brief": "chổi quét dầu nhà bếp đầu cọ thấm dầu bóng",
    "plain": true
   },
   {
@@ -4426,32 +4440,62 @@
    "brief": "viên than tổ ong (연탄) hình trụ nhiều lỗ, màu đen xám"
   },
   {
-   "id": "thermometer",
+   "id": "clip_gim_toasting",
+   "kind": "clip",
+   "source": "stock",
+   "query": "toasting seaweed sheet over flame",
+   "plain": true,
+   "brief": "video <6 s: lá rong khô hơ trên lửa, đổi màu sang xanh, chỉ thấy tay; không mặt người"
+  },
+  {
+   "id": "bg_joseon_palace",
+   "kind": "background",
+   "source": "stock",
+   "query": "gyeongbokgung palace",
+   "brief": "cung điện cổ Joseon (mái ngói cong, cột đỏ) như Gyeongbokgung, trời xanh, không đông người",
+   "plain": true
+  },
+  {
+   "id": "king_injo_tasting",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "vua Joseon (Injo) mặc long bào đỏ ngồi trước mâm cơm, gắp miếng rong đen nếm thử, người dân chài cúi chào bên cạnh, cung điện Hàn xưa — kiểu tranh kể chuyện"
+  },
+  {
+   "id": "gim_name_scroll",
    "kind": "sticker",
    "source": "draw",
-   "brief": "nhiệt kế thủy tinh cột đỏ dâng cao"
+   "brief": "cuộn giấy cổ mở ra với chữ '김' viết bút lông lớn, bên cạnh một lá rong đen"
   },
   {
-   "id": "dollar_bills",
-   "kind": "sticker",
-   "source": "stock",
-   "query": "us dollar bills fan",
-   "brief": "xấp tiền đô la Mỹ xòe quạt"
+   "id": "jeongok_couple_table",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "bà 정옥 (bà cụ Hàn 72 tuổi, tóc bạc ngắn uốn nhẹ, áo khoác chần bông đỏ đô, khăn len kem quàng cổ, kính gọng tròn) và ông chồng tóc bạc áo len nâu ngồi ăn cơm trong căn hộ nhỏ, đĩa rong biển giữa bàn, ánh sáng ấm"
   },
   {
-   "id": "korean_won_coins",
-   "kind": "sticker",
-   "source": "stock",
-   "query": "korean won coins",
-   "brief": "nắm đồng xu won Hàn Quốc xếp chồng"
+   "id": "grandkids_kimbap",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "bà 정옥 (bà cụ Hàn 72 tuổi, tóc bạc ngắn uốn nhẹ, áo khoác chần bông đỏ đô, khăn len kem quàng cổ, kính gọng tròn) cùng hai đứa cháu nhỏ quanh bàn cuộn kimbap, bọn trẻ cười, đĩa kimbap đầy, ánh nắng cuối tuần"
   },
   {
-   "id": "wooden_plank",
+   "id": "bg_mart_seasoned_gim",
+   "kind": "background",
+   "source": "draw",
+   "brief": "kệ siêu thị Hàn bày đầy hộp 조미김 và dải 도시락김 nhiều màu, biển '조미김' trên kệ, thẻ giá trống; nhãn hiệu tưởng tượng, không logo thật"
+  },
+  {
+   "id": "dosirak_gim_pack",
    "kind": "sticker",
-   "source": "stock",
-   "query": "wooden plank board isolated",
-   "brief": "một tấm ván gỗ dày nằm ngang, vân gỗ rõ",
-   "plain": true
+   "source": "draw",
+   "brief": "dải các gói 도시락김 nhỏ nối nhau treo trên móc, bao bì xanh lá chữ '도시락김', nhãn hiệu tưởng tượng"
+  },
+  {
+   "id": "bg_idea_floor_board",
+   "kind": "background",
+   "source": "draw",
+   "brief": "hình ý tưởng: một tấm ván gỗ dày nằm ngang giữa khung, phía trên là đường giá màu đỏ đi xuống rồi dừng lại chạm tấm ván, nền giấy kem; không chữ số"
   },
   {
    "id": "produce_crates",
@@ -4462,48 +4506,16 @@
    "plain": true
   },
   {
-   "id": "balance_scale",
-   "kind": "sticker",
-   "source": "stock",
-   "query": "brass balance scale",
-   "brief": "cân đĩa hai bên kiểu cổ bằng đồng",
-   "plain": true
-  },
-  {
-   "id": "microplastics",
+   "id": "wooden_plank",
    "kind": "sticker",
    "source": "draw",
-   "brief": "các hạt vi nhựa nhiều màu trên đầu ngón tay"
+   "brief": "một tấm ván gỗ dày nằm ngang, vân gỗ rõ"
   },
   {
-   "id": "airtight_container",
-   "kind": "sticker",
+   "id": "floor_price_plank",
+   "kind": "scene",
    "source": "draw",
-   "brief": "hộp nhựa kín nắp khóa bốn cạnh đựng lá rong khô, có gói hút ẩm nhỏ bên trong"
-  },
-  {
-   "id": "freezer_drawer",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "ngăn tủ đông mở ra, đồ đông lạnh gói kín bên trong"
-  },
-  {
-   "id": "gim_pack_ko",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "gói 마른김 siêu thị Hàn: túi nhựa trong thấy lá rong đen, nhãn đỏ chữ '마른김' to, không số"
-  },
-  {
-   "id": "price_tag_won",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "thẻ giá siêu thị Hàn màu vàng viền đỏ, ký hiệu ₩ lớn, không chữ số, dây treo"
-  },
-  {
-   "id": "korean_won_notes",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "xấp tiền giấy won Hàn (tờ 5만 màu vàng cam, tờ 1만 xanh lá) vẽ phẳng, không chữ số rõ"
+   "brief": "ý tưởng 바닥값: một quả bóng giá đỏ rơi xuống rồi bật trên tấm ván gỗ dày, dưới ván là sóng biển và tàu hàng nâng tấm ván lên; không chữ số"
   },
   {
    "id": "price_up_arrow",
@@ -4512,52 +4524,20 @@
    "brief": "mũi tên đỏ dày đi lên rồi đi ngang, ý 'giá lên không xuống', kiểu biển một chiều"
   },
   {
-   "id": "globe_arrows",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "quả địa cầu với các mũi tên đi từ Hàn Quốc ra nhiều nước, tàu hàng nhỏ trên đường mũi tên"
+   "id": "bg_ocean_cargo_aerial",
+   "kind": "background",
+   "source": "stock",
+   "query": "cargo ship ocean aerial top view",
+   "brief": "flycam nhìn từ trên xuống một tàu container trên biển xanh thẳm",
+   "plain": true
   },
   {
-   "id": "magnifier",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "kính lúp tay cầm gỗ, mặt kính sáng"
-  },
-  {
-   "id": "gim_color_compare",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "hai lá rong khô cạnh nhau: trái đen ánh xanh bóng (dấu ✓ xanh), phải ngả đỏ tím xỉn (dấu ✕ đỏ)"
-  },
-  {
-   "id": "laver_sack_draw",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "bao lưới lớn (loại 120kg) chứa rong tươi xanh đen ướt, buộc miệng, không chữ số"
-  },
-  {
-   "id": "japan_flag_icon",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "lá cờ Nhật cắm trên cán nhỏ, bay nhẹ"
-  },
-  {
-   "id": "korea_flag_icon",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "lá cờ Hàn Quốc (태극기) cắm trên cán nhỏ, bay nhẹ"
-  },
-  {
-   "id": "china_flag_icon",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "lá cờ Trung Quốc cắm trên cán nhỏ, bay nhẹ"
-  },
-  {
-   "id": "calendar_draw",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "lịch bóc treo tường, các ô ngày trống (không số), một mũi tên đỏ đẩy ô đánh dấu sang phải"
+   "id": "bg_laver_rafts_dawn",
+   "kind": "background",
+   "source": "stock",
+   "query": "seaweed farm buoys sunrise sea",
+   "brief": "bè nuôi rong và phao tròn trên biển lúc bình minh, mặt nước phản chiếu cam vàng",
+   "plain": true
   },
   {
    "id": "gears_three",
@@ -4566,10 +4546,117 @@
    "brief": "ba bánh răng ăn khớp nhau màu cam, vàng, xanh, bánh giữa có hình lá rong"
   },
   {
+   "id": "bg_idea_price_arrows",
+   "kind": "background",
+   "source": "draw",
+   "brief": "hình ý tưởng: bản đồ thế giới phẳng màu nhạt, các mũi tên tàu hàng từ Hàn Quốc sang Nhật, Trung Quốc, Thái Lan, Nga; mũi tên giá màu đỏ đi lên; không chữ số"
+  },
+  {
+   "id": "china_flag_icon",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "lá cờ Trung Quốc cắm trên cán nhỏ, bay nhẹ"
+  },
+  {
+   "id": "thermometer",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "nhiệt kế thủy tinh cột đỏ dâng cao"
+  },
+  {
+   "id": "calendar_draw",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "lịch bóc treo tường, các ô ngày trống (không số), một mũi tên đỏ đẩy ô đánh dấu sang phải"
+  },
+  {
+   "id": "bg_cargo_ship_loading",
+   "kind": "background",
+   "source": "stock",
+   "query": "container ship loading crane",
+   "brief": "tàu container đang được xếp hàng ở bến, cần cẩu chuyển container, chiều muộn",
+   "plain": true
+  },
+  {
+   "id": "gim_processing_plant",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "dried seaweed processing plant",
+   "brief": "nhà máy chế biến rong biển khô: lá rong vuông chạy trên băng chuyền",
+   "plain": true
+  },
+  {
+   "id": "bg_research_desk",
+   "kind": "background",
+   "source": "stock",
+   "query": "documents charts desk research",
+   "brief": "bàn làm việc có tài liệu, biểu đồ in trên giấy, kính và bút; chữ nhỏ không đọc được"
+  },
+  {
+   "id": "balance_scale",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "brass balance scale",
+   "brief": "cân đĩa hai bên kiểu cổ bằng đồng",
+   "plain": true
+  },
+  {
+   "id": "bg_gim_factory_line",
+   "kind": "background",
+   "source": "stock",
+   "brief": "dây chuyền nhà máy chế biến rong biển: băng chuyền chạy với những lá rong đen vuông, công nhân chỉ thấy tay/quay lưng",
+   "query": "dried seaweed factory line",
+   "plain": true
+  },
+  {
+   "id": "factory_icon",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "xưởng nhỏ mái răng cưa, ống khói, tấm biển '김' trên cửa, vài lá rong vuông phơi bên cạnh"
+  },
+  {
    "id": "parallel_lines_chart",
    "kind": "sticker",
    "source": "draw",
    "brief": "bảng biểu đồ nhỏ: hai đường xanh và đỏ đi lên song song, không số trên trục"
+  },
+  {
+   "id": "bg_korea_coast_sea",
+   "kind": "background",
+   "source": "stock",
+   "query": "coast waves rocks aerial",
+   "brief": "bờ biển đá với sóng vỗ, biển xanh dưới nắng, nhìn từ trên cao",
+   "plain": true
+  },
+  {
+   "id": "bg_summer_sea_heat",
+   "kind": "background",
+   "source": "stock",
+   "query": "hot summer sea sun glare",
+   "brief": "biển mùa hè nắng gắt, mặt nước lấp lánh chói, không khí oi, đường chân trời mờ",
+   "plain": true
+  },
+  {
+   "id": "clip_seaweed_underwater",
+   "kind": "clip",
+   "source": "stock",
+   "query": "nori seaweed nets close up winter sea",
+   "plain": true,
+   "brief": "video <6 s: lá rong biển nori (김) mỏng xanh đen bám trên lưới/dây nuôi ở biển mùa đông, cận cảnh; CHỈ nhận cảnh có rong nori trên lưới hoặc dây, không nhận tảo bẹ (kelp) hay rong lớn khác; nếu không có thì bỏ clip, dùng polaroid laver_on_ropes + note '찬물에서 크는\\n겨울 바다풀'"
+  },
+  {
+   "id": "bg_laver_nets_sea",
+   "kind": "background",
+   "source": "stock",
+   "query": "seaweed farming nets sea surface",
+   "brief": "lưới nuôi rong (김발) căng trên mặt biển giữa các cọc/phao, cận cảnh mặt nước",
+   "plain": true
+  },
+  {
+   "id": "laver_seeding_nets",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "lưới nuôi rong căng trên khung, người cài bào tử (chỉ thấy tay/người nhỏ)"
   },
   {
    "id": "jeonnam_map",
@@ -4578,10 +4665,88 @@
    "brief": "bản đồ nhỏ bờ biển Jeollanam-do nhiều đảo, vùng biển tô cam ấm, chữ '전남'"
   },
   {
+   "id": "bg_laver_harvest_winter",
+   "kind": "background",
+   "source": "stock",
+   "query": "seaweed harvest boat winter",
+   "brief": "thuyền thu hoạch rong biển mùa đông, máy kéo lưới rong lên thuyền, chỉ thấy người nhỏ/quay lưng",
+   "plain": true
+  },
+  {
+   "id": "clip_laver_harvest",
+   "kind": "clip",
+   "source": "stock",
+   "query": "seaweed harvest boat nets winter",
+   "plain": true,
+   "brief": "video <6 s: thuyền thu hoạch rong biển kéo lưới rong lên, nước nhỏ giọt; người nhỏ/quay lưng"
+  },
+  {
    "id": "heat_warning_sign",
    "kind": "sticker",
    "source": "draw",
    "brief": "biển cảnh báo tam giác đỏ có nhiệt kế và sóng, chữ '고수온 특보'"
+  },
+  {
+   "id": "fisher_hands_laver",
+   "kind": "polaroid",
+   "source": "stock",
+   "brief": "đôi tay đeo găng cao su nâng một nắm rong biển tươi vừa vớt",
+   "query": "gloved hands holding fresh seaweed",
+   "plain": true
+  },
+  {
+   "id": "laver_harvest_boat",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "boat full harvested seaweed",
+   "brief": "thuyền nhỏ đầy rong biển tươi vừa thu hoạch, người xa/quay lưng",
+   "plain": true
+  },
+  {
+   "id": "bg_stormy_sea",
+   "kind": "background",
+   "source": "stock",
+   "query": "stormy sea dark waves",
+   "brief": "biển tối sầm trước bão, sóng lớn, mây đen nặng",
+   "plain": true
+  },
+  {
+   "id": "bg_empty_harbor_boats",
+   "kind": "background",
+   "source": "stock",
+   "query": "quiet harbor moored fishing boats",
+   "brief": "bến cảng cá vắng lặng, thuyền nhỏ neo im, không người, chiều xám",
+   "plain": true
+  },
+  {
+   "id": "empty_boats_harbor",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "empty fishing boats moored harbor",
+   "brief": "thuyền gỗ nhỏ neo im lìm ở bến vắng, không người",
+   "plain": true
+  },
+  {
+   "id": "rough_sea_waves",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "rough sea waves crashing",
+   "brief": "sóng biển dữ dội đập mạnh, bầu trời xám",
+   "plain": true
+  },
+  {
+   "id": "bg_idea_bottleneck",
+   "kind": "background",
+   "source": "draw",
+   "brief": "hình ý tưởng: núi rong tươi (물김) xanh đen đổ vào một cái phễu lớn có cổ rất hẹp, phía dưới vài lá rong khô vuông rơi ra; nền xưởng mờ"
+  },
+  {
+   "id": "bg_seaweed_buoys_sea",
+   "kind": "background",
+   "source": "stock",
+   "query": "aquaculture buoys calm sea",
+   "brief": "hàng phao nuôi trồng thủy sản nổi trên biển yên, cận cảnh trung bình, sóng nhẹ",
+   "plain": true
   },
   {
    "id": "soccer_field_icon",
@@ -4590,10 +4755,34 @@
    "brief": "sân bóng đá nhìn từ trên xuống, cỏ sọc xanh, khung thành trắng"
   },
   {
-   "id": "factory_icon",
-   "kind": "sticker",
+   "id": "bg_gim_processing_machine",
+   "kind": "background",
+   "source": "stock",
+   "brief": "máy chế biến rong khô: các tấm lá rong vuông được ép, sấy, chạy qua máy; tiếng máy",
+   "query": "seaweed sheet processing machine conveyor",
+   "plain": true
+  },
+  {
+   "id": "clip_gim_drying",
+   "kind": "clip",
+   "source": "stock",
+   "query": "seaweed sheets processing machine drying",
+   "plain": true,
+   "brief": "video <6 s: máy chế biến rong biển khô: tấm rong vuông chạy qua băng chuyền/khung sấy; chỉ thấy tay"
+  },
+  {
+   "id": "small_gim_workshop",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "small seaweed processing workshop",
+   "brief": "xưởng chế biến rong biển nhỏ, máy cũ, tấm rong vuông, không gian chật",
+   "plain": true
+  },
+  {
+   "id": "bottleneck_funnel",
+   "kind": "scene",
    "source": "draw",
-   "brief": "xưởng nhỏ mái răng cưa, ống khói, tấm biển '김' trên cửa, vài lá rong vuông phơi bên cạnh"
+   "brief": "phễu lớn: phía trên núi rong tươi từ thuyền đổ vào, cổ phễu hẹp có một xưởng nhỏ, phía dưới chỉ vài bó rong khô ra tới bàn ăn"
   },
   {
    "id": "door_narrow",
@@ -4608,10 +4797,24 @@
    "brief": "hai mũi tên: mũi tên đỏ đi lên to dài, mũi tên xanh đi xuống nhỏ ngắn"
   },
   {
-   "id": "dosirak_gim_pack",
-   "kind": "sticker",
+   "id": "bg_traditional_market",
+   "kind": "background",
    "source": "draw",
-   "brief": "dải các gói 도시락김 nhỏ nối nhau treo trên móc, bao bì xanh lá chữ '도시락김', nhãn hiệu tưởng tượng"
+   "brief": "phố chợ truyền thống có mái che, các sạp hàng đồ khô, người đi xa mờ; không thẻ giá, không bảng giá, không chữ số nhìn thấy"
+  },
+  {
+   "id": "door_wide_narrow",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "hai cánh cửa cạnh nhau: cửa trái rộng có mũi tên giá đỏ đi lên lao qua dễ dàng, cửa phải hẹp có mũi tên xanh đi xuống bị kẹt"
+  },
+  {
+   "id": "fishing_boat",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "small fishing boat isolated",
+   "brief": "thuyền đánh cá nhỏ màu trắng-xanh, nhìn ngang, nguyên chiếc",
+   "plain": true
   },
   {
    "id": "brand_gim_box",
@@ -4620,10 +4823,32 @@
    "brief": "hộp quà 조미김 sang trọng của một hãng lớn (nhãn tưởng tượng, không logo thật), xếp nhiều gói bên trong, chữ '조미김'"
   },
   {
+   "id": "bg_idea_scale",
+   "kind": "background",
+   "source": "draw",
+   "brief": "hình ý tưởng: cán cân lớn hai đĩa trên nền giấy kem, một đĩa là thùng hàng xuất khẩu, đĩa kia là gói rong biển, cân gần thăng bằng"
+  },
+  {
    "id": "stop_sign_export",
    "kind": "sticker",
    "source": "draw",
    "brief": "biển tròn đỏ chặn đường với chữ '수출 금지?' và hình thùng hàng gạch chéo"
+  },
+  {
+   "id": "bg_cold_storage_warehouse",
+   "kind": "background",
+   "source": "stock",
+   "query": "cold storage warehouse pallets",
+   "brief": "kho lạnh lớn với kệ pallet cao, hơi lạnh, đèn trắng",
+   "plain": true
+  },
+  {
+   "id": "warehouse_inspection",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "warehouse inspection clipboard hands",
+   "brief": "tay cầm bảng kẹp hồ sơ kiểm tra hàng hóa trong kho, thùng hàng phía sau",
+   "plain": true
   },
   {
    "id": "tariff_down",
@@ -4638,147 +4863,18 @@
    "brief": "nhãn sau gói rong biển Hàn với dòng chữ '원산지: 국산' nổi bật, kính lúp nhỏ chỉ vào"
   },
   {
+   "id": "bg_food_lab",
+   "kind": "background",
+   "source": "stock",
+   "query": "food laboratory testing samples",
+   "brief": "phòng thí nghiệm thực phẩm: ống nghiệm, pipet, tay đeo găng; không thấy mặt",
+   "plain": true
+  },
+  {
    "id": "recall_notice",
    "kind": "sticker",
    "source": "draw",
    "brief": "tờ thông báo thu hồi màu đỏ trắng, chữ '회수' lớn, hình gói rong nhỏ"
-  },
-  {
-   "id": "discount_sign",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "biển treo siêu thị Hàn chữ '수산물 할인 행사' đỏ vàng, hình cá và lá rong, không số"
-  },
-  {
-   "id": "gim_gift_set",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "hộp quà rong biển 설 선물 gói vải 보자기 đỏ, nơ thắt, chữ '김 선물세트'"
-  },
-  {
-   "id": "gim_name_scroll",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "cuộn giấy cổ mở ra với chữ '김' viết bút lông lớn, bên cạnh một lá rong đen"
-  },
-  {
-   "id": "comment_bubbles",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "ba bong bóng bình luận màu, hai bóng có chữ 'A' và 'B' lớn"
-  },
-  {
-   "id": "subscribe_like",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "nút đỏ '구독' và biểu tượng ngón tay cái thích, chuông thông báo"
-  },
-  {
-   "id": "korean_meal_table",
-   "kind": "polaroid",
-   "source": "stock",
-   "query": "korean home meal rice side dishes seaweed",
-   "brief": "mâm cơm gia đình: chén cơm trắng, canh, vài món phụ, lá rong khô trên đĩa nhỏ, nhìn từ trên"
-  },
-  {
-   "id": "gim_toasting_green",
-   "kind": "polaroid",
-   "source": "stock",
-   "query": "toasting seaweed over flame",
-   "brief": "lá rong khô được hơ nướng trên lửa/vỉ, đổi màu xanh, chỉ thấy tay",
-   "plain": true
-  },
-  {
-   "id": "fishing_village",
-   "kind": "polaroid",
-   "source": "stock",
-   "query": "small fishing village coast houses boats",
-   "brief": "làng chài nhỏ ven biển với thuyền gỗ và nhà thấp",
-   "plain": true
-  },
-  {
-   "id": "traditional_market_seaweed",
-   "kind": "polaroid",
-   "source": "stock",
-   "query": "market stall dried seaweed",
-   "brief": "sạp chợ bán rong biển khô xếp thành chồng, người bán chỉ thấy tay",
-   "plain": true
-  },
-  {
-   "id": "laver_on_ropes",
-   "kind": "polaroid",
-   "source": "stock",
-   "query": "seaweed growing on ropes",
-   "brief": "rong biển xanh đen mọc dày bám trên dây/lưới dưới mặt nước lạnh",
-   "plain": true
-  },
-  {
-   "id": "laver_seeding_nets",
-   "kind": "polaroid",
-   "source": "draw",
-   "brief": "lưới nuôi rong căng trên khung, người cài bào tử (chỉ thấy tay/người nhỏ)"
-  },
-  {
-   "id": "fisher_hands_laver",
-   "kind": "polaroid",
-   "source": "draw",
-   "brief": "đôi tay đeo găng cao su nâng một nắm rong biển tươi vừa vớt"
-  },
-  {
-   "id": "rough_sea_waves",
-   "kind": "polaroid",
-   "source": "stock",
-   "query": "rough sea waves crashing",
-   "brief": "sóng biển dữ dội đập mạnh, bầu trời xám",
-   "plain": true
-  },
-  {
-   "id": "laver_harvest_boat",
-   "kind": "polaroid",
-   "source": "stock",
-   "query": "boat full harvested seaweed",
-   "brief": "thuyền nhỏ đầy rong biển tươi vừa thu hoạch, người xa/quay lưng",
-   "plain": true
-  },
-  {
-   "id": "gim_drying_racks",
-   "kind": "polaroid",
-   "source": "stock",
-   "query": "seaweed sheets drying racks",
-   "brief": "các tấm rong biển vuông đang phơi trên khung/mành tre ngoài trời",
-   "plain": true
-  },
-  {
-   "id": "small_gim_workshop",
-   "kind": "polaroid",
-   "source": "stock",
-   "query": "small seaweed processing workshop",
-   "brief": "xưởng chế biến rong biển nhỏ, máy cũ, tấm rong vuông, không gian chật",
-   "plain": true
-  },
-  {
-   "id": "gim_processing_plant",
-   "kind": "polaroid",
-   "source": "stock",
-   "query": "dried seaweed processing plant",
-   "brief": "nhà máy chế biến rong biển khô: lá rong vuông chạy trên băng chuyền",
-   "plain": true
-  },
-  {
-   "id": "empty_boats_harbor",
-   "kind": "polaroid",
-   "source": "stock",
-   "query": "empty fishing boats moored harbor",
-   "brief": "thuyền gỗ nhỏ neo im lìm ở bến vắng, không người",
-   "plain": true
-  },
-  {
-   "id": "warehouse_inspection",
-   "kind": "polaroid",
-   "source": "stock",
-   "query": "warehouse inspection clipboard hands",
-   "brief": "tay cầm bảng kẹp hồ sơ kiểm tra hàng hóa trong kho, thùng hàng phía sau",
-   "plain": true
   },
   {
    "id": "heavy_rain_sea",
@@ -4797,54 +4893,90 @@
    "plain": true
   },
   {
-   "id": "gim_in_pan",
-   "kind": "polaroid",
+   "id": "microplastics",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "các hạt vi nhựa nhiều màu trên đầu ngón tay"
+  },
+  {
+   "id": "gim_gift_set",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hộp quà rong biển 설 선물 gói vải 보자기 đỏ, nơ thắt, chữ '김 선물세트'"
+  },
+  {
+   "id": "bg_kitchen_cupboard",
+   "kind": "background",
    "source": "stock",
-   "query": "seaweed sheet frying pan",
-   "brief": "lá rong khô đặt trong chảo nóng trên bếp, đũa lật lá rong",
+   "query": "kitchen pantry cupboard shelves",
+   "brief": "tủ bếp mở với các hũ, hộp đồ khô xếp trên kệ",
    "plain": true
   },
   {
-   "id": "discarded_laver",
+   "id": "gim_drying_racks",
    "kind": "polaroid",
-   "source": "draw",
-   "brief": "bến cảng Hàn: hàng chục bao lưới rong tươi bị bỏ đống, xe tải nhỏ đổ rong xuống — cảnh không có cảnh quay khớp"
+   "source": "stock",
+   "query": "seaweed sheets drying racks",
+   "brief": "các tấm rong biển vuông đang phơi trên khung/mành tre ngoài trời",
+   "plain": true
   },
   {
-   "id": "king_injo_tasting",
-   "kind": "scene",
+   "id": "discount_sign",
+   "kind": "sticker",
    "source": "draw",
-   "brief": "vua Joseon (Injo) mặc long bào đỏ ngồi trước mâm cơm, gắp miếng rong đen nếm thử, người dân chài cúi chào bên cạnh, cung điện Hàn xưa — kiểu tranh kể chuyện"
+   "brief": "biển treo siêu thị Hàn chữ '수산물 할인 행사' đỏ vàng, hình cá và lá rong, không số"
   },
   {
-   "id": "jeongok_couple_table",
-   "kind": "scene",
-   "source": "draw",
-   "brief": "bà 정옥 (bà cụ Hàn 72 tuổi, tóc bạc ngắn uốn nhẹ, áo khoác chần bông đỏ đô, khăn len kem quàng cổ, kính gọng tròn) và ông chồng tóc bạc áo len nâu ngồi ăn cơm trong căn hộ nhỏ, đĩa rong biển giữa bàn, ánh sáng ấm"
+   "id": "bg_modern_kitchen_pan",
+   "kind": "background",
+   "source": "stock",
+   "query": "frying pan gas stove kitchen",
+   "brief": "chảo đặt trên bếp gas lửa xanh trong bếp gia đình, hơi nóng bốc nhẹ",
+   "plain": true
   },
   {
-   "id": "floor_price_plank",
-   "kind": "scene",
+   "id": "airtight_container",
+   "kind": "sticker",
    "source": "draw",
-   "brief": "ý tưởng 바닥값: một quả bóng giá đỏ rơi xuống rồi bật trên tấm ván gỗ dày, dưới ván là sóng biển và tàu hàng nâng tấm ván lên; không chữ số"
+   "brief": "hộp nhựa kín nắp khóa bốn cạnh đựng lá rong khô, có gói hút ẩm nhỏ bên trong"
   },
   {
-   "id": "door_wide_narrow",
-   "kind": "scene",
+   "id": "freezer_drawer",
+   "kind": "sticker",
    "source": "draw",
-   "brief": "hai cánh cửa cạnh nhau: cửa trái rộng có mũi tên giá đỏ đi lên lao qua dễ dàng, cửa phải hẹp có mũi tên xanh đi xuống bị kẹt"
+   "brief": "ngăn tủ đông mở ra, đồ đông lạnh gói kín bên trong"
   },
   {
-   "id": "bottleneck_funnel",
-   "kind": "scene",
+   "id": "bg_jeongok_kitchen",
+   "kind": "background",
    "source": "draw",
-   "brief": "phễu lớn: phía trên núi rong tươi từ thuyền đổ vào, cổ phễu hẹp có một xưởng nhỏ, phía dưới chỉ vài bó rong khô ra tới bàn ăn"
+   "brief": "bếp căn hộ của bà 정옥: bếp gas, chảo, kệ có chai dầu tía tô, hũ muối, cửa sổ nhìn ra phố Hàn, ánh sáng ấm"
   },
   {
-   "id": "grandkids_kimbap",
-   "kind": "scene",
+   "id": "clip_pan_toasting",
+   "kind": "clip",
+   "source": "stock",
+   "query": "toasting seaweed frying pan chopsticks",
+   "plain": true,
+   "brief": "video <6 s: lá rong khô đặt trong chảo nóng trên bếp gas, đũa lật lá rong; chỉ thấy tay"
+  },
+  {
+   "id": "char_jeongok_cook",
+   "kind": "character",
    "source": "draw",
-   "brief": "bà 정옥 (bà cụ Hàn 72 tuổi, tóc bạc ngắn uốn nhẹ, áo khoác chần bông đỏ đô, khăn len kem quàng cổ, kính gọng tròn) cùng hai đứa cháu nhỏ quanh bàn cuộn kimbap, bọn trẻ cười, đĩa kimbap đầy, ánh nắng cuối tuần"
+   "brief": "박정옥 할머니 (bà cụ Hàn 72 tuổi, tóc bạc ngắn uốn nhẹ, áo khoác chần bông đỏ đô, khăn len kem quàng cổ, kính gọng tròn) đeo thêm tạp dề kem, tay cầm chổi nhỏ quét dầu lên lá rong khô, mỉm cười mãn nguyện"
+  },
+  {
+   "id": "comment_bubbles",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "ba bong bóng bình luận màu, hai bóng có chữ 'A' và 'B' lớn"
+  },
+  {
+   "id": "subscribe_like",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "nút đỏ '구독' và biểu tượng ngón tay cái thích, chuông thông báo"
   },
   {
    "id": "thumb_gim_bundle",
@@ -4852,6 +4984,18 @@
    "source": "draw",
    "size": "1280x450",
    "brief": "Một cảnh liền duy nhất, ánh nắng ấm buổi sáng chiếu qua cửa sổ bếp Hàn Quốc: nhân vật chính là MỘT xấp rong biển khô (마른김) màu đen xanh bóng, xếp chồng dày, buộc dây kiểu một bó 100 lá, to chiếm hơn 1/3 khung hình, đặt giữa-phải trên mặt bàn gỗ. Gắn trên xấp rong là một thẻ giá đỏ thật to (không có chữ số). Bên trái, bàn tay một bà cụ (tay áo chần bông đỏ đô) cầm chổi nhỏ đang quét dầu tía tô lên một lá rong, cạnh đó hũ muối và vỉ nướng nhỏ; chỉ thấy tay, không thấy mặt buồn. Nền mờ: cửa sổ nhìn ra biển xanh có các hàng cọc lưới nuôi rong. Không chia đôi trước/sau, không ảnh ghép, không mũi tên. Màu bão hòa, tương phản mạnh, dễ nhận ra ở cỡ 160px, không có chữ."
+  },
+  {
+   "id": "price_down_stop",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "mũi tên đỏ dày đi xuống rồi dừng lại, đầu mũi tên chạm lên một tấm ván gỗ dày nằm ngang (ván màu nâu ấm), ý 'giá rơi nhưng dừng trên ván'; không chữ, không chữ số"
+  },
+  {
+   "id": "rice_seaweed_hands",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "cận cảnh bàn tay cầm thìa cơm trắng gói trong lá rong biển khô (김), bàn ăn gia đình Hàn, ánh sáng ấm; không nhãn mác"
   }
  ]
 }

@@ -91,7 +91,9 @@
      "text": "그리고 지금까지 거의 내려오지 않았습니다.",
      "vi": "Và đến giờ gần như vẫn chưa hạ xuống.",
      "facts": [
-      "f46"
+      "f46",
+      "f49",
+      "f50"
      ]
     },
     {
@@ -1375,9 +1377,9 @@
     },
     {
      "id": "s07-26",
-     "text": "이달 시세 조사로는 열 장에 1,438원이에요.",
-     "tts": "이달 시세 조사로는 열 장에 천사백삼십팔 원이에요.",
-     "vi": "Theo khảo sát giá tháng này, 10 lá là 1.438 won.",
+     "text": "이달 10일 시세 조사로는 열 장에 1,438원이에요.",
+     "tts": "이달 십 일 시세 조사로는 열 장에 천사백삼십팔 원이에요.",
+     "vi": "Theo khảo sát giá ngày 10 tháng này, 10 lá là 1,438 won.",
      "facts": [
       "f49"
      ]
@@ -1403,14 +1405,23 @@
     },
     {
      "id": "s07-29",
-     "text": "물가와 인건비가 함께 오른 것도 한몫했다고 정부는 설명해요.",
-     "vi": "Chính phủ giải thích vật giá và chi phí nhân công cùng tăng cũng góp phần.",
+     "text": "1년 전 이맘때보다는 오히려 조금 비싸고요.",
+     "tts": "일 년 전 이맘때보다는 오히려 조금 비싸고요.",
+     "vi": "Còn so với cùng kỳ năm ngoái thì thậm chí đắt hơn một chút.",
+     "facts": [
+      "f49"
+     ]
+    },
+    {
+     "id": "s07-30",
+     "text": "정부 정책 방송도, 물가와 인건비가 오른 게 한몫했다고 전했어요.",
+     "vi": "Bản tin của kênh chính sách chính phủ (KTV) cũng nói giá cả và tiền công tăng đã góp một phần.",
      "facts": [
       "f75"
      ]
     },
     {
-     "id": "s07-30",
+     "id": "s07-31",
      "text": "지난 2년 김값은, 오르는 문은 넓고 내려오는 문은 좁았습니다.",
      "vi": "Hai năm qua, giá rong biển: cửa đi lên thì rộng, cửa đi xuống thì hẹp.",
      "facts": [
@@ -1421,13 +1432,13 @@
      "tts": "지난 이 년 김값은, 오르는 문은 넓고 내려오는 문은 좁았습니다."
     },
     {
-     "id": "s07-31",
+     "id": "s07-32",
      "text": "이게 바닥값의 세 번째 톱니예요.",
      "vi": "Đây là bánh răng thứ ba của giá sàn.",
      "facts": []
     },
     {
-     "id": "s07-32",
+     "id": "s07-33",
      "text": "그렇다면 이 사이에서 웃는 사람은 누구일까요?",
      "vi": "Vậy ai là người mỉm cười giữa chuyện này?",
      "facts": []
@@ -1849,15 +1860,23 @@
     },
     {
      "id": "s10-14",
-     "text": "정부도 2028년까지 한 해 마른김의 약 30%를 보관할 창고를 늘린답니다.",
-     "tts": "정부도 이천이십팔 년까지 한 해 마른김의 약 삼십 퍼센트를 보관할 창고를 늘린답니다.",
-     "vi": "Chính phủ cũng nói sẽ mở rộng kho chứa khoảng 30% sản lượng rong khô mỗi năm đến 2028.",
+     "text": "정부는 2028년까지 한 해 마른김의 약 30%를 보관할 창고를 늘릴 계획입니다.",
+     "tts": "정부는 이천이십팔 년까지 한 해 마른김의 약 삼십 퍼센트를 보관할 창고를 늘릴 계획입니다.",
+     "vi": "Chính phủ dự kiến đến 2028 mở rộng kho chứa được khoảng 30% lượng 마른김 sản xuất mỗi năm.",
      "facts": [
       "f47"
      ]
     },
     {
      "id": "s10-15",
+     "text": "마른김을 정부 비축 품목에 넣는 것도 추진하고 있고요.",
+     "vi": "Và cũng đang xúc tiến đưa 마른김 vào danh mục dự trữ của nhà nước.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s10-16",
      "text": "풍년에 쌓아 두고 흉년에 푸는, 그런 바닥 받침이 되길 바랍니다.",
      "vi": "Mong rằng đó sẽ là tấm đệm: năm được mùa thì trữ, năm mất mùa thì xả ra.",
      "facts": []
