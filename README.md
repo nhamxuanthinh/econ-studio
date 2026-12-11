@@ -108,7 +108,7 @@ copy .env.example .env                                                       # r
 
 Các khâu: `econ-researcher` (số liệu có nguồn) → `econ-scriptwriter` (kịch bản + tiêu đề/thumbnail) →
 `econ-reviewer` (tự duyệt, kiểm nguồn, tối đa 3 vòng) → `econ-visual-director` (thẻ đồ hoạ từng câu)
-→ `econ-footage` (video/ảnh free license từ Pexels, Pixabay; giấy phép ghi ở `licenses.json`) và
+→ `econ-footage` (video/ảnh free license từ Pexels, Pixabay; giấy phép ghi ở `licenses/`) và
 `econ-illustrator` (vẽ SVG cho nhân vật và vật có chữ) → TTS ai33 → render (Playwright vẽ lớp thẻ trong suốt, ffmpeg ghép lên nền video). Mỗi khâu có cổng kiểm tra
 cứng `python -m studio check`. Luật chung: `.claude/skills/econ-video/references/`; luật riêng từng
 ngôn ngữ: `references/lang-ko.md`, `lang-ja.md`. Thêm thị trường mới = thêm một mục trong

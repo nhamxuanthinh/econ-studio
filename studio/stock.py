@@ -3,7 +3,7 @@
   stock/cand/<asset>.json   ứng viên lần tìm gần nhất (đánh số 1..n)
   stock/cand/<asset>.jpg    ảnh lưới ứng viên có số, để agent nhìn và chọn
   assets/<asset>.mp4|.jpg|.png   file đã xử lý (video nền 1920x1080 không tiếng; ảnh; sticker tách nền)
-  licenses.json             {asset: {provider, source_id, page_url, author, author_url, license, license_url, query, file}}
+  licenses/<asset>.json     {provider, source_id, page_url, author, author_url, license, license_url, query, file}}
 
 Key: PEXELS_API_KEY, PIXABAY_API_KEY trong .env. Cả hai cho dùng thương mại, không bắt buộc ghi công;
 cấm dùng ảnh người nhận diện được trong ngữ cảnh tiêu cực/sai lệch và cấm bán lại nguyên file.
@@ -173,12 +173,19 @@ def _contact_sheet(cands: list[dict], out: Path, client) -> Path:
 # Chọn + xử lý
 # --------------------------------------------------------------------------- #
 def licenses(slug: str) -> dict:
-    f = project.pdir(slug) / "licenses.json"
-    return json.loads(f.read_text(encoding="utf-8")) if f.is_file() else {}
+    """Mỗi asset một file licenses/<asset>.json (nhiều agent chọn song song không đè nhau)."""
+    d = project.pdir(slug) / "licenses"
+    return {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted(d.glob("*.json"))} if d.is_dir() else {}
 
 
 def _save_licenses(slug: str, lic: dict) -> None:
-    project.save(slug, "licenses.json", lic)
+    d = project.pdir(slug) / "licenses"
+    d.mkdir(parents=True, exist_ok=True)
+    for f in d.glob("*.json"):
+        if f.stem not in lic:
+            f.unlink()
+    for k, v in lic.items():
+        (d / f"{k}.json").write_text(json.dumps(v, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 0.0) -> Path:
@@ -207,14 +214,15 @@ def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 
     else:
         out = adir / f"{asset}.{'png' if cutout else 'jpg'}"
         process_photo(raw, out, cutout)
-    lic = licenses(slug)
     name, url = LICENSES[x["provider"]]
-    lic[asset] = {"provider": x["provider"], "source_id": x["source_id"], "page_url": x["page_url"],
+    rec = {"provider": x["provider"], "source_id": x["source_id"], "page_url": x["page_url"],
                   "author": x["author"], "author_url": x.get("author_url", ""),
                   "license": x.get("license_name") or name, "license_url": x.get("license_url") or url,
                   "attribution": x.get("attribution", ""), "upstream": x.get("upstream", ""),
                   "query": x.get("query", ""), "file": out.name, "kind": x["kind"]}
-    _save_licenses(slug, lic)
+    d = project.pdir(slug) / "licenses"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / f"{asset}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
     return out
 
 

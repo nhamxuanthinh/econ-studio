@@ -37,6 +37,6 @@ A pick passes when:
   fictional or negative role (a "bankrupt farmer", a "greedy dealer"): that breaks the license;
 - a cutout sticker has one clean object with whole edges on the preview.
 
-Done when every id has a file picked through `stock-pick` (it writes `licenses.json`) or is reported
+Done when every id has a file picked through `stock-pick` (it writes `licenses/`) or is reported
 as no-match. Reply with: ids picked (provider, one line on what it shows) and no-match ids with the
-queries you tried. Never write image files or licenses.json yourself.
+queries you tried. Never write image files or licenses/ yourself.
