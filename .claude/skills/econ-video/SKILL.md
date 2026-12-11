@@ -57,8 +57,9 @@ Each stage ends on its gate. Pass the slug in every agent prompt; agents know th
 7. **render** — `studio produce <slug>`. It renders frames, video, thumbnail, upload texts and
    prints QA sheet paths. Look at every sheet and at `upload/thumbnail.jpg` (Read the images).
    Fix what you see: overflowing or overlapping text, an empty or wrong card, a picture that does
-   not match its line, the same frame repeated, footage that shows another country's text or a
-   recognizable face as the story's character. Fix in beats.json (or re-dispatch the footage agent
+   not match its line, the same frame repeated, and any real picture that breaks
+   `references/picture-source.md` (foreign text, a face in a story role, a readable price behind a
+   number line). Fix in beats.json (or re-dispatch the footage agent
    or an illustrator for a bad asset), then `studio produce <slug>` again; unchanged frames are cached. Gate: `verify: OK`
    and sheets that you would publish.
 8. **done** — `studio status <slug> --status done --stage done`.

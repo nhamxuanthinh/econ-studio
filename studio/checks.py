@@ -265,6 +265,13 @@ def beats(slug: str, need_assets: bool = True) -> list[Issue]:
             iss.append(("warn", x.get("id", "?"), "asset stock nên có query (tiếng Anh) để tìm"))
         if x.get("source") == "stock" and x.get("kind") == "character":
             iss.append(("error", x["id"], "nhân vật hư cấu phải vẽ (source draw): không gán ảnh người thật"))
+    srcs = {x["id"]: x.get("source", "draw") for x in b.get("assets", [])}
+    lines_txt = {ln["id"]: ln["text"] for _, ln in _all_lines(sc)}
+    for bt in b.get("beats", []):          # câu có số: hình hiện rõ phải là hình vẽ (ảnh thật có thể mang số khác)
+        if re.search(r"\d", lines_txt.get(bt["line"], "")):
+            for c in bt.get("cards") or []:
+                if c.get("asset") and srcs.get(c["asset"]) == "stock":
+                    iss.append(("error", bt["line"], f"câu có số liệu: '{c['asset']}' phải là hình vẽ, không dùng ảnh thật"))
     share = real_share(slug, b)
     if share is not None and not 0.4 <= share <= 0.8:
         iss.append(("warn", "beats", f"hình thật chiếm {share:.0%} thời lượng nền (nên 50–70%: "

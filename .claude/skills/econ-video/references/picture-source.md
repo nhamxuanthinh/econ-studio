@@ -1,0 +1,72 @@
+# Picture source: real video, real photo, or drawing
+
+The one rule set for choosing where each picture comes from. The visual director decides `source`
+per asset with it, the footage agent judges picks by it, the producer checks the render against it.
+
+Every asset in `beats.json` → `assets` carries `source`:
+- `stock`: free-license video or photo, found and licensed by `econ-footage`;
+- `draw`: SVG drawn by `econ-illustrator`.
+
+## 1. The test, in order
+
+1. **Fit.** The picture shows what the line says. Real or drawn comes second.
+2. **Can a camera film it?** The subject is a generic, present-day thing anyone could shoot (a dairy
+   aisle, cows in a barn, a port, a factory floor, an office, a highway) → real.
+3. **Can it only be drawn?** → drawing:
+   - the fictional characters and anything showing them;
+   - the past or a memory with no matching footage (a 1980s Korean alley, a milkman at the gate);
+   - an object or sign carrying text in the video's language (a Korean milk carton, a price tag,
+     a 우유·유제품 aisle sign, a Korean newspaper, won notes);
+   - a place whose Korean or Japanese look matters to the line (a Korean school's milk program, a
+     Korean meeting with a price chart);
+   - an idea (a one-way road for a price that only rises, gears, scales, a barrier opening).
+4. **Lines that state a number → drawing for every sharp picture.** On a line whose text holds a
+   figure (price, %, tonnes, a year), stickers, polaroids and scenes are drawn: a real photo can
+   carry its own price tag, pack size or quantity that contradicts the narration. The gate rejects
+   a stock card asset on such a line. The blurred background may stay real only when it shows no
+   price, label or countable quantity (a herd, a ship, a road: fine; a priced shelf: draw).
+5. **Near miss = drawing.** A real shot of a neighbour of the subject (milking cups for a milk tank,
+   a generic factory for an ice-cream line, a Western barn for a Korean farm closing) is a no-match.
+   A fitting drawing beats it.
+
+## 2. Video or photo (for a real picture)
+
+- **Video** when the subject moves or lives: animals, machines running, traffic, ships, pouring,
+  crowds far away. It gives the video its pulse.
+- **Photo** when the subject is still or specific: a shelf, a building, a document, a product, a
+  place that has no good clip. The renderer pans it slowly.
+- Aim for about two thirds video, one third photo among real backgrounds.
+
+## 3. Mix per video
+
+- Real pictures carry **50–70% of the background screen time**; drawings the rest.
+- Under 40%, a 20-minute video looks flat and one-coloured. Over 80% usually means shots forced onto
+  lines they do not fit. `studio check <slug> beats` warns outside 40–80%.
+- Change the background every 15–25 s (30–50 background ids for 20 minutes); reuse an id only after
+  a gap. Alternate real and drawn across a section, so neither runs for minutes.
+
+## 4. By asset kind
+
+| kind | default | real when | draw when |
+|---|---|---|---|
+| background | by the test above | generic filmable scene | character's home, the past, Korean-specific place, an idea |
+| sticker | draw | a generic real object, cut out (cow, coins, cheese, ship, truck) | text in the video's language, a specific local package, an icon or idea |
+| character | draw, always | never | always |
+| polaroid | either | a real place or thing shown sharply (backgrounds are blurred): a farm, a port, a shelf | it shows a character or the past |
+| thumb | draw | a real photo of the hero object exists and reads at small size | otherwise |
+
+## 5. Legal limits (never waived)
+
+- Sources: Pixabay and Pexels (their own licenses), Openverse photos under CC0, Public Domain or
+  CC BY only. Nothing from image search, YouTube, news sites or social media.
+- A video is used as an excerpt **under 6 s**: `stock-pick` cuts it to 5.9 s, it plays once, then
+  the background holds its last frame. The gate rejects longer clips.
+- A recognizable face never plays a fictional or negative role (a "bankrupt farmer", a "greedy
+  dealer"); people in real pictures are small, from behind, or hands only.
+- No readable text in another language, no brand logo as the subject, no watermark.
+- Every downloaded file has its record in `licenses/` (written by `stock-pick` only). CC BY credits
+  are printed in the description automatically.
+
+## 6. Without a stock key
+
+`studio doctor` shows no PIXABAY/PEXELS key → every asset is `draw`, and the mix rule is waived.

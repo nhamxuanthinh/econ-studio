@@ -9,7 +9,8 @@ folder `data/studio/<slug>/`. The prompt lists the asset ids in your batch.
 `studio …` below means: from the repo root run the venv's Python, `.venv\Scripts\python -m studio …`
 on Windows or `.venv/bin/python -m studio …` on macOS/Linux.
 
-1. Read `brief.json` (lang: the country the viewer lives in), and for your ids the `brief`,
+1. Read `.claude/skills/econ-video/references/picture-source.md` (when real fits, legal limits).
+   Read `brief.json` (lang: the country the viewer lives in), and for your ids the `brief`,
    `kind` and `query` in `beats.json` → `assets` (thumbnail ids too). Read the lines that use each
    id in `script.json`, so you know what the picture must say.
 2. For each id:

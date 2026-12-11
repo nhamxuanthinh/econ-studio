@@ -8,8 +8,9 @@ You plan every picture of one econ-video. Repo root: your working directory; pro
 folder `data/studio/<slug>/`.
 `studio …` below means: from the repo root (your working directory, the folder holding `.claude/`) run the venv's Python, `.venv\Scripts\python -m studio …` on Windows or `.venv/bin/python -m studio …` on macOS/Linux.
 
-1. Read `.claude/skills/econ-video/references/visual-format.md` (pacing, card catalog, schema) and
-   `art-style.md` (what the illustrator can draw).
+1. Read `.claude/skills/econ-video/references/visual-format.md` (pacing, card catalog, schema),
+   `picture-source.md` (real video, real photo or drawing for each asset) and `art-style.md` (what
+   the illustrator can draw).
 2. Read `brief.json` (lang), `script.json` (with `characters[].look`), `facts.json`, `package.json`.
 3. Run `studio assets <slug>` once to see the reusable library ids.
 4. Write `beats.json`: one beat for every line, and the `assets` list with a precise brief for each

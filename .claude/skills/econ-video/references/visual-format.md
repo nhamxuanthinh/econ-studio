@@ -75,42 +75,15 @@ Two cards side by side: an asset card (sticker/character) plus a data card works
 
 ### Source: real footage or drawing
 
-Each asset carries `source`: `stock` (free-license footage/photo found by `econ-footage`) or `draw`
-(SVG by `econ-illustrator`). The picture must show what the line says; real or drawn comes second.
-
-- **Mix:** real pictures carry 50–70% of the background screen time; drawings carry the rest.
-  Under 40% real, a 20-minute video looks flat; over 80% usually means shots forced onto lines they
-  do not fit.
-- **Real** suits a generic, filmable subject: a dairy aisle, cows in a barn, a container port, a
-  factory floor, an office.
-- **Draw** suits what no stock shot shows exactly: the fictional characters, Korean history or
-  nostalgia (a 1980s alley), objects with Korean text, and ideas (a one-way road for a price that
-  only rises, gears, scales). A fitting drawing beats a near-miss photo.
-
-- **background** → `stock`: a video clip, or a real photo when a photo shows the line better (a
-  specific place, a document, a product shelf); the renderer blurs and darkens both and pans a
-  photo slowly. Aim for roughly two thirds video, one third photo. A stock clip is an excerpt under
-  6 s: it plays once, then the background holds its last frame. Write `query` in
-  English, concrete and filmable: "supermarket dairy aisle", "dairy cows barn morning",
-  "container ship port aerial", "milk bottling factory line". Change background every 15–25 s, so a
-  video needs 30–50 background ids; repeat one only after a gap.
-- **sticker** of a generic real object (cow, coins, tractor, cheese, grain sack) → `stock` photo,
-  cut out. An object carrying text in the video's language (a Korean milk carton, a price tag, a
-  Korean newspaper) → `draw`.
-- **character** (any named, fictional person) → always `draw`. A real stranger's photo must never
-  play the fictional 순자 할머니 or a "struggling farmer".
-- **polaroid** → the way to show a real photo sharply on screen (backgrounds are blurred): use it
-  wherever a real picture illustrates the line — a farm, a factory, a port, a store shelf. `stock`
-  photo for a place or thing ("1980s Seoul street" rarely exists; a "dairy
-  farm aerial" does); `draw` when it shows the fictional character.
-- **thumb** → `stock` photo when a real photo of the hero object exists, else `draw`.
-
-`query` is required for `stock`; the brief still describes what the picture must show.
+Each asset carries `source` (`stock` or `draw`) and, for stock, an English `query` that is concrete
+and filmable ("supermarket dairy aisle", "dairy cows barn morning", "container ship port aerial").
+Choose `source` by `picture-source.md`: it holds the decision test, the mix target, the number-line
+rule and the legal limits.
 
 Kinds and canvases: background 1920×1080 (full scene), sticker 600×600 (single object, transparent
 background), character 500×800 (full body, transparent), polaroid 640×460 (full scene), scene
 1600×900. Reuse ids from `studio/library/` (listed by `python -m studio assets <slug>`) instead of
-redrawing them. Plan 30-50 backgrounds (mostly stock video) and 25-45 other assets per video; each character gets
+redrawing them. Plan 30-50 backgrounds (change every 15-25 s) and 25-45 other assets per video; each character gets
 2-4 poses with ids `char_<id>_<pose>`.
 
 `python -m studio check <slug> beats --draft` until `beats: OK`.

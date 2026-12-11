@@ -150,3 +150,14 @@ def test_stock_license_gate(data, monkeypatch):
     assert any("video chỉ dùng làm nền" in i[2] for i in checks.licenses_issues("v", beats))
     monkeypatch.setattr(stock, "duration", lambda p: 12.0)
     assert any("< 6 s" in i[2] for i in checks.licenses_issues("v", beats))
+
+
+def test_number_line_needs_drawn_picture(data):
+    _write(data, "n", "script.json", {"sections": [{"id": "s01", "kind": "hook", "lines": [
+        {"id": "s01-01", "text": "우유 1리터 3,000원"}, {"id": "s01-02", "text": "목장 풍경"}]}]})
+    _write(data, "n", "facts.json", {"facts": []})
+    _write(data, "n", "beats.json", {"assets": [{"id": "cow", "kind": "sticker", "source": "stock", "query": "cow"}],
+        "beats": [{"line": "s01-01", "cards": [{"type": "sticker", "asset": "cow"}]},
+                  {"line": "s01-02", "cards": [{"type": "sticker", "asset": "cow", "tag": "소"}]}]})
+    errs = [i for i in checks.beats("n", need_assets=False) if "phải là hình vẽ" in i[2]]
+    assert [e[1] for e in errs] == ["s01-01"]
