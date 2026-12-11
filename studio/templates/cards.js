@@ -1,0 +1,96 @@
+// Dựng một khung từ dữ liệu beat. Python gọi: await window.renderBeat(beat) rồi chụp màn hình.
+// beat = { bg: url, topic, source, sub, logo, cards: [card, ...] }  (tối đa 2 thẻ cạnh nhau)
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const mark = m => m === "✓" || m === "o" || m === "ok" ? '<span class="ok">✓</span>' : m === "✕" || m === "x" || m === "no" ? '<span class="no">✕</span>' : esc(m);
+const label = t => t ? `<div class="label">${esc(t)}</div>` : "";
+const TERM_LABEL = { ko: "오늘의 말", ja: "今日のことば" };
+const tilt = i => (i % 2 ? "tilt-r" : "tilt-l");
+
+function arc(pct, r, cx, cy, start, sweep) {
+  const a0 = start * Math.PI / 180, a1 = (start + sweep * pct / 100) * Math.PI / 180;
+  const x0 = cx + r * Math.cos(a0), y0 = cy + r * Math.sin(a0), x1 = cx + r * Math.cos(a1), y1 = cy + r * Math.sin(a1);
+  return `M ${x0} ${y0} A ${r} ${r} 0 ${sweep * pct / 100 > 180 ? 1 : 0} 1 ${x1} ${y1}`;
+}
+
+const CARDS = {
+  stat: (c, i) => `<div class="card stat tape ${tilt(i)}">${label(c.label)}
+      <div class="value">${esc(c.value)}<small>${esc(c.unit)}</small></div>
+      ${c.sub ? `<div class="sub">${esc(c.sub)}</div>` : ""}</div>`,
+
+  vs: (c, i) => `<div>${c.title ? `<div class="vs-title">${label(c.title)}</div>` : ""}
+      <div class="card vs ${tilt(i)}">
+      ${["left", "right"].map(k => { const s = c[k] || {}; return `<div class="side ${k}">
+        <div class="k">${esc(s.label)}</div><div class="v">${esc(s.value)}</div>${s.mark ? `<div class="m">${mark(s.mark)}</div>` : ""}</div>`; }).join('<div class="mid">VS</div>')}
+      </div></div>`,
+
+  donut: (c, i) => { const p = Math.max(0, Math.min(100, +c.value || 0));
+    return `<div class="card ring ${tilt(i)}"><svg viewBox="0 0 340 340">
+      <circle cx="170" cy="170" r="130" fill="none" stroke="#ddd0b8" stroke-width="56"/>
+      ${p >= 99.9 ? '<circle cx="170" cy="170" r="130" fill="none" stroke="#ff7a1a" stroke-width="56"/>' :
+        `<path d="${arc(p, 130, 170, 170, -90, 360)}" fill="none" stroke="#ff7a1a" stroke-width="56"/>`}
+      </svg><div>${label(c.label)}<div class="big">${esc(c.display ?? p + "%")}</div><div class="txt">${esc(c.sub)}</div></div></div>`; },
+
+  gauge: (c, i) => { const p = Math.max(0, Math.min(100, +c.value || 0));
+    return `<div class="card gauge ${tilt(i)}">${label(c.label)}<svg viewBox="0 0 520 300">
+      <path d="${arc(100, 210, 260, 270, 180, 180)}" fill="none" stroke="#ddd0b8" stroke-width="50"/>
+      <path d="${arc(p, 210, 260, 270, 180, 180)}" fill="none" stroke="#ff7a1a" stroke-width="50"/>
+      <line x1="260" y1="270" x2="${260 + 170 * Math.cos(Math.PI * (1 + p / 100))}" y2="${270 + 170 * Math.sin(Math.PI * (1 + p / 100))}" stroke="#2b2622" stroke-width="12" stroke-linecap="round"/>
+      <circle cx="260" cy="270" r="18" fill="#2b2622"/></svg>
+      <div class="ends"><span>${esc(c.left)}</span><span>${esc(c.right)}</span></div></div>`; },
+
+  bars: (c, i) => { const items = c.items || [], max = Math.max(...items.map(x => +x.value || 0), 1);
+    return `<div class="card bars ${tilt(i)}">${label(c.title)}<div class="plot">${items.map(x => `<div class="col">
+      <div class="num">${esc(x.display ?? x.value)}${esc(c.unit || "")}</div>
+      <div class="bar ${x.highlight ? "hi" : ""}" style="height:${Math.max(4, 330 * (+x.value || 0) / max)}px"></div></div>`).join("")}</div>
+      <div class="labs">${items.map(x => `<div>${esc(x.label)}</div>`).join("")}</div></div>`; },
+
+  timeline: (c, i) => `<div class="card timeline ${tilt(i)}">${label(c.title)}${(c.items || []).map(x =>
+      `<div class="row"><div class="when">${esc(x.when)}</div><div class="what">${esc(x.text)}</div></div>`).join("")}</div>`,
+
+  checklist: (c, i) => `<div class="card checklist tape ${tilt(i)}">${label(c.title)}${(c.items || []).map(x =>
+      `<div class="item"><span class="mk">${mark(x.mark || "✓")}</span><span>${esc(x.text)}</span></div>`).join("")}</div>`,
+
+  polaroid: (c, i) => `<div class="polaroid ${tilt(i + 1)}"><img src="${c.src}">
+      <div class="cap">${esc(c.caption)}</div>${c.tag ? `<div class="corner tag">${esc(c.tag)}</div>` : ""}</div>`,
+
+  sticker: (c) => `<div class="sticker ${c.small ? "small" : ""}"><img src="${c.src}">${c.tag ? `<div class="tag">${esc(c.tag)}</div>` : ""}</div>`,
+
+  character: (c) => `<div class="sticker character"><img src="${c.src}"><div class="tags">
+      ${c.name ? `<div class="tag">${esc(c.name)}</div>` : ""}${c.tag ? `<div class="tag dark">${esc(c.tag)}</div>` : ""}</div></div>`,
+
+  note: (c) => `<div class="note">${esc(c.text)}</div>`,
+
+  headline: (c) => `<div class="headline"><div class="outlet">${esc(c.outlet)}</div><div class="t">${esc(c.title)}</div>
+      <div class="d">${esc(c.date)}</div></div>`,
+
+  big: (c) => `<div class="big ${esc(c.color || "")}"><div class="t">${esc(c.text)}</div>${c.sub ? `<div class="s">${esc(c.sub)}</div>` : ""}</div>`,
+
+  term: (c, i) => `<div class="card term ${tilt(i)}"><div class="label">${esc(c.label || TERM_LABEL[document.documentElement.lang] || TERM_LABEL.ko)}</div>
+      <div class="t">${esc(c.term)}</div><div class="g">${esc(c.gloss)}</div></div>`,
+
+  question: (c, i) => `<div class="card question tape ${tilt(i)}"><div class="q">${esc(c.q)}</div><div class="opts">
+      <div class="opt"><b>A</b><span>${esc(c.a)}</span></div><div class="opt"><b>B</b><span>${esc(c.b)}</span></div></div></div>`,
+
+  scene: (c) => `<div class="scene"><img src="${c.src}"></div>`,
+};
+
+window.CARD_TYPES = Object.keys(CARDS);
+
+window.renderBeat = async function (b) {
+  document.getElementById("bgimg").src = b.bg || "";
+  document.documentElement.lang = b.lang || "ko";
+  document.getElementById("topicname").textContent = b.topic || "";
+  document.getElementById("srcline").textContent = b.source || "";
+  document.getElementById("logotext").textContent = b.logo || "";
+  document.getElementById("subtext").textContent = b.sub || "";
+  const layer = document.getElementById("layer");
+  layer.innerHTML = (b.cards || []).map((c, i) => {
+    const f = CARDS[c.type];
+    if (!f) throw new Error("card type lạ: " + c.type);
+    return f(c, i);
+  }).join("");
+  await document.fonts.ready;
+  const imgs = [...document.images].filter(im => im.getAttribute("src"));
+  await Promise.all(imgs.map(im => im.decode().catch(() => { throw new Error("không tải được ảnh: " + im.src); })));
+  return true;
+};

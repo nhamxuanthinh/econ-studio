@@ -1,0 +1,185 @@
+"""CLI: .venv\\Scripts\\python -m studio <lệnh> ...   (chạy từ thư mục v-claude)"""
+from __future__ import annotations
+
+import argparse
+import json
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+from . import checks, langs, package, project, render, tts
+from .config import FONTS, LIBRARY, S
+
+sys.stdout.reconfigure(encoding="utf-8")
+
+
+def _print_issues(what: str, iss) -> bool:
+    errs = [i for i in iss if i[0] == "error"]
+    for lvl, where, msg in iss:
+        print(f"  [{lvl}] {where}: {msg}")
+    print(f"{what}: {'OK' if not errs else f'{len(errs)} lỗi'}" + (f", {len(iss) - len(errs)} cảnh báo" if len(iss) > len(errs) else ""))
+    return not errs
+
+
+def cmd_doctor(a):
+    ok = True
+    for tool in ("ffmpeg", "ffprobe"):
+        found = shutil.which(tool)
+        print(f"{tool}: {found or 'KHÔNG CÓ'}")
+        ok &= bool(found)
+    for f in ("BlackHanSans-Regular.ttf", "NanumPenScript-Regular.ttf", "Jua-Regular.ttf",
+              "DelaGothicOne-Regular.ttf", "Yomogi-Regular.ttf", "ZenMaruGothic-Medium.ttf"):
+        print(f"font {f}: {'ok' if (FONTS / f).is_file() else 'THIẾU'}")
+    try:
+        from playwright.sync_api import sync_playwright
+        with sync_playwright() as pw:
+            render._browser(pw).close()
+        print("chrome/playwright: ok")
+    except Exception as e:  # noqa: BLE001
+        print(f"chrome/playwright: LỖI {e}")
+        ok = False
+    print(f"AI33_API_KEY: {'có' if S.ai33_api_key else 'THIẾU (đặt trong v-claude/.env)'}")
+    need = {it.get("lang", "ko") for it in project.queue() if it["status"] != "done"} or {"ko"}
+    for code, lg in langs.LANGS.items():
+        mark = "" if code in need else " (chưa dùng trong hàng đợi)"
+        print(f"[{code}] STUDIO_VOICE_ID_{code.upper()}: "
+              f"{lg.voice_id or f'THIẾU (python -m studio voices --lang {code})'} | kênh: {lg.channel}{mark}")
+        if code in need:
+            ok &= bool(lg.voice_id)
+    print(f"dữ liệu: {S.data_dir}")
+    ok &= bool(S.ai33_api_key)
+    return 0 if ok else 1
+
+
+def cmd_voices(a):
+    for v in tts.voices(language=langs.get(a.lang).voice_language, provider=a.provider, gender=a.gender):
+        print(json.dumps({k: v.get(k) for k in ("voice_id", "name", "gender", "age", "accent", "description", "preview_url") if k in v}, ensure_ascii=False))
+
+
+def cmd_add(a):
+    added = project.enqueue(Path(a.file), a.lang)
+    print(f"Thêm {len(added)} video vào hàng đợi:")
+    for r in added:
+        print(f"  [{r['lang']}] {r['slug']}: {r['topic']}")
+
+
+def cmd_queue(a):
+    for r in project.queue():
+        print(f"{r['status']:8} {r['stage']:10} {r.get('lang', 'ko')} {r['slug']:40} {r['topic']}" + (f"  !! {r['error']}" if r["error"] else ""))
+
+
+def cmd_next(a):
+    for r in project.queue():
+        if r["status"] in ("pending", "running"):
+            print(json.dumps(r, ensure_ascii=False))
+            return 0
+    print("{}")
+    return 1
+
+
+def cmd_status(a):
+    print(json.dumps(project.set_status(a.slug, status=a.status, stage=a.stage, error=a.error), ensure_ascii=False))
+
+
+def cmd_check(a):
+    ok = True
+    for w in a.what:
+        ok &= _print_issues(w, checks.run(a.slug, w, draft=a.draft))
+    return 0 if ok else 1
+
+
+def cmd_assets(a):
+    b = project.load(a.slug, "beats.json")
+    need = {}
+    for x in b.get("assets", []):
+        need[x["id"]] = x
+    try:
+        for x in project.load(a.slug, "package.json").get("thumbnail", {}).get("image_briefs", []):
+            need[x["id"]] = x
+    except FileNotFoundError:
+        pass
+    used = {bt.get("bg") for bt in b["beats"] if bt.get("bg")} | {c["asset"] for bt in b["beats"] for c in bt.get("cards") or [] if c.get("asset")}
+    try:
+        used |= set(project.load(a.slug, "package.json").get("thumbnail", {}).get("images", []))
+    except FileNotFoundError:
+        pass
+    missing = sorted(u for u in used if not render.asset_path(a.slug, u))
+    undeclared = sorted(u for u in used if u not in need and not render.asset_path(a.slug, u))
+    lib = sorted(p.stem for p in LIBRARY.glob("*.svg")) if LIBRARY.is_dir() else []
+    print(json.dumps({"used": len(used), "missing": missing, "undeclared_missing": undeclared,
+                      "library": lib}, ensure_ascii=False, indent=1))
+    return 0 if not missing else 1
+
+
+def cmd_tts(a):
+    info = tts.synthesize(a.slug, dry=a.dry)
+    print(f"audio {info['duration'] / 60:.1f} phút, {len(info['lines'])} câu, credit {info['credits']}")
+
+
+def cmd_produce(a):
+    """Từ beats + assets + package -> upload/ hoàn chỉnh."""
+    for w in ("script", "beats", "package"):
+        if not _print_issues(w, checks.run(a.slug, w)):
+            return 1
+    if a.dry or not (project.pdir(a.slug) / "audio" / "timeline.json").is_file() or a.retts:
+        cmd_tts(a)
+    print("Render khung hình...")
+    specs = render.frames(a.slug)
+    print(f"  {len(specs)} khung")
+    print("Dựng video...")
+    render.video(a.slug)
+    render.thumbnail(a.slug)
+    package.build(a.slug)
+    sheets = render.sheet(a.slug)
+    print("sheet QA:", ", ".join(str(s) for s in sheets))
+    return cmd_verify(a)
+
+
+def cmd_verify(a):
+    up = project.pdir(a.slug) / "upload"
+    ok = True
+    for f in ("video.mp4", "thumbnail.jpg", "title.txt", "description.txt", "tags.txt", "pinned_comment.txt", "upload.json"):
+        p = up / f
+        print(f"  {f}: {p.stat().st_size:,} B" if p.is_file() else f"  {f}: THIẾU")
+        ok &= p.is_file()
+    if ok:
+        vd = tts.duration(up / "video.mp4")
+        ad = project.load(a.slug, "audio/timeline.json")["duration"]
+        print(f"  video {vd / 60:.2f} phút (audio {ad / 60:.2f})")
+        ok &= abs(vd - ad) < 3
+        from PIL import Image
+        im = Image.open(up / "thumbnail.jpg")
+        ok &= im.size == (1280, 720) and (up / "thumbnail.jpg").stat().st_size < 2_000_000
+        probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_name,width,height",
+                                "-of", "csv=p=0", str(up / "video.mp4")], capture_output=True, text=True).stdout.split()
+        print("  streams:", probe)
+    print("verify:", "OK" if ok else "LỖI")
+    return 0 if ok else 1
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(prog="studio")
+    sp = ap.add_subparsers(dest="cmd", required=True)
+    sp.add_parser("doctor").set_defaults(fn=cmd_doctor)
+    p = sp.add_parser("voices"); p.add_argument("--lang", default="ko", choices=list(langs.LANGS)); p.add_argument("--provider", default="elevenlabs"); p.add_argument("--gender", default=""); p.set_defaults(fn=cmd_voices)
+    p = sp.add_parser("add"); p.add_argument("file"); p.add_argument("--lang", default="ko", choices=list(langs.LANGS), help="ngôn ngữ mặc định nếu file không ghi 'lang:'"); p.set_defaults(fn=cmd_add)
+    sp.add_parser("queue").set_defaults(fn=cmd_queue)
+    sp.add_parser("next").set_defaults(fn=cmd_next)
+    p = sp.add_parser("status"); p.add_argument("slug"); p.add_argument("--status"); p.add_argument("--stage"); p.add_argument("--error"); p.set_defaults(fn=cmd_status)
+    p = sp.add_parser("check"); p.add_argument("slug"); p.add_argument("what", nargs="+", choices=list(checks.ALL)); p.add_argument("--draft", action="store_true", help="chưa có ảnh: bỏ qua kiểm tra file asset"); p.set_defaults(fn=cmd_check)
+    p = sp.add_parser("assets"); p.add_argument("slug"); p.set_defaults(fn=cmd_assets)
+    p = sp.add_parser("preview-assets"); p.add_argument("slug"); p.add_argument("ids", nargs="*"); p.set_defaults(fn=lambda a: print(render.preview_assets(a.slug, a.ids)))
+    p = sp.add_parser("tts"); p.add_argument("slug"); p.add_argument("--dry", action="store_true"); p.set_defaults(fn=cmd_tts)
+    p = sp.add_parser("frames"); p.add_argument("slug"); p.add_argument("--only", nargs="*"); p.set_defaults(fn=lambda a: print(len(render.frames(a.slug, a.only)), "khung"))
+    p = sp.add_parser("sheet"); p.add_argument("slug"); p.set_defaults(fn=lambda a: print("\n".join(map(str, render.sheet(a.slug)))))
+    p = sp.add_parser("thumb"); p.add_argument("slug"); p.set_defaults(fn=lambda a: print(render.thumbnail(a.slug)))
+    p = sp.add_parser("produce"); p.add_argument("slug"); p.add_argument("--dry", action="store_true"); p.add_argument("--retts", action="store_true"); p.set_defaults(fn=cmd_produce)
+    p = sp.add_parser("verify"); p.add_argument("slug"); p.set_defaults(fn=cmd_verify)
+    a = ap.parse_args(argv)
+    rc = a.fn(a)
+    sys.exit(rc or 0)
+
+
+if __name__ == "__main__":
+    main()

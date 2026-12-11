@@ -1,0 +1,152 @@
+/* Hệ hình "scrapbook" bám theo kênh mẫu: nền làm tối + thẻ giấy kem, nhãn vàng, số cam,
+   chữ viết tay, sticker viền trắng, phụ đề trắng trên hộp đen. Khung 1920x1080. */
+@font-face { font-family: "BlackHan"; src: url("../fonts/BlackHanSans-Regular.ttf"); }
+@font-face { font-family: "Pen"; src: url("../fonts/NanumPenScript-Regular.ttf"); }
+@font-face { font-family: "Jua"; src: url("../fonts/Jua-Regular.ttf"); }
+@font-face { font-family: "DelaGothic"; src: url("../fonts/DelaGothicOne-Regular.ttf"); }
+@font-face { font-family: "Yomogi"; src: url("../fonts/Yomogi-Regular.ttf"); }
+@font-face { font-family: "ZenMaru"; src: url("../fonts/ZenMaruGothic-Medium.ttf"); }
+
+:root {
+  --paper: #f7f0e1; --paper2: #efe4cc; --ink: #2b2622; --muted: #6d6256;
+  --yellow: #ffd43b; --orange: #ff7a1a; --red: #e8412c; --green: #3fae5a; --blue: #2f7fd8;
+  --cyan: #33e0ff; --lime: #b6ff3b;
+  /* bộ chữ theo ngôn ngữ: display = số/tiêu đề đậm, hand = viết tay, body = chữ thẻ,
+     sys = phụ đề / dòng nguồn, serif = thẻ tít báo. renderBeat đặt <html lang>. */
+  --display: "BlackHan", sans-serif; --hand: "Pen", cursive; --body: "Jua", "Malgun Gothic", sans-serif;
+  --sys: "Malgun Gothic", sans-serif; --serif: "Batang", "Malgun Gothic", serif;
+}
+:root:lang(ja) {
+  --display: "DelaGothic", sans-serif; --hand: "Yomogi", cursive; --body: "ZenMaru", "Yu Gothic UI", "Meiryo", sans-serif;
+  --sys: "Yu Gothic UI", "Meiryo", sans-serif; --serif: "Yu Mincho", "MS Mincho", serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: #111; }
+#stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; font-family: var(--body); color: var(--ink); }
+
+#bg { position: absolute; inset: -40px; }
+#bg img { width: 100%; height: 100%; object-fit: cover; filter: blur(5px) saturate(.85) brightness(.55); }
+#shade { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,.05), rgba(0,0,0,.55)); }
+
+#topic { position: absolute; left: 44px; top: 34px; display: flex; flex-direction: column; gap: 4px; }
+#topic b { font: 30px var(--body); color: #fff; background: rgba(0,0,0,.55); padding: 6px 16px; border-left: 6px solid var(--yellow); border-radius: 4px; }
+#topic span { font: 19px var(--sys); color: rgba(255,255,255,.82); padding-left: 4px; }
+#topic span:empty, #topic b:empty { display: none; }
+#logo { position: absolute; right: 44px; top: 30px; font: 40px var(--hand); color: #fff; text-shadow: 0 2px 6px rgba(0,0,0,.7);
+  display: flex; align-items: center; gap: 10px; }
+#logo::before { content: ""; width: 44px; height: 44px; border-radius: 50%; background: var(--yellow);
+  box-shadow: inset 0 -6px 0 var(--orange); }
+
+#layer { position: absolute; left: 0; right: 0; top: 120px; bottom: 210px; display: flex; align-items: center;
+  justify-content: center; gap: 56px; padding: 0 90px; }
+
+#sub { position: absolute; left: 0; right: 0; bottom: 64px; text-align: center; }
+#sub span { display: inline-block; max-width: 1640px; background: rgba(0,0,0,.86); color: #fff;
+  font: 700 52px/1.32 var(--sys); padding: 12px 30px 14px; border-radius: 8px; letter-spacing: -.5px; }
+#sub span:empty { display: none; }
+
+/* ---------- khung giấy chung ---------- */
+.card { background: var(--paper); border-radius: 14px; padding: 34px 44px; box-shadow: 0 18px 40px rgba(0,0,0,.45), 0 2px 0 rgba(0,0,0,.08);
+  position: relative; max-width: 1300px; }
+.tilt-l { transform: rotate(-2deg); } .tilt-r { transform: rotate(1.6deg); }
+.tape::before { content: ""; position: absolute; top: -18px; left: 50%; width: 150px; height: 38px; margin-left: -75px;
+  background: rgba(255,240,170,.78); transform: rotate(-3deg); box-shadow: 0 2px 4px rgba(0,0,0,.15); }
+.label { display: inline-block; background: var(--yellow); color: var(--ink); font: 34px var(--body); padding: 6px 20px; border-radius: 6px; }
+.hand { font-family: var(--hand); }
+
+/* sticker: vật thể cắt nền viền trắng */
+.sticker { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.sticker img { max-height: 560px; max-width: 760px;
+  filter: drop-shadow(5px 0 0 #fff) drop-shadow(-5px 0 0 #fff) drop-shadow(0 5px 0 #fff) drop-shadow(0 -5px 0 #fff) drop-shadow(0 16px 22px rgba(0,0,0,.55)); }
+.sticker.small img { max-height: 380px; max-width: 480px; }
+.tag { font: 36px var(--body); background: var(--paper); padding: 6px 22px; border-radius: 30px; box-shadow: 0 6px 14px rgba(0,0,0,.4); }
+.tag.dark { background: rgba(0,0,0,.7); color: #fff; }
+
+/* stat */
+.stat { text-align: center; min-width: 520px; }
+.stat .value { font: 150px/1.05 var(--display); color: var(--orange); margin-top: 18px; letter-spacing: -2px; }
+.stat .value small { font-size: 66px; color: var(--ink); margin-left: 6px; }
+.stat .sub { font: 38px var(--body); color: var(--muted); margin-top: 8px; }
+
+/* vs */
+.vs { display: flex; align-items: stretch; gap: 0; padding: 0; overflow: visible; }
+.vs .side { padding: 34px 48px; min-width: 430px; text-align: center; display: flex; flex-direction: column; gap: 12px; justify-content: center; }
+.vs .side .k { font: 40px var(--body); color: var(--muted); }
+.vs .side .v { font: 92px/1.05 var(--display); color: var(--ink); }
+.vs .side .m { font: 70px/1 var(--display); }
+.vs .side.right .v { color: var(--orange); }
+.vs .mid { align-self: center; font: 64px var(--display); color: #fff; background: var(--red); width: 110px; height: 110px; border-radius: 50%;
+  display: grid; place-items: center; margin: 0 -55px; z-index: 2; box-shadow: 0 6px 16px rgba(0,0,0,.35); }
+.vs-title { text-align: center; margin-bottom: 16px; }
+.ok { color: var(--green); } .no { color: var(--red); }
+
+/* donut / gauge */
+.ring { display: flex; align-items: center; gap: 40px; }
+.ring svg { width: 340px; height: 340px; }
+.ring .big { font: 120px var(--display); color: var(--orange); }
+.ring .txt { font: 44px var(--body); max-width: 520px; line-height: 1.3; }
+.gauge svg { width: 520px; height: 300px; }
+.gauge .ends { display: flex; justify-content: space-between; font: 32px var(--body); color: var(--muted); margin-top: -8px; }
+
+/* bars */
+.bars .plot { display: flex; align-items: flex-end; gap: 46px; height: 430px; padding: 10px 20px 0; border-bottom: 4px solid var(--ink); margin-top: 20px; }
+.bars .col { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 10px; width: 170px; height: 100%; }
+.bars .bar { width: 120px; background: #b9ab92; border-radius: 10px 10px 0 0; }
+.bars .bar.hi { background: var(--orange); }
+.bars .num { font: 46px var(--display); }
+.bars .lab { font: 34px var(--body); text-align: center; margin-top: 12px; }
+.bars .labs { display: flex; gap: 46px; padding: 0 20px; }
+.bars .labs div { width: 170px; text-align: center; font: 32px var(--body); padding-top: 12px; line-height: 1.15; }
+
+/* timeline */
+.timeline .row { display: flex; gap: 26px; align-items: flex-start; margin-top: 22px; }
+.timeline .when { font: 50px var(--display); color: var(--orange); min-width: 200px; text-align: right; }
+.timeline .what { font: 44px var(--body); padding-top: 4px; border-left: 5px solid var(--yellow); padding-left: 24px; max-width: 760px; }
+
+/* checklist */
+.checklist .item { display: flex; gap: 22px; align-items: center; font: 50px var(--body); margin-top: 20px; }
+.checklist .item .mk { font: 58px var(--display); width: 64px; text-align: center; }
+
+/* polaroid */
+.polaroid { background: #fff; padding: 22px 22px 18px; border-radius: 4px; box-shadow: 0 18px 40px rgba(0,0,0,.5); position: relative; }
+.polaroid img { display: block; width: 640px; height: 460px; object-fit: cover; background: #ddd; }
+.polaroid .cap { font: 50px var(--hand); text-align: center; margin-top: 10px; color: #333; }
+.polaroid .corner { position: absolute; right: -26px; top: -22px; }
+
+/* note */
+.note { background: #ffe66d; padding: 40px 46px; width: 560px; min-height: 380px; box-shadow: 0 16px 30px rgba(0,0,0,.45);
+  font: 62px/1.25 var(--hand); transform: rotate(2.4deg); display: flex; align-items: center; justify-content: center; text-align: center; }
+
+/* headline (mẩu báo) */
+.headline { background: #f1ede4; width: 1060px; padding: 34px 44px; font-family: var(--serif);
+  box-shadow: 0 16px 34px rgba(0,0,0,.45); transform: rotate(-1.2deg);
+  clip-path: polygon(0 2%, 4% 0, 12% 1.5%, 30% 0, 52% 2%, 70% 0, 88% 1.6%, 100% 0, 99% 50%, 100% 100%, 85% 98%, 60% 100%, 38% 98.5%, 15% 100%, 0 98%); }
+.headline .outlet { font: 700 30px var(--sys); color: var(--red); border-bottom: 3px solid #222; padding-bottom: 8px; }
+.headline .t { font: 700 64px/1.25 var(--serif); margin-top: 18px; }
+.headline .d { font: 28px var(--sys); color: #666; margin-top: 16px; }
+
+/* big text */
+.big { text-align: center; }
+.big .t { font: 210px/1 var(--display); color: var(--yellow); -webkit-text-stroke: 8px #111; paint-order: stroke fill;
+  text-shadow: 0 12px 0 rgba(0,0,0,.6); }
+.big.red .t { color: var(--red); } .big.white .t { color: #fff; } .big.cyan .t { color: var(--cyan); }
+.big .s { font: 60px var(--body); color: #fff; margin-top: 26px; background: rgba(0,0,0,.6); display: inline-block; padding: 8px 30px; border-radius: 10px; }
+
+/* term: "오늘의 말" */
+.term { text-align: center; min-width: 760px; border: 6px dashed var(--orange); }
+.term .t { font: 120px var(--display); color: var(--ink); margin: 18px 0 10px; }
+.term .g { font: 42px var(--body); color: var(--muted); }
+
+/* question A/B */
+.question .q { font: 58px/1.3 var(--body); text-align: center; max-width: 1180px; }
+.question .opts { display: flex; gap: 40px; margin-top: 32px; justify-content: center; }
+.question .opt { background: #fff; border-radius: 14px; padding: 22px 34px; font: 44px var(--body); display: flex; gap: 18px; align-items: center; max-width: 560px; box-shadow: 0 4px 0 rgba(0,0,0,.12); }
+.question .opt b { font: 64px var(--display); color: #fff; background: var(--blue); width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; flex: none; }
+.question .opt:last-child b { background: var(--orange); }
+
+/* character */
+.character img { max-height: 600px; }
+.character .tags { display: flex; gap: 12px; }
+
+/* scene: tranh lớn chiếm khung */
+.scene img { max-width: 1500px; max-height: 720px; border-radius: 12px; box-shadow: 0 20px 44px rgba(0,0,0,.55); border: 10px solid #fff; }

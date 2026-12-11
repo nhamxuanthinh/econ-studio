@@ -1,0 +1,5 @@
+# Dây chuyền làm video (studio / skill econ-video). Tách riêng để image Docker của ytweb không phải cài.
+playwright>=1.66
+httpx>=0.29
+pillow>=13.0
+pytest>=9.0

@@ -1,0 +1,250 @@
+"""Kiểm tra cứng từng sản phẩm trung gian. Mỗi hàm trả list[(mức, chỗ, vấn đề)], mức = error|warn.
+Agent sửa tới khi không còn `error` (warn nên sửa, không bắt buộc)."""
+from __future__ import annotations
+
+import re
+
+from . import langs, project, render
+
+Issue = tuple[str, str, str]
+CARD_TYPES = {"stat", "vs", "donut", "gauge", "bars", "timeline", "checklist", "polaroid", "sticker",
+              "character", "note", "headline", "big", "term", "question", "scene"}
+ASSET_CARDS = {"polaroid", "sticker", "character", "scene"}
+FLOW = {
+    "single": ["hook", "context", "character", "term", "point", "point", "point", "fair", "worry", "tips",
+               "ending", "cta"],
+    "top7": ["hook", "context", "term", "rank", "rank", "rank", "rank", "rank", "rank", "rank", "twist",
+             "worry", "ending", "cta"],
+}
+KINDS = {"hook", "context", "character", "term", "point", "rank", "twist", "fair", "worry", "tips", "ending", "cta"}
+MINUTES = {"single": (15.5, 19.5), "top7": (17.0, 23.0)}
+
+
+def _nums(text: str) -> set[str]:
+    """Các con số trong chuỗi, chuẩn hoá (bỏ dấu phẩy nghìn, bỏ .0)."""
+    out = set()
+    for m in re.findall(r"\d[\d,]*(?:\.\d+)?", str(text)):
+        n = m.replace(",", "")
+        if "." in n:
+            n = n.rstrip("0").rstrip(".")
+        out.add(n)
+    return out
+
+
+def facts(slug: str) -> list[Issue]:
+    iss: list[Issue] = []
+    f = project.load(slug, "facts.json")
+    items = f.get("facts", [])
+    if len(items) < 20:
+        iss.append(("error", "facts", f"chỉ có {len(items)} fact, cần >= 20"))
+    seen = set()
+    for x in items:
+        fid = x.get("id", "?")
+        if fid in seen:
+            iss.append(("error", fid, "trùng id"))
+        seen.add(fid)
+        src = x.get("source") or {}
+        if not src.get("url") or not src.get("published"):
+            iss.append(("error", fid, "thiếu source.url hoặc source.published"))
+        if not claim(x):
+            iss.append(("error", fid, "thiếu claim (câu dữ kiện bằng ngôn ngữ của video)"))
+    p = f.get("paradox") or {}
+    if not p.get("statement"):
+        iss.append(("error", "paradox", "thiếu paradox.statement"))
+    elif not p.get("confirmed"):
+        iss.append(("error", "paradox", "nghịch lý CHƯA được số liệu xác nhận -> đổi góc hoặc bỏ đề tài"))
+    return iss
+
+
+def claim(fact: dict) -> str:
+    return fact.get("claim") or fact.get("claim_ko") or ""    # claim_ko: tên trường cũ
+
+
+def _all_lines(script: dict):
+    for sec in script.get("sections", []):
+        for ln in sec.get("lines", []):
+            yield sec, ln
+
+
+def script(slug: str) -> list[Issue]:
+    iss: list[Issue] = []
+    sc = project.load(slug, "script.json")
+    lang = langs.of(slug)
+    fact_ids = {x["id"] for x in project.load(slug, "facts.json").get("facts", [])}
+    fmt = sc.get("format")
+    if fmt not in FLOW:
+        return [("error", "format", "format phải là 'single' hoặc 'top7'")]
+    kinds = [s.get("kind") for s in sc.get("sections", [])]
+    for k in kinds:
+        if k not in KINDS:
+            iss.append(("error", "sections", f"kind lạ: {k}"))
+    if kinds[:1] != ["hook"] or kinds[-1:] != ["cta"]:
+        iss.append(("error", "sections", "đoạn đầu phải là hook, đoạn cuối phải là cta"))
+    for need in set(FLOW[fmt]):
+        want = FLOW[fmt].count(need)
+        if kinds.count(need) < want:
+            iss.append(("error", "sections", f"thiếu đoạn '{need}' (cần {want}, có {kinds.count(need)})"))
+    ids = set()
+    total = 0
+    text_all = ""
+    for sec, ln in _all_lines(sc):
+        lid = ln.get("id", "?")
+        if lid in ids:
+            iss.append(("error", lid, "trùng id câu"))
+        ids.add(lid)
+        t = ln.get("text", "")
+        text_all += t + "\n"
+        total += len(re.sub(r"\s", "", t))
+        n = len(t)
+        if n > lang.line_err:
+            iss.append(("error", lid, f"câu dài {n} ký tự (> {lang.line_err}): tách ra, mỗi câu = một khung ~3 giây"))
+        elif n > lang.line_warn:
+            iss.append(("warn", lid, f"câu dài {n} ký tự (nên <= {lang.line_warn})"))
+        if not ln.get("vi"):
+            iss.append(("warn", lid, "thiếu bản dịch vi"))
+        if re.search(r"\d", t):
+            tts = ln.get("tts", "")
+            if not tts or re.search(r"\d", tts):
+                iss.append(("error", lid, "câu có chữ số: cần trường tts viết số bằng chữ đúng cách đọc (references/lang-*.md)"))
+            core = re.sub(lang.rank_re, "", t)
+            if re.search(r"\d", core) and not ln.get("facts"):
+                iss.append(("error", lid, "câu có số liệu nhưng không gắn facts"))
+        for fid in ln.get("facts", []):
+            if fid not in fact_ids:
+                iss.append(("error", lid, f"fact '{fid}' không có trong facts.json"))
+    minutes = total / lang.cpm
+    lo, hi = MINUTES[fmt]
+    if not lo <= minutes <= hi:
+        iss.append(("error", "length", f"ước tính {minutes:.1f} phút ({total} ký tự), cần {lo}-{hi} phút"))
+    term = sc.get("coined_term", "")
+    if not term:
+        iss.append(("error", "coined_term", "thiếu thuật ngữ tự đặt"))
+    elif text_all.count(term) < 3:
+        iss.append(("error", "coined_term", f"'{term}' chỉ xuất hiện {text_all.count(term)} lần, cần >= 3"))
+    if any(c.get("fictional") for c in sc.get("characters", [])) and lang.fictional_word not in text_all:
+        iss.append(("error", "characters", f"có nhân vật hư cấu nhưng lời đọc chưa nói '{lang.fictional_word}'"))
+    hook = " ".join(ln["text"] for s, ln in _all_lines(sc) if s.get("kind") == "hook")
+    if fmt == "single" and lang.half_word not in hook:
+        iss.append(("warn", "hook", f"hook dạng single nên có nhịp 'đúng nhưng chỉ một nửa' ({lang.half_word})"))
+    if fmt == "top7" and lang.rank1 not in hook:
+        iss.append(("warn", "hook", f"hook TOP7 nên hé lộ trước {lang.rank1}"))
+    ab = sc.get("ab_question") or {}
+    if not all(ab.get(k) for k in ("q", "a", "b")):
+        iss.append(("error", "ab_question", "thiếu câu hỏi A/B"))
+    return iss
+
+
+def review(slug: str) -> list[Issue]:
+    r = project.load(slug, "review.json")
+    iss: list[Issue] = []
+    if r.get("verdict") != "pass":
+        iss.append(("error", "review", f"reviewer chưa duyệt (verdict={r.get('verdict')})"))
+    for x in r.get("issues", []):
+        if x.get("severity") == "error":
+            iss.append(("error", x.get("line", "?"), x.get("problem", "")))
+    return iss
+
+
+def package(slug: str, need_assets: bool = True) -> list[Issue]:
+    iss: list[Issue] = []
+    p = project.load(slug, "package.json")
+    lang = langs.of(slug)
+    q = re.escape(lang.quotes)
+    title = p.get("title", "")
+    if not title or len(title) > 100:
+        iss.append(("error", "title", "thiếu tiêu đề hoặc dài hơn 100 ký tự"))
+    if not re.match(rf"^\s*[{q}]", title):
+        iss.append(("error", "title", "tiêu đề phải mở bằng câu trích trong ngoặc (\"…\" / 「…」)"))
+    if not any(e.upper() in title.upper() for e in lang.title_endings):
+        iss.append(("warn", "title", f"tiêu đề nên kết bằng một trong: {', '.join(lang.title_endings)}"))
+    th = p.get("thumbnail") or {}
+    for k in ("line1", "line2", "tag"):
+        if not th.get(k):
+            iss.append(("error", "thumbnail", f"thiếu {k}"))
+    if th.get("line1") and not re.match(rf"^\s*[{q}]", th["line1"]):
+        iss.append(("error", "thumbnail", "line1 phải là câu trích trong ngoặc kép"))
+    q_title = re.findall(r'["“「『](.+?)["”」』]', title)
+    q_thumb = re.findall(r'["“「『](.+?)["”」』]', th.get("line1", ""))
+    if q_title and q_thumb and q_title[0].strip() == q_thumb[0].strip():
+        iss.append(("warn", "thumbnail", "câu trích thumbnail nên KHÁC câu trích tiêu đề"))
+    if not 1 <= len(th.get("images", [])) <= 2:
+        iss.append(("error", "thumbnail", "cần 1-2 ảnh (asset id)"))
+    for a in th.get("images", []):
+        if need_assets and not render.asset_path(slug, a):
+            iss.append(("error", "thumbnail", f"thiếu asset {a}"))
+    tags = p.get("tags", [])
+    if not 12 <= len(tags) <= 25:
+        iss.append(("warn", "tags", f"{len(tags)} tag (nên 15-20)"))
+    if sum(len(t) for t in tags) > 480:
+        iss.append(("error", "tags", "tổng độ dài tag > 480 ký tự (YouTube giới hạn 500)"))
+    return iss
+
+
+def beats(slug: str, need_assets: bool = True) -> list[Issue]:
+    iss: list[Issue] = []
+    sc = project.load(slug, "script.json")
+    b = project.load(slug, "beats.json")
+    fx = {x["id"]: x for x in project.load(slug, "facts.json").get("facts", [])}
+    by_line = {x.get("line"): x for x in b.get("beats", [])}
+    first = True
+    for sec, ln in _all_lines(sc):
+        bt = by_line.get(ln["id"])
+        if not bt:
+            iss.append(("error", ln["id"], "câu chưa có beat"))
+            continue
+        if first and not bt.get("bg"):
+            iss.append(("error", ln["id"], "beat đầu tiên phải có bg"))
+        first = False
+        cards = bt.get("cards") or []
+        if len(cards) > 2:
+            iss.append(("error", ln["id"], "tối đa 2 thẻ một khung"))
+        # số trên thẻ phải khớp lời đọc / fact của ĐOẠN (lỗi QA hay gặp nhất của kênh mẫu)
+        allowed = set()
+        for l2 in sec["lines"]:
+            allowed |= _nums(l2["text"])
+            for fid in l2.get("facts", []):
+                if fid in fx:
+                    allowed |= _nums(claim(fx[fid])) | _nums(fx[fid].get("value", ""))
+                    allowed |= _nums(fx[fid].get("as_of", ""))
+        for c in cards:
+            t = c.get("type")
+            if t not in CARD_TYPES:
+                iss.append(("error", ln["id"], f"type thẻ lạ: {t}"))
+                continue
+            if t in ASSET_CARDS and not c.get("asset"):
+                iss.append(("error", ln["id"], f"thẻ {t} cần asset"))
+            if need_assets and c.get("asset") and not render.asset_path(slug, c["asset"]):
+                iss.append(("error", ln["id"], f"thiếu asset '{c['asset']}'"))
+            shown = _nums(" ".join(str(v) for k, v in _flat(c) if k not in ("asset", "type", "value_pct")))
+            bad = sorted(n for n in shown - allowed if len(n) > 1 or n not in "0123456789")
+            if bad:
+                iss.append(("error", ln["id"], f"số trên thẻ không khớp lời đọc/fact của đoạn: {bad}"))
+        if need_assets and bt.get("bg") and not render.asset_path(slug, bt["bg"]):
+            iss.append(("error", ln["id"], f"thiếu nền '{bt['bg']}'"))
+    extra = set(by_line) - {ln["id"] for _, ln in _all_lines(sc)}
+    if extra:
+        iss.append(("error", "beats", f"beat trỏ tới câu không tồn tại: {sorted(extra)[:5]}"))
+    return iss
+
+
+def _flat(obj, key=""):
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            yield from _flat(v, k)
+    elif isinstance(obj, list):
+        for v in obj:
+            yield from _flat(v, key)
+    else:
+        yield key, obj
+
+
+ALL = {"facts": facts, "script": script, "review": review, "beats": beats, "package": package}
+
+
+def run(slug: str, what: str, draft: bool = False) -> list[Issue]:
+    try:
+        if what in ("beats", "package"):
+            return ALL[what](slug, need_assets=not draft)
+        return ALL[what](slug)
+    except FileNotFoundError as e:
+        return [("error", what, str(e))]

@@ -1,0 +1,71 @@
+---
+name: econ-video
+description: Produce upload-ready economy-explainer YouTube videos for Korean or Japanese seniors (the 얄궂은 경제학 template) from a topic list file (.txt/.md/.docx) or a single topic — research, script, self-review, SVG art, ai33 voice, render. Use for "make videos from this list", resuming the studio queue, or redoing one video's stage.
+---
+
+# econ-video: topic list → upload folders
+
+Markets: `ko` (Korea, the proven reference) and `ja` (Japan, an adaptation). Each video carries its
+`lang` in `brief.json`; agents read the matching `references/lang-<lang>.md`.
+
+You are the producer. Specialist agents do the heavy work; you dispatch them, run the `studio`
+CLI, enforce the gates and keep the queue honest. Every command runs from the repo root (the
+folder holding `.claude/`, normally your working directory) as `.venv\Scripts\python -m studio …`
+on Windows or `.venv/bin/python -m studio …` on macOS/Linux (written `studio …` below). No `.venv`
+yet → set it up first (README → Studio → "Cài trên máy mới").
+A video's files live in `data/studio/<slug>/`; its deliverable is `data/studio/<slug>/upload/`.
+
+## 0. Start
+
+1. A list file given → `studio add <file> [--lang ja]`. The file may switch language with a line
+   `lang: ja` or tag one item `[ja] topic`; `--lang` is only the default (ko). A single topic →
+   write it to a one-line .txt in the scratchpad and add that. `studio queue` shows everything.
+2. `studio doctor`. It must show the AI33 key and a voice id for every language in the queue.
+   Missing → tell the user the exact `.env` lines (`AI33_API_KEY=…`, `STUDIO_VOICE_ID_KO=…` /
+   `STUDIO_VOICE_ID_JA=…` from `studio voices --lang <code>`, optional `STUDIO_CHANNEL_NAME_KO=…` /
+   `_JA=…`) and stop.
+
+## 1. Loop
+
+Repeat `studio next` → produce that video (section 2) → until `next` prints `{}`. Videos run one at
+a time. Before each stage run `studio status <slug> --status running --stage <stage>`; a video whose
+stage is already past resumes there. A stage that still fails after its retry budget →
+`studio status <slug> --status failed --error "<why>"` and move to the next video.
+
+## 2. One video
+
+Each stage ends on its gate. Pass the slug in every agent prompt; agents know their references.
+
+1. **research** — dispatch `econ-researcher`. Gate: `studio check <slug> facts` OK. Paradox not
+   confirmed → mark failed with the researcher's reason (a video without a real paradox is the one
+   thing the template cannot rescue).
+2. **script** — dispatch `econ-scriptwriter`. Gate: `studio check <slug> script package --draft` OK.
+3. **review** — dispatch `econ-reviewer`. `verdict: revise` → dispatch `econ-scriptwriter` again (it
+   reads review.json) → `econ-reviewer` again. Budget: 3 rounds. Gate: `studio check <slug> review` OK.
+4. **visuals** — dispatch `econ-visual-director`. Gate: `studio check <slug> beats --draft` OK.
+5. **illustrate** — `studio assets <slug>` lists `missing`. Split them into batches of ~12
+   (backgrounds together, each character's poses together, thumbnail art in its own batch) and
+   dispatch one `econ-illustrator` per batch, up to 4 in parallel. Gate: `studio assets <slug>` exits 0
+   and `studio check <slug> beats package` OK.
+6. **tts** — `studio tts <slug>` (ai33, a few minutes; reruns reuse finished tasks, never pay twice).
+7. **render** — `studio produce <slug>`. It renders frames, video, thumbnail, upload texts and
+   prints QA sheet paths. Look at every sheet and at `upload/thumbnail.jpg` (Read the images).
+   Fix what you see: overflowing or overlapping text, an empty or wrong card, a picture that does
+   not match its line, the same frame repeated. Fix in beats.json (or re-dispatch an illustrator for
+   a bad asset), then `studio produce <slug>` again; unchanged frames are cached. Gate: `verify: OK`
+   and sheets that you would publish.
+8. **done** — `studio status <slug> --status done --stage done`.
+
+## 3. Report
+
+After the loop, report per video: title, duration, the upload folder path, the reviewer's scores,
+and anything the owner should know (failed videos with reasons, low-confidence facts, assets you
+reinterpreted). Upload folders hold: `video.mp4`, `thumbnail.jpg`, `title.txt`, `description.txt`,
+`tags.txt`, `pinned_comment.txt`, `upload.json`. On YouTube the owner ticks "altered or synthetic
+content" because the voice is AI.
+
+## Agent hand-offs
+
+Agents may only write JSON/SVG into the project folder. If an agent returns file content as text
+instead of writing it, save it yourself verbatim. Never accept a stage on an agent's word: the
+`studio check` gate decides.

@@ -1,0 +1,11 @@
+# dữ liệu: chỉ giữ danh sách đề tài và bản phân tích kênh (không giữ video tải về / sản phẩm)
+data/*
+!data/lists/
+!data/analysis/
+data/analysis/*/*
+!data/analysis/*/analysis.md
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "BlackHan"; src: url("../fonts/BlackHanSans-Regular.ttf"); }
+@font-face { font-family: "DelaGothic"; src: url("../fonts/DelaGothicOne-Regular.ttf"); }
+:root { --display: "BlackHan", sans-serif; }
+:root:lang(ja) { --display: "DelaGothic", sans-serif; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1280px; height: 720px; overflow: hidden; background: #000; }
+#t { position: relative; width: 1280px; height: 720px; }
+#pics { position: absolute; left: 0; right: 0; top: 0; height: 450px; display: flex; gap: 6px; background: #000; }
+#pics img { flex: 1; min-width: 0; height: 100%; object-fit: cover; filter: saturate(1.35) contrast(1.12); }
+#arrow { position: absolute; top: 175px; left: 50%; margin-left: -70px; width: 140px; display: none; }
+#band { position: absolute; left: 0; right: 0; bottom: 0; height: 290px; background: #000;
+  display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 2px; padding: 0 26px; }
+.l { font-family: var(--display); white-space: nowrap; line-height: 1.08; letter-spacing: -1px; }
+#l1 { color: #fff; font-size: 112px; }
+#l1.gold { color: #ffd43b; }
+#l2 { color: #33e0ff; font-size: 116px; }
+#tag { position: absolute; right: 26px; top: 356px; font-family: var(--display); font-size: 46px; color: #b6ff3b;
+  -webkit-text-stroke: 7px #0b3d10; paint-order: stroke fill; transform: rotate(-6deg); transform-origin: right center; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="t">
+  <div id="pics"></div>
+  <svg id="arrow" viewBox="0 0 140 100"><path d="M5 38 H85 V10 L135 50 L85 90 V62 H5 Z" fill="#e8312c" stroke="#fff" stroke-width="6"/></svg>
+  <div id="band"><div id="l1" class="l"></div><div id="l2" class="l"></div></div>
+  <div id="tag"></div>
+</div>
+<script>
+function fit(el, max) { let s = parseFloat(getComputedStyle(el).fontSize); while (el.scrollWidth > max && s > 30) { s -= 2; el.style.fontSize = s + "px"; } }
+window.renderThumb = async function (d) {
+  document.documentElement.lang = d.lang || "ko";
+  const pics = document.getElementById("pics");
+  pics.innerHTML = (d.images || []).map(u => `<img src="${u}">`).join("");
+  document.getElementById("arrow").style.display = (d.images || []).length === 2 && d.arrow ? "block" : "none";
+  const l1 = document.getElementById("l1"), l2 = document.getElementById("l2");
+  l1.textContent = d.line1 || ""; l2.textContent = d.line2 || ""; l1.className = "l" + (d.gold ? " gold" : "");
+  document.getElementById("tag").textContent = d.tag || "";
+  await document.fonts.ready;
+  await Promise.all([...document.images].map(im => im.decode()));
+  fit(l1, 1228); fit(l2, 1228);
+  return true;
+};
+</script>
+</body>
+</html>
