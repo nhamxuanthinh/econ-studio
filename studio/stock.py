@@ -22,6 +22,7 @@ import subprocess
 from pathlib import Path
 
 from . import project
+from .config import ROOT
 
 LICENSES = {
     "pexels": ("Pexels License", "https://www.pexels.com/license/"),
@@ -36,6 +37,8 @@ OV_LICENSES = "cc0,pdm,by"            # bỏ BY-SA (ràng buộc share-alike), N
 UA = {"User-Agent": "studio-stock/1.0"}
 MAX_CLIP = 5.9           # giây: chủ kênh chỉ dùng trích đoạn video ngắn hơn 6 s (giảm rủi ro pháp lý)
 CLIP_LIMIT = 6.0
+LIB = ROOT / "data" / "library" / "stock"    # kho dùng chung mọi video: file đã xử lý + giấy phép
+RAW = LIB / "raw"                                     # file tải gốc, dùng chung để khỏi tải lại
 
 
 def keys() -> dict[str, str]:
@@ -188,7 +191,7 @@ def peek(slug: str, asset: str, n: int, every: float = 0.0) -> dict:
     if not x or x["provider"] != "youtube":
         raise ValueError(f"ứng viên {n} của {asset} không phải video YouTube")
     yt_license(x["source_id"])
-    raw = project.pdir(slug) / "stock" / "raw" / f"youtube_{x['source_id']}_360.mp4"
+    raw = RAW / f"youtube_{x['source_id']}_360.mp4"
     raw.parent.mkdir(parents=True, exist_ok=True)
     if not raw.is_file():
         got = _yt_download(x["source_id"], raw, None, 360)
@@ -306,7 +309,7 @@ def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 
     adir = project.pdir(slug) / "assets"
     adir.mkdir(parents=True, exist_ok=True)
     src_start = start
-    raw = project.pdir(slug) / "stock" / "raw" / f"{x['provider']}_{x['source_id']}{'.mp4' if x['kind'] == 'video' else '.img'}"
+    raw = RAW / f"{x['provider']}_{x['source_id']}{'.mp4' if x['kind'] == 'video' else '.img'}"
     raw.parent.mkdir(parents=True, exist_ok=True)
     if x["provider"] == "youtube":
         meta = yt_license(x["source_id"])                # đọc lại giấy phép ngay lúc tải
@@ -351,6 +354,74 @@ def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 
     d = project.pdir(slug) / "licenses"
     d.mkdir(parents=True, exist_ok=True)
     (d / f"{asset}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
+    variant = (f"_s{src_start:g}" if x["kind"] == "video" or frame else "") + ("_f" if frame else "") \
+        + ("_c" if crop else "") + ("_cut" if cutout else "")
+    lib_save(slug, asset, out, rec, f"{x['provider']}_{x['source_id']}{variant}")
+    return out
+
+
+# --------------------------------------------------------------------------- #
+# Kho dùng chung
+# --------------------------------------------------------------------------- #
+def _brief(slug: str, asset: str) -> dict:
+    try:
+        return next((a for a in project.load(slug, "beats.json").get("assets", []) if a["id"] == asset), {})
+    except FileNotFoundError:
+        return {}
+
+
+def lib_save(slug: str, asset: str, out: Path, rec: dict, lib_id: str) -> str:
+    """Chép file đã xử lý + giấy phép vào kho chung (mỗi lib_id một cặp file .<ext> + .json)."""
+    import shutil
+
+    LIB.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(out, LIB / f"{lib_id}{out.suffix}")
+    meta_f = LIB / f"{lib_id}.json"
+    old = json.loads(meta_f.read_text(encoding="utf-8")) if meta_f.is_file() else {}
+    a = _brief(slug, asset)
+    used = sorted(set(old.get("used_in", [])) | {f"{slug}/{asset}"})
+    tags = sorted(set(old.get("tags", [])) | {t for t in (asset, a.get("query", ""), rec.get("query", "")) if t})
+    meta = {**rec, "lib_id": lib_id, "file": f"{lib_id}{out.suffix}", "asset_kind": a.get("kind", old.get("asset_kind", "")),
+            "brief": a.get("brief") or old.get("brief", ""), "tags": tags, "used_in": used,
+            "plain": bool(a.get("plain") or old.get("plain"))}
+    meta_f.write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+    return lib_id
+
+
+def lib_search(words: str, kind: str = "") -> list[dict]:
+    """Tìm trong kho theo từ khoá (id, query, mô tả); kind: background|sticker|polaroid|… hoặc video|photo."""
+    ws = [w.lower() for w in words.split() if w]
+    out = []
+    for f in sorted(LIB.glob("*.json")) if LIB.is_dir() else []:
+        m = json.loads(f.read_text(encoding="utf-8"))
+        hay = " ".join([m["lib_id"], m.get("brief", ""), *m.get("tags", [])]).lower()
+        if kind and kind not in (m.get("asset_kind"), m.get("kind")):
+            continue
+        score = sum(w in hay for w in ws)
+        if score:
+            out.append((score, {k: m.get(k) for k in ("lib_id", "file", "kind", "asset_kind", "brief", "tags",
+                                                      "plain", "provider", "license", "used_in")}))
+    return [m for _, m in sorted(out, key=lambda t: -t[0])][:30]
+
+
+def lib_use(slug: str, asset: str, lib_id: str) -> Path:
+    """Lấy một file trong kho cho asset của video này: chép file + giấy phép vào project."""
+    import shutil
+
+    meta = json.loads((LIB / f"{lib_id}.json").read_text(encoding="utf-8"))
+    adir = project.pdir(slug) / "assets"
+    adir.mkdir(parents=True, exist_ok=True)
+    for old in adir.glob(f"{asset}.*"):
+        old.unlink()
+    out = adir / f"{asset}{Path(meta['file']).suffix}"
+    shutil.copy2(LIB / meta["file"], out)
+    rec = {k: meta[k] for k in ("provider", "source_id", "page_url", "author", "author_url", "license", "license_url",
+                                "attribution", "upstream", "query", "kind", "start", "seconds") if k in meta}
+    rec.update(file=out.name, library=lib_id)
+    d = project.pdir(slug) / "licenses"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / f"{asset}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
+    lib_save(slug, asset, out, rec, lib_id)                  # ghi thêm nơi dùng
     return out
 
 

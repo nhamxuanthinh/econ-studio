@@ -14,6 +14,10 @@ on Windows or `.venv/bin/python -m studio …` on macOS/Linux.
    `kind` and `query` in `beats.json` → `assets` (thumbnail ids too). Read the lines that use each
    id in `script.json`, so you know what the picture must say.
 2. For each id:
+   - First look in the shared library of earlier downloads: `studio lib-search "<english words>"`
+     (add `--kind background|sticker|polaroid`). A hit that fits the brief by the same rules
+     below → `studio lib-use <slug> <id> <lib_id>` (copies the file and its license) and you are
+     done with that id. Every `stock-pick` also files its result in this library for later videos.
    - `studio stock-search <slug> <id> --q "<english query>" --kind video` for a background,
      `--kind photo` for sticker, polaroid and thumb. A background may also be a photo: when no clip
      fits after two queries, or a photo shows the brief better, search `--kind photo` and pick a

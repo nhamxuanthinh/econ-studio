@@ -180,3 +180,22 @@ def test_korean_compound_units():
     assert values("3천만 원") == [{3e7}]
     assert values("1만 2천 명") == [{12000.0}]
     assert values("1조 6600억원") == [{1.66e12}]
+
+
+def test_stock_library_roundtrip(data, monkeypatch, tmp_path):
+    from PIL import Image
+    from studio import stock
+    monkeypatch.setattr(stock, "LIB", tmp_path / "lib")
+    _write(data, "a", "beats.json", {"assets": [{"id": "cow", "kind": "sticker", "query": "holstein cow", "brief": "bò sữa"}],
+                                    "beats": []})
+    adir = data / "a" / "assets"
+    adir.mkdir(parents=True)
+    Image.new("RGB", (8, 8)).save(adir / "cow.png")
+    rec = {"provider": "pixabay", "source_id": "1", "page_url": "u", "author": "x", "license": "Pixabay Content License",
+           "file": "cow.png", "kind": "photo"}
+    stock.lib_save("a", "cow", adir / "cow.png", rec, "pixabay_1_cut")
+    hits = stock.lib_search("holstein")
+    assert [h["lib_id"] for h in hits] == ["pixabay_1_cut"] and hits[0]["asset_kind"] == "sticker"
+    out = stock.lib_use("b", "dairy_cow", "pixabay_1_cut")
+    assert out.name == "dairy_cow.png" and stock.licenses("b")["dairy_cow"]["library"] == "pixabay_1_cut"
+    assert stock.lib_search("cow")[0]["used_in"] == ["a/cow", "b/dairy_cow"]
