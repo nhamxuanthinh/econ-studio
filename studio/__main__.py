@@ -139,12 +139,39 @@ def cmd_tts(a):
     print(f"audio {info['duration'] / 60:.1f} phút, {len(info['lines'])} câu, credit {info['credits']}")
 
 
+def cmd_voice_all(a):
+    """Lồng tiếng thật cho nhiều video cùng lúc: gửi hết task ai33 của mọi video trước, rồi chờ/tải
+    song song từng video, rồi dựng lại lần lượt (dựng ngốn CPU). Mặc định: mọi video đã xong mà còn giọng thử."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    slugs = a.slugs or [v["slug"] for v in project.queue() if v.get("status") == "done"
+                        and (project.pdir(v["slug"]) / "audio" / "timeline.json").is_file()
+                        and project.load(v["slug"], "audio/timeline.json").get("dry")]
+    if not slugs:
+        print("không có video nào còn giọng thử")
+        return 0
+    for s_ in slugs:
+        print(f"{s_}: gửi {tts.submit(s_)} task ai33")
+    with ThreadPoolExecutor(max_workers=len(slugs)) as ex:
+        for s_, info in zip(slugs, ex.map(lambda x: tts.synthesize(x, dry=False), slugs)):
+            print(f"{s_}: audio {info['duration'] / 60:.1f} phút, credit {info['credits']}")
+    if a.no_render:
+        return 0
+    rc = 0
+    for s_ in slugs:
+        print(f"== dựng {s_}")
+        rc |= cmd_produce(argparse.Namespace(slug=s_, dry=False, retts=False)) or 0
+    return rc
+
+
 def cmd_produce(a):
     """Từ beats + assets + package -> upload/ hoàn chỉnh."""
     for w in ("script", "beats", "package"):
         if not _print_issues(w, checks.run(a.slug, w)):
             return 1
-    if a.dry or not (project.pdir(a.slug) / "audio" / "timeline.json").is_file() or a.retts:
+    tl = project.pdir(a.slug) / "audio" / "timeline.json"
+    # giọng thử (dry) còn đó mà lần này dựng thật -> phải lồng tiếng lại, không dùng khoảng lặng cũ
+    if a.dry or a.retts or not tl.is_file() or project.load(a.slug, "audio/timeline.json").get("dry") != a.dry:
         cmd_tts(a)
     print("Render khung hình...")
     specs = render.frames(a.slug)
@@ -218,6 +245,7 @@ def main(argv=None):
     p = sp.add_parser("frames"); p.add_argument("slug"); p.add_argument("--only", nargs="*"); p.set_defaults(fn=lambda a: print(len(render.frames(a.slug, a.only)), "khung"))
     p = sp.add_parser("sheet"); p.add_argument("slug"); p.set_defaults(fn=lambda a: print("\n".join(map(str, render.sheet(a.slug)))))
     p = sp.add_parser("thumb"); p.add_argument("slug"); p.set_defaults(fn=lambda a: print(render.thumbnail(a.slug)))
+    p = sp.add_parser("voice-all"); p.add_argument("slugs", nargs="*"); p.add_argument("--no-render", action="store_true"); p.set_defaults(fn=cmd_voice_all)
     p = sp.add_parser("produce"); p.add_argument("slug"); p.add_argument("--dry", action="store_true"); p.add_argument("--retts", action="store_true"); p.set_defaults(fn=cmd_produce)
     p = sp.add_parser("verify"); p.add_argument("slug"); p.set_defaults(fn=cmd_verify)
     a = ap.parse_args(argv)

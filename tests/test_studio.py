@@ -212,3 +212,33 @@ def test_no_secrets_tracked():
     m = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(m)
     assert m.problems() == []
+
+
+def test_tts_parallel_retry_and_dry_to_real(data, monkeypatch):
+    import subprocess
+    from studio import langs, tts
+    monkeypatch.setattr(langs.Lang, "voice_id", property(lambda self: "elevenlabs_test"))
+    _write(data, "t", "brief.json", {"lang": "ko"})
+    _write(data, "t", "script.json", {"sections": [
+        {"id": f"s0{i}", "lines": [{"id": f"s0{i}-01", "text": "가나다라마바사" * i}, {"id": f"s0{i}-02", "text": "아자차"}]}
+        for i in range(1, 4)]})
+    assert tts.synthesize("t", dry=True)["dry"] is True
+    mp3 = data / "tone.mp3"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "sine=d=1.5", str(mp3)], check=True)
+    created, polls = [], {}
+    monkeypatch.setattr(tts, "_create", lambda text, v, c: created.append(text) or f"task{len(created)}")
+
+    def poll(tid):
+        polls[tid] = polls.get(tid, 0) + 1
+        if tid == "task2":                       # đoạn thứ 2 lỗi lần đầu -> phải gửi lại
+            raise tts.TaskFailed("boom")
+        return {"status": "done", "metadata": {"audio_url": "http://cdn/x.mp3"}, "credit_cost": 10}
+    monkeypatch.setattr(tts, "_poll", poll)
+    monkeypatch.setattr(tts, "_download", lambda url: mp3.read_bytes())
+    info = tts.synthesize("t", dry=False)
+    assert info["dry"] is False and len(created) == 4          # 3 đoạn + 1 gửi lại
+    assert abs(info["duration"] - (3 * 1.5 + 3 * tts.S.section_gap)) < 0.3
+    assert info["credits"] == 30
+    created.clear()
+    tts.synthesize("t", dry=False)                             # chạy lại: không gửi task mới
+    assert created == []

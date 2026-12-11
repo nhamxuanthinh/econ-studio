@@ -34,8 +34,8 @@ A video's files live in `data/studio/<slug>/`; its deliverable is `data/studio/<
   the owner for intermediate decisions; decide yourself and report what you decided.
 - **Voice:** TTS (ai33) is not integrated yet: every video is rendered `--dry` until the owner
   supplies the key and asks for it. Every report lists the videos still on a dry voice. Once ai33
-  is on, re-voice and re-render each of them (`studio tts <slug>`, `studio produce <slug>`), QA,
-  and re-deliver.
+  is on, re-voice and re-render all of them at once with `studio voice-all` (submits every ai33 task
+  first, downloads in parallel, then renders each), QA the sheets, and re-deliver.
 - **Report** in Vietnamese. Besides section 3's items, give the tokens the video cost: the sum of
   every agent's tokens for that video (research, script, reviews, visuals, footage, drawing),
   broken down by stage.

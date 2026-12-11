@@ -5,8 +5,9 @@
   GET  {base}/v1/task/{id}     -> {status: doing|done|error, metadata: {audio_url}, credit_cost}
   GET  {base}/v3/voices?provider=&language=&gender=
 
-Mỗi ĐOẠN (section) của kịch bản là một task. Task đã gửi được ghi vào audio/tasks.json theo băm
-nội dung -> chạy lại chỉ chờ tiếp, không tốn credit lần hai. Mốc thời gian từng câu chia theo tỉ lệ
+Mỗi ĐOẠN (section) của kịch bản là một task. Gửi HẾT các task trước (ai33 xử lý song song), rồi chờ
+và tải về song song. Task đã gửi được ghi vào audio/tasks.json theo băm nội dung -> chạy lại chỉ chờ
+tiếp, không tốn credit lần hai; task ai33 báo lỗi thì bỏ và gửi lại (một lần). Mốc thời gian từng câu chia theo tỉ lệ
 số ký tự trong đoạn (đoạn ngắn, sai lệch nhỏ hơn một nhịp hình).
 """
 from __future__ import annotations
@@ -70,6 +71,26 @@ def _create(text: str, voice_id: str, code: str) -> str:
     return body["task_id"]
 
 
+class TaskFailed(RuntimeError):
+    """ai33 báo task lỗi: task đó không dùng lại được, phải gửi task mới."""
+
+
+def _download(url: str) -> bytes:
+    """Tải audio từ CDN (không cần auth): theo redirect, thử lại khi mạng/SSL đứt."""
+    delay = 2.0
+    for _ in range(6):
+        try:
+            r = httpx.get(url, timeout=300, follow_redirects=True)
+            r.raise_for_status()
+            return r.content
+        except httpx.HTTPStatusError:
+            raise
+        except httpx.HTTPError:
+            time.sleep(delay)
+            delay = min(delay * 2, 60)
+    raise RuntimeError(f"ai33: tải audio thất bại {url}")
+
+
 def _poll(task_id: str) -> dict:
     end = time.time() + S.poll_timeout
     while time.time() < end:
@@ -79,7 +100,7 @@ def _poll(task_id: str) -> dict:
         if st == "done" or (st == "doing" and meta.get("audio_url")):   # audio xong là đủ
             return p
         if st in ("error", "failed", "cancelled"):
-            raise RuntimeError(f"ai33 task {task_id} lỗi: {p.get('error_message')}")
+            raise TaskFailed(f"ai33 task {task_id} lỗi: {p.get('error_message')}")
         time.sleep(S.poll_interval)
     raise TimeoutError(f"ai33 task {task_id} quá {S.poll_timeout:.0f}s")
 
@@ -106,44 +127,97 @@ def _weight(text: str) -> float:
     return max(w, 1)
 
 
-def synthesize(slug: str, dry: bool = False) -> dict:
-    """Sinh audio từng đoạn -> audio/narration.wav + audio/timeline.json.
-    dry=True: không gọi ai33, tạo khoảng lặng đúng độ dài ước tính (để thử render)."""
-    script = project.load(slug, "script.json")
+def _sections(slug: str, dry: bool) -> list[tuple[dict, str, str]]:
+    """[(section, text, key)] — key băm theo giọng + tốc độ + chữ, đổi chữ là đổi file."""
+    voice = "dry" if dry else langs.of(slug).voice_id
+    out = []
+    for sec in project.load(slug, "script.json")["sections"]:
+        text = "\n".join(line_tts(ln) for ln in sec["lines"])
+        out.append((sec, text, hashlib.sha1(f"{voice}|{S.tts_speed}|{dry}|{text}".encode()).hexdigest()[:16]))
+    return out
+
+
+def submit(slug: str) -> int:
+    """Gửi task ai33 cho mọi đoạn chưa có audio (không chờ). Trả số task mới gửi."""
     lang = langs.of(slug)
-    voice = "dry" if dry else lang.voice_id
     adir = project.pdir(slug) / "audio"
     adir.mkdir(parents=True, exist_ok=True)
+    tasks_f = adir / "tasks.json"
+    tasks = json.loads(tasks_f.read_text(encoding="utf-8")) if tasks_f.is_file() else {}
+    n = 0
+    for sec, text, key in _sections(slug, False):
+        if (adir / f"{sec['id']}.{key}.wav").is_file() or key in tasks:
+            continue
+        tasks[key] = {"task_id": _create(text, lang.voice_id, lang.code), "section": sec["id"], "created": time.time()}
+        tasks_f.write_text(json.dumps(tasks, indent=1), encoding="utf-8")
+        n += 1
+    return n
+
+
+def _fetch(slug: str, sec: dict, text: str, key: str, lock) -> None:
+    lang = langs.of(slug)
+    adir = project.pdir(slug) / "audio"
+    tasks_f = adir / "tasks.json"
+    wav = adir / f"{sec['id']}.{key}.wav"
+    for attempt in range(2):
+        with lock:
+            tasks = json.loads(tasks_f.read_text(encoding="utf-8"))
+            rec = tasks[key]
+        try:
+            payload = _poll(rec["task_id"])
+            break
+        except TaskFailed:
+            if attempt:
+                raise
+            with lock:                       # task hỏng: gửi lại một lần
+                tasks = json.loads(tasks_f.read_text(encoding="utf-8"))
+                tasks[key] = {"task_id": _create(text, lang.voice_id, lang.code), "section": sec["id"],
+                              "created": time.time(), "retry_of": rec["task_id"]}
+                tasks_f.write_text(json.dumps(tasks, indent=1), encoding="utf-8")
+    url = (payload.get("metadata") or {}).get("audio_url")
+    if not url:
+        raise RuntimeError(f"task {rec['task_id']} thiếu audio_url")
+    raw = adir / f"{sec['id']}.{key}.src"
+    raw.write_bytes(_download(url))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-ac", "1", "-ar", "44100", str(wav)], check=True)
+    raw.unlink()
+    with lock:
+        tasks = json.loads(tasks_f.read_text(encoding="utf-8"))
+        tasks[key]["credit_cost"] = payload.get("credit_cost")
+        tasks_f.write_text(json.dumps(tasks, indent=1), encoding="utf-8")
+
+
+def synthesize(slug: str, dry: bool = False, workers: int = 6) -> dict:
+    """Sinh audio từng đoạn -> audio/narration.wav + audio/timeline.json.
+    dry=True: không gọi ai33, tạo khoảng lặng đúng độ dài ước tính (để thử render)."""
+    import threading
+    from concurrent.futures import ThreadPoolExecutor
+
+    lang = langs.of(slug)
+    adir = project.pdir(slug) / "audio"
+    adir.mkdir(parents=True, exist_ok=True)
+    secs = _sections(slug, dry)
+    if dry:
+        for sec, _, key in secs:
+            wav = adir / f"{sec['id']}.{key}.wav"
+            if not wav.is_file():
+                _silence(wav, sum(_weight(line_tts(ln)) for ln in sec["lines"]) / (lang.cpm / 60))
+    else:
+        submit(slug)
+        todo = [x for x in secs if not (adir / f"{x[0]['id']}.{x[2]}.wav").is_file()]
+        lock = threading.Lock()
+        with ThreadPoolExecutor(max_workers=workers) as ex:
+            for f in [ex.submit(_fetch, slug, sec, text, key, lock) for sec, text, key in todo]:
+                f.result()
     tasks_f = adir / "tasks.json"
     tasks = json.loads(tasks_f.read_text(encoding="utf-8")) if tasks_f.is_file() else {}
     gap = adir / "gap.wav"
     _silence(gap, S.section_gap)
 
     timeline, parts, t, credits = [], [], 0.0, 0.0
-    for sec in script["sections"]:
-        text = "\n".join(line_tts(ln) for ln in sec["lines"])
-        key = hashlib.sha1(f"{voice}|{S.tts_speed}|{dry}|{text}".encode()).hexdigest()[:16]
+    for sec, _, key in secs:
         wav = adir / f"{sec['id']}.{key}.wav"
-        if not wav.is_file():
-            if dry:
-                _silence(wav, sum(_weight(line_tts(ln)) for ln in sec["lines"]) / (lang.cpm / 60))
-            else:
-                rec = tasks.get(key)
-                if not rec:
-                    rec = {"task_id": _create(text, voice, lang.code), "section": sec["id"], "created": time.time()}
-                    tasks[key] = rec
-                    tasks_f.write_text(json.dumps(tasks, indent=1), encoding="utf-8")
-                payload = _poll(rec["task_id"])
-                url = (payload.get("metadata") or {}).get("audio_url")
-                if not url:
-                    raise RuntimeError(f"task {rec['task_id']} thiếu audio_url")
-                raw = adir / f"{sec['id']}.{key}.src"
-                raw.write_bytes(_req("GET", url).content)
-                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw),
-                                "-ac", "1", "-ar", "44100", str(wav)], check=True)
-                raw.unlink()
-                rec["credit_cost"] = payload.get("credit_cost")
-                tasks_f.write_text(json.dumps(tasks, indent=1), encoding="utf-8")
+        if not dry:
             credits += float((tasks.get(key) or {}).get("credit_cost") or 0)
         d = duration(wav)
         weights = [_weight(line_tts(ln)) for ln in sec["lines"]]

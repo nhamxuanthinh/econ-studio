@@ -95,6 +95,10 @@ Trong Claude Code: "chạy workflow econ-video cho 03-ko".
 
 Openverse (ảnh) và YouTube Creative Commons (clip) không cần key.
 
+Chưa có key ai33 thì video dựng với giọng thử (`--dry`, khoảng lặng đúng độ dài). Khi có key + giọng:
+`studio voice-all` lồng tiếng thật cho MỌI video còn giọng thử cùng lúc (gửi hết task ai33 trước,
+tải song song, task lỗi tự gửi lại một lần), rồi dựng lại từng video.
+
 Chống lộ key: `.env` nằm trong `.gitignore`; `tools/check_secrets.py` quét mọi file được track,
 chạy trong test và trong hook trước commit. Sau khi clone, bật hook một lần:
 `git config core.hooksPath tools/hooks`.
