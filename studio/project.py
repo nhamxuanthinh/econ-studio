@@ -102,18 +102,10 @@ def parse_list(path: Path, lang: str = "ko") -> list[dict]:
     return items
 
 
-def slugify(topic: str, taken: set[str], lang: str = "") -> str:
-    s = unicodedata.normalize("NFKD", topic)
-    s = "".join(c for c in s if not unicodedata.combining(c))
-    s = re.sub(r"[^A-Za-z0-9]+", "-", s).strip("-").lower()[:40] or "video"
-    import hashlib
-    base = f"{s}-{hashlib.sha1(topic.encode()).hexdigest()[:6]}" if len(s) < 4 or s == "video" else s
-    if lang:
-        base = f"{lang}-{base}"
-    slug, i = base, 2
-    while slug in taken:
-        slug, i = f"{base}-{i}", i + 1
-    return slug
+def slugify(taken: set[str], lang: str = "ko") -> str:
+    """Tên thư mục dễ tìm: số thứ tự chạy chung mọi ngôn ngữ + mã ngôn ngữ (01-ko, 02-ko, 09-ja)."""
+    nums = [int(m.group(1)) for t in taken if (m := re.match(r"(\d+)-", t))]
+    return f"{max(nums, default=0) + 1:02d}-{lang}"
 
 
 # --------------------------------------------------------------------------- #
@@ -142,7 +134,7 @@ def enqueue(path: Path, lang: str = "ko") -> list[dict]:
         langs.get(it["lang"])                       # ngôn ngữ chưa hỗ trợ -> báo lỗi ngay
         if (it["lang"], it["topic"]) in have:
             continue
-        slug = slugify(it["topic"], taken, it["lang"])
+        slug = slugify(taken, it["lang"])
         taken.add(slug)
         rec = {"slug": slug, "lang": it["lang"], "topic": it["topic"], "notes": it["notes"],
                "status": "pending", "stage": "research", "error": ""}

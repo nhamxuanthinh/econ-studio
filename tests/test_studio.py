@@ -115,3 +115,9 @@ def test_spoken_numbers_must_match_cited_facts():
     assert sources.line_numbers_ok("1리터가 3천 원 안팎, 멸균은 1,900원쯤", f, claim) == []
     assert sources.line_numbers_ok("멸균은 1,900원입니다", f, claim) == [1900]   # làm tròn không báo
     assert sources.line_numbers_ok("멸균은 2,100원쯤", f, claim) == [2100]
+
+
+def test_slug_sequential():
+    from studio.project import slugify
+    assert slugify(set(), "ko") == "01-ko"
+    assert slugify({"01-ko", "02-ko"}, "ja") == "03-ja"
