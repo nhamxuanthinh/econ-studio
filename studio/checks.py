@@ -52,6 +52,18 @@ def facts(slug: str) -> list[Issue]:
     for x in items:
         for e in sources.verify_fact(slug, x, by_id, claim(x)):
             iss.append(("error", x.get("id", "?"), f"chưa kiểm chứng: {e}"))
+    tf = f.get("topic_fit") or {}
+    sc = tf.get("scores") or {}
+    need = ["T1", "T2", "T3", "T4", "T5", "T6", "T7"]
+    if not sc or any(k not in sc for k in need):
+        iss.append(("error", "topic_fit", "thiếu topic_fit.scores T1-T7 (references/topic-fit.md)"))
+    else:
+        total = sum(min(int(sc[k]), 2 if k == "T2" else 1) for k in need)
+        if total < 6:
+            iss.append(("error", "topic_fit", f"đề tài chỉ đạt {total}/8 (cần >= 6): đổi góc rồi chấm lại, <= 3 thì bỏ"))
+        for k in ("angle", "verdict_quote"):
+            if not tf.get(k):
+                iss.append(("error", "topic_fit", f"thiếu topic_fit.{k}"))
     p = f.get("paradox") or {}
     if not p.get("statement"):
         iss.append(("error", "paradox", "thiếu paradox.statement"))
@@ -181,6 +193,10 @@ def package(slug: str, need_assets: bool = True) -> list[Issue]:
         iss.append(("warn", "thumbnail", "câu trích thumbnail nên KHÁC câu trích tiêu đề"))
     if not 1 <= len(th.get("images", [])) <= 2:
         iss.append(("error", "thumbnail", "cần 1-2 ảnh (asset id)"))
+    elif len(th["images"]) == 2:
+        iss.append(("warn", "thumbnail", "2 ảnh ghép trước/sau: 4/6 video ế của kênh mẫu dùng kiểu này, nên dùng 1 cảnh liền (Th1)"))
+    if len(title) > lang.title_max:
+        iss.append(("warn", "title", f"tiêu đề {len(title)} ký tự, video ăn khách của kênh mẫu <= {lang.title_max} (Ti4)"))
     for a in th.get("images", []):
         if need_assets and not render.asset_path(slug, a):
             iss.append(("error", "thumbnail", f"thiếu asset {a}"))

@@ -44,6 +44,10 @@ excluded). The check computes this.
 
 ## Hook formula (first 40-50 seconds, ~10-14 lines)
 
+Scored against H1-H5 in `topic-fit.md`: object + money figure in the first sentence, the
+paradox before 0:30 (~160 spoken characters), a home memory of the object near 1:00, a promise of
+a check on the viewer's own item before 1:15.
+
 1. Paradox with two numbers, then and now.
 2. A concrete scene: price on the shelf, the bag on the balcony.
 3. A first-person quote from a viewer-like person.

@@ -22,6 +22,7 @@ class Lang:
     rank_re: str                   # "N위" / "N位": số thứ hạng không cần fact
     rank1: str
     title_endings: tuple[str, ...]
+    title_max: int = 40             # tiêu đề ăn khách của kênh mẫu <= 40 ký tự
     quotes: str = "\"“「『"
     ui: dict = field(default_factory=dict)
 
@@ -55,7 +56,7 @@ LANGS: dict[str, Lang] = {
     "ja": Lang(
         code="ja", voice_language="Japanese", default_channel="ふしぎ経済ノート", cpm=330,
         line_warn=36, line_err=46, fictional_word="架空", half_word="半分",
-        rank_re=r"\d+\s*位", rank1="1位", title_endings=("本当の理由", "TOP", "ワースト"),
+        rank_re=r"\d+\s*位", rank1="1位", title_endings=("本当の理由", "TOP", "ワースト"), title_max=34,
         ui={"key": "📌 主な数字",
             "term": "💡 {term}は、この動画で分かりやすくするために付けた呼び方です。",
             "toc": "✅ 目次", "refs": "▶参考資料", "disc": "▶免責事項",

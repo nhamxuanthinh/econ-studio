@@ -7,8 +7,11 @@ numbers for every cause, (3) map what viewers already believe, including controv
 
 ## Procedure
 
-1. Read `brief.json` (topic, notes, `lang`) and `lang-<lang>.md` → Research sources. Restate the
-   candidate paradox in one sentence in the video's language.
+1. Read `brief.json` (topic, notes, `lang`), `lang-<lang>.md` → Research sources, and
+   `topic-fit.md`. Score the topic T1-T7 and pick the angle BEFORE researching: the list item is a
+   starting point, not a frame to keep. A topic under 6/8 is re-angled (same object, new frame)
+   and re-scored; still under → `paradox.confirmed: false` with the reason. Restate the paradox in
+   one sentence in the video's language.
 2. Search the target country's sources first, in its language (the lang file lists them). Prefer
    items published in the last 12 months. The paradox and numbers must be about that country.
    A search snippet is not a source. **Evidence is machine-checked:** for every page you cite run
@@ -44,6 +47,9 @@ lists what fails.
 {
  "paradox": {"statement": "우유 소비는 줄었는데 우유값은 올랐다 (ngôn ngữ của video)", "confirmed": true, "evidence": ["f01", "f02"]},
  "angle_note": "1-2 câu tiếng Việt: góc kể đề xuất và vì sao người 60+ quan tâm",
+ "topic_fit": {"scores": {"T1": 1, "T2": 2, "T3": 1, "T4": 1, "T5": 1, "T6": 1, "T7": 1},
+               "angle": "góc đã chọn (tiếng Việt)", "verdict_quote": "국산 우유 이제 안 사요",
+               "why": "1 câu cho mỗi điểm 0"},
  "facts": [
   {"id": "f01", "claim": "1인당 흰우유 소비량은 2025년 26.2kg으로 10년 새 18% 줄었다",
    "claim_vi": "...", "value": "26.2", "unit": "kg", "as_of": "2025",

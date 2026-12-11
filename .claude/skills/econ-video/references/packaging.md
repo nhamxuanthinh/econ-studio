@@ -1,6 +1,8 @@
 # Packaging → package.json
 
-Title and thumbnail decide whether the video is clicked. Both follow the reference channel's
+Title and thumbnail decide whether the video is clicked. The scored rules Ti1-Ti5 and Th1-Th5 in
+`topic-fit.md` come from comparing the channel's hits with its flops and override any example
+below that contradicts them (no before/after pair, one hero object, a verdict quote, <= 40 chars). Both follow the reference channel's
 fixed templates; the two carry DIFFERENT quotes so together they open two curiosity gaps
 (title "명품인데도 안 삽니다" + thumbnail "똥값이 돼도 안 팔립니다"). The exact patterns, examples
 and tag vocabulary per language are in `lang-<lang>.md` → Packaging patterns.
