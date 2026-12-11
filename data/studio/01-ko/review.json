@@ -6,7 +6,7 @@
   "accuracy": 8,
   "fairness": 9,
   "language": 8,
-  "packaging": 9,
+  "packaging": 8,
   "policy": 9
  },
  "verdict": "pass",
@@ -19,12 +19,12 @@
   "f06",
   "f07",
   "f08",
+  "f09",
   "f10",
   "f11",
   "f12",
   "f13",
   "f14",
-  "f15",
   "f16",
   "f17",
   "f18",
@@ -37,7 +37,6 @@
   "f25",
   "f26",
   "f27",
-  "f28",
   "f29",
   "f31",
   "f32",
@@ -48,13 +47,26 @@
   "f37",
   "f38",
   "f39",
+  "f40",
   "f41",
-  "f44",
+  "f42",
+  "f43",
   "f45",
-  "f46",
+  "f47",
   "f51",
   "f52",
-  "f53"
+  "f53",
+  "f54",
+  "f55",
+  "f56",
+  "f57",
+  "f58",
+  "f59",
+  "f60",
+  "f61",
+  "f62",
+  "f63",
+  "f64"
  ],
  "rules": {
   "Ti1": 1,
@@ -73,111 +85,210 @@
   "H4": 1,
   "H5": 1
  },
- "round2_followup": {
-  "s01-07 ('넷에 하나꼴' gloss of +24%)": "fixed: now '여전히 사분의 일쯤 더 비쌉니다' (f45, 124.41 vs 2020=100). s01-08 shortened as suggested.",
-  "s05-27 ('그 덕에' causal credit to 차등가격제)": "fixed: '이 제도 아래서 2024년, 가공용 원유 값은 오히려 조금 내렸어요' (f14).",
-  "s08-18 (Binggrae rise stated as done)": "fixed: '…값을 올리기로 했어요' matches f34 '이달 중으로 … 반영할 예정'.",
-  "s09-31 (cheese not in any cited source)": "fixed: now '분유 같은 수입 유제품까지 더하면' citing f32,f29."
- },
- "score_evidence": {
-  "hook": "H1: s01-01 opens on the object with a household price ('국산 흰 우유 1리터, 요즘 3천 원 안팎이죠', f26: '국산 신선 우유(약 3000원)'). H2: the paradox lands in s01-05 at ~107 spoken chars (~20 s). H3: '대체 왜, 덜 마시는데 우윳값은 안 내려오는 걸까요?' (s01-12, ~47 s) after two macro statistics (consumption kg, milk CPI). H4: the home memory '새벽마다 대문 앞에 놓이던 배달 우유' (s01-15, ~53-57 s). H5: '댁에서 사시는 우유가 제값인지 따져 보는 법' (s01-18, ends ~70 s), kept in s11-14. H = 5/5. The confession (s01-10/11), common explanation (s01-13) and HALF-RIGHT (s01-14) are all present. Round-3 fix: the hook was reordered (s01-14 → s01-17 → s01-15 → s01-16 → s01-18). PROMISE now ends ~58 s, the memory sits at ~62-66 s and the check promise ends ~72 s. PROMISE is still a little past the ~50 s ideal, but the flow is natural.",
-  "structure": "Section starts at 325 chars/min: context 7%, character 14%, term 24%, points 28/41/51%, twist 60%, fair 69%, worry 82%, tips 87%, ending 94%, cta 98%. Total 5,516 chars, about 17.0 min (within 15.5-19.5). Each point ends with a bridge (s05-35/36, s06-28/29, s07-26). The twist closes in s08-24/25. The ending returns to Sunja, the Polish milk and the 달그락 dawn delivery (s12-01~11). '일방통행' appears 10 times. Points start early and fair starts at 69% (template 75-82%) because the twist runs long; acceptable.",
-  "accuracy": "Checked the saved pages (sources/*.txt) for every fact behind a number in the hook, points, twist, fair and tips, and every causal or superlative line against them. Confirmed in context: f01/f02 (sedaily: 22.9kg, 1980년대 후반 이후 최저), f45/f04 (Herald 124.41), f03/f05, f06/f07/f14 (MAFRA 49원/52원, 887→882), f10 (축산신문, 3년 연속 1,084원), f11 (±4%, 최대 70%), f12/f13/f32/f29 (daum/economist), f15-f21/f44 (economist ecn202606240053; the page also says '국제 곡물 가격이나 환율이 오르면' and '사료의 상당 부분을 해외 수입에 의존', which supports s06-05/06), f28/f46 (MT: the headline '학교도 군대도 우유 외면' and the body support s02-08 군대 and s02-09 학령인구 감소/대체 음료), f34 (Binggrae's own reason: 탈지분유 +18%, 유청단백 +150%, which supports s08-22), f35/f52 (Seoul Milk '현재 … 인상 계획은 잡혀 있지 않다'), f36, f37/f41/f27, f38/f53, f25, f23/f24/f51. All spoken numbers match their sources. ERRORS: (1) point 1's mechanism (s05-05, s05-20, s05-21) describes the 2013 formula in the present tense and is contradicted by the script's own sources. f11 says the current system adjusts within '생산비 증감액의 최대 70% 범위', not '그만큼'. f10 says '2024년엔 우유소비 감소와 고물가를 고려, 음용유용 가격을 동결', so consumption now does enter the decision, against '덜 마신다는 칸이 없어요 / 손잡이가 생산비 하나뿐'. (2) s08-05 '가장 빨리 들어온' is a superlative no source supports; f51's page says only '빠르게 시장을 넓혀왔다'. Warnings: s08-24 is a causal claim with no fact attached (supported by the MT page if cited and hedged), s10-02 presents the 낙농육우협회 chairman's 45.8% as plain fact, and s01-02 '해마다' overstates (MT: '그동안 26㎏ 안팎을 유지하던 소비량은 지난해 큰 폭으로 줄며'). ROUND-3 CONFIRMATION: both errors are fixed. s05-05/20/21 now use the past tense, with hedging ('그에 맞춰', '처음 …없었어요', '사실상 … 하나였으니까요'). s05-28a adds the 2024 freeze that weighed falling consumption, verbatim-supported by f10's saved page (f89130b7ec1bdcb0.txt). s08-05 and s08-24 now paraphrase the f51 page (6ca1b04bb85dd4d9.txt l.35 '저렴한 가격을 앞세워 빠르게 시장을 넓혀왔다'). s10-02 is attributed. `studio check … facts script package --draft`: facts OK, script OK, package OK. Residual warns: s05-28a '마시는 우유 값' can be heard as the retail price, and the f51 quote in facts.json lacks the l.35 sentence that s08-05 and s08-24 rely on.",
-  "fairness": "The fair section covers all five viewer controversies from facts.json: import safety and the Polish water case with 식약처's answer (s09-03~11), farmers vs dairies with both sides and per-cow profit (s09-12~18), dumped milk and powder stock (s09-19~22), 'most expensive / US 500원', separating retail and farm-gate prices (s09-23~28), and opening imports, with the 3% figure and the opposite view (s09-29~34). No group is blamed: s04-10, s09-18, s12-04. Medium-confidence numbers are hedged: s06-23 '낙농가 단체 주장으로는', s07-10, s07-12, s07-19/23 '환율 따라 달라지는 추정치', s10-06 '업계 설명으론', s11-03/05. One gap: s10-02 gives the farmers' association figure without attribution (warn).",
-  "language": "Natural 해요체 with 합니다체 key lines. No line is over 41 characters. Everyday quantities: '사분의 일쯤', '열에 아홉 가까이', '다섯 배 넘게', '여섯 곳 몫', '일곱 곳 가운데 한 곳꼴', '백에 하나 남짓', '덤프트럭 1,000대', '열 팩 중 아홉 팩'. 'A가 아니라 B' is used about once. Every tts reads correctly per lang-ko ('삼억 천구백만 개', '만 천삼백 톤', '구월 삼십 일', '삼에서 팔 퍼센트', '젖소 쉰 마리', '천사백팔십칠억 원'). Minor: s11-15 '가장 먼저 보는 건 신선도, 29.9%' sounds like a majority when it is three in ten; '열에 셋' would read better. Round 3: s11-15 now says '열에 셋'. New minor issues: s05-28a repeats '2024년' right after s05-27, and '그만큼' in s08-24 has no clear referent after s08-23.",
-  "packaging": "Title '\"국산 우유 이제 안 사요\" 덜 마시는데 우윳값만 안 내리는 진짜 이유' is 39 chars. Ti1: the quote is 11 chars and rejects the object. Ti2: '우유' at char 4. Ti3: no category noun and no 5060. Ti4: 39 chars, no number. Ti5: ends '[object]…안 내리는 진짜 이유'. Ti = 5/5. Thumbnail: one continuous daylight market scene (Th1, Th5) with one 1L carton filling more than 1/3 of the frame (Th2), the tag '1리터 3천 원 그대로?!' carrying the object's won figure with ?! (Th3), and only a hand lifting the carton, no slumped figure (Th4). Th = 5/5. line1 '그런데 값은 왜 그대로?' (13 chars) differs from the title quote and echoes s01-11. line2 '국산 흰 우유의 몰락' is 11 chars. The body keeps the title's promise. The packaging.md time contrast and number were traded away to meet Ti4 <= 40 chars, which the topic-fit rules allow. 19 tags; hashtags start with #우유.",
-  "policy": "Sunja is disclosed as fictional (s03-03 '가상의 인물'). The tips are shopping common sense (PB milk with a price hedge, read the manufacturing date, compare per liter within one type); there is no medical or financial advice. No private person is named. The companies named (서울우유, 매일유업, 빙그레, 이마트) appear only with reported facts and, where they raise prices, with their own stated reasons (s08-22). The farmers' chairman's accusation against dairies is not used."
+ "evidence": {
+  "hook": "H1: s01-01 opens on the object with a price at about 5 s ('국산 흰 우유 1리터, 요즘 3천 원 안팎'; f26, sedaily re-fetched: 약 1900원 vs 국산 신선 우유 약 3000원). H2: the paradox s01-05 lands at about 22 s (121 spoken chars). H3: '대체 왜 … 걸까요?' is s01-11 at about 46 s, with only two macro statistics before it (per-capita kg and the CPI). H4: the 병우유/달그락 memory is s01-15 at about 61 s. H5: the check on the viewer's own milk is promised at s01-17, about 71 s. The confession (s01-09/10) and HALF-RIGHT (s01-13) are present. PROMISE is at about 56 s (info s01-14). The hook numbers match the live pages: 26.6/25.3/22.9 kg and '1980년대 후반 이후' (sedaily); 124.41 for October 2025 (heraldcorp, published 2025-11-20); 2023 +9.9% (seoul.co.kr).",
+  "structure": "All 13 sections are in format order. 5,672 spoken chars come to 17.5 min at 325/min, inside 15.5-19.5. Shares: context 7-14%, character 14-23%, term 23-27%, points 27-59% (early because the setup runs long, as in rounds 1-2; acceptable), twist 59-70%, fair 70-82%, worry 82-87%, tips 87-94% (exactly 3), ending 94-98%, cta last. Bridges are at s05-37/38, s06-27/28 and s07-26. The ending returns to 옥자, her mart and the 달그락 sound (s12-01..10) and restates the term (s12-11). '올림 계단' is spoken 8 times. Key lines: s01-13/14, s02-01, s03-03 (가상), s04-06, s05-01/s06-01/s07-01, s08-01, s09-01. The CTA matches ab_question.",
+  "accuracy": "I re-fetched 23 source pages live. Every spoken number matches: sedaily 22.9/25.3/26.6 kg and 1,900/3,000원; heraldcorp 124.41; imaeil 14.3% and 14년 2개월; seoul.co.kr 118.13/9.9% and 2800원대, 900㎖ 2610→2860; shinailbo 나100% 1ℓ 3050→3200 at convenience stores from October 2023; kenews 996→1,084 (+88, from 2023-10-01); mafra 52 vs 49원 and 58.0%; mafra 2024 887→882; chuksannews 3년 연속 1천84원; aju 1014원 −0.4%, ±4%, 223만5000원 +3.9%; daum 2002/2013/2023, 1만3~4천 vs 4,500~5,000원, 1만1300톤 (March), 834호, 45.8% (협회장); Economist 0057 쿼터 219만3000t, 194만1000t, 88.5%, tariff 0% (January US, July EU sterilized); Economist 0053 10만1400/5만6500원, 0.9/1.6/4.9/5.5t, 41%, 1246/629/744원, 1706/567원, 35.1%, 3.42/1.79/1.78/3.31달러, 834호 (협회 = 한국낙농육우협회), plus the feed-import, exchange-rate and scale sentences (f61-f63); Economist 0027 195만9천톤 and about 3%, 99.59%, 29.9/17.9%; MT 1214→5만740톤 (40배), 2만1643톤, 2011/2012 FTA and 36%, 2만6000톤 for 2027-2028 (agreed 9/30), 2018 case, 70여명, 식약처 answer, 2만4727/2만2536톤 and 91.14%; MT thebio 1년 vs 3개월, 29.4/24.8%, 3일 (우유자조금 위원장); MTN 175만3481→160만7678t (약 8%), 30만t 이상, 34만t; newstomato 20억8900만→19억4200만ℓ; tf.co.kr 매일 9개 품목 3~8%/6~8% with 매일우유 excluded, 서울우유 no-hike; Economist 1201 빙그레 up to 9.7%, 가공유 excluded, 1487억 +49.9%; supple 굿밀크 1,890원, 40%. Every round-2 issue is fixed (see resolved). Still open: one unsupported transfer of the raw-milk grade onto PB milk (s11-06, warn), plus three small wording mismatches of measure (s08-13 팩 vs 톤, s09-22 가격 vs 원가, s09-24 '자료마다').",
+  "fairness": "The fair section (s09) takes the five viewer controversies from facts.json in turn. Import safety: the 2018 date, 70여명 and 식약처's answer, plus the complaint survey. Who is to blame: both sides, the farmers' analysis attributed, quota and cost rules, per-cow profit. Dumping milk: powder stock, and 34만 톤 as 업계 추산. 'World's most expensive / 미국 500원': the myth is refuted, and farm-gate and retail are kept apart. Imports killing farms: about 3%, plus the consumer-cost view. Partisan numbers are attributed (s07-05/10, s10-04, s10-08), low-confidence figures are hedged (s07-12 측정 기준, s07-23 추정치), and 'no one is at fault' appears at s04-10, s09-18 and s12-04.",
+  "language": "The register is natural 해요체, with 합니다체 on the key lines; nothing reads as translated. Line lengths run 15-46 chars, none over 48, and `studio check script` is OK. 'A가 아니라 B' appears once (s12-04). Eight lines speak a percent (target <= 12), and everyday quantities are used throughout (사분의 일쯤, 열에 아홉 가까이, 여섯 곳 몫, 일곱 곳에 한 곳꼴, 덤프트럭 천 대, 백에 아흔아홉, 열에 셋). Spot-checked tts reads correctly: 백구십사만 천 톤, 만 천삼백 톤, 킬로그램당 만 삼천에서 만 사천 원, 삼에서 팔 퍼센트, 영 점 구 톤, 천구백팔십 년대, 이천구 년, 십사 년 이 개월. s02-06 is now split.",
+  "packaging": "Ti1: '흰 우유 누가 사나요' (10 chars) is a buyer's rejecting verdict. Ti2: '흰 우유' at char 2. Ti3: no category noun. Ti4: 40 chars and one number ('4년'). Ti5: ends '…우윳값만 그대로인 진짜 이유'. The title has a time contrast and a number, and the body delivers both (s01-03/04, s02-06/07). Th1: one continuous warm scene, no split and no arrow. Th2: a single hero carton covering more than 1/3 of the frame. Th3: the tag '1리터 3천 원 그대로?!' carries a won figure. Th4: only a grandmother's hand reaching for the carton. Th5: morning light. line1 '\"우유 한 통이 일주일 가요\"' differs from the title quote and opens a second gap (small household, same price). line2 is '국산 흰 우유의 몰락'. 19 tags and 3 hashtags, the first #우유. `studio check package --draft` is OK.",
+  "policy": "옥자 is disclosed as fictional (s03-03), and no private person is named (the 협회장 and 위원장 are quoted only by role). Statements about 서울우유, 매일유업, 빙그레 and 이마트 are reported facts I checked live: the no-hike statement; 9 items at 3~8% with 매일우유 excluded; up to 9.7% with 가공유 excluded and 1,487억 operating profit; 굿밀크 1,890원 '보도 당시' with a check-the-price-tag caveat. There is no medical or financial advice beyond comparing per-liter prices and reading labels."
  },
  "issues": [
   {
    "severity": "error",
-   "line": "s05-20",
-   "problem": "s05-05 '농가 생산비가 오르면, 그만큼 원유 값을 올려 주는 방식이에요', s05-20 '이 공식에는 사람들이 덜 마신다는 칸이 없어요' and s05-21 '값을 움직이는 손잡이가 생산비 하나뿐이니까요' state the 2013 formula as current fact. The cited sources contradict this. f11: the current system adjusts '생산비 증감액의 최대 70% 범위 내에서'. f10 (the source behind s05-16): '2024년엔 우유소비 감소와 고물가를 고려, 음용유용 가격을 동결'. f14: '생산비 상승에도 불구하고 어려운 물가 상황 등을 고려하여 … 동결'. The script itself says in s06-25 that only about half of the cost rise was passed on. The structural point (prices rise easily and almost never come down) still stands; only the 'cost is the only lever' wording is false.",
-   "fix": "s05-05 → '농가 생산비가 오르면, 그에 맞춰 원유 값을 올려 주는 방식이에요.' (f12,f11). s05-20 → '처음 이 공식에는 사람들이 덜 마신다는 칸이 없었어요.' s05-21 → '값을 움직이는 손잡이가 사실상 생산비 하나였으니까요.' After s05-28, add '2024년엔 덜 마시는 것까지 고려해, 마시는 우유용 값도 올리지 않고 묶었고요.' (facts f10,f14; tts '이천이십사 년엔 덜 마시는 것까지 고려해, 마시는 우유용 값도 올리지 않고 묶었고요.'). s05-22 can stay: the price was frozen, not lowered.",
-   "status": "resolved"
+   "line": "s06-24",
+   "problem": "s05-13/14 tell the viewer that raw milk rose 49원 in 2022 and then 88원 more in 2023, which is 137원 within 2021-2025. Two minutes later, s06-22..24 says only 88원 was passed into the raw-milk price over 2021-2025. Listeners hear a contradiction. f15 is low-confidence, and its own note flags this conflict with f06/f07 (the source also mis-states 88/175 as 51.5%).",
+   "fix": "Cut s06-22..24. Replace them with the official, consistent figure from f07: '2022년엔 생산비가 리터당 52원 오르는 동안 원유 값은 49원만 올랐어요.' (tts '오십이 원', '사십구 원'; facts ['f07']). Keep s06-25/26 and add the source: '낙농가 단체 집계로는 2021년부터 작년까지 문을 닫은 낙농가가 834곳입니다.'",
+   "status": "resolved",
+   "resolution": "Fixed: s06-22..24 now use the official f07 numbers (52원 cost vs 49원 price, 2022), and the f15 contradiction is gone. s05-13/14 and s06-22/23 agree."
   },
   {
    "severity": "error",
-   "line": "s08-05",
-   "problem": "'그 문으로 가장 빨리 들어온 게 멸균우유입니다' is a superlative that no fact supports. The f51/f24 page says only '수입 멸균우유는 … 빠르게 시장을 넓혀왔다'; no source compares sterilized milk with other dairy imports. Note also that the 40x growth (2016-2025) happened while the tariffs were still being phased down, not after they reached 0%.",
-   "fix": "'관세가 줄어드는 사이, 빠르게 늘어난 게 멸균우유입니다.' (facts f51)",
-   "status": "resolved"
-  },
-  {
-   "severity": "warn",
-   "line": "s08-24",
-   "problem": "'수입 우유가 쌀수록, 흰 우유 손님은 더 줄어듭니다' is a causal claim stated as certain, with no fact attached. The MT page behind f23 supports it only as one factor ('수입 멸균우유의 공세도 국내 흰 우유 소비를 위축시키는 요인으로 꼽힌다'), and s09-30 says imports are only 3% of domestic output.",
-   "fix": "'싼 수입 우유는 흰 우유 손님을 더 줄이는 요인으로 꼽힙니다.' and add f23 to the line's facts.",
-   "status": "resolved"
-  },
-  {
-   "severity": "warn",
-   "line": "s10-02",
-   "problem": "'작년 우유 자급률은 45.8%였어요' states as fact a figure that the source gives only inside the 낙농육우협회 chairman's quote, in a passage attacking dairies ('국산 자급률 붕괴(지난해 45.8%)를 주도해 놓고'). The attribution is missing.",
-   "fix": "'낙농가 단체에 따르면, 작년 우유 자급률은 45.8%였어요.' (tts '낙농가 단체에 따르면, 작년 우유 자급률은 사십오 점 팔 퍼센트였어요.')",
-   "status": "resolved"
-  },
-  {
-   "severity": "warn",
-   "line": "s01-17",
-   "problem": "The PROMISE key line ends at ~65 s; the rubric wants it before ~50 s. The memory beat (s01-15/16) sits between HALF-RIGHT and PROMISE.",
-   "fix": "Reorder the hook to s01-14 → s01-17 → s01-15 → s01-16 → s01-18. The PROMISE then lands at ~57 s, the memory at ~61-65 s (still inside the H4 window) and the check promise still ends by ~70 s (H5).",
-   "status": "resolved"
-  },
-  {
-   "severity": "warn",
-   "line": "s01-02",
-   "problem": "'해마다 덜 마십니다' claims a fall every year. The sources give 26.6kg (2021) and 25.3kg (2024), and the MT page says consumption '그동안 26㎏ 안팎을 유지하던 … 지난해 큰 폭으로 줄며'. The decline is real but not year-by-year.",
-   "fix": "'그런데 우리는 이 우유를 점점 덜 마십니다.'",
-   "status": "resolved"
-  },
-  {
-   "severity": "warn",
-   "line": "s11-15",
-   "problem": "'우리가 우유를 고를 때 가장 먼저 보는 건 신선도, 29.9%' sounds to a listener like most people, but it is three in ten (a plurality).",
-   "fix": "'우유를 살 때 신선도부터 본다는 분이 열에 셋, 29.9%였어요.' (tts '우유를 살 때 신선도부터 본다는 분이 열에 셋, 이십구 점 구 퍼센트였어요.')",
-   "status": "resolved"
-  },
-  {
-   "severity": "warn",
+   "line": "s02-07",
+   "problem": "'사기로 한 양은 그대로였던 거죠' says the quota stayed unchanged while drinking fell. No fact says the 음용유 quota was unchanged since 2021. f13 gives only today's 194.1만 t, and f56 gives only the 30만 t gap.",
+   "fix": "Say only what f56 supports: '마시는 양은 줄었는데, 사기로 정해 둔 양과의 차이는 30만 톤 넘게 벌어진 거죠.' Alternatively, drop the number and write '…정해 둔 양은 그만큼 줄지 않았던 거죠' (facts ['f13','f55','f56']).",
    "status": "resolved",
-   "line": "s05-28a",
-   "problem": "'마시는 우유 값을 묶었고요' could be heard as the store price being frozen. f10/f14 are about the farm-gate 음용유 원유 기본가격, and s05-14 calls it '마시는 우유용 기본가격'. The line also opens with '2024년엔', which repeats s05-27's '2024년' one line earlier.",
-   "fix": "'같은 해, 덜 마시는 사정과 물가를 따져 마시는 우유용 원유 값은 묶었고요.' (tts '같은 해, 덜 마시는 사정과 물가를 따져 마시는 우유용 원유 값은 묶었고요.'; facts f10,f14)",
-   "resolved_by": "producer: applied the suggested fix verbatim (f54 added with verified quote)"
+   "resolution": "Fixed: the line now reads '사기로 정해 둔 양은 그만큼 줄지 않았던 거죠' with facts f13/f55/f56. That follows from 194.1만 t vs 160만 t, and it no longer claims the quota was unchanged."
   },
   {
    "severity": "warn",
+   "line": "s02-03",
+   "problem": "The 194만1천 톤 quota and the 160만 톤 actual use (s02-04, f55) are 음용유용 in the sources. Economist (f13) lists 시유, 가공 시유, 멸균유, 발효유 and 컵 커피 under it, so it is not only white milk. The script calls it '흰 우유용' here and in s02-04, but '마시는 우유용' in s05-10/s05-15. The same quantity gets two names.",
+   "fix": "Use '마시는 우유용' in s02-03 ('유업체가 마시는 우유용으로 사기로 정해 둔 원유는 194만 1천 톤.') and in s02-04 ('작년 실제로 마시는 우유에 쓰인 원유는 약 160만 톤'). s05-31 may keep '흰 우유용', because the MT source (f31) uses that wording.",
    "status": "resolved",
-   "line": "s08-24",
-   "problem": "'그만큼' points back to s08-23 (domestic dairies raising yogurt and ice-cream prices). That suggests an unsourced proportional link between those price rises and import growth. The page supports only '저렴한 가격을 앞세워 빠르게 시장을 넓혀왔다'.",
-   "fix": "'그 사이, 싼 값을 앞세운 수입 우유는 자리를 넓혀 왔고요.' (f51)",
-   "resolved_by": "producer: applied the suggested fix verbatim (f54 added with verified quote)"
+   "resolution": "Fixed: s02-03/04/06 and s05-10/15 all say '마시는 우유용'. s05-31 keeps '흰 우유용' as its source does (one leftover at s08-15 is a new info item below)."
   },
   {
    "severity": "warn",
+   "line": "s06-17",
+   "problem": "'농가가 실제로 받은 원유 값은 평균 리터당 1,246원' adds '실제로 받은 평균' to the source. The Economist sentence (f21) says only '한국의 원유 가격은 ℓ당 1246원'. The 실수취 reading comes from the researcher's note, not the quote.",
+   "fix": "Change to '2024년 우리 원유 값은 평균 리터당 1,246원이었어요.' and keep s06-20 '목장 문 앞 값부터…'. Edit the package disclaimer_extra to match ('원유 가격 1,246원(2024, 낙농진흥회 등)').",
    "status": "resolved",
-   "line": "s08-05",
-   "problem": "s08-05 and s08-24 cite f51, but f51's recorded quote covers only the tariff schedule. The sentence they paraphrase ('단계적인 관세 철폐로 수입 멸균우유는 국산 흰 우유보다 저렴한 가격을 앞세워 빠르게 시장을 넓혀왔다') sits on the same saved page (6ca1b04bb85dd4d9.txt l.35) but is not in any fact's quote, so the machine check cannot see it.",
-   "fix": "In facts.json, append that sentence to f51.source.quote, or add a new fact (same URL) with that verbatim quote and cite it on s08-05 and s08-24. This is a producer-side facts edit; the reviewer does not edit facts.json.",
-   "resolved_by": "producer: applied the suggested fix verbatim (f54 added with verified quote)"
+   "resolution": "Fixed: '2024년 우리 원유 값은 평균 리터당 1,246원'. disclaimer_extra now matches."
+  },
+  {
+   "severity": "warn",
+   "line": "s09-07",
+   "problem": "'폴란드에서 원유에 물을 탄 사건도 실제로 있었어요' sounds recent. The MT page (f40) says the case dates from 2018 and that the companies charged never exported to Korea. Leaving out the year makes the safety worry sound current.",
+   "fix": "Add the year: '2018년 폴란드에서 원유에 물을 탄 사건이 실제로 있었어요.' Add to f40 the quote with the year from the same MT article, or attach it as a new fact.",
+   "status": "resolved",
+   "resolution": "Fixed in the script ('2018년 폴란드에서…'). The new f40 quote fails the facts gate, though: see the new error."
+  },
+  {
+   "severity": "warn",
+   "line": "s09-05",
+   "problem": "'멸균은 … 균을 없애 오래 두도록 만든 제품이에요' answers the additives worry (s09-04) by implication, but no fact supports it. f38's page never explains why imported sterilized milk lasts a year and says nothing about additives.",
+   "fix": "Either attach a source (식약처/한국소비자원 page on 멸균우유 UHT processing and aseptic packaging) as a new fact, or soften the line: '멸균우유는 높은 열로 균을 없애고 밀봉해 오래 두는 종류라고 해요.' (attribute and cite).",
+   "status": "resolved",
+   "resolution": "Fixed: the UHT claim is gone. s09-05 now states only f38's 국산 멸균 ~3개월."
+  },
+  {
+   "severity": "warn",
+   "line": "s02-13",
+   "problem": "'남는 원유는 버리기보다 분유로 만들어 쌓아 두는 일이 많아요' compares powder with dumping, but no source makes that comparison. The Daum/f32 page says surplus is turned into powder and piles up, with no share and no mention of dumping. s09-20 repeats the same sentence almost word for word.",
+   "fix": "s02-13: '남는 원유는 분유로 만들어 창고에 쌓아 둡니다.' (facts ['f32']). s09-20: rather than repeat s02-13, point back to the number: '앞에서 본 분유 재고 1만 1,300톤이 바로 그 남는 우유예요.' (tts '만 천삼백 톤', facts ['f32']).",
+   "status": "resolved",
+   "resolution": "Fixed: s02-13 is plain, and s09-20 points back to the 1만 1,300톤 stock."
+  },
+  {
+   "severity": "warn",
+   "line": "s10-07",
+   "problem": "'갓 짠 신선우유는 멀리서 실어 올 수가 없어요' is an absolute claim with no fact attached.",
+   "fix": "Hedge it and tie it to f53/f38: '신선우유는 오래 두지 못하니 멀리서 실어 오기 어려워요.' (facts ['f38','f53']).",
+   "status": "resolved",
+   "resolution": "Fixed: the line is hedged ('오래 두지 못하니 … 어려워요') with f38/f53."
+  },
+  {
+   "severity": "warn",
+   "line": "structure",
+   "problem": "25 lines speak a percent aloud (s02-09 14.3%, s05-10 88.5%, s06-03 55.8%, s07-13 three percents, s09-11, s11-07 99.59%, among others). The format says percents belong on cards and speech should use everyday quantities. Several lines already pair both (s05-10 '열에 아홉', s11-15 '열에 셋').",
+   "fix": "Keep the percent on the card and speak only the quantity where one exists: s06-03 '절반이 훌쩍 넘는 5만 6,500원' (drop 55.8%), s11-07 '거의 전부, 백에 아흔아홉 넘게', s09-11 '파손이 열에 셋, 맛과 향이 넷에 하나꼴', s05-10 drop '88.5%,'. Aim for 12 or fewer spoken percents.",
+   "status": "resolved",
+   "resolution": "Fixed: 8 lines speak a percent (target was <= 12)."
+  },
+  {
+   "severity": "warn",
+   "line": "title",
+   "problem": "The title has no number and no time contrast (packaging.md: 'Include a time contrast … and one concrete number'). Its verdict quote '국산 우유 이제 안 사요' also sits awkwardly with the body: no line reports buyers leaving 국산, and 옥자 ends by buying 국산 PB milk (s12-07).",
+   "fix": "Use titles[1], which matches the 40-year-low data: '\"흰 우유 누가 사나요\" 덜 마셔도 우윳값이 안 내리는 진짜 이유'. Or add the number: '\"흰 우유 누가 사나요\" 40년 만에 덜 마시는데 우윳값만 안 내리는 진짜 이유' (check length <= 40 for Ti4). If the 국산 quote stays, give 옥자 a line of doubt about 국산 in s03.",
+   "status": "resolved",
+   "resolution": "Fixed: the title is now '\"흰 우유 누가 사나요\" 4년 새 덜 마셔도 우윳값만 그대로인 진짜 이유' (40 chars, one number, time contrast '4년 새', and a verdict quote consistent with the body)."
+  },
+  {
+   "severity": "warn",
+   "line": "s02-06",
+   "problem": "'2021년 175만 톤쯤에서 4년 새 약 8% 줄어든 거예요' has no subject, so a listener cannot tell what fell.",
+   "fix": "'마시는 우유에 쓰인 원유는 2021년 175만 톤쯤이었는데, 4년 새 약 8% 줄었어요.'",
+   "status": "resolved",
+   "resolution": "Fixed: the subject has been added ('마시는 우유에 쓰인 원유는…')."
   },
   {
    "severity": "info",
+   "line": "s01-06",
+   "problem": "The hook's price anchor is the October 2025 CPI (f04), 14 months old at a December 2026 release. The present-tense '값은 내려오지 않았습니다' for 2026 rests only on the frozen raw-milk price and 서울우유's no-hike statement (f10, f52). My search found no 2026 milk CPI in the press.",
+   "fix": "If a 2026 우유 CPI (KOSIS 품목별, Oct/Nov 2026) can be fetched, replace f04 and s01-06; otherwise keep '작년 10월 통계로' as written.",
    "status": "resolved",
-   "line": "s05-05",
-   "problem": "The line cites only f12. f11 ('생산비 증감액의 최대 70% 범위 내에서 가격 조정') is what makes '그에 맞춰' accurate.",
-   "fix": "Set facts to ['f12','f11'].",
-   "resolved_by": "producer: applied the suggested fix verbatim (f54 added with verified quote)"
+   "resolution": "Kept as '작년 10월 통계로', which is acceptable. No newer milk CPI has been published."
+  },
+  {
+   "severity": "info",
+   "line": "s05-20",
+   "problem": "s05-20/21 (the rule had no '덜 마신다' slot; cost was effectively the only lever) carry no fact ids, although f11 (생산비 변동률 기준 ±4%) and f12 support them.",
+   "fix": "Add facts ['f11','f12'] to s05-20 and s05-21.",
+   "status": "resolved",
+   "resolution": "Fixed: facts ['f11','f12'] are attached to s05-20/21."
+  },
+  {
+   "severity": "error",
+   "line": "s09-07",
+   "status": "resolved",
+   "problem": "`studio check 01-ko facts` fails: 'f40: chưa kiểm chứng: source.quote không có nguyên văn trong trang đã lưu'. The round-1 fix glued three passages of the MT article into one quote ('…답변을 받았다\"고 밝혔다 앞서 현지 언론…' and '…기소한 건이다'). In the saved page (sources/728cb86f9de06fa2.txt, lines 36-38) they are separate paragraphs, so the string is not verbatim. The content is correct: I checked it on the saved page (2018년, 70여명, 한국에 유통된 적 없다).",
+   "fix": "In facts.json, set f40.source.quote to the one verbatim sentence '사건과 연루된 제품은 한국에 유통된 적이 없다는 답변을 받았다' and move the other two into separate facts. Example: f59 quote '폴란드 일부 낙농가가 원유에 물을 섞어 납품량을 부풀리고, 검사기관 관계자가 품질검사 결과를 조작한 혐의로 70여명이 재판에 넘겨진 사실이 알려졌다' and f60 quote '해당 사건은 2018년 발생한 사안을 현지 수사기관이 최근 기소한 건이다' (same URL). Then set s09-07 facts ['f60'], s09-08 ['f59'] and s09-09 ['f40'], and rerun `studio check 01-ko facts script` until OK.",
+   "resolution": "Fixed: f40 now holds only the verbatim sentence; f59 (70여명 재판) and f60 (2018년 사건) are separate facts from the same MT page, which I re-fetched. s09-07/08/09 cite f60/f59/f40. `studio check facts script` prints OK."
+  },
+  {
+   "severity": "warn",
+   "line": "s06-25",
+   "status": "resolved",
+   "problem": "'낙농가 단체 집계로는' attributes the 834 closures to the farmers' association. The f29 quote (MT via Daum) states the figure without naming any source; only the researcher's note says 낙농육우협회 compiled it. The attribution is not in the quote.",
+   "fix": "'보도에 따르면 2021년부터 작년까지' (tts unchanged apart from the words). Alternatively, attach a quote that names who counted the 834 closures.",
+   "resolution": "Fixed: s06-25/26 now cite f64 (Economist ecn202606240053, '협회에 따르면 최근 5년(2021~2025년) 동안 전체 낙농가의 13.7% 수준인 834호가 문을 닫은'). The live page names the 협회 as 한국낙농육우협회, so '낙농가 단체 집계로는' is supported."
+  },
+  {
+   "severity": "warn",
+   "line": "s06-05",
+   "status": "resolved",
+   "problem": "s06-05/06 (feed largely imported; grain prices and the exchange rate pass straight into cost) and s06-14/15 (small farms spread fixed costs over little milk, so cost per liter is higher) cite f16/no facts. The f16/f17 quotes contain neither claim. The claims are true: the same Economist page says '국내 낙농가는 젖소 사료의 상당 부분을 해외 수입에 의존한다', '국제 곡물 가격이나 환율이 오르면 생산비도 급증할 수밖에 없는 구조다' and \"'규모의 경제'를 실현하기 어려운 사육 환경도 생산비를 높이는 요인 중 하나다\". They are not traceable in facts.json, though.",
+   "fix": "Add two facts from https://economist.co.kr/article/view/ecn202606240053 with those verbatim sentences (one for imported feed and the exchange rate, one for economies of scale). Cite them on s06-05, s06-06, s06-14 and s06-15.",
+   "resolution": "Fixed: f61 (사료 수입 의존), f62 (곡물 가격·환율 → 생산비), f63 (규모의 경제) were added with verbatim quotes, which I confirmed on the live Economist page. They are cited on s06-05, s06-06, s06-14 and s06-15."
+  },
+  {
+   "severity": "warn",
+   "line": "s08-27",
+   "status": "resolved",
+   "problem": "'덜 팔려도 값을 못 내리고, 그러니 또 덜 팔리는 길이죠' states a self-reinforcing loop as fact. No fact supports it: price-driven loss of sales to imports is not quantified, and f32 describes a vicious circle only for powder stocks.",
+   "fix": "Hedge it as a risk: '이대로라면 덜 팔려도 값을 못 내리고, 그러니 또 덜 팔리는 길이 될 수 있습니다.'",
+   "resolution": "Fixed: the line is hedged ('이대로라면 … 길이 될 수 있습니다')."
+  },
+  {
+   "severity": "info",
+   "line": "s08-15",
+   "status": "resolved",
+   "problem": "'올해 흰 우유용 원유 값은 그대로 묶였습니다' calls the 음용유용 base price '흰 우유용', while s05-15 calls the same 1,084원 price '마시는 우유용 원유 기본가격'.",
+   "fix": "'올해 마시는 우유용 원유 값은 그대로 묶였습니다.'",
+   "resolution": "Fixed: it now reads '올해 마시는 우유용 원유 값은 그대로 묶였습니다'."
+  },
+  {
+   "severity": "info",
+   "line": "thumbnail",
+   "status": "resolved",
+   "problem": "'그대로' appears in the title ('우윳값만 그대로인'), in line1 ('값은 왜 그대로예요?') and in the tag ('1리터 3천 원 그대로?!'). Three repeats weaken the two separate curiosity gaps that packaging.md asks for.",
+   "fix": "Keep the tag. Change line1 to another viewer quote, e.g. '\"우유 한 통이 일주일 가요\"' (12 chars + quotes), which is s01-09's confession.",
+   "resolution": "Fixed: line1 is now '\"우유 한 통이 일주일 가요\"' (the s01-09 confession). '그대로' is left only in the title and the tag."
+  },
+  {
+   "severity": "info",
+   "line": "s02-06",
+   "status": "resolved",
+   "problem": "At 46 characters this is the longest line, with two numbers and a percent in one breath, which is hard for 60+ listeners on first hearing.",
+   "fix": "Split it: '마시는 우유에 쓰인 원유는 2021년엔 175만 톤쯤이었어요.' / '4년 새 약 8% 줄었습니다.' (same facts, tts split accordingly).",
+   "resolution": "Fixed: the line is split into s02-06 (175만 톤쯤) and s02-07 (4년 새 약 8%)."
+  },
+  {
+   "severity": "warn",
+   "line": "s11-06",
+   "status": "open",
+   "problem": "'품질 걱정은 크게 안 하셔도 됩니다' follows the PB-milk tip (굿밀크, s11-03..05) and rests on s11-07, which says 99.59% of domestic raw milk is grade 1 (f37). No fact says the PB milk is made from domestic raw milk. The supple.kr page (f36), which I re-fetched, claims 국내산 1등급 원유 only for the lactose-free '소화가 잘되는 굿밀크', not for the standard 1L 굿밀크. The line moves a fact about domestic raw milk onto a product the sources never tie it to.",
+   "fix": "Make it conditional and give the viewer a check: s11-06 '포장 뒷면에 원유가 국산인지 한번 보세요.' then s11-07 '국산 원유라면 품질 걱정은 크게 안 하셔도 돼요. 작년 국내 원유는 백에 아흔아홉 넘게 1등급을 받았거든요.' (keep f37; split the line if it runs over 40 chars)."
+  },
+  {
+   "severity": "info",
+   "line": "s08-13",
+   "status": "open",
+   "problem": "'열 팩 중 아홉 팩이 폴란드산' turns a share by weight (2만2536톤 / 2만4727톤 = 91.14%, f25) into a count of packs. The source counts tons, not packs.",
+   "fix": "'열에 아홉이 폴란드산이었습니다.' (facts ['f25'])."
+  },
+  {
+   "severity": "info",
+   "line": "s09-24",
+   "status": "open",
+   "problem": "'순위는 자료마다 조금씩 달라요' says several rankings disagree, but facts.json holds only one ranking source (f20, globalproductprices via Economist, 2nd of 78).",
+   "fix": "'비싼 축에 드는 건 맞지만, 한 비교 사이트 기준이고 환율 따라 순위는 바뀔 수 있어요.' (facts ['f20']). Alternatively, add a second ranking source as a fact."
+  },
+  {
+   "severity": "info",
+   "line": "s09-22",
+   "status": "open",
+   "problem": "'그 분유가 수입산보다 세 배 넘게 비싸' calls it a price. The source (f32) compares 제조원가 (kg당 1만3천~1만4천 원 vs 수입 4,500~5,000원), and s02-16..18 correctly call it 원가.",
+   "fix": "'국산 분유는 만드는 값이 수입산의 세 배가 넘어 잘 안 팔리는 게 문제죠.' (facts ['f32'])."
+  },
+  {
+   "severity": "info",
+   "line": "s01-14",
+   "status": "open",
+   "problem": "The PROMISE line lands at about 56 s (305 spoken chars at 325/min). The rubric asks for an explicit promise before about 50 s. The hook is otherwise strong, and H5 (s01-17, about 71 s) still passes.",
+   "fix": "Optional: merge s01-07 into s01-06 ('작년 10월 통계로 우유 물가는 2020년보다 사분의 일쯤 높았어요.') or cut s01-08, which brings PROMISE in at about 50 s."
   }
- ],
- "round3_followup": {
-  "s05-20 (formula stated as current, 'cost is the only lever')": "resolved: s05-05 '그에 맞춰 … 올리는 방식이에요', s05-20 '처음 이 공식에는 … 칸이 없었어요', s05-21 '사실상 생산비 하나였으니까요', and new s05-28a cites f10,f14. The saved page f89130b7ec1bdcb0.txt (축산신문) has '2024년엔 우유소비 감소와 고물가를 고려, 음용유용 가격을 동결', which matches s05-28a ('덜 마시는 사정과 물가를 따져'). Read in order, s05-19 to s05-29 holds together: no slot at first, then a partial fix (차등가격제, 가공용 -5원, the 2024 freeze), then the 9/30 agreement.",
-  "s08-05 (unsupported superlative)": "resolved: '관세가 줄어드는 사이, 빠르게 늘어난 게 멸균우유입니다.' The MT page 6ca1b04bb85dd4d9.txt line 35 says '단계적인 관세 철폐로 수입 멸균우유는 … 빠르게 시장을 넓혀왔다'.",
-  "s08-24 (uncited causal claim)": "resolved: '싼 값을 앞세운 수입 우유가 그만큼 자리를 넓혀 온 거죠.' (f51) closely follows the same page's '국산 흰 우유보다 저렴한 가격을 앞세워 빠르게 시장을 넓혀왔다'. It is now a reported trend, not a causal certainty. See the new minor warn on '그만큼'.",
-  "s10-02 (unattributed 45.8%)": "resolved: '낙농가 단체에 따르면' matches f29, where the figure comes from the 낙농육우협회 chairman.",
-  "s01-17 (PROMISE late)": "resolved: the hook is now s01-14 → s01-17 → s01-15 → s01-16 → s01-18. At 325 chars/min, PROMISE ends ~58 s, the memory beat ~62-66 s and the check promise ~72 s. It reads naturally: '절반만 맞습니다' → '남은 절반이 무엇인지, 오늘 차례로 짚어보겠습니다' → memory ('그땐 귀하던 우유가, 이제는 남는데도 값이 버팁니다') → '끝에선 … 따져 보는 법도'. The memory now works as an emotional bridge into the body.",
-  "s01-02 ('해마다')": "resolved: '점점 덜 마십니다'.",
-  "s11-15 (29.9% sounding like a majority)": "resolved: '…가장 먼저 보는 분이 열에 셋, 29.9%예요.' The tts is correct."
- }
+ ]
 }

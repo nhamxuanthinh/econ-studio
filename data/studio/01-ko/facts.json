@@ -1,16 +1,17 @@
 {
  "paradox": {
-  "statement": "흰우유 1인당 소비는 2021년 26.6kg에서 2025년 22.9kg으로 40년 만에 최저로 줄었는데, 우유 물가지수는 2020년 100에서 2025년 124.41로 올라 내려오지 않았다",
+  "statement": "흰우유 1인당 소비는 2021년 26.6kg에서 2025년 22.9kg으로 40년 만에 최저로 줄었는데, 우유 물가지수는 2025년 10월 124.41(2020=100)로 2020년보다 약 24% 높은 수준에서 내려오지 않았다 (2025년 10월 기준)",
   "confirmed": true,
   "evidence": [
    "f01",
    "f02",
    "f03",
-   "f04"
+   "f04",
+   "f45"
   ],
-  "note": "Giá tăng mạnh nhất 2022-2023 (원유 +49원, +88원); từ 2024 giá gần như đứng yên (원유 동결 3 năm, CPI sữa +0.6% yoy tháng 10/2025). Nghịch lý đúng ở dạng 'tiêu thụ giảm mà giá không giảm, vẫn cao hơn 2020 khoảng 24%', không phải 'năm nay vẫn đang tăng'. Script nên nói rõ mốc so sánh."
+  "note": "Giá tăng mạnh nhất 2022-2023 (원유 +49원, +88원); từ 2024 giá gần như đứng yên (원유 동결 3 năm, CPI sữa +0.6% yoy tháng 10/2025). Nghịch lý đúng ở dạng 'tiêu thụ giảm mà giá không giảm, vẫn cao hơn 2020 khoảng 24%', không phải 'năm nay vẫn đang tăng'. Script nên nói rõ mốc so sánh. Mốc giá là chỉ số tháng 10/2025 (không phải bình quân năm 2025); chưa tìm thấy CPI sữa 2026, nhưng giá sữa nguyên liệu bị đóng băng (f10, f52) nên khó có chuyện giảm. Trên màn hình ghi '2025년 10월 우유 물가지수 124.41 (2020=100)'."
  },
- "angle_note": "Kể theo câu hỏi của người mua: 'ít người uống mà sao không rẻ đi?' rồi mở ba bánh răng (giá theo chi phí + quota bắt mua, chi phí thức ăn/trang trại nhỏ, biên chế biến-phân phối) và cú twist 2026: thuế 0% với sữa Mỹ/EU khiến sữa tiệt trùng Ba Lan rẻ bằng nửa. Người 60+ quan tâm vì sữa là món mua hàng tuần, họ nhớ thời sữa trường học, và lo chuyện an toàn sữa nhập khẩu lẫn nông trại trong nước biến mất.",
+ "angle_note": "Kể theo câu hỏi của người mua: 'ít người uống mà sao không rẻ đi?' rồi mở ba bánh răng (giá theo chi phí + quota bắt mua, chi phí thức ăn/trang trại nhỏ, biên chế biến-phân phối) và cú twist 2026: thuế 0% với sữa Mỹ/EU khiến sữa tiệt trùng Ba Lan trên kệ Hàn chỉ bằng khoảng 60% giá sữa tươi nội (약 1,900원 vs 3,000원, f26); f44 (3.9 lần) chỉ là so sánh giá bán lẻ Hàn vs Ba Lan tại Ba Lan, tháng 1/2026, không phải 'rẻ bằng nửa'. Người 60+ quan tâm vì sữa là món mua hàng tuần, họ nhớ thời sữa trường học, và lo chuyện an toàn sữa nhập khẩu lẫn nông trại trong nước biến mất.",
  "facts": [
   {
    "id": "f01",
@@ -83,7 +84,7 @@
     "quote": "20일 국가데이터처에 따르면 지난달 빵 소비자물가지수는 138.68로 전년 동월 대비 6.6% 상승했다. 전체 소비자물가 상승률(2.4%)의 3배 수준이다. 반면, 같은 기간 우유는 124.41로 0.6% 상승에 그쳤다."
    },
    "confidence": "high",
-   "note": "CPI bán lẻ danh nghĩa. Bài viết 'tháng trước' -> tháng 10/2025. Nghĩa là giá sữa cao hơn 2020 khoảng 24%, nhưng 2024-2025 gần như đứng yên; thực tế (trừ lạm phát) đã giảm nhẹ trong năm qua."
+   "note": "CPI bán lẻ danh nghĩa. Bài viết 'tháng trước' -> tháng 10/2025. Nghĩa là giá sữa cao hơn 2020 khoảng 24%, nhưng 2024-2025 gần như đứng yên; thực tế (trừ lạm phát) đã giảm nhẹ trong năm qua. Đây là chỉ số tháng 10/2025, không phải số cả năm 2025; đến lúc phát sóng (12/2026) đã cũ 13 tháng."
   },
   {
    "id": "f05",
@@ -257,8 +258,8 @@
   },
   {
    "id": "f15",
-   "claim": "2021~2025년 농가 평균 생산비는 리터당 175원 올랐지만 원유가격 인상 폭은 88원(51.5%)에 그쳤다고 낙농육우협회는 주장한다",
-   "claim_vi": "Hiệp hội nông dân chăn bò sữa nói 2021-2025 chi phí tăng 175 won/lít nhưng giá chỉ tăng 88 won (51.5%).",
+   "claim": "낙농육우협회는 2021~2025년 생산비가 오른 만큼의 절반 정도만 원유값에 반영됐다고 주장한다(생산비 ℓ당 +175원, 원유값 +88원)",
+   "claim_vi": "Hiệp hội nông dân chăn bò sữa (낙농육우협회) cho rằng 2021-2025 giá sữa nguyên liệu chỉ phản ánh khoảng một nửa mức tăng chi phí (chi phí +175 won/lít, giá +88 won).",
    "value": "175",
    "unit": "원/ℓ",
    "as_of": "2021-2025",
@@ -269,8 +270,8 @@
     "published": "2026-06-29",
     "quote": "지난 2021년부터 2025년까지 농가 평균 생산비는 ℓ당 175원 올랐으나 원유 가격 인상 폭은 88원(51.5%)에 그쳤다"
    },
-   "confidence": "medium",
-   "note": "Số của phía nông dân (낙농육우협회). 축산신문 (f10) ghi 171 won. Dùng 'phía nông dân cho biết'."
+   "confidence": "low",
+   "note": "Số và lập luận của một phía (낙농육우협회); trên màn hình phải ghi '낙농육우협회 주장'. 88/175 = 50.3%, không phải 51.5% như bài viết; không hiển thị 51.5%. Mâu thuẫn với f06/f07 (원유값 +49원 năm 2022 và +88원 năm 2023 trong cùng giai đoạn), có thể do cách tính mốc khác nhau. 축산신문 (f10) ghi 171 won."
   },
   {
    "id": "f16",
@@ -308,8 +309,8 @@
   },
   {
    "id": "f18",
-   "claim": "2004~2024년 20년간 우유 소비자가격은 리터당 1,706원 올랐는데 원유값 상승분은 567원에 그쳐, 인상분의 약 70%는 제조·유통 단계에서 생겼다(낙농육우협회 분석)",
-   "claim_vi": "2004-2024 giá bán lẻ sữa tăng 1,706 won/lít, trong đó sữa nguyên liệu chỉ 567 won; khoảng 70% phần tăng nằm ở khâu chế biến, phân phối.",
+   "claim": "낙농육우협회 분석에 따르면 2004~2024년 우유 소비자가격이 ℓ당 1,706원 오르는 동안 원유값 상승분은 567원으로, 인상분의 약 70%가 제조·유통 단계에서 생겼다",
+   "claim_vi": "Theo phân tích của 낙농육우협회 (phía nông dân), 2004-2024 giá bán lẻ sữa tăng 1,706 won/lít, sữa nguyên liệu chỉ tăng 567 won; khoảng 2/3 phần tăng nằm ở khâu chế biến, phân phối.",
    "value": "1706",
    "unit": "원/ℓ",
    "as_of": "2004-2024",
@@ -321,7 +322,7 @@
     "quote": "협회가 지난 2004년부터 2024년까지 20년간 우유 가격 추이 등을 분석한 결과 우유 소비자 가격이 ℓ당 1706원 오르는 동안 원유 가격 상승분은 567원에 그쳤다. 소비자 가격 인상분의 약 70%가 농가가 아닌 제조·유통 과정에서 발생했다는 분석이다."
    },
    "confidence": "medium",
-   "note": "Lập luận phía nông dân trong bài; so sánh bán lẻ với giá trang trại, danh nghĩa. '70%' là tỷ lệ bài báo nêu (1,139/1,706 ≈ 67%)."
+   "note": "Phân tích của một bên trong tranh chấp (낙농육우협회), không phải thống kê trung lập; trên màn hình phải ghi '낙농육우협회 분석'. Bài viết nói '약 70%' nhưng (1706-567)/1706 = 66.8%, nên khi nói nên dùng 'khoảng 2/3'. So sánh danh nghĩa bán lẻ vs giá trang trại."
   },
   {
    "id": "f19",
@@ -507,8 +508,8 @@
     "published": "2026-07-02",
     "quote": "2021년부터 지난해까지 전체 낙농가의 13.7%(834호)가 폐업할 만큼 농가 경영 상황도 악화되고 있다. 이승호 낙농육우협회 회장은 \"원유 시장의 독점적 지위를 가진 유업체들이 국산 자급률 붕괴(지난해 45.8%)"
    },
-   "confidence": "high",
-   "note": "Số đóng cửa do 낙농육우협회 tổng hợp."
+   "confidence": "medium",
+   "note": "Tỷ lệ tự cấp 45.8% chỉ đến từ phát biểu của 낙농육우협회장 이승호 trong lời phàn nàn về công ty sữa, không phải thống kê chính thức; nếu dùng phải ghi '낙농육우협회장 발언' trên màn hình, tốt nhất không đưa lên thẻ số. Số đóng cửa 834 hộ do 낙농육우협회 tổng hợp."
   },
   {
    "id": "f30",
@@ -682,17 +683,17 @@
   },
   {
    "id": "f40",
-   "claim": "폴란드에서 원유에 물을 타고 검사 결과를 조작한 혐의로 70여 명이 재판에 넘겨졌지만, 식약처는 연루 제품이 한국에 유통된 적 없다는 답변을 받았다",
-   "claim_vi": "Vụ pha nước vào sữa nguyên liệu ở Ba Lan (từ 2018) đưa hơn 70 người ra tòa; Bộ An toàn Thực phẩm Hàn xác nhận sản phẩm liên quan chưa từng vào Hàn.",
-   "value": "70",
-   "unit": "명",
+   "claim": "식약처는 폴란드 원유 조작 사건과 연루된 제품이 한국에 유통된 적이 없다는 답변을 받았다",
+   "claim_vi": "Bộ An toàn Thực phẩm Hàn đã nhận trả lời rằng sản phẩm liên quan đến vụ Ba Lan chưa từng được phân phối ở Hàn.",
+   "value": "",
+   "unit": "",
    "as_of": "2026-07",
    "source": {
     "outlet": "머니투데이",
     "title": "[단독] \"물 탔대\" 논란의 폴란드 우유, 나도 먹었나...\"한국 안 들어왔다\"",
     "url": "https://www.mt.co.kr/article/2026072111455052487",
     "published": "2026-07-21",
-    "quote": "식약처 관계자는 \"현재 폴란드 수사 당국이 해당 내용을 조사 중\"이라면서도 \"사건과 연루된 제품은 한국에 유통된 적이 없다는 답변을 받았다\"고 밝혔다 앞서 현지 언론 등을 통해 폴란드 일부 낙농가가 원유에 물을 섞어 납품량을 부풀리고, 검사기관 관계자가 품질검사 결과를 조작한 혐의로 70여명이 재판에 넘겨진 사실이 알려졌다."
+    "quote": "사건과 연루된 제품은 한국에 유통된 적이 없다는 답변을 받았다"
    },
    "confidence": "high",
    "note": "Controversy an toàn sữa nhập: nói ngắn, công bằng."
@@ -716,8 +717,8 @@
   },
   {
    "id": "f42",
-   "claim": "2025년 1인당 흰우유 22.9kg은 200㎖ 우유팩으로 약 110여 개(1kg≈1ℓ로 단순 환산 시 114.5개), 1주일에 2개 남짓이다",
-   "claim_vi": "Năm 2025 mỗi người uống 22.9kg sữa trắng ≈ 110-115 hộp 200ml, tức hơn 2 hộp/tuần.",
+   "claim": "2025년 1인당 흰우유 22.9kg은 200㎖ 우유팩 약 110개, 일주일에 2개 정도다",
+   "claim_vi": "Năm 2025 mỗi người uống 22.9kg sữa trắng ≈ khoảng 110 hộp 200ml, tức khoảng 2 hộp/tuần.",
    "value": "114.5",
    "unit": "팩",
    "as_of": "2025",
@@ -735,7 +736,7 @@
     "calc": "22.9*1000/200"
    },
    "confidence": "medium",
-   "note": "Quy đổi đơn giản 1kg≈1ℓ (sữa nặng ~1.03kg/ℓ nên thực tế ~111 hộp). 22.9/52 tuần ≈ 2.2 hộp."
+   "note": "Phép tính 22.9*1000/200 = 114.5 giả định 1kg≈1ℓ; sữa nặng ~1.03kg/ℓ nên 22.9kg ≈ 22.2ℓ ≈ 111 hộp. Trên màn hình chỉ ghi '200㎖ 팩 약 110개, 일주일에 2개 정도', không hiển thị 114.5."
   },
   {
    "id": "f43",
@@ -758,7 +759,7 @@
     "calc": "50740/25.5"
    },
    "confidence": "medium",
-   "note": "Chia cho tải trọng 25.5 tấn (f48) = 1,990 xe."
+   "note": "Chia cho tải trọng 25.5 tấn (f48) = 1,990 xe. Trên màn hình chỉ ghi số tròn ('약 2천 대' / '1천 대 넘게'), không hiển thị số xe chính xác; với xe 25 tấn đúng thì ra ~2,030 / ~1,040."
   },
   {
    "id": "f44",
@@ -843,7 +844,7 @@
     "calc": "26000/25.5"
    },
    "confidence": "high",
-   "note": "Chia cho tải trọng 25.5 tấn (f48) = 1,019.6 xe."
+   "note": "Chia cho tải trọng 25.5 tấn (f48) = 1,019.6 xe. Trên màn hình chỉ ghi số tròn ('약 2천 대' / '1천 대 넘게'), không hiển thị số xe chính xác; với xe 25 tấn đúng thì ra ~2,030 / ~1,040."
   },
   {
    "id": "f48",
@@ -881,7 +882,7 @@
   },
   {
    "id": "f50",
-   "claim": "2022년 한 온라인 커뮤니티 글은 '미국은 1리터에 500원'이라고 주장했다",
+   "claim": "2022년 한 온라인 커뮤니티 글은 '미국은 1리터에 500원'이라고 주장했다(근거 없는 소문)",
    "claim_vi": "Năm 2022 một bài trên diễn đàn mạng nói \"ở Mỹ sữa 1 lít 500 won\" — không có nguồn.",
    "value": "500",
    "unit": "원/ℓ",
@@ -894,7 +895,7 @@
     "quote": "한국 우유 가격이 세계 1위군요. 미국은 1리터에 500원..."
    },
    "confidence": "low",
-   "note": "Đây là LỜI ĐỒN, chỉ dùng để trích dẫn như tin đồn bị bác. Bình luận ngay dưới bài: \"미국 우유가 500원이에요? 아니던데...\". Giá bán lẻ Mỹ 3.31 USD/ℓ (f20), giá sữa nguyên liệu Mỹ ~629원/ℓ (f21)."
+   "note": "LỜI ĐỒN năm 2022, không phải sự thật; chỉ dùng như niềm tin của người xem cần được sửa bằng f20 (Mỹ 3.31 USD/ℓ, đắt thứ 3 trong 78 nước, globalproductprices qua 이코노미스트). Không bao giờ hiển thị 500원 như một con số thật. Bình luận dưới bài: \"미국 우유가 500원이에요? 아니던데...\". Giá sữa nguyên liệu Mỹ ~629원/ℓ (f21)."
   },
   {
    "id": "f51",
@@ -963,6 +964,176 @@
    },
    "confidence": "medium",
    "note": "nhận định của bài báo, không phải số liệu"
+  },
+  {
+   "id": "f55",
+   "claim": "흰우유에 실제로 쓰인 원유는 2021년 175만3481t에서 지난해 160만7678t으로 약 8% 줄었다",
+   "claim_vi": "Lượng sữa nguyên liệu thực sự dùng làm sữa uống giảm từ 1,753,481 tấn (2021) xuống 1,607,678 tấn (2025), khoảng -8%.",
+   "value": "160만7678",
+   "unit": "t",
+   "as_of": "2025",
+   "source": {
+    "outlet": "머니투데이방송(MTN)",
+    "title": "흰 우유 의무매입 줄였지만… 남는 원유 해법 될까",
+    "url": "https://news.mtn.co.kr/news-detail/2026100616541355117",
+    "published": "2026-10-06",
+    "quote": "실제 음용유용 원유 사용량도 2021년 175만3481t에서 지난해 160만7678t으로 약 8% 줄었다."
+   },
+   "confidence": "high",
+   "note": "Số lượng dùng thực tế, khác quota 194.1만t (f13) và lượng công ty thực mua ~189만t."
+  },
+  {
+   "id": "f56",
+   "claim": "제도상 음용유용 물량 194만1000t과 실제 사용량의 격차는 30만t 이상이다",
+   "claim_vi": "Quota sữa uống 1.941 triệu tấn cao hơn lượng thực dùng trên 300 nghìn tấn.",
+   "value": "30",
+   "unit": "만t",
+   "as_of": "2025",
+   "source": {
+    "outlet": "머니투데이방송(MTN)",
+    "title": "흰 우유 의무매입 줄였지만… 남는 원유 해법 될까",
+    "url": "https://news.mtn.co.kr/news-detail/2026100616541355117",
+    "published": "2026-10-06",
+    "quote": "현재 제도상 음용유용 물량 194만1000t과 비교하면 실제 음용유용 사용량과의 격차가 30만t 이상 벌어진 셈이다."
+   },
+   "confidence": "high",
+   "note": "Chênh giữa quota (giấy) và lượng dùng thực; phía nông dân lấy mốc 189만t công ty thực mua nên thấy dư ít hơn."
+  },
+  {
+   "id": "f57",
+   "claim": "유업계는 연간 받는 약 190만t 가운데 남는 물량을 연간 34만t 정도로 본다",
+   "claim_vi": "Ngành sữa ước tính mỗi năm dư khoảng 340 nghìn tấn trên 1.9 triệu tấn nhận vào.",
+   "value": "34",
+   "unit": "만t",
+   "as_of": "2026",
+   "source": {
+    "outlet": "머니투데이방송(MTN)",
+    "title": "흰 우유 의무매입 줄였지만… 남는 원유 해법 될까",
+    "url": "https://news.mtn.co.kr/news-detail/2026100616541355117",
+    "published": "2026-10-06",
+    "quote": "유업계 관계자는 \"유업체가 연간 받는 물량이 약 190만t인데 업계에서 보는 남는 물량은 연간 34만t 정도\"라며"
+   },
+   "confidence": "medium",
+   "note": "Ước tính của phía công ty sữa (업계 추산) — dùng hedge."
+  },
+  {
+   "id": "f58",
+   "claim": "국내 원유 생산량은 2020년 20억8900만리터에서 2024년 19억4200만리터로 4년 새 7.04% 줄었다",
+   "claim_vi": "Sản lượng sữa nguyên liệu trong nước giảm 7.04% trong 4 năm: 2.089 tỷ lít (2020) -> 1.942 tỷ lít (2024).",
+   "value": "7.04",
+   "unit": "%",
+   "as_of": "2020-2024",
+   "source": {
+    "outlet": "뉴스토마토",
+    "title": "(재고우유청구서)①'원유 쿼터제', 낙농 지킴이서 과잉 공급 원흉으로",
+    "url": "https://www.newstomato.com/readnews.aspx?no=1306329",
+    "published": "2026-07-08",
+    "quote": "2020년 21억리터(20억8900만리터)에 육박했던 국내 원유 생산량은 2024년 19억4200만리터로 20만리터가 무너졌다. 4년 새 7.04%(1억4700만리터) 줄어든것이다."
+   },
+   "confidence": "high",
+   "note": "Sản lượng cũng giảm, nhưng chậm hơn lượng sữa uống thực dùng; nguồn 낙농진흥회. Câu nguồn có lỗi đánh máy ('20만리터가 무너졌다', đúng ra là 20억리터); dùng số trong claim, không trích nguyên văn câu nguồn lên màn hình."
+  },
+  {
+   "id": "f59",
+   "claim": "폴란드 일부 낙농가가 원유에 물을 섞고 검사 결과를 조작한 혐의로 70여명이 재판에 넘겨졌다",
+   "claim_vi": "Hơn 70 người ở Ba Lan bị đưa ra tòa vì pha nước vào sữa nguyên liệu và gian lận kết quả kiểm tra.",
+   "value": "70",
+   "unit": "명",
+   "as_of": "2026-07",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "[단독] \"물 탔대\" 논란의 폴란드 우유, 나도 먹었나...\"한국 안 들어왔다\"",
+    "url": "https://www.mt.co.kr/article/2026072111455052487",
+    "published": "2026-07-21",
+    "quote": "폴란드 일부 낙농가가 원유에 물을 섞어 납품량을 부풀리고, 검사기관 관계자가 품질검사 결과를 조작한 혐의로 70여명이 재판에 넘겨진 사실이 알려졌다"
+   },
+   "confidence": "high",
+   "note": "Tách từ f40 (round 2)."
+  },
+  {
+   "id": "f60",
+   "claim": "폴란드 원유 조작 사건은 2018년에 발생한 사안을 현지 수사기관이 최근 기소한 것이다",
+   "claim_vi": "Vụ Ba Lan xảy ra năm 2018, cơ quan điều tra mới khởi tố gần đây.",
+   "value": "2018",
+   "unit": "년",
+   "as_of": "2026-07",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "[단독] \"물 탔대\" 논란의 폴란드 우유, 나도 먹었나...\"한국 안 들어왔다\"",
+    "url": "https://www.mt.co.kr/article/2026072111455052487",
+    "published": "2026-07-21",
+    "quote": "해당 사건은 2018년 발생한 사안을 현지 수사기관이 최근 기소한 건이다"
+   },
+   "confidence": "high",
+   "note": "Tách từ f40 (round 2)."
+  },
+  {
+   "id": "f61",
+   "claim": "국내 낙농가는 젖소 사료의 상당 부분을 수입에 의존해, 국제 곡물 가격이나 환율이 오르면 생산비가 급증하는 구조다",
+   "claim_vi": "Nông hộ bò sữa Hàn phụ thuộc phần lớn thức ăn nhập khẩu, nên giá ngũ cốc thế giới hay tỷ giá tăng là chi phí sản xuất vọt lên.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "이코노미스트",
+    "title": "세계 두 번째로 비싼 우윳값에도…낙농가는 \"팔수록 적자\" [우윳값의 비밀]②",
+    "url": "https://economist.co.kr/article/view/ecn202606240053",
+    "published": "2026-06-29",
+    "quote": "국내 낙농가는 젖소 사료의 상당 부분을 해외 수입에 의존한다"
+   },
+   "confidence": "high",
+   "note": "Cùng trang: '국제 곡물 가격이나 환율이 오르면 생산비도 급증할 수밖에 없는 구조다.' (f62)."
+  },
+  {
+   "id": "f62",
+   "claim": "국제 곡물 가격이나 환율이 오르면 국내 우유 생산비도 급증할 수밖에 없는 구조다",
+   "claim_vi": "Giá ngũ cốc thế giới hoặc tỷ giá tăng thì chi phí sản xuất sữa trong nước tất yếu tăng vọt.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "이코노미스트",
+    "title": "세계 두 번째로 비싼 우윳값에도…낙농가는 \"팔수록 적자\" [우윳값의 비밀]②",
+    "url": "https://economist.co.kr/article/view/ecn202606240053",
+    "published": "2026-06-29",
+    "quote": "국제 곡물 가격이나 환율이 오르면 생산비도 급증할 수밖에 없는 구조다"
+   },
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": "f63",
+   "claim": "규모의 경제를 실현하기 어려운 소규모 사육 환경이 우유 생산비를 높이는 요인 중 하나다",
+   "claim_vi": "Quy mô nhỏ, khó đạt lợi thế kinh tế theo quy mô, là một yếu tố đẩy chi phí sản xuất sữa lên.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "이코노미스트",
+    "title": "세계 두 번째로 비싼 우윳값에도…낙농가는 \"팔수록 적자\" [우윳값의 비밀]②",
+    "url": "https://economist.co.kr/article/view/ecn202606240053",
+    "published": "2026-06-29",
+    "quote": "‘규모의 경제’를 실현하기 어려운 사육 환경도 생산비를 높이는 요인 중 하나다"
+   },
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "id": "f64",
+   "claim": "한국낙농육우협회에 따르면 2021~2025년 전체 낙농가의 13.7%인 834호가 문을 닫았다",
+   "claim_vi": "Theo Hiệp hội Bò sữa Hàn Quốc, 834 hộ (13.7%) đóng cửa trong 2021-2025.",
+   "value": "834",
+   "unit": "호",
+   "as_of": "2025",
+   "source": {
+    "outlet": "이코노미스트",
+    "title": "세계 두 번째로 비싼 우윳값에도…낙농가는 \"팔수록 적자\" [우윳값의 비밀]②",
+    "url": "https://economist.co.kr/article/view/ecn202606240053",
+    "published": "2026-06-29",
+    "quote": "협회에 따르면 최근 5년(2021~2025년) 동안 전체 낙농가의 13.7% 수준인 834호가 문을 닫은 것으로 조사됐다"
+   },
+   "confidence": "high",
+   "note": "'협회' = 한국낙농육우협회 (câu trước trên cùng trang)."
   }
  ],
  "controversies": [
@@ -987,7 +1158,7 @@
     "f33",
     "f34"
    ],
-   "handle": "Nói 'không ai một mình có lỗi': khâu chế biến-phân phối chiếm phần lớn mức tăng bán lẻ (số của phía nông dân), nhưng quota và giá theo chi phí cũng giữ giá không xuống. Dẫn cả hai nguồn."
+   "handle": "Nói 'không ai một mình có lỗi': khâu chế biến-phân phối chiếm phần lớn mức tăng bán lẻ (theo phân tích của 낙농육우협회, khoảng 2/3 — phải ghi rõ là số của phía nông dân), nhưng quota và giá theo chi phí cũng giữ giá không xuống. Dẫn cả hai nguồn."
   },
   {
    "topic": "남는 우유 버리면서 값은 안 내린다 / 쿼터제",
@@ -995,7 +1166,10 @@
    "fact_ids": [
     "f13",
     "f31",
-    "f32"
+    "f32",
+    "f55",
+    "f56",
+    "f57"
    ],
    "handle": "Sữa dư phần lớn thành sữa bột tồn kho (11,300 tấn), đắt gấp 3 hàng nhập; quota bắt mua theo giá cơ bản nên giá khó giảm; 2027 mới giảm 26 nghìn tấn."
   },
