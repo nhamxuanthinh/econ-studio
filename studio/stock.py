@@ -172,7 +172,11 @@ def _yt_download(video_id: str, out: Path, section: tuple[float, float] | None, 
         o.update(download_ranges=download_range_func(None, [section]), force_keyframes_at_cuts=True)
     with yt_dlp.YoutubeDL(o) as y:
         info = y.extract_info(f"https://www.youtube.com/watch?v={video_id}", download=True)
-    return Path(info["requested_downloads"][0]["filepath"])
+    got = Path(info["requested_downloads"][0]["filepath"])
+    if not got.is_file() or got.stat().st_size < 10_000:
+        got.unlink(missing_ok=True)
+        raise RuntimeError(f"YouTube trả về file rỗng cho {video_id} (đoạn này không tải được): chọn mốc --start khác hoặc ứng viên khác")
+    return got
 
 
 def peek(slug: str, asset: str, n: int, every: float = 0.0) -> dict:
@@ -333,7 +337,7 @@ def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 
         x = {**x, "kind": "photo"}
     elif x["kind"] == "video":
         out = adir / f"{asset}.mp4"
-        process_video(raw, out, start)
+        process_video(raw, out, start, crop)
     else:
         out = adir / f"{asset}.{'png' if cutout else 'jpg'}"
         process_photo(raw, out, cutout)
@@ -350,10 +354,11 @@ def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 
     return out
 
 
-def process_video(src: Path, out: Path, start: float = 0.0) -> None:
+def process_video(src: Path, out: Path, start: float = 0.0, crop: tuple | None = None) -> None:
     """1920x1080 phủ kín, 30fps, không tiếng, dài tối đa MAX_CLIP giây (< 6 s). Làm mờ/tối để lúc dựng mới làm."""
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-i", str(src), "-t", f"{MAX_CLIP}",
-                    "-an", "-vf", "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p",
+                    "-an", "-vf", ("crop=iw*{2}:ih*{3}:iw*{0}:ih*{1},".format(*crop) if crop else "")
+                    + "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-movflags", "+faststart", str(out)], check=True)
 
 

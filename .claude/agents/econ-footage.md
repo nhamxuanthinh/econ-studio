@@ -33,7 +33,8 @@ on Windows or `.venv/bin/python -m studio …` on macOS/Linux.
      `studio stock-pick <slug> <id> <n> --start <s> --frame` (add `--cutout` for a sticker).
      `--crop x,y,w,h` (fractions 0–1) cuts burned-in subtitles or a corner logo off the frame,
      e.g. `--crop 0,0,1,0.78` drops the bottom subtitle band. Read the resulting file: it must be
-     sharp and free of text, logos and faces.
+     sharp and free of text, logos and faces. `--crop` also works on a video clip: a corner logo
+     can be cut off a background (`--crop 0,0.12,0.88,0.88` drops the top-right corner).
    - Pick the candidate that shows the brief, then `studio stock-pick <slug> <id> <n>`; add
      `--cutout` for a sticker. A video is cut to its best 5.9 s (the owner uses only excerpts under
      6 s); add `--start <s>` to choose where that excerpt begins.

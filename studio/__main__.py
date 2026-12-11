@@ -204,7 +204,7 @@ def main(argv=None):
     p.add_argument("--cutout", action="store_true", help="tách nền (sticker)")
     p.add_argument("--start", type=float, default=0.0, help="giây bắt đầu cắt video")
     p.add_argument("--frame", action="store_true", help="ứng viên video: lấy khung hình ở --start làm ảnh (polaroid/sticker)")
-    p.add_argument("--crop", help="với --frame: x,y,w,h theo tỉ lệ 0-1, vd 0.1,0.05,0.8,0.7 để cắt bỏ phụ đề/logo ở mép")
+    p.add_argument("--crop", help="x,y,w,h theo tỉ lệ 0-1 (vd 0,0,0.85,1): cắt bỏ phụ đề/logo ở mép, rồi phóng lại đủ khung")
     p.set_defaults(fn=cmd_stock_pick)
     p = sp.add_parser("assets"); p.add_argument("slug"); p.set_defaults(fn=cmd_assets)
     p = sp.add_parser("preview-assets"); p.add_argument("slug"); p.add_argument("ids", nargs="*"); p.set_defaults(fn=lambda a: print(render.preview_assets(a.slug, a.ids)))
