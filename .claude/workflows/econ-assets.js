@@ -56,7 +56,8 @@ const flags = (res) => {
   const f = res.filter(r => r && r.picked)
   const plain = f.flatMap(r => r.plain), no = f.flatMap(r => r.no_match)
   return { plain, no, edit: `set "plain": true on assets ${JSON.stringify(plain)}; on assets ${JSON.stringify(no)} set "source": "draw" and delete "query"; `
-    + `also set "source": "draw" on every asset that \`${S} assets ${slug}\` lists in "missing_stock" after these edits.` }
+    + `also set "source": "draw" on every asset that \`${S} assets ${slug}\` lists in "missing_stock" after these edits.`
+    + ' A clip card needs a real video: never leave a kind "clip" asset with source "draw". If a clip asset would go to draw, set its kind to "scene" and change every card that uses it to {"type": "scene", "asset": <id>} (an illustration panel), so the drawing is valid.' }
 }
 
 phase('Plan')
@@ -92,7 +93,8 @@ if (rev.rejects.length) {
   const note = (b) => `A reviewer rejected the previous picture: ${JSON.stringify(b.ids.map(i => [i, why[i] || '']))}. `
   const redo = await write(
     `first move the files of these rejected assets into data/studio/${slug}/assets/_rejected/ (create it) so they count as missing; then set "source" `
-    + `to "stock" for action repick and to "draw" for action draw (delete "query" and "plain" for draw): ${JSON.stringify(rev.rejects)}.`,
+    + `to "stock" for action repick and to "draw" for action draw (delete "query" and "plain" for draw): ${JSON.stringify(rev.rejects)}.`
+    + ' A clip card needs a real video: never leave a kind "clip" asset with source "draw". If a clip asset would go to draw, set its kind to "scene" and change every card that uses it to {"type": "scene", "asset": <id>} (an illustration panel), so the drawing is valid.',
     'apply rejects', 'Picture review')
   const re = await parallel([...batches(redo.stock).map(b => () => footage(b, 'Picture review', note(b))),
                              ...batches(redo.draw).map(b => () => draw(b, 'Picture review', note(b)))])
