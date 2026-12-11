@@ -31,7 +31,7 @@ into a picture: `stat` for one number, `vs` for then/now, `bars` for 3-5 values,
 |---|---|
 | stat | label, value, unit, sub |
 | vs | title, left {label, value, mark, asset}, right {label, value, mark, asset}; mark ✓ ✕ ↑ ↓. `asset` (optional) puts a picture above each side: use it whenever the line compares two things that can be seen (domestic vs imported pack, fresh vs old 김, big farm vs small farm); both sides get one or neither |
-| clip | asset (a real video, `.mp4`), label, caption, tag. A sharp video window (1040×585, white frame) on the right with the caption on the left: the moment the viewer should actually SEE the real thing (laver nets hauled up, a ship being loaded, toasting gim). Always the only card of its beat. The clip plays once (under 6 s) then holds its last frame, so give it 1–2 lines (about 4–9 s). About one clip beat per 1–2 minutes; a number line takes one only if the asset is `plain` |
+| clip | asset (a real video, `.mp4`), label, caption, tag. A sharp video window (1040×585, white frame) on the right with the caption on the left: the moment the viewer should actually SEE the real thing (laver nets hauled up, a ship being loaded, toasting gim). Always the only card of its beat. The clip plays once (under 6 s) then holds its last frame, so give it 1–2 lines (about 4–9 s). How many is a judgment call: a handful per video (about 5–10 in 20 minutes), where the real scene adds most, never on consecutive lines; a number line takes one only if the asset is `plain` |
 | donut | value (0-100), display ("62%" or "넷 중 셋"), label, sub |
 | gauge | value (0-100), label, left, right |
 | bars | title, unit, items [{label, value, display?, highlight?}] (2-5) |

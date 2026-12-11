@@ -25,9 +25,28 @@ A video's files live in `data/studio/<slug>/`; its deliverable is `data/studio/<
    `STUDIO_VOICE_ID_JA=…` from `studio voices --lang <code>`, optional `STUDIO_CHANNEL_NAME_KO=…` /
    `_JA=…`) and stop.
 
+## Owner rules (standing; they override the steps below)
+
+- **One video, then wait.** Finish one video completely (through render QA and `done`), report it,
+  then stop. Start the next video only after the owner explicitly approves the finished one
+  ("duyệt video N"). Approving a rule, a fix or a feature is not approving a video.
+- **Work end to end alone.** Take a video from the list item to the upload folder without asking
+  the owner for intermediate decisions; decide yourself and report what you decided.
+- **Voice:** run `studio tts` dry until the owner asks for ai33.
+- **Report** in Vietnamese. Besides section 3's items, give the tokens the video cost: the sum of
+  every agent's tokens for that video (research, script, reviews, visuals, footage, drawing),
+  broken down by stage.
+- **Pictures** follow `references/picture-source.md`: real footage and photos first (mix target
+  50–70% real, drawings fill the gaps), any country, free licenses only (YouTube only CC BY,
+  clips under 6 s), every download filed in the shared library and reused from it.
+- **Comparisons show both things:** a `vs` card whose two sides can be seen gets a picture per side.
+- **Sharp clip windows** (`clip` card) for the few moments where seeing the real scene is the
+  point. How many is your call; a handful per video, never a stream of them.
+
 ## 1. Loop
 
-Repeat `studio next` → produce that video (section 2) → until `next` prints `{}`. Videos run one at
+`studio next` → produce that video (section 2) → report it → stop and wait for the owner's
+approval (Owner rules) → then the next, until `next` prints `{}`. Videos run one at
 a time. Before each stage run `studio status <slug> --status running --stage <stage>`; a video whose
 stage is already past resumes there. A stage that still fails after its retry budget →
 `studio status <slug> --status failed --error "<why>"` and move to the next video.

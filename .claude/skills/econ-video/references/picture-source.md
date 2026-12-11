@@ -49,7 +49,7 @@ Every asset in `beats.json` → `assets` carries `source`:
   misses go back to drawings.
 - A real clip can also be shown sharp in a `clip` card (video window with caption, see
   visual-format.md) instead of only blurred behind the cards: use it where seeing the real
-  scene is the point of the line, about once every 1–2 minutes.
+  scene is the point of the line; a handful per video, chosen with judgment.
 - Stickers and polaroids lean real: the sharp pictures on screen are real cutouts wherever a
   physical object exists. Drawings stay for characters, local-language text, brands and ideas.
 - Change the background every 15–25 s (30–50 background ids for 20 minutes); reuse an id only after
