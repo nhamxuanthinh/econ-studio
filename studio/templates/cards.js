@@ -72,6 +72,13 @@ const CARDS = {
       <div class="opt"><b>A</b><span>${esc(c.a)}</span></div><div class="opt"><b>B</b><span>${esc(c.b)}</span></div></div></div>`,
 
   scene: (c) => `<div class="scene"><img src="${c.src}"></div>`,
+
+  // video rõ nét trong khung (ffmpeg ghép video vào đúng ô rect); ở đây chỉ vẽ viền, bóng và chú thích bên trái
+  clip: (c) => { const [x, y, w, h] = c.rect || [720, 170, 1040, 585];
+    return `<div class="clipframe" style="left:${x - 18}px;top:${y - 18}px;width:${w + 36}px;height:${h + 36}px">
+      ${c.tag ? `<div class="corner tag">${esc(c.tag)}</div>` : ""}</div>
+      <div class="clipcap" style="top:${y}px;height:${h}px;width:${x - 150}px">${label(c.label)}
+      <div class="t">${esc(c.caption)}</div></div>`; },
 };
 
 window.CARD_TYPES = Object.keys(CARDS);

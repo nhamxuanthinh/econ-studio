@@ -14,6 +14,7 @@ FPS = 30
 # Giống CSS #bg (cards.css): phóng to phủ viền, blur 5px, saturate .85, brightness .55
 BG_FILTER = "scale=2000:1125,crop=1920:1080,gblur=sigma=5,eq=saturation=0.85,colorchannelmixer=rr=0.55:gg=0.55:bb=0.55"
 VIDEO_EXT = (".mp4",)
+CLIP_RECT = (720, 170, 1040, 585)   # thẻ clip: khung video rõ nét (x, y, w, h) bên phải; chú thích bên trái
 
 
 def asset_path(slug: str, asset_id: str) -> Path | None:
@@ -72,9 +73,14 @@ def frame_specs(slug: str) -> list[dict]:
         prev_bg = bg
         if bg and not asset_path(slug, bg):
             raise FileNotFoundError(f"Thiếu nền '{bg}'")
-        cards = []
+        cards, clip = [], ""
         for c in b.get("cards") or []:
             c = dict(c)
+            if c.get("type") == "clip":                 # video rõ nét trong khung: ffmpeg ghép, overlay chỉ vẽ viền
+                clip = c.pop("asset")
+                if not asset_path(slug, clip):
+                    raise FileNotFoundError(f"Thiếu clip '{clip}'")
+                c["rect"] = list(CLIP_RECT)
             if c.get("asset"):
                 c["src"] = _url(slug, c.pop("asset"))
             for k in ("left", "right"):
@@ -84,7 +90,7 @@ def frame_specs(slug: str) -> list[dict]:
                     c[k] = side
             cards.append(c)
         end = tl["lines"][i + 1]["start"] if i + 1 < len(tl["lines"]) else tl["duration"] + 1.5
-        specs.append({"line": ln["id"], "start": item["start"], "dur": round(end - item["start"], 3), "bg": bg,
+        specs.append({"line": ln["id"], "start": item["start"], "dur": round(end - item["start"], 3), "bg": bg, "clip": clip,
                       "beat": {"bg": "", "topic": b.get("topic", sec.get("chapter", "")),
                                "source": b.get("source", ""), "sub": ln["text"],
                                "logo": lang.channel, "lang": lang.code, "cards": cards}})
@@ -136,8 +142,12 @@ def frames(slug: str, only: list[str] | None = None) -> list[dict]:
             if n % 25 == 0:
                 print(f"  khung {n}/{len(todo)}", flush=True)
         br.close()
+    from . import stock
     for s in specs:
         s["plate"] = plates.get(s["bg"], "")
+        if s.get("clip"):
+            src = asset_path(slug, s["clip"])
+            s["clip_poster"] = str(stock.poster(src, fdir / "bg" / f"poster_{s['clip']}_end.jpg", at=max(stock.duration(src) - 0.2, 0)))
     if not only:
         project.save(slug, "frames/frames.json", specs)
     return specs
@@ -148,27 +158,33 @@ def compose(spec: dict, size: tuple[int, int] = (1920, 1080)):
     from PIL import Image
 
     base = Image.open(spec["plate"]).convert("RGBA") if spec.get("plate") else Image.new("RGBA", (1920, 1080), "#111")
+    if spec.get("clip_poster"):
+        x, y, w, h = CLIP_RECT
+        base.paste(Image.open(spec["clip_poster"]).convert("RGBA").resize((w, h)), (x, y))
     base.alpha_composite(Image.open(spec["png"]).convert("RGBA"))
     return base.convert("RGB").resize(size) if size != (1920, 1080) else base.convert("RGB")
 
 
-def _bg_runs(specs: list[dict]) -> list[tuple[str, int]]:
-    """Gộp các câu liền nhau cùng nền -> [(bg, số khung)] theo khung 30fps, không trôi thời gian."""
+def _bg_runs(specs: list[dict]) -> list[tuple[str, int, str]]:
+    """Gộp các câu liền nhau cùng nền (và cùng clip) -> [(bg, số khung, clip)] theo khung 30fps, không trôi."""
     runs, t = [], 0.0
     for s in specs:
         f0, t = round(t * FPS), t + s["dur"]
         nf = round(t * FPS) - f0
-        if runs and runs[-1][0] == s["bg"]:
-            runs[-1] = (s["bg"], runs[-1][1] + nf)
+        clip = s.get("clip", "")
+        if runs and runs[-1][0] == s["bg"] and runs[-1][2] == clip:
+            runs[-1] = (s["bg"], runs[-1][1] + nf, clip)
         else:
-            runs.append((s["bg"], nf))
+            runs.append((s["bg"], nf, clip))
     return runs
 
 
-def _bg_segment(slug: str, bg: str, plate: str, nframes: int, k: int) -> Path:
+def _bg_segment(slug: str, bg: str, plate: str, nframes: int, k: int, clip: str = "") -> Path:
     sdir = project.pdir(slug) / "frames" / "bg"
     src = asset_path(slug, bg) if bg else None
-    key = f"once|{BG_FILTER}|{_file_key(src) if src else 'none'}|{Path(plate).name if plate else ''}|{nframes}|{k % 2}"
+    csrc = asset_path(slug, clip) if clip else None
+    key = (f"once|{BG_FILTER}|{_file_key(src) if src else 'none'}|{Path(plate).name if plate else ''}|{nframes}|{k % 2}"
+           f"|{_file_key(csrc) if csrc else ''}|{CLIP_RECT}")
     out = sdir / f"seg_{hashlib.sha1(key.encode()).hexdigest()[:12]}.mp4"
     if out.is_file():
         return out
@@ -183,6 +199,15 @@ def _bg_segment(slug: str, bg: str, plate: str, nframes: int, k: int) -> Path:
                "-vf", f"scale=2016:1134,crop=1920:1080:x='{x}':y='27'"]
     else:
         cmd = ["-f", "lavfi", "-i", f"color=c=0x111111:s=1920x1080:r={FPS}"]
+    if csrc:                                     # thẻ clip: video rõ nét trong khung, chạy MỘT lần rồi giữ khung cuối
+        x, y, w, h = CLIP_RECT
+        i = cmd.index("-vf") if "-vf" in cmd else None
+        base_vf = cmd.pop(i + 1) if i is not None else "null"
+        if i is not None:
+            cmd.pop(i)
+        cmd += ["-i", str(csrc), "-filter_complex",
+                f"[0:v]{base_vf}[b];[1:v]fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},"
+                f"tpad=stop_mode=clone:stop_duration={nframes / FPS + 1:.2f}[c];[b][c]overlay={x}:{y}"]
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *cmd, *enc], check=True)
     return out
 
@@ -191,7 +216,7 @@ def video(slug: str) -> Path:
     specs = project.load(slug, "frames/frames.json")
     pd = project.pdir(slug)
     plates = {s["bg"]: s.get("plate", "") for s in specs}
-    segs = [_bg_segment(slug, bg, plates.get(bg, ""), nf, k) for k, (bg, nf) in enumerate(_bg_runs(specs)) if nf > 0]
+    segs = [_bg_segment(slug, bg, plates.get(bg, ""), nf, k, clip) for k, (bg, nf, clip) in enumerate(_bg_runs(specs)) if nf > 0]
     bg_list = pd / "frames" / "bg_concat.txt"
     bg_list.write_text("".join(f"file '{p.as_posix()}'\n" for p in segs), encoding="utf-8")
     lst = pd / "frames" / "concat.txt"

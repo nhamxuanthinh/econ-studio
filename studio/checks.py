@@ -8,8 +8,8 @@ from . import langs, project, render, sources
 
 Issue = tuple[str, str, str]
 CARD_TYPES = {"stat", "vs", "donut", "gauge", "bars", "timeline", "checklist", "polaroid", "sticker",
-              "character", "note", "headline", "big", "term", "question", "scene"}
-ASSET_CARDS = {"polaroid", "sticker", "character", "scene"}
+              "character", "note", "headline", "big", "term", "question", "scene", "clip"}
+ASSET_CARDS = {"polaroid", "sticker", "character", "scene", "clip"}
 FLOW = {
     "single": ["hook", "context", "character", "term", "point", "point", "point", "fair", "worry", "tips",
                "ending", "cta"],
@@ -241,6 +241,12 @@ def beats(slug: str, need_assets: bool = True) -> list[Issue]:
                 continue
             if t in ASSET_CARDS and not c.get("asset"):
                 iss.append(("error", ln["id"], f"thẻ {t} cần asset"))
+            if t == "clip":
+                if len(cards) > 1:
+                    iss.append(("error", ln["id"], "thẻ clip đứng một mình (khung video + chú thích đã chiếm cả màn)"))
+                ap = render.asset_path(slug, c.get("asset", "")) if need_assets and c.get("asset") else None
+                if ap and ap.suffix not in render.VIDEO_EXT:
+                    iss.append(("error", ln["id"], f"thẻ clip cần video (.mp4), '{c['asset']}' là {ap.suffix}"))
             for aid in render.card_assets(c) if need_assets else []:
                 if not render.asset_path(slug, aid):
                     iss.append(("error", ln["id"], f"thiếu asset '{aid}'"))
@@ -315,8 +321,10 @@ def licenses_issues(slug: str, b: dict) -> list[Issue]:
 
     iss: list[Issue] = []
     lic = stock.licenses(slug)
-    card_ids = {a for bt in b.get("beats", []) for c in bt.get("cards") or [] for a in render.card_assets(c)}
-    ids = {bt.get("bg") for bt in b.get("beats", [])} | card_ids
+    all_cards = [c for bt in b.get("beats", []) for c in bt.get("cards") or []]
+    card_ids = {a for c in all_cards if c.get("type") != "clip" for a in render.card_assets(c)}   # ảnh trong thẻ
+    clip_ids = {c.get("asset") for c in all_cards if c.get("type") == "clip"}                     # video trong khung
+    ids = {bt.get("bg") for bt in b.get("beats", [])} | card_ids | clip_ids
     try:
         ids |= set(project.load(slug, "package.json").get("thumbnail", {}).get("images", []))
     except FileNotFoundError:
@@ -328,7 +336,7 @@ def licenses_issues(slug: str, b: dict) -> list[Issue]:
         if ap.suffix in render.VIDEO_EXT and stock.duration(ap) >= stock.CLIP_LIMIT:
             iss.append(("error", aid, f"video dài {stock.duration(ap)} s: chỉ dùng trích đoạn < {stock.CLIP_LIMIT:.0f} s"))
         if ap.suffix in render.VIDEO_EXT and aid in card_ids:
-            iss.append(("error", aid, "video chỉ dùng làm nền (bg), không đặt trong thẻ"))
+            iss.append(("error", aid, "video chỉ dùng làm nền (bg) hoặc thẻ clip"))
         x = lic.get(aid) or {}
         miss = [k for k in ("provider", "page_url", "author", "license") if not x.get(k)]
         if x.get("provider") == "youtube" and not ("CC BY" in x.get("license", "") and x.get("attribution")):

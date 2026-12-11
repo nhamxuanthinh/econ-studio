@@ -161,3 +161,11 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: #111; 
 body.overlay, body.overlay #stage { background: transparent; }
 body.overlay #bg { display: none; }
 body.plate #shade, body.plate #topic, body.plate #logo, body.plate #layer, body.plate #sub { display: none; }
+
+/* thẻ clip: khung trắng quanh video thật (lòng khung trong suốt), chú thích bên trái */
+.clipframe { position: fixed; box-sizing: border-box; border: 18px solid #fbf7ef; border-radius: 6px;
+  box-shadow: 0 0 0 2px rgba(0,0,0,.15), 0 22px 46px rgba(0,0,0,.55); }
+.clipframe .corner { position: absolute; right: -14px; top: -40px; }
+.clipcap { position: fixed; left: 96px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+.clipcap .label { align-self: flex-start; }
+.clipcap .t { font: 64px/1.25 var(--display); color: #fff; text-shadow: 0 4px 14px rgba(0,0,0,.6); word-break: keep-all; white-space: pre-line; }
