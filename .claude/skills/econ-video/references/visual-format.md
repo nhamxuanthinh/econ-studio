@@ -67,7 +67,8 @@ Two cards side by side: an asset card (sticker/character) plus a data card works
 "assets": [
  {"id": "bg_dairy_farm", "kind": "background", "source": "stock", "query": "dairy cows barn morning",
   "brief": "chuồng bò sữa buổi sáng, nhìn từ cửa chuồng"},
- {"id": "milk_carton", "kind": "sticker", "source": "draw", "brief": "hộp sữa 1L giấy kiểu Hàn, chữ 우유, nghiêng nhẹ"},
+ {"id": "milk_bottle", "kind": "sticker", "source": "stock", "query": "glass milk bottle isolated", "brief": "chai sữa thủy tinh trơn, không nhãn"},
+ {"id": "price_tag_won", "kind": "sticker", "source": "draw", "brief": "thẻ giá siêu thị Hàn, chữ '원' lớn, không số"},
  {"id": "char_moon_worried", "kind": "character", "source": "draw", "brief": "문 씨 할머니 (xem characters.look), đứng, tay cầm hộp sữa, mặt lo lắng"},
  {"id": "polaroid_market_1980", "kind": "polaroid", "source": "draw", "brief": "chợ truyền thống thập niên 80, xe đẩy sữa"}
 ]

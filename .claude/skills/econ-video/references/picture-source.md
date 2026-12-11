@@ -20,11 +20,12 @@ Every asset in `beats.json` → `assets` carries `source`:
    - an object or sign carrying text in the video's language (a Korean milk carton, a price tag,
      a 우유·유제품 aisle sign, a Korean newspaper, won notes);
    - an idea (a one-way road for a price that only rises, gears, scales, a barrier opening).
-4. **Lines that state a number → drawing for every sharp picture.** On a line whose text holds a
-   figure (price, %, tonnes, a year), stickers, polaroids and scenes are drawn: a real photo can
-   carry its own price tag, pack size or quantity that contradicts the narration. The gate rejects
-   a stock card asset on such a line. The blurred background may stay real only when it shows no
-   price, label or countable quantity (a herd, a ship, a road: fine; a priced shelf: draw).
+4. **Lines that state a number → no number in the picture.** On a line whose text holds a figure
+   (price, %, tonnes, a year), a real sticker, polaroid or scene must carry no price tag, readable
+   label, pack size or countable quantity that could contradict the narration. A plain object (a
+   cow, a glass milk bottle, a truck, cheese) is fine. The footage agent marks such an asset
+   `"plain": true` after looking at it; the gate rejects an unmarked stock card on a number line.
+   The blurred background follows the same test (a herd, a ship, a road: fine; a priced shelf: no).
 5. **Near miss = drawing.** A real shot of a neighbour of the subject (milking cups for a milk tank,
    a generic factory for an ice-cream line) is a no-match. Another country is not a near miss.
    A fitting drawing beats it.
@@ -46,6 +47,8 @@ Every asset in `beats.json` → `assets` carries `source`:
   nothing that fits, the video goes on as it is.
 - Over 80% usually means shots forced onto lines they do not fit: the gate warns, and the near
   misses go back to drawings.
+- Stickers and polaroids lean real: the sharp pictures on screen are real cutouts wherever a
+  physical object exists. Drawings stay for characters, local-language text, brands and ideas.
 - Change the background every 15–25 s (30–50 background ids for 20 minutes); reuse an id only after
   a gap. Alternate real and drawn across a section, so neither runs for minutes.
 
@@ -54,9 +57,9 @@ Every asset in `beats.json` → `assets` carries `source`:
 | kind | default | real when | draw when |
 |---|---|---|---|
 | background | by the test above | generic filmable scene | character's home, the past, an idea |
-| sticker | draw | a generic real object, cut out (cow, coins, cheese, ship, truck) | text in the video's language, a specific local package, an icon or idea |
+| sticker | **real cutout** | any physical object a photo can show (milk bottle, carton, cow, coins, cheese, fridge, truck, phone, scale) | text in the video's language is the point (a price tag, a sign, a contract), a specific local brand, an icon or idea (gears for a mechanism, a one-way sign as metaphor, comment bubbles) |
 | character | draw, always | never | always |
-| polaroid | either | a real place or thing shown sharply (backgrounds are blurred): a farm, a port, a shelf | it shows a character or the past |
+| polaroid | **real** | a real place, thing or scene shown sharply (backgrounds are blurred): a farm, a port, a shelf, an old-style kitchen | it shows a character |
 | thumb | draw | a real photo of the hero object exists and reads at small size | otherwise |
 
 ## 5. Legal limits (never waived)

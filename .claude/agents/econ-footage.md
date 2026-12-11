@@ -34,6 +34,9 @@ on Windows or `.venv/bin/python -m studio …` on macOS/Linux.
    - Nothing fits → search again with another wording (up to 3 queries per id).
 3. Run `studio preview-assets <slug> <your ids…>` and Read the image. Redo any pick that fails the
    rules below.
+4. For each picked sticker or polaroid that shows no price tag, readable label, pack size or
+   countable quantity, set `"plain": true` on its entry in `beats.json` → `assets` (the only edit
+   you make there). The gate lets such a picture appear on a line that states a number.
 
 A pick passes when:
 - it shows the subject of the brief itself, not a neighbour of it (milking cups are not a milk

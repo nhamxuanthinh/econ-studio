@@ -266,12 +266,14 @@ def beats(slug: str, need_assets: bool = True) -> list[Issue]:
         if x.get("source") == "stock" and x.get("kind") == "character":
             iss.append(("error", x["id"], "nhân vật hư cấu phải vẽ (source draw): không gán ảnh người thật"))
     srcs = {x["id"]: x.get("source", "draw") for x in b.get("assets", [])}
+    plain = {x["id"] for x in b.get("assets", []) if x.get("plain")}
     lines_txt = {ln["id"]: ln["text"] for _, ln in _all_lines(sc)}
-    for bt in b.get("beats", []):          # câu có số: hình hiện rõ phải là hình vẽ (ảnh thật có thể mang số khác)
+    for bt in b.get("beats", []):          # câu có số: ảnh thật chỉ khi đã xác nhận không mang giá/nhãn/số (plain)
         if re.search(r"\d", lines_txt.get(bt["line"], "")):
             for c in bt.get("cards") or []:
-                if c.get("asset") and srcs.get(c["asset"]) == "stock":
-                    iss.append(("error", bt["line"], f"câu có số liệu: '{c['asset']}' phải là hình vẽ, không dùng ảnh thật"))
+                if c.get("asset") and srcs.get(c["asset"]) == "stock" and c["asset"] not in plain:
+                    iss.append(("error", bt["line"], f"câu có số liệu: ảnh thật '{c['asset']}' cần \"plain\": true "
+                                                     "(đã xem: không giá, nhãn, con số) hoặc đổi sang hình vẽ"))
     share = real_share(slug, b)
     if share is not None and not 0.4 <= share <= 0.8:
         iss.append(("warn", "beats", f"hình thật chiếm {share:.0%} thời lượng nền (nên 50–70%: "

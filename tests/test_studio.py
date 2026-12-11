@@ -167,5 +167,8 @@ def test_number_line_needs_drawn_picture(data):
     _write(data, "n", "beats.json", {"assets": [{"id": "cow", "kind": "sticker", "source": "stock", "query": "cow"}],
         "beats": [{"line": "s01-01", "cards": [{"type": "sticker", "asset": "cow"}]},
                   {"line": "s01-02", "cards": [{"type": "sticker", "asset": "cow", "tag": "소"}]}]})
-    errs = [i for i in checks.beats("n", need_assets=False) if "phải là hình vẽ" in i[2]]
+    errs = [i for i in checks.beats("n", need_assets=False) if "plain" in i[2]]
     assert [e[1] for e in errs] == ["s01-01"]
+    _write(data, "n", "beats.json", {"assets": [{"id": "cow", "kind": "sticker", "source": "stock", "query": "cow", "plain": True}],
+        "beats": [{"line": "s01-01", "cards": [{"type": "sticker", "asset": "cow"}]}]})
+    assert not [i for i in checks.beats("n", need_assets=False) if "plain" in i[2]]
