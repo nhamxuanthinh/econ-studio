@@ -265,12 +265,37 @@ def beats(slug: str, need_assets: bool = True) -> list[Issue]:
             iss.append(("warn", x.get("id", "?"), "asset stock nên có query (tiếng Anh) để tìm"))
         if x.get("source") == "stock" and x.get("kind") == "character":
             iss.append(("error", x["id"], "nhân vật hư cấu phải vẽ (source draw): không gán ảnh người thật"))
+    share = real_share(slug, b)
+    if share is not None and not 0.4 <= share <= 0.8:
+        iss.append(("warn", "beats", f"hình thật chiếm {share:.0%} thời lượng nền (nên 50–70%: "
+                                     f"{'quá ít, video sẽ phẳng' if share < 0.4 else 'quá nhiều, dễ ép hình không khớp'})"))
     if need_assets:
         iss += licenses_issues(slug, b)
     extra = set(by_line) - {ln["id"] for _, ln in _all_lines(sc)}
     if extra:
         iss.append(("error", "beats", f"beat trỏ tới câu không tồn tại: {sorted(extra)[:5]}"))
     return iss
+
+
+def real_share(slug: str, b: dict) -> float | None:
+    """Tỷ lệ thời lượng nền là hình thật (stock). Theo timeline nếu có, không thì theo số câu."""
+    src = {x["id"]: x.get("source", "draw") for x in b.get("assets", [])}
+    try:
+        tl = project.load(slug, "audio/timeline.json")["lines"]
+        starts = {x["line"]: x["start"] for x in tl}
+        dur = {x["line"]: (tl[i + 1]["start"] if i + 1 < len(tl) else x["start"] + 4) - x["start"] for i, x in enumerate(tl)}
+    except (FileNotFoundError, KeyError):
+        starts, dur = {}, {}
+    real = total = 0.0
+    prev = ""
+    for bt in b.get("beats", []):
+        prev = bt.get("bg") or prev
+        if not prev:
+            continue
+        w = dur.get(bt["line"], 1.0) if starts else 1.0
+        total += w
+        real += w if src.get(prev) == "stock" else 0
+    return real / total if total else None
 
 
 def licenses_issues(slug: str, b: dict) -> list[Issue]:
