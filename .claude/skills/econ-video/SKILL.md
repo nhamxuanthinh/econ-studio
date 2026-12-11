@@ -59,6 +59,9 @@ stage is already past resumes there. A stage that still fails after its retry bu
 Section 2 is also saved as workflows in `.claude/workflows/`; prefer them when the owner has asked
 for workflows. Each takes `args`:
 - `econ-video` `{slug, dry}` — one whole video, gates included, ends with a report and STOPS.
+  Independent reviewers (never the agent that did the work) check three more steps: facts against
+  their sources after research, beats against the lines and owner rules after visuals, and every
+  picture before render (inside `econ-assets`); each finding goes back to the right agent to fix.
   Before it: `studio add` / `studio next` to get the slug; after it: report to the owner, wait.
 - `econ-assets` `{slug}` — only the pictures stage (footage + drawings + gate).
 - `econ-render` `{slug, dry}` — only render + sheet QA + fixes, up to 3 rounds.

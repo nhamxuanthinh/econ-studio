@@ -3,7 +3,7 @@ export const meta = {
   description: 'Produce ONE econ-video end to end (research → script → review → visuals → pictures → render/QA), then stop for owner approval',
   whenToUse: 'Making the next econ-video after the owner approved the previous one. args: {slug, dry}',
   phases: [
-    { title: 'Research' }, { title: 'Script' }, { title: 'Review', detail: 'up to 3 rounds' }, { title: 'Visuals' },
+    { title: 'Research' }, { title: 'Fact check', detail: 'independent agent opens the sources' }, { title: 'Script' }, { title: 'Review', detail: 'up to 3 rounds' }, { title: 'Visuals' }, { title: 'Visual review', detail: 'independent check of beats against lines and owner rules' },
     { title: 'Pictures', detail: 'workflow econ-assets' }, { title: 'Render', detail: 'workflow econ-render' }, { title: 'Report' },
   ],
 }
@@ -12,6 +12,14 @@ const slug = args.slug, dry = args.dry !== false
 const S = '.venv/Scripts/python -m studio'
 const RUN = 'Run from the repo root (the session working directory) in Git Bash with PYTHONIOENCODING=utf-8.'
 const GATE = { type: 'object', properties: { ok: { type: 'boolean' }, output: { type: 'string' } }, required: ['ok', 'output'] }
+const VERDICT = {
+  type: 'object',
+  properties: {
+    pass: { type: 'boolean' },
+    issues: { type: 'array', items: { type: 'object', properties: { id: { type: 'string' }, problem: { type: 'string' }, fix: { type: 'string' } }, required: ['id', 'problem', 'fix'] } },
+  },
+  required: ['pass', 'issues'],
+}
 const tokens = {}
 let mark = budget.spent()
 const tally = (k) => { const now = budget.spent(); tokens[k] = (tokens[k] || 0) + now - mark; mark = now }
@@ -30,6 +38,25 @@ phase('Research')
 await agent(`Slug \`${slug}\`. Research this topic and write facts.json.`, { label: 'research', phase: 'Research', agentType: 'econ-researcher' })
 await must('research', 'facts', 'Research')
 tally('research')
+
+phase('Fact check')
+for (let round = 1; round <= 2; round++) {
+  const fc = await agent(
+    `Slug \`${slug}\`. Independent FACT CHECK of data/studio/${slug}/facts.json (you did not write it). Open the source URL of every fact `
+    + 'that carries a number or a named claim and of the paradox; confirm the value, unit, date and who said it match the source. '
+    + 'A fact fails if the source does not say it, says a different number/date, is unreachable with no other source, or is a rumour stated as fact. '
+    + 'Do not edit files. pass = no failing fact that the paradox or a likely on-screen number depends on.',
+    { label: `fact check ${round}`, phase: 'Fact check', agentType: 'econ-reviewer', schema: VERDICT })
+  log(`fact check ${round}: ${fc.issues.length} issue(s)`)
+  if (!fc.issues.length) break
+  await agent(
+    `Slug \`${slug}\`. An independent fact check found these problems in facts.json: ${JSON.stringify(fc.issues)}. `
+    + 'Fix each: correct it from the source, find a better source, lower confidence with a note, or drop the fact. Keep ids stable.',
+    { label: `fix facts ${round}`, phase: 'Fact check', agentType: 'econ-researcher' })
+  await must('research', 'facts', 'Fact check')
+  if (fc.pass) break
+}
+tally('fact check')
 
 phase('Script')
 await agent(`Slug \`${slug}\`. Write script.json and package.json.`, { label: 'script', phase: 'Script', agentType: 'econ-scriptwriter' })
@@ -56,6 +83,27 @@ phase('Visuals')
 await agent(`Slug \`${slug}\`. Write beats.json from the approved script.`, { label: 'visuals', phase: 'Visuals', agentType: 'econ-visual-director' })
 await must('visuals', 'beats --draft', 'Visuals')
 tally('visuals')
+
+phase('Visual review')
+for (let round = 1; round <= 2; round++) {
+  const vr = await agent(
+    `Slug \`${slug}\`. Independent REVIEW of data/studio/${slug}/beats.json against script.json (you did not write it). `
+    + 'Rules: .claude/skills/econ-video/references/visual-format.md and picture-source.md, plus the owner rules in .claude/skills/econ-video/SKILL.md. '
+    + 'Check every line: the card says what the line says (number, unit, direction, who); a vs card whose two sides can be seen has a picture per side; '
+    + 'clip cards are a handful (about 5–10 per 20 minutes), alone in their beat, never on consecutive lines, on lines where seeing the real scene is the point; '
+    + 'number lines use only drawn or "plain" pictures; asset briefs and source (stock vs draw) are sensible and aim at the 50–70% real target; '
+    + 'no long stretch of the same card type; no card repeats the subtitle word for word. Do not edit files. '
+    + 'pass = nothing a viewer would notice as wrong. Report issues by line id (or asset id) with a concrete fix.',
+    { label: `visual review ${round}`, phase: 'Visual review', schema: VERDICT })
+  log(`visual review ${round}: ${vr.issues.length} issue(s)`)
+  if (!vr.issues.length) break
+  await agent(
+    `Slug \`${slug}\`. An independent review of beats.json found: ${JSON.stringify(vr.issues)}. Apply the fixes (or a better one) in beats.json.`,
+    { label: `fix beats ${round}`, phase: 'Visual review', agentType: 'econ-visual-director' })
+  await must('visuals', 'beats --draft', 'Visual review')
+  if (vr.pass) break
+}
+tally('visual review')
 
 phase('Pictures')
 const pics = await workflow('econ-assets', { slug })

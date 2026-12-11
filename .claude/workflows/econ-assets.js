@@ -7,6 +7,7 @@ export const meta = {
     { title: 'Fill', detail: 'footage and illustrator batches in parallel' },
     { title: 'Merge', detail: 'one writer applies plain flags and switches no-match to draw' },
     { title: 'Draw rest', detail: 'illustrators for no-match ids' },
+    { title: 'Picture review', detail: 'independent look at every picture before render; rejects are re-picked or drawn' },
     { title: 'Gate', detail: 'studio assets exit 0, check beats package' },
   ],
 }
@@ -81,6 +82,52 @@ const rest = await listMissing('list still missing')
 if (rest.stock.length) log(`still stock-missing after merge: ${rest.stock.map(x => x.id).join(', ')}`)
 await parallel(batches(rest.draw).map(b => () => draw(b, 'Draw rest')))
 
+phase('Picture review')
+const REJ = {
+  type: 'object',
+  properties: {
+    rejects: { type: 'array', items: { type: 'object', properties: {
+      id: { type: 'string' }, why: { type: 'string' }, action: { type: 'string', enum: ['repick', 'draw'] } }, required: ['id', 'why', 'action'] } },
+  },
+  required: ['rejects'],
+}
+const rev = await agent(
+  `Slug \`${slug}\`. Independent PICTURE REVIEW (you did not pick or draw these). ${RUN} List the assets in data/studio/${slug}/beats.json, `
+  + `then view them in grids of about 24: \`${S} preview-assets ${slug} <id> <id> ...\` prints a PNG path; Read every grid. `
+  + 'For each picture, compare with its brief and the lines that use it (beats.json → script.json). Reject a picture that shows the wrong thing '
+  + '(e.g. a pan with other food when the line is about gim), has large text, a logo or a watermark, an identifiable face in a negative role, '
+  + 'a number or price when used on a number line without being drawn, is blurry or badly cropped, or a drawing that does not read. '
+  + 'action "repick" = real footage should exist, try again; "draw" = draw it instead. Do not edit files.',
+  { label: 'picture review', phase: 'Picture review', schema: REJ })
+log(`picture review: ${rev.rejects.length} rejected`)
+if (rev.rejects.length) {
+  await agent(
+    `${RUN} In data/studio/${slug}: move the files of these rejected assets into assets/_rejected/ (create it) so they count as missing, `
+    + `and in beats.json set "source" to "stock" for action repick and to "draw" for action draw (delete "query" and "plain" for draw): `
+    + `${JSON.stringify(rev.rejects)}. Use a short Python script. Report what you moved.`,
+    { label: 'apply rejects', phase: 'Picture review', effort: 'low' })
+  const redo = await listMissing('list rejected')
+  const why = Object.fromEntries(rev.rejects.map(r => [r.id, r.why]))
+  const re = await parallel([
+    ...batches(redo.stock).map(b => () => agent(
+      `Slug \`${slug}\`. Find NEW real footage/photos for these ${b.kind} assets: ${b.ids.join(', ')}. A reviewer rejected the previous pick: `
+      + `${JSON.stringify(b.ids.map(i => [i, why[i] || '']))}. Do NOT edit beats.json; report picked, plain and no-match ids.`,
+      { label: `repick ${b.kind} ×${b.ids.length}`, phase: 'Picture review', agentType: 'econ-footage', schema: FOOT })),
+    ...batches(redo.draw).map(b => () => agent(
+      `Slug \`${slug}\`. Draw these ${b.kind} assets from their briefs: ${b.ids.join(', ')}. Review notes: `
+      + `${JSON.stringify(b.ids.map(i => [i, why[i] || '']))}. Preview and fix; write only these SVGs.`,
+      { label: `redraw ${b.kind} ×${b.ids.length}`, phase: 'Picture review', agentType: 'econ-illustrator' })),
+  ])
+  const rf = re.filter(r => r && r.picked)
+  const rPlain = rf.flatMap(r => r.plain), rNo = rf.flatMap(r => r.no_match)
+  if (rPlain.length || rNo.length) {
+    await agent(
+      `${RUN} Edit data/studio/${slug}/beats.json (json, ensure_ascii=False, indent=1): set "plain": true on ${JSON.stringify(rPlain)}; `
+      + `set "source": "draw" and delete "query" on ${JSON.stringify(rNo)}.`, { label: 'apply repick flags', phase: 'Picture review', effort: 'low' })
+    await parallel(batches((await listMissing('list after repick')).draw).map(b => () => draw(b, 'Picture review')))
+  }
+}
+
 phase('Gate')
 let gate = null
 for (let round = 1; round <= 2; round++) {
@@ -92,4 +139,4 @@ for (let round = 1; round <= 2; round++) {
   await parallel(batches([...again.draw, ...again.stock]).map(b => () => draw(b, 'Gate')))
 }
 if (!gate.ok) throw new Error(`assets gate failed for ${slug}: ${gate.output}`)
-return { slug, footage_batches: footB.length, draw_batches: drawB.length, plain, no_match: noMatch }
+return { slug, footage_batches: footB.length, draw_batches: drawB.length, plain, no_match: noMatch, rejected: rev.rejects }
