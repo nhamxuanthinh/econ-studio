@@ -39,9 +39,13 @@ Every asset in `beats.json` → `assets` carries `source`:
 
 ## 3. Mix per video
 
-- Real pictures carry **50–70% of the background screen time**; drawings the rest.
-- Under 40%, a 20-minute video looks flat and one-coloured. Over 80% usually means shots forced onto
-  lines they do not fit. `studio check <slug> beats` warns outside 40–80%.
+- Target: real pictures carry **50–70% of the background screen time**; drawings the rest. It is
+  a target, never a quota: fit decides each picture, and drawings fill whatever footage cannot.
+- A topic with little filmable footage simply ends with more drawings. Under 40% the gate warns,
+  asking for one more look for filmable lines that were drawn by habit; when the search found
+  nothing that fits, the video goes on as it is.
+- Over 80% usually means shots forced onto lines they do not fit: the gate warns, and the near
+  misses go back to drawings.
 - Change the background every 15–25 s (30–50 background ids for 20 minutes); reuse an id only after
   a gap. Alternate real and drawn across a section, so neither runs for minutes.
 

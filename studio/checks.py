@@ -275,7 +275,7 @@ def beats(slug: str, need_assets: bool = True) -> list[Issue]:
     share = real_share(slug, b)
     if share is not None and not 0.4 <= share <= 0.8:
         iss.append(("warn", "beats", f"hình thật chiếm {share:.0%} thời lượng nền (nên 50–70%: "
-                                     f"{'quá ít, video sẽ phẳng' if share < 0.4 else 'quá nhiều, dễ ép hình không khớp'})"))
+                                     f"{'ít: rà lại câu quay được mà đang vẽ; không có hình khớp thì giữ hình vẽ' if share < 0.4 else 'nhiều: dễ ép hình không khớp, đổi hình gần đúng sang vẽ'})"))
     if need_assets:
         iss += licenses_issues(slug, b)
     extra = set(by_line) - {ln["id"] for _, ln in _all_lines(sc)}
