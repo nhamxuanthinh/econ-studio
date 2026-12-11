@@ -1,0 +1,4661 @@
+{
+ "beats": [
+  {
+   "line": "s01-01",
+   "bg": "bg_supermarket_dairy",
+   "source": "2026년 3월 · 서울경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "milk_carton_1l",
+     "tag": "국산 흰 우유"
+    },
+    {
+     "type": "stat",
+     "label": "1리터 값",
+     "value": "3,000",
+     "unit": "원 안팎",
+     "sub": "국산 신선우유"
+    }
+   ]
+  },
+  {
+   "line": "s01-02",
+   "source": "2026년 3월 · 서울경제",
+   "cards": [
+    {
+     "type": "note",
+     "text": "점점\n덜 마시는 우유"
+    }
+   ]
+  },
+  {
+   "line": "s01-03",
+   "source": "2026년 3월 · 서울경제",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "1인당 흰 우유 (2021년)",
+     "value": "26.6",
+     "unit": "kg",
+     "sub": "한 사람이 1년에"
+    }
+   ]
+  },
+  {
+   "line": "s01-04",
+   "source": "2026년 3월 · 서울경제",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "1인당 흰 우유 소비",
+     "left": {
+      "label": "2021년",
+      "value": "26.6kg"
+     },
+     "right": {
+      "label": "작년",
+      "value": "22.9kg",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s01-05",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "store_price_tag",
+     "tag": "값은?"
+    },
+    {
+     "type": "big",
+     "text": "그대로",
+     "color": "red",
+     "sub": "덜 마셔도 안 내려와요"
+    }
+   ]
+  },
+  {
+   "line": "s01-06",
+   "bg": "bg_shopping_cart",
+   "source": "2025년 11월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "우유 물가 지수",
+     "unit": "",
+     "items": [
+      {
+       "label": "2020년",
+       "value": 100,
+       "display": "100"
+      },
+      {
+       "label": "작년 10월",
+       "value": 124.41,
+       "display": "124.41",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s01-07",
+   "source": "2025년 11월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 24,
+     "display": "4분의 1쯤",
+     "label": "2020년보다 더 비싸요",
+     "sub": "우유 물가"
+    }
+   ]
+  },
+  {
+   "line": "s01-08",
+   "source": "2026년 5월 · 축산신문",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "우유 값이 오른 길",
+     "items": [
+      {
+       "when": "2022년",
+       "text": "원유 값 +49원"
+      },
+      {
+       "when": "2023년",
+       "text": "+88원 → 1,084원"
+      },
+      {
+       "when": "지금",
+       "text": "그대로"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s01-09",
+   "source": "2026년 3월 · 서울경제",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "1리터 값 (종류는 달라요)",
+     "left": {
+      "label": "국산 신선우유",
+      "value": "3,000원"
+     },
+     "right": {
+      "label": "폴란드 멸균우유",
+      "value": "1,900원",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s01-10",
+   "bg": "bg_sunja_kitchen",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_neutral",
+     "name": "윤순자 할머니 (가상)",
+     "tag": "가상 인물"
+    },
+    {
+     "type": "note",
+     "text": "한 통이\n일주일을 가요"
+    }
+   ]
+  },
+  {
+   "line": "s01-11",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_thinking",
+     "name": "윤순자 할머니 (가상)",
+     "tag": "갸웃"
+    },
+    {
+     "type": "sticker",
+     "asset": "store_price_tag",
+     "tag": "왜 그대로?"
+    }
+   ]
+  },
+  {
+   "line": "s01-12",
+   "cards": [
+    {
+     "type": "big",
+     "text": "???",
+     "color": "yellow",
+     "sub": "덜 마시는데 왜 안 내릴까"
+    }
+   ]
+  },
+  {
+   "line": "s01-13",
+   "bg": "bg_cows_feeding",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "feed_sack",
+     "tag": "사룟값 탓?"
+    }
+   ]
+  },
+  {
+   "line": "s01-14",
+   "cards": [
+    {
+     "type": "big",
+     "text": "½",
+     "color": "cyan",
+     "sub": "절반만 맞아요"
+    }
+   ]
+  },
+  {
+   "line": "s01-17",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "오늘 짚을 것",
+     "items": [
+      {
+       "text": "값 정하는 공식",
+       "mark": "?"
+      },
+      {
+       "text": "비싼 사료, 작은 목장",
+       "mark": "?"
+      },
+      {
+       "text": "목장에서 냉장고까지",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s01-15",
+   "bg": "bg_alley_gate_dawn",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_milk_delivery_1980s",
+     "caption": "새벽 배달 우유",
+     "tag": "그 시절"
+    }
+   ]
+  },
+  {
+   "line": "s01-16",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "glass_milk_bottle"
+    },
+    {
+     "type": "vs",
+     "title": "우유",
+     "left": {
+      "label": "그때",
+      "value": "귀한 우유"
+     },
+     "right": {
+      "label": "지금",
+      "value": "남는 우유"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s01-18",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "magnifier",
+     "tag": "제값일까?"
+    },
+    {
+     "type": "note",
+     "text": "끝에서\n따져 보는 법"
+    }
+   ]
+  },
+  {
+   "line": "s02-01",
+   "bg": "bg_school_classroom",
+   "cards": [
+    {
+     "type": "big",
+     "text": "3가지",
+     "color": "yellow",
+     "sub": "이상한 일"
+    }
+   ]
+  },
+  {
+   "line": "s02-02",
+   "cards": [
+    {
+     "type": "big",
+     "text": "하나",
+     "color": "white",
+     "sub": "학교 우유"
+    },
+    {
+     "type": "sticker",
+     "asset": "school_milk_200ml",
+     "tag": "급식 우유"
+    }
+   ]
+  },
+  {
+   "line": "s02-03",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_school_milk_line",
+     "caption": "급식 우유"
+    },
+    {
+     "type": "stat",
+     "label": "우유 급식률",
+     "value": "33.9",
+     "unit": "%",
+     "sub": "2023년"
+    }
+   ]
+  },
+  {
+   "line": "s02-04",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 30.8,
+     "display": "30.8%",
+     "label": "2024년 우유 급식률",
+     "sub": "2023년 33.9%에서"
+    }
+   ]
+  },
+  {
+   "line": "s02-05",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "school_milk_200ml",
+     "tag": "200㎖ 급식 우유"
+    }
+   ]
+  },
+  {
+   "line": "s02-06",
+   "bg": "bg_milk_factory",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "급식 우유 공급",
+     "left": {
+      "label": "2023년",
+      "value": "3억 1,900만 개"
+     },
+     "right": {
+      "label": "2024년",
+      "value": "2억 8,500만 개",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s02-07",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "1년 새 덜 나간 급식 우유",
+     "value": "3천만",
+     "unit": "개 넘게",
+     "sub": "200㎖ 팩"
+    }
+   ]
+  },
+  {
+   "line": "s02-08",
+   "cards": [
+    {
+     "type": "note",
+     "text": "학교도 군대도\n손을 떼요"
+    }
+   ]
+  },
+  {
+   "line": "s02-09",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "왜 줄었나",
+     "items": [
+      {
+       "text": "아이들은 줄고",
+       "mark": "↓"
+      },
+      {
+       "text": "마실 거리는 많아지고",
+       "mark": "↑"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-10",
+   "bg": "bg_shopping_cart",
+   "source": "2023년 11월 · 매일신문",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘째",
+     "color": "yellow",
+     "sub": "2023년 가을"
+    }
+   ]
+  },
+  {
+   "line": "s02-11",
+   "source": "2023년 11월 · 매일신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "우유 물가 상승률",
+     "value": "14.3",
+     "unit": "%",
+     "sub": "2023년 10월, 1년 전보다"
+    },
+    {
+     "type": "sticker",
+     "asset": "store_price_tag",
+     "tag": "껑충"
+    }
+   ]
+  },
+  {
+   "line": "s02-12",
+   "source": "2023년 11월 · 매일신문",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "매일신문",
+     "title": "우유 물가, 14년 2개월 만에 최대폭",
+     "date": "2023년"
+    }
+   ]
+  },
+  {
+   "line": "s02-13",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "2023년 가을",
+     "left": {
+      "label": "소비",
+      "value": "줄고",
+      "mark": "↓"
+     },
+     "right": {
+      "label": "물가",
+      "value": "14.3%",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s02-14",
+   "bg": "bg_powder_warehouse",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋째",
+     "color": "yellow",
+     "sub": "창고에 쌓인 가루"
+    }
+   ]
+  },
+  {
+   "line": "s02-15",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "milk_powder_bag",
+     "tag": "남는 우유 → 분유"
+    }
+   ]
+  },
+  {
+   "line": "s02-16",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "분유 재고",
+     "value": "1만 1,300",
+     "unit": "톤",
+     "sub": "올해 3월 기준"
+    }
+   ]
+  },
+  {
+   "line": "s02-17",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "국산 탈지분유 원가",
+     "value": "1만 3천~1만 4천",
+     "unit": "원/kg",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-18",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "탈지분유 원가 (kg당)",
+     "left": {
+      "label": "국산",
+      "value": "1만 3천~1만 4천원"
+     },
+     "right": {
+      "label": "수입산",
+      "value": "4,500~5,000원",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s02-19",
+   "bg": "bg_milk_pouring",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "big",
+     "text": "3배",
+     "color": "red",
+     "sub": "우리 분유가 더 비싸요"
+    },
+    {
+     "type": "sticker",
+     "asset": "milk_powder_bag",
+     "tag": "안 팔리는 재고"
+    }
+   ]
+  },
+  {
+   "line": "s02-20",
+   "cards": [
+    {
+     "type": "note",
+     "text": "남아도는데\n싸지지 않는다"
+    },
+    {
+     "type": "sticker",
+     "asset": "milk_carton_1l"
+    }
+   ]
+  },
+  {
+   "line": "s02-21",
+   "cards": [
+    {
+     "type": "big",
+     "text": "이 한 줄",
+     "color": "white",
+     "sub": "오늘 이야기 전부"
+    }
+   ]
+  },
+  {
+   "line": "s03-01",
+   "bg": "bg_apartment_morning",
+   "cards": [
+    {
+     "type": "note",
+     "text": "한 분을\n소개합니다"
+    }
+   ]
+  },
+  {
+   "line": "s03-02",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_neutral",
+     "name": "윤순자 할머니 (가상)",
+     "tag": "일흔셋"
+    }
+   ]
+  },
+  {
+   "line": "s03-03",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_neutral",
+     "name": "윤순자 할머니 (가상)",
+     "tag": "가상 인물"
+    },
+    {
+     "type": "note",
+     "text": "여러 사례를 모은\n가상 인물"
+    }
+   ]
+  },
+  {
+   "line": "s03-04",
+   "bg": "bg_alley_gate_dawn",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_kids_milk",
+     "caption": "아이 셋",
+     "tag": "젊은 시절"
+    }
+   ]
+  },
+  {
+   "line": "s03-05",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "glass_milk_bottle",
+     "tag": "새벽 유리병"
+    }
+   ]
+  },
+  {
+   "line": "s03-06",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_milkman",
+     "name": "우유 배달 아저씨",
+     "tag": "달그락 달그락"
+    }
+   ]
+  },
+  {
+   "line": "s03-07",
+   "bg": "bg_glass_milk_bottles",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "glass_milk_bottle",
+     "tag": "하얀 크림"
+    },
+    {
+     "type": "note",
+     "text": "병뚜껑 아래\n얇은 크림"
+    }
+   ]
+  },
+  {
+   "line": "s03-08",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_kids_milk",
+     "caption": "서로 먼저!",
+     "tag": "그 우유"
+    }
+   ]
+  },
+  {
+   "line": "s03-09",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_milk_delivery_1980s",
+     "caption": "기억하시죠?"
+    }
+   ]
+  },
+  {
+   "line": "s03-10",
+   "cards": [
+    {
+     "type": "big",
+     "text": "귀한 우유",
+     "color": "yellow",
+     "sub": "그래서 더 고소했죠"
+    }
+   ]
+  },
+  {
+   "line": "s03-11",
+   "bg": "bg_fridge_open",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_neutral",
+     "name": "윤순자 할머니 (가상)",
+     "tag": "할아버지와 둘이"
+    }
+   ]
+  },
+  {
+   "line": "s03-12",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "milk_carton_1l",
+     "tag": "큰 통 하나"
+    },
+    {
+     "type": "note",
+     "text": "일주일을 가요"
+    }
+   ]
+  },
+  {
+   "line": "s03-13",
+   "cards": [
+    {
+     "type": "note",
+     "text": "우리나라 평균도\n비슷해요"
+    }
+   ]
+  },
+  {
+   "line": "s03-14",
+   "source": "2026년 3월 · 서울경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "school_milk_200ml",
+     "tag": "200㎖ 팩으로"
+    }
+   ]
+  },
+  {
+   "line": "s03-15",
+   "source": "2026년 3월 · 서울경제",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "1년에 마시는 흰 우유",
+     "value": "110",
+     "unit": "팩쯤",
+     "sub": "일주일에 두 팩 남짓"
+    },
+    {
+     "type": "sticker",
+     "asset": "school_milk_200ml",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s03-16",
+   "bg": "bg_supermarket_aisle",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_thinking",
+     "name": "윤순자 할머니 (가상)",
+     "tag": "마트에서 갸웃"
+    }
+   ]
+  },
+  {
+   "line": "s03-17",
+   "source": "2022년 11월 · 서울신문",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "서울신문",
+     "title": "서울우유 1리터 6.6% 인상",
+     "date": "2022년 11월"
+    }
+   ]
+  },
+  {
+   "line": "s03-18",
+   "source": "2022년 11월 · 서울신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "서울우유 1리터 (대형마트)",
+     "value": "2,800",
+     "unit": "원대",
+     "sub": "6.6% 올라"
+    }
+   ]
+  },
+  {
+   "line": "s03-19",
+   "source": "2023년 9월 · 신아일보",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "편의점 1리터",
+     "left": {
+      "label": "이전",
+      "value": "3,050원"
+     },
+     "right": {
+      "label": "이듬해 10월",
+      "value": "3,200원",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s03-20",
+   "source": "2026년 5월 · 축산신문",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_worried",
+     "name": "윤순자 할머니 (가상)",
+     "tag": "내려왔다는 소식은?"
+    },
+    {
+     "type": "stat",
+     "label": "원유 기본가격",
+     "value": "1,084",
+     "unit": "원/ℓ",
+     "sub": "올해도 동결"
+    }
+   ]
+  },
+  {
+   "line": "s03-21",
+   "bg": "bg_online_shopping",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "smartphone_shopping",
+     "tag": "인터넷 장보기"
+    }
+   ]
+  },
+  {
+   "line": "s03-22",
+   "source": "2026년 3월 · 서울경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "milk_carton_sterile_pl",
+     "tag": "폴란드산 멸균우유"
+    },
+    {
+     "type": "stat",
+     "label": "1리터",
+     "value": "1,900",
+     "unit": "원쯤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s03-23",
+   "source": "2026년 3월 · 서울경제",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 60,
+     "display": "60%",
+     "label": "국산 신선우유 값의",
+     "sub": "폴란드산 멸균우유"
+    }
+   ]
+  },
+  {
+   "line": "s03-24",
+   "bg": "bg_sunja_kitchen",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_worried",
+     "name": "윤순자 할머니 (가상)",
+     "tag": "손주 생각"
+    },
+    {
+     "type": "note",
+     "text": "손주 먹여도\n괜찮을까?"
+    }
+   ]
+  },
+  {
+   "line": "s03-25",
+   "source": "2026년 3월 · 서울경제",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "1리터 값",
+     "left": {
+      "label": "국산 신선우유",
+      "value": "3,000원",
+      "mark": "?"
+     },
+     "right": {
+      "label": "폴란드 멸균우유",
+      "value": "1,900원",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s03-26",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_thinking",
+     "name": "윤순자 할머니 (가상)",
+     "tag": "이 고민"
+    },
+    {
+     "type": "note",
+     "text": "끝에서\n다시 만나요"
+    }
+   ]
+  },
+  {
+   "line": "s04-01",
+   "bg": "bg_price_labels",
+   "cards": [
+    {
+     "type": "note",
+     "text": "이름 하나\n붙여 두기"
+    }
+   ]
+  },
+  {
+   "line": "s04-02",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "우윳값의 길",
+     "left": {
+      "label": "오를 길",
+      "value": "넓다",
+      "mark": "↑"
+     },
+     "right": {
+      "label": "내려올 길",
+      "value": "좁다",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s04-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "won_coins",
+     "tag": "비용"
+    },
+    {
+     "type": "note",
+     "text": "비용이 오르면\n값도 따라 올라"
+    }
+   ]
+  },
+  {
+   "line": "s04-04",
+   "cards": [
+    {
+     "type": "big",
+     "text": "내릴 길?",
+     "color": "red",
+     "sub": "덜 팔려도 거의 없어요"
+    }
+   ]
+  },
+  {
+   "line": "s04-05",
+   "bg": "bg_oneway_road",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "oneway_sign",
+     "tag": "한쪽으로만"
+    }
+   ]
+  },
+  {
+   "line": "s04-06",
+   "cards": [
+    {
+     "type": "term",
+     "term": "일방통행",
+     "gloss": "비용이 오르면 값도 오르지만, 덜 팔린다고 내려갈 길은 거의 없는 우윳값 구조",
+     "label": "오늘의 말"
+    }
+   ]
+  },
+  {
+   "line": "s04-07",
+   "cards": [
+    {
+     "type": "big",
+     "text": "일방통행",
+     "color": "yellow",
+     "sub": "우윳값의"
+    },
+    {
+     "type": "sticker",
+     "asset": "oneway_sign",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s04-08",
+   "cards": [
+    {
+     "type": "note",
+     "text": "누가 판\n함정은 아니에요"
+    }
+   ]
+  },
+  {
+   "line": "s04-09",
+   "bg": "bg_dairy_farm",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "dairy_cow",
+     "tag": "목장을 지키려고"
+    },
+    {
+     "type": "note",
+     "text": "장치들이\n겹쳐서 생긴 길"
+    }
+   ]
+  },
+  {
+   "line": "s04-10",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "scale_balance",
+     "tag": "아무도 잘못 안 했는데"
+    }
+   ]
+  },
+  {
+   "line": "s04-11",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gears_three",
+     "tag": "일방통행을 만든"
+    },
+    {
+     "type": "big",
+     "text": "톱니 3개",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "line": "s05-01",
+   "bg": "bg_milking_machine",
+   "cards": [
+    {
+     "type": "big",
+     "text": "첫째",
+     "color": "yellow",
+     "sub": "값 정하는 공식"
+    }
+   ]
+  },
+  {
+   "line": "s05-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "store_price_tag",
+     "tag": "보통 물건"
+    },
+    {
+     "type": "note",
+     "text": "덜 팔리면\n값이 내려가죠"
+    }
+   ]
+  },
+  {
+   "line": "s05-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "raw_milk_can",
+     "tag": "목장에서 짠 원유"
+    }
+   ]
+  },
+  {
+   "line": "s05-04",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "생산비 연동제",
+     "value": "2013",
+     "unit": "년부터",
+     "sub": "원유 값 공식"
+    }
+   ]
+  },
+  {
+   "line": "s05-05",
+   "source": "2026년 5월 · 아주경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "calculator_doc",
+     "tag": "생산비 ↑ → 원유 값 ↑"
+    }
+   ]
+  },
+  {
+   "line": "s05-06",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "원유 값을 묶는 장치",
+     "items": [
+      {
+       "when": "2002년",
+       "text": "쿼터제"
+      },
+      {
+       "when": "2013년",
+       "text": "생산비 연동제"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-07",
+   "bg": "bg_meeting_room",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "contract_document",
+     "tag": "쿼터, 정해진 양"
+    }
+   ]
+  },
+  {
+   "line": "s05-08",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "big",
+     "text": "2년",
+     "color": "cyan",
+     "sub": "기본가격에 사야 해요"
+    }
+   ]
+  },
+  {
+   "line": "s05-09",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "전체 쿼터",
+     "value": "219만 3천",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-10",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 88.5,
+     "display": "88.5%",
+     "label": "마시는 우유용",
+     "sub": "열에 아홉 가까이"
+    }
+   ]
+  },
+  {
+   "line": "s05-11",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "미리 정해진 것",
+     "items": [
+      {
+       "text": "사야 할 양",
+       "mark": "✓"
+      },
+      {
+       "text": "사는 값",
+       "mark": "✓"
+      },
+      {
+       "text": "덜 마시는 사정",
+       "mark": "✕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-12",
+   "cards": [
+    {
+     "type": "note",
+     "text": "실제로\n어떻게 움직였나"
+    }
+   ]
+  },
+  {
+   "line": "s05-13",
+   "bg": "bg_grain_port",
+   "source": "2022년 11월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "feed_sack",
+     "tag": "사룟값 급등"
+    },
+    {
+     "type": "stat",
+     "label": "2022년 원유 값",
+     "value": "+49",
+     "unit": "원/ℓ",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-14",
+   "source": "2023년 7월 · 한국농촌경제신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "2023년 원유 값",
+     "value": "+88",
+     "unit": "원/ℓ",
+     "sub": "또 올라"
+    }
+   ]
+  },
+  {
+   "line": "s05-15",
+   "source": "2023년 7월 · 한국농촌경제신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "마시는 우유용 기본가격",
+     "left": {
+      "label": "이전",
+      "value": "996원"
+     },
+     "right": {
+      "label": "2023년",
+      "value": "1,084원",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-16",
+   "source": "2026년 5월 · 축산신문",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "기본가격 1,084원",
+     "items": [
+      {
+       "when": "2024년",
+       "text": "동결"
+      },
+      {
+       "when": "2025년",
+       "text": "동결"
+      },
+      {
+       "when": "올해",
+       "text": "동결, 3년째"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-17",
+   "bg": "bg_documents_calculator",
+   "source": "2026년 5월 · 아주경제",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "협상이 열리는 조건",
+     "value": "±4",
+     "unit": "% 넘게",
+     "sub": "생산비가 움직여야"
+    }
+   ]
+  },
+  {
+   "line": "s05-18",
+   "source": "2026년 5월 · 아주경제",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "협상 열릴까?",
+     "left": {
+      "label": "필요한 변동",
+      "value": "4% 넘게"
+     },
+     "right": {
+      "label": "작년 생산비",
+      "value": "-0.4%",
+      "mark": "✕"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-19",
+   "cards": [
+    {
+     "type": "note",
+     "text": "꼭 짚을\n한 가지"
+    }
+   ]
+  },
+  {
+   "line": "s05-20",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "처음 공식에 있던 칸",
+     "items": [
+      {
+       "text": "생산비",
+       "mark": "✓"
+      },
+      {
+       "text": "사람들이 덜 마신다",
+       "mark": "✕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-21",
+   "bg": "bg_factory_gears",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "calculator_doc",
+     "tag": "손잡이는 하나"
+    },
+    {
+     "type": "note",
+     "text": "생산비\n하나뿐"
+    }
+   ]
+  },
+  {
+   "line": "s05-22",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "store_price_tag",
+     "tag": "눌러앉은 값"
+    },
+    {
+     "type": "note",
+     "text": "한번 오르면\n그 자리"
+    }
+   ]
+  },
+  {
+   "line": "s05-23",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gears_three",
+     "tag": "첫 번째 톱니"
+    },
+    {
+     "type": "big",
+     "text": "톱니 1",
+     "color": "yellow",
+     "sub": "값 정하는 공식"
+    }
+   ]
+  },
+  {
+   "line": "s05-24",
+   "bg": "bg_cheese_making",
+   "cards": [
+    {
+     "type": "note",
+     "text": "손대기\n시작했어요"
+    }
+   ]
+  },
+  {
+   "line": "s05-25",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "용도별 차등가격제",
+     "value": "2023",
+     "unit": "년 도입",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-26",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cheese_block",
+     "tag": "치즈·분유용 원유"
+    },
+    {
+     "type": "note",
+     "text": "가공용은\n값을 따로"
+    }
+   ]
+  },
+  {
+   "line": "s05-27",
+   "source": "2025년 3월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "2024년 가공용 원유",
+     "value": "-5",
+     "unit": "원/ℓ",
+     "sub": "오히려 조금 내렸어요"
+    }
+   ]
+  },
+  {
+   "line": "s05-28",
+   "bg": "bg_press_briefing",
+   "source": "2025년 3월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "가공용 원유 (리터당)",
+     "left": {
+      "label": "이전",
+      "value": "887원"
+     },
+     "right": {
+      "label": "2024년",
+      "value": "882원",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-28a",
+   "source": "2025년 3월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "milk_carton_1l",
+     "tag": "마시는 우유용"
+    },
+    {
+     "type": "stat",
+     "label": "마시는 우유용 원유",
+     "value": "1,084",
+     "unit": "원/ℓ",
+     "sub": "2024년 동결"
+    }
+   ]
+  },
+  {
+   "line": "s05-29",
+   "source": "2026년 10월 · 머니투데이",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "머니투데이",
+     "title": "흰 우유용 원유 줄여 가공용으로",
+     "date": "9월 30일 합의"
+    }
+   ]
+  },
+  {
+   "line": "s05-30",
+   "bg": "bg_milk_tanker",
+   "source": "2026년 10월 · 머니투데이",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "새 합의",
+     "items": [
+      {
+       "when": "2027년",
+       "text": "흰 우유용 원유 감축"
+      },
+      {
+       "when": "2028년",
+       "text": "2년 동안 이어서"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-31",
+   "source": "2026년 10월 · 머니투데이",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "흰 우유용 원유 감축",
+     "value": "2만 6천",
+     "unit": "톤",
+     "sub": "치즈 같은 가공용으로"
+    },
+    {
+     "type": "sticker",
+     "asset": "cheese_block",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s05-32",
+   "source": "2026년 10월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "dump_truck",
+     "tag": "대형 덤프트럭"
+    },
+    {
+     "type": "stat",
+     "label": "덤프트럭",
+     "value": "1,000",
+     "unit": "대 넘게",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-33",
+   "source": "2026년 10월 · 머니투데이",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 1,
+     "display": "백에 하나",
+     "label": "2만 6천 톤 / 194만 1천 톤",
+     "sub": "흰 우유용 쿼터 대비"
+    }
+   ]
+  },
+  {
+   "line": "s05-34",
+   "bg": "bg_oneway_road",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "oneway_sign",
+     "tag": "좁은 샛길 하나"
+    }
+   ]
+  },
+  {
+   "line": "s05-35",
+   "cards": [
+    {
+     "type": "note",
+     "text": "공식만으론\n설명이 안 돼요"
+    }
+   ]
+  },
+  {
+   "line": "s05-36",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "won_coins",
+     "tag": "만드는 비용 자체"
+    },
+    {
+     "type": "big",
+     "text": "높다",
+     "color": "red",
+     "sub": "애초에"
+    }
+   ]
+  },
+  {
+   "line": "s06-01",
+   "bg": "bg_feed_mixing",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘째",
+     "color": "yellow",
+     "sub": "사료와 목장"
+    },
+    {
+     "type": "sticker",
+     "asset": "dairy_cow"
+    }
+   ]
+  },
+  {
+   "line": "s06-02",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "우유 100리터 생산비",
+     "value": "10만 1,400",
+     "unit": "원",
+     "sub": "작년"
+    }
+   ]
+  },
+  {
+   "line": "s06-03",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 55.8,
+     "display": "55.8%",
+     "label": "그중 사룟값",
+     "sub": "약 5만 6,500원"
+    },
+    {
+     "type": "sticker",
+     "asset": "feed_sack",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s06-04",
+   "cards": [
+    {
+     "type": "big",
+     "text": "절반+",
+     "color": "red",
+     "sub": "훌쩍 넘죠"
+    }
+   ]
+  },
+  {
+   "line": "s06-05",
+   "bg": "bg_bulk_ship_sea",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "grain_ship",
+     "tag": "바다 건너 오는 사료"
+    }
+   ]
+  },
+  {
+   "line": "s06-06",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "고스란히 비용이 되는 것",
+     "items": [
+      {
+       "text": "곡물 값",
+       "mark": "↑"
+      },
+      {
+       "text": "환율",
+       "mark": "↑"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-07",
+   "cards": [
+    {
+     "type": "big",
+     "text": "2022",
+     "color": "yellow",
+     "sub": "바로 그해"
+    }
+   ]
+  },
+  {
+   "line": "s06-08",
+   "source": "2022년 11월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "feed_sack",
+     "tag": "국제 곡물 값"
+    },
+    {
+     "type": "note",
+     "text": "치솟은\n곡물 값"
+    }
+   ]
+  },
+  {
+   "line": "s06-09",
+   "source": "2022년 11월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 58,
+     "display": "58%",
+     "label": "2022년 생산비 중 사룟값",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-10",
+   "bg": "bg_dairy_farm_aerial",
+   "cards": [
+    {
+     "type": "note",
+     "text": "목장 규모도\n작아요"
+    }
+   ]
+  },
+  {
+   "line": "s06-11",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "농가 한 곳 하루 원유",
+     "value": "0.9",
+     "unit": "톤",
+     "sub": "우리나라"
+    }
+   ]
+  },
+  {
+   "line": "s06-12",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "목장 한 곳, 하루 생산",
+     "unit": "톤",
+     "items": [
+      {
+       "label": "한국",
+       "value": 0.9,
+       "highlight": true
+      },
+      {
+       "label": "일본",
+       "value": 1.6
+      },
+      {
+       "label": "미국",
+       "value": 4.9
+      },
+      {
+       "label": "호주",
+       "value": 5.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-13",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_us_mega_farm",
+     "caption": "큰 목장 한 곳",
+     "tag": "호주·미국"
+    },
+    {
+     "type": "big",
+     "text": "6곳 몫",
+     "color": "cyan",
+     "sub": "우리 목장으로 치면"
+    }
+   ]
+  },
+  {
+   "line": "s06-14",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 41,
+     "display": "41%",
+     "label": "젖소 50마리 미만 농가",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-15",
+   "bg": "bg_barn_interior",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "won_coins",
+     "tag": "기계 값·축사 값"
+    },
+    {
+     "type": "note",
+     "text": "적은 우유로\n나눠야 해요"
+    }
+   ]
+  },
+  {
+   "line": "s06-16",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "raw_milk_can",
+     "tag": "리터당 비용"
+    },
+    {
+     "type": "big",
+     "text": "↑",
+     "color": "red",
+     "sub": "높아질 수밖에"
+    }
+   ]
+  },
+  {
+   "line": "s06-17",
+   "cards": [
+    {
+     "type": "note",
+     "text": "결과는\n농가가 받는 값에"
+    }
+   ]
+  },
+  {
+   "line": "s06-18",
+   "bg": "bg_dairy_farm_draw",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "raw_milk_can",
+     "tag": "농가가 실제로 받은 값"
+    }
+   ]
+  },
+  {
+   "line": "s06-19",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "2024년 농가 실수취 원유 값",
+     "value": "1,246",
+     "unit": "원/ℓ",
+     "sub": "품질 장려금 포함 평균"
+    }
+   ]
+  },
+  {
+   "line": "s06-20",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "농가 원유 값 (리터당)",
+     "unit": "원",
+     "items": [
+      {
+       "label": "한국",
+       "value": 1246,
+       "display": "1,246",
+       "highlight": true
+      },
+      {
+       "label": "일본",
+       "value": 1130,
+       "display": "1,130"
+      },
+      {
+       "label": "미국",
+       "value": 629,
+       "display": "약 629"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-21",
+   "cards": [
+    {
+     "type": "big",
+     "text": "2배",
+     "color": "red",
+     "sub": "미국의 두 배 가까이"
+    }
+   ]
+  },
+  {
+   "line": "s06-22",
+   "bg": "bg_barn_draw",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_farmer_worried",
+     "name": "낙농가 (가상)",
+     "tag": "넉넉지 않아요"
+    }
+   ]
+  },
+  {
+   "line": "s06-23",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "이코노미스트",
+     "title": "낙농가 \"생산비 절반만 반영\"",
+     "date": "2021~2025년"
+    }
+   ]
+  },
+  {
+   "line": "s06-24",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "생산비 상승 (리터당)",
+     "value": "175",
+     "unit": "원",
+     "sub": "2021년부터 작년까지"
+    }
+   ]
+  },
+  {
+   "line": "s06-25",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "리터당",
+     "left": {
+      "label": "생산비 상승",
+      "value": "175원"
+     },
+     "right": {
+      "label": "원유 값 반영",
+      "value": "88원",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s06-26",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "farm_closed_sign",
+     "tag": "문 닫은 목장"
+    },
+    {
+     "type": "stat",
+     "label": "폐업 낙농가",
+     "value": "834",
+     "unit": "곳",
+     "sub": "2021년부터 작년까지"
+    }
+   ]
+  },
+  {
+   "line": "s06-27",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 13.7,
+     "display": "일곱 중 하나",
+     "label": "문 닫은 낙농가",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-28",
+   "bg": "bg_supermarket_dairy",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "우윳값이 높은 이유",
+     "items": [
+      {
+       "text": "비용이 높다",
+       "mark": "✓"
+      },
+      {
+       "text": "그게 전부다",
+       "mark": "✕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-29",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "store_price_tag",
+     "tag": "오른 몫은 어디로?"
+    },
+    {
+     "type": "big",
+     "text": "???",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "line": "s07-01",
+   "bg": "bg_milk_factory",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋째",
+     "color": "yellow",
+     "sub": "목장에서 냉장고까지"
+    }
+   ]
+  },
+  {
+   "line": "s07-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "milk_carton_1l",
+     "tag": "살균·포장"
+    }
+   ]
+  },
+  {
+   "line": "s07-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "refrigerated_truck",
+     "tag": "가게까지"
+    }
+   ]
+  },
+  {
+   "line": "s07-04",
+   "cards": [
+    {
+     "type": "note",
+     "text": "이 길에서 붙는\n몫이 커요"
+    }
+   ]
+  },
+  {
+   "line": "s07-05",
+   "bg": "bg_dairy_farm",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_farmer_worried",
+     "name": "낙농가 (가상)",
+     "tag": "낙농가 쪽 계산"
+    }
+   ]
+  },
+  {
+   "line": "s07-06",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "기간",
+     "value": "20",
+     "unit": "년",
+     "sub": "2004년 → 2024년"
+    }
+   ]
+  },
+  {
+   "line": "s07-07",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "가게 우윳값 상승",
+     "value": "+1,706",
+     "unit": "원/ℓ",
+     "sub": "20년 동안"
+    },
+    {
+     "type": "sticker",
+     "asset": "store_price_tag",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s07-08",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "20년간 리터당 상승",
+     "unit": "원",
+     "items": [
+      {
+       "label": "가게 값",
+       "value": 1706,
+       "display": "1,706"
+      },
+      {
+       "label": "원유 값",
+       "value": 567,
+       "display": "567",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-09",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 70,
+     "display": "열에 일곱",
+     "label": "가공·유통에서 붙은 몫",
+     "sub": "낙농가 쪽 계산"
+    }
+   ]
+  },
+  {
+   "line": "s07-10",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "scale_balance",
+     "tag": "유업체는 달리 봐요"
+    },
+    {
+     "type": "note",
+     "text": "농가 쪽\n계산이에요"
+    }
+   ]
+  },
+  {
+   "line": "s07-11",
+   "bg": "bg_logistics_warehouse",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "magnifier",
+     "tag": "나라별 유통 마진"
+    }
+   ]
+  },
+  {
+   "line": "s07-12",
+   "cards": [
+    {
+     "type": "note",
+     "text": "측정 기준은\n불분명"
+    }
+   ]
+  },
+  {
+   "line": "s07-13",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "유통 마진율",
+     "unit": "%",
+     "items": [
+      {
+       "label": "한국",
+       "value": 35.1,
+       "highlight": true
+      },
+      {
+       "label": "일본",
+       "value": 16.8
+      },
+      {
+       "label": "미국",
+       "value": 8.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-14",
+   "cards": [
+    {
+     "type": "big",
+     "text": "2배·4배",
+     "color": "red",
+     "sub": "일본의 두 배, 미국의 네 배"
+    }
+   ]
+  },
+  {
+   "line": "s07-15",
+   "bg": "bg_packaging_line",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "oneway_sign",
+     "tag": "여기도 일방통행"
+    }
+   ]
+  },
+  {
+   "line": "s07-16",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "따로 움직이는 비용",
+     "items": [
+      {
+       "text": "인건비",
+       "mark": "↑"
+      },
+      {
+       "text": "포장재 값",
+       "mark": "↑"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-17",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "원유 값이 묶여도",
+     "left": {
+      "label": "원유 값",
+      "value": "묶임",
+      "mark": "✕"
+     },
+     "right": {
+      "label": "중간 비용",
+      "value": "제 갈 길",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s07-18",
+   "bg": "bg_supermarket_dairy",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "milk_carton_1l",
+     "tag": "진열대에서"
+    }
+   ]
+  },
+  {
+   "line": "s07-19",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "해외 가격 비교 사이트",
+     "title": "78개국 우유값 비교",
+     "date": "2026년 1월"
+    }
+   ]
+  },
+  {
+   "line": "s07-20",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "한국 저지방 우유",
+     "value": "3.42",
+     "unit": "달러/ℓ",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-21",
+   "cards": [
+    {
+     "type": "big",
+     "text": "78개국",
+     "color": "yellow",
+     "sub": "가장 비싼 축"
+    }
+   ]
+  },
+  {
+   "line": "s07-22",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "저지방 우유 1리터",
+     "unit": "달러",
+     "items": [
+      {
+       "label": "한국",
+       "value": 3.42,
+       "highlight": true
+      },
+      {
+       "label": "일본",
+       "value": 1.79
+      },
+      {
+       "label": "폴란드",
+       "value": 0.87
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-23",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "폴란드 대비",
+     "value": "3.9",
+     "unit": "배",
+     "sub": "환율 따라 달라지는 추정"
+    },
+    {
+     "type": "sticker",
+     "asset": "milk_carton_sterile_pl",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s07-24",
+   "bg": "bg_highway_truck",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "세 톱니",
+     "items": [
+      {
+       "text": "공식이 값을 붙잡고",
+       "mark": "✓"
+      },
+      {
+       "text": "비용은 높고",
+       "mark": "✓"
+      },
+      {
+       "text": "중간 몫은 크고",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-25",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gears_three",
+     "tag": "맞물린 세 톱니"
+    },
+    {
+     "type": "big",
+     "text": "일방통행",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "line": "s07-26",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "customs_barrier_open",
+     "tag": "다른 차가 들어와요"
+    }
+   ]
+  },
+  {
+   "line": "s08-01",
+   "bg": "bg_container_port",
+   "cards": [
+    {
+     "type": "big",
+     "text": "반전",
+     "color": "red",
+     "sub": "이야기가 뒤집혀요"
+    }
+   ]
+  },
+  {
+   "line": "s08-02",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "customs_barrier_open",
+     "tag": "미국산 우유"
+    },
+    {
+     "type": "stat",
+     "label": "미국산 우유 관세",
+     "value": "0",
+     "unit": "%",
+     "sub": "올해 1월"
+    }
+   ]
+  },
+  {
+   "line": "s08-03",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "우유 관세",
+     "left": {
+      "label": "1월 미국산",
+      "value": "0%"
+     },
+     "right": {
+      "label": "7월 유럽산 멸균",
+      "value": "0%"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s08-04",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "FTA 유제품 관세",
+     "items": [
+      {
+       "when": "2011년",
+       "text": "EU 단계적 인하"
+      },
+      {
+       "when": "2012년",
+       "text": "미국 단계적 인하"
+      },
+      {
+       "when": "올해",
+       "text": "0%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s08-05",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "milk_carton_sterile_pl",
+     "tag": "빠르게 늘어난 멸균우유"
+    }
+   ]
+  },
+  {
+   "line": "s08-06",
+   "bg": "bg_container_trucks",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "멸균우유 수입 (2016년)",
+     "value": "1,214",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s08-07",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "멸균우유 수입",
+     "unit": "톤",
+     "items": [
+      {
+       "label": "2016년",
+       "value": 1214,
+       "display": "1,214"
+      },
+      {
+       "label": "작년",
+       "value": 50740,
+       "display": "5만 740",
+       "highlight": true
+      }
+     ]
+    },
+    {
+     "type": "big",
+     "text": "약 40배",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "line": "s08-08",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "dump_truck",
+     "tag": "대형 덤프트럭"
+    },
+    {
+     "type": "stat",
+     "label": "어림잡아",
+     "value": "2천",
+     "unit": "대 분량",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s08-09",
+   "bg": "bg_container_ship_sea",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "올해 1~5월 수입",
+     "value": "2만 1,643",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s08-10",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "멸균우유 수입",
+     "left": {
+      "label": "작년 한 해",
+      "value": "5만 740톤"
+     },
+     "right": {
+      "label": "올해 5월까지",
+      "value": "2만 1,643톤",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s08-11",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 91.14,
+     "display": "열에 아홉",
+     "label": "폴란드산",
+     "sub": "1~7월 수입 멸균우유"
+    }
+   ]
+  },
+  {
+   "line": "s08-12",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "milk_carton_sterile_pl",
+     "tag": "폴란드산"
+    },
+    {
+     "type": "note",
+     "text": "열 팩 중\n아홉 팩"
+    }
+   ]
+  },
+  {
+   "line": "s08-13",
+   "bg": "bg_office_building",
+   "cards": [
+    {
+     "type": "big",
+     "text": "어디서?",
+     "color": "yellow",
+     "sub": "값은 어디서 움직일까"
+    }
+   ]
+  },
+  {
+   "line": "s08-14",
+   "source": "2026년 12월 · 더팩트",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "흰 우유 원유 값",
+     "value": "1,084",
+     "unit": "원/ℓ",
+     "sub": "올해도 동결"
+    }
+   ]
+  },
+  {
+   "line": "s08-15",
+   "source": "2026년 12월 · 더팩트",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "더팩트",
+     "title": "서울우유 \"올해 인상 계획 없어\""
+    },
+    {
+     "type": "sticker",
+     "asset": "milk_carton_1l",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s08-16",
+   "source": "2026년 12월 · 더팩트",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "매일유업 11월 인상",
+     "value": "3~8",
+     "unit": "%",
+     "sub": "9개 품목"
+    }
+   ]
+  },
+  {
+   "line": "s08-17",
+   "source": "2026년 12월 · 더팩트",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "매일유업 인상",
+     "items": [
+      {
+       "text": "요거트 등 9개 품목",
+       "mark": "↑"
+      },
+      {
+       "text": "흰 우유 매일우유",
+       "mark": "✕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s08-18",
+   "bg": "bg_milk_factory_draw",
+   "source": "2026년 12월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "yogurt_icecream",
+     "tag": "요플레·투게더"
+    }
+   ]
+  },
+  {
+   "line": "s08-19",
+   "source": "2026년 12월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "빙그레 인상 최대",
+     "value": "9.7",
+     "unit": "%",
+     "sub": ""
+    },
+    {
+     "type": "sticker",
+     "asset": "banana_milk",
+     "tag": "바나나맛우유는 빼고",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s08-20",
+   "source": "2026년 12월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "빙그레 1~3분기 영업이익",
+     "value": "1,487",
+     "unit": "억 원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s08-21",
+   "bg": "bg_yogurt_shelf",
+   "source": "2026년 12월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "big",
+     "text": "+49.9%",
+     "color": "red",
+     "sub": "1년 전보다"
+    }
+   ]
+  },
+  {
+   "line": "s08-22",
+   "source": "2026년 12월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "milk_powder_bag",
+     "tag": "탈지분유·유청"
+    },
+    {
+     "type": "note",
+     "text": "원료 값이\n올라서"
+    }
+   ]
+  },
+  {
+   "line": "s08-23",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "올해 값",
+     "left": {
+      "label": "흰 우유",
+      "value": "그대로",
+      "mark": "="
+     },
+     "right": {
+      "label": "요구르트·아이스크림",
+      "value": "인상",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s08-24",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "milk_carton_sterile_pl",
+     "tag": "싼 수입 우유"
+    },
+    {
+     "type": "note",
+     "text": "자리를\n넓혀 왔어요"
+    }
+   ]
+  },
+  {
+   "line": "s08-25",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "돌고 도는 길",
+     "items": [
+      {
+       "text": "덜 팔려도",
+       "mark": "↓"
+      },
+      {
+       "text": "값은 못 내리고",
+       "mark": "✕"
+      },
+      {
+       "text": "또 덜 팔리고",
+       "mark": "↓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s09-01",
+   "bg": "bg_living_room",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "scale_balance",
+     "tag": "공정하게"
+    }
+   ]
+  },
+  {
+   "line": "s09-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "comment_bubbles",
+     "tag": "댓글 단골 이야기"
+    },
+    {
+     "type": "big",
+     "text": "5가지",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "line": "s09-03",
+   "topic": "하나, 수입 멸균우유",
+   "cards": [
+    {
+     "type": "big",
+     "text": "하나",
+     "color": "white",
+     "sub": "수입 멸균우유, 믿을 만한가"
+    },
+    {
+     "type": "sticker",
+     "asset": "milk_carton_sterile_pl",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s09-04",
+   "topic": "하나, 수입 멸균우유",
+   "source": "2025년 6월 · 머니투데이",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "수입 멸균우유 유통기한",
+     "value": "1",
+     "unit": "년",
+     "sub": "뭘 넣었을까 걱정"
+    }
+   ]
+  },
+  {
+   "line": "s09-05",
+   "topic": "하나, 수입 멸균우유",
+   "cards": [
+    {
+     "type": "term",
+     "term": "멸균",
+     "gloss": "균을 없애 오래 두도록 만든 우유",
+     "label": "알아 둘 말"
+    }
+   ]
+  },
+  {
+   "line": "s09-06",
+   "topic": "하나, 수입 멸균우유",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "처음부터 종류가 달라요",
+     "left": {
+      "label": "냉장 신선우유",
+      "value": "짧게"
+     },
+     "right": {
+      "label": "멸균우유",
+      "value": "오래"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s09-07",
+   "bg": "bg_food_lab",
+   "topic": "하나, 수입 멸균우유",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "milk_can_water",
+     "tag": "물 탄 원유 사건"
+    }
+   ]
+  },
+  {
+   "line": "s09-08",
+   "topic": "하나, 수입 멸균우유",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "머니투데이",
+     "title": "폴란드 원유 조작, 70여 명 재판행"
+    }
+   ]
+  },
+  {
+   "line": "s09-09",
+   "topic": "하나, 수입 멸균우유",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "식약처 답변",
+     "items": [
+      {
+       "text": "연루 제품 한국 유입",
+       "mark": "✕"
+      },
+      {
+       "text": "확인 답변 받음",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s09-10",
+   "topic": "하나, 수입 멸균우유",
+   "source": "2025년 6월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "damaged_pack",
+     "tag": "구매자 불만"
+    },
+    {
+     "type": "note",
+     "text": "2023년\n한 조사"
+    }
+   ]
+  },
+  {
+   "line": "s09-11",
+   "topic": "하나, 수입 멸균우유",
+   "source": "2025년 6월 · 머니투데이",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "수입 멸균우유 불만",
+     "unit": "%",
+     "items": [
+      {
+       "label": "팩 파손",
+       "value": 29.4,
+       "highlight": true
+      },
+      {
+       "label": "맛과 향",
+       "value": 24.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s09-12",
+   "bg": "bg_meeting_room",
+   "topic": "둘, 누구 탓?",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘",
+     "color": "white",
+     "sub": "누구 탓이냐"
+    },
+    {
+     "type": "sticker",
+     "asset": "comment_bubbles",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s09-13",
+   "topic": "둘, 누구 탓?",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "누구 탓?",
+     "left": {
+      "label": "농가 보호",
+      "value": "?"
+     },
+     "right": {
+      "label": "유업체 폭리",
+      "value": "?"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s09-14",
+   "topic": "둘, 누구 탓?",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 70,
+     "display": "열에 일곱",
+     "label": "가공·유통에서 붙은 몫",
+     "sub": "낙농가 쪽 계산"
+    }
+   ]
+  },
+  {
+   "line": "s09-15",
+   "topic": "둘, 누구 탓?",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "contract_document",
+     "tag": "쿼터·생산비 공식"
+    }
+   ]
+  },
+  {
+   "line": "s09-16",
+   "bg": "bg_cows_pasture",
+   "topic": "둘, 누구 탓?",
+   "source": "2026년 5월 · 아주경제",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "젖소 한 마리당 순수익",
+     "value": "223만 5천",
+     "unit": "원",
+     "sub": "작년"
+    }
+   ]
+  },
+  {
+   "line": "s09-17",
+   "topic": "둘, 누구 탓?",
+   "source": "2026년 5월 · 아주경제",
+   "cards": [
+    {
+     "type": "big",
+     "text": "+3.9%",
+     "color": "cyan",
+     "sub": "1년 새"
+    },
+    {
+     "type": "sticker",
+     "asset": "dairy_cow",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s09-18",
+   "topic": "둘, 누구 탓?",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "scale_balance",
+     "tag": "어느 한쪽만이 아니에요"
+    }
+   ]
+  },
+  {
+   "line": "s09-19",
+   "bg": "bg_powder_warehouse",
+   "topic": "셋, 버리는 우유?",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋",
+     "color": "white",
+     "sub": "버리면서 안 내린다?"
+    }
+   ]
+  },
+  {
+   "line": "s09-20",
+   "topic": "셋, 버리는 우유?",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "milk_powder_bag",
+     "tag": "버리기보다 분유로"
+    }
+   ]
+  },
+  {
+   "line": "s09-21",
+   "topic": "셋, 버리는 우유?",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "탈지분유 원가 (kg당)",
+     "left": {
+      "label": "국산",
+      "value": "1만 3천~1만 4천원"
+     },
+     "right": {
+      "label": "수입산",
+      "value": "4,500~5,000원",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s09-22",
+   "topic": "셋, 버리는 우유?",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "contract_document",
+     "tag": "정해진 값에 사야"
+    },
+    {
+     "type": "note",
+     "text": "값도 쉽게\n안 내려가요"
+    }
+   ]
+  },
+  {
+   "line": "s09-23",
+   "bg": "bg_yogurt_shelf",
+   "topic": "넷, 세계 최고가?",
+   "cards": [
+    {
+     "type": "big",
+     "text": "넷",
+     "color": "white",
+     "sub": "세계에서 제일 비싸다?"
+    }
+   ]
+  },
+  {
+   "line": "s09-24",
+   "topic": "넷, 세계 최고가?",
+   "cards": [
+    {
+     "type": "note",
+     "text": "비싼 축은 맞지만\n순위는 제각각"
+    }
+   ]
+  },
+  {
+   "line": "s09-25",
+   "topic": "넷, 세계 최고가?",
+   "source": "2022년 8월 · 온라인 커뮤니티",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "소문: 미국 우유 1리터",
+     "value": "500",
+     "unit": "원?",
+     "sub": "확인되지 않았어요"
+    }
+   ]
+  },
+  {
+   "line": "s09-26",
+   "topic": "넷, 세계 최고가?",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "농가 원유 값 (리터당)",
+     "left": {
+      "label": "미국",
+      "value": "약 629원"
+     },
+     "right": {
+      "label": "한국",
+      "value": "1,246원"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s09-27",
+   "topic": "넷, 세계 최고가?",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "저지방 우유 가게 값 (리터당)",
+     "unit": "달러",
+     "items": [
+      {
+       "label": "한국",
+       "value": 3.42,
+       "highlight": true
+      },
+      {
+       "label": "미국",
+       "value": 3.31
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s09-28",
+   "topic": "넷, 세계 최고가?",
+   "cards": [
+    {
+     "type": "note",
+     "text": "가게 값 ≠\n농가 값"
+    }
+   ]
+  },
+  {
+   "line": "s09-29",
+   "bg": "bg_cows_feeding",
+   "topic": "다섯, 낙농 붕괴?",
+   "cards": [
+    {
+     "type": "big",
+     "text": "다섯",
+     "color": "white",
+     "sub": "수입 열면 무너진다?"
+    }
+   ]
+  },
+  {
+   "line": "s09-30",
+   "topic": "다섯, 낙농 붕괴?",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 3,
+     "display": "3%",
+     "label": "국내 원유 생산 대비",
+     "sub": "멸균우유 수입"
+    }
+   ]
+  },
+  {
+   "line": "s09-31",
+   "topic": "다섯, 낙농 붕괴?",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "milk_powder_bag",
+     "tag": "수입 분유"
+    },
+    {
+     "type": "sticker",
+     "asset": "cheese_block",
+     "tag": "수입 유제품"
+    }
+   ]
+  },
+  {
+   "line": "s09-32",
+   "bg": "bg_shopping_cart",
+   "topic": "다섯, 낙농 붕괴?",
+   "cards": [
+    {
+     "type": "note",
+     "text": "바로 뒤에서\n이어서"
+    }
+   ]
+  },
+  {
+   "line": "s09-33",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "won_coins",
+     "tag": "보호 비용은 누가?"
+    }
+   ]
+  },
+  {
+   "line": "s09-34",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "scale_balance"
+    },
+    {
+     "type": "big",
+     "text": "둘 다",
+     "color": "cyan",
+     "sub": "일리가 있어요"
+    }
+   ]
+  },
+  {
+   "line": "s10-01",
+   "bg": "bg_barn_interior",
+   "cards": [
+    {
+     "type": "note",
+     "text": "그래도 남는\n걱정 하나"
+    }
+   ]
+  },
+  {
+   "line": "s10-02",
+   "source": "2026년 7월 · 머니투데이",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 45.8,
+     "display": "45.8%",
+     "label": "작년 우유 자급률",
+     "sub": "낙농가 단체"
+    }
+   ]
+  },
+  {
+   "line": "s10-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "dairy_cow",
+     "tag": "우리 목장"
+    },
+    {
+     "type": "note",
+     "text": "절반도\n못 대요"
+    }
+   ]
+  },
+  {
+   "line": "s10-04",
+   "cards": [
+    {
+     "type": "big",
+     "text": "왜?",
+     "color": "yellow",
+     "sub": "우리 일인 이유"
+    }
+   ]
+  },
+  {
+   "line": "s10-05",
+   "bg": "bg_highway_truck",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "raw_milk_can",
+     "tag": "갓 짠 신선우유"
+    },
+    {
+     "type": "note",
+     "text": "멀리서\n못 실어 와요"
+    }
+   ]
+  },
+  {
+   "line": "s10-06",
+   "source": "2025년 6월 · 머니투데이",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "국산 신선우유",
+     "value": "3",
+     "unit": "일 안에",
+     "sub": "짠 뒤 우리 손까지 (업계 설명)"
+    }
+   ]
+  },
+  {
+   "line": "s10-07",
+   "source": "2025년 6월 · 머니투데이",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "우리 손까지",
+     "left": {
+      "label": "국산 신선우유",
+      "value": "사흘"
+     },
+     "right": {
+      "label": "수입 멸균 유통기한",
+      "value": "1년"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s10-08",
+   "bg": "bg_farm_sunset",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "farm_closed_sign",
+     "tag": "목장이 사라지면"
+    },
+    {
+     "type": "note",
+     "text": "사흘짜리 우유도\n사라져요"
+    }
+   ]
+  },
+  {
+   "line": "s10-09",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_grandchild_milk",
+     "caption": "손주의 우유",
+     "tag": "갓 짠 우유"
+    }
+   ]
+  },
+  {
+   "line": "s10-10",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "이대로 두면",
+     "items": [
+      {
+       "text": "일방통행 값",
+       "mark": "→"
+      },
+      {
+       "text": "손님이 떠나고",
+       "mark": "↓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s10-11",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "이어지는 일",
+     "items": [
+      {
+       "when": "먼저",
+       "text": "손님이 떠나고"
+      },
+      {
+       "when": "그다음",
+       "text": "목장도 떠나요"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s10-12",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "oneway_sign",
+     "tag": "내려올 길도"
+    },
+    {
+     "type": "note",
+     "text": "값도 내리고\n목장도 지키고"
+    }
+   ]
+  },
+  {
+   "line": "s10-13",
+   "cards": [
+    {
+     "type": "big",
+     "text": "숙제",
+     "color": "yellow",
+     "sub": "우리 모두에게"
+    }
+   ]
+  },
+  {
+   "line": "s11-01",
+   "bg": "bg_supermarket_dairy",
+   "cards": [
+    {
+     "type": "big",
+     "text": "3가지",
+     "color": "yellow",
+     "sub": "이번 주 해 볼 일"
+    }
+   ]
+  },
+  {
+   "line": "s11-02",
+   "cards": [
+    {
+     "type": "big",
+     "text": "하나",
+     "color": "white",
+     "sub": "마트 자체 상표 우유"
+    },
+    {
+     "type": "sticker",
+     "asset": "private_label_milk",
+     "tag": "자체 상표"
+    }
+   ]
+  },
+  {
+   "line": "s11-03",
+   "source": "2026년 9월 · 머니투데이",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "노브랜드 '굿밀크' 1리터",
+     "value": "1,890",
+     "unit": "원",
+     "sub": "조사 당시"
+    }
+   ]
+  },
+  {
+   "line": "s11-04",
+   "source": "2026년 9월 · 머니투데이",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 40,
+     "display": "40% 싸게",
+     "label": "같은 용량 제조사 우유보다",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s11-05",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "store_price_tag",
+     "tag": "가격표 꼭 확인"
+    }
+   ]
+  },
+  {
+   "line": "s11-06",
+   "bg": "bg_shopping_cart",
+   "cards": [
+    {
+     "type": "note",
+     "text": "품질 걱정은\n크게 안 해도"
+    }
+   ]
+  },
+  {
+   "line": "s11-07",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "raw_milk_can",
+     "tag": "1등급 원유"
+    },
+    {
+     "type": "stat",
+     "label": "1등급 받은 국내 원유",
+     "value": "99.59",
+     "unit": "%",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s11-08",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘",
+     "color": "white",
+     "sub": "수입 멸균우유는 제조일"
+    },
+    {
+     "type": "sticker",
+     "asset": "milk_carton_sterile_pl",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s11-09",
+   "source": "2025년 6월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "date_stamp_carton",
+     "tag": "제조일 확인"
+    }
+   ]
+  },
+  {
+   "line": "s11-10",
+   "source": "2025년 6월 · 머니투데이",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "멸균우유 유통기한",
+     "left": {
+      "label": "국산",
+      "value": "석 달쯤"
+     },
+     "right": {
+      "label": "수입",
+      "value": "1년쯤"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s11-11",
+   "bg": "bg_grocery_basket",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋",
+     "color": "white",
+     "sub": "같은 종류, 리터당 값"
+    }
+   ]
+  },
+  {
+   "line": "s11-12",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "같은 종류끼리",
+     "items": [
+      {
+       "text": "신선우유 ↔ 신선우유",
+       "mark": "✓"
+      },
+      {
+       "text": "멸균 ↔ 멸균",
+       "mark": "✓"
+      },
+      {
+       "text": "신선 ↔ 멸균",
+       "mark": "✕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-13",
+   "source": "2022년 11월 · 서울신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "1리터 말고",
+     "value": "900",
+     "unit": "㎖ 제품도",
+     "sub": "리터당 값으로 비교"
+    },
+    {
+     "type": "sticker",
+     "asset": "magnifier",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s11-14",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "magnifier",
+     "tag": "제값인지 보는 법"
+    },
+    {
+     "type": "note",
+     "text": "처음 약속한\n그 방법"
+    }
+   ]
+  },
+  {
+   "line": "s11-15",
+   "bg": "bg_milk_pouring",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 29.9,
+     "display": "열에 셋",
+     "label": "신선도를 가장 먼저 봐요",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s11-16",
+   "source": "2026년 6월 · 이코노미스트",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "우유 고를 때 먼저 보는 것",
+     "unit": "%",
+     "items": [
+      {
+       "label": "신선도",
+       "value": 29.9,
+       "highlight": true
+      },
+      {
+       "label": "가격",
+       "value": 17.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-17",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "둘 다 따지기",
+     "items": [
+      {
+       "text": "신선함",
+       "mark": "✓"
+      },
+      {
+       "text": "값",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s12-01",
+   "bg": "bg_supermarket_aisle",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_neutral",
+     "name": "윤순자 할머니 (가상)",
+     "tag": "다시 마트"
+    }
+   ]
+  },
+  {
+   "line": "s12-02",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_thinking",
+     "name": "윤순자 할머니 (가상)",
+     "tag": "냉장고 앞에서"
+    },
+    {
+     "type": "sticker",
+     "asset": "milk_carton_sterile_pl",
+     "tag": "인터넷에서 본",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s12-03",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_happy",
+     "name": "윤순자 할머니 (가상)",
+     "tag": "이제 알아요"
+    }
+   ]
+  },
+  {
+   "line": "s12-04",
+   "bg": "bg_factory_gears",
+   "cards": [
+    {
+     "type": "note",
+     "text": "누구 하나의\n욕심만은 아니야"
+    }
+   ]
+  },
+  {
+   "line": "s12-05",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "세 톱니",
+     "items": [
+      {
+       "text": "생산비만 보는 공식",
+       "mark": "✓"
+      },
+      {
+       "text": "비싼 사료와 작은 목장",
+       "mark": "✓"
+      },
+      {
+       "text": "긴 유통",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s12-06",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gears_three",
+     "tag": "맞물린 세 톱니"
+    },
+    {
+     "type": "note",
+     "text": "그래서\n일방통행"
+    }
+   ]
+  },
+  {
+   "line": "s12-07",
+   "bg": "bg_supermarket_dairy",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_happy",
+     "name": "윤순자 할머니 (가상)",
+     "tag": "오늘의 선택"
+    },
+    {
+     "type": "sticker",
+     "asset": "private_label_milk",
+     "tag": "마트 상표 국산 우유"
+    }
+   ]
+  },
+  {
+   "line": "s12-08",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_grandchild_milk",
+     "caption": "주말엔 손주와"
+    },
+    {
+     "type": "sticker",
+     "asset": "milk_carton_1l",
+     "tag": "신선우유 한 통 더",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s12-09",
+   "bg": "bg_farm_sunset",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "glass_milk_bottle",
+     "tag": "달그락 소리는 이제 없지만"
+    }
+   ]
+  },
+  {
+   "line": "s12-10",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "dairy_cow",
+     "tag": "아직 우리 곁에"
+    }
+   ]
+  },
+  {
+   "line": "s12-11",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "oneway_sign",
+     "tag": "언젠가 양쪽으로"
+    },
+    {
+     "type": "note",
+     "text": "일방통행이\n양방향 길로"
+    }
+   ]
+  },
+  {
+   "line": "s13-01",
+   "bg": "bg_milk_pouring",
+   "cards": [
+    {
+     "type": "big",
+     "text": "질문",
+     "color": "yellow",
+     "sub": "오늘의 질문"
+    }
+   ]
+  },
+  {
+   "line": "s13-02",
+   "cards": [
+    {
+     "type": "question",
+     "q": "우유, 여러분은 어떻게 고르세요?",
+     "a": "비싸도 국산 신선우유",
+     "b": "싸면 수입 멸균우유도 괜찮다"
+    }
+   ]
+  },
+  {
+   "line": "s13-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "milk_carton_1l",
+     "tag": "국산 신선우유"
+    },
+    {
+     "type": "big",
+     "text": "A",
+     "color": "cyan",
+     "sub": "비싸도 국산"
+    }
+   ]
+  },
+  {
+   "line": "s13-04",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "milk_carton_sterile_pl",
+     "tag": "수입 멸균우유"
+    },
+    {
+     "type": "big",
+     "text": "B",
+     "color": "red",
+     "sub": "싸면 수입도"
+    }
+   ]
+  },
+  {
+   "line": "s13-05",
+   "bg": "bg_sunja_kitchen",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "comment_bubbles",
+     "tag": "A 또는 B"
+    },
+    {
+     "type": "note",
+     "text": "댓글로\nA 또는 B"
+    }
+   ]
+  },
+  {
+   "line": "s13-06",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "subscribe_bell",
+     "tag": "구독·좋아요"
+    }
+   ]
+  },
+  {
+   "line": "s13-07",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_happy",
+     "name": "윤순자 할머니 (가상)",
+     "tag": "고맙습니다"
+    }
+   ]
+  },
+  {
+   "line": "s13-08",
+   "cards": [
+    {
+     "type": "note",
+     "text": "다음 이야기에서\n또 만나요"
+    }
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "id": "bg_supermarket_dairy",
+   "kind": "background",
+   "source": "draw",
+   "brief": "lối đi quầy sữa trong siêu thị lớn Hàn Quốc (kiểu Emart/Homeplus): dãy tủ lạnh mở kính dài bên phải đầy hộp sữa giấy 1L trắng-xanh dương kiểu Hàn, thẻ giá đỏ-vàng ghi ...원, sàn sáng bóng, đèn trần trắng; tông cream/xanh dương nhạt, khoảng trống giữa khung"
+  },
+  {
+   "id": "bg_alley_gate_dawn",
+   "kind": "background",
+   "source": "draw",
+   "brief": "ngõ dân cư Hàn Quốc thập niên 80 lúc rạng sáng: cổng sắt xanh của nhà mái ngói truyền thống, tường gạch, cột điện, trời xanh tím chuyển cam nhạt, trước cổng một túi đựng chai sữa thủy tinh; ấm, hoài niệm"
+  },
+  {
+   "id": "bg_school_classroom",
+   "kind": "background",
+   "source": "draw",
+   "brief": "lớp học tiểu học Hàn Quốc: bảng xanh, bàn ghế gỗ xếp hàng, cửa sổ lớn nắng chiếu, góc lớp một thùng nhựa đựng hộp sữa học đường 200ml; tông xanh lá-gỗ"
+  },
+  {
+   "id": "bg_powder_warehouse",
+   "kind": "background",
+   "source": "draw",
+   "brief": "kho lớn trong nhà máy sữa Hàn Quốc: dãy pallet chất cao bao sữa bột giấy kraft trắng-be, xe nâng vàng, đèn trần dài, cảm giác hàng tồn ứ đọng; tông be-xám"
+  },
+  {
+   "id": "bg_oneway_road",
+   "kind": "background",
+   "source": "draw",
+   "brief": "con phố Hàn Quốc một chiều: biển báo tròn xanh dương có mũi tên trắng một chiều nổi bật, vạch kẻ đường, cửa hàng nhỏ hai bên có biển hiệu chữ Hàn, xe chạy một hướng; trời xanh sáng"
+  },
+  {
+   "id": "bg_meeting_room",
+   "kind": "background",
+   "source": "draw",
+   "brief": "phòng họp đàm phán giá sữa ở Hàn Quốc: bàn dài gỗ, ghế, micro, bảng biểu đồ treo tường, chai nước, cửa sổ nhìn ra tòa nhà; tông xanh xám-gỗ, không người"
+  },
+  {
+   "id": "bg_dairy_farm",
+   "kind": "background",
+   "source": "stock",
+   "query": "dairy farm countryside cows pasture",
+   "brief": "trang trại bò sữa vùng quê, đồng cỏ, chuồng, bò Holstein; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_grain_port",
+   "kind": "background",
+   "source": "stock",
+   "query": "grain ship unloading port",
+   "brief": "tàu hàng rời dỡ ngũ cốc ở cảng, silo, băng chuyền; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_barn_interior",
+   "kind": "background",
+   "source": "stock",
+   "query": "cows in barn stalls",
+   "brief": "bên trong chuồng bò, hàng bò Holstein trong ô, mái tôn lấy sáng; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_milk_factory",
+   "kind": "background",
+   "source": "stock",
+   "query": "milk bottling factory line",
+   "brief": "dây chuyền nhà máy sữa, bồn thép, chai/hộp sữa chạy trên băng chuyền; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_highway_truck",
+   "kind": "background",
+   "source": "stock",
+   "query": "truck driving highway",
+   "brief": "xe tải chạy trên đường cao tốc giữa đồi, ban ngày; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_container_port",
+   "kind": "background",
+   "source": "stock",
+   "query": "container ship port cranes",
+   "brief": "cảng container, cần cẩu giàn, chồng container nhiều màu, tàu cập bến; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_apartment_morning",
+   "kind": "background",
+   "source": "stock",
+   "query": "apartment buildings residential area morning",
+   "brief": "khu chung cư dân cư buổi sáng, cửa sổ, cây xanh; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_bulk_ship_sea",
+   "kind": "background",
+   "source": "stock",
+   "query": "bulk carrier ship at sea",
+   "brief": "tàu hàng rời lớn chạy giữa biển, nhìn từ trên cao; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_cheese_making",
+   "kind": "background",
+   "source": "stock",
+   "query": "cheese factory production",
+   "brief": "xưởng làm phô mai, khối phô mai trên kệ/khuôn, thép không gỉ; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_container_ship_sea",
+   "kind": "background",
+   "source": "stock",
+   "query": "container ship sailing ocean",
+   "brief": "tàu container đầy hàng chạy giữa đại dương; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_container_trucks",
+   "kind": "background",
+   "source": "stock",
+   "query": "container trucks port",
+   "brief": "dòng xe đầu kéo chở container ra vào cảng; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_cows_feeding",
+   "kind": "background",
+   "source": "stock",
+   "query": "dairy cows eating feed barn",
+   "brief": "bò sữa Holstein đứng ăn thức ăn ở máng trong chuồng; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_cows_pasture",
+   "kind": "background",
+   "source": "stock",
+   "query": "holstein cows grazing pasture",
+   "brief": "bò Holstein gặm cỏ trên đồng cỏ xanh; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_dairy_farm_aerial",
+   "kind": "background",
+   "source": "stock",
+   "query": "dairy farm aerial view",
+   "brief": "trang trại bò sữa nhìn từ flycam, mái chuồng, đồng cỏ; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_documents_calculator",
+   "kind": "background",
+   "source": "stock",
+   "query": "calculator financial documents desk",
+   "brief": "máy tính cầm tay trên bảng số liệu chi phí, tay bấm tính; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_factory_gears",
+   "kind": "background",
+   "source": "stock",
+   "query": "industrial machine gears turning",
+   "brief": "bánh răng máy công nghiệp đang quay, cận cảnh kim loại; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_farm_sunset",
+   "kind": "background",
+   "source": "stock",
+   "query": "dairy farm sunset",
+   "brief": "trang trại bò sữa lúc hoàng hôn, bò và chuồng ngược sáng, ấm; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_feed_mixing",
+   "kind": "background",
+   "source": "stock",
+   "query": "cattle feed corn silage",
+   "brief": "thức ăn chăn nuôi: ngô ủ chua, hạt ngô, máy trộn thức ăn đổ vào máng; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_food_lab",
+   "kind": "background",
+   "source": "stock",
+   "query": "food safety laboratory testing",
+   "brief": "phòng thí nghiệm kiểm nghiệm thực phẩm, ống nghiệm, mẫu sữa; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_fridge_open",
+   "kind": "background",
+   "source": "stock",
+   "query": "opening refrigerator kitchen",
+   "brief": "mở cửa tủ lạnh trong bếp, đèn tủ sáng, có hộp sữa trên kệ; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_glass_milk_bottles",
+   "kind": "background",
+   "source": "stock",
+   "query": "glass milk bottles vintage",
+   "brief": "những chai sữa thủy tinh kiểu cũ xếp hàng, ánh sáng ấm; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_grocery_basket",
+   "kind": "background",
+   "source": "stock",
+   "query": "grocery basket supermarket shelf",
+   "brief": "giỏ mua hàng trước kệ siêu thị, tay chọn hàng (chỉ thấy tay); Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_logistics_warehouse",
+   "kind": "background",
+   "source": "stock",
+   "query": "distribution warehouse logistics",
+   "brief": "kho phân phối, kệ cao, xe nâng di chuyển hàng; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_milk_pouring",
+   "kind": "background",
+   "source": "stock",
+   "query": "pouring milk into glass",
+   "brief": "rót sữa trắng vào cốc thủy tinh, cận cảnh, chuyển động chậm; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_milk_tanker",
+   "kind": "background",
+   "source": "stock",
+   "query": "milk tanker truck farm",
+   "brief": "xe bồn chở sữa tươi ở trang trại / trên đường quê; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_milking_machine",
+   "kind": "background",
+   "source": "stock",
+   "query": "cow milking machine dairy",
+   "brief": "máy vắt sữa gắn vào bầu vú bò trong khu vắt sữa; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_office_building",
+   "kind": "background",
+   "source": "stock",
+   "query": "corporate office building exterior",
+   "brief": "tòa nhà văn phòng công ty kính, nhìn từ dưới lên; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_online_shopping",
+   "kind": "background",
+   "source": "stock",
+   "query": "online grocery shopping smartphone",
+   "brief": "tay lướt app mua hàng tạp hóa trên điện thoại, cận màn hình; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_packaging_line",
+   "kind": "background",
+   "source": "stock",
+   "query": "carton packaging machine factory",
+   "brief": "máy đóng gói hộp giấy trong nhà máy, hộp chạy nhanh; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_press_briefing",
+   "kind": "background",
+   "source": "stock",
+   "query": "press conference microphones",
+   "brief": "bục họp báo với nhiều micro, đèn flash, phông xanh; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_price_labels",
+   "kind": "background",
+   "source": "stock",
+   "query": "supermarket price labels shelf",
+   "brief": "cận cảnh nhãn giá dán trên mép kệ siêu thị; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_shopping_cart",
+   "kind": "background",
+   "source": "stock",
+   "query": "shopping cart supermarket aisle",
+   "brief": "xe đẩy hàng đi giữa lối siêu thị, kệ hàng hai bên; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_supermarket_aisle",
+   "kind": "background",
+   "source": "stock",
+   "query": "supermarket aisle shoppers walking",
+   "brief": "lối đi siêu thị, người mua sắm mờ đi lại, kệ hàng; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "bg_yogurt_shelf",
+   "kind": "background",
+   "source": "stock",
+   "query": "yogurt supermarket shelf",
+   "brief": "kệ sữa chua, đồ uống sữa trong tủ mát siêu thị; Hàn Quốc nếu có thể"
+  },
+  {
+   "id": "char_sunja_neutral",
+   "kind": "character",
+   "source": "draw",
+   "brief": "Sunja (xem characters.look): bà cụ Hàn 73 tuổi, tóc bạc ngắn uốn xoăn nhẹ, áo cardigan len màu hồng đất, quần vải xám, xách túi vải đi chợ màu xanh rêu, đeo kính gọng mảnh; đứng thẳng, tay xách túi vải, mặt hiền, mỉm nhẹ, nhìn người xem"
+  },
+  {
+   "id": "char_sunja_thinking",
+   "kind": "character",
+   "source": "draw",
+   "brief": "Sunja (xem characters.look): bà cụ Hàn 73 tuổi, tóc bạc ngắn uốn xoăn nhẹ, áo cardigan len màu hồng đất, quần vải xám, xách túi vải đi chợ màu xanh rêu, đeo kính gọng mảnh; nghiêng đầu, một tay đưa lên cằm, mắt nhìn lên, vẻ thắc mắc, có dấu hỏi nhỏ cạnh đầu"
+  },
+  {
+   "id": "char_sunja_worried",
+   "kind": "character",
+   "source": "draw",
+   "brief": "Sunja (xem characters.look): bà cụ Hàn 73 tuổi, tóc bạc ngắn uốn xoăn nhẹ, áo cardigan len màu hồng đất, quần vải xám, xách túi vải đi chợ màu xanh rêu, đeo kính gọng mảnh; hai tay cầm hộp sữa giấy, lông mày nhíu lên, miệng xuống, vẻ lo lắng"
+  },
+  {
+   "id": "char_sunja_happy",
+   "kind": "character",
+   "source": "draw",
+   "brief": "Sunja (xem characters.look): bà cụ Hàn 73 tuổi, tóc bạc ngắn uốn xoăn nhẹ, áo cardigan len màu hồng đất, quần vải xám, xách túi vải đi chợ màu xanh rêu, đeo kính gọng mảnh; cười tươi, tay ôm một hộp sữa tươi 1L trắng-xanh dương, tay kia vẫy nhẹ"
+  },
+  {
+   "id": "char_milkman",
+   "kind": "character",
+   "source": "draw",
+   "brief": "chú giao sữa Hàn Quốc thập niên 80: mũ lưỡi trai, áo khoác xanh dương, quần nâu, tay xách giỏ kim loại đựng chai sữa thủy tinh, cười hiền, đứng như đang bước đi"
+  },
+  {
+   "id": "char_farmer_worried",
+   "kind": "character",
+   "source": "draw",
+   "brief": "nông dân nuôi bò sữa Hàn Quốc khoảng 55 tuổi: mũ lưỡi trai, áo bảo hộ xanh lá, ủng cao su trắng, tay cầm xô sữa, lông mày nhíu, mặt lo âu"
+  },
+  {
+   "id": "milk_carton_1l",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hộp sữa tươi trắng 1 lít kiểu Hàn, hộp giấy mái nhà, thân trắng sọc xanh dương, chữ '우유' lớn, nghiêng nhẹ"
+  },
+  {
+   "id": "milk_carton_sterile_pl",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "hộp sữa tiệt trùng nhập khẩu Ba Lan 1L dạng hộp vuông dẹt (kiểu tetra brick), màu trắng-đỏ, hình đồng cỏ nhỏ, chữ '멸균우유' nhỏ, nắp vặn",
+   "query": "UHT milk carton tetra pack isolated",
+   "plain": true
+  },
+  {
+   "id": "school_milk_200ml",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hộp sữa học đường Hàn Quốc 200ml nhỏ, hộp giấy mái nhà trắng-xanh lá, có ống hút cắm"
+  },
+  {
+   "id": "milk_powder_bag",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bao sữa bột tách béo lớn bằng giấy kraft màu be, in chữ '탈지분유', miệng bao hơi gập, vài vệt bột trắng"
+  },
+  {
+   "id": "feed_sack",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "bao thức ăn chăn nuôi bò bằng nhựa dệt, chữ '사료', bên cạnh đống hạt ngô vàng tràn ra",
+   "query": "animal feed sack",
+   "plain": true
+  },
+  {
+   "id": "dairy_cow",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "con bò sữa Holstein đen trắng đứng nghiêng, mặt hiền, chuông nhỏ ở cổ",
+   "query": "holstein cow isolated white background",
+   "plain": true
+  },
+  {
+   "id": "oneway_sign",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "biển báo giao thông Hàn Quốc 'một chiều': hình tròn xanh dương mũi tên trắng chỉ một hướng, trên cột sắt xám"
+  },
+  {
+   "id": "gears_three",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "ba bánh răng lồng vào nhau màu đỏ, vàng, xanh dương, có mũi tên xoay"
+  },
+  {
+   "id": "calculator_doc",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "calculator documents",
+   "brief": "máy tính cầm tay đặt trên tờ bảng tính chi phí, biểu tượng hộp sữa trên giấy, bút chì"
+  },
+  {
+   "id": "contract_document",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tờ hợp đồng có con dấu đỏ tròn kiểu Hàn (도장), chữ '쿼터' ở đầu trang, kẹp giấy"
+  },
+  {
+   "id": "cheese_block",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "khối phô mai vàng có lỗ và vài lát phô mai, kèm một túi nhỏ sữa bột",
+   "query": "cheese block isolated",
+   "plain": true
+  },
+  {
+   "id": "dump_truck",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "xe ben lớn màu vàng cam kiểu Hàn, thùng chở đầy, bánh to",
+   "query": "dump truck isolated",
+   "plain": true
+  },
+  {
+   "id": "store_price_tag",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thẻ giá đỏ-vàng của siêu thị Hàn Quốc, chữ '원' lớn, không ghi con số cụ thể, dây treo"
+  },
+  {
+   "id": "raw_milk_can",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "bình thép không gỉ đựng sữa tươi vừa vắt ở trang trại, nắp mở, sữa trắng sóng sánh",
+   "query": "metal milk can churn",
+   "plain": true
+  },
+  {
+   "id": "grain_ship",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "bulk carrier ship",
+   "brief": "tàu chở ngũ cốc nhỏ gọn màu đỏ-đen, hầm hàng đầy hạt ngô vàng, sóng xanh dưới thân"
+  },
+  {
+   "id": "won_coins",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "chồng đồng xu won và vài tờ tiền 1.000원/10.000원 Hàn Quốc xếp lệch",
+   "query": "korean won coins"
+  },
+  {
+   "id": "farm_closed_sign",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "cổng chuồng bò nhỏ đóng kín, tấm biển gỗ treo chữ '폐업', dây xích khóa"
+  },
+  {
+   "id": "refrigerated_truck",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "refrigerated truck",
+   "brief": "xe tải lạnh trắng nhỏ Hàn Quốc, thùng sau vẽ hộp sữa xanh dương, máy lạnh trên nóc"
+  },
+  {
+   "id": "customs_barrier_open",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thanh chắn hải quan sọc đỏ trắng đang nâng lên, bốt gác nhỏ, một thùng container hướng vào"
+  },
+  {
+   "id": "yogurt_icecream",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "hũ sữa chua uống/hũ yogurt nhỏ kiểu Hàn cạnh hộp kem giấy hình hộp chữ nhật, màu hồng-trắng",
+   "query": "yogurt cup ice cream isolated"
+  },
+  {
+   "id": "banana_milk",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "chai sữa vị chuối Hàn Quốc dáng hũ tròn bụng phình, màu vàng nhạt, nắp giấy, không logo nhãn hiệu"
+  },
+  {
+   "id": "magnifier",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "kính lúp tay cầm gỗ soi lên một thẻ giá đỏ chữ '원'",
+   "query": "magnifying glass isolated",
+   "plain": true
+  },
+  {
+   "id": "smartphone_shopping",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "điện thoại thông minh màn hình app đi chợ online Hàn Quốc, hiển thị ảnh hộp sữa tiệt trùng và nút giỏ hàng",
+   "query": "hand holding smartphone online shopping",
+   "plain": true
+  },
+  {
+   "id": "glass_milk_bottle",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "glass milk bottle",
+   "brief": "chai sữa thủy tinh kiểu cũ Hàn Quốc, nắp giấy tròn, sữa trắng đầy, lớp kem mỏng trên cổ chai"
+  },
+  {
+   "id": "milk_can_water",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bình sữa kim loại có vòi nước đang chảy nước vào, dấu chấm than đỏ cảnh báo"
+  },
+  {
+   "id": "damaged_pack",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hộp sữa tiệt trùng bị móp méo, góc rách, vài giọt sữa rỉ ra"
+  },
+  {
+   "id": "comment_bubbles",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "ba bong bóng bình luận chồng nhau màu trắng, vàng, xanh dương, có dấu chấm lửng"
+  },
+  {
+   "id": "scale_balance",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "cân đĩa bằng đồng, một đĩa có hộp sữa, đĩa kia có đồng xu won, gần cân bằng",
+   "query": "balance scale brass isolated",
+   "plain": true
+  },
+  {
+   "id": "date_stamp_carton",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "cận cảnh mép hộp sữa tiệt trùng với dòng ngày in mực đen (dạng chữ 제조일), kính lúp nhỏ"
+  },
+  {
+   "id": "private_label_milk",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hộp sữa tươi 1L nhãn riêng siêu thị Hàn Quốc, thiết kế tối giản nền vàng chữ đen 'Good Milk' không logo thương hiệu thật"
+  },
+  {
+   "id": "subscribe_bell",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "nút đăng ký đỏ kiểu YouTube với biểu tượng chuông vàng và ngón tay cái"
+  },
+  {
+   "id": "polaroid_milk_delivery_1980s",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "ảnh cũ thập niên 80 ở Hàn Quốc: chú giao sữa đặt chai sữa thủy tinh trước cổng sắt xanh lúc rạng sáng, màu ngả vàng"
+  },
+  {
+   "id": "polaroid_kids_milk",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "ảnh cũ: ba đứa trẻ Hàn Quốc trong bếp tranh nhau một chai sữa thủy tinh, người mẹ trẻ (Sunja thời trẻ, áo hồng) cười phía sau"
+  },
+  {
+   "id": "polaroid_school_milk_line",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "học sinh tiểu học Hàn Quốc trong lớp cầm hộp sữa 200ml, thùng sữa học đường trên bàn giáo viên"
+  },
+  {
+   "id": "polaroid_us_mega_farm",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "large dairy farm cows barn",
+   "brief": "trang trại bò sữa khổng lồ kiểu Mỹ/Úc: chuồng dài vô tận, hàng trăm con bò, xe bồn sữa lớn"
+  },
+  {
+   "id": "polaroid_grandchild_milk",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "bà Sunja (cardigan hồng đất, kính gọng mảnh) rót sữa tươi vào cốc cho cháu nhỏ ngồi bàn bếp Hàn Quốc, cuối tuần, nắng"
+  },
+  {
+   "id": "thumb_milk_carton_hand",
+   "kind": "thumb",
+   "size": "1280x450",
+   "source": "draw",
+   "brief": "Một cảnh liền duy nhất, ánh nắng sáng ấm buổi sớm trong siêu thị Hàn Quốc: nhân vật chính là MỘT hộp sữa tươi trắng 1 lít kiểu Hàn (hộp giấy mái nhà, màu trắng-xanh dương, không chữ) to, chiếm hơn 1/3 khung hình, đặt ở giữa-phải, đeo một thẻ giá đỏ thật to (không có chữ số). Bàn tay một bà cụ (tay áo cardigan len hồng đất) đang cầm hộp sữa nhấc lên xem, chỉ thấy bàn tay và cổ tay, không thấy mặt buồn bã. Nền phía sau mờ: kệ tủ lạnh còn nhiều hộp sữa cùng loại xếp đầy (hàng thừa), góc trái xa mờ một chồng hộp sữa tiệt trùng nhập khẩu. Không chia đôi trước/sau, không có ảnh ghép, không có mũi tên. Màu bão hòa, tương phản mạnh, dễ nhận ra ở cỡ 160px, không có chữ."
+  },
+  {
+   "id": "bg_sunja_kitchen",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bếp căn hộ cũ của cặp vợ chồng già Hàn Quốc: tủ lạnh trắng, kệ bếp gỗ, nồi cơm điện, cửa sổ có rèm hoa, bàn ăn nhỏ hai ghế; ấm áp, tông cream-gỗ"
+  },
+  {
+   "id": "bg_living_room",
+   "kind": "background",
+   "source": "draw",
+   "brief": "phòng khách nhà Hàn Quốc giản dị: ghế sofa, bàn trà thấp, TV, cây xanh, đồng hồ treo tường, cửa sổ rèm trắng; ấm, tông cream-be"
+  },
+  {
+   "id": "bg_dairy_farm_draw",
+   "kind": "background",
+   "source": "draw",
+   "brief": "trang trại bò sữa nhỏ ở vùng quê Hàn Quốc: chuồng bò mái xanh lá, bò đen trắng Holstein, bồn thức ăn, đồi thấp, silo nhỏ, trời buổi sáng; xanh lá-trắng-wood"
+  },
+  {
+   "id": "bg_milk_factory_draw",
+   "kind": "background",
+   "source": "draw",
+   "brief": "dây chuyền nhà máy sữa Hàn Quốc: bồn thép không gỉ lớn, ống dẫn, băng chuyền hộp sữa giấy trắng-xanh dương đang được đóng gói; sáng, sạch, tông bạc-xanh"
+  },
+  {
+   "id": "bg_barn_draw",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bên trong chuồng bò sữa Hàn Quốc: hàng bò Holstein đứng ăn ở máng, cột thép, mái tôn có ô lấy sáng, máy vắt sữa và bồn thép không gỉ ở góc; tông xanh-xám-rơm"
+  }
+ ]
+}

@@ -1,0 +1,2212 @@
+{
+ "format": "single",
+ "coined_term": "쌀값 받침대",
+ "characters": [
+  {
+   "id": "sunrye",
+   "name": "오순례 할머니",
+   "fictional": true,
+   "age": 72,
+   "look": "đồ vẽ: bà cụ Hàn 72 tuổi, tóc bạc ngắn uốn nhẹ, áo len cardigan màu nâu đất, áo trong màu kem, quần vải xám, đeo kính gọng mảnh, xách túi đi chợ vải kẻ ô"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s01",
+   "kind": "hook",
+   "chapter": "덜 먹는데 비싼 쌀",
+   "lines": [
+    {
+     "id": "s01-01",
+     "text": "쌀 20kg 한 포대에 6만 3,380원.",
+     "tts": "쌀 이십 킬로그램 한 포대에 육만 삼천삼백팔십 원.",
+     "vi": "Một bao gạo 20kg giá 63.380 won.",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s01-02",
+     "text": "지난달 하순, 전국 가게에서 파는 평균값입니다.",
+     "vi": "Đó là giá bán lẻ trung bình toàn quốc cuối tháng trước.",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s01-03",
+     "text": "평년보다 한 포대에 8천 원 가까이 비싸요.",
+     "tts": "평년보다 한 포대에 팔천 원 가까이 비싸요.",
+     "vi": "Mỗi bao đắt hơn mức bình quân các năm gần 8 nghìn won.",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s01-04",
+     "text": "그런데 우리는 지금, 쌀을 역대 가장 적게 먹고 있습니다.",
+     "vi": "Thế nhưng bây giờ chúng ta ăn gạo ít nhất từ trước tới nay.",
+     "facts": [
+      "f01",
+      "f02"
+     ]
+    },
+    {
+     "id": "s01-05",
+     "text": "한 사람이 1년에 53.9kg.",
+     "tts": "한 사람이 일 년에 오십삼 점 구 킬로그램.",
+     "vi": "Mỗi người một năm 53,9kg.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s01-06",
+     "text": "1962년 통계를 낸 뒤로 가장 적은 양이에요.",
+     "tts": "천구백육십이 년 통계를 낸 뒤로 가장 적은 양이에요.",
+     "vi": "Ít nhất kể từ khi bắt đầu thống kê năm 1962.",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s01-07",
+     "text": "덜 먹으니 쌀은 남아돕니다.",
+     "vi": "Ăn ít đi nên gạo dư thừa.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s01-08",
+     "text": "그래서 정부는 쌀이 남을 때마다 남는 쌀을 사들여 왔고요.",
+     "vi": "Vì thế mỗi khi gạo dư, chính phủ lại mua phần gạo dư.",
+     "facts": [
+      "f14",
+      "f26"
+     ]
+    },
+    {
+     "id": "s01-09",
+     "text": "쌀은 남는데, 값은 평년보다 14% 넘게 비쌉니다.",
+     "tts": "쌀은 남는데, 값은 평년보다 십사 퍼센트 넘게 비쌉니다.",
+     "vi": "Gạo thì dư, mà giá lại cao hơn bình quân các năm hơn 14%.",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s01-10",
+     "text": "요즘 마트 쌀 매대 앞에서 이런 말씀 많이 하시죠.",
+     "vi": "Dạo này trước kệ gạo ở siêu thị, nhiều người hay nói thế này.",
+     "facts": []
+    },
+    {
+     "id": "s01-11",
+     "text": "\"쌀 한 포대 사기 겁나요.\"",
+     "vi": "\"Mua một bao gạo mà thấy sợ.\"",
+     "facts": []
+    },
+    {
+     "id": "s01-12",
+     "text": "대체 왜, 남아도는 쌀이 이렇게 비싼 걸까요?",
+     "vi": "Rốt cuộc vì sao gạo thừa mà lại đắt thế này?",
+     "facts": []
+    },
+    {
+     "id": "s01-13",
+     "text": "흔히들 올해 농사가 덜 돼서 그렇다고 하시죠.",
+     "vi": "Người ta hay nói là do năm nay mùa màng kém.",
+     "facts": []
+    },
+    {
+     "id": "s01-14",
+     "text": "맞는 말이에요. 올해 쌀은 6년 만에 가장 적게 났습니다.",
+     "tts": "맞는 말이에요. 올해 쌀은 육 년 만에 가장 적게 났습니다.",
+     "vi": "Đúng vậy. Năm nay gạo thu được ít nhất trong 6 năm.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s01-15",
+     "text": "그런데 절반만 맞습니다. 그래도 쌀은 남거든요.",
+     "vi": "Nhưng chỉ đúng một nửa. Vì dù vậy gạo vẫn dư.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s01-16",
+     "text": "남은 절반이 무엇인지, 오늘 차례로 짚어보겠습니다.",
+     "vi": "Nửa còn lại là gì, hôm nay ta sẽ lần lượt xem.",
+     "facts": []
+    },
+    {
+     "id": "s01-17",
+     "text": "가을이면 쌀 한 가마 들여놓고 든든하던 그 마음, 기억하시죠?",
+     "vi": "Mùa thu chất được một bao gạo lớn vào nhà là thấy yên lòng, các bác còn nhớ chứ?",
+     "facts": []
+    },
+    {
+     "id": "s01-18",
+     "text": "끝에선 댁의 쌀 포대, 오늘 바로 확인하실 것도 알려 드릴게요.",
+     "vi": "Cuối video tôi sẽ chỉ một điều quý vị kiểm tra ngay hôm nay trên bao gạo nhà mình.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "context",
+   "chapter": "이상한 일 세 가지",
+   "lines": [
+    {
+     "id": "s02-01",
+     "text": "먼저 이상한 일 세 가지부터 보시죠.",
+     "vi": "Trước hết hãy xem ba chuyện lạ.",
+     "facts": []
+    },
+    {
+     "id": "s02-02",
+     "text": "첫 번째는 우리 밥그릇입니다.",
+     "vi": "Chuyện thứ nhất là bát cơm của chúng ta.",
+     "facts": []
+    },
+    {
+     "id": "s02-03",
+     "text": "1995년엔 한 사람이 1년에 쌀 106.5kg을 먹었어요.",
+     "tts": "천구백구십오 년엔 한 사람이 일 년에 쌀 백육 점 오 킬로그램을 먹었어요.",
+     "vi": "Năm 1995 mỗi người một năm ăn 106,5kg gạo.",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s02-04",
+     "text": "30년이 지난 작년엔 53.9kg이었죠.",
+     "tts": "삼십 년이 지난 작년엔 오십삼 점 구 킬로그램이었죠.",
+     "vi": "30 năm sau, năm ngoái là 53,9kg.",
+     "facts": [
+      "f04",
+      "f01"
+     ]
+    },
+    {
+     "id": "s02-05",
+     "text": "거의 반토막이 났습니다.",
+     "vi": "Gần như giảm một nửa.",
+     "facts": [
+      "f04",
+      "f67"
+     ]
+    },
+    {
+     "id": "s02-06",
+     "text": "하루로 치면 147.7g.",
+     "tts": "하루로 치면 백사십칠 점 칠 그램.",
+     "vi": "Tính theo ngày là 147,7g.",
+     "facts": [
+      "f03"
+     ]
+    },
+    {
+     "id": "s02-07",
+     "text": "처음으로 150g 밑으로 내려왔어요.",
+     "tts": "처음으로 백오십 그램 밑으로 내려왔어요.",
+     "vi": "Lần đầu tiên xuống dưới 150g.",
+     "facts": [
+      "f03"
+     ]
+    },
+    {
+     "id": "s02-08",
+     "text": "공깃밥으로 치면 하루 1.6그릇쯤이에요.",
+     "tts": "공깃밥으로 치면 하루 일 점 육 그릇쯤이에요.",
+     "vi": "Quy ra bát cơm thì khoảng 1,6 bát mỗi ngày.",
+     "facts": [
+      "f69"
+     ]
+    },
+    {
+     "id": "s02-09",
+     "text": "20kg 포대로는 한 사람이 1년에 2.7포대 먹는 셈입니다.",
+     "tts": "이십 킬로그램 포대로는 한 사람이 일 년에 이 점 칠 포대 먹는 셈입니다.",
+     "vi": "Quy ra bao 20kg thì mỗi người một năm ăn 2,7 bao.",
+     "facts": [
+      "f68"
+     ]
+    },
+    {
+     "id": "s02-10",
+     "text": "두 번째는 정부 창고입니다.",
+     "vi": "Chuyện thứ hai là kho của chính phủ.",
+     "facts": []
+    },
+    {
+     "id": "s02-11",
+     "text": "2024년, 우리 논에서 쌀이 358만 5천 톤 났어요.",
+     "tts": "이천이십사 년, 우리 논에서 쌀이 삼백오십팔만 오천 톤 났어요.",
+     "vi": "Năm 2024, ruộng nước ta cho 3,585 triệu tấn gạo.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s02-12",
+     "text": "먹을 양보다 5만 6천 톤이 남았습니다.",
+     "tts": "먹을 양보다 오만 육천 톤이 남았습니다.",
+     "vi": "Dư 56 nghìn tấn so với nhu cầu.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s02-13",
+     "text": "그런데 정부는 햅쌀 26만 2천 톤을 시장에서 거둬들였어요.",
+     "tts": "그런데 정부는 햅쌀 이십육만 이천 톤을 시장에서 거둬들였어요.",
+     "vi": "Vậy mà chính phủ rút 262 nghìn tấn gạo mới khỏi thị trường.",
+     "facts": [
+      "f14"
+     ]
+    },
+    {
+     "id": "s02-14",
+     "text": "남는 양의 4.7배쯤입니다.",
+     "tts": "남는 양의 사 점 칠 배쯤입니다.",
+     "vi": "Khoảng 4,7 lần phần dư.",
+     "facts": [
+      "f70"
+     ]
+    },
+    {
+     "id": "s02-15",
+     "text": "20kg 포대로 1,310만 포대예요.",
+     "tts": "이십 킬로그램 포대로 천삼백십만 포대예요.",
+     "vi": "Tức 13,1 triệu bao 20kg.",
+     "facts": [
+      "f71"
+     ]
+    },
+    {
+     "id": "s02-16",
+     "text": "이렇게 쌀을 시장에서 빼내는 걸 '시장격리'라고 합니다.",
+     "vi": "Rút gạo khỏi thị trường như vậy gọi là 'cách ly thị trường'.",
+     "facts": [
+      "f14"
+     ]
+    },
+    {
+     "id": "s02-17",
+     "text": "세 번째는 그다음 해에 벌어졌습니다.",
+     "vi": "Chuyện thứ ba xảy ra vào năm sau đó.",
+     "facts": []
+    },
+    {
+     "id": "s02-18",
+     "text": "남는 쌀을 거둬들였는데, 이듬해 쌀값이 치솟았어요.",
+     "vi": "Đã rút gạo dư đi, thì năm sau giá gạo vọt lên.",
+     "facts": [
+      "f11",
+      "f12"
+     ]
+    },
+    {
+     "id": "s02-19",
+     "text": "2025년 10월 초, 20kg 한 포대가 6만 8,435원.",
+     "tts": "이천이십오 년 시월 초, 이십 킬로그램 한 포대가 육만 팔천사백삼십오 원.",
+     "vi": "Đầu tháng 10/2025, bao 20kg giá 68.435 won.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s02-20",
+     "text": "한 가마로 치면 27만 3,740원이었습니다.",
+     "tts": "한 가마로 치면 이십칠만 삼천칠백사십 원이었습니다.",
+     "vi": "Quy ra một 가마 (80kg) là 273.740 won.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s02-21",
+     "text": "1년 전보다 29.2%나 오른 값이었죠.",
+     "tts": "일 년 전보다 이십구 점 이 퍼센트나 오른 값이었죠.",
+     "vi": "Cao hơn một năm trước tới 29,2%.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s02-22",
+     "text": "덜 먹고, 남아서 사들이고, 그런데 값은 뛰고.",
+     "vi": "Ăn ít đi, dư nên mua vào, vậy mà giá lại tăng.",
+     "facts": []
+    },
+    {
+     "id": "s02-23",
+     "text": "이 세 가지가 오늘 이야기의 실마리입니다.",
+     "vi": "Ba chuyện này là đầu mối của câu chuyện hôm nay.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "character",
+   "chapter": "순례 할머니의 쌀독",
+   "lines": [
+    {
+     "id": "s03-01",
+     "text": "여기서 한 분을 소개하겠습니다.",
+     "vi": "Xin giới thiệu một người.",
+     "facts": []
+    },
+    {
+     "id": "s03-02",
+     "text": "오순례 할머니, 올해 일흔둘이에요.",
+     "vi": "Bà Oh Sun-rye, năm nay 72 tuổi.",
+     "facts": []
+    },
+    {
+     "id": "s03-03",
+     "text": "여러 사례를 모아 만든 가상의 인물입니다.",
+     "vi": "Đây là nhân vật hư cấu, ghép từ nhiều trường hợp.",
+     "facts": []
+    },
+    {
+     "id": "s03-04",
+     "text": "순례 할머니는 호남 들녘 마을에서 자랐어요.",
+     "vi": "Bà Sun-rye lớn lên ở một làng đồng bằng vùng Honam.",
+     "facts": []
+    },
+    {
+     "id": "s03-05",
+     "text": "가을걷이가 끝나면 마당에 볏가마니가 쌓였죠.",
+     "vi": "Gặt xong mùa thu, bao thóc chất đầy sân.",
+     "facts": []
+    },
+    {
+     "id": "s03-06",
+     "text": "방앗간에서 막 찧어 온 쌀은 냄새부터 달랐습니다.",
+     "vi": "Gạo vừa xay ở cối xay về, mùi đã khác hẳn.",
+     "facts": []
+    },
+    {
+     "id": "s03-07",
+     "text": "부엌 한쪽엔 커다란 쌀독이 있었어요.",
+     "vi": "Góc bếp có một chum gạo lớn.",
+     "facts": []
+    },
+    {
+     "id": "s03-08",
+     "text": "어머니는 바가지로 쌀을 퍼 담으며 말씀하셨죠.",
+     "vi": "Mẹ vừa lấy gáo múc gạo vừa nói.",
+     "facts": []
+    },
+    {
+     "id": "s03-09",
+     "text": "\"쌀독이 차 있으면 겨울이 안 무섭다.\"",
+     "vi": "\"Chum gạo đầy thì chẳng sợ mùa đông.\"",
+     "facts": []
+    },
+    {
+     "id": "s03-10",
+     "text": "쌀 한 가마는 곧 살림 밑천이었습니다.",
+     "vi": "Một 가마 gạo chính là vốn liếng của cả nhà.",
+     "facts": []
+    },
+    {
+     "id": "s03-11",
+     "text": "한 가마는 80kg, 요즘 포대로 네 포대예요.",
+     "tts": "한 가마는 팔십 킬로그램, 요즘 포대로 네 포대예요.",
+     "vi": "Một 가마 là 80kg, bằng bốn bao bây giờ.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s03-12",
+     "text": "기억하시는 분이 많을 겁니다.",
+     "vi": "Chắc nhiều bác còn nhớ.",
+     "facts": []
+    },
+    {
+     "id": "s03-13",
+     "text": "지금 순례 할머니는 할아버지와 둘이 삽니다.",
+     "vi": "Giờ bà Sun-rye sống hai người với ông.",
+     "facts": []
+    },
+    {
+     "id": "s03-14",
+     "text": "아침은 빵이나 떡으로 때우는 날이 많고요.",
+     "vi": "Bữa sáng thường ăn tạm bánh mì hay bánh gạo.",
+     "facts": []
+    },
+    {
+     "id": "s03-15",
+     "text": "저녁에도 밥은 반 공기면 됩니다.",
+     "vi": "Bữa tối cũng chỉ nửa bát cơm là đủ.",
+     "facts": []
+    },
+    {
+     "id": "s03-16",
+     "text": "20kg 한 포대를 사면 두세 달은 먹어요.",
+     "tts": "이십 킬로그램 한 포대를 사면 두세 달은 먹어요.",
+     "vi": "Mua một bao 20kg thì ăn được hai, ba tháng.",
+     "facts": [
+      "f57",
+      "f05"
+     ]
+    },
+    {
+     "id": "s03-17",
+     "text": "고향엔 아직 벼농사를 짓는 남동생이 있습니다.",
+     "vi": "Ở quê bà vẫn còn người em trai trồng lúa.",
+     "facts": []
+    },
+    {
+     "id": "s03-18",
+     "text": "그런데 지난달, 마트 쌀 매대 앞에서 멈춰 섰어요.",
+     "vi": "Thế mà tháng trước, bà khựng lại trước kệ gạo ở siêu thị.",
+     "facts": []
+    },
+    {
+     "id": "s03-19",
+     "text": "가격표엔 6만 3,380원.",
+     "tts": "가격표엔 육만 삼천삼백팔십 원.",
+     "vi": "Bảng giá ghi 63.380 won.",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s03-20",
+     "text": "\"둘이 먹는 쌀인데, 이렇게 비쌀 일인가.\"",
+     "vi": "\"Gạo hai người ăn thôi, sao lại đắt thế này.\"",
+     "facts": []
+    },
+    {
+     "id": "s03-21",
+     "text": "그날 저녁, 남동생에게 전화가 왔습니다.",
+     "vi": "Tối hôm đó, em trai gọi điện.",
+     "facts": []
+    },
+    {
+     "id": "s03-22",
+     "text": "\"누님, 쌀값이 이제야 좀 제값을 받는 거예요.\"",
+     "vi": "\"Chị ơi, giá gạo giờ mới được đúng giá một chút đấy.\"",
+     "facts": []
+    },
+    {
+     "id": "s03-23",
+     "text": "같은 쌀 한 포대를 두고, 누나는 비싸다 하고,",
+     "vi": "Cùng một bao gạo, chị thì bảo đắt,",
+     "facts": []
+    },
+    {
+     "id": "s03-24",
+     "text": "동생은 이제야 제값이라 합니다.",
+     "vi": "em thì bảo giờ mới đúng giá.",
+     "facts": []
+    },
+    {
+     "id": "s03-25",
+     "text": "누구 말이 맞을까요? 오늘 끝에서 다시 만나겠습니다.",
+     "vi": "Ai nói đúng? Cuối video ta sẽ gặp lại.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "term",
+   "chapter": "쌀값 받침대",
+   "lines": [
+    {
+     "id": "s04-01",
+     "text": "본론에 앞서 이름 하나를 붙여 두겠습니다.",
+     "vi": "Trước khi vào chuyện chính, xin đặt một cái tên.",
+     "facts": []
+    },
+    {
+     "id": "s04-02",
+     "text": "보통 물건이 남으면 값이 내려가죠.",
+     "vi": "Thường hàng dư thì giá xuống.",
+     "facts": []
+    },
+    {
+     "id": "s04-03",
+     "text": "배추가 많이 나면 배춧값이 떨어지는 것처럼요.",
+     "vi": "Như cải thảo được mùa thì giá cải giảm.",
+     "facts": []
+    },
+    {
+     "id": "s04-04",
+     "text": "그런데 쌀값 밑에는 단단한 받침이 하나 괴어 있습니다.",
+     "vi": "Nhưng dưới giá gạo có một cái đế đỡ chắc chắn.",
+     "facts": []
+    },
+    {
+     "id": "s04-05",
+     "text": "값이 좀 내려간다 싶으면, 정부가 남는 쌀을 사들여요.",
+     "vi": "Hễ giá có vẻ xuống, chính phủ mua phần gạo dư.",
+     "facts": [
+      "f15",
+      "f26"
+     ]
+    },
+    {
+     "id": "s04-06",
+     "text": "시장에 도는 쌀이 줄어드니, 값이 다시 올라옵니다.",
+     "vi": "Gạo lưu thông trên thị trường ít đi nên giá lại lên.",
+     "facts": [
+      "f12",
+      "f15"
+     ]
+    },
+    {
+     "id": "s04-07",
+     "text": "오늘은 이걸 '쌀값 받침대'라고 부르겠습니다.",
+     "vi": "Hôm nay ta gọi nó là 'cái đế đỡ giá gạo'.",
+     "facts": []
+    },
+    {
+     "id": "s04-08",
+     "text": "농사짓는 분들을 지키려고 괴어 놓은 받침대예요.",
+     "vi": "Đó là cái đế đỡ kê vào để bảo vệ người làm nông.",
+     "facts": []
+    },
+    {
+     "id": "s04-09",
+     "text": "이 받침대가 있어 벼농사가 버텨 왔습니다.",
+     "vi": "Nhờ cái đế đỡ này mà nghề trồng lúa trụ được.",
+     "facts": []
+    },
+    {
+     "id": "s04-10",
+     "text": "그런데 받침대가 높아지면, 그 값은 우리 장바구니가 치르죠.",
+     "vi": "Nhưng đế đỡ cao lên thì giỏ đi chợ của ta phải trả giá.",
+     "facts": []
+    },
+    {
+     "id": "s04-11",
+     "text": "아무도 잘못하지 않았는데, 받침대는 조금씩 높아졌습니다.",
+     "vi": "Không ai làm sai, vậy mà đế đỡ cứ cao dần.",
+     "facts": []
+    },
+    {
+     "id": "s04-12",
+     "text": "쌀값 받침대를 밀어 올린 톱니바퀴는 세 개입니다.",
+     "vi": "Có ba bánh răng đã đẩy cái đế đỡ giá gạo lên.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "point",
+   "chapter": "첫째, 넉넉히 사들인 쌀",
+   "lines": [
+    {
+     "id": "s05-01",
+     "text": "첫째, 정부가 넉넉히 사들인 쌀입니다.",
+     "vi": "Thứ nhất, gạo chính phủ mua vào rộng tay.",
+     "facts": []
+    },
+    {
+     "id": "s05-02",
+     "text": "이야기는 2022년 가을로 거슬러 올라갑니다.",
+     "tts": "이야기는 이천이십이 년 가을로 거슬러 올라갑니다.",
+     "vi": "Câu chuyện bắt đầu từ mùa thu 2022.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s05-03",
+     "text": "그해 9월, 산지 쌀값이 1년 새 24.8% 떨어졌어요.",
+     "tts": "그해 구월, 산지 쌀값이 일 년 새 이십사 점 팔 퍼센트 떨어졌어요.",
+     "vi": "Tháng 9 năm đó, giá gạo tại vùng sản xuất giảm 24,8% trong một năm.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s05-04",
+     "text": "20kg에 4만 1,185원까지 내려갔죠.",
+     "tts": "이십 킬로그램에 사만 천백팔십오 원까지 내려갔죠.",
+     "vi": "Xuống còn 41.185 won/20kg.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s05-05",
+     "text": "45년 만에 가장 큰 폭락이었습니다.",
+     "tts": "사십오 년 만에 가장 큰 폭락이었습니다.",
+     "vi": "Đợt giảm mạnh nhất trong 45 năm.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s05-06",
+     "text": "벼농사 짓는 분들 속이 새카맣게 탔죠.",
+     "vi": "Người trồng lúa lòng như lửa đốt.",
+     "facts": []
+    },
+    {
+     "id": "s05-07",
+     "text": "정부는 그해 역대 가장 많은 45만 톤을 시장에서 거둬들였어요.",
+     "tts": "정부는 그해 역대 가장 많은 사십오만 톤을 시장에서 거둬들였어요.",
+     "vi": "Năm đó chính phủ rút 450 nghìn tấn khỏi thị trường, nhiều nhất từ trước tới nay.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s05-08",
+     "text": "비상용으로 사 두는 공공비축미 45만 톤까지 합치면,",
+     "tts": "비상용으로 사 두는 공공비축미 사십오만 톤까지 합치면,",
+     "vi": "Cộng cả 450 nghìn tấn gạo dự trữ công mua để phòng khi khẩn cấp,",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s05-09",
+     "text": "그해 가을에만 90만 톤이 시장에서 빠졌습니다.",
+     "tts": "그해 가을에만 구십만 톤이 시장에서 빠졌습니다.",
+     "vi": "riêng mùa thu năm đó 900 nghìn tấn bị rút khỏi thị trường.",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s05-10",
+     "text": "20kg 포대로 치면 4,500만 포대예요.",
+     "tts": "이십 킬로그램 포대로 치면 사천오백만 포대예요.",
+     "vi": "Quy ra bao 20kg là 45 triệu bao.",
+     "facts": [
+      "f83"
+     ]
+    },
+    {
+     "id": "s05-11",
+     "text": "2024년 가을에도 쌀이 남았죠.",
+     "tts": "이천이십사 년 가을에도 쌀이 남았죠.",
+     "vi": "Mùa thu 2024 gạo lại dư.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s05-12",
+     "text": "앞서 말씀드렸듯, 정부는 남는 양의 4.7배쯤을 거둬들였습니다.",
+     "tts": "앞서 말씀드렸듯, 정부는 남는 양의 사 점 칠 배쯤을 거둬들였습니다.",
+     "vi": "Như đã nói, chính phủ rút khoảng 4,7 lần phần dư.",
+     "facts": [
+      "f70"
+     ]
+    },
+    {
+     "id": "s05-13",
+     "text": "그해 11월 15일, 정부가 격리 방침을 발표했어요.",
+     "tts": "그해 십일월 십오일, 정부가 격리 방침을 발표했어요.",
+     "vi": "Ngày 15/11 năm đó, chính phủ công bố chủ trương cách ly.",
+     "facts": [
+      "f15"
+     ]
+    },
+    {
+     "id": "s05-14",
+     "text": "그러자 내리막이던 햅쌀값이 곧바로 고개를 들었습니다.",
+     "vi": "Lập tức giá gạo mới đang đi xuống ngóc đầu dậy.",
+     "facts": [
+      "f15"
+     ]
+    },
+    {
+     "id": "s05-15",
+     "text": "여기서 꼭 짚을 게 하나 있습니다.",
+     "vi": "Có một điều phải nói rõ ở đây.",
+     "facts": []
+    },
+    {
+     "id": "s05-16",
+     "text": "그해 가을엔 집중호우와 더위로 병충해가 늘어, 수확이 줄었어요.",
+     "vi": "Mùa thu năm đó mưa lớn và nắng nóng làm sâu bệnh tăng, thu hoạch giảm.",
+     "facts": [
+      "f76"
+     ]
+    },
+    {
+     "id": "s05-17",
+     "text": "정부도 쌀 사정이 빠듯할 거라고 내다봤습니다.",
+     "vi": "Chính phủ cũng dự báo nguồn cung gạo sẽ eo hẹp.",
+     "facts": [
+      "f77"
+     ]
+    },
+    {
+     "id": "s05-18",
+     "text": "그래도 농가 소득을 지키려고, 쌀값 반등을 목표로 삼았죠.",
+     "vi": "Dù vậy, để giữ thu nhập nông dân, họ đặt mục tiêu kéo giá gạo lên.",
+     "facts": [
+      "f77"
+     ]
+    },
+    {
+     "id": "s05-19",
+     "text": "몰래 한 일도 아니었어요. 남는 양보다 더 거둬들인다고 스스로 밝혔으니까요.",
+     "vi": "Đó không phải việc lén lút: chính họ nói sẽ cách ly nhiều hơn phần dư.",
+     "facts": [
+      "f77"
+     ]
+    },
+    {
+     "id": "s05-20",
+     "text": "문제는 그다음이었습니다.",
+     "vi": "Vấn đề là chuyện sau đó.",
+     "facts": []
+    },
+    {
+     "id": "s05-21",
+     "text": "정부 창고로 쌀이 들어가니, 산지 업체 창고가 비었어요.",
+     "vi": "Gạo vào kho nhà nước, kho của các doanh nghiệp ở vùng sản xuất trống trơn.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s05-22",
+     "text": "이듬해 몇 달 사이, 시장에 풀 쌀이 모자라기 시작했죠.",
+     "vi": "Mấy tháng của năm sau, gạo để bán ra bắt đầu thiếu.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s05-23",
+     "text": "그래서 10월 초, 한 포대가 6만 8,435원까지 간 겁니다.",
+     "tts": "그래서 시월 초, 한 포대가 육만 팔천사백삼십오 원까지 간 겁니다.",
+     "vi": "Vì vậy đầu tháng 10, một bao lên tới 68.435 won.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s05-24",
+     "text": "정부는 부랴부랴 창고 쌀을 업체들에 빌려줬습니다.",
+     "vi": "Chính phủ vội vàng cho các doanh nghiệp mượn gạo trong kho.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s05-25",
+     "text": "작년과 올해 합쳐서 약 15만 5천 톤이에요.",
+     "tts": "작년과 올해 합쳐서 약 십오만 오천 톤이에요.",
+     "vi": "Năm ngoái và năm nay cộng lại khoảng 155 nghìn tấn.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s05-26",
+     "text": "작년 쌀 10만 톤도 거둬들이려다, 값이 뛰자 보류했고요.",
+     "tts": "작년 쌀 십만 톤도 거둬들이려다, 값이 뛰자 보류했고요.",
+     "vi": "Định rút thêm 100 nghìn tấn gạo vụ năm ngoái, nhưng giá tăng nên hoãn.",
+     "facts": [
+      "f62"
+     ]
+    },
+    {
+     "id": "s05-27",
+     "text": "사들인 쌀이 창고에 묶인 사이, 시장엔 쌀이 모자랐던 셈이죠.",
+     "vi": "Trong lúc gạo đã mua nằm trong kho, thị trường lại thiếu gạo.",
+     "facts": [
+      "f12",
+      "f21"
+     ]
+    },
+    {
+     "id": "s05-28",
+     "text": "고비를 넘긴 뒤에도, 값은 예전으로 돌아가지 않았습니다.",
+     "vi": "Qua đỉnh rồi, giá vẫn không trở lại như trước.",
+     "facts": [
+      "f66",
+      "f07"
+     ]
+    },
+    {
+     "id": "s05-29",
+     "text": "작년 11월부터 올봄까지 6만 2천~6만 3천 원 안팎에 머물렀어요.",
+     "tts": "작년 십일월부터 올봄까지 육만 이천에서 육만 삼천 원 안팎에 머물렀어요.",
+     "vi": "Từ tháng 11 năm ngoái đến mùa xuân năm nay, giá đứng quanh 62-63 nghìn won.",
+     "facts": [
+      "f66"
+     ]
+    },
+    {
+     "id": "s05-30",
+     "text": "이게 쌀값 받침대의 첫 번째 톱니예요.",
+     "vi": "Đó là bánh răng thứ nhất của cái đế đỡ giá gạo.",
+     "facts": []
+    },
+    {
+     "id": "s05-31",
+     "text": "그런데 사들인 쌀만이 아닙니다.",
+     "vi": "Nhưng không chỉ gạo mua vào.",
+     "facts": []
+    },
+    {
+     "id": "s05-32",
+     "text": "벼를 심는 논도 해마다 줄고 있거든요.",
+     "vi": "Ruộng trồng lúa cũng giảm đi mỗi năm.",
+     "facts": [
+      "f18"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "point",
+   "chapter": "둘째, 줄여 온 논",
+   "lines": [
+    {
+     "id": "s06-01",
+     "text": "둘째, 일부러 줄여 온 논입니다.",
+     "vi": "Thứ hai, ruộng lúa được chủ động thu hẹp.",
+     "facts": []
+    },
+    {
+     "id": "s06-02",
+     "text": "쌀이 남으니, 정부는 벼를 덜 심도록 이끌어 왔어요.",
+     "vi": "Gạo dư nên chính phủ hướng nông dân trồng ít lúa đi.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s06-03",
+     "text": "논에 벼 대신 다른 작물을 심으면 직불금을 주는 거죠.",
+     "vi": "Ruộng nào trồng cây khác thay lúa thì được trợ cấp trực tiếp.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s06-04",
+     "text": "그 예산이 작년 2,440억 원에서",
+     "tts": "그 예산이 작년 이천사백사십억 원에서",
+     "vi": "Ngân sách đó từ 244 tỷ won năm ngoái",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s06-05",
+     "text": "올해 4,196억 원으로 크게 늘었어요.",
+     "tts": "올해 사천백구십육억 원으로 크게 늘었어요.",
+     "vi": "tăng mạnh lên 419,6 tỷ won năm nay.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s06-06",
+     "text": "올해 벼를 심은 논은 67만 ha.",
+     "tts": "올해 벼를 심은 논은 육십칠만 헥타르.",
+     "vi": "Diện tích lúa năm nay là 670 nghìn ha.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s06-07",
+     "text": "1년 새 7,500ha가 줄었습니다.",
+     "tts": "일 년 새 칠천오백 헥타르가 줄었습니다.",
+     "vi": "Giảm 7.500 ha trong một năm.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s06-08",
+     "text": "올해 쌀은 350만 8천 톤 났어요.",
+     "tts": "올해 쌀은 삼백오십만 팔천 톤 났어요.",
+     "vi": "Năm nay thu được 3,508 triệu tấn gạo.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s06-09",
+     "text": "앞서 말씀드린 대로, 6년 만에 가장 적은 양입니다.",
+     "tts": "앞서 말씀드린 대로, 육 년 만에 가장 적은 양입니다.",
+     "vi": "Như đã nói, ít nhất trong 6 năm.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s06-10",
+     "text": "그래도 먹을 양보다 6만 톤쯤 남습니다.",
+     "tts": "그래도 먹을 양보다 육만 톤쯤 남습니다.",
+     "vi": "Dù vậy vẫn dư khoảng 60 nghìn tấn so với nhu cầu.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s06-11",
+     "text": "10월 정부 추산으론 전체 수확의 1.9%였어요.",
+     "tts": "시월 정부 추산으론 전체 수확의 일 점 구 퍼센트였어요.",
+     "vi": "Theo ước tính tháng 10 của chính phủ, phần dư là 1,9% sản lượng.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s06-12",
+     "text": "백 포대 가운데 두 포대 꼴로 남는 셈이죠.",
+     "vi": "Tức là khoảng hai bao trên một trăm bao bị dư.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s06-13",
+     "text": "그런데 올가을 정부는 공공비축미로 40만 톤을 사들입니다.",
+     "tts": "그런데 올가을 정부는 공공비축미로 사십만 톤을 사들입니다.",
+     "vi": "Thế mà mùa thu này chính phủ mua 400 nghìn tấn làm gạo dự trữ công.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s06-14",
+     "text": "여기에 하나가 더 얹힙니다.",
+     "vi": "Còn thêm một chuyện nữa.",
+     "facts": []
+    },
+    {
+     "id": "s06-15",
+     "text": "앞서 정부가 창고 쌀을 빌려줬다고 했죠.",
+     "vi": "Lúc nãy đã nói chính phủ cho mượn gạo trong kho.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s06-16",
+     "text": "빌려준 쌀은 올해 햅쌀로 돌려받습니다.",
+     "vi": "Gạo cho mượn sẽ được trả lại bằng gạo mới năm nay.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s06-17",
+     "text": "아직 돌려받을 양이 12만 톤이에요.",
+     "tts": "아직 돌려받을 양이 십이만 톤이에요.",
+     "vi": "Lượng còn phải trả là 120 nghìn tấn.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s06-18",
+     "text": "20kg 포대로 600만 포대 분량입니다.",
+     "tts": "이십 킬로그램 포대로 육백만 포대 분량입니다.",
+     "vi": "Tương đương 6 triệu bao 20kg.",
+     "facts": [
+      "f84"
+     ]
+    },
+    {
+     "id": "s06-19",
+     "text": "업체들은 이걸 갚으려고 햅쌀을 더 사 모아야 하죠.",
+     "vi": "Các doanh nghiệp phải gom thêm gạo mới để trả.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s06-20",
+     "text": "묵은쌀 재고도 곧 대부분 바닥날 거라고 하고요.",
+     "vi": "Tồn kho gạo cũ cũng được dự báo sắp cạn gần hết.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s06-21",
+     "text": "농촌경제연구원도 이것들을 쌀값을 받치는 힘으로 꼽았습니다.",
+     "vi": "Viện Kinh tế Nông thôn Hàn Quốc cũng coi những điều này là lực đỡ giá gạo.",
+     "facts": [
+      "f23",
+      "f80"
+     ]
+    },
+    {
+     "id": "s06-22",
+     "text": "빌려줄 땐 값을 누르고, 돌려받을 땐 값을 받치는 셈이에요.",
+     "vi": "Lúc cho mượn thì đè giá xuống, lúc lấy lại thì đỡ giá lên.",
+     "facts": [
+      "f21",
+      "f23"
+     ]
+    },
+    {
+     "id": "s06-23",
+     "text": "논은 줄고, 갚을 쌀은 남았으니,",
+     "vi": "Ruộng thì ít đi, gạo phải trả vẫn còn,",
+     "facts": []
+    },
+    {
+     "id": "s06-24",
+     "text": "쌀값 받침대가 한 칸 더 올라간 겁니다.",
+     "vi": "nên cái đế đỡ giá gạo được nâng thêm một nấc.",
+     "facts": []
+    },
+    {
+     "id": "s06-25",
+     "text": "이게 두 번째 톱니예요.",
+     "vi": "Đó là bánh răng thứ hai.",
+     "facts": []
+    },
+    {
+     "id": "s06-26",
+     "text": "그리고 세 번째 톱니는, 이제 법에 적혔습니다.",
+     "vi": "Còn bánh răng thứ ba thì giờ đã được ghi vào luật.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "point",
+   "chapter": "셋째, 법이 된 받침대",
+   "lines": [
+    {
+     "id": "s07-01",
+     "text": "셋째, 법으로 굳어진 받침대입니다.",
+     "vi": "Thứ ba, cái đế đỡ đã thành luật.",
+     "facts": []
+    },
+    {
+     "id": "s07-02",
+     "text": "양곡관리법, 줄여서 양곡법이라고 하죠.",
+     "vi": "Luật Quản lý Lương thực, gọi tắt là luật lương thực.",
+     "facts": []
+    },
+    {
+     "id": "s07-03",
+     "text": "이 법을 두고 몇 년 동안 다툼이 이어졌어요.",
+     "vi": "Quanh luật này đã tranh cãi suốt mấy năm.",
+     "facts": [
+      "f28",
+      "f29",
+      "f30"
+     ]
+    },
+    {
+     "id": "s07-04",
+     "text": "2023년, 이런 개정안이 나왔습니다.",
+     "tts": "이천이십삼 년, 이런 개정안이 나왔습니다.",
+     "vi": "Năm 2023 có một dự luật sửa đổi như sau.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s07-05",
+     "text": "쌀이 3% 이상 남거나, 값이 5% 이상 떨어지면,",
+     "tts": "쌀이 삼 퍼센트 이상 남거나, 값이 오 퍼센트 이상 떨어지면,",
+     "vi": "Nếu gạo dư từ 3% trở lên, hoặc giá giảm từ 5% trở lên,",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s07-06",
+     "text": "남는 쌀을 정부가 꼭 사들여야 한다는 내용이었죠.",
+     "vi": "thì chính phủ bắt buộc phải mua phần gạo dư.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s07-07",
+     "text": "그해 4월, 대통령이 첫 거부권을 써서 막았습니다.",
+     "tts": "그해 사월, 대통령이 첫 거부권을 써서 막았습니다.",
+     "vi": "Tháng 4 năm đó, Tổng thống dùng quyền phủ quyết lần đầu để chặn lại.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s07-08",
+     "text": "대통령실은 \"밑 빠진 독에 세금 붓기\"나 다름없다며 반대했죠.",
+     "vi": "Văn phòng Tổng thống phản đối, gọi đó chẳng khác gì đổ tiền thuế vào chum thủng đáy.",
+     "facts": [
+      "f82"
+     ]
+    },
+    {
+     "id": "s07-09",
+     "text": "그 뒤로도 한 번 더, 모두 두 차례 거부권에 막혔고요.",
+     "vi": "Sau đó còn bị chặn thêm một lần nữa, tổng cộng hai lần bị phủ quyết.",
+     "facts": [
+      "f79"
+     ]
+    },
+    {
+     "id": "s07-10",
+     "text": "그러다 2025년 8월 4일, 국회를 다시 통과했어요.",
+     "tts": "그러다 이천이십오 년 팔월 사일, 국회를 다시 통과했어요.",
+     "vi": "Rồi ngày 4/8/2025, luật lại được Quốc hội thông qua.",
+     "facts": [
+      "f30"
+     ]
+    },
+    {
+     "id": "s07-11",
+     "text": "찬성이 205명이었습니다.",
+     "tts": "찬성이 이백오 명이었습니다.",
+     "vi": "Với 205 phiếu thuận.",
+     "facts": [
+      "f30"
+     ]
+    },
+    {
+     "id": "s07-12",
+     "text": "정부 추산으론 드는 돈도 크게 줄었다고 해요.",
+     "vi": "Theo ước tính của chính phủ, chi phí cũng giảm mạnh.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s07-13",
+     "text": "예전 안의 1조 4천억 원에서, 2천억 원가량으로요.",
+     "tts": "예전 안의 일조 사천억 원에서, 이천억 원가량으로요.",
+     "vi": "Từ 1,4 nghìn tỷ won của bản cũ xuống khoảng 200 tỷ won.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s07-14",
+     "text": "그리고 올해 8월 27일, 이 법이 시행됐습니다.",
+     "tts": "그리고 올해 팔월 이십칠일, 이 법이 시행됐습니다.",
+     "vi": "Và ngày 27/8 năm nay, luật có hiệu lực.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s07-15",
+     "text": "이제는 쌀이 3% 이상 남거나,",
+     "tts": "이제는 쌀이 삼 퍼센트 이상 남거나,",
+     "vi": "Giờ đây, nếu gạo dư từ 3% trở lên,",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s07-16",
+     "text": "단경기 값이 평년보다 5% 이상 떨어지면,",
+     "tts": "단경기 값이 평년보다 오 퍼센트 이상 떨어지면,",
+     "vi": "hoặc giá mùa giáp hạt thấp hơn bình quân từ 5% trở lên,",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s07-17",
+     "text": "정부가 반드시 대책을 내야 합니다.",
+     "vi": "thì chính phủ bắt buộc phải có biện pháp.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s07-18",
+     "text": "단경기는 햅쌀이 나오기 전, 7월에서 9월 사이예요.",
+     "tts": "단경기는 햅쌀이 나오기 전, 칠월에서 구월 사이예요.",
+     "vi": "Giáp hạt là thời gian trước khi có gạo mới, từ tháng 7 đến tháng 9.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s07-19",
+     "text": "대책은 사들이는 것일 수도, 다른 방법일 수도 있어요.",
+     "vi": "Biện pháp có thể là mua vào, cũng có thể là cách khác.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s07-20",
+     "text": "예전엔 '나설 수도 있다'였다면, 이젠 '나서야 한다'가 된 거죠.",
+     "vi": "Trước kia là 'có thể ra tay', giờ thành 'phải ra tay'.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s07-21",
+     "text": "올해 남는 양은 1.9%라, 아직 그 선 아래입니다.",
+     "tts": "올해 남는 양은 일 점 구 퍼센트라, 아직 그 선 아래입니다.",
+     "vi": "Năm nay lượng dư là 1,9%, vẫn dưới ngưỡng đó.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s07-22",
+     "text": "그래도 쌀을 사고파는 사람들은 압니다.",
+     "vi": "Dù vậy người mua bán gạo đều biết.",
+     "facts": []
+    },
+    {
+     "id": "s07-23",
+     "text": "값이 너무 떨어지면 정부가 나선다는 걸요.",
+     "vi": "Giá mà xuống quá thì chính phủ sẽ ra tay.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s07-24",
+     "text": "받침대가 법에 적히면서, 쌀값이 내려갈 바닥도 그만큼 단단해졌습니다.",
+     "vi": "Đế đỡ được ghi vào luật, nên sàn giá gạo cũng vững hơn.",
+     "facts": []
+    },
+    {
+     "id": "s07-25",
+     "text": "이게 쌀값 받침대의 세 번째 톱니입니다.",
+     "vi": "Đó là bánh răng thứ ba của cái đế đỡ giá gạo.",
+     "facts": []
+    },
+    {
+     "id": "s07-26",
+     "text": "그럼 받침대가 높아진 덕에, 누가 웃고 있을까요?",
+     "vi": "Vậy nhờ đế đỡ cao lên, ai đang cười?",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "twist",
+   "chapter": "농민은 웃고 있나",
+   "lines": [
+    {
+     "id": "s08-01",
+     "text": "그런데 여기서 이야기가 뒤집힙니다.",
+     "vi": "Nhưng ở đây câu chuyện lật ngược.",
+     "facts": []
+    },
+    {
+     "id": "s08-02",
+     "text": "값이 올랐으니 벼농사 짓는 분들은 웃었을 것 같지요.",
+     "vi": "Giá lên thì chắc người trồng lúa vui lắm.",
+     "facts": []
+    },
+    {
+     "id": "s08-03",
+     "text": "우리 농가 97만 곳 가운데 49만 곳이 벼를 기릅니다.",
+     "tts": "우리 농가 구십칠만 곳 가운데 사십구만 곳이 벼를 기릅니다.",
+     "vi": "Trong 970 nghìn hộ nông dân, 490 nghìn hộ trồng lúa.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s08-04",
+     "text": "절반이 넘죠.",
+     "vi": "Hơn một nửa.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s08-05",
+     "text": "지난 20년 동안 직장인 평균 임금은 약 2배가 됐어요.",
+     "tts": "지난 이십 년 동안 직장인 평균 임금은 약 두 배가 됐어요.",
+     "vi": "20 năm qua lương bình quân của người làm công tăng khoảng gấp đôi.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s08-06",
+     "text": "같은 기간 산지 쌀값은 1.3배, 34.8% 오르는 데 그쳤습니다.",
+     "tts": "같은 기간 산지 쌀값은 일 점 삼 배, 삼십사 점 팔 퍼센트 오르는 데 그쳤습니다.",
+     "vi": "Cùng kỳ, giá gạo tại vùng sản xuất chỉ tăng 1,3 lần, tức 34,8%.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s08-07",
+     "text": "쌀 20kg을 생산하는 데 든 돈은 작년에 3만 4천 원.",
+     "tts": "쌀 이십 킬로그램을 생산하는 데 든 돈은 작년에 삼만 사천 원.",
+     "vi": "Chi phí sản xuất 20kg gạo năm ngoái là 34.000 won.",
+     "facts": [
+      "f41"
+     ]
+    },
+    {
+     "id": "s08-08",
+     "text": "1년 새 3.2% 올랐어요.",
+     "tts": "일 년 새 삼 점 이 퍼센트 올랐어요.",
+     "vi": "Tăng 3,2% trong một năm.",
+     "facts": [
+      "f41"
+     ]
+    },
+    {
+     "id": "s08-09",
+     "text": "최근 5년 동안 생산비는 해마다 3.6%씩 늘었는데,",
+     "tts": "최근 오 년 동안 생산비는 해마다 삼 점 육 퍼센트씩 늘었는데,",
+     "vi": "5 năm qua chi phí sản xuất tăng bình quân 3,6% mỗi năm,",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s08-10",
+     "text": "산지 쌀값은 해마다 1%대 오르는 데 그쳤어요.",
+     "tts": "산지 쌀값은 해마다 일 퍼센트대 오르는 데 그쳤어요.",
+     "vi": "mà giá gạo tại vùng sản xuất mỗi năm chỉ tăng khoảng 1%.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s08-11",
+     "text": "게다가 올해는 가게 쌀값이 산지 값보다 더 올랐다는 보도도 있습니다.",
+     "vi": "Hơn nữa có tin năm nay giá bán lẻ còn tăng nhiều hơn giá tại vùng sản xuất.",
+     "facts": [
+      "f78",
+      "f05"
+     ]
+    },
+    {
+     "id": "s08-12",
+     "text": "받침대가 높아져도, 농민 손에 쥐어지는 몫은 생각만큼 크지 않은 거죠.",
+     "vi": "Đế đỡ có cao lên, phần đến tay nông dân cũng không lớn như ta nghĩ.",
+     "facts": [
+      "f39",
+      "f42"
+     ]
+    },
+    {
+     "id": "s08-13",
+     "text": "그사이 정부 창고와 장부엔 다른 숫자가 쌓이고 있었습니다.",
+     "vi": "Trong khi đó, kho và sổ sách của chính phủ lại chồng chất những con số khác.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "fair",
+   "chapter": "공정하게 보면",
+   "lines": [
+    {
+     "id": "s09-01",
+     "text": "공정하게 짚을 게 있습니다.",
+     "vi": "Có điều cần nói cho công bằng.",
+     "facts": []
+    },
+    {
+     "id": "s09-02",
+     "text": "먼저 '정치 쌀값'이라는 말이 있죠.",
+     "vi": "Trước hết, có cụm từ 'giá gạo chính trị'.",
+     "facts": []
+    },
+    {
+     "id": "s09-03",
+     "text": "농민 표를 의식해 정부가 너무 많이 샀다는 얘기예요.",
+     "vi": "Ý nói chính phủ vì phiếu bầu của nông dân mà mua quá nhiều.",
+     "facts": []
+    },
+    {
+     "id": "s09-04",
+     "text": "2024년만 보면 절반은 맞습니다.",
+     "tts": "이천이십사 년만 보면 절반은 맞습니다.",
+     "vi": "Riêng năm 2024 thì đúng một nửa.",
+     "facts": [
+      "f70"
+     ]
+    },
+    {
+     "id": "s09-05",
+     "text": "남는 양보다 훨씬 많이 사들였으니까요.",
+     "vi": "Vì đã mua nhiều hơn hẳn phần dư.",
+     "facts": [
+      "f70"
+     ]
+    },
+    {
+     "id": "s09-06",
+     "text": "다만 앞서 봤듯, 병충해로 수확이 준 해였고 목표는 농가 소득이었습니다.",
+     "vi": "Nhưng như đã thấy, đó là năm sâu bệnh làm giảm thu hoạch, và mục tiêu là thu nhập nông dân.",
+     "facts": [
+      "f76",
+      "f77"
+     ]
+    },
+    {
+     "id": "s09-07",
+     "text": "다음은 '세금 낭비'라는 말입니다.",
+     "vi": "Tiếp theo là chuyện 'lãng phí tiền thuế'.",
+     "facts": []
+    },
+    {
+     "id": "s09-08",
+     "text": "남는 쌀을 사서 창고에 묵히다 헐값에 판다는 거죠.",
+     "vi": "Ý nói mua gạo dư để lâu trong kho rồi bán rẻ.",
+     "facts": []
+    },
+    {
+     "id": "s09-09",
+     "text": "실제로 정부는 2021년산 쌀을 1kg에 2,677원에 사서,",
+     "tts": "실제로 정부는 이천이십일 년산 쌀을 일 킬로그램에 이천육백칠십칠 원에 사서,",
+     "vi": "Thực tế chính phủ mua gạo vụ 2021 giá 2.677 won/kg,",
+     "facts": [
+      "f48"
+     ]
+    },
+    {
+     "id": "s09-10",
+     "text": "가축 사료용으로 349원에 팔았어요.",
+     "tts": "가축 사료용으로 삼백사십구 원에 팔았어요.",
+     "vi": "rồi bán làm thức ăn gia súc giá 349 won.",
+     "facts": [
+      "f48"
+     ]
+    },
+    {
+     "id": "s09-11",
+     "text": "산 값의 13% 정도, 열에 하나 남짓 건진 셈입니다.",
+     "tts": "산 값의 십삼 퍼센트 정도, 열에 하나 남짓 건진 셈입니다.",
+     "vi": "Chỉ thu về khoảng 13% giá mua, hơn một phần mười.",
+     "facts": [
+      "f72"
+     ]
+    },
+    {
+     "id": "s09-12",
+     "text": "한 국회의원이 농식품부 자료로 따져 보니,",
+     "vi": "Một nghị sĩ Quốc hội tính từ số liệu của Bộ Nông nghiệp thì,",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s09-13",
+     "text": "이런 손실에 보관비까지 합쳐 1조 원 넘게 들었다고 합니다.",
+     "tts": "이런 손실에 보관비까지 합쳐 일조 원 넘게 들었다고 합니다.",
+     "vi": "khoản lỗ như vậy cộng chi phí bảo quản là hơn 1 nghìn tỷ won.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s09-14",
+     "text": "다만 창고 쌀이 모두 낭비는 아닙니다.",
+     "vi": "Nhưng gạo trong kho không phải toàn là lãng phí.",
+     "facts": []
+    },
+    {
+     "id": "s09-15",
+     "text": "흉년이나 비상시에 대비해 쌓아 둘 몫도 필요하니까요.",
+     "vi": "Vì cũng cần một phần tích trữ phòng mất mùa hay khẩn cấp.",
+     "facts": []
+    },
+    {
+     "id": "s09-16",
+     "text": "유엔식량농업기구는 우리나라에 80만 톤을 권했어요.",
+     "tts": "유엔식량농업기구는 우리나라에 팔십만 톤을 권했어요.",
+     "vi": "FAO khuyến nghị Hàn Quốc dự trữ 800 nghìn tấn.",
+     "facts": [
+      "f49"
+     ]
+    },
+    {
+     "id": "s09-17",
+     "text": "2024년 여름 정부 재고는 그 1.4배였습니다.",
+     "tts": "이천이십사 년 여름 정부 재고는 그 일 점 사 배였습니다.",
+     "vi": "Tồn kho nhà nước mùa hè 2024 gấp 1,4 lần mức đó.",
+     "facts": [
+      "f49"
+     ]
+    },
+    {
+     "id": "s09-18",
+     "text": "세 번째로, 수입쌀 탓이라는 말도 많이 들립니다.",
+     "vi": "Thứ ba, cũng hay nghe nói là tại gạo nhập khẩu.",
+     "facts": []
+    },
+    {
+     "id": "s09-19",
+     "text": "우리나라는 해마다 쌀 40만 8,700톤을 의무로 들여와요.",
+     "tts": "우리나라는 해마다 쌀 사십만 팔천칠백 톤을 의무로 들여와요.",
+     "vi": "Hàn Quốc mỗi năm phải nhập bắt buộc 408.700 tấn gạo.",
+     "facts": [
+      "f51"
+     ]
+    },
+    {
+     "id": "s09-20",
+     "text": "대신 그 밖의 수입쌀엔 513% 관세를 매겨 막고 있죠.",
+     "tts": "대신 그 밖의 수입쌀엔 오백십삼 퍼센트 관세를 매겨 막고 있죠.",
+     "vi": "Đổi lại, gạo nhập ngoài hạn ngạch bị đánh thuế 513% để chặn.",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s09-21",
+     "text": "수입쌀이 창고 부담을 보태는 건 맞지만, 뿌리는 우리가 덜 먹는 데 있습니다.",
+     "vi": "Gạo nhập có làm kho nặng thêm, nhưng gốc rễ là chúng ta ăn ít đi.",
+     "facts": [
+      "f01",
+      "f51"
+     ]
+    },
+    {
+     "id": "s09-22",
+     "text": "식당 공깃밥이 2천 원이 된 게 쌀값 탓이라는 말도 있죠.",
+     "tts": "식당 공깃밥이 이천 원이 된 게 쌀값 탓이라는 말도 있죠.",
+     "vi": "Cũng có người nói bát cơm thêm ở quán thành 2.000 won là tại giá gạo.",
+     "facts": [
+      "f46"
+     ]
+    },
+    {
+     "id": "s09-23",
+     "text": "그런데 공깃밥 한 그릇에 드는 쌀값은 약 284원이에요.",
+     "tts": "그런데 공깃밥 한 그릇에 드는 쌀값은 약 이백팔십사 원이에요.",
+     "vi": "Nhưng tiền gạo cho một bát cơm chỉ khoảng 284 won.",
+     "facts": [
+      "f43"
+     ]
+    },
+    {
+     "id": "s09-24",
+     "text": "서울 식당 455곳을 조사해 보니,",
+     "tts": "서울 식당 사백오십오 곳을 조사해 보니,",
+     "vi": "Khảo sát 455 quán ăn ở Seoul thì,",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s09-25",
+     "text": "열에 여덟 곳은 여전히 1,000원이었습니다.",
+     "tts": "열에 여덟 곳은 여전히 천 원이었습니다.",
+     "vi": "tám trên mười quán vẫn bán 1.000 won.",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s09-26",
+     "text": "2천 원 받는 곳은 열에 한 곳꼴이었고요.",
+     "tts": "이천 원 받는 곳은 열에 한 곳꼴이었고요.",
+     "vi": "Quán lấy 2.000 won chỉ khoảng một trên mười.",
+     "facts": [
+      "f46"
+     ]
+    },
+    {
+     "id": "s09-27",
+     "text": "공깃밥 값엔 쌀 말고도 일손과 가스, 가겟세가 함께 들어가죠.",
+     "vi": "Giá bát cơm còn gồm công làm, tiền ga, tiền thuê mặt bằng.",
+     "facts": []
+    },
+    {
+     "id": "s09-28",
+     "text": "마지막으로, 벼농사 짓는 쪽 이야기도 들어야 합니다.",
+     "vi": "Cuối cùng, cũng phải nghe phía người trồng lúa.",
+     "facts": []
+    },
+    {
+     "id": "s09-29",
+     "text": "2005년부터 작년까지 물가는 56.7% 올랐는데,",
+     "tts": "이천오 년부터 작년까지 물가는 오십육 점 칠 퍼센트 올랐는데,",
+     "vi": "Từ 2005 đến năm ngoái, vật giá tăng 56,7%,",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s09-30",
+     "text": "가게 쌀값은 45.7% 올랐어요. 물가보다 덜 오른 거죠.",
+     "tts": "가게 쌀값은 사십오 점 칠 퍼센트 올랐어요. 물가보다 덜 오른 거죠.",
+     "vi": "giá gạo bán lẻ tăng 45,7%, tăng chậm hơn vật giá.",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s09-31",
+     "text": "물가만큼 올랐다면 작년 쌀값은 20kg에 약 7만 2천 원,",
+     "tts": "물가만큼 올랐다면 작년 쌀값은 이십 킬로그램에 약 칠만 이천 원,",
+     "vi": "Nếu tăng theo vật giá thì gạo năm ngoái phải khoảng 72.000 won/20kg,",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s09-32",
+     "text": "실제 작년 평균은 5만 8,872원이었어요.",
+     "tts": "실제 작년 평균은 오만 팔천팔백칠십이 원이었어요.",
+     "vi": "thực tế trung bình năm ngoái là 58.872 won.",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s09-33",
+     "text": "농식품부 장관도 국회에서 이 계산을 들며,",
+     "vi": "Bộ trưởng Nông nghiệp cũng dẫn phép tính này ở Quốc hội,",
+     "facts": [
+      "f63"
+     ]
+    },
+    {
+     "id": "s09-34",
+     "text": "생산자로선 억울할 수 있는 값이라고 했죠.",
+     "vi": "và nói đó là mức giá người sản xuất có thể thấy oan ức.",
+     "facts": [
+      "f63"
+     ]
+    },
+    {
+     "id": "s09-35",
+     "text": "농민단체는 '밥 한 공기 300원'을 알맞은 값으로 꼽습니다.",
+     "tts": "농민단체는 '밥 한 공기 삼백 원'을 알맞은 값으로 꼽습니다.",
+     "vi": "Các hội nông dân cho rằng giá hợp lý là '300 won một bát cơm'.",
+     "facts": [
+      "f64"
+     ]
+    },
+    {
+     "id": "s09-36",
+     "text": "지금 쌀값으로 284원이니, 그 언저리까지 온 셈이에요.",
+     "tts": "지금 쌀값으로 이백팔십사 원이니, 그 언저리까지 온 셈이에요.",
+     "vi": "Giá gạo bây giờ là 284 won một bát, tức đã tới gần mức đó.",
+     "facts": [
+      "f43",
+      "f64"
+     ]
+    },
+    {
+     "id": "s09-37",
+     "text": "이웃 일본은 올봄 쌀 20kg이 약 16만 원이었어요.",
+     "tts": "이웃 일본은 올봄 쌀 이십 킬로그램이 약 십육만 원이었어요.",
+     "vi": "Ở nước láng giềng Nhật Bản, mùa xuân năm nay 20kg gạo khoảng 160 nghìn won.",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s09-38",
+     "text": "우리보다 2.5배 넘게 비싼 값이죠.",
+     "tts": "우리보다 이 점 오 배 넘게 비싼 값이죠.",
+     "vi": "Đắt hơn ta hơn 2,5 lần.",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s09-39",
+     "text": "받침대가 없었다면 더 쌌을지, 더 출렁였을지는 아무도 장담 못 합니다.",
+     "vi": "Không có đế đỡ thì giá rẻ hơn hay chao đảo hơn, không ai dám chắc.",
+     "facts": []
+    },
+    {
+     "id": "s09-40",
+     "text": "아무도 잘못하지 않았는데, 사는 쪽도 짓는 쪽도 억울한 겁니다.",
+     "vi": "Không ai làm sai, vậy mà cả người mua lẫn người trồng đều thấy thiệt.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "worry",
+   "chapter": "남은 걱정 두 가지",
+   "lines": [
+    {
+     "id": "s10-01",
+     "text": "그래도 남는 걱정이 두 가지 있습니다.",
+     "vi": "Dù vậy vẫn còn hai nỗi lo.",
+     "facts": []
+    },
+    {
+     "id": "s10-02",
+     "text": "하나는 계속 줄어드는 밥그릇입니다.",
+     "vi": "Một là bát cơm tiếp tục nhỏ đi.",
+     "facts": []
+    },
+    {
+     "id": "s10-03",
+     "text": "올해 8월, 집에서 먹은 쌀은 1년 전보다 5.7% 줄었어요.",
+     "tts": "올해 팔월, 집에서 먹은 쌀은 일 년 전보다 오 점 칠 퍼센트 줄었어요.",
+     "vi": "Tháng 8 năm nay, gạo các hộ ăn giảm 5,7% so với một năm trước.",
+     "facts": [
+      "f08"
+     ]
+    },
+    {
+     "id": "s10-04",
+     "text": "9월 가게 쌀 판매량은 10.4%나 줄었고요.",
+     "tts": "구월 가게 쌀 판매량은 십 점 사 퍼센트나 줄었고요.",
+     "vi": "Tháng 9, lượng gạo bán ở cửa hàng giảm tới 10,4%.",
+     "facts": [
+      "f09"
+     ]
+    },
+    {
+     "id": "s10-05",
+     "text": "덜 먹을수록 남는 쌀은 늘고,",
+     "vi": "Càng ăn ít thì gạo dư càng nhiều,",
+     "facts": []
+    },
+    {
+     "id": "s10-06",
+     "text": "받침대를 지키는 데 드는 돈도 커집니다.",
+     "vi": "và tiền để giữ cái đế đỡ cũng lớn lên.",
+     "facts": []
+    },
+    {
+     "id": "s10-07",
+     "text": "그 돈은 결국 우리 세금이죠.",
+     "vi": "Mà tiền đó rốt cuộc là tiền thuế của chúng ta.",
+     "facts": []
+    },
+    {
+     "id": "s10-08",
+     "text": "또 하나는 값이 내려올 틈이 좁다는 겁니다.",
+     "vi": "Hai là khe hở để giá đi xuống rất hẹp.",
+     "facts": []
+    },
+    {
+     "id": "s10-09",
+     "text": "지금 값은 작년 이맘때보다도 1.5% 높아요.",
+     "tts": "지금 값은 작년 이맘때보다도 일 점 오 퍼센트 높아요.",
+     "vi": "Giá hiện tại còn cao hơn cùng kỳ năm ngoái 1,5%.",
+     "facts": [
+      "f07"
+     ]
+    },
+    {
+     "id": "s10-10",
+     "text": "받침대가 법에 적힌 만큼, 예전처럼 크게 내려가긴 어려워 보여요.",
+     "vi": "Đế đỡ đã thành luật thì có vẻ khó giảm mạnh như trước.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s10-11",
+     "text": "이게 왜 우리 일이냐면요.",
+     "vi": "Vì sao đây là chuyện của chúng ta?",
+     "facts": []
+    },
+    {
+     "id": "s10-12",
+     "text": "밥은 하루도 빠지지 않는 우리 밥상의 기본이니까요.",
+     "vi": "Vì cơm là món cơ bản ngày nào cũng có trên mâm.",
+     "facts": []
+    },
+    {
+     "id": "s10-13",
+     "text": "한 사람 하루 쌀값이 약 466원이라도,",
+     "tts": "한 사람 하루 쌀값이 약 사백육십육 원이라도,",
+     "vi": "Dù tiền gạo mỗi người mỗi ngày chỉ khoảng 466 won,",
+     "facts": [
+      "f44"
+     ]
+    },
+    {
+     "id": "s10-14",
+     "text": "1년이면 약 17만 원, 두 분이면 그 두 배입니다.",
+     "tts": "일 년이면 약 십칠만 원, 두 분이면 그 두 배입니다.",
+     "vi": "một năm cũng khoảng 170 nghìn won, hai người thì gấp đôi.",
+     "facts": [
+      "f74"
+     ]
+    },
+    {
+     "id": "s10-15",
+     "text": "그나마 반가운 소식도 있습니다.",
+     "vi": "Dù vậy cũng có tin vui.",
+     "facts": []
+    },
+    {
+     "id": "s10-16",
+     "text": "작년 음식 만드는 업체들이 쓴 쌀은 6.7% 늘었어요.",
+     "tts": "작년 음식 만드는 업체들이 쓴 쌀은 육 점 칠 퍼센트 늘었어요.",
+     "vi": "Năm ngoái lượng gạo các doanh nghiệp chế biến thực phẩm dùng tăng 6,7%.",
+     "facts": [
+      "f54"
+     ]
+    },
+    {
+     "id": "s10-17",
+     "text": "특히 떡 만드는 데 쓴 쌀은 32.1%나 늘었죠.",
+     "tts": "특히 떡 만드는 데 쓴 쌀은 삼십이 점 일 퍼센트나 늘었죠.",
+     "vi": "Đặc biệt gạo dùng làm bánh tteok tăng tới 32,1%.",
+     "facts": [
+      "f55"
+     ]
+    },
+    {
+     "id": "s10-18",
+     "text": "밥이 아닌 모습으로라도 쌀이 팔리면, 남는 쌀도 줄어들 겁니다.",
+     "vi": "Gạo dù không ở dạng cơm mà bán được, thì gạo dư cũng sẽ bớt đi.",
+     "facts": []
+    },
+    {
+     "id": "s10-19",
+     "text": "그리고 형편이 어려운 이웃에겐 복지용 쌀이 있습니다.",
+     "vi": "Còn với hàng xóm khó khăn thì có gạo phúc lợi.",
+     "facts": [
+      "f59"
+     ]
+    },
+    {
+     "id": "s10-20",
+     "text": "기초 생계·의료급여를 받는 분은 92% 할인된 값에 받습니다.",
+     "tts": "기초 생계 의료급여를 받는 분은 구십이 퍼센트 할인된 값에 받습니다.",
+     "vi": "Người nhận trợ cấp sinh kế, y tế cơ bản được mua giảm 92%.",
+     "facts": [
+      "f59"
+     ]
+    },
+    {
+     "id": "s10-21",
+     "text": "주변에 이런 분이 계시면 꼭 알려 주세요.",
+     "vi": "Quanh mình có ai như vậy thì nhớ báo cho họ.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "tips",
+   "chapter": "이번 주 할 일 세 가지",
+   "lines": [
+    {
+     "id": "s11-01",
+     "text": "그럼 우리는 무엇을 할 수 있을까요. 세 가지만 기억하세요.",
+     "vi": "Vậy chúng ta làm được gì? Chỉ cần nhớ ba điều.",
+     "facts": []
+    },
+    {
+     "id": "s11-02",
+     "text": "하나, 두 분이 사시면 작은 포대로 사세요.",
+     "vi": "Một, nếu nhà có hai người thì mua bao nhỏ.",
+     "facts": []
+    },
+    {
+     "id": "s11-03",
+     "text": "우리는 대개 쌀을 두세 달에 한 번 사서, 실온에 두고 먹는답니다.",
+     "vi": "Đa số chúng ta mua gạo hai, ba tháng một lần rồi để nhiệt độ phòng.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s11-04",
+     "text": "그런데 쌀은 찧고 나면 맛이 생각보다 빨리 변해요.",
+     "vi": "Nhưng gạo xay xong thì vị thay đổi nhanh hơn ta nghĩ.",
+     "facts": [
+      "f56",
+      "f58"
+     ]
+    },
+    {
+     "id": "s11-05",
+     "text": "겨울엔 30일, 여름엔 15일 안에 드시는 게 가장 맛있다고 합니다.",
+     "tts": "겨울엔 삼십 일, 여름엔 십오 일 안에 드시는 게 가장 맛있다고 합니다.",
+     "vi": "Mùa đông nên ăn trong 30 ngày, mùa hè trong 15 ngày thì ngon nhất.",
+     "facts": [
+      "f58"
+     ]
+    },
+    {
+     "id": "s11-06",
+     "text": "큰 포대가 싸 보여도, 묵히면 밥맛으로 손해를 봅니다.",
+     "vi": "Bao lớn trông rẻ, nhưng để lâu thì thiệt ở vị cơm.",
+     "facts": []
+    },
+    {
+     "id": "s11-07",
+     "text": "둘, 쌀은 냉장고에 두세요.",
+     "vi": "Hai, cất gạo trong tủ lạnh.",
+     "facts": [
+      "f56",
+      "f81"
+     ]
+    },
+    {
+     "id": "s11-08",
+     "text": "농촌진흥청 실험에서, 4도에선 82일쯤 지나서야",
+     "tts": "농촌진흥청 실험에서, 사 도에선 팔십이 일쯤 지나서야",
+     "vi": "Theo thí nghiệm của Cục Phát triển Nông thôn, ở 4 độ phải khoảng 82 ngày",
+     "facts": [
+      "f56"
+     ]
+    },
+    {
+     "id": "s11-09",
+     "text": "밥맛과 색이 변하기 시작했어요.",
+     "vi": "vị cơm và màu mới bắt đầu thay đổi.",
+     "facts": [
+      "f56"
+     ]
+    },
+    {
+     "id": "s11-10",
+     "text": "25도 실온에선 12일 만에 변하기 시작했고요.",
+     "tts": "이십오 도 실온에선 십이 일 만에 변하기 시작했고요.",
+     "vi": "Ở nhiệt độ phòng 25 độ thì chỉ 12 ngày đã bắt đầu thay đổi.",
+     "facts": [
+      "f56"
+     ]
+    },
+    {
+     "id": "s11-11",
+     "text": "밀폐 용기나 깨끗한 병에 나눠 담아 냉장고에 넣으시면 됩니다.",
+     "vi": "Chia gạo vào hộp kín hoặc chai sạch rồi cho vào tủ lạnh là được.",
+     "facts": [
+      "f81"
+     ]
+    },
+    {
+     "id": "s11-12",
+     "text": "셋, 오늘 댁의 쌀 포대를 한번 살펴보세요.",
+     "vi": "Ba, hôm nay hãy xem lại bao gạo nhà mình.",
+     "facts": []
+    },
+    {
+     "id": "s11-13",
+     "text": "처음에 약속드린 확인이 바로 이겁니다.",
+     "vi": "Đây chính là điều kiểm tra tôi hứa lúc đầu.",
+     "facts": []
+    },
+    {
+     "id": "s11-14",
+     "text": "그 포대, 사 오신 지 얼마나 되셨나요?",
+     "vi": "Bao gạo đó mua về được bao lâu rồi?",
+     "facts": []
+    },
+    {
+     "id": "s11-15",
+     "text": "겨울엔 30일, 여름엔 15일을 넘겼다면, 그 쌀부터 서둘러 드세요.",
+     "tts": "겨울엔 삼십 일, 여름엔 십오 일을 넘겼다면, 그 쌀부터 서둘러 드세요.",
+     "vi": "Nếu đã quá 30 ngày (mùa đông) hay 15 ngày (mùa hè), hãy ăn gạo đó trước.",
+     "facts": [
+      "f58"
+     ]
+    },
+    {
+     "id": "s11-16",
+     "text": "살 때도 갓 찧은 쌀을 고르시라고, 정부 상담 창구도 권합니다.",
+     "vi": "Khi mua cũng nên chọn gạo mới xay - tổng đài tư vấn của chính phủ cũng khuyên vậy.",
+     "facts": [
+      "f58"
+     ]
+    },
+    {
+     "id": "s11-17",
+     "text": "작년 여름엔 정부가 대형마트 쌀을 20kg에 3,000원씩 깎아 준 적도 있어요.",
+     "tts": "작년 여름엔 정부가 대형마트 쌀을 이십 킬로그램에 삼천 원씩 깎아 준 적도 있어요.",
+     "vi": "Mùa hè năm ngoái chính phủ từng hỗ trợ giảm 3.000 won mỗi bao 20kg ở siêu thị lớn.",
+     "facts": [
+      "f60"
+     ]
+    },
+    {
+     "id": "s11-18",
+     "text": "이런 할인 소식이 들리면, 그때 날짜 좋은 포대를 고르시면 됩니다.",
+     "vi": "Nghe có đợt giảm giá như vậy thì lúc đó chọn bao có ngày xay mới.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "kind": "ending",
+   "chapter": "다시, 순례 할머니",
+   "lines": [
+    {
+     "id": "s12-01",
+     "text": "다시 순례 할머니의 마트로 가 볼까요.",
+     "vi": "Hãy quay lại siêu thị của bà Sun-rye.",
+     "facts": []
+    },
+    {
+     "id": "s12-02",
+     "text": "이제 할머니는 압니다.",
+     "vi": "Giờ bà đã hiểu.",
+     "facts": []
+    },
+    {
+     "id": "s12-03",
+     "text": "쌀이 남는데도 비싼 건, 누구 하나의 욕심 때문만은 아니라는 걸.",
+     "vi": "Gạo dư mà vẫn đắt không chỉ vì lòng tham của ai đó.",
+     "facts": []
+    },
+    {
+     "id": "s12-04",
+     "text": "넉넉히 사들인 쌀, 줄여 온 논, 법이 된 받침대.",
+     "vi": "Gạo mua vào rộng tay, ruộng lúa thu hẹp, đế đỡ thành luật.",
+     "facts": []
+    },
+    {
+     "id": "s12-05",
+     "text": "세 톱니가 쌀값 받침대를 밀어 올렸다는 걸요.",
+     "vi": "Ba bánh răng đó đã đẩy cái đế đỡ giá gạo lên.",
+     "facts": []
+    },
+    {
+     "id": "s12-06",
+     "text": "그리고 동생 말에도 일리가 있다는 걸요.",
+     "vi": "Và lời em trai cũng có lý.",
+     "facts": []
+    },
+    {
+     "id": "s12-07",
+     "text": "할머니는 이번엔 큰 포대 대신 작은 포대를 집었습니다.",
+     "vi": "Lần này bà chọn bao nhỏ thay vì bao lớn.",
+     "facts": []
+    },
+    {
+     "id": "s12-08",
+     "text": "집에 와서 포대에 산 날짜를 적고, 반은 냉장고에 넣었어요.",
+     "vi": "Về nhà, bà ghi ngày mua lên bao rồi cho một nửa vào tủ lạnh.",
+     "facts": []
+    },
+    {
+     "id": "s12-09",
+     "text": "쌀독 대신 냉장고지만, 갓 지은 밥 냄새는 그대로입니다.",
+     "vi": "Tủ lạnh thay cho chum gạo, nhưng mùi cơm mới nấu vẫn như xưa.",
+     "facts": []
+    },
+    {
+     "id": "s12-10",
+     "text": "그날 밤, 할머니가 먼저 동생에게 전화를 걸었습니다.",
+     "vi": "Tối hôm đó, bà gọi điện cho em trai trước.",
+     "facts": []
+    },
+    {
+     "id": "s12-11",
+     "text": "\"그래, 너도 고생 많다. 내년에도 농사 잘 지어라.\"",
+     "vi": "\"Ừ, em cũng vất vả nhiều. Năm sau làm mùa cho tốt nhé.\"",
+     "facts": []
+    },
+    {
+     "id": "s12-12",
+     "text": "\"쌀 한 포대 사기 겁나요.\" 그 마음은 아직 그대로입니다.",
+     "vi": "\"Mua một bao gạo mà thấy sợ.\" Cảm giác đó vẫn còn.",
+     "facts": []
+    },
+    {
+     "id": "s12-13",
+     "text": "다만 이제는, 알고 삽니다.",
+     "vi": "Chỉ là giờ đây, bà mua mà hiểu chuyện.",
+     "facts": []
+    },
+    {
+     "id": "s12-14",
+     "text": "쌀값 받침대, 짓는 사람도 먹는 사람도 버틸 수 있는 높이에 놓이길 바랍니다.",
+     "vi": "Mong cái đế đỡ giá gạo được đặt ở độ cao mà cả người trồng lẫn người ăn đều chịu được.",
+     "facts": []
+    },
+    {
+     "id": "s12-15",
+     "text": "오늘 저녁 밥 지으실 때, 오늘 이야기가 떠오르시면 좋겠습니다.",
+     "vi": "Mong tối nay khi nấu cơm, các bác nhớ lại câu chuyện hôm nay.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "kind": "cta",
+   "chapter": "여러분의 선택은?",
+   "lines": [
+    {
+     "id": "s13-01",
+     "text": "오늘의 질문입니다.",
+     "vi": "Câu hỏi hôm nay.",
+     "facts": []
+    },
+    {
+     "id": "s13-02",
+     "text": "쌀, 여러분 댁은 어떻게 사세요?",
+     "vi": "Gạo, nhà các bác mua thế nào?",
+     "facts": []
+    },
+    {
+     "id": "s13-03",
+     "text": "A, 그래도 큰 포대로 넉넉히 산다.",
+     "vi": "A, vẫn mua bao lớn cho đủ dùng.",
+     "facts": []
+    },
+    {
+     "id": "s13-04",
+     "text": "B, 작은 포대로 자주 산다.",
+     "vi": "B, mua bao nhỏ, mua thường xuyên.",
+     "facts": []
+    },
+    {
+     "id": "s13-05",
+     "text": "댓글에 A 또는 B로 남겨 주세요.",
+     "vi": "Hãy để lại A hoặc B ở phần bình luận.",
+     "facts": []
+    },
+    {
+     "id": "s13-06",
+     "text": "도움이 되셨다면 구독과 좋아요 부탁드립니다.",
+     "vi": "Nếu thấy hữu ích, xin hãy đăng ký và bấm thích.",
+     "facts": []
+    },
+    {
+     "id": "s13-07",
+     "text": "오늘도 끝까지 함께해 주셔서 고맙습니다.",
+     "vi": "Cảm ơn các bác hôm nay đã xem đến cuối.",
+     "facts": []
+    },
+    {
+     "id": "s13-08",
+     "text": "다음 이야기에서 또 뵙겠습니다.",
+     "vi": "Hẹn gặp lại ở câu chuyện sau.",
+     "facts": []
+    }
+   ]
+  }
+ ],
+ "ab_question": {
+  "q": "쌀, 여러분 댁은 어떻게 사세요?",
+  "a": "그래도 큰 포대로 넉넉히 산다",
+  "b": "작은 포대로 자주 산다"
+ }
+}

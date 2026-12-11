@@ -1,0 +1,2167 @@
+{
+ "format": "single",
+ "coined_term": "일방통행",
+ "characters": [
+  {
+   "id": "sunja",
+   "name": "윤순자 할머니",
+   "fictional": true,
+   "age": 73,
+   "look": "đồ vẽ: bà cụ Hàn 73 tuổi, tóc bạc ngắn uốn xoăn nhẹ, áo cardigan len màu hồng đất, quần vải xám, xách túi vải đi chợ màu xanh rêu, đeo kính gọng mảnh"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s01",
+   "kind": "hook",
+   "chapter": "덜 마시는데 안 내리는 값",
+   "lines": [
+    {
+     "id": "s01-01",
+     "text": "국산 흰 우유 1리터, 요즘 3천 원 안팎이죠.",
+     "tts": "국산 흰 우유 일 리터, 요즘 삼천 원 안팎이죠.",
+     "vi": "Sữa tươi trắng nội 1 lít, dạo này khoảng 3 nghìn won.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s01-02",
+     "text": "그런데 우리는 이 우유를 점점 덜 마십니다.",
+     "vi": "Thế nhưng năm nào chúng ta cũng uống loại sữa này ít đi. [sửa theo review vòng 3]",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s01-03",
+     "text": "한 사람이 1년에 마시는 양이 2021년 26.6kg에서",
+     "tts": "한 사람이 일 년에 마시는 양이 이천이십일 년 이십육 점 육 킬로그램에서",
+     "vi": "Lượng mỗi người uống một năm, từ 26,6kg năm 2021,",
+     "facts": [
+      "f02",
+      "f01"
+     ]
+    },
+    {
+     "id": "s01-04",
+     "text": "작년엔 22.9kg. 1980년대 후반 이후 가장 적어요.",
+     "tts": "작년엔 이십이 점 구 킬로그램. 천구백팔십 년대 후반 이후 가장 적어요.",
+     "vi": "năm ngoái còn 22,9kg, ít nhất kể từ cuối thập niên 1980.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s01-05",
+     "text": "덜 마시는데, 값은 내려오지 않았습니다.",
+     "vi": "Uống ít đi, nhưng giá thì không hề xuống.",
+     "facts": []
+    },
+    {
+     "id": "s01-06",
+     "text": "작년 10월 통계로, 우유 물가는 2020년보다",
+     "tts": "작년 시월 통계로, 우유 물가는 이천이십 년보다",
+     "vi": "Theo thống kê tháng 10 năm ngoái, giá sữa so với năm 2020",
+     "facts": [
+      "f04",
+      "f45"
+     ]
+    },
+    {
+     "id": "s01-07",
+     "text": "여전히 사분의 일쯤 더 비쌉니다.",
+     "vi": "vẫn đắt hơn khoảng một phần tư.",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s01-08",
+     "text": "2022·2023년에 크게 오르고 그대로예요.",
+     "tts": "이천이십이 년과 이천이십삼 년에 크게 오르고 그대로예요.",
+     "vi": "Tăng mạnh trong năm 2022 và 2023, rồi đứng yên ở đó.",
+     "facts": [
+      "f03",
+      "f07",
+      "f06",
+      "f10"
+     ]
+    },
+    {
+     "id": "s01-09",
+     "text": "폴란드에서 온 멸균우유는 1,900원쯤 합니다. 종류는 다르지만요.",
+     "tts": "폴란드에서 온 멸균우유는 천구백 원쯤 합니다. 종류는 다르지만요.",
+     "vi": "Sữa tiệt trùng từ Ba Lan thì khoảng 1.900 won. Dù là loại khác.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s01-10",
+     "text": "\"애들 다 키우고 나니 우유 한 통이 일주일을 가요.\"",
+     "vi": "\"Con cái lớn hết rồi, một hộp sữa giờ uống cả tuần.\"",
+     "facts": []
+    },
+    {
+     "id": "s01-11",
+     "text": "\"그런데 값은 왜 그대로예요?\"",
+     "vi": "\"Thế mà sao giá vẫn y nguyên?\"",
+     "facts": []
+    },
+    {
+     "id": "s01-12",
+     "text": "대체 왜, 덜 마시는데 우윳값은 안 내려오는 걸까요?",
+     "vi": "Rốt cuộc vì sao uống ít đi mà giá sữa không xuống?",
+     "facts": []
+    },
+    {
+     "id": "s01-13",
+     "text": "흔히들 사룟값 탓이라고 하시죠.",
+     "vi": "Người ta hay bảo là tại giá thức ăn chăn nuôi.",
+     "facts": []
+    },
+    {
+     "id": "s01-14",
+     "text": "맞는 말이에요. 그런데 절반만 맞습니다.",
+     "vi": "Đúng vậy. Nhưng chỉ đúng một nửa.",
+     "facts": []
+    },
+    {
+     "id": "s01-17",
+     "text": "남은 절반이 무엇인지, 오늘 차례로 짚어보겠습니다.",
+     "vi": "Nửa còn lại là gì, hôm nay ta sẽ lần lượt xem.",
+     "facts": []
+    },
+    {
+     "id": "s01-15",
+     "text": "새벽마다 대문 앞에 놓이던 배달 우유, 기억하시죠?",
+     "vi": "Còn nhớ chai sữa giao tận nơi đặt trước cổng mỗi sáng sớm không?",
+     "facts": []
+    },
+    {
+     "id": "s01-16",
+     "text": "그땐 귀하던 우유가, 이제는 남는데도 값이 버팁니다.",
+     "vi": "Thời ấy sữa quý hiếm; giờ sữa thừa mà giá vẫn trụ.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s01-18",
+     "text": "끝에선 댁에서 사시는 우유가 제값인지 따져 보는 법도 알려 드릴게요.",
+     "vi": "Cuối video, tôi sẽ chỉ cách tự kiểm tra hộp sữa nhà mình mua có đúng giá không.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "context",
+   "chapter": "이상한 일 세 가지",
+   "lines": [
+    {
+     "id": "s02-01",
+     "text": "먼저 이상한 일 세 가지부터 보시죠.",
+     "vi": "Trước hết hãy xem ba chuyện lạ.",
+     "facts": []
+    },
+    {
+     "id": "s02-02",
+     "text": "하나는 학교 우유입니다.",
+     "vi": "Chuyện thứ nhất là sữa học đường.",
+     "facts": []
+    },
+    {
+     "id": "s02-03",
+     "text": "우유 급식을 받는 학생이 2023년 33.9%에서",
+     "tts": "우유 급식을 받는 학생이 이천이십삼 년 삼십삼 점 구 퍼센트에서",
+     "vi": "Tỷ lệ học sinh nhận sữa học đường từ 33,9% năm 2023",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s02-04",
+     "text": "2024년 30.8%로 떨어졌어요.",
+     "tts": "이천이십사 년 삼십 점 팔 퍼센트로 떨어졌어요.",
+     "vi": "đã rơi xuống 30,8% năm 2024.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s02-05",
+     "text": "200㎖짜리 급식 우유는 1년 새",
+     "tts": "이백 밀리리터짜리 급식 우유는 일 년 새",
+     "vi": "Hộp sữa học đường 200ml, chỉ trong một năm",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s02-06",
+     "text": "3억 1,900만 개에서 2억 8,500만 개로 줄었습니다.",
+     "tts": "삼억 천구백만 개에서 이억 팔천오백만 개로 줄었습니다.",
+     "vi": "đã giảm từ 319 triệu hộp xuống 285 triệu hộp.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s02-07",
+     "text": "한 해에 3천만 개 넘게 덜 나간 셈이에요.",
+     "tts": "한 해에 삼천만 개 넘게 덜 나간 셈이에요.",
+     "vi": "Tức là mỗi năm bớt đi hơn 30 triệu hộp.",
+     "facts": [
+      "f28",
+      "f46"
+     ]
+    },
+    {
+     "id": "s02-08",
+     "text": "학교도 군대도, 우유의 큰손들이 손을 떼고 있어요.",
+     "vi": "Trường học, quân đội — những khách hàng lớn của sữa đang rút dần.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s02-09",
+     "text": "아이들은 줄고, 마실 거리는 많아졌으니까요.",
+     "vi": "Trẻ con ít đi, còn đồ uống thì nhiều lên.",
+     "facts": []
+    },
+    {
+     "id": "s02-10",
+     "text": "두 번째 이상한 일은 2023년 가을입니다.",
+     "tts": "두 번째 이상한 일은 이천이십삼 년 가을입니다.",
+     "vi": "Chuyện lạ thứ hai là mùa thu năm 2023.",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s02-11",
+     "text": "그해 10월, 우유 물가가 1년 전보다 14.3% 뛰었어요.",
+     "tts": "그해 시월, 우유 물가가 일 년 전보다 십사 점 삼 퍼센트 뛰었어요.",
+     "vi": "Tháng 10 năm đó, giá sữa tăng 14,3% so với một năm trước.",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s02-12",
+     "text": "2009년 이후 14년 2개월 만에 가장 큰 폭이었습니다.",
+     "tts": "이천구 년 이후 십사 년 이 개월 만에 가장 큰 폭이었습니다.",
+     "vi": "Mức tăng lớn nhất sau 14 năm 2 tháng, kể từ năm 2009.",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s02-13",
+     "text": "소비는 이미 줄고 있던 때였는데 말이죠.",
+     "vi": "Trong khi lúc đó tiêu thụ đã đang giảm rồi.",
+     "facts": []
+    },
+    {
+     "id": "s02-14",
+     "text": "세 번째는 창고에 쌓인 가루입니다.",
+     "vi": "Chuyện thứ ba là thứ bột chất trong kho.",
+     "facts": []
+    },
+    {
+     "id": "s02-15",
+     "text": "남는 우유는 버리기보다 분유로 만들어 쌓아 둡니다.",
+     "vi": "Sữa dư thì thay vì đổ đi, người ta làm thành sữa bột rồi cất kho.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s02-16",
+     "text": "올해 3월 기준, 그 분유 재고가 1만 1,300톤이었습니다.",
+     "tts": "올해 삼월 기준, 그 분유 재고가 만 천삼백 톤이었습니다.",
+     "vi": "Tính đến tháng 3 năm nay, tồn kho sữa bột là 11.300 tấn.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s02-17",
+     "text": "국산 탈지분유 원가는 kg당 1만 3천에서 1만 4천 원.",
+     "tts": "국산 탈지분유 원가는 킬로그램당 만 삼천에서 만 사천 원.",
+     "vi": "Giá thành sữa bột tách béo nội là 13.000-14.000 won/kg.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s02-18",
+     "text": "수입산은 4,500에서 5,000원이에요.",
+     "tts": "수입산은 사천오백에서 오천 원이에요.",
+     "vi": "Hàng nhập chỉ 4.500-5.000 won.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s02-19",
+     "text": "우리 것이 세 배쯤 비싸니, 쌓여도 잘 팔리지 않습니다.",
+     "vi": "Hàng mình đắt gấp khoảng ba lần, nên chất đống cũng khó bán.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s02-20",
+     "text": "남아도는데 싸지지 않는다.",
+     "vi": "Dư thừa mà không rẻ đi.",
+     "facts": []
+    },
+    {
+     "id": "s02-21",
+     "text": "오늘 이야기가 이 한 줄에 다 담겨 있습니다.",
+     "vi": "Câu chuyện hôm nay gói gọn trong một dòng ấy.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "character",
+   "chapter": "순자 할머니의 우유",
+   "lines": [
+    {
+     "id": "s03-01",
+     "text": "여기서 한 분을 소개하겠습니다.",
+     "vi": "Đến đây xin giới thiệu một người.",
+     "facts": []
+    },
+    {
+     "id": "s03-02",
+     "text": "윤순자 할머니, 올해 일흔셋이에요.",
+     "vi": "Bà Yoon Sun-ja, năm nay 73 tuổi.",
+     "facts": []
+    },
+    {
+     "id": "s03-03",
+     "text": "여러 사례를 모아 만든 가상의 인물입니다.",
+     "vi": "Đây là nhân vật hư cấu, ghép từ nhiều trường hợp có thật.",
+     "facts": []
+    },
+    {
+     "id": "s03-04",
+     "text": "순자 할머니는 젊어서 아이 셋을 키웠어요.",
+     "vi": "Thời trẻ bà Sun-ja nuôi ba đứa con.",
+     "facts": []
+    },
+    {
+     "id": "s03-05",
+     "text": "새벽이면 대문 앞에서 유리병 부딪히는 소리가 났죠.",
+     "vi": "Rạng sáng, trước cổng vang tiếng chai thủy tinh va vào nhau.",
+     "facts": []
+    },
+    {
+     "id": "s03-06",
+     "text": "달그락, 달그락. 우유 배달 아저씨였습니다.",
+     "vi": "Lách cách, lách cách. Đó là chú giao sữa.",
+     "facts": []
+    },
+    {
+     "id": "s03-07",
+     "text": "병뚜껑을 열면 하얀 크림이 얇게 떠 있었어요.",
+     "vi": "Mở nắp chai là thấy một lớp kem trắng mỏng nổi trên mặt.",
+     "facts": []
+    },
+    {
+     "id": "s03-08",
+     "text": "아이들이 서로 먼저 마시겠다고 다투던 그 우유.",
+     "vi": "Thứ sữa mà bọn trẻ tranh nhau uống trước.",
+     "facts": []
+    },
+    {
+     "id": "s03-09",
+     "text": "기억하시는 분이 많을 겁니다.",
+     "vi": "Chắc nhiều quý vị còn nhớ.",
+     "facts": []
+    },
+    {
+     "id": "s03-10",
+     "text": "그땐 우유가 귀했고, 그래서 더 고소했습니다.",
+     "vi": "Hồi ấy sữa quý, nên càng thấy béo thơm.",
+     "facts": []
+    },
+    {
+     "id": "s03-11",
+     "text": "지금 순자 할머니는 할아버지와 둘이 삽니다.",
+     "vi": "Giờ bà Sun-ja sống với ông, chỉ hai người.",
+     "facts": []
+    },
+    {
+     "id": "s03-12",
+     "text": "큰 통 하나를 사면 일주일을 가요.",
+     "vi": "Mua một hộp lớn là dùng cả tuần.",
+     "facts": []
+    },
+    {
+     "id": "s03-13",
+     "text": "우리나라 사람 평균도 비슷합니다.",
+     "vi": "Mức trung bình của người Hàn cũng tương tự.",
+     "facts": []
+    },
+    {
+     "id": "s03-14",
+     "text": "1년에 마시는 흰 우유를 200㎖ 팩으로 바꾸면",
+     "tts": "일 년에 마시는 흰 우유를 이백 밀리리터 팩으로 바꾸면",
+     "vi": "Đổi lượng sữa trắng uống mỗi năm ra hộp 200ml thì",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s03-15",
+     "text": "대략 110개, 일주일에 두 팩 남짓이에요.",
+     "tts": "대략 백십 개, 일주일에 두 팩 남짓이에요.",
+     "vi": "khoảng 110 hộp, mỗi tuần hơn hai hộp một chút.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s03-16",
+     "text": "그런데 마트에 갈 때마다 할머니는 고개를 갸웃합니다.",
+     "vi": "Nhưng mỗi lần đi siêu thị, bà lại nghiêng đầu thắc mắc.",
+     "facts": []
+    },
+    {
+     "id": "s03-17",
+     "text": "2022년 11월, 서울우유 1리터가 대형마트에서",
+     "tts": "이천이십이 년 십일월, 서울우유 일 리터가 대형마트에서",
+     "vi": "Tháng 11 năm 2022, một lít sữa Seoul Milk ở đại siêu thị",
+     "facts": [
+      "f08"
+     ]
+    },
+    {
+     "id": "s03-18",
+     "text": "6.6% 올라 2,800원대가 됐어요.",
+     "tts": "육 점 육 퍼센트 올라 이천팔백 원대가 됐어요.",
+     "vi": "tăng 6,6% lên mức 2.800 won.",
+     "facts": [
+      "f08"
+     ]
+    },
+    {
+     "id": "s03-19",
+     "text": "이듬해 10월엔 편의점 값이 3,050원에서 3,200원으로.",
+     "tts": "이듬해 시월엔 편의점 값이 삼천오십 원에서 삼천이백 원으로.",
+     "vi": "Tháng 10 năm sau, giá ở cửa hàng tiện lợi từ 3.050 lên 3.200 won.",
+     "facts": [
+      "f09"
+     ]
+    },
+    {
+     "id": "s03-20",
+     "text": "올해 원유 값은 묶였다는데, 내려왔다는 소식은 없어요.",
+     "vi": "Năm nay nghe nói giá sữa nguyên liệu bị giữ nguyên, nhưng chẳng thấy tin giá giảm.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s03-21",
+     "text": "그리고 이번 주, 인터넷 장보기 화면에서 낯선 우유를 봤습니다.",
+     "vi": "Rồi tuần này, trên màn hình đi chợ online bà thấy một loại sữa lạ.",
+     "facts": []
+    },
+    {
+     "id": "s03-22",
+     "text": "폴란드산 멸균우유. 1리터에 1,900원쯤.",
+     "tts": "폴란드산 멸균우유. 일 리터에 천구백 원쯤.",
+     "vi": "Sữa tiệt trùng Ba Lan. Khoảng 1.900 won một lít.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s03-23",
+     "text": "국산 신선우유의 60% 정도 값이에요.",
+     "tts": "국산 신선우유의 육십 퍼센트 정도 값이에요.",
+     "vi": "Giá chỉ khoảng 60% sữa tươi nội.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s03-24",
+     "text": "\"이걸 사도 되나? 손주 먹여도 괜찮을까?\"",
+     "vi": "\"Mua cái này được không? Cho cháu uống có sao không?\"",
+     "facts": []
+    },
+    {
+     "id": "s03-25",
+     "text": "국산은 왜 안 싸지고, 저건 어떻게 저리 쌀까.",
+     "vi": "Sao sữa nội không rẻ đi, còn cái kia sao rẻ thế.",
+     "facts": []
+    },
+    {
+     "id": "s03-26",
+     "text": "순자 할머니의 이 고민, 오늘 끝에서 다시 만나겠습니다.",
+     "vi": "Nỗi băn khoăn này của bà Sun-ja, cuối video ta sẽ gặp lại.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "term",
+   "chapter": "우윳값의 일방통행",
+   "lines": [
+    {
+     "id": "s04-01",
+     "text": "본론에 앞서 이름 하나를 붙여 두겠습니다.",
+     "vi": "Trước khi vào chuyện chính, xin đặt một cái tên.",
+     "facts": []
+    },
+    {
+     "id": "s04-02",
+     "text": "우윳값은 오를 길은 넓은데, 내려올 길은 좁아요.",
+     "vi": "Giá sữa có đường lên thì rộng, đường xuống lại hẹp.",
+     "facts": []
+    },
+    {
+     "id": "s04-03",
+     "text": "비용이 오르면 값도 따라 오릅니다.",
+     "vi": "Chi phí tăng thì giá tăng theo.",
+     "facts": []
+    },
+    {
+     "id": "s04-04",
+     "text": "그런데 덜 팔린다고 값이 내려가는 길은 거의 없어요.",
+     "vi": "Nhưng bán ít đi thì gần như chẳng có đường để giá giảm.",
+     "facts": []
+    },
+    {
+     "id": "s04-05",
+     "text": "차가 한쪽으로만 다니는 길과 같죠.",
+     "vi": "Giống như con đường xe chỉ được chạy một chiều.",
+     "facts": []
+    },
+    {
+     "id": "s04-06",
+     "text": "오늘은 이걸 '일방통행'이라고 부르겠습니다.",
+     "vi": "Hôm nay ta gọi nó là 'đường một chiều'.",
+     "facts": []
+    },
+    {
+     "id": "s04-07",
+     "text": "우윳값의 일방통행.",
+     "vi": "Đường một chiều của giá sữa.",
+     "facts": []
+    },
+    {
+     "id": "s04-08",
+     "text": "누가 일부러 파 놓은 함정은 아닙니다.",
+     "vi": "Đây không phải cái bẫy ai cố tình đào.",
+     "facts": []
+    },
+    {
+     "id": "s04-09",
+     "text": "목장을 지키려고 만든 장치들이 겹치면서 생긴 길이에요.",
+     "vi": "Nó là con đường hình thành khi các cơ chế dựng ra để bảo vệ trang trại chồng lên nhau.",
+     "facts": []
+    },
+    {
+     "id": "s04-10",
+     "text": "아무도 잘못하지 않았는데, 길이 이렇게 나 버렸습니다.",
+     "vi": "Chẳng ai làm sai, vậy mà đường đã thành ra thế.",
+     "facts": []
+    },
+    {
+     "id": "s04-11",
+     "text": "이 일방통행을 만든 톱니바퀴는 세 개입니다.",
+     "vi": "Có ba bánh răng tạo nên con đường một chiều này.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "point",
+   "chapter": "첫째, 값 정하는 공식",
+   "lines": [
+    {
+     "id": "s05-01",
+     "text": "첫째, 우윳값을 정하는 공식입니다.",
+     "vi": "Thứ nhất, công thức định giá sữa.",
+     "facts": []
+    },
+    {
+     "id": "s05-02",
+     "text": "보통 물건은 덜 팔리면 값이 내려가죠.",
+     "vi": "Hàng hóa thông thường, bán ít thì giá giảm.",
+     "facts": []
+    },
+    {
+     "id": "s05-03",
+     "text": "그런데 목장에서 짠 우유, 원유 값은 다르게 정해져요.",
+     "vi": "Nhưng sữa vắt ở trang trại, tức sữa nguyên liệu, được định giá khác.",
+     "facts": []
+    },
+    {
+     "id": "s05-04",
+     "text": "2013년부터 생산비 연동제를 씁니다.",
+     "tts": "이천십삼 년부터 생산비 연동제를 씁니다.",
+     "vi": "Từ năm 2013 áp dụng chế độ giá gắn với chi phí sản xuất.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s05-05",
+     "text": "농가 생산비가 오르면, 그에 맞춰 원유 값을 올리는 방식이에요.",
+     "vi": "Chi phí của nông hộ tăng thì giá sữa nguyên liệu được nâng theo. [sửa theo review vòng 3]",
+     "facts": [
+      "f12",
+      "f11"
+     ]
+    },
+    {
+     "id": "s05-06",
+     "text": "여기에 2002년에 생긴 쿼터제가 더해집니다.",
+     "tts": "여기에 이천이 년에 생긴 쿼터제가 더해집니다.",
+     "vi": "Cộng thêm chế độ hạn ngạch có từ năm 2002.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s05-07",
+     "text": "유업체는 정해진 양, 쿼터만큼의 원유를",
+     "vi": "Công ty sữa phải mua lượng sữa nguyên liệu theo hạn ngạch",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s05-08",
+     "text": "2년 동안 기본가격에 사야 합니다.",
+     "tts": "이 년 동안 기본가격에 사야 합니다.",
+     "vi": "với giá cơ bản, trong 2 năm.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s05-09",
+     "text": "전체 쿼터는 219만 3천 톤.",
+     "tts": "전체 쿼터는 이백십구만 삼천 톤.",
+     "vi": "Tổng hạn ngạch là 2.193.000 tấn.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s05-10",
+     "text": "그중 88.5%, 열에 아홉 가까이가 마시는 우유용이에요.",
+     "tts": "그중 팔십팔 점 오 퍼센트, 열에 아홉 가까이가 마시는 우유용이에요.",
+     "vi": "Trong đó 88,5%, gần chín phần mười, là để làm sữa uống.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s05-11",
+     "text": "덜 마셔도, 사야 할 양과 값은 미리 정해져 있는 셈이죠.",
+     "vi": "Dù uống ít đi, lượng và giá phải mua đã định sẵn.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s05-12",
+     "text": "실제로 어떻게 움직였는지 보시죠.",
+     "vi": "Hãy xem thực tế nó đã biến động thế nào.",
+     "facts": []
+    },
+    {
+     "id": "s05-13",
+     "text": "2022년, 사룟값이 뛰자 원유 값이 리터당 49원 올랐어요.",
+     "tts": "이천이십이 년, 사룟값이 뛰자 원유 값이 리터당 사십구 원 올랐어요.",
+     "vi": "Năm 2022, giá thức ăn tăng vọt, giá sữa nguyên liệu tăng 49 won/lít.",
+     "facts": [
+      "f07"
+     ]
+    },
+    {
+     "id": "s05-14",
+     "text": "2023년엔 88원이 더 올라, 마시는 우유용 기본가격이",
+     "tts": "이천이십삼 년엔 팔십팔 원이 더 올라, 마시는 우유용 기본가격이",
+     "vi": "Năm 2023 tăng thêm 88 won, giá cơ bản cho sữa uống",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s05-15",
+     "text": "리터당 1,084원이 됐습니다.",
+     "tts": "리터당 천팔십사 원이 됐습니다.",
+     "vi": "thành 1.084 won/lít.",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s05-16",
+     "text": "그리고 올해까지 3년째 그대로 묶여 있어요.",
+     "tts": "그리고 올해까지 삼 년째 그대로 묶여 있어요.",
+     "vi": "Và đến năm nay đã bị giữ nguyên 3 năm liền.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s05-17",
+     "text": "생산비가 4% 넘게 움직여야 협상이 열리는데,",
+     "tts": "생산비가 사 퍼센트 넘게 움직여야 협상이 열리는데,",
+     "vi": "Chỉ khi chi phí biến động hơn 4% mới mở đàm phán,",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s05-18",
+     "text": "작년 생산비는 0.4% 줄어, 거의 그대로였거든요.",
+     "tts": "작년 생산비는 영 점 사 퍼센트 줄어, 거의 그대로였거든요.",
+     "vi": "mà chi phí năm ngoái chỉ giảm 0,4%, gần như không đổi.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s05-19",
+     "text": "여기서 꼭 짚을 게 하나 있습니다.",
+     "vi": "Ở đây có một điểm nhất định phải nói.",
+     "facts": []
+    },
+    {
+     "id": "s05-20",
+     "text": "처음 이 공식에는 '사람들이 덜 마신다'는 칸이 없었어요.",
+     "vi": "Công thức này không có ô nào cho chuyện 'người ta uống ít đi'. [sửa theo review vòng 3]",
+     "facts": []
+    },
+    {
+     "id": "s05-21",
+     "text": "값을 움직이는 손잡이가 사실상 생산비 하나였으니까요.",
+     "vi": "Vì tay nắm điều chỉnh giá chỉ có một: chi phí sản xuất. [sửa theo review vòng 3]",
+     "facts": []
+    },
+    {
+     "id": "s05-22",
+     "text": "그래서 한번 오른 값은 그 자리에 눌러앉습니다.",
+     "vi": "Nên giá đã lên là nằm lì ở đó.",
+     "facts": []
+    },
+    {
+     "id": "s05-23",
+     "text": "이게 일방통행의 첫 번째 톱니예요.",
+     "vi": "Đó là bánh răng thứ nhất của đường một chiều.",
+     "facts": []
+    },
+    {
+     "id": "s05-24",
+     "text": "물론 손을 대기 시작했습니다.",
+     "vi": "Tất nhiên người ta đã bắt đầu sửa.",
+     "facts": []
+    },
+    {
+     "id": "s05-25",
+     "text": "2023년 용도별 차등가격제가 들어왔어요.",
+     "tts": "이천이십삼 년 용도별 차등가격제가 들어왔어요.",
+     "vi": "Năm 2023 có chế độ giá phân theo mục đích sử dụng.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s05-26",
+     "text": "치즈나 분유를 만드는 가공용 원유는 값을 따로 매기는 거죠.",
+     "vi": "Sữa nguyên liệu dùng chế biến phô mai, sữa bột được định giá riêng.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s05-27",
+     "text": "이 제도 아래서 2024년, 가공용 원유 값은 오히려 조금 내렸어요.",
+     "tts": "이 제도 아래서 이천이십사 년, 가공용 원유 값은 오히려 조금 내렸어요.",
+     "vi": "Dưới chế độ này, năm 2024 giá sữa nguyên liệu dùng chế biến còn giảm nhẹ.",
+     "facts": [
+      "f14"
+     ]
+    },
+    {
+     "id": "s05-28",
+     "text": "887원에서 882원, 리터당 5원입니다.",
+     "tts": "팔백팔십칠 원에서 팔백팔십이 원, 리터당 오 원입니다.",
+     "vi": "Từ 887 xuống 882 won, giảm 5 won mỗi lít.",
+     "facts": [
+      "f14"
+     ]
+    },
+    {
+     "id": "s05-28a",
+     "text": "같은 해, 덜 마시는 사정과 물가를 따져 마시는 우유용 원유 값은 묶었고요.",
+     "facts": [
+      "f10",
+      "f14"
+     ],
+     "vi": "Năm 2024 thì có tính đến chuyện mọi người uống ít đi và vật giá, nên giá sữa uống được giữ nguyên."
+    },
+    {
+     "id": "s05-29",
+     "text": "그리고 올해 9월 30일, 또 하나의 합의가 나왔어요.",
+     "tts": "그리고 올해 구월 삼십 일, 또 하나의 합의가 나왔어요.",
+     "vi": "Rồi ngày 30 tháng 9 năm nay, có thêm một thỏa thuận.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s05-30",
+     "text": "2027년부터 2년 동안 흰 우유용 원유를",
+     "tts": "이천이십칠 년부터 이 년 동안 흰 우유용 원유를",
+     "vi": "Trong 2 năm từ 2027, lượng sữa nguyên liệu cho sữa trắng",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s05-31",
+     "text": "2만 6천 톤 줄여 치즈 같은 가공용으로 돌리기로요.",
+     "tts": "이만 육천 톤 줄여 치즈 같은 가공용으로 돌리기로요.",
+     "vi": "sẽ cắt 26.000 tấn, chuyển sang dùng làm phô mai và đồ chế biến.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s05-32",
+     "text": "대형 덤프트럭 1,000대가 넘는 양입니다.",
+     "tts": "대형 덤프트럭 천 대가 넘는 양입니다.",
+     "vi": "Bằng hơn 1.000 xe ben cỡ lớn.",
+     "facts": [
+      "f31",
+      "f47"
+     ]
+    },
+    {
+     "id": "s05-33",
+     "text": "다만 194만 1천 톤 가운데 2만 6천 톤, 백에 하나 남짓이에요.",
+     "tts": "다만 백구십사만 천 톤 가운데 이만 육천 톤, 백에 하나 남짓이에요.",
+     "vi": "Có điều, đó là 26.000 trên 1.941.000 tấn, chỉ hơn một phần trăm.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s05-34",
+     "text": "일방통행 길 옆에 좁은 샛길 하나가 겨우 난 셈이죠.",
+     "vi": "Như thể bên đường một chiều mới hé ra một lối nhỏ hẹp.",
+     "facts": []
+    },
+    {
+     "id": "s05-35",
+     "text": "그런데 공식만으로는 다 설명이 안 됩니다.",
+     "vi": "Nhưng chỉ công thức thì chưa giải thích hết.",
+     "facts": []
+    },
+    {
+     "id": "s05-36",
+     "text": "애초에 우유를 만드는 비용 자체가 높거든요.",
+     "vi": "Vì ngay từ đầu, chi phí làm ra sữa đã cao.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "point",
+   "chapter": "둘째, 비싼 사료 작은 목장",
+   "lines": [
+    {
+     "id": "s06-01",
+     "text": "둘째, 사료와 목장, 만드는 비용입니다.",
+     "vi": "Thứ hai, thức ăn và trang trại — tức chi phí sản xuất.",
+     "facts": []
+    },
+    {
+     "id": "s06-02",
+     "text": "작년 우유 100리터를 만드는 데 10만 1,400원이 들었어요.",
+     "tts": "작년 우유 백 리터를 만드는 데 십만 천사백 원이 들었어요.",
+     "vi": "Năm ngoái làm ra 100 lít sữa tốn 101.400 won.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s06-03",
+     "text": "그중 사룟값이 약 5만 6,500원, 55.8%입니다.",
+     "tts": "그중 사룟값이 약 오만 육천오백 원, 오십오 점 팔 퍼센트입니다.",
+     "vi": "Trong đó tiền thức ăn khoảng 56.500 won, chiếm 55,8%.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s06-04",
+     "text": "절반이 훌쩍 넘죠.",
+     "vi": "Vượt quá nửa.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s06-05",
+     "text": "그 사료의 상당 부분은 바다 건너에서 옵니다.",
+     "vi": "Phần lớn thức ăn ấy đến từ bên kia biển.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s06-06",
+     "text": "곡물 값이 오르거나 환율이 뛰면, 고스란히 비용이 되죠.",
+     "vi": "Giá ngũ cốc tăng hay tỷ giá vọt lên là thành chi phí nguyên vẹn.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s06-07",
+     "text": "2022년이 바로 그랬어요.",
+     "tts": "이천이십이 년이 바로 그랬어요.",
+     "vi": "Năm 2022 đúng là như thế.",
+     "facts": [
+      "f07"
+     ]
+    },
+    {
+     "id": "s06-08",
+     "text": "국제 곡물 값이 치솟았고,",
+     "vi": "Giá ngũ cốc thế giới tăng vọt,",
+     "facts": [
+      "f07"
+     ]
+    },
+    {
+     "id": "s06-09",
+     "text": "그해 생산비의 58%가 사룟값이었습니다.",
+     "tts": "그해 생산비의 오십팔 퍼센트가 사룟값이었습니다.",
+     "vi": "năm đó 58% chi phí sản xuất là tiền thức ăn.",
+     "facts": [
+      "f07"
+     ]
+    },
+    {
+     "id": "s06-10",
+     "text": "목장 규모도 작습니다.",
+     "vi": "Quy mô trang trại cũng nhỏ.",
+     "facts": []
+    },
+    {
+     "id": "s06-11",
+     "text": "농가 한 곳이 하루에 짜는 우유가 우리는 0.9톤.",
+     "tts": "농가 한 곳이 하루에 짜는 우유가 우리는 영 점 구 톤.",
+     "vi": "Một nông hộ mỗi ngày vắt được, ở ta là 0,9 tấn.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s06-12",
+     "text": "미국 목장은 그 다섯 배 넘게 짭니다.",
+     "vi": "Trang trại Mỹ vắt hơn gấp năm lần.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s06-13",
+     "text": "호주 목장 한 곳이 우리 목장 여섯 곳 몫을 하는 셈입니다.",
+     "vi": "Một trang trại Úc bằng sáu trang trại của ta.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s06-14",
+     "text": "젖소 50마리가 안 되는 농가도 41%나 돼요.",
+     "tts": "젖소 쉰 마리가 안 되는 농가도 사십일 퍼센트나 돼요.",
+     "vi": "Nông hộ có dưới 50 con bò sữa chiếm tới 41%.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s06-15",
+     "text": "작은 목장은 기계 값, 축사 값을 적은 우유로 나눠야 하죠.",
+     "vi": "Trang trại nhỏ phải chia tiền máy móc, chuồng trại cho ít sữa.",
+     "facts": []
+    },
+    {
+     "id": "s06-16",
+     "text": "그러니 리터당 비용이 높아질 수밖에 없습니다.",
+     "vi": "Nên chi phí mỗi lít buộc phải cao.",
+     "facts": []
+    },
+    {
+     "id": "s06-17",
+     "text": "그 결과가 농가가 받는 값에 그대로 나타납니다.",
+     "vi": "Kết quả hiện ngay ở mức giá nông hộ nhận được.",
+     "facts": []
+    },
+    {
+     "id": "s06-18",
+     "text": "2024년, 농가가 실제로 받은 원유 값은",
+     "tts": "이천이십사 년, 농가가 실제로 받은 원유 값은",
+     "vi": "Năm 2024, giá sữa nguyên liệu nông hộ thực nhận",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s06-19",
+     "text": "품질 장려금까지 합쳐 평균 리터당 1,246원.",
+     "tts": "품질 장려금까지 합쳐 평균 리터당 천이백사십육 원.",
+     "vi": "tính cả thưởng chất lượng, bình quân 1.246 won/lít.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s06-20",
+     "text": "미국은 그 절반, 일본도 1,130원쯤이었습니다.",
+     "tts": "미국은 그 절반, 일본도 천백삼십 원쯤이었습니다.",
+     "vi": "Mỹ chỉ bằng một nửa, Nhật cũng khoảng 1.130 won.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s06-21",
+     "text": "농가가 받는 값부터 미국의 두 배 가까이 되는 거죠.",
+     "vi": "Ngay giá nông hộ nhận đã gần gấp đôi Mỹ.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s06-22",
+     "text": "그렇다고 농가가 다 넉넉한 것도 아니에요.",
+     "vi": "Nhưng không phải nông hộ nào cũng dư dả.",
+     "facts": []
+    },
+    {
+     "id": "s06-23",
+     "text": "낙농가 단체 주장으로는, 2021년부터 작년까지",
+     "vi": "Theo phía hiệp hội nông dân, từ 2021 đến năm ngoái",
+     "facts": [
+      "f15"
+     ],
+     "tts": "낙농가 단체 주장으로는, 이천이십일 년부터 작년까지"
+    },
+    {
+     "id": "s06-24",
+     "text": "생산비는 리터당 175원 올랐는데",
+     "tts": "생산비는 리터당 백칠십오 원 올랐는데",
+     "vi": "chi phí sản xuất tăng 175 won mỗi lít,",
+     "facts": [
+      "f15"
+     ]
+    },
+    {
+     "id": "s06-25",
+     "text": "원유 값에 반영된 건 88원, 절반쯤이었다고 합니다.",
+     "tts": "원유 값에 반영된 건 팔십팔 원, 절반쯤이었다고 합니다.",
+     "vi": "mà phần đưa vào giá sữa nguyên liệu chỉ 88 won, khoảng một nửa.",
+     "facts": [
+      "f15"
+     ]
+    },
+    {
+     "id": "s06-26",
+     "text": "2021년부터 작년까지 문을 닫은 낙농가가 834곳이에요.",
+     "tts": "이천이십일 년부터 작년까지 문을 닫은 낙농가가 팔백삼십사 곳이에요.",
+     "vi": "Từ 2021 đến năm ngoái có 834 nông hộ bò sữa đóng cửa.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s06-27",
+     "text": "전체 일곱 곳 가운데 한 곳꼴입니다.",
+     "vi": "Cứ bảy hộ thì một hộ.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s06-28",
+     "text": "비용이 높은 건 분명합니다. 하지만 그게 전부는 아니에요.",
+     "vi": "Chi phí cao là rõ. Nhưng đó chưa phải tất cả.",
+     "facts": []
+    },
+    {
+     "id": "s06-29",
+     "text": "가게 값이 오른 몫은 다 어디로 갔을까요?",
+     "vi": "Vậy phần giá bán lẻ tăng lên đã đi đâu?",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "point",
+   "chapter": "셋째, 목장에서 냉장고까지",
+   "lines": [
+    {
+     "id": "s07-01",
+     "text": "셋째, 목장에서 마트 냉장고까지의 길입니다.",
+     "vi": "Thứ ba, quãng đường từ trang trại tới tủ lạnh siêu thị.",
+     "facts": []
+    },
+    {
+     "id": "s07-02",
+     "text": "원유가 공장에서 살균되고 포장돼,",
+     "vi": "Sữa nguyên liệu được tiệt khuẩn, đóng gói ở nhà máy,",
+     "facts": []
+    },
+    {
+     "id": "s07-03",
+     "text": "차에 실려 가게에 놓이기까지.",
+     "vi": "rồi chở lên xe, bày ra cửa hàng.",
+     "facts": []
+    },
+    {
+     "id": "s07-04",
+     "text": "이 길에서 붙는 몫이 생각보다 큽니다.",
+     "vi": "Phần cộng thêm trên quãng đường này lớn hơn ta tưởng.",
+     "facts": []
+    },
+    {
+     "id": "s07-05",
+     "text": "낙농가 쪽 계산을 하나 보시죠.",
+     "vi": "Hãy xem một phép tính của phía nông dân.",
+     "facts": []
+    },
+    {
+     "id": "s07-06",
+     "text": "2004년부터 2024년까지 20년 동안",
+     "tts": "이천사 년부터 이천이십사 년까지 이십 년 동안",
+     "vi": "Trong 20 năm từ 2004 đến 2024",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s07-07",
+     "text": "가게 우윳값은 리터당 1,706원 올랐습니다.",
+     "tts": "가게 우윳값은 리터당 천칠백육 원 올랐습니다.",
+     "vi": "giá sữa bán lẻ tăng 1.706 won/lít.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s07-08",
+     "text": "그중 원유 값이 오른 몫은 567원.",
+     "tts": "그중 원유 값이 오른 몫은 오백육십칠 원.",
+     "vi": "Trong đó phần do giá sữa nguyên liệu là 567 won.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s07-09",
+     "text": "나머지 열에 일곱 가까이는 가공과 유통에서 붙었다는 거예요.",
+     "vi": "Gần bảy phần mười còn lại phát sinh ở khâu chế biến và phân phối.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s07-10",
+     "text": "물론 농가 쪽 계산이라, 유업체는 달리 볼 수 있습니다.",
+     "vi": "Tất nhiên đây là số của phía nông dân, công ty sữa có thể nhìn khác.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s07-11",
+     "text": "나라별 유통 마진을 비교한 분석도 있어요.",
+     "vi": "Cũng có phân tích so sánh biên lợi phân phối giữa các nước.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s07-12",
+     "text": "측정 기준이 분명히 밝혀지진 않았지만,",
+     "vi": "Tiêu chí đo chưa được công bố rõ, nhưng",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s07-13",
+     "text": "우리 35.1%, 일본 16.8%, 미국 8.8%라고 합니다.",
+     "tts": "우리 삼십오 점 일 퍼센트, 일본 십육 점 팔 퍼센트, 미국 팔 점 팔 퍼센트라고 합니다.",
+     "vi": "Hàn 35,1%, Nhật 16,8%, Mỹ 8,8%.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s07-14",
+     "text": "일본의 두 배, 미국의 네 배쯤이에요.",
+     "vi": "Khoảng gấp đôi Nhật, gấp bốn Mỹ.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s07-15",
+     "text": "그리고 이 몫에도 일방통행 성격이 있습니다.",
+     "vi": "Và phần này cũng mang tính một chiều.",
+     "facts": []
+    },
+    {
+     "id": "s07-16",
+     "text": "인건비나 포장재 값은 원유 값과 따로 움직이니까요.",
+     "vi": "Vì tiền công hay bao bì biến động tách khỏi giá sữa nguyên liệu.",
+     "facts": []
+    },
+    {
+     "id": "s07-17",
+     "text": "원유 값이 묶여도, 이쪽 비용은 제 갈 길을 갑니다.",
+     "vi": "Giá sữa nguyên liệu có bị giữ thì chi phí bên này vẫn đi đường riêng.",
+     "facts": []
+    },
+    {
+     "id": "s07-18",
+     "text": "그 결과는 진열대에서 보입니다.",
+     "vi": "Kết quả hiện ra trên kệ hàng.",
+     "facts": []
+    },
+    {
+     "id": "s07-19",
+     "text": "한 해외 가격 비교 사이트에 따르면, 올해 1월 기준",
+     "tts": "한 해외 가격 비교 사이트에 따르면, 올해 일월 기준",
+     "vi": "Theo một trang so sánh giá nước ngoài, tính đến tháng 1 năm nay",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s07-20",
+     "text": "우리 저지방 우유는 리터당 3.42달러.",
+     "tts": "우리 저지방 우유는 리터당 삼 점 사이 달러.",
+     "vi": "sữa ít béo của ta là 3,42 đô la/lít.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s07-21",
+     "text": "78개 나라 가운데 가장 비싼 축에 들었어요.",
+     "tts": "칠십팔 개 나라 가운데 가장 비싼 축에 들었어요.",
+     "vi": "Thuộc nhóm đắt nhất trong 78 nước.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s07-22",
+     "text": "일본은 1.79달러, 폴란드는 0.87달러였고요.",
+     "tts": "일본은 일 점 칠구 달러, 폴란드는 영 점 팔칠 달러였고요.",
+     "vi": "Nhật 1,79 đô, Ba Lan 0,87 đô.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s07-23",
+     "text": "환율 따라 달라지는 추정치지만, 폴란드의 네 배 가까이죠.",
+     "vi": "Là số ước tính tùy tỷ giá, nhưng gần gấp bốn Ba Lan.",
+     "facts": [
+      "f44"
+     ]
+    },
+    {
+     "id": "s07-24",
+     "text": "공식이 값을 붙잡고, 비용은 높고, 중간 몫은 큽니다.",
+     "vi": "Công thức giữ giá, chi phí cao, phần ở giữa lớn.",
+     "facts": []
+    },
+    {
+     "id": "s07-25",
+     "text": "이 세 톱니가 맞물려 일방통행을 만든 겁니다.",
+     "vi": "Ba bánh răng ấy khớp vào nhau tạo nên đường một chiều.",
+     "facts": []
+    },
+    {
+     "id": "s07-26",
+     "text": "그런데 올해, 이 길로 다른 차가 들어오기 시작했어요.",
+     "vi": "Nhưng năm nay, trên con đường này bắt đầu có xe khác đi vào.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "twist",
+   "chapter": "관세 0%와 폴란드 우유",
+   "lines": [
+    {
+     "id": "s08-01",
+     "text": "그런데 여기서 이야기가 뒤집힙니다.",
+     "vi": "Nhưng đến đây câu chuyện lật ngược.",
+     "facts": []
+    },
+    {
+     "id": "s08-02",
+     "text": "올해 1월, 미국산 우유 관세가 0%가 됐어요.",
+     "tts": "올해 일월, 미국산 우유 관세가 영 퍼센트가 됐어요.",
+     "vi": "Tháng 1 năm nay, thuế sữa Mỹ về 0%.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s08-03",
+     "text": "7월엔 유럽산 멸균우유 관세도 0%가 됐습니다.",
+     "tts": "칠월엔 유럽산 멸균우유 관세도 영 퍼센트가 됐습니다.",
+     "vi": "Tháng 7, thuế sữa tiệt trùng châu Âu cũng về 0%.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s08-04",
+     "text": "자유무역협정으로 해마다 조금씩 줄던 관세가 끝내 사라진 거죠.",
+     "vi": "Thuế giảm dần từng năm theo FTA, cuối cùng đã biến mất.",
+     "facts": [
+      "f51"
+     ]
+    },
+    {
+     "id": "s08-05",
+     "text": "관세가 줄어드는 사이, 빠르게 늘어난 게 멸균우유입니다.",
+     "vi": "Thứ vào nhanh nhất qua cánh cửa ấy là sữa tiệt trùng. [sửa theo review vòng 3]",
+     "facts": [
+      "f54",
+      "f51"
+     ]
+    },
+    {
+     "id": "s08-06",
+     "text": "멸균우유 수입은 2016년 1,214톤에서",
+     "tts": "멸균우유 수입은 이천십육 년 천이백십사 톤에서",
+     "vi": "Nhập khẩu sữa tiệt trùng từ 1.214 tấn năm 2016",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s08-07",
+     "text": "작년 5만 740톤, 약 40배로 늘었어요.",
+     "tts": "작년 오만 칠백사십 톤, 약 사십 배로 늘었어요.",
+     "vi": "lên 50.740 tấn năm ngoái, tăng khoảng 40 lần.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s08-08",
+     "text": "대형 덤프트럭으로 어림잡아 2천 대 분량입니다.",
+     "tts": "대형 덤프트럭으로 어림잡아 이천 대 분량입니다.",
+     "vi": "Ước chừng bằng 2.000 xe ben cỡ lớn.",
+     "facts": [
+      "f43"
+     ]
+    },
+    {
+     "id": "s08-09",
+     "text": "올해는 5월까지만 2만 1,643톤,",
+     "tts": "올해는 오월까지만 이만 천육백사십삼 톤,",
+     "vi": "Năm nay riêng đến tháng 5 đã 21.643 tấn,",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s08-10",
+     "text": "작년 한 해 기록을 넘을 기세예요.",
+     "vi": "đang trên đà vượt kỷ lục cả năm ngoái.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s08-11",
+     "text": "1월부터 7월까지 들어온 멸균우유는 열 팩 중 아홉 팩이",
+     "tts": "일월부터 칠월까지 들어온 멸균우유는 열 팩 중 아홉 팩이",
+     "vi": "Sữa tiệt trùng nhập từ tháng 1 đến tháng 7, cứ mười hộp thì chín hộp",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s08-12",
+     "text": "폴란드산이었습니다.",
+     "vi": "là của Ba Lan.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s08-13",
+     "text": "그럼 값은 어디서 움직이고 있을까요?",
+     "vi": "Vậy giá đang dịch chuyển ở đâu?",
+     "facts": []
+    },
+    {
+     "id": "s08-14",
+     "text": "올해 흰 우유 원유 값은 그대로 묶였습니다.",
+     "vi": "Năm nay giá sữa nguyên liệu cho sữa trắng vẫn bị giữ nguyên.",
+     "facts": [
+      "f10",
+      "f52"
+     ]
+    },
+    {
+     "id": "s08-15",
+     "text": "서울우유는 올해 값을 올릴 계획이 없다고 밝혔고,",
+     "vi": "Seoul Milk cho biết năm nay không có kế hoạch tăng giá,",
+     "facts": [
+      "f52"
+     ]
+    },
+    {
+     "id": "s08-16",
+     "text": "매일유업은 11월에 9개 품목을 3~8% 올리면서",
+     "tts": "매일유업은 십일월에 아홉 개 품목을 삼에서 팔 퍼센트 올리면서",
+     "vi": "Maeil tháng 11 tăng giá 9 mặt hàng 3-8%",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s08-17",
+     "text": "흰 우유 매일우유는 뺐습니다.",
+     "vi": "nhưng chừa sữa trắng Maeil Milk ra.",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s08-18",
+     "text": "빙그레도 이달 요플레, 투게더 같은 제품 값을 올리기로 했어요.",
+     "vi": "Binggrae cũng quyết định tăng giá các sản phẩm như Yoplait, Together trong tháng này.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s08-19",
+     "text": "많게는 9.7%까지요. 바나나맛우유는 빼고요.",
+     "tts": "많게는 구 점 칠 퍼센트까지요. 바나나맛우유는 빼고요.",
+     "vi": "Nhiều nhất tới 9,7%. Trừ sữa vị chuối.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s08-20",
+     "text": "빙그레의 올해 3분기까지 영업이익은 1,487억 원으로,",
+     "tts": "빙그레의 올해 삼 분기까지 영업이익은 천사백팔십칠억 원으로,",
+     "vi": "Lợi nhuận kinh doanh của Binggrae đến quý 3 năm nay là 148,7 tỷ won,",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s08-21",
+     "text": "1년 전보다 49.9% 늘었습니다.",
+     "tts": "일 년 전보다 사십구 점 구 퍼센트 늘었습니다.",
+     "vi": "tăng 49,9% so với một năm trước.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s08-22",
+     "text": "회사는 탈지분유와 유청 같은 원료 값이 올라 어쩔 수 없었다고 설명합니다.",
+     "vi": "Công ty giải thích là do giá nguyên liệu như sữa bột tách béo, whey tăng nên buộc phải tăng.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s08-23",
+     "text": "흰 우유는 건드리지 않고, 요구르트·아이스크림 값이 오른 모양새입니다.",
+     "vi": "Sữa trắng không bị đụng tới, còn giá sữa chua, kem thì tăng.",
+     "facts": [
+      "f35",
+      "f34"
+     ]
+    },
+    {
+     "id": "s08-24",
+     "text": "그 사이, 싼 값을 앞세운 수입 우유는 자리를 넓혀 왔고요.",
+     "vi": "Sữa nhập khẩu lấy giá rẻ làm lợi thế nên đã mở rộng chỗ đứng chừng ấy. [sửa theo review vòng 3, bám câu nguồn]",
+     "facts": [
+      "f54"
+     ]
+    },
+    {
+     "id": "s08-25",
+     "text": "덜 팔려도 값은 못 내리고, 그러니 또 덜 팔리는 길이죠.",
+     "vi": "Bán ít mà không hạ giá được, nên lại càng bán ít.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "fair",
+   "chapter": "공정하게 짚을 것들",
+   "lines": [
+    {
+     "id": "s09-01",
+     "text": "공정하게 짚을 게 있습니다.",
+     "vi": "Có mấy điều cần nói cho công bằng.",
+     "facts": []
+    },
+    {
+     "id": "s09-02",
+     "text": "댓글에서 자주 보이는 이야기 다섯 가지를 차례로 보죠.",
+     "vi": "Ta lần lượt xem năm chuyện hay thấy trong bình luận.",
+     "facts": []
+    },
+    {
+     "id": "s09-03",
+     "text": "하나, 수입 멸균우유는 믿을 만한가.",
+     "vi": "Một: sữa tiệt trùng nhập có đáng tin không.",
+     "facts": []
+    },
+    {
+     "id": "s09-04",
+     "text": "유통기한이 1년이나 되니 뭘 넣은 게 아니냐는 걱정이 많아요.",
+     "tts": "유통기한이 일 년이나 되니 뭘 넣은 게 아니냐는 걱정이 많아요.",
+     "vi": "Nhiều người lo hạn dùng tới 1 năm thì chắc có cho thêm gì đó.",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s09-05",
+     "text": "멸균, 이름 그대로 균을 없애 오래 두도록 만든 제품이에요.",
+     "vi": "Tiệt trùng, đúng như tên gọi, là diệt khuẩn để làm ra sản phẩm để được lâu.",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s09-06",
+     "text": "냉장 신선우유와는 처음부터 종류가 다르죠.",
+     "vi": "Ngay từ đầu đã khác loại với sữa tươi bảo quản lạnh.",
+     "facts": [
+      "f26",
+      "f38"
+     ]
+    },
+    {
+     "id": "s09-07",
+     "text": "폴란드에서 원유에 물을 탄 사건도 실제로 있었어요.",
+     "vi": "Vụ pha nước vào sữa nguyên liệu ở Ba Lan cũng có thật.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s09-08",
+     "text": "70명 넘게 재판에 넘겨졌습니다.",
+     "tts": "칠십 명 넘게 재판에 넘겨졌습니다.",
+     "vi": "Hơn 70 người đã bị đưa ra xét xử.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s09-09",
+     "text": "다만 식약처는 연루 제품이 한국에 들어온 적 없다는 답을 받았다고 했어요.",
+     "vi": "Nhưng Bộ An toàn Thực phẩm cho biết đã nhận được trả lời rằng sản phẩm liên quan chưa từng vào Hàn Quốc.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s09-10",
+     "text": "2023년 한 조사에서 구매자 불만은",
+     "tts": "이천이십삼 년 한 조사에서 구매자 불만은",
+     "vi": "Trong một khảo sát năm 2023, phàn nàn của người mua",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s09-11",
+     "text": "팩 파손이 29.4%, 맛과 향이 24.8%였어요.",
+     "tts": "팩 파손이 이십구 점 사 퍼센트, 맛과 향이 이십사 점 팔 퍼센트였어요.",
+     "vi": "là hộp bị hỏng 29,4%, vị và mùi 24,8%.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s09-12",
+     "text": "둘, 누구 탓이냐.",
+     "vi": "Hai: lỗi tại ai.",
+     "facts": []
+    },
+    {
+     "id": "s09-13",
+     "text": "농가가 보호받아서라는 분도, 유업체 폭리라는 분도 계세요.",
+     "vi": "Có người bảo do nông dân được bảo hộ, có người bảo công ty sữa ăn lãi cắt cổ.",
+     "facts": []
+    },
+    {
+     "id": "s09-14",
+     "text": "낙농가 쪽 계산으로는 인상분 상당 부분이 가공·유통에서 붙었습니다.",
+     "vi": "Theo tính toán phía nông dân, phần lớn mức tăng phát sinh ở chế biến, phân phối.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s09-15",
+     "text": "하지만 쿼터와 생산비 공식이 값을 붙잡는 것도 사실이에요.",
+     "vi": "Nhưng hạn ngạch và công thức theo chi phí cũng giữ giá, điều đó là thật.",
+     "facts": [
+      "f12",
+      "f13"
+     ]
+    },
+    {
+     "id": "s09-16",
+     "text": "젖소 한 마리당 순수익이 작년 223만 5천 원,",
+     "tts": "젖소 한 마리당 순수익이 작년 이백이십삼만 오천 원,",
+     "vi": "Lãi ròng mỗi con bò sữa năm ngoái là 2.235.000 won,",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s09-17",
+     "text": "1년 새 3.9% 늘어난 것도 사실이고요.",
+     "tts": "일 년 새 삼 점 구 퍼센트 늘어난 것도 사실이고요.",
+     "vi": "tăng 3,9% trong một năm, cũng là thật.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s09-18",
+     "text": "어느 한쪽만의 잘못은 아닙니다.",
+     "vi": "Không phải lỗi của riêng một bên nào.",
+     "facts": []
+    },
+    {
+     "id": "s09-19",
+     "text": "셋, 우유를 버리면서 값은 안 내린다?",
+     "vi": "Ba: đổ sữa đi mà không chịu hạ giá?",
+     "facts": []
+    },
+    {
+     "id": "s09-20",
+     "text": "남는 우유는 버리기보다 분유로 쌓아 두는 일이 많아요.",
+     "vi": "Sữa dư thường được làm thành sữa bột cất kho hơn là đổ đi.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s09-21",
+     "text": "그 분유가 수입산보다 세 배쯤 비싸 잘 안 팔리는 게 문제죠.",
+     "vi": "Vấn đề là sữa bột ấy đắt gấp ba hàng nhập nên khó bán.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s09-22",
+     "text": "쿼터 때문에 정해진 값에 사야 하니, 값도 쉽게 안 내려가고요.",
+     "vi": "Vì hạn ngạch buộc mua theo giá định sẵn, nên giá khó giảm.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s09-23",
+     "text": "넷, 한국 우유가 세계에서 제일 비싸다?",
+     "vi": "Bốn: sữa Hàn đắt nhất thế giới?",
+     "facts": []
+    },
+    {
+     "id": "s09-24",
+     "text": "비싼 축에 드는 건 맞지만, 순위는 자료마다 달라요.",
+     "vi": "Thuộc nhóm đắt là đúng, nhưng thứ hạng mỗi nguồn một khác.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s09-25",
+     "text": "미국 우유가 1리터에 500원이라는 말은 확인되지 않았습니다.",
+     "tts": "미국 우유가 일 리터에 오백 원이라는 말은 확인되지 않았습니다.",
+     "vi": "Chuyện sữa Mỹ 500 won một lít thì chưa được xác nhận.",
+     "facts": [
+      "f21",
+      "f50"
+     ]
+    },
+    {
+     "id": "s09-26",
+     "text": "미국에서 싼 건 농가가 받는 원유 값, 리터당 약 629원이에요.",
+     "tts": "미국에서 싼 건 농가가 받는 원유 값, 리터당 약 육백이십구 원이에요.",
+     "vi": "Thứ rẻ ở Mỹ là giá sữa nguyên liệu nông hộ nhận, khoảng 629 won/lít.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s09-27",
+     "text": "가게 값으로 치면 미국 우유도 우리와 비슷하게 비싼 편이었어요.",
+     "vi": "Tính theo giá bán lẻ thì sữa Mỹ cũng đắt gần như ta.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s09-28",
+     "text": "가게 값과 농가 값을 섞으면 오해가 생기죠.",
+     "vi": "Trộn giá bán lẻ với giá trang trại là sinh hiểu lầm.",
+     "facts": []
+    },
+    {
+     "id": "s09-29",
+     "text": "다섯, 수입을 열면 우리 낙농이 무너진다?",
+     "vi": "Năm: mở cửa nhập khẩu thì ngành sữa trong nước sụp đổ?",
+     "facts": []
+    },
+    {
+     "id": "s09-30",
+     "text": "멸균우유 수입은 아직 국내 원유 생산의 3% 수준이에요.",
+     "tts": "멸균우유 수입은 아직 국내 원유 생산의 삼 퍼센트 수준이에요.",
+     "vi": "Sữa tiệt trùng nhập mới chỉ bằng khoảng 3% sản lượng sữa nguyên liệu trong nước.",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s09-31",
+     "text": "다만 분유 같은 수입 유제품까지 더하면 사정이 다른데,",
+     "vi": "Nhưng nếu cộng cả các chế phẩm sữa nhập như sữa bột thì khác,",
+     "facts": [
+      "f32",
+      "f29"
+     ]
+    },
+    {
+     "id": "s09-32",
+     "text": "그 이야기는 바로 뒤에서 하겠습니다.",
+     "vi": "Chuyện đó ta sẽ nói ngay sau đây.",
+     "facts": []
+    },
+    {
+     "id": "s09-33",
+     "text": "반대로, 보호 비용을 소비자가 계속 떠안을 순 없다는 목소리도 있어요.",
+     "vi": "Ngược lại cũng có ý kiến người tiêu dùng không thể gánh mãi chi phí bảo hộ.",
+     "facts": []
+    },
+    {
+     "id": "s09-34",
+     "text": "둘 다 일리가 있습니다.",
+     "vi": "Cả hai đều có lý.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "worry",
+   "chapter": "남는 걱정",
+   "lines": [
+    {
+     "id": "s10-01",
+     "text": "그래도 걱정이 하나 남습니다.",
+     "vi": "Dù vậy vẫn còn một nỗi lo.",
+     "facts": []
+    },
+    {
+     "id": "s10-02",
+     "text": "낙농가 단체에 따르면, 작년 우유 자급률은 45.8%였어요.",
+     "tts": "낙농가 단체에 따르면, 작년 우유 자급률은 사십오 점 팔 퍼센트였어요.",
+     "vi": "Tỷ lệ tự cung sữa năm ngoái là 45,8%. [sửa theo review vòng 3]",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s10-03",
+     "text": "우리가 먹는 우유와 유제품의 절반도 우리 목장이 못 대는 거죠.",
+     "vi": "Trang trại trong nước không cung được nổi một nửa sữa và chế phẩm ta dùng.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s10-04",
+     "text": "이게 왜 우리 일이냐면요.",
+     "vi": "Vì sao đây là chuyện của chúng ta?",
+     "facts": []
+    },
+    {
+     "id": "s10-05",
+     "text": "갓 짠 신선우유는 멀리서 실어 올 수가 없어요.",
+     "vi": "Sữa tươi mới vắt thì không chở từ xa về được.",
+     "facts": []
+    },
+    {
+     "id": "s10-06",
+     "text": "업계 설명으론 국산 신선우유는 짠 뒤 평균 사흘 안에 우리 손에 옵니다.",
+     "vi": "Theo phía ngành sữa, sữa tươi nội đến tay ta trung bình trong vòng 3 ngày sau khi vắt.",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s10-07",
+     "text": "수입 멸균우유의 유통기한은 평균 1년이고요.",
+     "tts": "수입 멸균우유의 유통기한은 평균 일 년이고요.",
+     "vi": "Còn hạn dùng sữa tiệt trùng nhập trung bình 1 năm.",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s10-08",
+     "text": "목장이 사라지면, 사흘짜리 우유도 함께 사라집니다.",
+     "vi": "Trang trại biến mất thì sữa 'ba ngày' cũng biến mất theo.",
+     "facts": []
+    },
+    {
+     "id": "s10-09",
+     "text": "손주에게 갓 짠 우유를 골라 줄 수 없게 되는 거죠.",
+     "vi": "Ta sẽ không còn chọn được sữa mới vắt cho cháu.",
+     "facts": []
+    },
+    {
+     "id": "s10-10",
+     "text": "일방통행 값을 그대로 두면 손님이 떠나고,",
+     "vi": "Cứ để giá một chiều như vậy thì khách bỏ đi,",
+     "facts": []
+    },
+    {
+     "id": "s10-11",
+     "text": "손님이 떠나면 목장도 떠납니다.",
+     "vi": "khách bỏ đi thì trang trại cũng ra đi.",
+     "facts": []
+    },
+    {
+     "id": "s10-12",
+     "text": "값이 내려올 길을 내면서 목장도 지키는 방법.",
+     "vi": "Cách vừa mở đường cho giá xuống, vừa giữ được trang trại.",
+     "facts": []
+    },
+    {
+     "id": "s10-13",
+     "text": "그게 우리 모두에게 남은 숙제입니다.",
+     "vi": "Đó là bài tập còn lại cho tất cả chúng ta.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "tips",
+   "chapter": "이번 주 해볼 세 가지",
+   "lines": [
+    {
+     "id": "s11-01",
+     "text": "그럼 이번 주, 우리가 해 볼 만한 일 세 가지입니다.",
+     "vi": "Vậy tuần này, có ba việc ta có thể thử.",
+     "facts": []
+    },
+    {
+     "id": "s11-02",
+     "text": "하나, 마트 자체 상표 우유를 한번 보세요.",
+     "vi": "Một, hãy xem thử sữa nhãn riêng của siêu thị.",
+     "facts": []
+    },
+    {
+     "id": "s11-03",
+     "text": "이마트 노브랜드 '굿밀크'는 조사 당시 1리터 1,890원이었어요.",
+     "tts": "이마트 노브랜드 '굿밀크'는 조사 당시 일 리터 천팔백구십 원이었어요.",
+     "vi": "Sữa 'Good Milk' của No Brand (Emart) lúc khảo sát là 1.890 won/lít.",
+     "facts": [
+      "f36"
+     ]
+    },
+    {
+     "id": "s11-04",
+     "text": "같은 용량 제조사 우유보다 40%쯤 쌌고요.",
+     "tts": "같은 용량 제조사 우유보다 사십 퍼센트쯤 쌌고요.",
+     "vi": "rẻ hơn sữa hãng cùng dung tích khoảng 40%.",
+     "facts": [
+      "f36"
+     ]
+    },
+    {
+     "id": "s11-05",
+     "text": "지금은 값이 달라졌을 수 있으니 가격표를 꼭 보세요.",
+     "vi": "Giờ giá có thể đã khác, nên nhớ xem bảng giá.",
+     "facts": [
+      "f36"
+     ]
+    },
+    {
+     "id": "s11-06",
+     "text": "품질 걱정은 크게 안 하셔도 됩니다.",
+     "vi": "Không cần lo nhiều về chất lượng.",
+     "facts": []
+    },
+    {
+     "id": "s11-07",
+     "text": "국내 원유의 99.59%가 1등급을 받거든요.",
+     "tts": "국내 원유의 구십구 점 오구 퍼센트가 일 등급을 받거든요.",
+     "vi": "Vì 99,59% sữa nguyên liệu trong nước đạt hạng 1.",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s11-08",
+     "text": "둘, 수입 멸균우유를 사신다면 제조일을 보세요.",
+     "vi": "Hai, nếu mua sữa tiệt trùng nhập, hãy xem ngày sản xuất.",
+     "facts": []
+    },
+    {
+     "id": "s11-09",
+     "text": "유통기한만 보면, 만든 지 몇 달 된 우유가 올 수도 있어요.",
+     "vi": "Chỉ nhìn hạn dùng thì có khi nhận về sữa đã làm ra mấy tháng.",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s11-10",
+     "text": "국산 멸균우유는 유통기한이 석 달쯤이니 함께 비교해 보시고요.",
+     "vi": "Sữa tiệt trùng nội hạn khoảng ba tháng, nên so cùng.",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s11-11",
+     "text": "셋, 같은 종류끼리, 리터당 값으로 비교하세요.",
+     "vi": "Ba, so cùng loại với nhau, theo giá mỗi lít.",
+     "facts": []
+    },
+    {
+     "id": "s11-12",
+     "text": "신선우유는 신선우유끼리, 멸균은 멸균끼리요.",
+     "vi": "Sữa tươi với sữa tươi, tiệt trùng với tiệt trùng.",
+     "facts": []
+    },
+    {
+     "id": "s11-13",
+     "text": "1리터 말고 900㎖ 제품도 있으니 리터당 값을 꼭 보시고요.",
+     "tts": "일 리터 말고 구백 밀리리터 제품도 있으니 리터당 값을 꼭 보시고요.",
+     "vi": "Ngoài loại 1 lít còn có loại 900ml, nên nhớ xem giá mỗi lít.",
+     "facts": [
+      "f08"
+     ]
+    },
+    {
+     "id": "s11-14",
+     "text": "처음에 약속드린, 우리 우유가 제값인지 보는 방법이 이겁니다.",
+     "vi": "Đây chính là cách kiểm tra sữa nhà mình có đúng giá không, như đã hứa ở đầu video.",
+     "facts": []
+    },
+    {
+     "id": "s11-15",
+     "text": "우유를 고를 때 신선도를 가장 먼저 보는 분이 열에 셋, 29.9%예요.",
+     "tts": "우유를 고를 때 신선도를 가장 먼저 보는 분이 열에 셋, 이십구 점 구 퍼센트예요.",
+     "vi": "Khi chọn sữa, điều người Hàn xem đầu tiên là độ tươi, 29,9%. [sửa theo review vòng 3]",
+     "facts": [
+      "f41"
+     ]
+    },
+    {
+     "id": "s11-16",
+     "text": "가격은 17.9%로 그다음이었어요.",
+     "tts": "가격은 십칠 점 구 퍼센트로 그다음이었어요.",
+     "vi": "Giá cả đứng sau, 17,9%.",
+     "facts": [
+      "f41"
+     ]
+    },
+    {
+     "id": "s11-17",
+     "text": "신선함과 값, 둘 다 따져 보시면 됩니다.",
+     "vi": "Cứ cân cả độ tươi lẫn giá là được.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "kind": "ending",
+   "chapter": "다시, 순자 할머니",
+   "lines": [
+    {
+     "id": "s12-01",
+     "text": "다시 순자 할머니의 마트로 가 볼까요.",
+     "vi": "Hãy quay lại siêu thị của bà Sun-ja.",
+     "facts": []
+    },
+    {
+     "id": "s12-02",
+     "text": "냉장고 앞에서, 인터넷에서 본 폴란드 우유를 떠올립니다.",
+     "vi": "Đứng trước tủ lạnh, bà nhớ lại hộp sữa Ba Lan đã thấy trên mạng.",
+     "facts": []
+    },
+    {
+     "id": "s12-03",
+     "text": "이제 할머니는 압니다.",
+     "vi": "Giờ thì bà đã hiểu.",
+     "facts": []
+    },
+    {
+     "id": "s12-04",
+     "text": "덜 마시는데 값이 안 내려오는 건 누구 하나의 욕심 때문만은 아니라는 걸.",
+     "vi": "Uống ít mà giá không xuống, không chỉ vì lòng tham của một ai.",
+     "facts": []
+    },
+    {
+     "id": "s12-05",
+     "text": "생산비만 보는 공식, 비싼 사료와 작은 목장, 긴 유통.",
+     "vi": "Công thức chỉ nhìn chi phí, thức ăn đắt và trại nhỏ, khâu phân phối dài.",
+     "facts": []
+    },
+    {
+     "id": "s12-06",
+     "text": "세 톱니가 맞물린 일방통행이라는 걸요.",
+     "vi": "Đó là đường một chiều do ba bánh răng khớp lại.",
+     "facts": []
+    },
+    {
+     "id": "s12-07",
+     "text": "할머니는 오늘 마트 상표 국산 우유 한 통을 골랐습니다.",
+     "vi": "Hôm nay bà chọn một hộp sữa nội nhãn siêu thị.",
+     "facts": []
+    },
+    {
+     "id": "s12-08",
+     "text": "손주가 오는 주말엔 신선우유를 한 통 더 사기로 했고요.",
+     "vi": "Cuối tuần cháu đến, bà định mua thêm một hộp sữa tươi.",
+     "facts": []
+    },
+    {
+     "id": "s12-09",
+     "text": "새벽 대문 앞 달그락 소리는 이제 없지만,",
+     "vi": "Tiếng lách cách trước cổng lúc rạng sáng giờ không còn,",
+     "facts": []
+    },
+    {
+     "id": "s12-10",
+     "text": "그 우유를 짜던 목장은 아직 우리 곁에 있습니다.",
+     "vi": "nhưng những trang trại vắt ra sữa ấy vẫn còn bên ta.",
+     "facts": []
+    },
+    {
+     "id": "s12-11",
+     "text": "우윳값의 일방통행, 언젠가 양쪽으로 다니는 길이 되길 바랍니다.",
+     "vi": "Mong rằng đường một chiều của giá sữa, một ngày sẽ thành đường hai chiều.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "kind": "cta",
+   "chapter": "여러분의 선택은?",
+   "lines": [
+    {
+     "id": "s13-01",
+     "text": "오늘의 질문입니다.",
+     "vi": "Câu hỏi hôm nay.",
+     "facts": []
+    },
+    {
+     "id": "s13-02",
+     "text": "우유, 여러분은 어떻게 고르세요?",
+     "vi": "Sữa, quý vị chọn thế nào?",
+     "facts": []
+    },
+    {
+     "id": "s13-03",
+     "text": "A, 비싸도 국산 신선우유.",
+     "vi": "A: đắt mấy cũng sữa tươi nội.",
+     "facts": []
+    },
+    {
+     "id": "s13-04",
+     "text": "B, 싸면 수입 멸균우유도 괜찮다.",
+     "vi": "B: rẻ thì sữa tiệt trùng nhập cũng được.",
+     "facts": []
+    },
+    {
+     "id": "s13-05",
+     "text": "댓글에 A 또는 B로 남겨 주세요.",
+     "vi": "Hãy để lại A hoặc B trong bình luận.",
+     "facts": []
+    },
+    {
+     "id": "s13-06",
+     "text": "도움이 되셨다면 구독과 좋아요 부탁드립니다.",
+     "vi": "Nếu thấy hữu ích, xin đăng ký và bấm thích.",
+     "facts": []
+    },
+    {
+     "id": "s13-07",
+     "text": "오늘도 끝까지 함께해 주셔서 고맙습니다.",
+     "vi": "Cảm ơn quý vị đã ở lại đến cuối.",
+     "facts": []
+    },
+    {
+     "id": "s13-08",
+     "text": "다음 이야기에서 또 뵙겠습니다.",
+     "vi": "Hẹn gặp lại trong câu chuyện tiếp theo.",
+     "facts": []
+    }
+   ]
+  }
+ ],
+ "ab_question": {
+  "q": "우유, 여러분은 어떻게 고르세요?",
+  "a": "비싸도 국산 신선우유",
+  "b": "싸면 수입 멸균우유도 괜찮다"
+ }
+}

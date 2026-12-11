@@ -1,0 +1,66 @@
+{
+ "titles": [
+  "\"국산 우유 이제 안 사요\" 덜 마시는데 우윳값만 안 내리는 진짜 이유",
+  "\"국산 우유 이제 안 사요\" 남아도는데 값은 그대로인 진짜 이유",
+  "\"우유 누가 사나요\" 덜 마셔도 우윳값이 안 내리는 진짜 이유"
+ ],
+ "title": "\"국산 우유 이제 안 사요\" 덜 마시는데 우윳값만 안 내리는 진짜 이유",
+ "thumbnail": {
+  "images": [
+   "thumb_milk_carton_hand"
+  ],
+  "arrow": false,
+  "line1": "\"그런데 값은 왜 그대로?\"",
+  "line2": "국산 흰 우유의 몰락",
+  "tag": "1리터 3천 원 그대로?!",
+  "image_briefs": [
+   {
+    "id": "thumb_milk_carton_hand",
+    "kind": "thumb",
+    "size": "1280x450",
+    "brief": "Một cảnh liền duy nhất, ánh nắng sáng ấm buổi sớm trong siêu thị Hàn Quốc: nhân vật chính là MỘT hộp sữa tươi trắng 1 lít kiểu Hàn (hộp giấy mái nhà, màu trắng-xanh dương, không chữ) to, chiếm hơn 1/3 khung hình, đặt ở giữa-phải, đeo một thẻ giá đỏ thật to (không có chữ số). Bàn tay một bà cụ (tay áo cardigan len hồng đất) đang cầm hộp sữa nhấc lên xem, chỉ thấy bàn tay và cổ tay, không thấy mặt buồn bã. Nền phía sau mờ: kệ tủ lạnh còn nhiều hộp sữa cùng loại xếp đầy (hàng thừa), góc trái xa mờ một chồng hộp sữa tiệt trùng nhập khẩu. Không chia đôi trước/sau, không có ảnh ghép, không có mũi tên. Màu bão hòa, tương phản mạnh, dễ nhận ra ở cỡ 160px, không có chữ."
+   }
+  ]
+ },
+ "summary": "흰 우유는 40년 가까이 만에 가장 덜 마시는데, 우윳값은 2020년보다 여전히 4분의 1쯤 높은 자리에서 내려오지 않습니다. 생산비만 보는 원유 가격 공식과 쿼터, 비싼 사료와 작은 목장, 길고 두꺼운 유통이 맞물려 '오를 길만 넓은' 구조를 만들었기 때문입니다. 올해 미국·유럽산 우유 관세가 0%가 되면서 폴란드산 멸균우유가 쏟아져 들어오는 지금, 우윳값이 어디서 움직이고 무엇이 걱정인지, 그리고 댁에서 사는 우유가 제값인지 따져 보는 법까지 차분히 짚어 봅니다.",
+ "key_facts": [
+  "f01",
+  "f02",
+  "f04",
+  "f45",
+  "f06",
+  "f10",
+  "f13",
+  "f21",
+  "f23",
+  "f25"
+ ],
+ "insight_note": "'일방통행'은 비용이 오르면 우윳값도 오르지만 덜 팔린다고 내려갈 길은 거의 없는 지금의 가격 구조를 부르는 말입니다.",
+ "tags": [
+  "우유값",
+  "우윳값",
+  "흰우유",
+  "우유 소비 감소",
+  "원유가격",
+  "원유가격 연동제",
+  "용도별 차등가격제",
+  "우유 쿼터제",
+  "멸균우유",
+  "폴란드 우유",
+  "수입 우유",
+  "FTA 유제품 관세",
+  "낙농가",
+  "물가",
+  "장바구니 물가",
+  "60대 생활",
+  "노후생활",
+  "경제 이야기",
+  "알쏭달쏭 경제"
+ ],
+ "hashtags": [
+  "#우유",
+  "#물가",
+  "#노후생활"
+ ],
+ "disclaimer_extra": "원유 가격은 기본가격(리터당 1,084원), 농가 실수취 평균(1,246원), 생산비(1,014원)가 서로 다른 값입니다. 일부 수치(유통 마진, 해외 소매가 비교, 낙농가 단체 계산)는 출처별로 차이가 있는 추정치입니다."
+}

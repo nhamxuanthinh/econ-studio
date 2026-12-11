@@ -26,3 +26,15 @@ data/analysis/channel_scan/*/
 *.db
 *.sqlite
 data/library/
+
+# nội dung video (JSON nhỏ, không có key): đưa lên git để dùng lại ở máy khác.
+# Clip/ảnh/âm thanh/khung hình/upload vẫn bị bỏ qua.
+!data/studio/
+data/studio/*/*
+!data/studio/queue.json
+!data/studio/*/brief.json
+!data/studio/*/facts.json
+!data/studio/*/script.json
+!data/studio/*/review.json
+!data/studio/*/beats.json
+!data/studio/*/package.json

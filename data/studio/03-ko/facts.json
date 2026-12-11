@@ -1,0 +1,1552 @@
+{
+ "paradox": {
+  "statement": "쌀은 1인당 53.9kg으로 역대 가장 덜 먹는데, 20kg 한 포대는 평년보다 14% 비싸고 정부는 해마다 남는 쌀을 사들입니다",
+  "confirmed": true,
+  "evidence": [
+   "f01",
+   "f02",
+   "f05",
+   "f06",
+   "f13",
+   "f14"
+  ],
+  "note": "Nghịch lý đúng với số mới nhất: tiêu thụ gạo/người 2025 = 53.9kg, thấp nhất từ 1962 (công bố 1/2026); giá bán lẻ 20kg ngày 24/11/2026 = 63,380원, cao hơn 평년 14.4%, cao hơn năm ngoái 1.5%; hộ gia đình mua ít hơn (8/2026 -5.7%, bán lẻ 9/2026 -10.4%). Chính phủ mua vào: 2024 cách ly thị trường 26.2만t dù dư thừa chỉ 5.6만t -> tồn kho thương lái cạn -> giá 2025 vọt (+29.2% so với năm trước, 10/2025). Vụ 2026: sản lượng 350.8만t thấp nhất 6 năm nhưng vẫn dư ~6만t; chính phủ vẫn mua 40만t 공공비축 và thu hồi 12만t 대여곡 (về bản chất là cách ly). Lưu ý: đỉnh giá là 10/2025 (68,435원); từ 11/2025 giá đi ngang 62-63천원, nên script nói 'vẫn đắt hơn mọi năm' chứ không nói 'đang tăng vọt'. Bán lẻ (aT/KAMIS) và 산지 (국가데이터처) là hai thước đo khác nhau - không trộn."
+ },
+ "angle_note": "Kể từ góc người mua bao gạo 20kg: 'nhà ai cũng ăn cơm ít hẳn, ruộng vẫn dư gạo, sao bao gạo lại đắt hơn mọi năm?' Ba bánh răng: (1) chính phủ mua vào quá tay để đỡ giá cho nông dân (2024 mua 26.2만t khi dư 5.6만t) rồi chậm xả; (2) chủ động thu hẹp ruộng lúa (diện tích, 수급조절용 벼, 대여곡 phải trả bằng gạo mới) nên nguồn cung mỏng; (3) luật 양곡관리법 mới (8/2026) biến việc mua vào thành nghĩa vụ khi dư >=3% - giá có 'sàn'. Người 60+ quan tâm vì họ mua gạo bao 20kg, nhớ thời gạo là tài sản, nhiều người có ruộng hoặc họ hàng trồng lúa; họ được 'tỉnh táo': hiểu vì sao, biết gạo vẫn chỉ ~284원/bát, biết mua bao nhỏ, cất tủ lạnh, xem ngày xay xát.",
+ "topic_fit": {
+  "scores": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "T4": 1,
+   "T5": 1,
+   "T6": 1,
+   "T7": 1
+  },
+  "angle": "Một vật: bao gạo 20kg (쌀 한 포대). 'Ăn ít nhất lịch sử mà bao gạo đắt hơn mọi năm - vì chính phủ mua phần dư' - người xem là người mua tỉnh táo: hiểu cơ chế, không đổ lỗi sai (không phải tại 수입쌀 hay 공깃밥), biết mua và cất gạo tiết kiệm. Đổi khung từ 'chính phủ là chủ ngữ' sang 'bao gạo nhà mình'.",
+  "verdict_quote": "쌀 한 포대 사기 겁나요",
+  "why": "Tất cả điểm đạt. T6: kênh gần đây làm sữa (01-ko), 김 (02-ko); không trùng vật hay nghịch lý."
+ },
+ "facts": [
+  {
+   "id": "f01",
+   "claim": "2025년 국민 1인당 쌀 소비량은 53.9kg으로 전년대비 3.4% 줄었다",
+   "claim_vi": "Năm 2025 mỗi người tiêu thụ 53.9kg gạo, giảm 3.4% so với năm trước.",
+   "value": "53.9",
+   "unit": "kg",
+   "as_of": "2025",
+   "source": {
+    "outlet": "경향신문",
+    "title": "‘한국인은 밥심’ 완전히 옛말···국민 하루에 쌀 150g도 안 먹는다",
+    "url": "https://www.khan.co.kr/article/202601221200001/",
+    "published": "2026-01-22",
+    "quote": "국가데이터처가 22일 발표한 ‘2025년 양곡소비량조사 결과’를 보면 지난해 국민 1인당 쌀 소비량은 53.9kg로 전년대비 3.4% 줄었다."
+   },
+   "confidence": "high",
+   "note": "국가데이터처 양곡소비량조사, chỉ đo gạo ăn trong hộ gia đình (가구 부문); không gồm gạo dùng cho công nghiệp thực phẩm."
+  },
+  {
+   "id": "f02",
+   "claim": "1962년 관련 조사를 집계한 이래 역대 최소치다",
+   "claim_vi": "Mức thấp nhất kể từ khi bắt đầu thống kê năm 1962.",
+   "value": "1962",
+   "unit": "년",
+   "as_of": "2025",
+   "source": {
+    "outlet": "경향신문",
+    "title": "‘한국인은 밥심’ 완전히 옛말···국민 하루에 쌀 150g도 안 먹는다",
+    "url": "https://www.khan.co.kr/article/202601221200001/",
+    "published": "2026-01-22",
+    "quote": "1962년 관련 조사를 집계한 이래 역대 최소치다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f03",
+   "claim": "하루 1인당 쌀 소비량은 147.7g으로 처음으로 150g 밑으로 떨어졌다",
+   "claim_vi": "Mỗi ngày mỗi người ăn 147.7g gạo, lần đầu dưới 150g.",
+   "value": "147.7",
+   "unit": "g/일",
+   "as_of": "2025",
+   "source": {
+    "outlet": "경향신문",
+    "title": "‘한국인은 밥심’ 완전히 옛말···국민 하루에 쌀 150g도 안 먹는다",
+    "url": "https://www.khan.co.kr/article/202601221200001/",
+    "published": "2026-01-22",
+    "quote": "하루 기준 1인당 쌀 소비량은 147.7g을 기록해 처음으로 150g 밑으로 떨어졌다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f04",
+   "claim": "30년 전인 1995년 106.5kg과 비교하면 거의 반토막 났다",
+   "claim_vi": "So với 106.5kg năm 1995, gần như giảm một nửa.",
+   "value": "106.5",
+   "unit": "kg",
+   "as_of": "1995",
+   "source": {
+    "outlet": "경향신문",
+    "title": "‘한국인은 밥심’ 완전히 옛말···국민 하루에 쌀 150g도 안 먹는다",
+    "url": "https://www.khan.co.kr/article/202601221200001/",
+    "published": "2026-01-22",
+    "quote": "30년 전인 1995년(106.5kg)와 비교하면 거의 반토막 났다."
+   },
+   "confidence": "high",
+   "note": "Một bài tiếng Anh (APP) ghi 117.9kg cho 1995 - lệch định nghĩa; dùng số 106.5 của báo Hàn."
+  },
+  {
+   "id": "f05",
+   "claim": "2026년 11월 24일 쌀 20㎏의 전국 평균 소매 가격은 6만 3380원이었다",
+   "claim_vi": "Ngày 24/11/2026 giá bán lẻ trung bình toàn quốc bao gạo 20kg là 63,380 won.",
+   "value": "63380",
+   "unit": "원/20kg",
+   "as_of": "2026-11-24",
+   "source": {
+    "outlet": "뉴스1",
+    "title": "쌀 소비 줄어드는데 소매가격은 평년보다 14%↑…산지보다 더 올랐다",
+    "url": "https://www.news1.kr/economy/agri-food/6364792",
+    "published": "2026-11-25",
+    "quote": "25일 한국농수산식품유통공사(aT) 농산물유통정보(KAMIS)에 따르면 전날(24일) 쌀 20㎏의 전국 평균 소매 가격은 6만 3380원으로 집계됐다."
+   },
+   "confidence": "high",
+   "note": "Giá BÁN LẺ (aT/KAMIS). Số mới nhất tìm được; tháng 12/2026 chưa có số bán lẻ chính thức."
+  },
+  {
+   "id": "f06",
+   "claim": "평년(5만 5411원)과 비교하면 한 포대에 7969원(14.4%) 비싸다",
+   "claim_vi": "So với mức bình quân các năm (55,411 won), mỗi bao đắt hơn 7,969 won (14.4%).",
+   "value": "14.4",
+   "unit": "%",
+   "as_of": "2026-11-24",
+   "source": {
+    "outlet": "뉴스1",
+    "title": "쌀 소비 줄어드는데 소매가격은 평년보다 14%↑…산지보다 더 올랐다",
+    "url": "https://www.news1.kr/economy/agri-food/6364792",
+    "published": "2026-11-25",
+    "quote": "평년(5만 5411원)과 비교하면 한 포대에 7969원(14.4%) 비싸다."
+   },
+   "confidence": "high",
+   "note": "평년 = trung bình 5 năm bỏ cao/thấp nhất. Newsis cùng ngày ghi 평년 56,111원 (+13.0%) - khác cách tính ngày; dùng 14.4% của News1 và ghi nguồn."
+  },
+  {
+   "id": "f07",
+   "claim": "소매 쌀값은 전년(6만 2441원)보다는 1.5% 높은 수준이다",
+   "claim_vi": "Cao hơn năm ngoái (62,441 won) 1.5%.",
+   "value": "1.5",
+   "unit": "%",
+   "as_of": "2026-11-24",
+   "source": {
+    "outlet": "뉴스1",
+    "title": "쌀 소비 줄어드는데 소매가격은 평년보다 14%↑…산지보다 더 올랐다",
+    "url": "https://www.news1.kr/economy/agri-food/6364792",
+    "published": "2026-11-25",
+    "quote": "이는 전년(6만 2441원)보다는 1.5% 높은 수준이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f08",
+   "claim": "2026년 8월 가구 쌀 소비량은 6만1000톤으로 전년 동월 대비 5.7% 줄었다",
+   "claim_vi": "Tháng 8/2026 hộ gia đình tiêu thụ 61 nghìn tấn gạo, giảm 5.7%.",
+   "value": "5.7",
+   "unit": "%",
+   "as_of": "2026-08",
+   "source": {
+    "outlet": "뉴스1",
+    "title": "쌀 소비 줄어드는데 소매가격은 평년보다 14%↑…산지보다 더 올랐다",
+    "url": "https://www.news1.kr/economy/agri-food/6364792",
+    "published": "2026-11-25",
+    "quote": "한국농촌경제연구원에 따르면 올해 8월 가구 쌀 소비량은 6만1000톤으로 전년 동월 대비 5.7% 줄었다."
+   },
+   "confidence": "high",
+   "note": "Số khảo sát hàng tháng của KREI, không phải thống kê năm."
+  },
+  {
+   "id": "f09",
+   "claim": "2026년 9월 소매유통업체의 쌀 판매량은 전년 동월보다 10.4% 줄었다",
+   "claim_vi": "Tháng 9/2026 lượng gạo bán ở các nhà bán lẻ giảm 10.4%.",
+   "value": "10.4",
+   "unit": "%",
+   "as_of": "2026-09",
+   "source": {
+    "outlet": "뉴스1",
+    "title": "쌀 소비 줄어드는데 소매가격은 평년보다 14%↑…산지보다 더 올랐다",
+    "url": "https://www.news1.kr/economy/agri-food/6364792",
+    "published": "2026-11-25",
+    "quote": "9월 소매유통업체의 쌀 판매량 역시 전년 동월보다 10.4% 줄었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f10",
+   "claim": "2025년 10월 초 쌀 20kg 소매가는 6만8천435원, 한 가마(80kg)로 환산하면 27만3천740원이었다",
+   "claim_vi": "Đầu 10/2025 bao 20kg bán lẻ 68,435 won; quy ra một 가마 80kg là 273,740 won (đỉnh).",
+   "value": "68435",
+   "unit": "원/20kg",
+   "as_of": "2025-10-02",
+   "source": {
+    "outlet": "SBS Biz",
+    "title": "쌀 한 가마에 27만원 넘었다…작년보다 30% 급등",
+    "url": "https://biz.sbs.co.kr/amp/article/20000263988",
+    "published": "2025-10-04",
+    "quote": "20kg에 6만8천435원으로 한 가마(80kg)로 환산하면 27만3천740원입니다."
+   },
+   "confidence": "high",
+   "note": "Bán lẻ aT; đây là đỉnh của đợt tăng 2025."
+  },
+  {
+   "id": "f11",
+   "claim": "쌀값은 지난해(5만2천980원)보다 29.2% 상승했으며 평년(5만4천747원)보다는 25% 올랐다",
+   "claim_vi": "Giá gạo 10/2025 cao hơn năm trước 29.2%, cao hơn bình quân 25%.",
+   "value": "29.2",
+   "unit": "%",
+   "as_of": "2025-10-02",
+   "source": {
+    "outlet": "SBS Biz",
+    "title": "쌀 한 가마에 27만원 넘었다…작년보다 30% 급등",
+    "url": "https://biz.sbs.co.kr/amp/article/20000263988",
+    "published": "2025-10-04",
+    "quote": "쌀값은 지난해(5만2천980원)보다 29.2% 상승했으며 평년(5만4천747원)보다는 25% 올랐습니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f12",
+   "claim": "지난해 수확기 가격 하락을 막기 위해 26만t을 시장격리로 매입한 영향으로 산지 유통업체의 재고가 부족해졌다",
+   "claim_vi": "Vì chính phủ mua 26만 tấn để cách ly thị trường vụ 2024, tồn kho của thương lái/RPC cạn.",
+   "value": "26만",
+   "unit": "t",
+   "as_of": "2025-10",
+   "source": {
+    "outlet": "SBS Biz",
+    "title": "쌀 한 가마에 27만원 넘었다…작년보다 30% 급등",
+    "url": "https://biz.sbs.co.kr/amp/article/20000263988",
+    "published": "2025-10-04",
+    "quote": "농림축산식품부가 지난해 수확기 가격 하락을 막기 위해 26만t(톤)을 시장격리로 매입한 영향으로 최근 몇 달 사이 산지 유통업체의 재고가 부족해지면서 쌀값이 고공행진을 이어가고 있습니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f13",
+   "claim": "2024년 쌀 생산량은 358만5000t으로, 수요 대비 5만6000t이 초과 생산됐다",
+   "claim_vi": "Năm 2024 sản lượng 3.585 triệu tấn, dư so với nhu cầu chỉ 56 nghìn tấn.",
+   "value": "5만6000",
+   "unit": "t",
+   "as_of": "2024",
+   "source": {
+    "outlet": "매일경제 (다음뉴스)",
+    "title": "“한국선 쌀 농사 지어도 망할 일 없어”…초과 생산 5만톤인데 쌀값 폭등, 왜?",
+    "url": "https://v.daum.net/v/20250903063901251",
+    "published": "2025-09-03",
+    "quote": "2일 농림축산식품부에 따르면 지난해 쌀 생산량은 358만5000t으로, 수요 대비 5만6000t이 초과 생산된 것으로 집계됐다."
+   },
+   "confidence": "high",
+   "note": "Lúc quyết định cách ly (10/2024), chính phủ ước dư 12.8만t; số cuối cùng chỉ 5.6만t (do sâu bệnh, nắng nóng)."
+  },
+  {
+   "id": "f14",
+   "claim": "그럼에도 정부는 초과생산분을 크게 웃도는 2024년산 햅쌀 26만2000t을 시장에서 격리했다",
+   "claim_vi": "Vậy mà chính phủ cách ly 262 nghìn tấn gạo mới vụ 2024, vượt xa phần dư.",
+   "value": "26만2000",
+   "unit": "t",
+   "as_of": "2024",
+   "source": {
+    "outlet": "매일경제 (다음뉴스)",
+    "title": "“한국선 쌀 농사 지어도 망할 일 없어”…초과 생산 5만톤인데 쌀값 폭등, 왜?",
+    "url": "https://v.daum.net/v/20250903063901251",
+    "published": "2025-09-03",
+    "quote": "그럼에도 정부는 초과생산분을 크게 웃도는 2024년산 햅쌀 26만2000t을 시장에서 격리하는 조치를 단행했다."
+   },
+   "confidence": "high",
+   "note": "Có báo (뉴데일리) ghi 20만t cách ly + 36만t 공공비축 = 56만t; 26.2만t gồm cả 사전격리. Dùng 26.2만t (매경, 세계일보 cùng số)."
+  },
+  {
+   "id": "f15",
+   "claim": "하락세던 햅쌀 가격은 2024년 11월 15일 정부의 시장격리 방침 발표 이후 반등했고, 이후 상승세가 본격화됐다",
+   "claim_vi": "Giá gạo mới đang giảm thì bật lên từ 15/11/2024 khi chính phủ công bố cách ly, rồi tăng mạnh.",
+   "value": "11월 15일",
+   "unit": "",
+   "as_of": "2024-11-15",
+   "source": {
+    "outlet": "매일경제 (다음뉴스)",
+    "title": "“한국선 쌀 농사 지어도 망할 일 없어”…초과 생산 5만톤인데 쌀값 폭등, 왜?",
+    "url": "https://v.daum.net/v/20250903063901251",
+    "published": "2025-09-03",
+    "quote": "하락세를 이어가던 햅쌀 가격은 지난해 11월 15일 정부의 시장격리 방침 발표 이후 기대감에 힘입어 반등했고, 이후 상승세가 본격화됐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f16",
+   "claim": "2026년 쌀 생산량은 350만8000t으로 지난해보다 0.9% 줄어 6년 만에 가장 적었다",
+   "claim_vi": "Sản lượng gạo 2026 là 3.508 triệu tấn, giảm 0.9%, thấp nhất 6 năm.",
+   "value": "350만8000",
+   "unit": "t",
+   "as_of": "2026",
+   "source": {
+    "outlet": "뉴시스 (뉴스통)",
+    "title": "수확기에도 쌀 20㎏ 6만3000원대…평년보다 13% 비싸",
+    "url": "https://www.newstong.co.kr/view3.aspx?seq=14836461",
+    "published": "2026-11-24",
+    "quote": "올해 쌀 생산량은 350만8000t으로 지난해보다 0.9% 줄어 6년 만에 가장 적었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f17",
+   "claim": "그래도 수요를 웃도는 물량은 약 7만t에서 6만t으로 줄었을 뿐 여전히 남는다",
+   "claim_vi": "Dù sản lượng thấp, vẫn dư khoảng 6 vạn tấn so với nhu cầu.",
+   "value": "6만",
+   "unit": "t",
+   "as_of": "2026",
+   "source": {
+    "outlet": "뉴시스 (뉴스통)",
+    "title": "수확기에도 쌀 20㎏ 6만3000원대…평년보다 13% 비싸",
+    "url": "https://www.newstong.co.kr/view3.aspx?seq=14836461",
+    "published": "2026-11-24",
+    "quote": "수요를 웃도는 물량은 당초 약 7만t에서 6만t으로 줄었다."
+   },
+   "confidence": "high",
+   "note": "Tính trên gạo ăn (밥쌀) ~345만t, đã trừ 수급조절용 벼."
+  },
+  {
+   "id": "f18",
+   "claim": "2026년 벼 재배면적은 전년(678천ha)보다 7.5천ha 줄어든 670천ha다",
+   "claim_vi": "Diện tích lúa 2026 là 670 nghìn ha, giảm 7.5 nghìn ha.",
+   "value": "670",
+   "unit": "천ha",
+   "as_of": "2026",
+   "source": {
+    "outlet": "농림축산식품부",
+    "title": "2026년 벼 재배면적 670천ha로 국가데이터처 발표, ‘수급조절용 벼’ 제외 시 659천ha",
+    "url": "https://www.mafra.go.kr/bbs/home/792/578875/artclView.do",
+    "published": "2026-08-27",
+    "quote": "국가데이터처는 2026년 벼 재배면적(잠정)이 전년(678천ha)보다 7.5천ha 감소된 670천ha라고 발표하였다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f19",
+   "claim": "논에 벼 대신 다른 작물을 심게 하는 전략작물직불제 예산은 ’25년 2,440억 원에서 ’26년 4,196억 원으로 늘었다",
+   "claim_vi": "Ngân sách trợ cấp trồng cây khác thay lúa tăng từ 244 tỷ won (2025) lên 419.6 tỷ won (2026).",
+   "value": "4,196억",
+   "unit": "원",
+   "as_of": "2026",
+   "source": {
+    "outlet": "농림축산식품부",
+    "title": "양곡관리법 시행, 선제적 수급 조절 정책을 통한 시장 안정 도모",
+    "url": "https://www.mafra.go.kr/bbs/home/792/578852/artclView.do",
+    "published": "2026-08-26",
+    "quote": "* 전략작물직불제 예산(억 원) : (’25) 2,440억 원 → (’26) 4,196억 원"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f20",
+   "claim": "정부가 빌려준 정부양곡 중 올해 햅쌀로 돌려받아야 할 잔여물량은 12만 톤이다",
+   "claim_vi": "Còn 12 vạn tấn gạo chính phủ cho thương lái mượn phải trả lại bằng gạo mới vụ 2026 (thực chất là rút gạo khỏi thị trường).",
+   "value": "12만",
+   "unit": "톤",
+   "as_of": "2026-10",
+   "source": {
+    "outlet": "농림축산식품부",
+    "title": "2026년 쌀 수급안정대책 마련",
+    "url": "https://www.mafra.go.kr/bbs/home/792/579408/artclView.do",
+    "published": "2026-10-13",
+    "quote": "이 중 일부는 반납되어, 향후 ’26년산으로 돌려받아야하는 정부양곡 대여곡 잔여물량은 12만 톤 수준이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f21",
+   "claim": "정부는 2025~2026년에 정부양곡을 약 15.5만 톤 대여했다(2025년 5.5만 톤, 2026년 10만 톤)",
+   "claim_vi": "Chính phủ cho mượn ~155 nghìn tấn gạo dự trữ để hạ nhiệt giá.",
+   "value": "15.5만",
+   "unit": "톤",
+   "as_of": "2026",
+   "source": {
+    "outlet": "농림축산식품부",
+    "title": "2026년 쌀 수급안정대책 마련",
+    "url": "https://www.mafra.go.kr/bbs/home/792/579408/artclView.do",
+    "published": "2026-10-13",
+    "quote": "농식품부는 쌀 수급 안정을 위해 지난 2025 ~ 2026년에 정부양곡을 약 15.5만 톤 대여(’25년 : 5.5만 톤, ’26년 : 10만 톤)하였다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f22",
+   "claim": "올해 수확기에 2026년산 40만 톤을 공공비축미로 매입한다",
+   "claim_vi": "Vụ thu hoạch 2026 chính phủ mua 40 vạn tấn làm dự trữ công.",
+   "value": "40만",
+   "unit": "톤",
+   "as_of": "2026",
+   "source": {
+    "outlet": "농림축산식품부",
+    "title": "2026년 쌀 수급안정대책 마련",
+    "url": "https://www.mafra.go.kr/bbs/home/792/579408/artclView.do",
+    "published": "2026-10-13",
+    "quote": "올해 수확기(10~12월) 동안, ’26년산 40만 톤을 공공비축미로 매입한다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f23",
+   "claim": "산지유통업체들이 빌린 정부양곡을 반납하려고 쌀을 더 확보해야 하는 점도 쌀값을 지탱하는 요인이다",
+   "claim_vi": "Thương lái phải mua thêm gạo để trả gạo mượn chính phủ, đó cũng là lực đỡ giá.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "뉴스1",
+    "title": "쌀 소비 줄어드는데 소매가격은 평년보다 14%↑…산지보다 더 올랐다",
+    "url": "https://www.news1.kr/economy/agri-food/6364792",
+    "published": "2026-11-25",
+    "quote": "생산량 감소와 함께 묵은쌀 재고가 대부분 소진될 것으로 예상되는 데다 산지유통업체들이 정부양곡 대여곡을 반납하기 위해 추가로 쌀을 확보해야 하는 점도 가격을 지탱하는 요인으로 꼽았다."
+   },
+   "confidence": "high",
+   "note": "Nhận định của 한국농촌경제연구원 (농업관측 쌀 11월호)."
+  },
+  {
+   "id": "f24",
+   "claim": "2022년 9월 산지 쌀값은 20㎏당 4만1185원으로 1년 새 1만3573원(24.8%) 급락했다",
+   "claim_vi": "9/2022 giá gạo tại vùng sản xuất 41,185 won/20kg, giảm 24.8% trong một năm.",
+   "value": "24.8",
+   "unit": "%",
+   "as_of": "2022-09-05",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "[쌀값 비상①]45년 만에 폭락 왜…재고량 쌓이고 소비는 '뚝'",
+    "url": "https://www.newsis.com/view/NISX20220916_0002015546",
+    "published": "2022-09-17",
+    "quote": "17일 통계청에 따르면 지난 5일 기준 산지 쌀값(정곡·도정한 쌀 기준)은 20㎏당 4만1185원으로 지난해 같은 기간(5만4758원)보다 1만3573원(24.8%) 급락했다."
+   },
+   "confidence": "high",
+   "note": "Giá 산지 (thống kê), không phải bán lẻ."
+  },
+  {
+   "id": "f25",
+   "claim": "하락률은 1977년 이후 45년 만에 가장 컸다",
+   "claim_vi": "Mức giảm lớn nhất trong 45 năm, kể từ 1977.",
+   "value": "45",
+   "unit": "년",
+   "as_of": "2022",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "[쌀값 비상①]45년 만에 폭락 왜…재고량 쌓이고 소비는 '뚝'",
+    "url": "https://www.newsis.com/view/NISX20220916_0002015546",
+    "published": "2022-09-17",
+    "quote": "하락률 또한 1977년 이후 45년 만에 가장 컸다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f26",
+   "claim": "2022년 정부는 역대 최대 규모인 45만t의 쌀을 시장 격리했다",
+   "claim_vi": "Năm 2022 chính phủ cách ly 45 vạn tấn - kỷ lục.",
+   "value": "45만",
+   "unit": "t",
+   "as_of": "2022",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "정부, 연내 45만t 쌀 시장격리 역대 최대…\"가격 18% 오를 것\"",
+    "url": "https://mobile.newsis.com/view/NISX20220925_0002025642",
+    "published": "2022-09-25",
+    "quote": "정부가 45년 만에 최대 폭으로 하락한 쌀값을 안정시키기 위해 역대 최대 규모인 45만t의 쌀을 올해 안에 시장 격리 조치한다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f27",
+   "claim": "공공비축 45만t과 합치면 2022년 수확기에 총 90만t이 시장에서 격리됐다",
+   "claim_vi": "Cộng 45 vạn tấn dự trữ công, tổng cộng 90 vạn tấn bị rút khỏi thị trường năm 2022.",
+   "value": "90만",
+   "unit": "t",
+   "as_of": "2022",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "정부, 연내 45만t 쌀 시장격리 역대 최대…\"가격 18% 오를 것\"",
+    "url": "https://mobile.newsis.com/view/NISX20220925_0002025642",
+    "published": "2022-09-25",
+    "quote": "이번 시장격리 물량 45만t과 별개로 공공비축미 45만t을 포함하면 올해 수확기에는 총 90만t이 시장에서 격리되는 효과가 생기게 된다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f28",
+   "claim": "2023년 양곡법 개정안은 쌀 초과 생산량이 3% 이상이거나 가격이 5% 이상 떨어지면 정부가 의무적으로 수매하도록 했다",
+   "claim_vi": "Dự luật 2023: dư >=3% hoặc giá giảm >=5% thì chính phủ bắt buộc mua.",
+   "value": "3",
+   "unit": "%",
+   "as_of": "2023-02",
+   "source": {
+    "outlet": "서울신문",
+    "title": "대통령 ‘쌀 의무 매입 양곡법’ 거부권 시사 왜…“밑 빠진 독에 혈세 붓는 꼴”",
+    "url": "https://www.seoul.co.kr/news/newsView.php?id=20230219500066",
+    "published": "2023-02-19",
+    "quote": "양곡법 개정안은 쌀 초과 생산량이 3% 이상이거나 가격이 5% 이상 떨어지면 과잉 생산된 쌀을 정부가 의무적으로 수매하도록 하는 내용을 담고 있다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f29",
+   "claim": "2023년 4월 이재명 대표의 1호 민생법안인 양곡법이 윤석열 대통령의 '1호 거부권'에 막혔다",
+   "claim_vi": "4/2023 luật lương thực bị Tổng thống Yoon phủ quyết - lần phủ quyết đầu tiên.",
+   "value": "1",
+   "unit": "호",
+   "as_of": "2023-04-04",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "尹, 양곡법 거부…재정 악화 포퓰리즘·총선 '농심' 활용 차단",
+    "url": "https://www.newsis.com/view/NISX20230404_0002253229",
+    "published": "2023-04-04",
+    "quote": "농민 쌀값 안정을 통해 농심을 잡으려던 이재명 더불어민주당 대표의 1호 민생법안이 윤 대통령 '1호 거부권'에 막힌 모양새다."
+   },
+   "confidence": "high",
+   "note": "Năm 2024 lại bị phủ quyết lần 2 (매경 2025-05: 'hai lần')."
+  },
+  {
+   "id": "f30",
+   "claim": "2025년 8월 4일 국회 본회의에서 양곡법은 찬성 205명으로 가결됐다",
+   "claim_vi": "4/8/2025 Quốc hội thông qua luật lương thực sửa đổi với 205 phiếu thuận.",
+   "value": "205",
+   "unit": "명",
+   "as_of": "2025-08-04",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "양곡법·농안법 국회 통과…대상품목·가격산출 구체화 착수",
+    "url": "https://www.newsis.com/view/NISX20250804_0003278106",
+    "published": "2025-08-04",
+    "quote": "앞서 이날 국회 제3차 본회의에서 양곡법은 찬성 205명, 반대 13명, 기권 19명으로, 농안법은 찬성 199명, 반대 15명, 기권 22명으로 가결됐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f31",
+   "claim": "예상 재정 소요는 윤 정부 당시 1조4000억원에서 이번 수정안은 2000억원가량으로 줄었다",
+   "claim_vi": "Chi phí dự kiến của luật bản sửa giảm từ 1.4 nghìn tỷ won xuống ~200 tỷ won.",
+   "value": "2000억",
+   "unit": "원",
+   "as_of": "2025-08",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "양곡법·농안법 국회 통과…대상품목·가격산출 구체화 착수",
+    "url": "https://www.newsis.com/view/NISX20250804_0003278106",
+    "published": "2025-08-04",
+    "quote": "당초 윤 정부 당시 양곡법 개정안 시행으로 인해 예상됐던 재정 소요는 1조4000억원에 달했지만 이번에는 추정치가 2000억원가량으로 대폭 줄었다."
+   },
+   "confidence": "medium",
+   "note": "Ước tính của chính phủ; các nguồn khác (농식품부 2025-05) ước 2조6925억원 đến 2030 cho bản cũ."
+  },
+  {
+   "id": "f32",
+   "claim": "개정 양곡관리법은 2026년 8월 27일부터 시행됐다",
+   "claim_vi": "Luật lương thực sửa đổi có hiệu lực từ 27/8/2026.",
+   "value": "27",
+   "unit": "일",
+   "as_of": "2026-08-27",
+   "source": {
+    "outlet": "농림축산식품부",
+    "title": "양곡관리법 시행, 선제적 수급 조절 정책을 통한 시장 안정 도모",
+    "url": "https://www.mafra.go.kr/bbs/home/792/578852/artclView.do",
+    "published": "2026-08-26",
+    "quote": "농림축산식품부(장관 송미령, 이하 ‘농식품부’)는 ‘양곡관리법’(이하 ‘양곡법’)이 2026년 8월 27일부터 시행된다고 밝혔다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f33",
+   "claim": "초과 생산량이 3% 이상이거나 단경기 가격이 평년보다 5% 이상 하락하면 정부가 수급 대책을 의무적으로 시행한다",
+   "claim_vi": "Từ 8/2026: dư >=3% sản lượng hoặc giá giáp hạt giảm >=5% so với bình quân thì chính phủ BẮT BUỘC can thiệp (mua vào...).",
+   "value": "3",
+   "unit": "%",
+   "as_of": "2026-08-31",
+   "source": {
+    "outlet": "SBS Biz",
+    "title": "농식품부, 양곡수급관리위 출범…쌀 초과생산 3%시 대응",
+    "url": "https://biz.sbs.co.kr/amp/article/20000331825",
+    "published": "2026-08-31",
+    "quote": "논의 결과 초과 생산량이 생산량의 3% 이상이거나 직전 단경기(7월~9월) 가격이 평년보다 5% 이상 하락하면 정부가 수급 대책을 의무적으로 시행하기로 결정했습니다."
+   },
+   "confidence": "high",
+   "note": "Biện pháp có thể là mua vào hoặc khác; do ủy ban 양곡수급관리위원회 quyết."
+  },
+  {
+   "id": "f34",
+   "claim": "2026년 쌀 초과 생산량은 약 6.6만 톤으로 총 생산량의 1.9% 수준이다",
+   "claim_vi": "Vụ 2026 dư ~66 nghìn tấn = 1.9% sản lượng, dưới ngưỡng 3% bắt buộc mua.",
+   "value": "1.9",
+   "unit": "%",
+   "as_of": "2026-10",
+   "source": {
+    "outlet": "농림축산식품부",
+    "title": "2026년 쌀 수급안정대책 마련",
+    "url": "https://www.mafra.go.kr/bbs/home/792/579408/artclView.do",
+    "published": "2026-10-13",
+    "quote": "수요량 전망을 감안했을 때 초과 생산량은 약 6.6만 톤(총 생산량의 1.9%) 수준이다."
+   },
+   "confidence": "high",
+   "note": "Ước tính 10/2026; sau số sản lượng cuối (11/2026) còn ~6만t (f17)."
+  },
+  {
+   "id": "f35",
+   "claim": "일본의 쌀값은 20kg 기준 약 16만원(1만7000엔)으로 우리나라보다 2.5배 이상 높다",
+   "claim_vi": "Gạo Nhật ~160 nghìn won (17,000 yên)/20kg, đắt hơn Hàn hơn 2.5 lần.",
+   "value": "16만",
+   "unit": "원/20kg",
+   "as_of": "2026-03",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "임금 2배 뛸 때 쌀값 1.3배↑…안정화 이면에 멈춘 농가소득[쌀값 대해부③]",
+    "url": "https://www.newsis.com/view/NISX20260327_0003567588",
+    "published": "2026-03-30",
+    "quote": "현재 일본의 쌀값은 20kg 기준 약 16만원(1만7000엔) 수준으로 우리나라보다 2.5배 이상 높다."
+   },
+   "confidence": "medium",
+   "note": "Quy đổi tỉ giá, giá bán lẻ Nhật đầu 2026."
+  },
+  {
+   "id": "f36",
+   "claim": "일본은 지난 20년간 소비자물가가 14.2% 오를 때 소비자 쌀값은 97.6% 올랐다",
+   "claim_vi": "Nhật 20 năm: CPI +14.2% nhưng giá gạo bán lẻ +97.6%.",
+   "value": "97.6",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "임금 2배 뛸 때 쌀값 1.3배↑…안정화 이면에 멈춘 농가소득[쌀값 대해부③]",
+    "url": "https://www.newsis.com/view/NISX20260327_0003567588",
+    "published": "2026-03-30",
+    "quote": "일본은 지난 20년간 소비자물가 상승률이 14.2%이지만 소비자 쌀값은 97.6%, 산지 쌀값은 126.3% 상승했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f37",
+   "claim": "2005년부터 2025년까지 소비자물가는 56.7% 올랐지만 소비자 쌀값은 45.7% 올랐다",
+   "claim_vi": "Hàn 2005-2025: CPI +56.7%, giá gạo bán lẻ +45.7% - gạo tăng chậm hơn mặt bằng giá.",
+   "value": "45.7",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "쌀값은 죄가 없다…물가와 비교해보니[쌀값 대해부①]",
+    "url": "https://www.newsis.com/view/NISX20260327_0003566279",
+    "published": "2026-03-30",
+    "quote": "30일 농림축산식품부에 따르면, 2005년부터 2025년까지 소비자물가는 56.7% 상승한 반면 같은 기간 소비자 쌀값 상승률은 45.7% 올랐다."
+   },
+   "confidence": "high",
+   "note": "Số do 농식품부 đưa ra (bên có lợi ích bảo vệ giá)."
+  },
+  {
+   "id": "f38",
+   "claim": "물가 상승률을 반영하면 2025년 쌀값은 약 7만2000원(20㎏)이어야 하지만 실제는 5만8872원이다",
+   "claim_vi": "Nếu theo lạm phát, gạo 2025 phải ~72,000 won/20kg, thực tế bình quân 58,872 won.",
+   "value": "5만8872",
+   "unit": "원/20kg",
+   "as_of": "2025",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "쌀값은 죄가 없다…물가와 비교해보니[쌀값 대해부①]",
+    "url": "https://www.newsis.com/view/NISX20260327_0003566279",
+    "published": "2026-03-30",
+    "quote": "물가 상승률을 반영해 단순 환산하면 2025년 쌀값은 약 7만2000원(20㎏ 기준) 수준이 돼야 하지만 실제 가격은 5만8872원으로 1만3000원가량 낮다."
+   },
+   "confidence": "high",
+   "note": "58,872원 là trung bình bán lẻ cả năm 2025."
+  },
+  {
+   "id": "f39",
+   "claim": "20년간 평균임금은 약 2배 올랐지만 산지 쌀값은 1.3배(34.8%) 오르는 데 그쳤다",
+   "claim_vi": "20 năm: lương tăng ~2 lần, giá gạo tại ruộng chỉ tăng 1.3 lần (34.8%).",
+   "value": "34.8",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "임금 2배 뛸 때 쌀값 1.3배↑…안정화 이면에 멈춘 농가소득[쌀값 대해부③]",
+    "url": "https://www.newsis.com/view/NISX20260327_0003567588",
+    "published": "2026-03-30",
+    "quote": "20년간 임금근로자의 평균임금은 약 2배 상승한 반면, 산지 쌀값은 1.3배(34.8%) 상승에 그쳤다."
+   },
+   "confidence": "high",
+   "note": "Giá 산지, không phải bán lẻ."
+  },
+  {
+   "id": "f40",
+   "claim": "전체 97만 농가 중 절반 이상인 49만 호가 쌀을 재배한다",
+   "claim_vi": "49 vạn trong 97 vạn hộ nông dân trồng lúa.",
+   "value": "49만",
+   "unit": "호",
+   "as_of": "2026",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "임금 2배 뛸 때 쌀값 1.3배↑…안정화 이면에 멈춘 농가소득[쌀값 대해부③]",
+    "url": "https://www.newsis.com/view/NISX20260327_0003567588",
+    "published": "2026-03-30",
+    "quote": "30일 농림축산식품부에 따르면 쌀은 전체 97만 농가 중 절반 이상인 49만 호가 재배하는 핵심 품목으로, 농가 소득에 미치는 영향이 상대적으로 큰 편이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f41",
+   "claim": "2025년 20㎏ 기준 쌀 생산비는 3만4000원으로 3.2% 올랐다",
+   "claim_vi": "Chi phí sản xuất 20kg gạo năm 2025 là 34,000 won, +3.2%.",
+   "value": "3만4000",
+   "unit": "원/20kg",
+   "as_of": "2025",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "쌀값은 죄가 없다…물가와 비교해보니[쌀값 대해부①]",
+    "url": "https://www.newsis.com/view/NISX20260327_0003566279",
+    "published": "2026-03-30",
+    "quote": "20㎏ 기준 쌀 생산비 역시 3만4000원으로 3.2% 상승했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f42",
+   "claim": "최근 5년간 생산비는 연평균 3.6% 늘었지만 산지 쌀값 상승률은 연평균 1%대에 그쳤다",
+   "claim_vi": "5 năm qua chi phí tăng 3.6%/năm, giá tại ruộng chỉ ~1%/năm.",
+   "value": "3.6",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "쌀값은 죄가 없다…물가와 비교해보니[쌀값 대해부①]",
+    "url": "https://www.newsis.com/view/NISX20260327_0003566279",
+    "published": "2026-03-30",
+    "quote": "최근 5년간 생산비는 연평균 3.6% 증가한 반면 산지 쌀값 상승률은 연평균 1%대에 그쳐 비용 증가 흐름을 충분히 반영하지 못한 모습이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f43",
+   "claim": "공깃밥 한 그릇(약 90g 기준)에 들어가는 쌀값은 약 284원이다",
+   "claim_vi": "Gạo cho một bát cơm (~90g gạo) chỉ tốn ~284 won.",
+   "value": "284",
+   "unit": "원",
+   "as_of": "2026-03",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "쌀값은 죄가 없다…물가와 비교해보니[쌀값 대해부①]",
+    "url": "https://www.newsis.com/view/NISX20260327_0003566279",
+    "published": "2026-03-30",
+    "quote": "쌀값을 소비 단위로 환산하면 공깃밥 한 그릇(약 90g 기준)에 들어가는 쌀값은 약 284원 수준이다."
+   },
+   "confidence": "high",
+   "note": "Tính với giá 63,000원/20kg. 90g gạo -> 210g cơm."
+  },
+  {
+   "id": "f44",
+   "claim": "1인당 하루 쌀 구매 비용은 약 466원에 불과하다",
+   "claim_vi": "Mỗi người mỗi ngày chỉ tốn ~466 won tiền gạo.",
+   "value": "466",
+   "unit": "원/일",
+   "as_of": "2026-03",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "임금 2배 뛸 때 쌀값 1.3배↑…안정화 이면에 멈춘 농가소득[쌀값 대해부③]",
+    "url": "https://www.newsis.com/view/NISX20260327_0003567588",
+    "published": "2026-03-30",
+    "quote": "국가데이터처에 따르면 1인당 연간 쌀 소비량은 약 53.9㎏(하루 148g) 수준으로, 이를 기준으로 환산하면 소비자가 쌀 구매에 지출하는 비용은 하루 약 466원에 불과하다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f45",
+   "claim": "서울 광화문·강남 식당 455곳 중 공깃밥 1000원인 곳은 367곳(80.7%)이었다",
+   "claim_vi": "Khảo sát 455 quán: 80.7% vẫn bán bát cơm thêm 1,000 won.",
+   "value": "80.7",
+   "unit": "%",
+   "as_of": "2026-03-20",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "공깃밥 태반이 1000원인데…왜 비싸게 느껴질까[쌀값 대해부②]",
+    "url": "https://www.newsis.com/view/NISX20260329_0003568400",
+    "published": "2026-03-30",
+    "quote": "30일 농림축산식품부가 지난 20일 서울 광화문·강남 일대 식당 455곳을 무작위 조사한 결과, 공깃밥 가격이 1000원인 식당은 총 367곳(80.7%)에 달하는 것으로 나타났다."
+   },
+   "confidence": "medium",
+   "note": "Khảo sát của 농식품부, chỉ 2 khu ở Seoul."
+  },
+  {
+   "id": "f46",
+   "claim": "공깃밥을 2000원에 파는 곳은 44곳(9.7%)이었다",
+   "claim_vi": "Chỉ 9.7% quán bán 2,000 won.",
+   "value": "9.7",
+   "unit": "%",
+   "as_of": "2026-03-20",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "공깃밥 태반이 1000원인데…왜 비싸게 느껴질까[쌀값 대해부②]",
+    "url": "https://www.newsis.com/view/NISX20260329_0003568400",
+    "published": "2026-03-30",
+    "quote": "2000원에 공깃밥을 판매하고 있는 곳은 44곳(9.7%)에 불과했다."
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f47",
+   "claim": "남는 쌀을 사료용으로 헐값에 판 손실에 재고 관리 비용 1112억원을 더하면 총손실은 1조56억원에 이른다",
+   "claim_vi": "2023-2025: lỗ bán gạo làm thức ăn chăn nuôi + chi phí kho = 1.0056 nghìn tỷ won.",
+   "value": "1조56억",
+   "unit": "원",
+   "as_of": "2025",
+   "source": {
+    "outlet": "매일경제 (다음뉴스)",
+    "title": "[단독] 3년간 1조원 날렸다…남아도는 쌀 사들인 정부, 처치 곤란에 혈세만 줄줄",
+    "url": "https://v.daum.net/v/20250520193902917",
+    "published": "2025-05-20",
+    "quote": "여기에 재고 관리 비용 1112억원을 더하면 총손실액은 1조56억원에 이른다."
+   },
+   "confidence": "medium",
+   "note": "Số do nghị sĩ đảng đối lập (국민의힘) công bố, nguồn dữ liệu 농식품부. Năm 2025 tính đến 5/2025."
+  },
+  {
+   "id": "f48",
+   "claim": "정부는 2021년산 쌀을 1kg당 2677원에 사서 사료용으로 349원에 팔았다",
+   "claim_vi": "Chính phủ mua gạo 2021 giá 2,677 won/kg rồi bán làm thức ăn gia súc 349 won/kg.",
+   "value": "349",
+   "unit": "원/kg",
+   "as_of": "2024",
+   "source": {
+    "outlet": "매일경제 (다음뉴스)",
+    "title": "[단독] 3년간 1조원 날렸다…남아도는 쌀 사들인 정부, 처치 곤란에 혈세만 줄줄",
+    "url": "https://v.daum.net/v/20250520193902917",
+    "published": "2025-05-20",
+    "quote": "지난해 정부는 2021년산 쌀을 1kg당 2677원에 매입한 후 사료용으로 349원에 판매했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f49",
+   "claim": "2024년 8월 말 정부 쌀 재고는 115만6000톤으로 FAO 권고량(80만t)의 1.4배다",
+   "claim_vi": "Tồn kho gạo nhà nước 8/2024 = 1.156 triệu tấn, gấp 1.4 lần mức FAO khuyến nghị.",
+   "value": "115만6000",
+   "unit": "톤",
+   "as_of": "2024-08",
+   "source": {
+    "outlet": "뉴데일리 경제",
+    "title": "남아도는 쌀 비축비용 2兆 육박… 초과물량 매입의무 '양곡관리법' 부작용 커진다",
+    "url": "https://biz.newdaily.co.kr/site/data/html/2024/10/17/2024101700101.amp.html",
+    "published": "2024-10-17",
+    "quote": "아울러 올해 8월 말 기준으로 정부가 비축한 쌀 재고 물량은 115만6000톤(t)으로 유엔식량농업기구(FAO)가 권고한 한국 비축 물량(80만t)의 1.4배에 이른다."
+   },
+   "confidence": "medium",
+   "note": "Số cũ (2024); sau đợt thiếu 2025 tồn kho nhà nước đã giảm do xả/cho mượn - chưa tìm được số 2026."
+  },
+  {
+   "id": "f50",
+   "claim": "2024년 정부가 사들인 쌀을 보관·관리하는 데 쓴 양곡 관리 비용은 4091억원으로 2005년 이후 가장 컸다",
+   "claim_vi": "Chi phí bảo quản gạo nhà nước năm 2024 là 409.1 tỷ won, cao nhất từ 2005.",
+   "value": "4091억",
+   "unit": "원",
+   "as_of": "2024",
+   "source": {
+    "outlet": "뉴데일리 경제",
+    "title": "남아도는 쌀 비축비용 2兆 육박… 초과물량 매입의무 '양곡관리법' 부작용 커진다",
+    "url": "https://biz.newdaily.co.kr/site/data/html/2024/10/17/2024101700101.amp.html",
+    "published": "2024-10-17",
+    "quote": "올해 정부가 사들인 쌀을 보관하고 관리하기 위해 사용한 양곡 관리 비용도 4091억원으로 2005년 이후 가장 컸다."
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f51",
+   "claim": "의무 수입 물량 40만 8700t이 유지되고, 그 95%인 38만 8700t은 미국·중국 등 5대 수출국에 배분된다",
+   "claim_vi": "Hàn vẫn phải nhập khẩu bắt buộc 408,700 tấn gạo/năm; 95% chia cho 5 nước (Trung, Mỹ, Việt, Thái, Úc).",
+   "value": "40만 8700",
+   "unit": "t",
+   "as_of": "2019-11",
+   "source": {
+    "outlet": "서울신문",
+    "title": "쌀 관세율 513% 현행대로 유지… 밥쌀은 수입 확대 불가피",
+    "url": "https://www.seoul.co.kr/news/2019/11/20/20191120023008",
+    "published": "2019-11-20",
+    "quote": "의무 수입 물량 40만 8700t을 계속 유지하는 가운데 내년부터 미국과 중국 등 주요 5대 쌀 수출국에 전체 수입 물량의 95%인 38만 8700t을 배분하기로 했다."
+   },
+   "confidence": "high",
+   "note": "Quyết định 2019, vẫn còn hiệu lực (kế hoạch TRQ 2027 của 농식품부 vẫn ghi 408,700t theo kết quả tìm kiếm - chưa mở trang đó)."
+  },
+  {
+   "id": "f52",
+   "claim": "국가별 쿼터는 중국이 15만 7195t으로 가장 많고, 미국이 13만 2304t으로 두 번째다",
+   "claim_vi": "Quota lớn nhất là Trung Quốc 157,195 tấn, sau là Mỹ 132,304 tấn.",
+   "value": "15만 7195",
+   "unit": "t",
+   "as_of": "2020",
+   "source": {
+    "outlet": "서울신문",
+    "title": "쌀 관세율 513% 현행대로 유지… 밥쌀은 수입 확대 불가피",
+    "url": "https://www.seoul.co.kr/news/2019/11/20/20191120023008",
+    "published": "2019-11-20",
+    "quote": "국가별 쿼터는 중국이 15만 7195t으로 가장 많고, 미국이 13만 2304t으로 두 번째로 많다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f53",
+   "claim": "수입 쌀에는 513%의 관세율이 유지된다",
+   "claim_vi": "Gạo nhập ngoài hạn ngạch chịu thuế 513%.",
+   "value": "513",
+   "unit": "%",
+   "as_of": "2019-11",
+   "source": {
+    "outlet": "서울신문",
+    "title": "쌀 관세율 513% 현행대로 유지… 밥쌀은 수입 확대 불가피",
+    "url": "https://www.seoul.co.kr/news/2019/11/20/20191120023008",
+    "published": "2019-11-20",
+    "quote": "우리나라가 수입 쌀에 대한 513%의 관세율을 세계무역기구(WTO) 차기 협상 결과가 나올 때까지 유지하게 됐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f54",
+   "claim": "2025년 사업체 부문 쌀 소비량은 93만2102톤으로 전년대비 6.7% 늘었다",
+   "claim_vi": "Gạo dùng cho doanh nghiệp (bánh gạo, cơm hộp...) 2025 là 932 nghìn tấn, +6.7%.",
+   "value": "93만2102",
+   "unit": "톤",
+   "as_of": "2025",
+   "source": {
+    "outlet": "경향신문",
+    "title": "‘한국인은 밥심’ 완전히 옛말···국민 하루에 쌀 150g도 안 먹는다",
+    "url": "https://www.khan.co.kr/article/202601221200001/",
+    "published": "2026-01-22",
+    "quote": "다만 사업체 부문 쌀 소비량은 93만2102톤으로 전년대비 6.7% 늘었다."
+   },
+   "confidence": "high",
+   "note": "Bài 서플 ghi 106만5324톤 (+22%) - mâu thuẫn, không dùng. Gồm cả gạo nhập khẩu."
+  },
+  {
+   "id": "f55",
+   "claim": "떡류 제조업 쌀 소비량은 전년대비 32.1% 급증했다",
+   "claim_vi": "Gạo dùng làm bánh tteok tăng 32.1%.",
+   "value": "32.1",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "경향신문",
+    "title": "‘한국인은 밥심’ 완전히 옛말···국민 하루에 쌀 150g도 안 먹는다",
+    "url": "https://www.khan.co.kr/article/202601221200001/",
+    "published": "2026-01-22",
+    "quote": "특히 떡류 제조업 쌀 소비량은 전년대비 32.1% 급증했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f56",
+   "claim": "4도에서 보관한 쌀은 약 82일 후에, 25도 상온에서는 12일 후부터 밥맛·신선도·색이 변하기 시작했다",
+   "claim_vi": "Gạo để 4°C bắt đầu xuống chất sau ~82 ngày; để 25°C chỉ sau 12 ngày.",
+   "value": "82",
+   "unit": "일",
+   "as_of": "2022-10",
+   "source": {
+    "outlet": "농촌진흥청 (대한민국 정책브리핑)",
+    "title": "쌀 냉장보관하면 더 오래 맛있게 먹을 수 있어요",
+    "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156529255",
+    "published": "2022-10-05",
+    "quote": "4도에서는 약 82일 후에 밥맛, 신선도, 색이 변하기 시작했으며 15도에서는 58일, 25도에서는 12일 후부터 변화가 시작됐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f57",
+   "claim": "우리나라 사람 대부분이 쌀을 2~3개월에 한 번씩 사서 상온에 보관한다",
+   "claim_vi": "Phần lớn người Hàn mua gạo 2-3 tháng một lần và để nhiệt độ phòng.",
+   "value": "2~3",
+   "unit": "개월",
+   "as_of": "2022-10",
+   "source": {
+    "outlet": "농촌진흥청 (대한민국 정책브리핑)",
+    "title": "쌀 냉장보관하면 더 오래 맛있게 먹을 수 있어요",
+    "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156529255",
+    "published": "2022-10-05",
+    "quote": "농촌진흥청 수확후이용과 김영 과장은 “우리나라 사람 대부분이 쌀을 2~3개월에 한 번씩 구매해 상온에 보관하면서 소비한다는 조사 결과가 있다."
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f58",
+   "claim": "최고의 밥맛을 위한 쌀 보관 기간은 동절기 30일 이내, 하절기 15일 이내가 권장된다",
+   "claim_vi": "Để cơm ngon nhất: dùng hết trong 30 ngày (mùa đông), 15 ngày (mùa hè) -> mua gạo mới xay, bao nhỏ.",
+   "value": "30",
+   "unit": "일",
+   "as_of": "2024-12",
+   "source": {
+    "outlet": "국민콜110 (정부민원안내)",
+    "title": "쌀 보관 방법",
+    "url": "https://www.110.go.kr/data/counselView.do?num=C04_664207",
+    "published": "2024-12-04",
+    "quote": "참고로 최고의 밥맛을 느낄 수 있는 쌀 보관 기간을 동절기 30일 이내, 하절기 15일 이내를 권장하고 있으므로 갓 도정한 쌀을 구입하여 드시는 것이 좋습니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f59",
+   "claim": "복지용 쌀은 기초 생계·의료급여 수급자에게 92% 할인, 무료급식 단체에 80% 할인된 값으로 공급된다",
+   "claim_vi": "Gạo phúc lợi: người nhận trợ cấp cơ bản được giảm 92%, bếp ăn từ thiện 80%.",
+   "value": "92",
+   "unit": "%",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "농림축산식품부",
+    "title": "쌀 가격 급등락 없도록 수급 안정 총력... 쌀값 상승폭 커 보여도 회복 측면 고려 필요",
+    "url": "https://www.mafra.go.kr/bbs/home/792/577754/artclView.do",
+    "published": "2026-04-27",
+    "quote": "* 기초 생계 의료급여 수급자 92% 할인, 무료급식 단체 80% 할인 등"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f60",
+   "claim": "2025년 8월 정부는 대형마트를 통해 쌀 20㎏당 3000원 할인 판매를 시행했다",
+   "claim_vi": "8/2025 chính phủ tài trợ giảm 3,000 won/bao 20kg tại siêu thị lớn.",
+   "value": "3000",
+   "unit": "원",
+   "as_of": "2025-08",
+   "source": {
+    "outlet": "매일경제 (다음뉴스)",
+    "title": "“한국선 쌀 농사 지어도 망할 일 없어”…초과 생산 5만톤인데 쌀값 폭등, 왜?",
+    "url": "https://v.daum.net/v/20250903063901251",
+    "published": "2025-09-03",
+    "quote": "정부는 지난달 1일부터 이마트·롯데마트·하나로마트·홈플러스 등 대형마트를 통해 쌀 20㎏당 3000원 할인 판매도 시행 중이다."
+   },
+   "confidence": "high",
+   "note": "Chương trình 2025; không chắc còn ở 12/2026 - script nói 'khi có đợt giảm giá của chính phủ thì...'."
+  },
+  {
+   "id": "f61",
+   "claim": "2026년 2월 산지 쌀값은 80kg당 23만232원이었다",
+   "claim_vi": "2/2026 giá gạo tại vùng sản xuất 230,232 won/80kg, cao nhất mọi tháng 2.",
+   "value": "23만232",
+   "unit": "원/80kg",
+   "as_of": "2026-02-05",
+   "source": {
+    "outlet": "경향신문",
+    "title": "[경제뭔데]한가마에 23만원 넘었다···계속 오르는 쌀값, 적정 가격 얼마여야 하나",
+    "url": "https://www.khan.co.kr/article/202602210600021/amp",
+    "published": "2026-02-21",
+    "quote": "국가데이터처에 따르면 지난 5일 기준 산지 쌀값은 80kg당 23만232원입니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f62",
+   "claim": "농식품부는 2025년산 쌀 10만t 격리 방침을 밝혔다가 쌀값 상승세가 가팔라지자 격리를 보류했다",
+   "claim_vi": "Chính phủ định cách ly 10 vạn tấn gạo vụ 2025 rồi phải hoãn vì giá tăng.",
+   "value": "10만",
+   "unit": "t",
+   "as_of": "2026-02",
+   "source": {
+    "outlet": "경향신문",
+    "title": "[경제뭔데]한가마에 23만원 넘었다···계속 오르는 쌀값, 적정 가격 얼마여야 하나",
+    "url": "https://www.khan.co.kr/article/202602210600021/amp",
+    "published": "2026-02-21",
+    "quote": "농림축산식품부는 애초 올해 2025년 쌀 10만t 격리 방침을 밝혔다가 최근 쌀값 상승세가 가팔라지자 이달 초 격리 보류 결정을 내렸습니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f63",
+   "claim": "송미령 장관은 물가지수와 비교하면 쌀값(20kg)이 7만2000원대가 돼야 한다는 분석도 있다고 말했다",
+   "claim_vi": "Bộ trưởng: theo lạm phát, gạo phải ~72,000 won/20kg; giá hiện tại 'oan' cho nông dân.",
+   "value": "7만2000",
+   "unit": "원/20kg",
+   "as_of": "2026-02-11",
+   "source": {
+    "outlet": "경향신문",
+    "title": "[경제뭔데]한가마에 23만원 넘었다···계속 오르는 쌀값, 적정 가격 얼마여야 하나",
+    "url": "https://www.khan.co.kr/article/202602210600021/amp",
+    "published": "2026-02-21",
+    "quote": "송미령 농식품부 장관도 지난 11일 국회에서 “물가지수와 비교하면 쌀값(20kg 기준)은 7만2000원대가 돼야 한다는 분석도 있다”며 “현재 가격은 생산자로서는 억울하다고 느낄 수 있는 수준”이라고 말했습니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f64",
+   "claim": "농민단체들은 쌀 적정 가격으로 '밥 한공기 300원'을 주장한다",
+   "claim_vi": "Hội nông dân đòi giá hợp lý '300 won một bát cơm'.",
+   "value": "300",
+   "unit": "원",
+   "as_of": "2026-02",
+   "source": {
+    "outlet": "경향신문",
+    "title": "[경제뭔데]한가마에 23만원 넘었다···계속 오르는 쌀값, 적정 가격 얼마여야 하나",
+    "url": "https://www.khan.co.kr/article/202602210600021/amp",
+    "published": "2026-02-21",
+    "quote": "농민단체들은 쌀 적정 가격으로 ‘밥 한공기 300원’을 언급하고 있습니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f65",
+   "claim": "우리나라는 WTO 협정에 따라 연간 40만 7천 톤이 넘는 쌀을 의무적으로 수입하고 있다",
+   "claim_vi": "Hàn Quốc phải nhập bắt buộc hơn 407 nghìn tấn gạo mỗi năm theo WTO.",
+   "value": "40만 7천",
+   "unit": "톤",
+   "as_of": "2025",
+   "source": {
+    "outlet": "M이코노미뉴스",
+    "title": "쌀 소비 주는데 연 40만t 의무수입...\"그러다 농민들 다 죽어\"",
+    "url": "https://www.m-economynews.com/news/article.html?no=53454",
+    "published": "2025-04-18",
+    "quote": "하지만, 현재 우리나라는 WTO 협정에 따라 연간 40만 7천 톤이 넘는 쌀을 의무적으로 수입하고 있다."
+   },
+   "confidence": "medium",
+   "note": "Bài quan điểm (phe nông dân). Phần lớn gạo nhập TRQ đi vào gạo chế biến/kho nhà nước, không bán thẳng ra chợ như gạo ăn."
+  },
+  {
+   "id": "f66",
+   "claim": "2026년 4월 소비자 쌀값은 지난 11월 이후 62~63천 원/20kg으로 큰 변동 없이 유지됐다",
+   "claim_vi": "Từ 11/2025 đến 4/2026 giá bán lẻ đi ngang 62-63 nghìn won/20kg.",
+   "value": "62,455",
+   "unit": "원/20kg",
+   "as_of": "2026-04-22",
+   "source": {
+    "outlet": "농림축산식품부",
+    "title": "쌀 가격 급등락 없도록 수급 안정 총력... 쌀값 상승폭 커 보여도 회복 측면 고려 필요",
+    "url": "https://www.mafra.go.kr/bbs/home/792/577754/artclView.do",
+    "published": "2026-04-27",
+    "quote": "소비자쌀값은 지난 11월 이후 62~63천 원/20kg으로 큰 변동성 없이 유지하고 있으며, 지난 4월 22일 가격은 62,455원/20kg으로 전년대비 13.5%, 평년 대비 17.5% 높은 수준입니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f67",
+   "claim": "1인당 쌀 소비는 30년 전의 약 51% 수준으로 줄었다",
+   "claim_vi": "Lượng gạo/người còn ~50.6% so với 1995.",
+   "value": "50.6",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "경향신문",
+    "title": "‘한국인은 밥심’ 완전히 옛말···국민 하루에 쌀 150g도 안 먹는다",
+    "url": "https://www.khan.co.kr/article/202601221200001/",
+    "published": "2026-01-22"
+   },
+   "derived": {
+    "from": [
+     "f01",
+     "f04"
+    ],
+    "calc": "53.9/106.5*100"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f68",
+   "claim": "한 사람이 1년에 먹는 쌀은 20kg 포대로 약 2.7포대다",
+   "claim_vi": "Mỗi người một năm ăn ~2.7 bao gạo 20kg.",
+   "value": "2.7",
+   "unit": "포대",
+   "as_of": "2025",
+   "source": {
+    "outlet": "경향신문 / 뉴스1",
+    "title": "‘한국인은 밥심’ 완전히 옛말···국민 하루에 쌀 150g도 안 먹는다",
+    "url": "https://www.khan.co.kr/article/202601221200001/",
+    "published": "2026-01-22"
+   },
+   "derived": {
+    "from": [
+     "f01",
+     "f05"
+    ],
+    "calc": "53.9/20"
+   },
+   "confidence": "high",
+   "note": "Quy đổi đời thường."
+  },
+  {
+   "id": "f69",
+   "claim": "하루 쌀 소비량 147.7g은 공깃밥 약 1.6그릇 분량이다",
+   "claim_vi": "147.7g gạo/ngày ≈ 1.6 bát cơm.",
+   "value": "1.6",
+   "unit": "그릇",
+   "as_of": "2025",
+   "source": {
+    "outlet": "경향신문 / 뉴시스",
+    "title": "‘한국인은 밥심’ 완전히 옛말···국민 하루에 쌀 150g도 안 먹는다",
+    "url": "https://www.khan.co.kr/article/202601221200001/",
+    "published": "2026-01-22"
+   },
+   "derived": {
+    "from": [
+     "f03",
+     "f43"
+    ],
+    "calc": "147.7/90"
+   },
+   "confidence": "high",
+   "note": "Quy đổi đời thường: 90g gạo/bát."
+  },
+  {
+   "id": "f70",
+   "claim": "2024년 정부 격리량(26만2000t)은 실제 초과 생산량(5만6000t)의 약 4.7배였다",
+   "claim_vi": "Lượng cách ly 2024 gấp ~4.7 lần phần dư thực tế.",
+   "value": "4.7",
+   "unit": "배",
+   "as_of": "2024",
+   "source": {
+    "outlet": "매일경제 (다음뉴스)",
+    "title": "“한국선 쌀 농사 지어도 망할 일 없어”…초과 생산 5만톤인데 쌀값 폭등, 왜?",
+    "url": "https://v.daum.net/v/20250903063901251",
+    "published": "2025-09-03"
+   },
+   "derived": {
+    "from": [
+     "f13",
+     "f14"
+    ],
+    "calc": "262000/56000"
+   },
+   "confidence": "high",
+   "note": "Lưu ý công bằng: lúc quyết định, chính phủ ước dư 12.8만t, không phải 5.6만t."
+  },
+  {
+   "id": "f71",
+   "claim": "2024년 격리량 26만2000t은 20kg 포대로 1310만 포대다",
+   "claim_vi": "262 nghìn tấn = 13.1 triệu bao 20kg.",
+   "value": "1310만",
+   "unit": "포대",
+   "as_of": "2024",
+   "source": {
+    "outlet": "매일경제 (다음뉴스)",
+    "title": "“한국선 쌀 농사 지어도 망할 일 없어”…초과 생산 5만톤인데 쌀값 폭등, 왜?",
+    "url": "https://v.daum.net/v/20250903063901251",
+    "published": "2025-09-03"
+   },
+   "derived": {
+    "from": [
+     "f14",
+     "f05"
+    ],
+    "calc": "262000*1000/20"
+   },
+   "confidence": "high",
+   "note": "Quy đổi đời thường."
+  },
+  {
+   "id": "f72",
+   "claim": "정부가 사료용으로 판 값은 사들인 값의 약 13%였다",
+   "claim_vi": "Giá bán làm thức ăn gia súc chỉ ~13% giá mua vào (mười đồng thu về hơn một).",
+   "value": "13",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "매일경제 (다음뉴스)",
+    "title": "[단독] 3년간 1조원 날렸다…남아도는 쌀 사들인 정부, 처치 곤란에 혈세만 줄줄",
+    "url": "https://v.daum.net/v/20250520193902917",
+    "published": "2025-05-20"
+   },
+   "derived": {
+    "from": [
+     "f48"
+    ],
+    "calc": "349/2677*100"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f73",
+   "claim": "쌀 1kg 소매가는 약 3169원이다",
+   "claim_vi": "Gạo bán lẻ ~3,169 won/kg (11/2026).",
+   "value": "3169",
+   "unit": "원/kg",
+   "as_of": "2026-11-24",
+   "source": {
+    "outlet": "뉴스1",
+    "title": "쌀 소비 줄어드는데 소매가격은 평년보다 14%↑…산지보다 더 올랐다",
+    "url": "https://www.news1.kr/economy/agri-food/6364792",
+    "published": "2026-11-25"
+   },
+   "derived": {
+    "from": [
+     "f05"
+    ],
+    "calc": "63380/20"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f74",
+   "claim": "1인당 1년 쌀값은 약 17만원이다",
+   "claim_vi": "Tiền gạo mỗi người một năm ~170 nghìn won.",
+   "value": "170090",
+   "unit": "원/년",
+   "as_of": "2026",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "임금 2배 뛸 때 쌀값 1.3배↑…안정화 이면에 멈춘 농가소득[쌀값 대해부③]",
+    "url": "https://www.newsis.com/view/NISX20260327_0003567588",
+    "published": "2026-03-30"
+   },
+   "derived": {
+    "from": [
+     "f44"
+    ],
+    "calc": "466*365"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f75",
+   "claim": "일본 쌀 20kg은 우리 쌀 20kg 소매가의 약 2.5배다",
+   "claim_vi": "Gạo Nhật đắt ~2.5 lần gạo Hàn (bao 20kg).",
+   "value": "2.52",
+   "unit": "배",
+   "as_of": "2026",
+   "source": {
+    "outlet": "뉴시스 / 뉴스1",
+    "title": "임금 2배 뛸 때 쌀값 1.3배↑…안정화 이면에 멈춘 농가소득[쌀값 대해부③]",
+    "url": "https://www.newsis.com/view/NISX20260327_0003567588",
+    "published": "2026-03-30"
+   },
+   "derived": {
+    "from": [
+     "f35",
+     "f05"
+    ],
+    "calc": "160000/63380"
+   },
+   "confidence": "medium",
+   "note": "Giá Nhật đầu 2026 so với giá Hàn 11/2026 - khác thời điểm; chỉ dùng như cỡ độ lớn."
+  },
+  {
+   "id": "f76",
+   "claim": "2024년 등숙기에 집중호우와 고온으로 병·충해 피해가 늘어 10a당 생산량이 줄었다",
+   "claim_vi": "Vụ 2024: mưa lớn và nắng nóng lúc lúa chín làm sâu bệnh tăng, năng suất giảm.",
+   "value": "",
+   "unit": "",
+   "as_of": "2024-11-15",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "'병충해 피해↑·재배면적↓' 쌀 생산량 3년째 감소…쌀값 안정화 추진(종합)",
+    "url": "https://www.newsis.com/view/NISX20241115_0002961160",
+    "published": "2024-11-15",
+    "quote": "벼 낟알이 익는 시기(등숙기)에 집중호우 및 고온으로 병·충해 피해가 증가해 10a당 생산량이 줄어들었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f77",
+   "claim": "농식품부 식량정책실장은 2024년산 쌀 수급이 작황 부진, 초과량 이상의 시장격리 등으로 빠듯할 것이라며 쌀값 반등을 위해 노력하겠다고 했다",
+   "claim_vi": "11/2024 quan chức Bộ Nông nghiệp nói cung gạo 2024 sẽ eo hẹp vì mất mùa và cách ly nhiều hơn phần dư; mục tiêu là kéo giá gạo lên vì gắn với thu nhập nông dân.",
+   "value": "",
+   "unit": "",
+   "as_of": "2024-11-15",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "'병충해 피해↑·재배면적↓' 쌀 생산량 3년째 감소…쌀값 안정화 추진(종합)",
+    "url": "https://www.newsis.com/view/NISX20241115_0002961160",
+    "published": "2024-11-15",
+    "quote": "2024년산 쌀 수급상황은 평년보다 좋지 않은 작황과 생산량 감소, 초과량 이상의 정부 시장격리, 피해벼 매입 등에 따라 빠듯한 상황이 될 것\"이라며 \"수확기 쌀값은 농가 소득과 직결되는 만큼, 쌀값 반등을 위해 최대한 노력할 계획"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f78",
+   "claim": "산지 쌀값이 0.6% 오를 때 소매 가격은 1.5% 올랐다",
+   "claim_vi": "Giá tại vùng sản xuất +0.6% trong khi giá bán lẻ +1.5% (so với cùng kỳ).",
+   "value": "0.6",
+   "unit": "%",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "뉴스1",
+    "title": "쌀 소비 줄어드는데 소매가격은 평년보다 14%↑…산지보다 더 올랐다",
+    "url": "https://www.news1.kr/economy/agri-food/6364792",
+    "published": "2026-11-25",
+    "quote": "산지 쌀값 0.6% 오를 때 소매 가격 1.5% 상승"
+   },
+   "confidence": "high",
+   "note": "Tiêu đề phụ News1; 산지 tính ngày 15, bán lẻ ngày 24."
+  },
+  {
+   "id": "f79",
+   "claim": "윤석열 전 대통령은 양곡법 개정안에 대해 두 차례 거부권을 행사했다",
+   "claim_vi": "Tổng thống Yoon đã hai lần phủ quyết luật lương thực sửa đổi.",
+   "value": "",
+   "unit": "",
+   "as_of": "2025-05-20",
+   "source": {
+    "outlet": "매일경제 (다음뉴스)",
+    "title": "[단독] 3년간 1조원 날렸다…남아도는 쌀 사들인 정부, 처치 곤란에 혈세만 줄줄",
+    "url": "https://v.daum.net/v/20250520193902917",
+    "published": "2025-05-20",
+    "quote": "앞서 윤석열 전 대통령은 양곡법 개정안에 대해 두차례 재의요구권(거부권)을 행사한 바 있다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f80",
+   "claim": "한국농촌경제연구원은 농업관측 쌀 11월호에서 수확기 산지 쌀값이 강보합세를 보일 것으로 전망했다",
+   "claim_vi": "Viện KREI (bản tin 11/2026) dự báo giá gạo vụ thu hoạch đi ngang hơi tăng; các yếu tố đỡ giá ở f23 là nhận định của KREI.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "뉴스1",
+    "title": "쌀 소비 줄어드는데 소매가격은 평년보다 14%↑…산지보다 더 올랐다",
+    "url": "https://www.news1.kr/economy/agri-food/6364792",
+    "published": "2026-11-25",
+    "quote": "농경연은 '농업관측 쌀 11월호'에서 올해 수확기(10~12월) 평균 산지 쌀값이 전년(20㎏당 5만7735원) 대비 강보합세를 보일 것으로 전망했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f81",
+   "claim": "쌀을 밀폐용기에 담아 김치냉장고 또는 냉장고에 보관하면 품질 변화를 줄일 수 있다",
+   "claim_vi": "Cho gạo vào hộp kín, để tủ lạnh/tủ kimchi giúp giữ chất lượng.",
+   "value": "",
+   "unit": "",
+   "as_of": "2024-12",
+   "source": {
+    "outlet": "국민콜110 (정부민원안내)",
+    "title": "쌀 보관 방법",
+    "url": "https://www.110.go.kr/data/counselView.do?num=C04_664207",
+    "published": "2024-12-04",
+    "quote": "밀폐용기에 담아 김치냉장고 또는 냉장고에 보관하면, 밀폐를 통해 공기와의 접촉을 줄여 쌀의 수분 변화를 막고 10℃ 이하의 온도에 보관하게 되어 쌀의 품질변화를 줄일 방법이 됩니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f82",
+   "claim": "대통령실 관계자는 양곡법 개정안이 밑 빠진 독에 혈세를 퍼붓는 것이나 다름없다고 비판했다",
+   "claim_vi": "Một quan chức Văn phòng Tổng thống chê luật là 'đổ tiền thuế vào chum thủng đáy'.",
+   "value": "",
+   "unit": "",
+   "as_of": "2023-02-17",
+   "source": {
+    "outlet": "서울신문",
+    "title": "대통령 ‘쌀 의무 매입 양곡법’ 거부권 시사 왜…“밑 빠진 독에 혈세 붓는 꼴”",
+    "url": "https://www.seoul.co.kr/news/newsView.php?id=20230219500066",
+    "published": "2023-02-19",
+    "quote": "“(양곡법 개정안은) 밑 빠진 독에 혈세를 퍼붓는 것이나 다름없다”고 비판했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f83",
+   "claim": "2022년 수확기에 시장에서 빠진 쌀 90만t은 20kg 포대로 4500만 포대다",
+   "claim_vi": "90 vạn tấn = 45 triệu bao 20kg.",
+   "value": "4500만",
+   "unit": "포대",
+   "as_of": "2022",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "정부, 연내 45만t 쌀 시장격리 역대 최대…\"가격 18% 오를 것\"",
+    "url": "https://mobile.newsis.com/view/NISX20220925_0002025642",
+    "published": "2022-09-25"
+   },
+   "derived": {
+    "from": [
+     "f27",
+     "f05"
+    ],
+    "calc": "900000*1000/20"
+   },
+   "confidence": "high",
+   "note": "Quy đổi đời thường."
+  },
+  {
+   "id": "f84",
+   "claim": "업체들이 햅쌀로 갚아야 할 정부양곡 12만 톤은 20kg 포대로 600만 포대다",
+   "claim_vi": "12 vạn tấn = 6 triệu bao 20kg.",
+   "value": "600만",
+   "unit": "포대",
+   "as_of": "2026-10",
+   "source": {
+    "outlet": "농림축산식품부",
+    "title": "2026년 쌀 수급안정대책 마련",
+    "url": "https://www.mafra.go.kr/bbs/home/792/579408/artclView.do",
+    "published": "2026-10-13"
+   },
+   "derived": {
+    "from": [
+     "f20",
+     "f05"
+    ],
+    "calc": "120000*1000/20"
+   },
+   "confidence": "high",
+   "note": "Quy đổi đời thường."
+  }
+ ],
+ "controversies": [
+  {
+   "topic": "'정치 쌀값' - 정부가 농민 눈치 보느라 남는 쌀을 과하게 사들여 값을 올렸다",
+   "what_viewers_believe": "Gạo dư mà giá vẫn tăng là do chính phủ chiều nông dân (phiếu bầu), mua quá tay rồi chậm xả; người tiêu dùng gánh.",
+   "fact_ids": [
+    "f12",
+    "f13",
+    "f14",
+    "f15",
+    "f62"
+   ],
+   "handle": "Thừa nhận phần đúng: 2024 cách ly 26.2만t khi dư thực tế 5.6만t, giá bật lên ngay sau thông báo 15/11. Nói thêm lúc quyết định chính phủ ước dư 12.8만t (sâu bệnh làm hụt) - sai dự báo hơn là âm mưu."
+  },
+  {
+   "topic": "혈세 낭비 - 세금으로 사서 창고에서 썩히다 사료로 판다",
+   "what_viewers_believe": "Chính phủ dùng tiền thuế mua gạo, để mốc rồi bán rẻ cho gia súc.",
+   "fact_ids": [
+    "f47",
+    "f48",
+    "f49",
+    "f50",
+    "f72"
+   ],
+   "handle": "Đúng một phần, có số: 3 năm lỗ ~1조원, mua 2,677원/kg bán 349원/kg. Nhưng một phần tồn kho là dự trữ an ninh lương thực (FAO khuyến nghị 80만t)."
+  },
+  {
+   "topic": "수입쌀 의무수입(중국·미국쌀) 때문에 쌀이 남는다",
+   "what_viewers_believe": "Gạo thừa là vì phải nhập 40만t gạo Trung Quốc, Mỹ mỗi năm; nên bỏ nhập khẩu.",
+   "fact_ids": [
+    "f51",
+    "f52",
+    "f53",
+    "f65"
+   ],
+   "handle": "Nói ngắn: 408,700t là cam kết WTO đổi lấy thuế 513% chặn gạo ngoại; phần lớn đi vào gạo chế biến/kho, không phải gạo bao nhà mình. Có tác động lên tồn kho nhưng gốc rễ vẫn là ăn ít đi."
+  },
+  {
+   "topic": "공깃밥 2000원 = 쌀값 폭등 탓",
+   "what_viewers_believe": "Bát cơm thêm 2,000 won vì gạo quá đắt.",
+   "fact_ids": [
+    "f43",
+    "f45",
+    "f46"
+   ],
+   "handle": "Gạo trong một bát chỉ ~284원; 80.7% quán vẫn 1,000원. Giá bát cơm do nhân công, mặt bằng, gas."
+  },
+  {
+   "topic": "양곡관리법 = 포퓰리즘 vs 농민 생존",
+   "what_viewers_believe": "Một phe: luật bắt mua gạo dư là đổ tiền vào cái chum thủng. Phe kia: không có luật thì nông dân chết.",
+   "fact_ids": [
+    "f24",
+    "f28",
+    "f29",
+    "f30",
+    "f31",
+    "f32",
+    "f33",
+    "f34"
+   ],
+   "handle": "Trình bày cả hai: bản 2023 bị phủ quyết; bản 2025 thông qua với chi phí ước giảm từ 1.4조 xuống ~2천억 và thêm giảm diện tích trước. Năm 2026 dư 1.9% < ngưỡng 3% nên chưa bắt buộc mua."
+  },
+  {
+   "topic": "쌀값은 오히려 너무 싸다 (농민 쪽)",
+   "what_viewers_believe": "Nông dân/người có ruộng: giá gạo 20 năm gần như đứng yên, chi phí tăng.",
+   "fact_ids": [
+    "f37",
+    "f38",
+    "f39",
+    "f41",
+    "f42",
+    "f63",
+    "f64"
+   ],
+   "handle": "Đoạn FAIR: gạo tăng chậm hơn CPI 20 năm (45.7% vs 56.7%); giá tại ruộng chỉ +34.8% khi lương gấp đôi. 'Đắt' so với 2024 vì 2021-2024 giá bị đè thấp (기저효과)."
+  }
+ ],
+ "seasonal_hook": "Tháng 12/2026: vụ thu hoạch đầu tiên dưới luật 양곡관리법 mới (hiệu lực 27/8/2026) vừa xong; báo 25/11 đưa tin 'tiêu thụ giảm mà giá bán lẻ cao hơn bình quân 14%'; cuối tháng 1/2027 국가데이터처 sẽ công bố số tiêu thụ gạo 2026 (nhiều khả năng lại thấp kỷ lục). Mùa đông cũng là lúc mua gạo mới vụ (햅쌀) và hợp để nói mẹo cất gạo (mùa đông dùng trong 30 ngày, không để ban công đóng băng).",
+ "viewer_beliefs_note": "Không mở được bình luận YouTube/Naver (trang tải bằng JS). Các quan điểm người xem tổng hợp từ khung bài báo: '정치 쌀값', '농민 눈치', '혈세 낭비', '공깃밥 2000원', 'mua bắt buộc gạo Trung/Mỹ'. Cần người kiểm tra thêm bình luận thật trước khi viết đoạn fair."
+}

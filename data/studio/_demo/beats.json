@@ -1,0 +1,140 @@
+{
+ "assets": [],
+ "beats": [
+  {
+   "line": "s01-01",
+   "bg": "bg_market",
+   "source": "2025년 · 낙농진흥회",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "우유 한 팩",
+     "left": {
+      "label": "2022년",
+      "value": "2,700원",
+      "mark": "✓"
+     },
+     "right": {
+      "label": "2025년",
+      "value": "3,200원",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s01-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "milk",
+     "tag": "사료값?"
+    },
+    {
+     "type": "stat",
+     "label": "사료값 상승",
+     "value": "38",
+     "unit": "%",
+     "sub": "2년 사이"
+    }
+   ]
+  },
+  {
+   "line": "s01-03",
+   "cards": [
+    {
+     "type": "big",
+     "text": "½",
+     "sub": "절반만 맞다"
+    }
+   ]
+  },
+  {
+   "line": "s02-01",
+   "bg": "bg_market",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "1인당 우유 소비 (kg)",
+     "unit": "",
+     "items": [
+      {
+       "label": "2015",
+       "value": 32
+      },
+      {
+       "label": "2020",
+       "value": 29
+      },
+      {
+       "label": "2025",
+       "value": 26,
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-02",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 62,
+     "label": "수입 비중",
+     "sub": "치즈·분유 포함"
+    },
+    {
+     "type": "note",
+     "text": "덜 마시는데\n더 비싸다?"
+    }
+   ]
+  },
+  {
+   "line": "s02-03",
+   "cards": [
+    {
+     "type": "term",
+     "term": "거꾸로 장부",
+     "gloss": "덜 팔릴수록 값이 오르는 구조"
+    }
+   ]
+  },
+  {
+   "line": "s02-04",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "grandma",
+     "name": "문 씨 (가상)",
+     "tag": "72세"
+    },
+    {
+     "type": "checklist",
+     "title": "장 볼 때",
+     "items": [
+      {
+       "text": "원산지 확인",
+       "mark": "✓"
+      },
+      {
+       "text": "앞면만 보기",
+       "mark": "✕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-05",
+   "cards": [
+    {
+     "type": "question",
+     "q": "우유, 어떻게 고르세요?",
+     "a": "비싸도 국산",
+     "b": "싸면 수입"
+    }
+   ]
+  }
+ ]
+}

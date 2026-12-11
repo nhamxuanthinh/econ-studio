@@ -1,0 +1,1480 @@
+{
+ "paradox": {
+  "statement": "김 수출은 2025년 11억3000만 달러로 역대 최대였고 김 생산량도 30% 늘어 사상 최대였는데, 마른김 10장 소매가는 2026년 1월 1,515원으로 사상 최고를 찍었다 — 바닷가에선 물김을 버리는데도",
+  "confirmed": true,
+  "evidence": [
+   "f01",
+   "f11",
+   "f02",
+   "f12",
+   "f13"
+  ],
+  "note": "Nghịch lý đúng cho giai đoạn 2024 - đầu 2026: xuất khẩu kỷ lục (2025: 11.3 tỷ USD, +13.7%) và sản lượng kỷ lục (2025: +30.1%), vậy mà giá bán lẻ 마른김 lập đỉnh 1,515원/10장 (cuối 1/2026), CPI 김 +14.9% (12/2025); đồng thời ngư dân đổ bỏ ~6,000 tấn 물김 (1/2025). Từ giữa 2026 giá bán buôn giảm (sản lượng 2026 tốt, giá 'đi ngang'), bán lẻ 12/2026 còn ~1,438원/10장 (chỉ thấp hơn đỉnh ~5%, cao hơn đầu 2024 ~40%). Xuất khẩu 2026 gần như đứng yên (+0.7% đến tháng 10). Script nên nói 'đắt nhất lịch sử vào đầu năm nay và đến giờ gần như không hạ' chứ không nói 'vẫn đang tăng'. Có ý kiến phản biện (KMI 8/2026): xuất khẩu không đẩy giá tiêu dùng một cách bền vững — phải nêu ở đoạn FAIR."
+ },
+ "angle_note": "Kể theo câu hỏi của người mua: 'bán ra nước ngoài nhiều kỷ lục, nuôi cũng nhiều kỷ lục, sao 김 trên mâm cơm nhà mình lại đắt kỷ lục?' Ba bánh răng: (1) Nhật-Trung mất mùa vì biển nóng nên giá xuất khẩu thành 'giá sàn' cho cả giá trong nước; (2) biển nóng lên làm mùa nuôi ngắn lại, sản lượng thất thường năm được năm mất; (3) nút thắt chế biến - phân phối: 물김 bị đổ bỏ mà 마른김 vẫn đắt, giá lên nhanh xuống chậm. Người 60+ quan tâm vì 김 là món mua quanh năm, họ nhớ thời tự quét dầu nướng từng lá, và muốn biết khi nào mua rẻ, mua loại nào, cất thế nào.",
+ "topic_fit": {
+  "scores": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "T4": 1,
+   "T5": 1,
+   "T6": 1,
+   "T7": 1
+  },
+  "angle": "Một vật: tập 마른김 100 lá / gói 10 lá. 'Xuất khẩu kỷ lục, sản lượng kỷ lục mà 김 nhà mình đắt kỷ lục' — người xem là người mua tỉnh táo: hiểu vì sao, biết lúc nào giá xuống, mua 마른김 thay 조미김, cất ngăn đá.",
+  "verdict_quote": "이제 김도 아껴 먹어요",
+  "why": "Tất cả điểm đạt. T6: video gần nhất của kênh là sữa (01-ko), không trùng vật/nghịch lý."
+ },
+ "facts": [
+  {
+   "id": "f01",
+   "claim": "2025년 김 수출액은 11억3000만달러(약 1조6600억원)로 전년보다 13.7% 늘어 역대 최고치를 경신했다",
+   "claim_vi": "Năm 2025 xuất khẩu 김 đạt 1.13 tỷ USD (~1.66 nghìn tỷ won), +13.7%, kỷ lục.",
+   "value": "11억3000만",
+   "unit": "달러",
+   "as_of": "2025",
+   "source": {
+    "outlet": "파이낸스스코프",
+    "title": "K-씨푸드, 2025년 수출 33억달러 기록… 역대 최대 실적 경신",
+    "url": "https://www.finance-scope.com/article/view/scp202601150020",
+    "published": "2026-01-15",
+    "quote": "김 수출액은 전년 대비 13.7% 증가한 11억3000만달러(약 1조6600억원)를 기록하며 역대 최고치를 경신, 부동의 수출 1위 품목으로서 자리를 굳건히 했다."
+   },
+   "confidence": "high",
+   "note": "Số chính thức 해양수산부 (công bố 15/1/2026). Korea Times cùng ngày: $1.13 billion, +13.7%."
+  },
+  {
+   "id": "f02",
+   "claim": "마른김(중품) 10장 평균 소매가격은 2026년 1월 하순 1천515원으로, 1천500원을 넘은 것은 사상 처음이다",
+   "claim_vi": "Giá bán lẻ trung bình 10 lá 마른김 loại trung cuối tháng 1/2026 là 1,515 won, lần đầu vượt 1,500.",
+   "value": "1515",
+   "unit": "원/10장",
+   "as_of": "2026-01",
+   "source": {
+    "outlet": "SBS Biz",
+    "title": "\"김에 밥 싸먹기도 버겁다\"…마른김 역대 최고 찍었다",
+    "url": "https://biz.sbs.co.kr/amp/article/20000288884",
+    "published": "2026-02-02",
+    "quote": "오늘(2일) 한국농수산식품유통공사 가격정보에 따르면 마른김(중품) 평균 소매가격은 지난 1월 하순 기준 10장당 1천515원으로 집계됐습니다. 순별 평균 소매가격이 1천500원을 뛰어넘은 것은 사상 처음입니다."
+   },
+   "confidence": "high",
+   "note": "Giá bán lẻ aT/KAMIS, trung bình theo tuần-tuần (순별), loại 중품. Không phải 조미김."
+  },
+  {
+   "id": "f03",
+   "claim": "마른김 소매가격은 2024년 초보다 50% 가까이 올라 사상 처음 1,500원 선을 넘었다",
+   "claim_vi": "Giá bán lẻ 마른김 tăng gần 50% so với đầu 2024.",
+   "value": "50",
+   "unit": "%",
+   "as_of": "2026-01",
+   "source": {
+    "outlet": "YTN",
+    "title": "마른김 1장 소매가 150원 돌파...\"수출 늘어난 탓\"",
+    "url": "https://www.ytn.co.kr/_ln/0102_202602020928419081",
+    "published": "2026-02-02",
+    "quote": "마른김 소매가격은 지난 2024년 초보다 50% 가까이 올라 사상 처음 1,500원 선을 넘어섰습니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f04",
+   "claim": "연간 마른김 평균 소매가격은 2023년 10% 올라 장당 100원을 넘었고, 2024년 25%, 2025년에도 8% 올랐다",
+   "claim_vi": "Giá bán lẻ trung bình năm: 2023 +10% (vượt 100 won/lá), 2024 +25%, 2025 +8%.",
+   "value": "25",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "SBS Biz",
+    "title": "\"김에 밥 싸먹기도 버겁다\"…마른김 역대 최고 찍었다",
+    "url": "https://biz.sbs.co.kr/amp/article/20000288884",
+    "published": "2026-02-02",
+    "quote": "연간 마른김 평균 소매가격은 2023년에 전년보다 10% 오르면서 장당 100원을 넘어섰고 2024년에는 25%나 뛰었습니다. 지난해에도 8% 오르면서 상승세를 이어갔습니다."
+   },
+   "confidence": "high",
+   "note": "Ba năm tăng liên tiếp (2023-2025)."
+  },
+  {
+   "id": "f05",
+   "claim": "2025년 12월 김 소비자물가지수는 전년 동월보다 14.9% 올라 주요 수산물 중 가장 많이 올랐다",
+   "claim_vi": "CPI 김 tháng 12/2025 tăng 14.9% so với cùng kỳ, cao nhất trong hải sản chính.",
+   "value": "14.9",
+   "unit": "%",
+   "as_of": "2025-12",
+   "source": {
+    "outlet": "SBS Biz",
+    "title": "\"김에 밥 싸먹기도 버겁다\"…마른김 역대 최고 찍었다",
+    "url": "https://biz.sbs.co.kr/amp/article/20000288884",
+    "published": "2026-02-02",
+    "quote": "지난해 12월 김 소비자물가지수는 전년 동기보다 14.9% 올랐습니다. 조기(+10.5%)와 고등어(+10.3%)도 두 자릿수 상승률을 기록했지만 김이 가장 많이 상승했습니다."
+   },
+   "confidence": "high",
+   "note": "CPI (국가데이터처), gồm cả 조미김."
+  },
+  {
+   "id": "f06",
+   "claim": "2025년 수산물 물가 상승률은 5.9%로 전체 소비자물가 상승률 2.1%의 세 배에 가까웠다",
+   "claim_vi": "Lạm phát hải sản 2025 là 5.9%, gần gấp 3 lạm phát chung 2.1%.",
+   "value": "5.9",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "SBS Biz",
+    "title": "\"김에 밥 싸먹기도 버겁다\"…마른김 역대 최고 찍었다",
+    "url": "https://biz.sbs.co.kr/amp/article/20000288884",
+    "published": "2026-02-02",
+    "quote": "김을 비롯한 주요 수산물 가격이 뛰면서 작년 수산물 물가 상승률은 5.9%로 전체 소비자물가 상승률(2.1%)의 세 배에 가까웠습니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f07",
+   "claim": "2025년 김 수출량은 전년보다 13.7% 많은 1억699만 속(100장)이었고, 물량 기준 일본(18.6%)·중국(17.5%)·태국(13.6%)·미국(13.3%) 순이었다",
+   "claim_vi": "Lượng xuất khẩu 2025: 106.99 triệu bó (bó = 100 lá), +13.7%; Nhật 18.6%, Trung 17.5%, Thái 13.6%, Mỹ 13.3%.",
+   "value": "1억699만",
+   "unit": "속",
+   "as_of": "2025",
+   "source": {
+    "outlet": "SBS Biz",
+    "title": "\"김에 밥 싸먹기도 버겁다\"…마른김 역대 최고 찍었다",
+    "url": "https://biz.sbs.co.kr/amp/article/20000288884",
+    "published": "2026-02-02",
+    "quote": "지난해 김 수출량은 전년 대비 13.7% 많은 1억699만 속(100장)이었습니다. 물량 기준 주요 수출 대상국은 일본(18.6%), 중국(17.5%), 태국(13.6%), 미국(13.3%), 러시아(9.8%), 대만(5.1%) 순이었습니다."
+   },
+   "confidence": "high",
+   "note": "Theo lượng (속 quy đổi), không theo giá trị. Theo giá trị thì Mỹ lớn nhất (dailian: Mỹ 2.2 억 USD đến 20/11/2025)."
+  },
+  {
+   "id": "f08",
+   "claim": "2025년 김 수출은 107억 장으로 13.7% 늘었고, 이것이 국내 가격까지 끌어올린 것으로 분석된다",
+   "claim_vi": "Năm 2025 xuất 10.7 tỷ lá 김, +13.7%, được cho là kéo giá trong nước lên.",
+   "value": "107억",
+   "unit": "장",
+   "as_of": "2025",
+   "source": {
+    "outlet": "YTN",
+    "title": "마른김 1장 소매가 150원 돌파...\"수출 늘어난 탓\"",
+    "url": "https://www.ytn.co.kr/_ln/0102_202602020928419081",
+    "published": "2026-02-02",
+    "quote": "지난해 김 해외 수출이 전년 대비 13.7% 급증한 107억 장에 달하면서, 국내 시장 가격까지 덩달아 오른 것으로 분석됩니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f09",
+   "claim": "2025년 김 수출 단가는 1㎏당 29.8달러로 1년 전보다 32.1% 올랐다",
+   "claim_vi": "Đơn giá xuất khẩu 김 2025: 29.8 USD/kg, +32.1%.",
+   "value": "29.8",
+   "unit": "달러/㎏",
+   "as_of": "2025",
+   "source": {
+    "outlet": "뉴스1 (트위그)",
+    "title": "“내 밥 반찬이…” 해외서 잘 팔리더니 김 한 장 ‘150원’",
+    "url": "https://www.twig24.com/news/2026/02/02/20260202500276",
+    "published": "2026-02-02",
+    "quote": "해외에서 조미김을 중심으로 K김의 인기가 확대되면서 지난해 김 수출 단가는 1㎏당 29.8달러로 1년 전보다 32.1% 상승했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f10",
+   "claim": "해수부 수산정책관: 일본·중국 등 경쟁국 생산이 줄면서 오른 수출 단가가 국내 시장 가격에 그대로 반영돼 김값이 쉽게 내려가지 않는 구조다",
+   "claim_vi": "Quan chức Bộ Hải dương: Nhật, Trung giảm sản lượng làm giá xuất khẩu tăng, giá xuất khẩu phản ánh nguyên vào giá trong nước nên giá khó giảm.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-02",
+   "source": {
+    "outlet": "뉴스1 (트위그)",
+    "title": "“내 밥 반찬이…” 해외서 잘 팔리더니 김 한 장 ‘150원’",
+    "url": "https://www.twig24.com/news/2026/02/02/20260202500276",
+    "published": "2026-02-02",
+    "quote": "일본과 중국 등 경쟁국의 생산량이 줄면서 오른 수출 단가가 국내 시장 가격에도 그대로 반영되면서 가격이 쉽게 내려가지 않는 구조"
+   },
+   "confidence": "high",
+   "note": "Cơ chế nguyên nhân 1: giá xuất khẩu thành giá tham chiếu (cơ hội) cho người bán trong nước."
+  },
+  {
+   "id": "f11",
+   "claim": "김 양식 생산량은 2024년 55만 1651톤에서 2025년 71만 7880톤으로 30.1% 늘어 미역을 제치고 국내 양식 생산량 1위가 됐다",
+   "claim_vi": "Sản lượng nuôi 김 tăng 30.1% lên 717,880 tấn năm 2025, vượt rong biển miyeok, đứng số 1.",
+   "value": "30.1",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "서울신문",
+    "title": "‘검은 반도체’ 김 생산량 지난해 30% 증가…올해 감소 전망",
+    "url": "https://m.seoul.co.kr/news/2026/02/26/20260226500110",
+    "published": "2026-02-26",
+    "quote": "특히 ‘검은 반도체’라 불리는 김의 생산량이 2024년 55만 1651톤에서 2025년 71만 7880톤으로 30.1% 증가하며 미역을 제치고 국내 양식 생산량 1위 품목으로 올라섰다."
+   },
+   "confidence": "high",
+   "note": "Thống kê sản lượng thủy sản 2025 của 해수부; tính theo 물김 (tươi), không phải 마른김. Năm 2025 = mùa vụ 2024/25."
+  },
+  {
+   "id": "f12",
+   "claim": "연합뉴스 보도에 따르면 2025년산 물김 생산이 25% 늘어 전남에서 물김 1천 200톤가량을 폐기했고, 마른김 소매가격은 작년보다 1.5배 높았다 (해수부 설명자료가 인용한 기사 내용)",
+   "claim_vi": "Theo bài 연합뉴스 (19/1/2025) mà 설명자료 của 해수부 trích ở mục [기사 내용]: 물김 +25%, Jeonnam đổ ~1,200 tấn, giá bán lẻ 마른김 gấp 1.5 lần năm trước. Bộ bác số 25% (xem f76: +14.4%).",
+   "value": "1.5",
+   "unit": "배",
+   "as_of": "2025-01",
+   "source": {
+    "outlet": "연합뉴스 (해양수산부 설명자료 [기사 내용]에 인용)",
+    "title": "해수부 \"물김 생산량 증가로 산지가격 2~3년전 수준 유지\"",
+    "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148938759",
+    "published": "2025-01-20",
+    "quote": "물김 생산량이 25% 증가하며 전남에서 물김을 1천 200톤 가량 폐기하고 물김 가격은 하락 중이나, 마른김 소매가격은 작년보다 1.5배 높은 수준"
+   },
+   "confidence": "low",
+   "note": "Đây là lời BÁO (연합뉴스 19/1/2025), KHÔNG phải số của Bộ: trang korea.kr là 설명자료 phản bác bài báo. [해수부 설명] nói 물김 '25년산 (10월~1월 2주) chỉ +14.4% (f76) và giá bán lẻ đang giảm tuần đó (f60). Không dùng 25% / 1.5배 trong script. Tổng đổ bỏ cả tháng theo 수협중앙회 là 5,989 tấn (f13)."
+  },
+  {
+   "id": "f13",
+   "claim": "2025년 1월 산지 위판장에서 폐기된 물김은 5989t, 전남에서만 5296t이었다",
+   "claim_vi": "Tháng 1/2025 các chợ đấu giá đổ bỏ 5,989 tấn 물김, riêng Jeonnam 5,296 tấn.",
+   "value": "5989",
+   "unit": "t",
+   "as_of": "2025-01",
+   "source": {
+    "outlet": "서울신문",
+    "title": "[지방시대] 정부, 수출 ‘대박’ 김 만드는 물김 폐기 대책 세워야",
+    "url": "https://m.seoul.co.kr/news/2025/02/14/20250214033002",
+    "published": "2025-02-14",
+    "quote": "수협중앙회에 따르면 지난달 전남북 등 산지 위판장에서 폐기된 물김은 모두 5989t으로 집계됐다. 대표적인 물김 산지인 전남에서만 5296t이 쓰레기가 됐다."
+   },
+   "confidence": "high",
+   "note": "Bài bình luận (지방시대) nhưng số dẫn 수협중앙회. SBS Biz 3/2025 cũng nói 6천톤 bị đổ xuống biển."
+  },
+  {
+   "id": "f14",
+   "claim": "2025년 1월 초 물김 위판가는 ㎏당 874원으로 45% 떨어졌고, 중순에는 635원까지 급락했다",
+   "claim_vi": "Đầu 1/2025 giá đấu giá 물김 còn 874 won/kg (-45%), giữa tháng 635 won.",
+   "value": "874",
+   "unit": "원/㎏",
+   "as_of": "2025-01",
+   "source": {
+    "outlet": "서울신문",
+    "title": "[지방시대] 정부, 수출 ‘대박’ 김 만드는 물김 폐기 대책 세워야",
+    "url": "https://m.seoul.co.kr/news/2025/02/14/20250214033002",
+    "published": "2025-02-14",
+    "quote": "지난달 초 물김 ㎏당 위판 금액은 874원으로 45% 떨어졌고, 중순에는 635원까지 급락했다."
+   },
+   "confidence": "high",
+   "note": "Giá tại bến (산지 위판가) của nguyên liệu tươi — khác hẳn giá bán lẻ 마른김."
+  },
+  {
+   "id": "f15",
+   "claim": "2025년 1월 마른김 도매가격은 속(1속은 100장)당 1만2023원으로 1년 전 6649원의 두 배에 육박했다",
+   "claim_vi": "Giá bán buôn 마른김 1/2025: 12,023 won/100 lá, gần gấp đôi 6,649 won một năm trước — cùng lúc giá 물김 sụp.",
+   "value": "1만2023",
+   "unit": "원/속",
+   "as_of": "2025-01",
+   "source": {
+    "outlet": "SBS Biz",
+    "title": "마른 김은 금값, 산지 물김 값 폭락, 어쩌다?",
+    "url": "https://biz.sbs.co.kr/amp/article/20000214022",
+    "published": "2025-01-21",
+    "quote": "반면 마른김의 1월 도매가격은 속(1속은 100장)당 1만2023원으로 지난해 1월 가격(6649원)의 두 배에 육박합니다."
+   },
+   "confidence": "high",
+   "note": "Giá bán buôn (KMI), không phải bán lẻ."
+  },
+  {
+   "id": "f16",
+   "claim": "1968년부터 2023년까지 56년간 우리 바다 표층 수온은 1.44도 올라, 세계 평균 0.7도보다 2배 이상 빨랐다",
+   "claim_vi": "56 năm (1968-2023) nhiệt độ mặt biển Hàn tăng 1.44 độ, nhanh hơn gấp đôi mức 0.7 độ của thế giới.",
+   "value": "1.44",
+   "unit": "도",
+   "as_of": "2023",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "“이게 웬 날벼락” 이제 ‘김’ 비싸서 못 먹는다?…다 사라질 위기 [지구, 뭐래?]",
+    "url": "https://biz.heraldcorp.com/article/10561382",
+    "published": "2025-08-25",
+    "quote": "국립수산과학원에 따르면 1968년부터 2023년까지 56년간 우리나라 해역 표층 수온은 1.44도 상승한 것으로 나타났다. 같은 기간 세계 평균 수온이 0.7도 상승한 것과 비교하면 2배 이상 빠른 속도다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f17",
+   "claim": "2024년 전남 바다는 평년보다 2~4℃ 높아 잇바디돌김 채묘가 평년(9월 초)보다 20여일 늦은 9월 말로 밀렸다",
+   "claim_vi": "2024 biển Jeonnam nóng hơn bình thường 2-4℃, việc gieo giống bị lùi ~20 ngày.",
+   "value": "20",
+   "unit": "일",
+   "as_of": "2024",
+   "source": {
+    "outlet": "서울신문",
+    "title": "전남 해역 고수온으로 김 채묘 차질 우려",
+    "url": "https://m.go.seoul.co.kr/news/2024/09/20/20240920500084",
+    "published": "2024-09-20",
+    "quote": "올해 전남 해역은 평년보다 2~4℃ 높은 수온을 보이고 있어 수온이 23℃ 이하에서 채묘가 가능한 잇바디돌김은 평년 채묘 시기인 9월 초보다 20여일 늦은 9월 말쯤 채묘가 가능할 전망이다."
+   },
+   "confidence": "high",
+   "note": "채묘 = gắn bào tử giống lên lưới; muộn thì mùa nuôi ngắn lại."
+  },
+  {
+   "id": "f18",
+   "claim": "2025년 진도 앞바다 고수온 특보는 7월 9일부터 9월 16일까지로 전년보다 11일 길었고, 그 때문에 김 품질이 떨어졌다",
+   "claim_vi": "2025 cảnh báo nước nóng ở Jindo kéo dài 9/7-16/9, dài hơn năm trước 11 ngày, chất lượng 김 giảm.",
+   "value": "11",
+   "unit": "일",
+   "as_of": "2025",
+   "source": {
+    "outlet": "광주일보 (다음뉴스)",
+    "title": "고수온에 작황 부진…‘K-김’ 활황에도 웃지 못하는 어민들",
+    "url": "https://v.daum.net/v/20251104215709475",
+    "published": "2025-11-04",
+    "quote": "올해 진도 앞바다 고수온 특보가 전년 대비 11일 긴 7월 9일부터 9월 16일까지 이어지면서 품질이 떨어졌다는 것이 박씨 설명이다."
+   },
+   "confidence": "medium",
+   "note": "Lời kể của ngư dân trong phóng sự; ngày cảnh báo là số công khai."
+  },
+  {
+   "id": "f19",
+   "claim": "2025년 11월 진도 위판장 물김 한 포대(120㎏) 최고가는 59만1000원으로, 지난해 같은 시기 108만 원의 절반 수준이었다",
+   "claim_vi": "11/2025 giá cao nhất một bao 물김 120kg ở Jindo là 591,000 won, chỉ bằng nửa 1.08 triệu năm trước.",
+   "value": "59만1000",
+   "unit": "원/120㎏",
+   "as_of": "2025-11",
+   "source": {
+    "outlet": "광주일보 (다음뉴스)",
+    "title": "고수온에 작황 부진…‘K-김’ 활황에도 웃지 못하는 어민들",
+    "url": "https://v.daum.net/v/20251104215709475",
+    "published": "2025-11-04",
+    "quote": "이날 한 포대(120㎏)당 최고가가 59만1000원 수준에 그쳤기 때문이다. 지난해 같은 시기 최고가가 108만 원에 달했던 것에 비하면 절반 수준으로 가격이 떨어진 것이다."
+   },
+   "confidence": "medium",
+   "note": "Một phiên đấu giá ở một bến (접도), giá cao nhất; lý do: chất lượng giống kém do nước nóng."
+  },
+  {
+   "id": "f20",
+   "claim": "전남의 김 생산 어가는 2021년 2934곳에서 2025년 2195곳으로 줄었다",
+   "claim_vi": "Số hộ nuôi 김 ở Jeonnam giảm từ 2,934 (2021) xuống 2,195 (2025).",
+   "value": "2195",
+   "unit": "어가",
+   "as_of": "2025",
+   "source": {
+    "outlet": "광주일보 (다음뉴스)",
+    "title": "고수온에 작황 부진…‘K-김’ 활황에도 웃지 못하는 어민들",
+    "url": "https://v.daum.net/v/20251104215709475",
+    "published": "2025-11-04",
+    "quote": "전남의 김 생산 어가 수는 2021년 2934어가에서 올해 2195어가로 쪼그라들었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f21",
+   "claim": "지난 55년간 한국 해역 표층 수온은 1.36도 올랐고, 김 생산 가능 시기는 지금 연간 약 150일에서 2100년엔 100일 미만으로 줄 것으로 예상된다",
+   "claim_vi": "55 năm qua nhiệt độ mặt biển tăng 1.36 độ; mùa có thể nuôi 김 hiện ~150 ngày/năm, năm 2100 dự báo dưới 100 ngày.",
+   "value": "150",
+   "unit": "일",
+   "as_of": "2026",
+   "source": {
+    "outlet": "세계일보",
+    "title": "온난화로 위협받는 해상양식… ‘검은 반도체’ 땅에서 키운다",
+    "url": "https://www.segye.com/newsView/20260621507088",
+    "published": "2026-06-22",
+    "quote": "지난 55년간 한국 해역의 표층 수온은 1.36도 상승했다. 이에 따라 현재는 김 생산 가능 시기가 연간 약 150일이지만, 2100년에는 100일 미만일 것으로 예상된다."
+   },
+   "confidence": "medium",
+   "note": "Số 55 năm/1.36 độ khác f16 (56 năm/1.44 độ) do khác kỳ tính; chỉ dùng một trong hai trong script. Dự báo 2100 là kịch bản."
+  },
+  {
+   "id": "f22",
+   "claim": "부경대 연구는 2100년 김 생산량이 최대 61.6%까지 줄 수 있다고 추산했다",
+   "claim_vi": "Nghiên cứu ĐH Pukyong: đến 2100 sản lượng 김 có thể giảm tới 61.6%.",
+   "value": "61.6",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "“이게 웬 날벼락” 이제 ‘김’ 비싸서 못 먹는다?…다 사라질 위기 [지구, 뭐래?]",
+    "url": "https://biz.heraldcorp.com/article/10561382",
+    "published": "2025-08-25",
+    "quote": "연구에 따르면 2100년에는 김 생산량이 최대 61.6%까지 감소할 것으로 추산됐다."
+   },
+   "confidence": "medium",
+   "note": "Kịch bản phát thải cao (hiện trạng); dùng với hedge '추정'."
+  },
+  {
+   "id": "f23",
+   "claim": "올겨울 연안 수온은 평년(1991~2020년)보다 약 1.8℃ 높을 것으로 예보됐다",
+   "claim_vi": "Mùa đông 2026/27 nhiệt độ ven biển dự báo cao hơn trung bình (1991-2020) khoảng 1.8℃, do El Nino mạnh.",
+   "value": "1.8",
+   "unit": "℃",
+   "as_of": "2026-12",
+   "source": {
+    "outlet": "The Herald Business (헤럴드경제)",
+    "title": "Sea temperatures shift, pushing back optimal seeding windows for laver and sea mustard",
+    "url": "https://mbiz.heraldcorp.com/article/10961515",
+    "published": "2026-12-07",
+    "quote": "This winter, however, coastal water temperatures are forecast to run about 1.8℃ above the long-term average (1991–2020), driven by one of the strongest El Niño events on record and rising atmospheric temperatures."
+   },
+   "confidence": "medium",
+   "note": "Bản tiếng Anh của Herald về nghiên cứu 국립수산과학원 (12/2026). Là dự báo."
+  },
+  {
+   "id": "f24",
+   "claim": "지난 20년간 김을 채묘할 수 있는 가장 이른 날짜가 해마다 0.42~0.73일씩 늦어졌다",
+   "claim_vi": "20 năm qua, ngày sớm nhất có thể gieo giống 김 lùi 0.42-0.73 ngày mỗi năm (từ ~8/10 sang ~15/10).",
+   "value": "0.73",
+   "unit": "일/년",
+   "as_of": "2026",
+   "source": {
+    "outlet": "The Herald Business (헤럴드경제)",
+    "title": "Sea temperatures shift, pushing back optimal seeding windows for laver and sea mustard",
+    "url": "https://mbiz.heraldcorp.com/article/10961515",
+    "published": "2026-12-07",
+    "quote": "Over the past 20 years, the earliest viable seeding date for laver has shifted later by 0.42–0.73 days per year, moving from early October to mid-October — roughly from Oct. 8 to Oct. 15."
+   },
+   "confidence": "medium",
+   "note": "Mùa gieo trong nghiên cứu này là tháng 10 (vùng nuôi chung), khác f17 (giống 잇바디돌김 tháng 9)."
+  },
+  {
+   "id": "f25",
+   "claim": "일본의 2024년도 김 생산량은 5.94 billion장으로 2001년도 10.68 billion장의 절반 수준이었다",
+   "claim_vi": "Sản lượng nori Nhật năm tài khóa 2024 là 5.94 tỷ lá, khoảng một nửa năm 2001 (10.68 tỷ).",
+   "value": "5.94",
+   "unit": "billion 장",
+   "as_of": "2024",
+   "source": {
+    "outlet": "Asia News Network (요미우리신문)",
+    "title": "Edible dried seaweed prices surge in Japan due to poor production amid rising sea temperatures",
+    "url": "https://asianews.network/?p=264723",
+    "published": "2026-03-26",
+    "quote": "According to the National Federation of Fisheries Cooperative Associations’ nori business promotion council, the domestic production of nori for fiscal 2024 — between November 2024 and October 2025 — was 5.94 billion sheets, about half the fiscal 2001 figure of 10.68 billion sheets."
+   },
+   "confidence": "high",
+   "note": "Đọc trong script: '약 59억 장' (xem f57)."
+  },
+  {
+   "id": "f26",
+   "claim": "일본 김 기업간 평균 도매가격은 2024년도 장당 24.1엔으로 사상 최고였고, 2020년도의 두 배가 넘었다",
+   "claim_vi": "Giá bán buôn nori Nhật 2024 kỷ lục 24.1 yen/lá, gấp hơn 2 lần 2020.",
+   "value": "24.1",
+   "unit": "엔/장",
+   "as_of": "2024",
+   "source": {
+    "outlet": "Asia News Network (요미우리신문)",
+    "title": "Edible dried seaweed prices surge in Japan due to poor production amid rising sea temperatures",
+    "url": "https://asianews.network/?p=264723",
+    "published": "2026-03-26",
+    "quote": "The average business-to-business wholesale price reached a record high of ¥24.1 per sheet in fiscal 2024, more than double the fiscal 2020 figure."
+   },
+   "confidence": "high",
+   "note": "Giá bán buôn B2B Nhật; không so trực tiếp với giá bán lẻ Hàn."
+  },
+  {
+   "id": "f27",
+   "claim": "일본도 바다 수온이 오르며 김 양식 시작이 예전보다 한 달가량 늦어져 자라는 기간이 짧아졌다",
+   "claim_vi": "Ở Nhật, nước nóng làm việc bắt đầu nuôi trễ khoảng một tháng, mùa sinh trưởng ngắn lại; cá ăn rong cũng tăng.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026",
+   "source": {
+    "outlet": "Asia News Network (요미우리신문)",
+    "title": "Edible dried seaweed prices surge in Japan due to poor production amid rising sea temperatures",
+    "url": "https://asianews.network/?p=264723",
+    "published": "2026-03-26",
+    "quote": "Nori cultivation generally begins around October when the sea temperature falls. However, in recent years, seaweed farmers have been starting around one month later, thus shortening the growing period."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f28",
+   "claim": "2025년 3분기까지(1~9월) 마른김 수출량은 1만4874톤으로 조미김(1만4459톤)을 처음 넘어섰고, 마른김 수출은 17.7% 급증했다",
+   "claim_vi": "9 tháng 2025, xuất khẩu 마른김 (nguyên liệu) 14,874 tấn, lần đầu vượt 조미김 14,459 tấn; 마른김 +17.7%.",
+   "value": "1만4874",
+   "unit": "톤",
+   "as_of": "2025",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "김 가격 오른 이유 있었네...\"마른김 씨가 마른다\" 싹 쓸어간 중국·일본",
+    "url": "https://www.mt.co.kr/living/2025/11/26/2025112518551549167",
+    "published": "2025-11-26",
+    "quote": "25일 해양수산부와 관련업계에 따르면 올해 3분기까지(1~9월) 마른김 수출량은 1만4874톤으로 1만4459톤을 기록한 조미김을 넘어섰다. 같은 기간 전체 김 수출량이 전년 동기 대비 10%, 조미김은 3% 늘어났지만 마른김은 17.7%나 급증했다."
+   },
+   "confidence": "high",
+   "note": "Chính 마른김 — thứ người Hàn mua về nướng/cuốn kimbap — là thứ xuất đi tăng nhanh nhất."
+  },
+  {
+   "id": "f29",
+   "claim": "2025년 1~9월 마른김 수출량은 중국 약 3400톤, 태국 3300톤, 일본 3100톤, 러시아 1800톤이었다",
+   "claim_vi": "9 tháng 2025 마른김 xuất sang Trung ~3,400 tấn, Thái 3,300, Nhật 3,100, Nga 1,800.",
+   "value": "3400",
+   "unit": "톤",
+   "as_of": "2025",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "김 가격 오른 이유 있었네...\"마른김 씨가 마른다\" 싹 쓸어간 중국·일본",
+    "url": "https://www.mt.co.kr/living/2025/11/26/2025112518551549167",
+    "published": "2025-11-26",
+    "quote": "올해 3분기까지(1~9월) 마른김 수출량은 중국 약 3400톤, 태국 3300톤, 일본 3100톤, 러시아 1800톤으로 집계됐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f30",
+   "claim": "마른김 1속(100장)보다 조미김이 2~4배가량 비싸게 유통된다",
+   "claim_vi": "Cùng lượng, 조미김 (đã tẩm nướng) bán đắt gấp 2-4 lần 마른김.",
+   "value": "2~4",
+   "unit": "배",
+   "as_of": "2025",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "김 가격 오른 이유 있었네...\"마른김 씨가 마른다\" 싹 쓸어간 중국·일본",
+    "url": "https://www.mt.co.kr/living/2025/11/26/2025112518551549167",
+    "published": "2025-11-26",
+    "quote": "마른김 1속(100장) 가격보다 조미김이 2~4배가량 비싸게 유통되는 이유다."
+   },
+   "confidence": "medium",
+   "note": "Cơ sở cho mẹo mua 마른김 tự nướng; tỷ lệ là ước tính ngành."
+  },
+  {
+   "id": "f31",
+   "claim": "업계도 마른김 물량을 국내에 묶어두거나 수출을 막는 방식으로는 해결이 어렵다고 본다",
+   "claim_vi": "Ngành cho rằng giữ hàng trong nước hay cấm xuất khẩu không giải quyết được.",
+   "value": "",
+   "unit": "",
+   "as_of": "2025",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "김 가격 오른 이유 있었네...\"마른김 씨가 마른다\" 싹 쓸어간 중국·일본",
+    "url": "https://www.mt.co.kr/living/2025/11/26/2025112518551549167",
+    "published": "2025-11-26",
+    "quote": "단순히 마른김 물량을 국내에 묶어둔다거나 수출을 막는 접근으론 해결이 어렵다"
+   },
+   "confidence": "medium",
+   "note": "Ý kiến một người trong ngành thực phẩm, dùng cho tranh cãi 'cấm xuất khẩu'."
+  },
+  {
+   "id": "f32",
+   "claim": "한국해양수산개발원(KMI)이 2005~2025년 월별 자료를 분석한 결과, 수출 증가에 맞춰 소비자가격이 계속 오르는 패턴은 확인되지 않았다",
+   "claim_vi": "KMI phân tích dữ liệu tháng 2005-2025: không thấy giá tiêu dùng tăng bền vững theo xuất khẩu; tác động chủ yếu ở khâu nguyên liệu và bị khâu chế biến-bán lẻ hấp thụ.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-08",
+   "source": {
+    "outlet": "The Herald Business (헤럴드경제)",
+    "title": "Booming K-seaweed exports not pushing up domestic prices, study finds",
+    "url": "https://mbiz.heraldcorp.com/article/10849354",
+    "published": "2026-08-24",
+    "quote": "A Korea Maritime Institute study titled \"Impact of Seaweed Export Expansion on Domestic Prices,\" which analyzed monthly data from 2005 to 2025, found no sustained pattern of consumer prices rising in step with export growth."
+   },
+   "confidence": "medium",
+   "note": "Phản biện quan trọng: KMI là viện nhà nước; nói ở đoạn FAIR. Cũng nói giá bán lẻ do giá bán buôn và cấu trúc bán lẻ quyết định nhiều hơn."
+  },
+  {
+   "id": "f33",
+   "claim": "마른김 국내 가격은 속당 2023년 5,874원, 2024년 10,375원, 2025년 9,920원이었고, 마른김 수출 가격도 5,924원·9,600원·10,165원으로 거의 같았다",
+   "claim_vi": "Giá trong nước 마른김/bó: 5,874 (2023) → 10,375 (2024) → 9,920 (2025); giá xuất khẩu gần như bằng: 5,924 / 9,600 / 10,165.",
+   "value": "10,375",
+   "unit": "원/속",
+   "as_of": "2025",
+   "source": {
+    "outlet": "The Herald Business (헤럴드경제)",
+    "title": "Booming K-seaweed exports not pushing up domestic prices, study finds",
+    "url": "https://mbiz.heraldcorp.com/article/10849354",
+    "published": "2026-08-24",
+    "quote": "the domestic price of dried seaweed was 5,874 won per bundle in 2023, 10,375 won in 2024 and 9,920 won in 2025. Export prices for dried seaweed over the same period were 5,924 won, 9,600 won and 10,165 won per bundle, respectively — broadly in line with domestic prices."
+   },
+   "confidence": "high",
+   "note": "Số từ '김 수출 공급망 혁신방안' của 해수부 (6/2026), bài Herald dùng để nói chúng khớp với kết luận KMI: xuất khẩu KHÔNG đẩy giá tiêu dùng. Giá trong nước ở đây là giá bán buôn/산지 mỗi 속, không phải bán lẻ 10 lá. Không dùng làm bằng chứng 'giá xuất khẩu là giá sàn'; chỉ nói hai giá đi song song."
+  },
+  {
+   "id": "f34",
+   "claim": "조미김 수출가격은 같은 기간 속당 18,194원·22,207원·24,080원으로 국내 마른김 값의 2.14~3.10배였다",
+   "claim_vi": "Giá xuất khẩu 조미김/bó: 18,194 / 22,207 / 24,080 won, gấp 2.14-3.10 lần giá 마른김 trong nước.",
+   "value": "24,080",
+   "unit": "원/속",
+   "as_of": "2025",
+   "source": {
+    "outlet": "The Herald Business (헤럴드경제)",
+    "title": "Booming K-seaweed exports not pushing up domestic prices, study finds",
+    "url": "https://mbiz.heraldcorp.com/article/10849354",
+    "published": "2026-08-24",
+    "quote": "Seasoned seaweed, by contrast, commanded export prices of 18,194 won, 22,207 won and 24,080 won per bundle over the same three years — between 2.14 and 3.10 times the domestic dried seaweed price."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f35",
+   "claim": "마른김 국내 가격(속당)은 2023년에서 2024년 사이 약 77% 뛰었다",
+   "claim_vi": "Giá 마른김/bó trong nước tăng ~76.6% từ 2023 đến 2024.",
+   "value": "76.6",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "The Herald Business (헤럴드경제)",
+    "title": "Booming K-seaweed exports not pushing up domestic prices, study finds",
+    "url": "https://mbiz.heraldcorp.com/article/10849354",
+    "published": "2026-08-24"
+   },
+   "derived": {
+    "from": [
+     "f33"
+    ],
+    "calc": "(10375-5874)/5874*100"
+   },
+   "confidence": "high",
+   "note": "Tính từ f33."
+  },
+  {
+   "id": "f36",
+   "claim": "세계 김 시장의 70% 이상을 차지하는 한국 김 수출은 2010년 1억 1000만 달러에서 2023년 7억 9000만 달러로 7배 이상 늘었고, 수출국은 64개국에서 122개국으로 늘었다",
+   "claim_vi": "Hàn chiếm >70% thị trường 김 thế giới; xuất khẩu từ 110 triệu USD (2010) lên 790 triệu USD (2023), số nước từ 64 lên 122.",
+   "value": "7",
+   "unit": "배",
+   "as_of": "2023",
+   "source": {
+    "outlet": "대한민국 정책브리핑",
+    "title": "김, 역대 최고 수출액 경신…2년 연속 ‘1조 원’ 달성",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148936723",
+    "published": "2024-11-26",
+    "quote": "세계 김 시장 70% 이상을 차지하고 있는 우리나라 김 수출은 지난 2010년 1억 1000만 달러에서 지난해 7억 9000만 달러까지 7배 이상 증가했고 수출국 또한 2010년 64개국에서 지난해 122개국으로 늘었다."
+   },
+   "confidence": "high",
+   "note": "Mốc lịch sử: 2023 lần đầu vượt 1조 원 xuất khẩu."
+  },
+  {
+   "id": "f37",
+   "claim": "김 수출액은 2010년 1억1000만 달러에서 2025년 11억3000만 달러로 15년 새 약 10배가 됐다",
+   "claim_vi": "Xuất khẩu 김 tăng ~10 lần trong 15 năm (2010-2025).",
+   "value": "10.3",
+   "unit": "배",
+   "as_of": "2025",
+   "source": {
+    "outlet": "대한민국 정책브리핑 / 파이낸스스코프",
+    "title": "김, 역대 최고 수출액 경신…2년 연속 ‘1조 원’ 달성",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148936723",
+    "published": "2024-11-26"
+   },
+   "derived": {
+    "from": [
+     "f01",
+     "f36"
+    ],
+    "calc": "1130000000/110000000"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f38",
+   "claim": "2025년 한국은 167개국에 김 11억3323만달러를 수출해 2022년(6억4755만달러)보다 3년 만에 2배 가까이 늘었다",
+   "claim_vi": "2025 xuất khẩu 김 sang 167 nước, 1.133 tỷ USD, gần gấp đôi 2022 (647.6 triệu).",
+   "value": "11억3323만",
+   "unit": "달러",
+   "as_of": "2025",
+   "source": {
+    "outlet": "세계일보",
+    "title": "온난화로 위협받는 해상양식… ‘검은 반도체’ 땅에서 키운다",
+    "url": "https://www.segye.com/newsView/20260621507088",
+    "published": "2026-06-22",
+    "quote": "한국은 지난해 167개국에 김 11억3323만달러를 수출했다. 2022년(6억4755만달러)과 비교하면 3년 만에 수출액이 2배 가까이 늘었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f39",
+   "claim": "연간 김 수출액은 2023년 7억9300만 달러에서 2024년 9억9700만 달러로 늘었고, 2025년 처음으로 10억 달러를 넘었다",
+   "claim_vi": "Xuất khẩu năm: 793 triệu USD (2023) → 997 triệu (2024) → lần đầu vượt 1 tỷ (2025).",
+   "value": "9억9700만",
+   "unit": "달러",
+   "as_of": "2025",
+   "source": {
+    "outlet": "데일리안",
+    "title": "‘K-GIM’이 일군 역대급 수출…연말 터진 악재로 빛바래 [2025 정책뷰]",
+    "url": "https://www.dailian.co.kr/news/view/1589370",
+    "published": "2025-12-23",
+    "quote": "연간 김 수출액은 2023년 7억9300만 달러에서 2024년 9억9700만 달러로 늘었다. 연간 김 수출액이 10억 달러를 넘은 것은 이번이 처음이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f40",
+   "claim": "2026년 10월까지 김 수출은 9.6억 달러로 0.7% 늘어 거의 제자리였고, 조미김 수출만 8.7% 증가한 5.6억 달러였다",
+   "claim_vi": "Đến hết 10/2026 xuất khẩu 김 0.96 tỷ USD, chỉ +0.7%; riêng 조미김 +8.7% lên 0.56 tỷ.",
+   "value": "0.7",
+   "unit": "%",
+   "as_of": "2026-10",
+   "source": {
+    "outlet": "대한민국 정책브리핑 (해양수산부 보도자료)",
+    "title": "대한민국 수출 1조 달러 시대 개막, K-씨푸드도 최대 실적으로 힘 보탠다",
+    "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789923",
+    "published": "2026-11-19",
+    "quote": "품목별로는 부가가치가 높은 조미김 수출이 8.7% 증가한 5.6억 달러를 달성한데 힘입어 전체 김 수출이 0.7% 증가한 9.6억 달러를 달성했다."
+   },
+   "confidence": "high",
+   "note": "Năm 2026 tăng trưởng xuất khẩu chững lại; giá trong nước cũng đi ngang. Dùng cho đoạn 'năm nay khác gì'."
+  },
+  {
+   "id": "f41",
+   "claim": "정부는 김 양식장을 2700ha(축구장 3800개 규모) 늘렸고, 먼바다 김 양식도 1000ha 규모로 처음 시도한다",
+   "claim_vi": "Chính phủ mở rộng 2,700 ha nuôi 김 (cỡ 3,800 sân bóng), thử nuôi xa bờ 1,000 ha.",
+   "value": "2700",
+   "unit": "ha",
+   "as_of": "2024",
+   "source": {
+    "outlet": "뉴데일리경제",
+    "title": "내년부터 먼바다·육상에서도 김 양식… 정부, 김 수출 10억달러 비전 제시",
+    "url": "https://biz.newdaily.co.kr/site/data/html/2024/10/31/2024103100163.amp.html",
+    "published": "2024-10-31",
+    "quote": "2700ha(축구장 3800개 규모)의 김 양식장을 확대했으며 먼바다에서의 김 양식도 1000ha 규모로 최초로 시도한다."
+   },
+   "confidence": "high",
+   "note": "Quy đổi sân bóng có sẵn trong nguồn."
+  },
+  {
+   "id": "f42",
+   "claim": "물김 과잉생산의 원인으로는 해수부가 2024년 허가한 2700㏊ 규모 신규 양식장과 작황 호조가 꼽힌다",
+   "claim_vi": "Nguyên nhân dư thừa 물김: 2,700 ha giấy phép nuôi mới (2024) cộng mùa thuận.",
+   "value": "2700",
+   "unit": "㏊",
+   "as_of": "2024",
+   "source": {
+    "outlet": "서울신문",
+    "title": "[지방시대] 정부, 수출 ‘대박’ 김 만드는 물김 폐기 대책 세워야",
+    "url": "https://m.seoul.co.kr/news/2025/02/14/20250214033002",
+    "published": "2025-02-14",
+    "quote": "물김 과잉생산 원인으로는 정부의 신규 양식장 허가와 작황 호조를 꼽는다. 해수부는 지난해 김 수요 급증에 대비해 2700㏊ 규모의 신규 양식장 면허를 허가했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f43",
+   "claim": "가공할 공장이 없어 물김은 버려지는데 마른김은 수요를 따라가지 못해, 마른김 값은 지난해보다 50% 올랐다",
+   "claim_vi": "Thiếu nhà máy chế biến: 물김 bị đổ, 마른김 vẫn thiếu, giá 마른김 +50%.",
+   "value": "50",
+   "unit": "%",
+   "as_of": "2025-02",
+   "source": {
+    "outlet": "서울신문",
+    "title": "[지방시대] 정부, 수출 ‘대박’ 김 만드는 물김 폐기 대책 세워야",
+    "url": "https://m.seoul.co.kr/news/2025/02/14/20250214033002",
+    "published": "2025-02-14",
+    "quote": "김의 원료인 물김은 가공할 공장이 없어서 버려지는데 마른 김은 수요를 따라가지 못하는 기현상이 발생한 것이다. 마른 김은 지난해보다 50% 가격이 상승했다."
+   },
+   "confidence": "medium",
+   "note": "Bài bình luận (서울신문 2/2025); +50% là số của tờ báo này."
+  },
+  {
+   "id": "f44",
+   "claim": "마른김 가공 업계는 300여 곳으로, 정부가 조직화·규모화를 검토할 만큼 작고 흩어져 있다",
+   "claim_vi": "Khoảng 300 cơ sở chế biến 마른김, phần lớn nhỏ lẻ.",
+   "value": "300",
+   "unit": "곳",
+   "as_of": "2024",
+   "source": {
+    "outlet": "뉴데일리경제",
+    "title": "내년부터 먼바다·육상에서도 김 양식… 정부, 김 수출 10억달러 비전 제시",
+    "url": "https://biz.newdaily.co.kr/site/data/html/2024/10/31/2024103100163.amp.html",
+    "published": "2024-10-31",
+    "quote": "300여개의 마른김 업계를 조직화·규모화할 수 있는 방안을 중장기적으로 검토하고"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f45",
+   "claim": "2030년 마른김 수요는 2억1000만속으로 전망되지만, 국내 마른김 생산량은 연평균 1억5000만속 수준이다",
+   "claim_vi": "Cầu 마른김 năm 2030 dự báo 210 triệu bó, sản lượng trong nước bình quân 150 triệu bó.",
+   "value": "2억1000만",
+   "unit": "속",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "검은 반도체 '김', 2030년 수출 18억달러 목표…해수부, 공급망 대대적 혁신",
+    "url": "https://www.mt.co.kr/economy/2026/06/04/2026060409585079349",
+    "published": "2026-06-04",
+    "quote": "한류 확산으로 전 세계적인 김 수요가 매년 증가하고 있어 2030년 마른김 수요는 2억1000만속에 이를 것으로 전망된다. 그러나 현재 국내 마른김 생산량은 연평균 1억5000만속 수준이다."
+   },
+   "confidence": "high",
+   "note": "Nỗi lo tương lai: cầu vượt cung ~6,000 vạn bó."
+  },
+  {
+   "id": "f46",
+   "claim": "2026년에는 2년 연속 물김 생산이 양호해 마른김과 조미김 가격이 보합세다",
+   "claim_vi": "2026: hai năm liền 물김 được mùa, giá 마른김 và 조미김 đi ngang.",
+   "value": "2",
+   "unit": "년",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "검은 반도체 '김', 2030년 수출 18억달러 목표…해수부, 공급망 대대적 혁신",
+    "url": "https://www.mt.co.kr/economy/2026/06/04/2026060409585079349",
+    "published": "2026-06-04",
+    "quote": "최근 김 가격은 상승하는 추세였으나 올해는 2년 연속 물김(김의 원료) 생산이 양호해 마른김과 조미김 가격이 안정적(보합세)이다."
+   },
+   "confidence": "high",
+   "note": "Đánh giá của 해수부 (6/2026). Báo 한경 9/2026 (bị chặn 403, không dùng) nói giá bán buôn giảm mạnh cuối 8/2026."
+  },
+  {
+   "id": "f47",
+   "claim": "정부는 2028년까지 연간 생산되는 마른김의 약 30%를 보관할 시설을 늘리고, 마른김을 정부 비축 대상에 넣는 것을 추진한다",
+   "claim_vi": "Đến 2028 xây kho chứa ~30% sản lượng 마른김/năm, đưa 마른김 vào dự trữ nhà nước.",
+   "value": "30",
+   "unit": "%",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "검은 반도체 '김', 2030년 수출 18억달러 목표…해수부, 공급망 대대적 혁신",
+    "url": "https://www.mt.co.kr/economy/2026/06/04/2026060409585079349",
+    "published": "2026-06-04",
+    "quote": "또 2028년까지 마른김 보관 기반시설을 확대해 연간 생산되는 마른김의 약 30%를 보관할 예정이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f48",
+   "claim": "국내 마른김의 77%(2024년 기준)가 전남에서 생산된다",
+   "claim_vi": "77% 마른김 sản xuất ở Jeonnam (2024).",
+   "value": "77",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "검은 반도체 '김', 2030년 수출 18억달러 목표…해수부, 공급망 대대적 혁신",
+    "url": "https://www.mt.co.kr/economy/2026/06/04/2026060409585079349",
+    "published": "2026-06-04",
+    "quote": "우리나라 마른김의 77%(2024년 기준)가 전남지역에서 생산되고 있는 만큼"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f49",
+   "claim": "2026년 12월 현재 마른김 소매가는 10장 기준 1,438원(KAMIS 조사)이다",
+   "claim_vi": "Giá bán lẻ 마른김 hiện tại (12/2026): 1,438 won/10 lá (KAMIS).",
+   "value": "1,438",
+   "unit": "원/10장",
+   "as_of": "2026-12",
+   "source": {
+    "outlet": "금시세닷컴 (KAMIS 인용)",
+    "title": "오늘 김(마른김) 시세·가격: 1,438원/10장",
+    "url": "https://www.xn--vj4b13a.com/seafood/laver/",
+    "published": "2026-12-11",
+    "quote": "오늘 김(마른김) 소매가는 10장 기준 1,438원 (전 조사일과 같음)입니다 (KAMIS 조사)."
+   },
+   "confidence": "medium",
+   "note": "Trang tổng hợp lại số KAMIS, không ghi rõ ngày điều tra; mở ngày 11/12/2026. Trang tự mâu thuẫn về so sánh năm trước (+5.3% vs -3.3%) nên KHÔNG dùng số 'năm trước' của trang này. Có thể khác loại hàng (중품?) với f02 — dùng hedge."
+  },
+  {
+   "id": "f50",
+   "claim": "지금 마른김 소매가는 사상 최고였던 2026년 1월 하순보다 약 5% 내렸을 뿐이다",
+   "claim_vi": "Giá hiện tại chỉ thấp hơn đỉnh 1/2026 khoảng 5%.",
+   "value": "5.1",
+   "unit": "%",
+   "as_of": "2026-12",
+   "source": {
+    "outlet": "SBS Biz / 금시세닷컴",
+    "title": "\"김에 밥 싸먹기도 버겁다\"…마른김 역대 최고 찍었다",
+    "url": "https://biz.sbs.co.kr/amp/article/20000288884",
+    "published": "2026-02-02"
+   },
+   "derived": {
+    "from": [
+     "f02",
+     "f49"
+    ],
+    "calc": "(1515-1438)/1515*100"
+   },
+   "confidence": "medium",
+   "note": "Phụ thuộc f49 (medium)."
+  },
+  {
+   "id": "f51",
+   "claim": "2026년 1월 하순 마른김 한 장 값은 약 151.5원이었다",
+   "claim_vi": "Giá mỗi lá cuối 1/2026 ≈ 151.5 won.",
+   "value": "151.5",
+   "unit": "원/장",
+   "as_of": "2026-01",
+   "source": {
+    "outlet": "SBS Biz",
+    "title": "\"김에 밥 싸먹기도 버겁다\"…마른김 역대 최고 찍었다",
+    "url": "https://biz.sbs.co.kr/amp/article/20000288884",
+    "published": "2026-02-02"
+   },
+   "derived": {
+    "from": [
+     "f02"
+    ],
+    "calc": "1515/10"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f52",
+   "claim": "같은 값이면 마른김 한 속(100장)은 소매로 약 1만5150원이다",
+   "claim_vi": "Một bó 100 lá theo giá bán lẻ đỉnh ≈ 15,150 won.",
+   "value": "15150",
+   "unit": "원/100장",
+   "as_of": "2026-01",
+   "source": {
+    "outlet": "SBS Biz",
+    "title": "\"김에 밥 싸먹기도 버겁다\"…마른김 역대 최고 찍었다",
+    "url": "https://biz.sbs.co.kr/amp/article/20000288884",
+    "published": "2026-02-02"
+   },
+   "derived": {
+    "from": [
+     "f02"
+    ],
+    "calc": "1515*10"
+   },
+   "confidence": "high",
+   "note": "Quy đổi đơn giản từ giá 10 lá; mua cả bó thường rẻ hơn."
+  },
+  {
+   "id": "f53",
+   "claim": "마른김 월평균 소매가는 2024년 1월 1천36원에서 2025년 1월 1천470원까지 12개월 연속 올랐다",
+   "claim_vi": "Giá bán lẻ trung bình tháng: 1,036 won (1/2024) → 1,470 won (1/2025), tăng 12 tháng liền.",
+   "value": "1036",
+   "unit": "원/10장",
+   "as_of": "2024-01~2025-01",
+   "source": {
+    "outlet": "SBS Biz",
+    "title": "치솟던 김 가격 드디어 하락?…장당 가격이 '무려'",
+    "url": "https://biz.sbs.co.kr/amp/article/20000220718",
+    "published": "2025-03-04",
+    "quote": "마른김 월 평균 가격은 지난해 1월 1천36원에서 올해 1월 1천470원까지 12개월 연속 오르다가 지난달 1천438원으로 13개월 만에 하락했습니다."
+   },
+   "confidence": "high",
+   "note": "Giá 10 lá 중품, trung bình tháng (khác 순별 của f02)."
+  },
+  {
+   "id": "f54",
+   "claim": "2024년 1월 10장 1천36원이던 마른김은 2026년 1월 하순 1천515원으로 2년 새 약 46% 올랐다",
+   "claim_vi": "Từ 1,036 won (1/2024) lên 1,515 won (cuối 1/2026): +46%.",
+   "value": "46.2",
+   "unit": "%",
+   "as_of": "2026-01",
+   "source": {
+    "outlet": "SBS Biz",
+    "title": "치솟던 김 가격 드디어 하락?…장당 가격이 '무려'",
+    "url": "https://biz.sbs.co.kr/amp/article/20000220718",
+    "published": "2025-03-04"
+   },
+   "derived": {
+    "from": [
+     "f53",
+     "f02"
+    ],
+    "calc": "(1515-1036)/1036*100"
+   },
+   "confidence": "medium",
+   "note": "Ghép trung bình tháng (1/2024) với trung bình tuần-tuần (cuối 1/2026) — cùng nguồn aT, cùng loại 중품, nhưng khác cách lấy trung bình. Khớp với 'gần 50%' của f03; script nên nói '거의 50%'."
+  },
+  {
+   "id": "f55",
+   "claim": "2025년 김 수출 107억 장은 하루 약 2,930만 장이 바다를 건너간 셈이다",
+   "claim_vi": "10.7 tỷ lá/năm ≈ 29.3 triệu lá mỗi ngày.",
+   "value": "2931만",
+   "unit": "장/일",
+   "as_of": "2025",
+   "source": {
+    "outlet": "YTN",
+    "title": "마른김 1장 소매가 150원 돌파...\"수출 늘어난 탓\"",
+    "url": "https://www.ytn.co.kr/_ln/0102_202602020928419081",
+    "published": "2026-02-02"
+   },
+   "derived": {
+    "from": [
+     "f08"
+    ],
+    "calc": "10700000000/365"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f56",
+   "claim": "2025년 1월 버려진 물김 5989t은 120㎏ 포대로 약 5만 포대다",
+   "claim_vi": "5,989 tấn 물김 bị đổ ≈ 50,000 bao 120kg.",
+   "value": "49908",
+   "unit": "포대",
+   "as_of": "2025-01",
+   "source": {
+    "outlet": "서울신문",
+    "title": "[지방시대] 정부, 수출 ‘대박’ 김 만드는 물김 폐기 대책 세워야",
+    "url": "https://m.seoul.co.kr/news/2025/02/14/20250214033002",
+    "published": "2025-02-14"
+   },
+   "derived": {
+    "from": [
+     "f13",
+     "f19"
+    ],
+    "calc": "5989*1000/120"
+   },
+   "confidence": "high",
+   "note": "Bao 120kg là đơn vị đấu giá 물김 ở Jindo (f19)."
+  },
+  {
+   "id": "f57",
+   "claim": "일본의 2024년도 김 생산량은 약 59억4천만 장이다",
+   "claim_vi": "Sản lượng nori Nhật 2024 ≈ 5.94 tỷ lá.",
+   "value": "59억4천만",
+   "unit": "장",
+   "as_of": "2024",
+   "source": {
+    "outlet": "Asia News Network (요미우리신문)",
+    "title": "Edible dried seaweed prices surge in Japan due to poor production amid rising sea temperatures",
+    "url": "https://asianews.network/?p=264723",
+    "published": "2026-03-26"
+   },
+   "derived": {
+    "from": [
+     "f25"
+    ],
+    "calc": "5.94*1000*1000*1000"
+   },
+   "confidence": "high",
+   "note": "Đổi đơn vị billion -> 억."
+  },
+  {
+   "id": "f58",
+   "claim": "한국이 2025년 한 해 수출한 김(107억 장)은 일본이 1년 동안 생산한 김(약 59억 장)의 약 1.8배다",
+   "claim_vi": "Riêng lượng 김 Hàn xuất khẩu đã bằng ~1.8 lần toàn bộ sản lượng nori của Nhật.",
+   "value": "1.8",
+   "unit": "배",
+   "as_of": "2025",
+   "source": {
+    "outlet": "YTN / Asia News Network",
+    "title": "마른김 1장 소매가 150원 돌파...\"수출 늘어난 탓\"",
+    "url": "https://www.ytn.co.kr/_ln/0102_202602020928419081",
+    "published": "2026-02-02"
+   },
+   "derived": {
+    "from": [
+     "f08",
+     "f25"
+    ],
+    "calc": "10700000000/(5.94*1000*1000*1000)"
+   },
+   "confidence": "medium",
+   "note": "Hai năm khác nhau một chút (Hàn: năm dương lịch 2025; Nhật: FY 11/2024-10/2025) và lá Nhật/Hàn có kích cỡ gần giống; dùng 'khoảng'."
+  },
+  {
+   "id": "f59",
+   "claim": "전남 김 양식 어가는 2021년 이후 4년 새 약 25% 줄었다",
+   "claim_vi": "Số hộ nuôi 김 Jeonnam giảm ~25% trong 4 năm.",
+   "value": "25.2",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "광주일보 (다음뉴스)",
+    "title": "고수온에 작황 부진…‘K-김’ 활황에도 웃지 못하는 어민들",
+    "url": "https://v.daum.net/v/20251104215709475",
+    "published": "2025-11-04"
+   },
+   "derived": {
+    "from": [
+     "f20"
+    ],
+    "calc": "(2934-2195)/2934*100"
+   },
+   "confidence": "high",
+   "note": "Bốn hộ thì một hộ đã bỏ nghề."
+  },
+  {
+   "id": "f60",
+   "claim": "햇김이 마른김으로 풀린 2025년 1월, 마른김 10장 소비자가격은 1,562원에서 1,436원으로 일주일 새 내렸다",
+   "claim_vi": "Khi 김 vụ mới ra chợ (1/2025), giá 10 lá giảm từ 1,562 xuống 1,436 won trong một tuần.",
+   "value": "1,436",
+   "unit": "원/10장",
+   "as_of": "2025-01",
+   "source": {
+    "outlet": "대한민국 정책브리핑 (해양수산부 설명자료)",
+    "title": "해수부 \"물김 생산량 증가로 산지가격 2~3년전 수준 유지\"",
+    "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148938759",
+    "published": "2025-01-20",
+    "quote": "** 마른김 소비자가격(aT, 원/10장) : (1.10) 1,562 → (1.13) 1,513 → (1.17) 1,436"
+   },
+   "confidence": "high",
+   "note": "Cơ sở mẹo 1: mua khi 햇김 (vụ mới, tháng 12-2) ra nhiều; giá thường hạ sau khi 물김 vụ mới được chế biến."
+  },
+  {
+   "id": "f61",
+   "claim": "2027년산 물김 위판은 2026년 10월 30일 시작됐고, 평균 위판가는 120kg 한 망당 56만6000원으로 지난해보다 1만2000원 올랐다",
+   "claim_vi": "Vụ 2027 bắt đầu đấu giá 30/10/2026; giá bình quân 566,000 won/lưới 120kg, cao hơn năm trước 12,000 won.",
+   "value": "56만6000",
+   "unit": "원/120kg",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "MTN 머니투데이방송",
+    "title": "[글로컬픽] 신안군수협, 생김 초매식…풍어·안전조업 기원",
+    "url": "https://news.mtn.co.kr/article/2026112711371794234",
+    "published": "2026-11-27",
+    "quote": "2027년산 물김 위판은 지난 10월 30일부터 시작됐다. 올해 물김 평균 위판 가격은 120kg 한 망당 56만6000원으로 지난해보다 1만2000원 상승했다."
+   },
+   "confidence": "medium",
+   "note": "Chỉ một hợp tác xã (신안군수협); là tin mùa vụ cho seasonal hook."
+  },
+  {
+   "id": "f62",
+   "claim": "밀봉된 김의 유통기한은 보통 6개월~1년이고, 개봉 후에는 일주일 이내에 먹는 것이 좋다",
+   "claim_vi": "김 đóng kín hạn dùng 6 tháng - 1 năm; mở ra nên ăn trong 1 tuần.",
+   "value": "6",
+   "unit": "개월",
+   "as_of": "2024",
+   "source": {
+    "outlet": "다음뉴스 (주간동아 계열 매거진)",
+    "title": "‘블랙페이퍼’에서 ‘검은 반도체’로…김은 어떻게 금(金)이 되었나",
+    "url": "https://v.daum.net/v/20240518060104743",
+    "published": "2024-05-18",
+    "quote": "밀봉된 김의 유통기한은 종류에 따라 차이가 있지만 보통 6개월~1년으로 긴 편이다. 개봉 후에는 일주일 이내에 먹는 것이 좋은데"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f63",
+   "claim": "개봉한 김은 냉장고보다 밀폐용기에 방습제를 넣어 서늘한 곳에 두고, 잘 밀봉해 냉동 보관하면 맛과 향이 오래 간다",
+   "claim_vi": "Mẹo cất: hộp kín + gói hút ẩm nơi mát; muốn để lâu thì bọc kín cho vào ngăn đá.",
+   "value": "",
+   "unit": "",
+   "as_of": "2024",
+   "source": {
+    "outlet": "다음뉴스 (주간동아 계열 매거진)",
+    "title": "‘블랙페이퍼’에서 ‘검은 반도체’로…김은 어떻게 금(金)이 되었나",
+    "url": "https://v.daum.net/v/20240518060104743",
+    "published": "2024-05-18",
+    "quote": "개봉한 후에는 냉장고에 두는 것보다 밀폐용기에 키친타월이나 방습제를 넣어 건조하고 서늘한 곳에 보관하는 게 좋고, 잘 밀봉해 냉동 보관하면 비교적 오랫동안 맛과 향을 보존할 수 있다."
+   },
+   "confidence": "medium",
+   "note": "Mẹo 2: mua cả bó khi rẻ rồi trữ đông."
+  },
+  {
+   "id": "f64",
+   "claim": "좋은 김은 광택이 나고 색과 향이 진하며, 오래되거나 습기를 먹은 김일수록 붉은빛을 띤다",
+   "claim_vi": "김 tốt bóng, màu và mùi đậm; 김 cũ/ẩm ngả đỏ.",
+   "value": "",
+   "unit": "",
+   "as_of": "2024",
+   "source": {
+    "outlet": "다음뉴스 (주간동아 계열 매거진)",
+    "title": "‘블랙페이퍼’에서 ‘검은 반도체’로…김은 어떻게 금(金)이 되었나",
+    "url": "https://v.daum.net/v/20240518060104743",
+    "published": "2024-05-18",
+    "quote": "좋은 김은 광택이 나고 색과 향이 진하다. 마른김의 경우 물에 넣었을 때 맑게 풀어지고 불에 구우면 선명하게 녹색으로 변하는 게 좋은 김이다. 오래되었거나 습기를 많이 먹은 김일수록 붉은빛을 띠는데"
+   },
+   "confidence": "medium",
+   "note": "Mẹo 3: kiểm tra gói 김 trong nhà."
+  },
+  {
+   "id": "f65",
+   "claim": "'대한민국 수산대전' 때 마른김(김밥김 포함)은 최대 50%(정부 20% 포함) 할인 품목으로 지정됐다",
+   "claim_vi": "Trong đợt khuyến mãi '대한민국 수산대전', 마른김 được giảm tới 50% (nhà nước bù 20%).",
+   "value": "50",
+   "unit": "%",
+   "as_of": "2024-05",
+   "source": {
+    "outlet": "이투데이",
+    "title": "7월부터 김 양식장 2700ha 늘린다…5월에도 마른김 등 최대 50% 할인",
+    "url": "https://www.etoday.co.kr/news/view/2354091",
+    "published": "2024-04-25",
+    "quote": "마트·온라인몰에서는 5월에도 ‘대한민국 수산대전’을 통해 마른김(김밥김 포함)을 의무 할인품목으로 지정해 최대 50% 할인(정부 20% 포함)한다."
+   },
+   "confidence": "medium",
+   "note": "Số của đợt 5/2024; 해수부 2026 vẫn nói duy trì '소비자 할인지원' (f02 nguồn). Script nói 'những đợt như thế' không hứa con số hiện tại."
+  },
+  {
+   "id": "f66",
+   "claim": "2024년 정부는 마른김(기본관세 20%)과 조미김(기본관세 8%)에 할당관세를 적용해, 수입 김이 김가루 같은 대량 소비처 수요를 대신하게 했다",
+   "claim_vi": "2024 chính phủ giảm thuế hạn ngạch cho 마른김 (thuế gốc 20%) và 조미김 (8%); 김 nhập dùng thay cho 김가루 ở bếp ăn lớn.",
+   "value": "20",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "이투데이",
+    "title": "7월부터 김 양식장 2700ha 늘린다…5월에도 마른김 등 최대 50% 할인",
+    "url": "https://www.etoday.co.kr/news/view/2354091",
+    "published": "2024-04-25",
+    "quote": "마지막으로 물김 생산이 재개될 때까지 마른김과 조미김 가공업체의 원가 부담 경감을 위해 마른김(기본관세 20%)과 조미김(기본관세 8%)에 할당관세를 적용한다. 수입 김은 대량 소비처에서 주로 사용되는 김가루 등의 수요를 대체해 도시락김 등의 내수용 원료 수급에 도움이 될 것으로 기대된다."
+   },
+   "confidence": "high",
+   "note": "Liên quan nỗi lo '김 Trung Quốc': 김 nhập khẩu tồn tại hợp pháp, chủ yếu ở 김가루/bếp ăn lớn — xem nhãn xuất xứ."
+  },
+  {
+   "id": "f67",
+   "claim": "비가 많이 오면 김 등 해조류에 카드뮴 같은 중금속이 더 쌓이고, 실제로 카드뮴이 검출돼 회수된 김 제품도 있다",
+   "claim_vi": "Mưa nhiều làm rong biển tích tụ kim loại nặng như cadmium; đã có sản phẩm 김 bị thu hồi.",
+   "value": "",
+   "unit": "",
+   "as_of": "2025",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "“이게 웬 날벼락” 이제 ‘김’ 비싸서 못 먹는다?…다 사라질 위기 [지구, 뭐래?]",
+    "url": "https://biz.heraldcorp.com/article/10561382",
+    "published": "2025-08-25",
+    "quote": "비가 많이 내려 바닷물로 유입될 경우, 김 등 해조류 체내에는 카드뮴 등 중금속이 더 많이 축적된다. 실제 지금도 다수 김 제품에서 카드뮴 오염이 발견되며, 회수 조치 되는 등 문제가 발생하고 있다."
+   },
+   "confidence": "medium",
+   "note": "Không có số; nhắc nhẹ ở đoạn an toàn, kèm f68."
+  },
+  {
+   "id": "f68",
+   "claim": "정부는 김 매점매석 방지를 위한 합동 현장점검과 함께 마른김 제조 공정의 중금속 저감 기술 개발도 추진한다",
+   "claim_vi": "Chính phủ kiểm tra găm hàng định kỳ và phát triển công nghệ giảm kim loại nặng trong quy trình làm 마른김.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "뉴데일리경제",
+    "title": "바다 반도체 '김' 생산량 30% 보관 인프라 구축 … 年 1.8억속 생산체계 구축",
+    "url": "https://biz.newdaily.co.kr/site/data/html/2026/06/04/2026060400143.amp.html",
+    "published": "2026-06-04",
+    "quote": "김 매점매석 행위 방지를 위해 관계부처 합동 현장점검을 주기적으로 실시하고 마른김 제조공정상 중금속 저감을 위한 기술 개발도 추진한다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f69",
+   "claim": "1990년대까지만 해도 대부분 가정에서 시장에서 사 온 생김에 기름을 바르고 소금을 뿌려 한 장 한 장 구워 먹었다",
+   "claim_vi": "Đến thập niên 1990 hầu hết nhà đều tự quét dầu, rắc muối, nướng từng lá 김.",
+   "value": "1990",
+   "unit": "년대",
+   "as_of": "1990",
+   "source": {
+    "outlet": "다음뉴스 (주간동아 계열 매거진)",
+    "title": "‘블랙페이퍼’에서 ‘검은 반도체’로…김은 어떻게 금(金)이 되었나",
+    "url": "https://v.daum.net/v/20240518060104743",
+    "published": "2024-05-18",
+    "quote": "1990년대까지만 해도 대부분 가정에서 시장에서 사온 생김에 기름을 바르고 소금을 뿌려 한 장 한 장 구운 김을 식탁에 올렸다."
+   },
+   "confidence": "medium",
+   "note": "Ký ức gia đình cho H4."
+  },
+  {
+   "id": "f70",
+   "claim": "인조 임금이 광양의 김여익이 만든 검은 바다풀을 맛보고 그의 성을 따 '김'이라 부르게 했다는 이야기가 전해진다",
+   "claim_vi": "Truyền thuyết: vua Injo đặt tên '김' theo họ của Kim Yeo-ik ở Gwangyang.",
+   "value": "",
+   "unit": "",
+   "as_of": "2024",
+   "source": {
+    "outlet": "다음뉴스 (주간동아 계열 매거진)",
+    "title": "‘블랙페이퍼’에서 ‘검은 반도체’로…김은 어떻게 금(金)이 되었나",
+    "url": "https://v.daum.net/v/20240518060104743",
+    "published": "2024-05-18",
+    "quote": "조선시대 인조 임금이 수라상에 오른 검은 바다풀을 맛있게 먹고 무슨 음식인지 물었는데, 한 신하가 음식 이름은 모르고 전남 광양에 사는 김여익이란 자가 만든 음식이라 답하자 그의 성을 따 ‘김(金)’이라 부르게 했다는 이야기다."
+   },
+   "confidence": "low",
+   "note": "Giai thoại, nói với hedge '~라는 이야기가 전해집니다'."
+  },
+  {
+   "id": "f71",
+   "claim": "한국은 세계 김 생산의 65~70%, 일본은 25~30%를 차지하는데, 일본 생산량이 절반 정도로 줄면서 한국산 김 수요가 폭발적으로 늘었다",
+   "claim_vi": "Hàn chiếm 65-70% sản lượng thế giới, Nhật 25-30%; Nhật mất nửa sản lượng nên cầu 김 Hàn bùng nổ.",
+   "value": "65~70",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "다음뉴스 (주간동아 계열 매거진)",
+    "title": "‘블랙페이퍼’에서 ‘검은 반도체’로…김은 어떻게 금(金)이 되었나",
+    "url": "https://v.daum.net/v/20240518060104743",
+    "published": "2024-05-18",
+    "quote": "한·중·일은 전 세계 김 생산을 담당하는 주요 3국으로 한국이 전체 생산량의 65~70%, 일본이 25~30% 정도를 차지하는데, 일본 생산량이 절반 정도 쪼그라들며 한국산 김 수요가 폭발적으로 늘어난 것이다."
+   },
+   "confidence": "medium",
+   "note": "Tỷ trọng là ước tính ngành; nguồn chính thức nói 'thị phần thế giới >70%' (f36)."
+  },
+  {
+   "id": "f72",
+   "claim": "2024년 5월 CJ제일제당이 김 제품 가격을 평균 11.1% 올리는 등 조미김 업체들이 잇따라 값을 올렸다",
+   "claim_vi": "5/2024 CJ CheilJedang tăng giá 김 bình quân 11.1%, sau các hãng vừa.",
+   "value": "11.1",
+   "unit": "%",
+   "as_of": "2024-05",
+   "source": {
+    "outlet": "다음뉴스 (주간동아 계열 매거진)",
+    "title": "‘블랙페이퍼’에서 ‘검은 반도체’로…김은 어떻게 금(金)이 되었나",
+    "url": "https://v.daum.net/v/20240518060104743",
+    "published": "2024-05-18",
+    "quote": "업계 2위 대기업인 CJ제일제당도 이달 초 김 제품 가격을 평균 11.1% 올렸다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f73",
+   "claim": "비비고 김 판매량은 2022년 1726t에서 2025년 5253t으로 204.35% 늘었다",
+   "claim_vi": "Doanh số 김 Bibigo tăng 204% (1,726 → 5,253 tấn) — ai đang thắng.",
+   "value": "204.35",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "세계일보",
+    "title": "온난화로 위협받는 해상양식… ‘검은 반도체’ 땅에서 키운다",
+    "url": "https://www.segye.com/newsView/20260621507088",
+    "published": "2026-06-22",
+    "quote": "비비고 김만 해도 2022년 1726t이었던 판매량이 지난해 5253t으로 204.35% 급증했다."
+   },
+   "confidence": "high",
+   "note": "Phía hưởng lợi: doanh nghiệp chế biến/xuất khẩu lớn; ngược lại ngư dân bị giá 물김 lên xuống (f14, f19, f20)."
+  },
+  {
+   "id": "f74",
+   "claim": "국내 연간 김 생산량은 약 4만 톤인데, 이 중 3분의 1 이상인 1만3000톤 이상이 수출로 빠져나간다",
+   "claim_vi": "Sản lượng 김 khô ~40,000 tấn/năm, hơn 1/3 (13,000 tấn) xuất khẩu.",
+   "value": "1만3000",
+   "unit": "톤",
+   "as_of": "2025",
+   "source": {
+    "outlet": "위드뉴스",
+    "title": "\"우리만 아껴먹어야 되는데\"...역사상 수출 최고치 돌파, 한국인 밥상 '초비상'",
+    "url": "https://car.withnews.kr/economy/korean-seaweed-price-increase",
+    "published": "2026-02-08",
+    "quote": "국내 연간 김 생산량은 약 4만 톤 수준인데, 이 중 3분의 1 이상인 1만3000톤 이상이 수출로 빠져나간다."
+   },
+   "confidence": "low",
+   "note": "Báo nhỏ, không nêu nguồn gốc số; 4만 tấn có lẽ là khối lượng khô. Chỉ dùng kiểu 'cứ ba lá thì hơn một lá ra nước ngoài' kèm hedge '일부 보도'. 해수부 (2/2026) cũng nhắc báo chí nói 'hơn 1/3 sản lượng xuất khẩu'."
+  },
+  {
+   "id": "f75",
+   "claim": "해수부는 김값이 오른 데에는 수출 증가뿐 아니라 물가와 인건비 상승도 있었다고 설명했다",
+   "claim_vi": "Bộ Hải dương: giá 김 tăng do xuất khẩu tăng và cả chi phí, nhân công tăng.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-02",
+   "source": {
+    "outlet": "대한민국 정책브리핑",
+    "title": "[정책 바로보기] 해수부 \"생산·가공·유통, 전 주기 관리로 김 가격 안정화 노력\"",
+    "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148959062",
+    "published": "2026-02-04",
+    "quote": "실제로 김 수출액이 증가하고, 물가와 인건비 상승 등으로 김 가격이 올랐는데요."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f76",
+   "claim": "해수부 설명: 김 양식면적 확대와 알맞은 수온으로 2025년산 물김 생산량(10월~1월 2주)은 전년 같은 때보다 14.4% 늘었다",
+   "claim_vi": "Giải thích của 해수부: diện tích nuôi tăng và nhiệt độ nước phù hợp, sản lượng 물김 vụ 2025 (10/2024 - tuần 2 tháng 1/2025) tăng 14.4% so cùng kỳ.",
+   "value": "14.4",
+   "unit": "%",
+   "as_of": "2025-01",
+   "source": {
+    "outlet": "대한민국 정책브리핑 (해양수산부 설명자료)",
+    "title": "해수부 \"물김 생산량 증가로 산지가격 2~3년전 수준 유지\"",
+    "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148938759",
+    "published": "2025-01-20",
+    "quote": "김 양식면적 확대, 양식에 적합한 수온 지속 등으로 '25년산 물김 생산량(10월~1월 2주)은 전년 동기비 14.4% 증가했고"
+   },
+   "confidence": "high",
+   "note": "Số chính thức của Bộ, tính đến tuần 2 tháng 1/2025 (chưa phải cả vụ). Thay cho 25% của báo (f12)."
+  },
+  {
+   "id": "f77",
+   "claim": "KMI 연구는 도매가격이 오를 때와 내릴 때 소매가격이 같은 폭으로 움직이지 않는 '비대칭적 가격 전이'를 확인했다",
+   "claim_vi": "Nghiên cứu KMI thấy 'truyền dẫn giá bất đối xứng': khi giá bán buôn lên hay xuống, giá bán lẻ không dịch chuyển cùng mức.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-08",
+   "source": {
+    "outlet": "The Herald Business (헤럴드경제)",
+    "title": "Booming K-seaweed exports not pushing up domestic prices, study finds",
+    "url": "https://mbiz.heraldcorp.com/article/10849354",
+    "published": "2026-08-24",
+    "quote": "The researchers also identified an \"asymmetric price transmission\" effect, in which retail prices do not move by the same margin when wholesale prices rise or fall."
+   },
+   "confidence": "medium",
+   "note": "Cùng nghiên cứu với f32 (KMI, dữ liệu tháng 2005-2025). Bằng chứng cho 'giá lên nhanh, xuống chậm' và cho phần 'trung gian ăn chênh' ở FAIR; bài không nói đó là trục lợi."
+  },
+  {
+   "id": "f78",
+   "claim": "CJ제일제당, 동원F&B 등 주요 김 판매 업체는 2024년 원료 가격 부담으로 김 가격을 10~20%가량 올렸다",
+   "claim_vi": "Các hãng 김 lớn (CJ, Dongwon...) tăng giá 10-20% năm 2024 vì gánh nặng giá nguyên liệu.",
+   "value": "10~20",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "김 가격 오른 이유 있었네...\"마른김 씨가 마른다\" 싹 쓸어간 중국·일본",
+    "url": "https://www.mt.co.kr/living/2025/11/26/2025112518551549167",
+    "published": "2025-11-26",
+    "quote": "지난해 원료 가격 부담으로 김 가격을 10~20%가량 올린 바 있다"
+   },
+   "confidence": "medium",
+   "note": "'지난해' trong bài 11/2025 = 2024. Lý do tăng giá do chính hãng nêu: giá nguyên liệu (마른김)."
+  }
+ ],
+ "controversies": [
+  {
+   "topic": "김 수출 제한하라 / 내국인 먼저",
+   "what_viewers_believe": "Bình luận nhiều like nhất (KBS 경제콘서트 11/2025): 'hạn chế xuất khẩu như hồi khẩu trang', 'cấm xuất khẩu 김', 'quota xuất khẩu, người trong nước trước'. Có người so với gạo: 'xuất sang Nhật chút là giá gạo tăng'.",
+   "fact_ids": [
+    "f31",
+    "f32",
+    "f33",
+    "f45",
+    "f40"
+   ],
+   "handle": "Đoạn FAIR, 1-2 câu: ngành và KMI cho rằng giữ hàng trong nước không giải quyết được; giá xuất 마른김 ≈ giá trong nước (f33), và năm 2026 xuất khẩu gần như đứng yên mà giá chỉ đi ngang. Vấn đề gốc là cung không theo kịp cầu (f45)."
+  },
+  {
+   "topic": "물김은 버리는데 김값은 왜 안 내리나 / 가공·유통 폭리",
+   "what_viewers_believe": "Bình luận 광주MBC/KBS: 'nguyên liệu rẻ mà giá đã lên là không xuống', 'điều tra chuỗi phân phối', 'xưởng chế biến kiếm bộn'. Trách doanh nghiệp chế biến và trung gian.",
+   "fact_ids": [
+    "f12",
+    "f13",
+    "f14",
+    "f15",
+    "f43",
+    "f44",
+    "f32"
+   ],
+   "handle": "Nói 'không ai một mình có lỗi': thiếu nhà máy chế biến (300 cơ sở nhỏ) làm nghẽn cổ chai; giá bán buôn 마른김 gấp đôi khi 물김 sụp. KMI: giá bán lẻ phản ánh chủ yếu giá bán buôn và cấu trúc bán lẻ. Không cáo buộc găm hàng — chỉ nói chính phủ có kiểm tra định kỳ (f68)."
+  },
+  {
+   "topic": "중국·일본이 다 쓸어간다",
+   "what_viewers_believe": "Tiêu đề KBS 'Trung Quốc, Nhật Bản vét sạch' và bình luận: người Hàn ăn kimchi Trung Quốc còn người nước ngoài ăn 김 Hàn.",
+   "fact_ids": [
+    "f07",
+    "f25",
+    "f27",
+    "f28",
+    "f29",
+    "f71"
+   ],
+   "handle": "Đúng một phần: Nhật mất nửa sản lượng vì biển nóng, Trung/Nhật/Thái mua nhiều 마른김 nguyên liệu nhất (9 tháng 2025: Trung 3,400 tấn, Nhật 3,100). Nhưng Mỹ lớn nhất theo giá trị và phần lớn là 조미김."
+  },
+  {
+   "topic": "중국산 김 섞이나 / 원산지",
+   "what_viewers_believe": "Ngầm lo 김 rẻ là 김 Trung Quốc (comment so với kimchi Trung Quốc).",
+   "fact_ids": [
+    "f66"
+   ],
+   "handle": "Nói ngắn: 김 nhập khẩu có thật, được giảm thuế năm 2024 để thay cho 김가루 ở bếp ăn lớn; mẹo: xem nhãn xuất xứ, nhất là 김가루. Không có số liệu vi phạm xuất xứ riêng cho 김 — không khẳng định có trộn."
+  },
+  {
+   "topic": "중금속·미세플라스틱 안전",
+   "what_viewers_believe": "Một số bình luận: 'đừng ăn 김 đầy vi nhựa'.",
+   "fact_ids": [
+    "f67",
+    "f68"
+   ],
+   "handle": "1 câu: có trường hợp cadmium bị thu hồi khi mưa nhiều; chính phủ đang phát triển công nghệ giảm kim loại nặng. Không có số liệu vi nhựa đã kiểm chứng — không nhắc vi nhựa bằng số."
+  }
+ ],
+ "viewer_sources": [
+  {
+   "where": "YouTube KBS '중국·일본이 다 쓸어갔다…한국인만 비싼 김 먹나? [경제콘서트]' (~27.8k views)",
+   "url": "https://www.youtube.com/watch?v=clJ3nf10BKs",
+   "published": "2025-11-26",
+   "note": "Top comments: 수출 제한/통제 (81, 75 likes), '제발 국민들 먼저', 수출 종량제, 쌀값 비유, '삼양처럼 수출용만 올려라'."
+  },
+  {
+   "where": "YouTube 광주MBC ''가격괴리' 심화되는 김 산업..수출에도 불안감'",
+   "url": "https://www.youtube.com/watch?v=GeQVp1Rh0q8",
+   "published": "2025-02-06",
+   "note": "'원재료 내려도 한번 오른 값은 안 내린다', '유통구조 혁신', '폐기한 곳 과징금', '김값 상승은 누구탓?'"
+  },
+  {
+   "where": "YouTube MBC 핫이슈PLAY '폭등하는 김값..日 김 양식장 초토화' (~64.5k views)",
+   "url": "https://www.youtube.com/watch?v=xlbvqLLCcFw",
+   "published": "2024-05-15",
+   "note": "'김밥 한 줄이 국밥 가격 되겠다', '수출 때문에 내수 부족 + 중간상 장난질', '안 먹으면 된다'."
+  },
+  {
+   "where": "YouTube KBS 9시 뉴스 '산지에선 버리는데…김 값이 금값'",
+   "url": "https://www.youtube.com/watch?v=iu0csltgZUE",
+   "published": "2025-02-23",
+   "note": "Ít bình luận: 'xưởng sản xuất 원초 kiếm bộn', 'vi nhựa'."
+  }
+ ],
+ "seasonal_hook": "Tháng 12 là mùa 햇김: vụ 2027 đã bắt đầu đấu giá từ 30/10/2026 với giá 물김 cao hơn năm trước (f61), và 국립수산과학원 vừa dự báo (7/12/2026) mùa đông này biển ấm hơn bình thường ~1.8℃ (f23) — đúng lúc các nhà mua 김 cho mâm cơm cuối năm, 김밥 và quà Tết (설 선물세트)."
+}

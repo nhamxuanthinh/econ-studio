@@ -1,0 +1,5369 @@
+{
+ "beats": [
+  {
+   "line": "s01-01",
+   "bg": "bg_mart_rice_aisle_ko",
+   "source": "2026년 11월 · 뉴스1",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_20kg",
+     "tag": "20kg 한 포대"
+    },
+    {
+     "type": "stat",
+     "label": "쌀 20kg 한 포대",
+     "value": "6만 3,380",
+     "unit": "원",
+     "sub": "전국 평균 소매값"
+    }
+   ]
+  },
+  {
+   "line": "s01-02",
+   "source": "2026년 11월 · 뉴스1",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "뉴스1",
+     "title": "쌀 20kg 소매값 6만 3천 원대",
+     "date": "2026년 11월 하순"
+    }
+   ]
+  },
+  {
+   "line": "s01-03",
+   "source": "2026년 11월 · 뉴스1",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "평년보다"
+    },
+    {
+     "type": "big",
+     "text": "8천 원",
+     "color": "red",
+     "sub": "한 포대에 이만큼 가까이 더"
+    }
+   ]
+  },
+  {
+   "line": "s01-04",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "rice_bowl_steam",
+     "caption": "우리 밥그릇",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "역대\n가장 적게"
+    }
+   ]
+  },
+  {
+   "line": "s01-05",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sujeo_spoon_chopsticks",
+     "tag": "한 사람"
+    },
+    {
+     "type": "stat",
+     "label": "한 사람이 1년에",
+     "value": "53.9",
+     "unit": "kg",
+     "sub": "쌀 소비량"
+    }
+   ]
+  },
+  {
+   "line": "s01-06",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "쌀 소비 통계",
+     "items": [
+      {
+       "when": "1962년",
+       "text": "통계 시작"
+      },
+      {
+       "when": "지금",
+       "text": "가장 적게 먹어요"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s01-07",
+   "bg": "bg_rice_warehouse",
+   "source": "2026년 11월 · 뉴시스 (뉴스통)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sacks_stack",
+     "tag": "남아도는 쌀"
+    },
+    {
+     "type": "note",
+     "text": "덜 먹으니\n쌀이 남는다"
+    }
+   ]
+  },
+  {
+   "line": "s01-08",
+   "source": "2025년 9월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "scene_gov_buys_rice"
+    }
+   ]
+  },
+  {
+   "line": "s01-09",
+   "source": "2026년 11월 · 뉴스1",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "올해 쌀",
+     "left": {
+      "label": "양",
+      "value": "남는다",
+      "mark": "↓"
+     },
+     "right": {
+      "label": "값",
+      "value": "평년보다 14%+",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s01-10",
+   "bg": "bg_mart_aisle_shoppers",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "mart_rice_shelf",
+     "caption": "마트 쌀 매대",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s01-11",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "empty_wallet",
+     "tag": "장바구니 걱정"
+    },
+    {
+     "type": "note",
+     "text": "\"쌀 한 포대\n사기 겁나요\""
+    }
+   ]
+  },
+  {
+   "line": "s01-12",
+   "cards": [
+    {
+     "type": "big",
+     "text": "왜?",
+     "color": "yellow",
+     "sub": "남아도는 쌀이 왜 이렇게 비쌀까"
+    }
+   ]
+  },
+  {
+   "line": "s01-13",
+   "bg": "bg_rice_paddy_golden",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_ear",
+     "tag": "올해 농사"
+    },
+    {
+     "type": "note",
+     "text": "\"농사가\n덜 돼서?\""
+    }
+   ]
+  },
+  {
+   "line": "s01-14",
+   "source": "2026년 11월 · 뉴시스 (뉴스통)",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "흔한 설명",
+     "items": [
+      {
+       "text": "올해 농사가 덜 됐다",
+       "mark": "✓"
+      },
+      {
+       "text": "6년 만에 가장 적게 났다",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s01-15",
+   "source": "2026년 11월 · 뉴시스 (뉴스통)",
+   "cards": [
+    {
+     "type": "big",
+     "text": "½",
+     "color": "cyan",
+     "sub": "절반만 맞습니다"
+    },
+    {
+     "type": "note",
+     "text": "그래도\n쌀은 남는다"
+    }
+   ]
+  },
+  {
+   "line": "s01-16",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "남은 절반",
+     "items": [
+      {
+       "when": "하나",
+       "text": "사들인 쌀"
+      },
+      {
+       "when": "둘",
+       "text": "줄여 온 논"
+      },
+      {
+       "when": "셋",
+       "text": "법이 된 대책"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s01-17",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "bg_rice_harvest_combine",
+     "label": "가을걷이",
+     "caption": "쌀 한 가마 들여놓던\n든든한 그 마음",
+     "tag": "▶ 영상"
+    }
+   ]
+  },
+  {
+   "line": "s01-18",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_20kg",
+     "tag": "댁의 쌀 포대"
+    },
+    {
+     "type": "note",
+     "text": "끝에서\n바로 확인할 것"
+    }
+   ]
+  },
+  {
+   "line": "s02-01",
+   "bg": "bg_rice_bowl_table",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋",
+     "color": "yellow",
+     "sub": "이상한 일 세 가지"
+    }
+   ]
+  },
+  {
+   "line": "s02-02",
+   "cards": [
+    {
+     "type": "big",
+     "text": "첫째",
+     "color": "white",
+     "sub": "우리 밥그릇"
+    },
+    {
+     "type": "sticker",
+     "asset": "rice_bowl",
+     "tag": "밥 한 그릇"
+    }
+   ]
+  },
+  {
+   "line": "s02-03",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_1995_family_meal",
+     "caption": "그때 밥상",
+     "tag": ""
+    },
+    {
+     "type": "stat",
+     "label": "1995년 · 한 사람 1년",
+     "value": "106.5",
+     "unit": "kg",
+     "sub": "쌀 소비량"
+    }
+   ]
+  },
+  {
+   "line": "s02-04",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "한 사람이 1년에 먹은 쌀",
+     "unit": "kg",
+     "items": [
+      {
+       "label": "1995년",
+       "value": 106.5,
+       "display": "106.5"
+      },
+      {
+       "label": "작년",
+       "value": 53.9,
+       "display": "53.9",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-05",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_bowl_half",
+     "tag": "반 그릇"
+    },
+    {
+     "type": "big",
+     "text": "반토막",
+     "color": "red",
+     "sub": "30년 새"
+    }
+   ]
+  },
+  {
+   "line": "s02-06",
+   "bg": "bg_home_dinner_table",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "kitchen_scale_rice",
+     "tag": "하루 쌀"
+    },
+    {
+     "type": "stat",
+     "label": "하루로 치면",
+     "value": "147.7",
+     "unit": "g",
+     "sub": "한 사람"
+    }
+   ]
+  },
+  {
+   "line": "s02-07",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "한 사람 하루 쌀",
+     "left": {
+      "label": "기준선",
+      "value": "150g",
+      "mark": "✓"
+     },
+     "right": {
+      "label": "작년",
+      "value": "147.7g",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s02-08",
+   "source": "2026년 1월 · 경향신문 / 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gonggibap_bowl",
+     "tag": "공깃밥"
+    },
+    {
+     "type": "stat",
+     "label": "하루 공깃밥으로",
+     "value": "1.6",
+     "unit": "그릇쯤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-09",
+   "source": "2026년 1월 · 경향신문 / 뉴스1",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_20kg",
+     "tag": "20kg 포대"
+    },
+    {
+     "type": "stat",
+     "label": "한 사람이 1년에",
+     "value": "2.7",
+     "unit": "포대",
+     "sub": "20kg 포대로"
+    }
+   ]
+  },
+  {
+   "line": "s02-10",
+   "bg": "bg_paddy_aerial",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘째",
+     "color": "white",
+     "sub": "정부 창고"
+    },
+    {
+     "type": "polaroid",
+     "asset": "rice_warehouse_inside",
+     "caption": "정부 창고",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-11",
+   "source": "2025년 9월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_pile_ko",
+     "tag": "2024년 쌀"
+    },
+    {
+     "type": "stat",
+     "label": "2024년 쌀 생산",
+     "value": "358만 5천",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-12",
+   "source": "2025년 9월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "2024년 쌀",
+     "unit": "만 톤",
+     "items": [
+      {
+       "label": "생산",
+       "value": 358,
+       "display": "358만 5천"
+      },
+      {
+       "label": "먹을 양보다 남음",
+       "value": 6,
+       "display": "5만 6천",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-13",
+   "source": "2025년 9월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_new_crop",
+     "tag": "햅쌀"
+    },
+    {
+     "type": "stat",
+     "label": "정부가 거둬들인 햅쌀",
+     "value": "26만 2천",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-14",
+   "bg": "bg_rice_warehouse_aisle",
+   "source": "2025년 9월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "big",
+     "text": "4.7배",
+     "color": "red",
+     "sub": "남는 양보다 이만큼 더"
+    }
+   ]
+  },
+  {
+   "line": "s02-15",
+   "source": "2025년 9월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_20kg",
+     "tag": "20kg 포대로"
+    },
+    {
+     "type": "stat",
+     "label": "거둬들인 쌀, 20kg 포대로",
+     "value": "1,310만",
+     "unit": "포대",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-16",
+   "source": "2025년 9월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "bg_forklift_warehouse",
+     "label": "시장격리",
+     "caption": "쌀을 시장에서\n빼내는 일",
+     "tag": "▶ 영상"
+    }
+   ]
+  },
+  {
+   "line": "s02-17",
+   "bg": "bg_price_up_idea",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋째",
+     "color": "white",
+     "sub": "그다음 해"
+    }
+   ]
+  },
+  {
+   "line": "s02-18",
+   "source": "2025년 10월 · SBS Biz",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_up_arrow",
+     "tag": "이듬해 쌀값"
+    },
+    {
+     "type": "note",
+     "text": "거둬들였는데\n값이 치솟았다"
+    }
+   ]
+  },
+  {
+   "line": "s02-19",
+   "source": "2025년 10월 · SBS Biz",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "2025년 10월 초"
+    },
+    {
+     "type": "stat",
+     "label": "20kg 한 포대",
+     "value": "6만 8,435",
+     "unit": "원",
+     "sub": "2025년 10월 초"
+    }
+   ]
+  },
+  {
+   "line": "s02-20",
+   "source": "2025년 10월 · SBS Biz",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gamani_straw_sack",
+     "tag": "한 가마"
+    },
+    {
+     "type": "stat",
+     "label": "한 가마로 치면",
+     "value": "27만 3,740",
+     "unit": "원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-21",
+   "source": "2025년 10월 · SBS Biz",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "20kg 한 포대",
+     "left": {
+      "label": "1년 전",
+      "value": "기준",
+      "mark": "✓"
+     },
+     "right": {
+      "label": "2025년 10월",
+      "value": "+29.2%",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s02-22",
+   "bg": "bg_mart_rice_aisle_ko",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "이상한 일 세 가지",
+     "items": [
+      {
+       "text": "덜 먹는다",
+       "mark": "↓"
+      },
+      {
+       "text": "남아서 사들인다",
+       "mark": "✓"
+      },
+      {
+       "text": "그런데 값은 뛴다",
+       "mark": "↑"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-23",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "magnifier",
+     "tag": "실마리"
+    },
+    {
+     "type": "note",
+     "text": "오늘 이야기의\n실마리"
+    }
+   ]
+  },
+  {
+   "line": "s03-01",
+   "bg": "bg_apartment_kitchen_ko",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_sunrye_portrait",
+     "caption": "한 분 소개",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "오늘 함께할\n한 분"
+    }
+   ]
+  },
+  {
+   "line": "s03-02",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunrye_intro",
+     "name": "오순례 할머니 (가상)",
+     "tag": "올해 일흔둘"
+    }
+   ]
+  },
+  {
+   "line": "s03-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "puzzle_pieces",
+     "tag": "여러 사례"
+    },
+    {
+     "type": "note",
+     "text": "여러 사례로 만든\n가상 인물"
+    }
+   ]
+  },
+  {
+   "line": "s03-04",
+   "bg": "bg_korean_village_fields",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "korea_map_honam",
+     "tag": "호남 들녘"
+    },
+    {
+     "type": "note",
+     "text": "들녘 마을에서\n자랐어요"
+    }
+   ]
+  },
+  {
+   "line": "s03-05",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_straw_sacks_yard",
+     "caption": "가을걷이 끝",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s03-06",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "bg_rice_mill_factory",
+     "label": "방앗간",
+     "caption": "막 찧어 온 쌀\n냄새부터 달랐죠",
+     "tag": "▶ 영상"
+    }
+   ]
+  },
+  {
+   "line": "s03-07",
+   "bg": "bg_old_kitchen_ssaldok",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "onggi_rice_jar",
+     "tag": "쌀독"
+    }
+   ]
+  },
+  {
+   "line": "s03-08",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "scene_mother_scooping_rice"
+    }
+   ]
+  },
+  {
+   "line": "s03-09",
+   "cards": [
+    {
+     "type": "note",
+     "text": "쌀독이 차면\n겨울이 안 무섭다"
+    }
+   ]
+  },
+  {
+   "line": "s03-10",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gamani_straw_sack",
+     "tag": "쌀 한 가마"
+    },
+    {
+     "type": "note",
+     "text": "곧\n살림 밑천"
+    }
+   ]
+  },
+  {
+   "line": "s03-11",
+   "source": "2025년 10월 · SBS Biz",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_20kg",
+     "tag": "요즘 포대 넷"
+    },
+    {
+     "type": "stat",
+     "label": "쌀 한 가마",
+     "value": "80",
+     "unit": "kg",
+     "sub": "요즘 포대로 네 포대"
+    }
+   ]
+  },
+  {
+   "line": "s03-12",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_old_rice_shop",
+     "caption": "그 시절 쌀가게",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s03-13",
+   "bg": "bg_apartment_kitchen_ko",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunrye_intro",
+     "name": "오순례 할머니 (가상)",
+     "tag": "할아버지와 둘이"
+    },
+    {
+     "type": "sticker",
+     "asset": "two_rice_bowls",
+     "tag": "둘이 먹는 밥"
+    }
+   ]
+  },
+  {
+   "line": "s03-14",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "bread_slices",
+     "tag": "빵"
+    },
+    {
+     "type": "sticker",
+     "asset": "tteok_plate",
+     "tag": "떡"
+    }
+   ]
+  },
+  {
+   "line": "s03-15",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_bowl_small",
+     "tag": "반 공기"
+    },
+    {
+     "type": "note",
+     "text": "저녁에도\n반 공기면 돼요"
+    }
+   ]
+  },
+  {
+   "line": "s03-16",
+   "source": "2022년 10월 · 농촌진흥청 (대한민국 정책브리핑)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_20kg",
+     "tag": "20kg 한 포대"
+    },
+    {
+     "type": "timeline",
+     "title": "20kg 한 포대",
+     "items": [
+      {
+       "when": "사는 날",
+       "text": "한 포대"
+      },
+      {
+       "when": "두세 달 뒤",
+       "text": "다 먹어요"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s03-17",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_brother_paddy",
+     "caption": "고향 남동생 (가상)",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s03-18",
+   "bg": "bg_mart_aisle_shoppers",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunrye_worried",
+     "name": "오순례 할머니 (가상)",
+     "tag": "매대 앞에서"
+    }
+   ]
+  },
+  {
+   "line": "s03-19",
+   "source": "2026년 11월 · 뉴스1",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "가격표"
+    },
+    {
+     "type": "stat",
+     "label": "20kg 한 포대",
+     "value": "6만 3,380",
+     "unit": "원",
+     "sub": "가격표"
+    }
+   ]
+  },
+  {
+   "line": "s03-20",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunrye_worried",
+     "name": "오순례 할머니 (가상)",
+     "tag": "\"이렇게 비쌀 일인가\""
+    },
+    {
+     "type": "note",
+     "text": "\"둘이 먹는\n쌀인데…\""
+    }
+   ]
+  },
+  {
+   "line": "s03-21",
+   "bg": "bg_night_living_room_ko",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunrye_phone",
+     "name": "오순례 할머니 (가상)",
+     "tag": "그날 저녁"
+    },
+    {
+     "type": "note",
+     "text": "남동생의\n전화"
+    }
+   ]
+  },
+  {
+   "line": "s03-22",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "brother_farmer",
+     "tag": "남동생 (가상)"
+    },
+    {
+     "type": "note",
+     "text": "\"이제야 좀\n제값 받는 거예요\""
+    }
+   ]
+  },
+  {
+   "line": "s03-23",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunrye_worried",
+     "name": "오순례 할머니 (가상)",
+     "tag": "누나: 비싸다"
+    },
+    {
+     "type": "sticker",
+     "asset": "rice_sack_20kg",
+     "tag": "같은 쌀 한 포대"
+    }
+   ]
+  },
+  {
+   "line": "s03-24",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "같은 쌀 한 포대",
+     "left": {
+      "label": "누나",
+      "value": "비싸다",
+      "mark": "↑",
+      "asset": "char_sunrye_worried"
+     },
+     "right": {
+      "label": "동생",
+      "value": "이제야 제값",
+      "mark": "✓",
+      "asset": "brother_farmer"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s03-25",
+   "cards": [
+    {
+     "type": "big",
+     "text": "누구 말?",
+     "color": "yellow",
+     "sub": "끝에서 다시 만나요"
+    }
+   ]
+  },
+  {
+   "line": "s04-01",
+   "bg": "bg_cabbage_field",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "name_tag_ko",
+     "tag": "이름표"
+    },
+    {
+     "type": "note",
+     "text": "이름 하나\n붙여 둘게요"
+    }
+   ]
+  },
+  {
+   "line": "s04-02",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "보통 물건",
+     "left": {
+      "label": "남으면",
+      "value": "값 ↓",
+      "mark": "↓"
+     },
+     "right": {
+      "label": "모자라면",
+      "value": "값 ↑",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s04-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "napa_cabbage",
+     "tag": "배추 풍년"
+    },
+    {
+     "type": "sticker",
+     "asset": "price_down_arrow",
+     "tag": "배춧값 ↓"
+    }
+   ]
+  },
+  {
+   "line": "s04-04",
+   "bg": "bg_idea_rice_stand",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "scene_rice_on_stand"
+    }
+   ]
+  },
+  {
+   "line": "s04-05",
+   "source": "2025년 9월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gov_building_ko",
+     "tag": "정부"
+    },
+    {
+     "type": "note",
+     "text": "값이 내려가면\n남는 쌀을 산다"
+    }
+   ]
+  },
+  {
+   "line": "s04-06",
+   "source": "2025년 10월 · SBS Biz",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_up_arrow",
+     "tag": "다시 위로"
+    },
+    {
+     "type": "note",
+     "text": "도는 쌀이 줄면\n값이 다시 ↑"
+    }
+   ]
+  },
+  {
+   "line": "s04-07",
+   "cards": [
+    {
+     "type": "term",
+     "term": "쌀값 받침대",
+     "gloss": "쌀이 남아 값이 내려갈 때마다 정부가 남는 쌀을 사들여 쌀값 밑을 받쳐 주는 것",
+     "label": "오늘의 말"
+    }
+   ]
+  },
+  {
+   "line": "s04-08",
+   "bg": "bg_farmer_paddy_work",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "farmer_paddy_back",
+     "caption": "벼농사",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "농사짓는 분들을\n지키려고"
+    }
+   ]
+  },
+  {
+   "line": "s04-09",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_ear",
+     "tag": "벼농사"
+    },
+    {
+     "type": "note",
+     "text": "받침대 덕에\n버텨 온 벼농사"
+    }
+   ]
+  },
+  {
+   "line": "s04-10",
+   "bg": "bg_gears_idea",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_prop_stand",
+     "tag": "받침대 ↑"
+    },
+    {
+     "type": "sticker",
+     "asset": "shopping_basket",
+     "tag": "우리 장바구니"
+    }
+   ]
+  },
+  {
+   "line": "s04-11",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_prop_stand",
+     "tag": "조금씩 ↑"
+    },
+    {
+     "type": "note",
+     "text": "아무도\n잘못하지 않았는데"
+    }
+   ]
+  },
+  {
+   "line": "s04-12",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gears_three",
+     "tag": "톱니 셋"
+    },
+    {
+     "type": "big",
+     "text": "톱니 셋",
+     "color": "yellow",
+     "sub": "받침대를 밀어 올린"
+    }
+   ]
+  },
+  {
+   "line": "s05-01",
+   "bg": "bg_rice_harvest_combine",
+   "cards": [
+    {
+     "type": "big",
+     "text": "첫째",
+     "color": "yellow",
+     "sub": "넉넉히 사들인 쌀"
+    },
+    {
+     "type": "sticker",
+     "asset": "rice_sack_pile_ko",
+     "tag": "정부가 산 쌀"
+    }
+   ]
+  },
+  {
+   "line": "s05-02",
+   "source": "2022년 9월 · 뉴시스",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "거슬러 올라가면",
+     "items": [
+      {
+       "when": "2022년 가을",
+       "text": "이야기의 시작"
+      },
+      {
+       "when": "2024년 가을",
+       "text": "또 남은 쌀"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-03",
+   "source": "2022년 9월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_down_arrow",
+     "tag": "산지 쌀값"
+    },
+    {
+     "type": "stat",
+     "label": "2022년 9월 · 산지 쌀값",
+     "value": "-24.8",
+     "unit": "%",
+     "sub": "1년 새"
+    }
+   ]
+  },
+  {
+   "line": "s05-04",
+   "source": "2022년 9월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_20kg",
+     "tag": "산지 20kg"
+    },
+    {
+     "type": "stat",
+     "label": "20kg 산지값",
+     "value": "4만 1,185",
+     "unit": "원",
+     "sub": "2022년 9월"
+    }
+   ]
+  },
+  {
+   "line": "s05-05",
+   "source": "2022년 9월 · 뉴시스",
+   "cards": [
+    {
+     "type": "big",
+     "text": "45년",
+     "color": "red",
+     "sub": "만에 가장 큰 폭락"
+    }
+   ]
+  },
+  {
+   "line": "s05-06",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "farmer_hands_rice",
+     "caption": "속이 새카맣게",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-07",
+   "bg": "bg_grain_warehouse_sacks",
+   "source": "2022년 9월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gov_building_ko",
+     "tag": "정부"
+    },
+    {
+     "type": "stat",
+     "label": "2022년 시장격리",
+     "value": "45만",
+     "unit": "톤",
+     "sub": "역대 가장 많이"
+    }
+   ]
+  },
+  {
+   "line": "s05-08",
+   "source": "2022년 9월 · 뉴시스",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "2022년 가을",
+     "unit": "만 톤",
+     "items": [
+      {
+       "label": "시장격리",
+       "value": 45,
+       "display": "45만"
+      },
+      {
+       "label": "공공비축미",
+       "value": 45,
+       "display": "45만",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-09",
+   "source": "2022년 9월 · 뉴시스",
+   "cards": [
+    {
+     "type": "big",
+     "text": "90만 톤",
+     "color": "red",
+     "sub": "그해 가을 시장에서 빠진 쌀"
+    }
+   ]
+  },
+  {
+   "line": "s05-10",
+   "source": "2022년 9월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_20kg",
+     "tag": "20kg 포대로"
+    },
+    {
+     "type": "stat",
+     "label": "20kg 포대로 치면",
+     "value": "4,500만",
+     "unit": "포대",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-11",
+   "bg": "bg_harvested_paddy",
+   "source": "2025년 9월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "또 남은 쌀",
+     "items": [
+      {
+       "when": "2022년",
+       "text": "90만 톤 격리"
+      },
+      {
+       "when": "2024년 가을",
+       "text": "또 남았다"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-12",
+   "source": "2025년 9월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "big",
+     "text": "4.7배",
+     "color": "red",
+     "sub": "남는 양보다 더 거둬들인 쌀"
+    }
+   ]
+  },
+  {
+   "line": "s05-13",
+   "source": "2025년 9월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "매일경제",
+     "title": "정부, 햅쌀 시장격리 방침 발표",
+     "date": "2024년 11월 15일"
+    }
+   ]
+  },
+  {
+   "line": "s05-14",
+   "source": "2025년 9월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_up_arrow",
+     "tag": "햅쌀값"
+    },
+    {
+     "type": "note",
+     "text": "내리막이던 값\n곧바로 반등"
+    }
+   ]
+  },
+  {
+   "line": "s05-15",
+   "bg": "bg_rain_paddy",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "pushpin",
+     "tag": "꼭 짚을 것"
+    },
+    {
+     "type": "note",
+     "text": "여기서\n하나 더"
+    }
+   ]
+  },
+  {
+   "line": "s05-16",
+   "source": "2024년 11월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rain_cloud_icon",
+     "tag": "집중호우·더위"
+    },
+    {
+     "type": "sticker",
+     "asset": "rice_pest_bug",
+     "tag": "병충해"
+    }
+   ]
+  },
+  {
+   "line": "s05-17",
+   "source": "2024년 11월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gov_building_ko",
+     "tag": "정부 전망"
+    },
+    {
+     "type": "gauge",
+     "value": 15,
+     "label": "그해 쌀 사정",
+     "left": "빠듯",
+     "right": "넉넉"
+    }
+   ]
+  },
+  {
+   "line": "s05-18",
+   "source": "2024년 11월 · 뉴시스",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "정부의 목표",
+     "items": [
+      {
+       "text": "농가 소득 지키기",
+       "mark": "✓"
+      },
+      {
+       "text": "쌀값 반등",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-19",
+   "source": "2024년 11월 · 뉴시스",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "뉴시스",
+     "title": "정부 \"초과량 이상 격리\" 스스로 밝혀",
+     "date": "2024년 11월"
+    }
+   ]
+  },
+  {
+   "line": "s05-20",
+   "bg": "bg_rice_mill_factory",
+   "cards": [
+    {
+     "type": "big",
+     "text": "문제는",
+     "color": "red",
+     "sub": "그다음이었습니다"
+    }
+   ]
+  },
+  {
+   "line": "s05-21",
+   "source": "2025년 10월 · SBS Biz",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "bg_empty_warehouse",
+     "label": "산지 업체 창고",
+     "caption": "정부 창고로 간 만큼\n업체 창고는 비었어요",
+     "tag": "▶ 영상"
+    }
+   ]
+  },
+  {
+   "line": "s05-22",
+   "source": "2025년 10월 · SBS Biz",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_empty",
+     "tag": "모자란 쌀"
+    },
+    {
+     "type": "note",
+     "text": "시장에 풀 쌀이\n모자라기 시작"
+    }
+   ]
+  },
+  {
+   "line": "s05-23",
+   "source": "2025년 10월 · SBS Biz",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "10월 초"
+    },
+    {
+     "type": "stat",
+     "label": "20kg 한 포대",
+     "value": "6만 8,435",
+     "unit": "원",
+     "sub": "2025년 10월 초"
+    }
+   ]
+  },
+  {
+   "line": "s05-24",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cargo_truck",
+     "tag": "창고 쌀 대여"
+    },
+    {
+     "type": "note",
+     "text": "부랴부랴\n빌려줬다"
+    }
+   ]
+  },
+  {
+   "line": "s05-25",
+   "bg": "bg_truck_rice_sacks",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_pile_ko",
+     "tag": "빌려준 쌀"
+    },
+    {
+     "type": "stat",
+     "label": "작년과 올해 빌려준 쌀",
+     "value": "약 15만 5천",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-26",
+   "source": "2026년 2월 · 경향신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "stamp_boryu",
+     "tag": "보류"
+    },
+    {
+     "type": "stat",
+     "label": "거둬들이려던 작년 쌀",
+     "value": "10만",
+     "unit": "톤",
+     "sub": "값이 뛰자 보류"
+    }
+   ]
+  },
+  {
+   "line": "s05-27",
+   "source": "2025년 10월 · SBS Biz",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "그 사이",
+     "left": {
+      "label": "정부 창고",
+      "value": "쌀이 묶임",
+      "mark": "✓",
+      "asset": "rice_sack_pile_ko"
+     },
+     "right": {
+      "label": "시장",
+      "value": "쌀이 모자람",
+      "mark": "✕",
+      "asset": "rice_sack_empty"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-28",
+   "source": "2026년 4월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_up_arrow",
+     "tag": "그대로"
+    },
+    {
+     "type": "note",
+     "text": "고비를 넘겨도\n제자리 안 온 값"
+    }
+   ]
+  },
+  {
+   "line": "s05-29",
+   "source": "2026년 4월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "작년 11월 ~ 올봄",
+     "value": "6만 2천~6만 3천",
+     "unit": "원 안팎",
+     "sub": "20kg 한 포대"
+    }
+   ]
+  },
+  {
+   "line": "s05-30",
+   "bg": "bg_gears_idea",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gears_three",
+     "tag": "첫 번째 톱니"
+    },
+    {
+     "type": "big",
+     "text": "톱니 1",
+     "color": "yellow",
+     "sub": "넉넉히 사들인 쌀"
+    }
+   ]
+  },
+  {
+   "line": "s05-31",
+   "cards": [
+    {
+     "type": "note",
+     "text": "사들인 쌀만이\n아닙니다"
+    }
+   ]
+  },
+  {
+   "line": "s05-32",
+   "source": "2026년 8월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_seedlings",
+     "tag": "벼 심는 논"
+    },
+    {
+     "type": "note",
+     "text": "벼 심는 논도\n해마다 ↓"
+    }
+   ]
+  },
+  {
+   "line": "s06-01",
+   "bg": "bg_soybean_field",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘째",
+     "color": "yellow",
+     "sub": "일부러 줄여 온 논"
+    },
+    {
+     "type": "sticker",
+     "asset": "rice_seedlings",
+     "tag": "줄어드는 논"
+    }
+   ]
+  },
+  {
+   "line": "s06-02",
+   "source": "2026년 8월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "bg_rice_planting_tractor",
+     "label": "모내기",
+     "caption": "벼를 덜 심도록\n이끌어 온 정부",
+     "tag": "▶ 영상"
+    }
+   ]
+  },
+  {
+   "line": "s06-03",
+   "source": "2026년 8월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "soybean_pods",
+     "tag": "벼 대신 콩"
+    },
+    {
+     "type": "note",
+     "text": "다른 작물 심으면\n직불금"
+    }
+   ]
+  },
+  {
+   "line": "s06-04",
+   "source": "2026년 8월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "won_notes_ko",
+     "tag": "직불금 예산"
+    },
+    {
+     "type": "stat",
+     "label": "작년 직불금 예산",
+     "value": "2,440억",
+     "unit": "원",
+     "sub": "논에 다른 작물"
+    }
+   ]
+  },
+  {
+   "line": "s06-05",
+   "source": "2026년 8월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "논에 다른 작물 · 직불금 예산",
+     "unit": "억 원",
+     "items": [
+      {
+       "label": "작년",
+       "value": 2440,
+       "display": "2,440억"
+      },
+      {
+       "label": "올해",
+       "value": 4196,
+       "display": "4,196억",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-06",
+   "bg": "bg_paddy_aerial",
+   "source": "2026년 8월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_paddy_icon",
+     "tag": "벼 심은 논"
+    },
+    {
+     "type": "stat",
+     "label": "올해 벼 심은 논",
+     "value": "67만",
+     "unit": "ha",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-07",
+   "source": "2026년 8월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "벼 심은 논",
+     "left": {
+      "label": "작년",
+      "value": "기준",
+      "mark": "✓"
+     },
+     "right": {
+      "label": "올해",
+      "value": "-7,500ha",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s06-08",
+   "source": "2026년 11월 · 뉴시스 (뉴스통)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_pile_ko",
+     "tag": "올해 쌀"
+    },
+    {
+     "type": "stat",
+     "label": "올해 쌀 생산",
+     "value": "350만 8천",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-09",
+   "source": "2026년 11월 · 뉴시스 (뉴스통)",
+   "cards": [
+    {
+     "type": "big",
+     "text": "6년 만",
+     "color": "red",
+     "sub": "가장 적은 양"
+    }
+   ]
+  },
+  {
+   "line": "s06-10",
+   "bg": "bg_rice_warehouse",
+   "source": "2026년 11월 · 뉴시스 (뉴스통)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_20kg",
+     "tag": "남는 쌀"
+    },
+    {
+     "type": "stat",
+     "label": "먹을 양보다",
+     "value": "6만",
+     "unit": "톤쯤 남음",
+     "sub": "올해"
+    }
+   ]
+  },
+  {
+   "line": "s06-11",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 1.9,
+     "display": "1.9%",
+     "label": "전체 수확 중 남는 몫",
+     "sub": "10월 정부 추산"
+    }
+   ]
+  },
+  {
+   "line": "s06-12",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_20kg",
+     "tag": "백 포대 중"
+    },
+    {
+     "type": "note",
+     "text": "백 포대 중\n두 포대 꼴"
+    }
+   ]
+  },
+  {
+   "line": "s06-13",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gov_building_ko",
+     "tag": "공공비축미"
+    },
+    {
+     "type": "stat",
+     "label": "올가을 공공비축미",
+     "value": "40만",
+     "unit": "톤",
+     "sub": "정부가 사들임"
+    }
+   ]
+  },
+  {
+   "line": "s06-14",
+   "cards": [
+    {
+     "type": "big",
+     "text": "하나 더",
+     "color": "red",
+     "sub": "여기에 얹히는 것"
+    }
+   ]
+  },
+  {
+   "line": "s06-15",
+   "bg": "bg_grain_silos",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cargo_truck",
+     "tag": "빌려준 창고 쌀"
+    },
+    {
+     "type": "note",
+     "text": "앞서 말한\n대여 쌀"
+    }
+   ]
+  },
+  {
+   "line": "s06-16",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "빌려준 쌀",
+     "items": [
+      {
+       "when": "빌릴 때",
+       "text": "정부 창고 쌀"
+      },
+      {
+       "when": "갚을 때",
+       "text": "올해 햅쌀로"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-17",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_new_crop",
+     "tag": "돌려받을 햅쌀"
+    },
+    {
+     "type": "stat",
+     "label": "아직 돌려받을 쌀",
+     "value": "12만",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-18",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_20kg",
+     "tag": "20kg 포대로"
+    },
+    {
+     "type": "stat",
+     "label": "20kg 포대로",
+     "value": "600만",
+     "unit": "포대",
+     "sub": "분량"
+    }
+   ]
+  },
+  {
+   "line": "s06-19",
+   "source": "2026년 11월 · 뉴스1",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_new_crop",
+     "tag": "햅쌀"
+    },
+    {
+     "type": "note",
+     "text": "갚으려면\n햅쌀을 더 사야"
+    }
+   ]
+  },
+  {
+   "line": "s06-20",
+   "source": "2026년 11월 · 뉴스1",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_empty",
+     "tag": "묵은쌀 재고"
+    },
+    {
+     "type": "note",
+     "text": "곧 대부분\n바닥"
+    }
+   ]
+  },
+  {
+   "line": "s06-21",
+   "bg": "bg_idea_rice_stand",
+   "source": "2026년 11월 · 뉴스1",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "뉴스1",
+     "title": "농경연 \"수확기 쌀값 강보합\"",
+     "date": "2026년 11월"
+    }
+   ]
+  },
+  {
+   "line": "s06-22",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "정부 쌀 대여",
+     "left": {
+      "label": "빌려줄 때",
+      "value": "값 누름",
+      "mark": "↓"
+     },
+     "right": {
+      "label": "돌려받을 때",
+      "value": "값 받침",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s06-23",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "올해 쌀",
+     "items": [
+      {
+       "text": "논은 줄고",
+       "mark": "↓"
+      },
+      {
+       "text": "갚을 쌀은 남고",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-24",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_prop_stand",
+     "tag": "한 칸 더 ↑"
+    },
+    {
+     "type": "note",
+     "text": "받침대\n한 칸 더"
+    }
+   ]
+  },
+  {
+   "line": "s06-25",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gears_three",
+     "tag": "두 번째 톱니"
+    },
+    {
+     "type": "big",
+     "text": "톱니 2",
+     "color": "yellow",
+     "sub": "줄여 온 논"
+    }
+   ]
+  },
+  {
+   "line": "s06-26",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "law_book_yanggok",
+     "tag": "법"
+    },
+    {
+     "type": "note",
+     "text": "세 번째 톱니는\n법에 적혔다"
+    }
+   ]
+  },
+  {
+   "line": "s07-01",
+   "bg": "bg_national_assembly",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋째",
+     "color": "yellow",
+     "sub": "법으로 굳어진 받침대"
+    },
+    {
+     "type": "sticker",
+     "asset": "gavel",
+     "tag": "법"
+    }
+   ]
+  },
+  {
+   "line": "s07-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "law_book_yanggok",
+     "tag": "양곡관리법"
+    },
+    {
+     "type": "note",
+     "text": "줄여서\n양곡법"
+    }
+   ]
+  },
+  {
+   "line": "s07-03",
+   "source": "2023년 2월 · 서울신문",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "양곡법 다툼",
+     "items": [
+      {
+       "when": "2023년",
+       "text": "개정안"
+      },
+      {
+       "when": "2025년",
+       "text": "국회 통과"
+      },
+      {
+       "when": "올해",
+       "text": "시행"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-04",
+   "bg": "bg_law_book_idea",
+   "source": "2023년 2월 · 서울신문",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "서울신문",
+     "title": "양곡법 개정안, 의무 매입 담아",
+     "date": "2023년 2월"
+    }
+   ]
+  },
+  {
+   "line": "s07-05",
+   "source": "2023년 2월 · 서울신문",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "2023년 개정안",
+     "items": [
+      {
+       "text": "쌀이 3% 이상 남거나",
+       "mark": "✓"
+      },
+      {
+       "text": "값이 5% 이상 떨어지면",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-06",
+   "source": "2023년 2월 · 서울신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gov_building_ko",
+     "tag": "의무 매입"
+    },
+    {
+     "type": "note",
+     "text": "정부가\n꼭 사들인다"
+    }
+   ]
+  },
+  {
+   "line": "s07-07",
+   "source": "2023년 4월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "stamp_veto",
+     "tag": "대통령 거부권"
+    },
+    {
+     "type": "note",
+     "text": "2023년 4월\n첫 거부권"
+    }
+   ]
+  },
+  {
+   "line": "s07-08",
+   "source": "2023년 2월 · 서울신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "bottomless_jar",
+     "tag": "밑 빠진 독"
+    },
+    {
+     "type": "note",
+     "text": "\"밑 빠진 독에\n세금 붓기\""
+    }
+   ]
+  },
+  {
+   "line": "s07-09",
+   "source": "2025년 5월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "big",
+     "text": "두 번",
+     "color": "red",
+     "sub": "거부권에 막힌 양곡법"
+    }
+   ]
+  },
+  {
+   "line": "s07-10",
+   "bg": "bg_plenary_hall_ko",
+   "source": "2025년 8월 · 뉴시스",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "뉴시스",
+     "title": "양곡법, 국회 본회의 다시 통과",
+     "date": "2025년 8월 4일"
+    }
+   ]
+  },
+  {
+   "line": "s07-11",
+   "source": "2025년 8월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "vote_button_yes",
+     "tag": "찬성"
+    },
+    {
+     "type": "stat",
+     "label": "국회 찬성",
+     "value": "205",
+     "unit": "명",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-12",
+   "source": "2025년 8월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "won_notes_ko",
+     "tag": "드는 돈"
+    },
+    {
+     "type": "note",
+     "text": "정부 추산\n크게 줄었다"
+    }
+   ]
+  },
+  {
+   "line": "s07-13",
+   "source": "2025년 8월 · 뉴시스",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "드는 돈 (정부 추산)",
+     "left": {
+      "label": "예전 안",
+      "value": "1조 4천억 원",
+      "mark": "✓"
+     },
+     "right": {
+      "label": "이번 안",
+      "value": "2천억 원가량",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s07-14",
+   "source": "2026년 8월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "calendar_ko",
+     "tag": "시행일"
+    },
+    {
+     "type": "stat",
+     "label": "양곡법 시행",
+     "value": "8월 27일",
+     "unit": "",
+     "sub": "올해"
+    }
+   ]
+  },
+  {
+   "line": "s07-15",
+   "bg": "bg_summer_paddy_green",
+   "source": "2026년 8월 · SBS Biz",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 3,
+     "display": "3%+",
+     "label": "쌀이 남으면",
+     "sub": "이상이면 대책"
+    }
+   ]
+  },
+  {
+   "line": "s07-16",
+   "source": "2026년 8월 · SBS Biz",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "단경기 값",
+     "value": "-5",
+     "unit": "% 이상",
+     "sub": "평년보다 떨어지면"
+    }
+   ]
+  },
+  {
+   "line": "s07-17",
+   "source": "2026년 8월 · SBS Biz",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gov_building_ko",
+     "tag": "정부"
+    },
+    {
+     "type": "big",
+     "text": "반드시",
+     "color": "red",
+     "sub": "대책을 내야 합니다"
+    }
+   ]
+  },
+  {
+   "line": "s07-18",
+   "source": "2026년 8월 · SBS Biz",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "단경기",
+     "items": [
+      {
+       "when": "7월~9월",
+       "text": "햅쌀 나오기 전"
+      },
+      {
+       "when": "그 뒤",
+       "text": "햅쌀이 나와요"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-19",
+   "source": "2026년 8월 · SBS Biz",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "정부의 대책",
+     "items": [
+      {
+       "text": "사들이기",
+       "mark": "✓"
+      },
+      {
+       "text": "다른 방법",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-20",
+   "source": "2026년 8월 · SBS Biz",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "정부의 대책",
+     "left": {
+      "label": "예전",
+      "value": "나설 수도 있다",
+      "mark": "✓"
+     },
+     "right": {
+      "label": "이제",
+      "value": "나서야 한다",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s07-21",
+   "bg": "bg_grain_warehouse_sacks",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "올해 남는 양",
+     "unit": "%",
+     "items": [
+      {
+       "label": "올해",
+       "value": 1.9,
+       "display": "1.9%",
+       "highlight": true
+      },
+      {
+       "label": "기준선",
+       "value": 3,
+       "display": "3%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-22",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "rice_wholesale_sacks",
+     "caption": "쌀 사고파는 곳",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-23",
+   "source": "2026년 8월 · SBS Biz",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gov_building_ko",
+     "tag": "정부"
+    },
+    {
+     "type": "note",
+     "text": "너무 떨어지면\n정부가 나선다"
+    }
+   ]
+  },
+  {
+   "line": "s07-24",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "law_book_yanggok",
+     "tag": "법에 적힌 받침대"
+    },
+    {
+     "type": "note",
+     "text": "바닥이\n더 단단해졌다"
+    }
+   ]
+  },
+  {
+   "line": "s07-25",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gears_three",
+     "tag": "세 번째 톱니"
+    },
+    {
+     "type": "big",
+     "text": "톱니 3",
+     "color": "yellow",
+     "sub": "법이 된 받침대"
+    }
+   ]
+  },
+  {
+   "line": "s07-26",
+   "cards": [
+    {
+     "type": "big",
+     "text": "누가 웃나?",
+     "color": "cyan",
+     "sub": "받침대가 높아진 덕에"
+    }
+   ]
+  },
+  {
+   "line": "s08-01",
+   "bg": "bg_farmer_paddy_work",
+   "cards": [
+    {
+     "type": "big",
+     "text": "반전",
+     "color": "red",
+     "sub": "이야기가 뒤집힙니다"
+    }
+   ]
+  },
+  {
+   "line": "s08-02",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "farmer_paddy_back",
+     "caption": "웃었을까?",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "값이 올랐으니\n웃었을까?"
+    }
+   ]
+  },
+  {
+   "line": "s08-03",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "우리 농가",
+     "unit": "만 곳",
+     "items": [
+      {
+       "label": "전체",
+       "value": 97,
+       "display": "97만"
+      },
+      {
+       "label": "벼농사",
+       "value": 49,
+       "display": "49만",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s08-04",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_ear_drawn",
+     "tag": "벼농사 농가"
+    },
+    {
+     "type": "big",
+     "text": "절반+",
+     "color": "yellow",
+     "sub": "벼 기르는 농가"
+    }
+   ]
+  },
+  {
+   "line": "s08-05",
+   "bg": "bg_office_commuters",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "office_briefcase",
+     "tag": "직장인"
+    },
+    {
+     "type": "stat",
+     "label": "20년 새 직장인 평균 임금",
+     "value": "약 2",
+     "unit": "배",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s08-06",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "지난 20년",
+     "left": {
+      "label": "직장인 임금",
+      "value": "약 2배",
+      "mark": "↑"
+     },
+     "right": {
+      "label": "산지 쌀값",
+      "value": "1.3배 (+34.8%)",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s08-07",
+   "bg": "bg_ledger_desk",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "calculator_ko",
+     "tag": "생산비"
+    },
+    {
+     "type": "stat",
+     "label": "쌀 20kg 생산비",
+     "value": "3만 4천",
+     "unit": "원",
+     "sub": "작년"
+    }
+   ]
+  },
+  {
+   "line": "s08-08",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_up_arrow",
+     "tag": "생산비"
+    },
+    {
+     "type": "stat",
+     "label": "1년 새 생산비",
+     "value": "+3.2",
+     "unit": "%",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s08-09",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "calculator_ko",
+     "tag": "최근 5년"
+    },
+    {
+     "type": "stat",
+     "label": "최근 5년 생산비",
+     "value": "+3.6",
+     "unit": "%",
+     "sub": "해마다"
+    }
+   ]
+  },
+  {
+   "line": "s08-10",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "최근 5년, 해마다",
+     "left": {
+      "label": "생산비",
+      "value": "+3.6%",
+      "mark": "↑"
+     },
+     "right": {
+      "label": "산지 쌀값",
+      "value": "1%대",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s08-11",
+   "bg": "bg_mart_aisle_shoppers",
+   "source": "2026년 11월 · 뉴스1",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "뉴스1",
+     "title": "가게 쌀값, 산지보다 더 올라",
+     "date": "2026년 11월"
+    }
+   ]
+  },
+  {
+   "line": "s08-12",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "farmer_hands_rice",
+     "caption": "농민 손에",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "생각만큼\n크지 않은 몫"
+    }
+   ]
+  },
+  {
+   "line": "s08-13",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ledger_book",
+     "tag": "정부 장부"
+    },
+    {
+     "type": "note",
+     "text": "창고와 장부엔\n다른 숫자가"
+    }
+   ]
+  },
+  {
+   "line": "s09-01",
+   "bg": "bg_balance_idea",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "balance_scale",
+     "tag": "공정하게"
+    },
+    {
+     "type": "note",
+     "text": "공정하게\n짚을 것"
+    }
+   ]
+  },
+  {
+   "line": "s09-02",
+   "cards": [
+    {
+     "type": "big",
+     "text": "하나",
+     "color": "white",
+     "sub": "'정치 쌀값'이라는 말"
+    }
+   ]
+  },
+  {
+   "line": "s09-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ballot_box_ko",
+     "tag": "농민 표"
+    },
+    {
+     "type": "note",
+     "text": "표를 의식해\n너무 많이 샀다?"
+    }
+   ]
+  },
+  {
+   "line": "s09-04",
+   "source": "2025년 9월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "big",
+     "text": "½",
+     "color": "cyan",
+     "sub": "2024년만 보면 절반은 맞다"
+    }
+   ]
+  },
+  {
+   "line": "s09-05",
+   "source": "2025년 9월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "2024년",
+     "left": {
+      "label": "남는 양",
+      "value": "적었다",
+      "mark": "✓"
+     },
+     "right": {
+      "label": "사들인 양",
+      "value": "훨씬 많았다",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s09-06",
+   "source": "2024년 11월 · 뉴시스",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "다만 그해는",
+     "items": [
+      {
+       "text": "병충해로 수확 ↓",
+       "mark": "✓"
+      },
+      {
+       "text": "목표는 농가 소득",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s09-07",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘",
+     "color": "white",
+     "sub": "'세금 낭비'라는 말"
+    }
+   ]
+  },
+  {
+   "line": "s09-08",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "bg_forklift_warehouse",
+     "label": "창고 쌀",
+     "caption": "사서 묵히다\n헐값에 판다?",
+     "tag": "▶ 영상"
+    }
+   ]
+  },
+  {
+   "line": "s09-09",
+   "bg": "bg_cattle_feed",
+   "source": "2025년 5월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_pile_ko",
+     "tag": "2021년산 쌀"
+    },
+    {
+     "type": "stat",
+     "label": "2021년산 쌀 1kg · 정부가 산 값",
+     "value": "2,677",
+     "unit": "원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-10",
+   "source": "2025년 5월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "2021년산 쌀 1kg",
+     "left": {
+      "label": "산 값",
+      "value": "2,677원",
+      "mark": "✓"
+     },
+     "right": {
+      "label": "사료용 판 값",
+      "value": "349원",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s09-11",
+   "source": "2025년 5월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 13,
+     "display": "13%",
+     "label": "산 값 가운데 건진 몫",
+     "sub": "열에 하나 남짓"
+    }
+   ]
+  },
+  {
+   "line": "s09-12",
+   "source": "2025년 5월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "report_document_ko",
+     "tag": "농식품부 자료"
+    },
+    {
+     "type": "note",
+     "text": "국회의원이\n따져 본 자료"
+    }
+   ]
+  },
+  {
+   "line": "s09-13",
+   "source": "2025년 5월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "won_notes_ko",
+     "tag": "손실 + 보관비"
+    },
+    {
+     "type": "stat",
+     "label": "손실에 보관비까지",
+     "value": "1조",
+     "unit": "원 넘게",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-14",
+   "bg": "bg_rice_warehouse_aisle",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "rice_warehouse_inside",
+     "caption": "비상용 창고",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "모두 낭비는\n아닙니다"
+    }
+   ]
+  },
+  {
+   "line": "s09-15",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rain_cloud_icon",
+     "tag": "흉년·비상시"
+    },
+    {
+     "type": "note",
+     "text": "쌓아 둘 몫도\n필요해요"
+    }
+   ]
+  },
+  {
+   "line": "s09-16",
+   "source": "2024년 10월 · 뉴데일리 경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "globe_grain",
+     "tag": "유엔식량농업기구"
+    },
+    {
+     "type": "stat",
+     "label": "권고한 비축량",
+     "value": "80만",
+     "unit": "톤",
+     "sub": "우리나라에"
+    }
+   ]
+  },
+  {
+   "line": "s09-17",
+   "source": "2024년 10월 · 뉴데일리 경제",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "정부 쌀 재고",
+     "unit": "배",
+     "items": [
+      {
+       "label": "권고량",
+       "value": 1,
+       "display": "80만 톤"
+      },
+      {
+       "label": "2024년 여름",
+       "value": 1.4,
+       "display": "1.4배",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s09-18",
+   "bg": "bg_bulk_grain_port",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋",
+     "color": "white",
+     "sub": "수입쌀 탓?"
+    }
+   ]
+  },
+  {
+   "line": "s09-19",
+   "source": "2019년 11월 · 서울신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cargo_ship_rice",
+     "tag": "의무 수입"
+    },
+    {
+     "type": "stat",
+     "label": "해마다 의무로 들여오는 쌀",
+     "value": "40만 8,700",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-20",
+   "source": "2019년 11월 · 서울신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "tariff_gate",
+     "tag": "관세"
+    },
+    {
+     "type": "stat",
+     "label": "그 밖의 수입쌀 관세",
+     "value": "513",
+     "unit": "%",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-21",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "창고 부담",
+     "left": {
+      "label": "수입쌀",
+      "value": "보탠다",
+      "mark": "✓"
+     },
+     "right": {
+      "label": "뿌리",
+      "value": "덜 먹는 우리",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s09-22",
+   "bg": "bg_korean_restaurant",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gonggibap_bowl",
+     "tag": "공깃밥"
+    },
+    {
+     "type": "note",
+     "text": "공깃밥 2천 원,\n쌀값 탓?"
+    }
+   ]
+  },
+  {
+   "line": "s09-23",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_scoop_ko",
+     "tag": "한 그릇 쌀"
+    },
+    {
+     "type": "stat",
+     "label": "공깃밥 한 그릇 속 쌀값",
+     "value": "약 284",
+     "unit": "원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-24",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "restaurant_sign_ko",
+     "tag": "서울 식당"
+    },
+    {
+     "type": "stat",
+     "label": "서울 식당 조사",
+     "value": "455",
+     "unit": "곳",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-25",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 80.7,
+     "display": "열에 여덟",
+     "label": "공깃밥 1,000원 그대로",
+     "sub": "서울 식당"
+    }
+   ]
+  },
+  {
+   "line": "s09-26",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 9.7,
+     "display": "열에 한 곳",
+     "label": "공깃밥 2천 원",
+     "sub": "서울 식당"
+    }
+   ]
+  },
+  {
+   "line": "s09-27",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "bg_restaurant_kitchen",
+     "label": "식당 부엌",
+     "caption": "쌀 말고도\n일손·가스·가겟세",
+     "tag": "▶ 영상"
+    }
+   ]
+  },
+  {
+   "line": "s09-28",
+   "bg": "bg_rice_paddy_golden",
+   "cards": [
+    {
+     "type": "big",
+     "text": "마지막",
+     "color": "white",
+     "sub": "짓는 쪽 이야기"
+    },
+    {
+     "type": "sticker",
+     "asset": "rice_ear",
+     "tag": "벼농사"
+    }
+   ]
+  },
+  {
+   "line": "s09-29",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "2005년부터 작년까지 물가",
+     "value": "+56.7",
+     "unit": "%",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-30",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "2005년~작년 상승률",
+     "unit": "%",
+     "items": [
+      {
+       "label": "물가",
+       "value": 56.7,
+       "display": "56.7%"
+      },
+      {
+       "label": "가게 쌀값",
+       "value": 45.7,
+       "display": "45.7%",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s09-31",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_20kg",
+     "tag": "물가만큼이면"
+    },
+    {
+     "type": "stat",
+     "label": "물가만큼 올랐다면 작년 20kg",
+     "value": "약 7만 2천",
+     "unit": "원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-32",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "작년 쌀 20kg",
+     "left": {
+      "label": "물가만큼이면",
+      "value": "약 7만 2천 원",
+      "mark": "↑"
+     },
+     "right": {
+      "label": "실제 평균",
+      "value": "5만 8,872원",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s09-33",
+   "bg": "bg_national_assembly",
+   "source": "2026년 2월 · 경향신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "podium_mic",
+     "tag": "국회에서"
+    },
+    {
+     "type": "note",
+     "text": "농식품부 장관도\n이 계산을"
+    }
+   ]
+  },
+  {
+   "line": "s09-34",
+   "source": "2026년 2월 · 경향신문",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "경향신문",
+     "title": "장관 \"생산자로선 억울할 수 있는 값\"",
+     "date": "2026년 2월"
+    }
+   ]
+  },
+  {
+   "line": "s09-35",
+   "source": "2026년 2월 · 경향신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gonggibap_bowl",
+     "tag": "밥 한 공기"
+    },
+    {
+     "type": "stat",
+     "label": "농민단체가 꼽는 알맞은 값",
+     "value": "300",
+     "unit": "원",
+     "sub": "밥 한 공기"
+    }
+   ]
+  },
+  {
+   "line": "s09-36",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "밥 한 공기 쌀값",
+     "left": {
+      "label": "지금",
+      "value": "284원",
+      "mark": "✓"
+     },
+     "right": {
+      "label": "농민단체",
+      "value": "300원",
+      "mark": "✓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s09-37",
+   "bg": "bg_tokyo_street",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "japan_rice_bag",
+     "tag": "일본 쌀"
+    },
+    {
+     "type": "stat",
+     "label": "일본 쌀 20kg · 올봄",
+     "value": "약 16만",
+     "unit": "원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-38",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "big",
+     "text": "2.5배+",
+     "color": "red",
+     "sub": "우리보다 비싼 일본 쌀"
+    }
+   ]
+  },
+  {
+   "line": "s09-39",
+   "bg": "bg_balance_idea",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "받침대가 없었다면",
+     "left": {
+      "label": "더 쌌을까",
+      "value": "?",
+      "mark": "↓"
+     },
+     "right": {
+      "label": "더 출렁였을까",
+      "value": "?",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s09-40",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "balance_scale",
+     "tag": "사는 쪽 · 짓는 쪽"
+    },
+    {
+     "type": "note",
+     "text": "둘 다\n억울한 쌀값"
+    }
+   ]
+  },
+  {
+   "line": "s10-01",
+   "bg": "bg_rice_cooker_steam",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘",
+     "color": "red",
+     "sub": "남는 걱정"
+    }
+   ]
+  },
+  {
+   "line": "s10-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_bowl_half",
+     "tag": "줄어드는 밥그릇"
+    },
+    {
+     "type": "note",
+     "text": "계속 줄어드는\n밥그릇"
+    }
+   ]
+  },
+  {
+   "line": "s10-03",
+   "source": "2026년 11월 · 뉴스1",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "8월 집에서 먹은 쌀",
+     "value": "-5.7",
+     "unit": "%",
+     "sub": "1년 전보다"
+    }
+   ]
+  },
+  {
+   "line": "s10-04",
+   "source": "2026년 11월 · 뉴스1",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "1년 전보다",
+     "unit": "%",
+     "items": [
+      {
+       "label": "8월 집 쌀",
+       "value": 5.7,
+       "display": "-5.7%"
+      },
+      {
+       "label": "9월 가게 판매",
+       "value": 10.4,
+       "display": "-10.4%",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s10-05",
+   "bg": "bg_mart_rice_aisle_ko",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_pile_ko",
+     "tag": "남는 쌀 ↑"
+    },
+    {
+     "type": "note",
+     "text": "덜 먹을수록\n남는 쌀은 ↑"
+    }
+   ]
+  },
+  {
+   "line": "s10-06",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_prop_stand",
+     "tag": "받침대 지키는 돈"
+    },
+    {
+     "type": "sticker",
+     "asset": "won_notes_ko",
+     "tag": "드는 돈 ↑"
+    }
+   ]
+  },
+  {
+   "line": "s10-07",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "tax_notice_ko",
+     "tag": "우리 세금"
+    },
+    {
+     "type": "note",
+     "text": "그 돈은 결국\n우리 세금"
+    }
+   ]
+  },
+  {
+   "line": "s10-08",
+   "cards": [
+    {
+     "type": "big",
+     "text": "또 하나",
+     "color": "yellow",
+     "sub": "값이 내려올 틈"
+    }
+   ]
+  },
+  {
+   "line": "s10-09",
+   "source": "2026년 11월 · 뉴스1",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "가게 쌀값",
+     "left": {
+      "label": "작년 이맘때",
+      "value": "기준",
+      "mark": "✓"
+     },
+     "right": {
+      "label": "지금",
+      "value": "+1.5%",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s10-10",
+   "source": "2026년 8월 · SBS Biz",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "law_book_yanggok",
+     "tag": "법에 적힌 받침대"
+    },
+    {
+     "type": "note",
+     "text": "예전처럼 크게\n내려가긴 어렵다"
+    }
+   ]
+  },
+  {
+   "line": "s10-11",
+   "bg": "bg_home_dinner_table",
+   "cards": [
+    {
+     "type": "big",
+     "text": "왜?",
+     "color": "yellow",
+     "sub": "이게 왜 우리 일이냐면"
+    }
+   ]
+  },
+  {
+   "line": "s10-12",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "korean_meal_table",
+     "caption": "우리 밥상",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s10-13",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gonggibap_bowl",
+     "tag": "하루 밥"
+    },
+    {
+     "type": "stat",
+     "label": "한 사람 하루 쌀값",
+     "value": "약 466",
+     "unit": "원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s10-14",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "1년 쌀값",
+     "left": {
+      "label": "한 사람",
+      "value": "약 17만 원",
+      "mark": "✓"
+     },
+     "right": {
+      "label": "두 분",
+      "value": "그 두 배",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s10-15",
+   "bg": "bg_food_factory_line",
+   "cards": [
+    {
+     "type": "big",
+     "text": "반가운 소식",
+     "color": "cyan",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s10-16",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "factory_icon",
+     "tag": "음식 업체"
+    },
+    {
+     "type": "stat",
+     "label": "작년 음식 업체가 쓴 쌀",
+     "value": "+6.7",
+     "unit": "%",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s10-17",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "tteok_plate",
+     "tag": "떡"
+    },
+    {
+     "type": "stat",
+     "label": "떡 만드는 데 쓴 쌀",
+     "value": "+32.1",
+     "unit": "%",
+     "sub": "작년"
+    }
+   ]
+  },
+  {
+   "line": "s10-18",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "bg_tteok_making",
+     "label": "떡 공장",
+     "caption": "밥이 아니어도\n쌀은 팔린다",
+     "tag": "▶ 영상"
+    }
+   ]
+  },
+  {
+   "line": "s10-19",
+   "bg": "bg_food_bank",
+   "source": "2026년 4월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_welfare",
+     "tag": "복지용 쌀"
+    },
+    {
+     "type": "note",
+     "text": "어려운 이웃엔\n복지용 쌀"
+    }
+   ]
+  },
+  {
+   "line": "s10-20",
+   "source": "2026년 4월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 92,
+     "display": "92% 할인",
+     "label": "기초 생계·의료급여",
+     "sub": "복지용 쌀"
+    }
+   ]
+  },
+  {
+   "line": "s10-21",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "smartphone",
+     "tag": "알려 주세요"
+    },
+    {
+     "type": "note",
+     "text": "주변에 계시면\n꼭 알려 주세요"
+    }
+   ]
+  },
+  {
+   "line": "s11-01",
+   "bg": "bg_mart_small_bags_ko",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "이번 주 할 일",
+     "items": [
+      {
+       "when": "하나",
+       "text": "작은 포대"
+      },
+      {
+       "when": "둘",
+       "text": "냉장고"
+      },
+      {
+       "when": "셋",
+       "text": "포대 확인"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_bag_small_ko",
+     "tag": "작은 포대"
+    },
+    {
+     "type": "big",
+     "text": "하나",
+     "color": "yellow",
+     "sub": "두 분이면 작은 포대로"
+    }
+   ]
+  },
+  {
+   "line": "s11-03",
+   "source": "2022년 10월 · 농촌진흥청 (대한민국 정책브리핑)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_20kg",
+     "tag": "큰 포대"
+    },
+    {
+     "type": "note",
+     "text": "두세 달에 한 번\n실온 보관"
+    }
+   ]
+  },
+  {
+   "line": "s11-04",
+   "source": "2022년 10월 · 농촌진흥청 (대한민국 정책브리핑)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_grains",
+     "tag": "찧은 쌀"
+    },
+    {
+     "type": "note",
+     "text": "찧고 나면\n맛이 빨리 변해요"
+    }
+   ]
+  },
+  {
+   "line": "s11-05",
+   "source": "2024년 12월 · 국민콜110 (정부민원안내)",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "찧은 쌀, 가장 맛있게",
+     "left": {
+      "label": "겨울",
+      "value": "30일 안",
+      "mark": "✓"
+     },
+     "right": {
+      "label": "여름",
+      "value": "15일 안",
+      "mark": "✓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s11-06",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_20kg",
+     "tag": "큰 포대"
+    },
+    {
+     "type": "note",
+     "text": "싸 보여도\n묵히면 밥맛 손해"
+    }
+   ]
+  },
+  {
+   "line": "s11-07",
+   "bg": "bg_fridge_open",
+   "source": "2022년 10월 · 농촌진흥청 (대한민국 정책브리핑)",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘",
+     "color": "yellow",
+     "sub": "쌀은 냉장고에"
+    },
+    {
+     "type": "sticker",
+     "asset": "fridge",
+     "tag": "냉장고"
+    }
+   ]
+  },
+  {
+   "line": "s11-08",
+   "source": "2022년 10월 · 농촌진흥청 (대한민국 정책브리핑)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "thermometer_cold",
+     "tag": "냉장"
+    },
+    {
+     "type": "stat",
+     "label": "4도 냉장",
+     "value": "82",
+     "unit": "일쯤",
+     "sub": "지나서야"
+    }
+   ]
+  },
+  {
+   "line": "s11-09",
+   "source": "2022년 10월 · 농촌진흥청 (대한민국 정책브리핑)",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "4도 냉장",
+     "items": [
+      {
+       "text": "오래 그대로",
+       "mark": "✓"
+      },
+      {
+       "text": "82일쯤부터 변함",
+       "mark": "↓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-10",
+   "source": "2022년 10월 · 농촌진흥청 (대한민국 정책브리핑)",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "밥맛·색이 변하기 시작",
+     "unit": "일",
+     "items": [
+      {
+       "label": "4도 냉장",
+       "value": 82,
+       "display": "82일"
+      },
+      {
+       "label": "25도 실온",
+       "value": 12,
+       "display": "12일",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-11",
+   "source": "2024년 12월 · 국민콜110 (정부민원안내)",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "bg_rice_pouring_jar",
+     "label": "보관법",
+     "caption": "밀폐 용기나 병에\n나눠 담아 냉장고로",
+     "tag": "▶ 영상"
+    }
+   ]
+  },
+  {
+   "line": "s11-12",
+   "bg": "bg_apartment_kitchen_ko",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋",
+     "color": "yellow",
+     "sub": "댁의 쌀 포대"
+    },
+    {
+     "type": "sticker",
+     "asset": "rice_sack_20kg",
+     "tag": "오늘 확인"
+    }
+   ]
+  },
+  {
+   "line": "s11-13",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "처음에 약속한 확인",
+     "items": [
+      {
+       "text": "오늘 바로",
+       "mark": "✓"
+      },
+      {
+       "text": "댁의 쌀 포대",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-14",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "calendar_ko",
+     "tag": "산 날"
+    },
+    {
+     "type": "note",
+     "text": "사 오신 지\n얼마나?"
+    }
+   ]
+  },
+  {
+   "line": "s11-15",
+   "source": "2024년 12월 · 국민콜110 (정부민원안내)",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "이만큼 넘겼다면",
+     "items": [
+      {
+       "text": "겨울 30일",
+       "mark": "✕"
+      },
+      {
+       "text": "여름 15일",
+       "mark": "✕"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": "그 쌀부터\n서둘러"
+    }
+   ]
+  },
+  {
+   "line": "s11-16",
+   "source": "2024년 12월 · 국민콜110 (정부민원안내)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_new_crop",
+     "tag": "갓 찧은 쌀"
+    },
+    {
+     "type": "note",
+     "text": "살 때도\n갓 찧은 쌀"
+    }
+   ]
+  },
+  {
+   "line": "s11-17",
+   "bg": "bg_mart_discount_ko",
+   "source": "2025년 9월 · 매일경제 (다음뉴스)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "할인"
+    },
+    {
+     "type": "stat",
+     "label": "작년 여름 대형마트 할인",
+     "value": "3,000",
+     "unit": "원",
+     "sub": "20kg당"
+    }
+   ]
+  },
+  {
+   "line": "s11-18",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "mart_rice_shelf",
+     "caption": "날짜 좋은 포대",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "할인 소식엔\n날짜 좋은 포대"
+    }
+   ]
+  },
+  {
+   "line": "s12-01",
+   "bg": "bg_mart_aisle_shoppers",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunrye_intro",
+     "name": "오순례 할머니 (가상)",
+     "tag": "다시 마트로"
+    }
+   ]
+  },
+  {
+   "line": "s12-02",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunrye_happy",
+     "name": "오순례 할머니 (가상)",
+     "tag": "이제는 압니다"
+    }
+   ]
+  },
+  {
+   "line": "s12-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_20kg",
+     "tag": "남는데 비싼 쌀"
+    },
+    {
+     "type": "note",
+     "text": "누구 하나의\n욕심 때문만은 아냐"
+    }
+   ]
+  },
+  {
+   "line": "s12-04",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "세 톱니",
+     "items": [
+      {
+       "when": "하나",
+       "text": "넉넉히 사들인 쌀"
+      },
+      {
+       "when": "둘",
+       "text": "줄여 온 논"
+      },
+      {
+       "when": "셋",
+       "text": "법이 된 받침대"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s12-05",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "scene_gears_push_stand"
+    }
+   ]
+  },
+  {
+   "line": "s12-06",
+   "bg": "bg_home_dinner_table",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "brother_farmer",
+     "tag": "남동생 (가상)"
+    },
+    {
+     "type": "note",
+     "text": "동생 말에도\n일리가 있다"
+    }
+   ]
+  },
+  {
+   "line": "s12-07",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "이번엔",
+     "left": {
+      "label": "큰 포대",
+      "value": "내려놓고",
+      "mark": "✕",
+      "asset": "rice_sack_20kg"
+     },
+     "right": {
+      "label": "작은 포대",
+      "value": "집었다",
+      "mark": "✓",
+      "asset": "rice_bag_small_ko"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s12-08",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunrye_happy",
+     "name": "오순례 할머니 (가상)",
+     "tag": "산 날짜 적고"
+    },
+    {
+     "type": "sticker",
+     "asset": "fridge",
+     "tag": "반은 냉장고"
+    }
+   ]
+  },
+  {
+   "line": "s12-09",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "bg_rice_cooker_steam",
+     "label": "갓 지은 밥",
+     "caption": "쌀독 대신 냉장고\n밥 냄새는 그대로",
+     "tag": "▶ 영상"
+    }
+   ]
+  },
+  {
+   "line": "s12-10",
+   "bg": "bg_night_living_room_ko",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunrye_phone",
+     "name": "오순례 할머니 (가상)",
+     "tag": "이번엔 먼저"
+    }
+   ]
+  },
+  {
+   "line": "s12-11",
+   "cards": [
+    {
+     "type": "note",
+     "text": "너도 고생 많다\n농사 잘 지어라"
+    },
+    {
+     "type": "sticker",
+     "asset": "brother_farmer",
+     "tag": "남동생 (가상)"
+    }
+   ]
+  },
+  {
+   "line": "s12-12",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunrye_worried",
+     "name": "오순례 할머니 (가상)",
+     "tag": "그 마음은 그대로"
+    },
+    {
+     "type": "note",
+     "text": "\"쌀 한 포대\n사기 겁나요\""
+    }
+   ]
+  },
+  {
+   "line": "s12-13",
+   "bg": "bg_sunset_paddy",
+   "cards": [
+    {
+     "type": "big",
+     "text": "알고 삽니다",
+     "color": "cyan",
+     "sub": "이제는"
+    }
+   ]
+  },
+  {
+   "line": "s12-14",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_prop_stand",
+     "tag": "버틸 수 있는 높이"
+    },
+    {
+     "type": "note",
+     "text": "짓는 사람도\n먹는 사람도"
+    }
+   ]
+  },
+  {
+   "line": "s12-15",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "rice_bowl_steam",
+     "caption": "오늘 저녁 밥",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s13-01",
+   "bg": "bg_rice_bowl_table",
+   "cards": [
+    {
+     "type": "big",
+     "text": "Q",
+     "color": "yellow",
+     "sub": "오늘의 질문"
+    }
+   ]
+  },
+  {
+   "line": "s13-02",
+   "cards": [
+    {
+     "type": "question",
+     "q": "쌀, 여러분 댁은 어떻게 사세요?",
+     "a": "그래도 큰 포대로 넉넉히 산다",
+     "b": "작은 포대로 자주 산다"
+    }
+   ]
+  },
+  {
+   "line": "s13-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_sack_20kg",
+     "tag": "A"
+    },
+    {
+     "type": "note",
+     "text": "A\n큰 포대로 넉넉히"
+    }
+   ]
+  },
+  {
+   "line": "s13-04",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "rice_bag_small_ko",
+     "tag": "B"
+    },
+    {
+     "type": "note",
+     "text": "B\n작은 포대로 자주"
+    }
+   ]
+  },
+  {
+   "line": "s13-05",
+   "bg": "bg_comment_idea",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "comment_bubbles",
+     "tag": "댓글"
+    },
+    {
+     "type": "note",
+     "text": "댓글에\nA 또는 B"
+    }
+   ]
+  },
+  {
+   "line": "s13-06",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "subscribe_bell",
+     "tag": "구독"
+    },
+    {
+     "type": "note",
+     "text": "구독과\n좋아요"
+    }
+   ]
+  },
+  {
+   "line": "s13-07",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunrye_happy",
+     "name": "오순례 할머니 (가상)",
+     "tag": "고맙습니다"
+    }
+   ]
+  },
+  {
+   "line": "s13-08",
+   "cards": [
+    {
+     "type": "big",
+     "text": "또 만나요",
+     "color": "white",
+     "sub": "다음 이야기에서"
+    }
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "id": "bg_mart_rice_aisle_ko",
+   "kind": "background",
+   "source": "draw",
+   "brief": "lối đi kệ gạo trong siêu thị Hàn Quốc: kệ gỗ/kim loại chất nhiều bao gạo giấy kraft và bao nhựa in bông lúa, biển treo '쌀' lớn, thẻ giá đỏ để trống (không số), sàn sáng, ánh đèn trắng ấm"
+  },
+  {
+   "id": "bg_rice_warehouse",
+   "kind": "background",
+   "source": "stock",
+   "query": "rice sacks stacked warehouse",
+   "brief": "kho lớn chất cao những bao gạo/bao tải xếp chồng ngay ngắn, ánh sáng từ cửa kho; không bảng giá, không chữ lớn",
+   "plain": true
+  },
+  {
+   "id": "bg_mart_aisle_shoppers",
+   "kind": "background",
+   "source": "stock",
+   "query": "supermarket aisle shoppers walking",
+   "brief": "lối đi siêu thị sáng sủa, người mua đẩy xe ở xa/quay lưng, mờ nhẹ; không bảng giá rõ"
+  },
+  {
+   "id": "bg_rice_paddy_golden",
+   "kind": "background",
+   "source": "stock",
+   "query": "golden rice field wind",
+   "brief": "cánh đồng lúa chín vàng lay trong gió, nắng chiều",
+   "plain": true
+  },
+  {
+   "id": "bg_rice_harvest_combine",
+   "kind": "background",
+   "source": "stock",
+   "query": "combine harvester rice field",
+   "brief": "máy gặt đập liên hợp đang gặt lúa chín vàng trên ruộng mùa thu",
+   "plain": true
+  },
+  {
+   "id": "bg_rice_bowl_table",
+   "kind": "background",
+   "source": "stock",
+   "query": "steaming bowl of white rice table",
+   "brief": "bát cơm trắng bốc khói trên bàn ăn gỗ, ánh sáng ấm, cận cảnh",
+   "plain": true
+  },
+  {
+   "id": "bg_home_dinner_table",
+   "kind": "background",
+   "source": "stock",
+   "query": "family dinner table rice side dishes",
+   "brief": "bàn ăn gia đình châu Á: cơm, canh, vài món phụ, đũa thìa, chỉ thấy tay người gắp",
+   "plain": true
+  },
+  {
+   "id": "bg_paddy_aerial",
+   "kind": "background",
+   "source": "stock",
+   "query": "rice paddy fields aerial drone",
+   "brief": "ruộng lúa nhìn từ flycam, ô ruộng xanh/vàng xếp thẳng tắp",
+   "plain": true
+  },
+  {
+   "id": "bg_rice_warehouse_aisle",
+   "kind": "background",
+   "source": "draw",
+   "brief": "lối đi giữa các chồng bao gạo cao trong kho lương thực lớn, ánh đèn kho"
+  },
+  {
+   "id": "bg_forklift_warehouse",
+   "kind": "background",
+   "source": "draw",
+   "brief": "xe nâng chở pallet bao gạo/bao tải vào kho, người lái nhỏ, nhìn xa"
+  },
+  {
+   "id": "bg_price_up_idea",
+   "kind": "background",
+   "source": "draw",
+   "brief": "ý niệm giá tăng: nền kem với mũi tên đỏ lớn đi lên dốc, dưới chân là bao gạo Hàn '쌀' và đồng xu ₩ (không chữ số)"
+  },
+  {
+   "id": "bg_apartment_kitchen_ko",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bếp căn hộ Hàn Quốc của bà 순례: tủ bếp gỗ sáng, nồi cơm điện, cửa sổ nhìn ra khu chung cư, bao gạo nhỏ cạnh tủ lạnh, buổi sáng ấm"
+  },
+  {
+   "id": "bg_korean_village_fields",
+   "kind": "background",
+   "source": "stock",
+   "query": "rural village rice fields mountains",
+   "brief": "làng quê đồng bằng rộng: ruộng lúa phẳng, vài mái nhà thấp và núi thấp phía xa (như vùng Honam Hàn Quốc)",
+   "plain": true
+  },
+  {
+   "id": "bg_rice_mill_factory",
+   "kind": "background",
+   "source": "draw",
+   "brief": "nhà máy xay xát gạo: máy xát, gạo trắng chảy qua máng, bao gạo, người chỉ thấy tay/xa"
+  },
+  {
+   "id": "bg_old_kitchen_ssaldok",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bếp nhà quê Hàn Quốc thập niên 60-70 (부엌): bếp lò đất, nồi gang 가마솥, chum gạo 쌀독 lớn bằng gốm onggi ở góc, cửa gỗ, ánh sáng chiều qua khe"
+  },
+  {
+   "id": "bg_night_living_room_ko",
+   "kind": "background",
+   "source": "draw",
+   "brief": "phòng khách căn hộ Hàn Quốc buổi tối: đèn vàng ấm, sofa, bàn thấp, điện thoại bàn/di động, cửa sổ thấy đèn chung cư"
+  },
+  {
+   "id": "bg_cabbage_field",
+   "kind": "background",
+   "source": "stock",
+   "query": "napa cabbage field harvest",
+   "brief": "ruộng cải thảo bội thu, hàng cải xanh tròn đầy",
+   "plain": true
+  },
+  {
+   "id": "bg_idea_rice_stand",
+   "kind": "background",
+   "source": "draw",
+   "brief": "ý niệm 'bệ đỡ giá gạo': bao gạo Hàn '쌀' đặt trên một bệ/giá đỡ bằng gỗ chắc chắn, nền kem-be, bóng đổ phẳng; không chữ số"
+  },
+  {
+   "id": "bg_farmer_paddy_work",
+   "kind": "background",
+   "source": "stock",
+   "query": "farmer working rice paddy",
+   "brief": "nông dân làm ruộng lúa, nhìn từ sau/xa, đội nón, ruộng nước",
+   "plain": true
+  },
+  {
+   "id": "bg_gears_idea",
+   "kind": "background",
+   "source": "draw",
+   "brief": "ý niệm cơ chế: ba bánh răng lớn màu cam/vàng/đỏ khớp nhau đẩy một bệ gỗ đỡ bao gạo lên cao, nền kem"
+  },
+  {
+   "id": "bg_grain_warehouse_sacks",
+   "kind": "background",
+   "source": "stock",
+   "query": "grain storage warehouse sacks",
+   "brief": "kho dự trữ lương thực khổng lồ, bao tải chất thành núi, góc rộng",
+   "plain": true
+  },
+  {
+   "id": "bg_harvested_paddy",
+   "kind": "background",
+   "source": "draw",
+   "brief": "ruộng lúa đã gặt, gốc rạ và cuộn rơm trắng, trời thu"
+  },
+  {
+   "id": "bg_rain_paddy",
+   "kind": "background",
+   "source": "stock",
+   "query": "heavy rain rice field",
+   "brief": "mưa lớn trút xuống ruộng lúa, mặt nước gợn, trời xám",
+   "plain": true
+  },
+  {
+   "id": "bg_empty_warehouse",
+   "kind": "background",
+   "source": "stock",
+   "query": "empty warehouse interior",
+   "brief": "nhà kho trống rỗng, sàn bê tông, cửa cuốn mở",
+   "plain": true
+  },
+  {
+   "id": "bg_truck_rice_sacks",
+   "kind": "background",
+   "source": "stock",
+   "query": "truck loaded sacks unloading",
+   "brief": "xe tải chở đầy bao gạo/bao tải đang bốc dỡ, nhìn xa",
+   "plain": true
+  },
+  {
+   "id": "bg_soybean_field",
+   "kind": "background",
+   "source": "stock",
+   "query": "soybean field rows",
+   "brief": "ruộng đậu nành xanh mướt, hàng thẳng",
+   "plain": true
+  },
+  {
+   "id": "bg_rice_planting_tractor",
+   "kind": "background",
+   "source": "draw",
+   "brief": "máy cấy lúa chạy trên ruộng nước, cấy hàng mạ xanh"
+  },
+  {
+   "id": "bg_grain_silos",
+   "kind": "background",
+   "source": "stock",
+   "query": "grain silos processing plant",
+   "brief": "cụm silo chứa lương thực bằng kim loại và khu chế biến, trời xanh",
+   "plain": true
+  },
+  {
+   "id": "bg_national_assembly",
+   "kind": "background",
+   "source": "stock",
+   "query": "national assembly building Seoul",
+   "brief": "tòa nhà Quốc hội Hàn Quốc (Yeouido, mái vòm xanh), trời xanh, không người gần",
+   "plain": true
+  },
+  {
+   "id": "bg_law_book_idea",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bàn gỗ với quyển luật dày bìa xanh đậm ghi '양곡관리법', búa thẩm phán, ánh đèn bàn ấm; không chữ số"
+  },
+  {
+   "id": "bg_plenary_hall_ko",
+   "kind": "background",
+   "source": "draw",
+   "brief": "phòng họp toàn thể Quốc hội Hàn Quốc: các hàng ghế hình bán nguyệt, bục chủ tọa, bảng điện tử biểu quyết (chỉ ô màu, không số), người nhỏ không rõ mặt"
+  },
+  {
+   "id": "bg_summer_paddy_green",
+   "kind": "background",
+   "source": "stock",
+   "query": "green rice paddy summer",
+   "brief": "ruộng lúa xanh mùa hè dưới nắng gắt, trời xanh mây trắng",
+   "plain": true
+  },
+  {
+   "id": "bg_office_commuters",
+   "kind": "background",
+   "source": "stock",
+   "query": "office workers commuting city street",
+   "brief": "dòng người đi làm trong thành phố giờ cao điểm, nhìn xa/từ sau",
+   "plain": true
+  },
+  {
+   "id": "bg_ledger_desk",
+   "kind": "background",
+   "source": "stock",
+   "query": "calculator ledger papers desk",
+   "brief": "bàn làm việc với máy tính bỏ túi, sổ sách, hóa đơn, bút; ánh sáng ấm, không số đọc được"
+  },
+  {
+   "id": "bg_balance_idea",
+   "kind": "background",
+   "source": "draw",
+   "brief": "ý niệm công bằng: cân đĩa lớn, một bên bao gạo Hàn '쌀', một bên bát cơm, nền kem-be"
+  },
+  {
+   "id": "bg_cattle_feed",
+   "kind": "background",
+   "source": "stock",
+   "query": "cattle eating feed barn",
+   "brief": "đàn bò ăn thức ăn chăn nuôi trong máng ở chuồng",
+   "plain": true
+  },
+  {
+   "id": "bg_bulk_grain_port",
+   "kind": "background",
+   "source": "stock",
+   "query": "bulk grain ship unloading port",
+   "brief": "cảng: tàu hàng rời bốc dỡ ngũ cốc, cần cẩu, nhìn xa",
+   "plain": true
+  },
+  {
+   "id": "bg_korean_restaurant",
+   "kind": "background",
+   "source": "stock",
+   "query": "korean restaurant interior lunch",
+   "brief": "quán ăn Hàn Quốc buổi trưa đông khách, bàn có bát cơm kim loại và món phụ, người ở xa/không rõ mặt",
+   "plain": true
+  },
+  {
+   "id": "bg_restaurant_kitchen",
+   "kind": "background",
+   "source": "stock",
+   "query": "restaurant kitchen cooking gas flame",
+   "brief": "bếp nhà hàng đang nấu, lửa bếp ga, đầu bếp chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "bg_tokyo_street",
+   "kind": "background",
+   "source": "stock",
+   "query": "tokyo shopping street",
+   "brief": "phố mua sắm Tokyo, biển hiệu Nhật, người đi xa"
+  },
+  {
+   "id": "bg_rice_cooker_steam",
+   "kind": "background",
+   "source": "stock",
+   "query": "rice cooker steam opening",
+   "brief": "nồi cơm điện mở nắp, hơi nước bốc lên, cơm trắng mới chín",
+   "plain": true
+  },
+  {
+   "id": "bg_food_factory_line",
+   "kind": "background",
+   "source": "stock",
+   "query": "food factory production line",
+   "brief": "dây chuyền nhà máy thực phẩm, băng chuyền sản phẩm, công nhân đội mũ chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "bg_tteok_making",
+   "kind": "background",
+   "source": "stock",
+   "query": "rice cake making machine",
+   "brief": "làm bánh gạo (tteok/rice cake): máy ép đẩy ra thanh bánh gạo trắng dài",
+   "plain": true
+  },
+  {
+   "id": "bg_food_bank",
+   "kind": "background",
+   "source": "draw",
+   "brief": "kho từ thiện: thùng/túi lương thực xếp sẵn, tình nguyện viên chỉ thấy tay"
+  },
+  {
+   "id": "bg_mart_small_bags_ko",
+   "kind": "background",
+   "source": "draw",
+   "brief": "kệ siêu thị Hàn Quốc với các túi gạo nhỏ (in '쌀', '4kg' / '10kg' cho phép) và bao lớn, thẻ giá đỏ để trống, ánh sáng sạch"
+  },
+  {
+   "id": "bg_fridge_open",
+   "kind": "background",
+   "source": "stock",
+   "query": "open refrigerator food containers",
+   "brief": "tủ lạnh mở cửa, ánh đèn bên trong, hộp đựng thực phẩm ngăn nắp",
+   "plain": true
+  },
+  {
+   "id": "bg_rice_pouring_jar",
+   "kind": "background",
+   "source": "draw",
+   "brief": "rót gạo trắng vào hũ thủy tinh/hộp kín, chỉ thấy tay"
+  },
+  {
+   "id": "bg_mart_discount_ko",
+   "kind": "background",
+   "source": "draw",
+   "brief": "siêu thị lớn Hàn Quốc với băng rôn đỏ '할인' và '쌀' trên khu bán gạo, bao gạo chất thành tháp; không chữ số"
+  },
+  {
+   "id": "bg_sunset_paddy",
+   "kind": "background",
+   "source": "stock",
+   "query": "sunset over rice fields",
+   "brief": "hoàng hôn trên cánh đồng lúa, bầu trời cam tím, mặt nước phản chiếu",
+   "plain": true
+  },
+  {
+   "id": "bg_comment_idea",
+   "kind": "background",
+   "source": "draw",
+   "brief": "nền ý niệm: nhiều bong bóng bình luận màu vàng/xanh/trắng, chữ 'A' và 'B' lớn trong hai bong bóng, nền kem"
+  },
+  {
+   "id": "char_sunrye_intro",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 오순례 72 tuổi (xem characters.look): tóc bạc ngắn uốn nhẹ, kính gọng mảnh, cardigan nâu đất, áo trong kem, quần vải xám; đứng thẳng, xách túi đi chợ vải kẻ ô, mỉm cười hiền, nhìn về phía người xem"
+  },
+  {
+   "id": "char_sunrye_worried",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 오순례 72 tuổi (xem characters.look): tóc bạc ngắn uốn nhẹ, kính gọng mảnh, cardigan nâu đất, áo trong kem, quần vải xám; đứng trước kệ, một tay chạm cằm, lông mày nhướng, miệng mím xuống, lo lắng"
+  },
+  {
+   "id": "char_sunrye_phone",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 오순례 72 tuổi (xem characters.look): tóc bạc ngắn uốn nhẹ, kính gọng mảnh, cardigan nâu đất, áo trong kem, quần vải xám; ngồi/đứng nghe điện thoại di động áp tai, nét mặt suy tư rồi dịu lại"
+  },
+  {
+   "id": "char_sunrye_happy",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 오순례 72 tuổi (xem characters.look): tóc bạc ngắn uốn nhẹ, kính gọng mảnh, cardigan nâu đất, áo trong kem, quần vải xám; ôm một túi gạo nhỏ trước ngực, cười tươi, ánh mắt yên tâm"
+  },
+  {
+   "id": "rice_sack_20kg",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bao gạo Hàn Quốc 20kg giấy kraft trắng ngà, in bông lúa vàng và chữ '쌀' lớn, '20kg' nhỏ ở góc; đứng thẳng"
+  },
+  {
+   "id": "price_tag_won",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thẻ giá siêu thị Hàn Quốc màu đỏ-vàng, chỉ có ký hiệu '₩' lớn, không chữ số"
+  },
+  {
+   "id": "rice_bowl_steam",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "bowl of steamed white rice",
+   "brief": "bát cơm trắng bốc khói trên bàn gỗ, cận cảnh, không chữ",
+   "plain": true
+  },
+  {
+   "id": "sujeo_spoon_chopsticks",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bộ thìa đũa inox dẹt kiểu Hàn (수저) đặt chéo nhau"
+  },
+  {
+   "id": "rice_sacks_stack",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "stack of rice sacks isolated",
+   "brief": "chồng bao tải gạo trắng xếp cao, không nhãn chữ số",
+   "plain": true
+  },
+  {
+   "id": "scene_gov_buys_rice",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "minh họa: tòa nhà chính phủ Hàn Quốc kiểu đơn giản (biển '정부'), đôi tay lớn bê các bao gạo '쌀' từ chợ vào nhà kho; nền trời xanh nhạt, không chữ số"
+  },
+  {
+   "id": "mart_rice_shelf",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "kệ siêu thị bày nhiều bao gạo, không bảng giá đọc được"
+  },
+  {
+   "id": "empty_wallet",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "empty open wallet",
+   "brief": "chiếc ví da mở ra trống rỗng",
+   "plain": true
+  },
+  {
+   "id": "rice_ear",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "ripe rice ear stalk isolated",
+   "brief": "bó bông lúa chín vàng, cận cảnh, nền trắng",
+   "plain": true
+  },
+  {
+   "id": "rice_bowl",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "bowl of white rice isolated",
+   "brief": "bát cơm trắng đầy, nhìn nghiêng, nền trắng",
+   "plain": true
+  },
+  {
+   "id": "polaroid_1995_family_meal",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "mâm cơm gia đình Hàn Quốc giữa thập niên 90: bàn thấp, nhiều bát cơm đầy vun, canh, kim chi, tivi đời cũ phía sau; người chỉ thấy tay"
+  },
+  {
+   "id": "rice_bowl_half",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bát cơm bị cắt đôi theo chiều dọc, chỉ còn một nửa, đường cắt rõ"
+  },
+  {
+   "id": "kitchen_scale_rice",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "cân bếp nhỏ màu trắng, trên đĩa là một nhúm gạo trắng; màn hình cân để trống"
+  },
+  {
+   "id": "gonggibap_bowl",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bát cơm inox có nắp kiểu quán ăn Hàn (공깃밥), nắp hé mở thấy cơm trắng"
+  },
+  {
+   "id": "rice_warehouse_inside",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "inside rice storage warehouse",
+   "brief": "bên trong kho lương thực lớn, bao gạo chất thành khối"
+  },
+  {
+   "id": "rice_sack_pile_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "núi bao gạo Hàn Quốc in chữ '쌀' và bông lúa, xếp chồng hình kim tự tháp"
+  },
+  {
+   "id": "rice_sack_new_crop",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bao gạo mới Hàn Quốc in chữ '햅쌀' xanh lá, bông lúa tươi"
+  },
+  {
+   "id": "price_up_arrow",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "mũi tên đỏ to đi lên dốc, dày, viền đậm"
+  },
+  {
+   "id": "gamani_straw_sack",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bao gạo truyền thống Hàn (가마니) đan bằng rơm, buộc dây, căng tròn"
+  },
+  {
+   "id": "magnifier",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "magnifying glass isolated",
+   "brief": "kính lúp cán gỗ",
+   "plain": true
+  },
+  {
+   "id": "polaroid_sunrye_portrait",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "ảnh chân dung bà 순례 (xem characters.look) ngồi trong bếp căn hộ, mỉm cười, ánh sáng ấm"
+  },
+  {
+   "id": "puzzle_pieces",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "jigsaw puzzle pieces isolated",
+   "brief": "vài mảnh ghép xếp hình ghép lại với nhau",
+   "plain": true
+  },
+  {
+   "id": "korea_map_honam",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bản đồ Hàn Quốc giản lược, vùng tây nam (Honam) tô vàng, có chữ '호남' và biểu tượng bông lúa"
+  },
+  {
+   "id": "polaroid_straw_sacks_yard",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "sân nhà nông thôn Hàn Quốc thập niên 60, mái ngói/rơm, các bao rơm 볏가마니 chất đống sau vụ gặt, trẻ con chạy xa"
+  },
+  {
+   "id": "onggi_rice_jar",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "chum gốm onggi nâu đen Hàn Quốc có nắp"
+  },
+  {
+   "id": "scene_mother_scooping_rice",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "bếp quê Hàn xưa: người mẹ mặc hanbok lao động dùng gáo bầu (바가지) múc gạo từ chum 쌀독; cô bé 순례 tóc tết đứng bên nhìn; ánh sáng ấm"
+  },
+  {
+   "id": "polaroid_old_rice_shop",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "cửa hàng gạo Hàn Quốc thập niên 70 (biển '쌀가게'), bao gạo và đấu đong bằng gỗ trước cửa"
+  },
+  {
+   "id": "two_rice_bowls",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hai bát cơm nhỏ đặt cạnh nhau"
+  },
+  {
+   "id": "bread_slices",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "bread slices isolated",
+   "brief": "vài lát bánh mì sandwich"
+  },
+  {
+   "id": "tteok_plate",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "đĩa bánh gạo Hàn Quốc (떡) nhiều màu: trắng, hồng, xanh ngải"
+  },
+  {
+   "id": "rice_bowl_small",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "small bowl half rice",
+   "brief": "bát nhỏ chỉ có nửa bát cơm",
+   "plain": true
+  },
+  {
+   "id": "polaroid_brother_paddy",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "em trai của bà 순례 (nhân vật hư cấu, ~65 tuổi, áo bảo hộ xanh, mũ lưỡi trai) đứng giữa ruộng lúa vàng, nhìn từ sau-nghiêng"
+  },
+  {
+   "id": "brother_farmer",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "em trai bà 순례 (hư cấu, ~65 tuổi, da rám nắng, mũ lưỡi trai, áo bảo hộ xanh) nửa người, cầm điện thoại, cười hiền"
+  },
+  {
+   "id": "name_tag_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thẻ tên trắng viền đỏ chữ '이름' với dòng trống"
+  },
+  {
+   "id": "napa_cabbage",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "napa cabbage isolated",
+   "brief": "cây cải thảo tươi nguyên cây",
+   "plain": true
+  },
+  {
+   "id": "price_down_arrow",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "mũi tên xanh dương to đi xuống, dày, viền đậm"
+  },
+  {
+   "id": "scene_rice_on_stand",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "minh họa ý niệm 'bệ đỡ giá gạo': biển giá '쌀값' (không số) nằm trên một bệ gỗ chắc; bên dưới là chồng bao gạo do bàn tay chính phủ kê vào; nền kem"
+  },
+  {
+   "id": "gov_building_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tòa nhà chính phủ Hàn đơn giản, cột trắng, biển '정부', cờ Hàn Quốc"
+  },
+  {
+   "id": "farmer_paddy_back",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "farmer rice field from behind",
+   "brief": "nông dân đội nón đứng giữa ruộng lúa, nhìn từ sau",
+   "plain": true
+  },
+  {
+   "id": "rice_prop_stand",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bệ đỡ (받침대) bằng gỗ như con đội, trên đặt bao gạo '쌀'; biểu tượng 'bệ đỡ giá gạo'"
+  },
+  {
+   "id": "shopping_basket",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "giỏ mua hàng siêu thị bằng nhựa đỏ"
+  },
+  {
+   "id": "gears_three",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "ba bánh răng ăn khớp màu cam, vàng, đỏ"
+  },
+  {
+   "id": "farmer_hands_rice",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "farmer hands holding rice grains",
+   "brief": "đôi tay nông dân nâng nắm thóc/gạo, cận cảnh",
+   "plain": true
+  },
+  {
+   "id": "pushpin",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "red pushpin isolated",
+   "brief": "đinh ghim đỏ"
+  },
+  {
+   "id": "rain_cloud_icon",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "đám mây xám đổ mưa to và mặt trời gay gắt cạnh nhau"
+  },
+  {
+   "id": "rice_pest_bug",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "con rầy nâu hại lúa phóng to trên cọng lúa, kiểu minh họa"
+  },
+  {
+   "id": "rice_sack_empty",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bao gạo '쌀' xẹp lép, rỗng, nhăn nhúm"
+  },
+  {
+   "id": "cargo_truck",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "cargo truck isolated side view",
+   "brief": "xe tải chở hàng nhìn ngang",
+   "plain": true
+  },
+  {
+   "id": "stamp_boryu",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "con dấu tròn đỏ chữ '보류'"
+  },
+  {
+   "id": "rice_seedlings",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bó mạ lúa xanh có rễ"
+  },
+  {
+   "id": "soybean_pods",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "soybean pods isolated",
+   "brief": "chùm quả đậu nành xanh",
+   "plain": true
+  },
+  {
+   "id": "won_notes_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "xấp tiền giấy won Hàn Quốc kiểu minh họa (chỉ ký hiệu ₩, không mệnh giá)"
+  },
+  {
+   "id": "rice_paddy_icon",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "một ô ruộng lúa xanh hình chữ nhật nhìn từ trên, bờ ruộng nâu"
+  },
+  {
+   "id": "law_book_yanggok",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "quyển luật dày bìa xanh đậm ghi '양곡관리법'"
+  },
+  {
+   "id": "gavel",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "wooden gavel isolated",
+   "brief": "búa thẩm phán gỗ và đế",
+   "plain": true
+  },
+  {
+   "id": "stamp_veto",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "con dấu đỏ lớn chữ '거부권' đóng lên tờ giấy"
+  },
+  {
+   "id": "bottomless_jar",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "chum gốm onggi thủng đáy, nước và đồng xu ₩ chảy ra dưới đáy (thành ngữ 밑 빠진 독)"
+  },
+  {
+   "id": "vote_button_yes",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "nút biểu quyết tròn màu xanh lá chữ '찬성'"
+  },
+  {
+   "id": "calendar_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tờ lịch treo tường Hàn Quốc, các ô ngày để trống, một ô khoanh đỏ (không chữ số)"
+  },
+  {
+   "id": "rice_wholesale_sacks",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "rice wholesale sacks pallets",
+   "brief": "chợ đầu mối/kho bán buôn gạo: bao gạo chất trên pallet, người ở xa"
+  },
+  {
+   "id": "rice_ear_drawn",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bông lúa vàng trĩu hạt kiểu minh họa phẳng"
+  },
+  {
+   "id": "office_briefcase",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "cặp công sở da nâu"
+  },
+  {
+   "id": "calculator_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "máy tính bỏ túi, màn hình trống, nút bấm màu"
+  },
+  {
+   "id": "ledger_book",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "ledger book open isolated",
+   "brief": "sổ sách kế toán bìa cứng mở ra"
+  },
+  {
+   "id": "balance_scale",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "brass balance scale isolated",
+   "brief": "cân đĩa hai bên bằng đồng kiểu cổ",
+   "plain": true
+  },
+  {
+   "id": "ballot_box_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thùng phiếu Hàn Quốc trong suốt có chữ '투표함', phiếu bỏ vào"
+  },
+  {
+   "id": "report_document_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tập tài liệu báo cáo bìa xanh ghi '농식품부 자료'"
+  },
+  {
+   "id": "globe_grain",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "quả địa cầu xanh với bông lúa vòng quanh (biểu tượng lương thực thế giới, không logo)"
+  },
+  {
+   "id": "cargo_ship_rice",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tàu chở hàng rời nhìn ngang, khoang chứa đầy hạt gạo"
+  },
+  {
+   "id": "tariff_gate",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thanh chắn barie đỏ-trắng hạ xuống, biển '관세'"
+  },
+  {
+   "id": "rice_scoop_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "muỗng xới cơm (주걱) với một miếng cơm trắng"
+  },
+  {
+   "id": "restaurant_sign_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "biển quán ăn Hàn Quốc nhỏ chữ '식당', mái hiên đỏ"
+  },
+  {
+   "id": "podium_mic",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "podium microphone isolated",
+   "brief": "bục phát biểu có micro",
+   "plain": true
+  },
+  {
+   "id": "japan_rice_bag",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bao gạo Nhật in chữ '米' và 'お米', hình bông lúa, kiểu Nhật"
+  },
+  {
+   "id": "tax_notice_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "phong bì thông báo thuế Hàn Quốc chữ '세금'"
+  },
+  {
+   "id": "korean_meal_table",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "asian home meal rice side dishes top view",
+   "brief": "bữa cơm gia đình châu Á với bát cơm, canh, món phụ, nhìn từ trên"
+  },
+  {
+   "id": "factory_icon",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "nhà máy thực phẩm nhỏ có ống khói, biểu tượng bông lúa trên mái"
+  },
+  {
+   "id": "rice_sack_welfare",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bao gạo Hàn Quốc in chữ '복지용 쌀', hình trái tim nhỏ"
+  },
+  {
+   "id": "smartphone",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "điện thoại thông minh màn hình tối"
+  },
+  {
+   "id": "rice_bag_small_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "túi gạo nhỏ Hàn Quốc (in '쌀', '4kg' nhỏ), có quai xách, cùng kiểu với bao 20kg nhưng nhỏ"
+  },
+  {
+   "id": "rice_grains",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "pile of white rice grains",
+   "brief": "đống gạo trắng mới xát, cận cảnh",
+   "plain": true
+  },
+  {
+   "id": "fridge",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "refrigerator isolated",
+   "brief": "tủ lạnh hai cửa màu bạc",
+   "plain": true
+  },
+  {
+   "id": "thermometer_cold",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "nhiệt kế xanh dương có bông tuyết (không chữ số)"
+  },
+  {
+   "id": "scene_gears_push_stand",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "ba bánh răng ghi '사들인 쌀', '줄인 논', '법' cùng quay, đẩy bệ đỡ bao gạo '쌀' lên cao; bà 순례 nhỏ đứng nhìn bên cạnh (xem characters.look)"
+  },
+  {
+   "id": "comment_bubbles",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "ba bong bóng bình luận chồng nhau, vàng-trắng-xanh, có chữ 'A', 'B'"
+  },
+  {
+   "id": "subscribe_bell",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "nút đỏ chữ '구독' và chuông thông báo vàng"
+  },
+  {
+   "id": "thumb_rice_sack",
+   "kind": "thumb",
+   "source": "draw",
+   "brief": "Một cảnh liền duy nhất, ánh nắng ấm buổi chiều trong một siêu thị Hàn Quốc sáng sủa: nhân vật chính là MỘT bao gạo 20kg (쌀 포대) bằng giấy kraft trắng ngà, in hình bông lúa vàng và ruộng xanh, đứng thẳng, to chiếm hơn 1/3 khung hình, đặt giữa-phải trên kệ gỗ. Cắm trên bao là một thẻ giá đỏ rất to (không có chữ số). Bên trái, bàn tay một bà cụ (tay áo cardigan nâu đất) vừa chạm vào miệng bao, như đang cân nhắc; chỉ thấy tay, không thấy mặt buồn. Nền mờ phía sau: cửa kính nhìn ra cánh đồng lúa vàng và một dãy nhà kho lớn chất đầy bao gạo. Không chia đôi trước/sau, không ảnh ghép, không mũi tên. Màu bão hòa, tương phản mạnh, dễ nhận ra ở cỡ 160px, không có chữ.",
+   "size": "1280x450"
+  }
+ ]
+}

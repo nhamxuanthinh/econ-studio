@@ -1,0 +1,2155 @@
+{
+ "format": "single",
+ "coined_term": "바닥값",
+ "characters": [
+  {
+   "id": "jeongok",
+   "name": "박정옥 할머니",
+   "fictional": true,
+   "age": 72,
+   "look": "đồ vẽ: bà cụ Hàn 72 tuổi, tóc bạc ngắn uốn nhẹ, áo khoác chần bông màu đỏ đô, khăn len kem quàng cổ, đeo kính gọng tròn, xách túi đi chợ vải hoa"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s01",
+   "kind": "hook",
+   "chapter": "많이 거둬도 비싼 김",
+   "lines": [
+    {
+     "id": "s01-01",
+     "text": "마른김 10장에 1,515원.",
+     "tts": "마른김 열 장에 천오백십오 원.",
+     "vi": "10 lá rong biển khô: 1.515 won.",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s01-02",
+     "text": "올해 1월 하순, 사상 처음 1,500원을 넘은 값입니다.",
+     "tts": "올해 일월 하순, 사상 처음 천오백 원을 넘은 값입니다.",
+     "vi": "Cuối tháng 1 năm nay, lần đầu tiên trong lịch sử vượt 1.500 won.",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s01-03",
+     "text": "그런데 바로 작년, 김 수출은 역대 최대였어요.",
+     "vi": "Thế mà ngay năm ngoái, xuất khẩu rong biển đạt kỷ lục.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s01-04",
+     "text": "작년 한 해에만 11억 달러 넘게 팔았습니다.",
+     "tts": "작년 한 해에만 십일억 달러 넘게 팔았습니다.",
+     "vi": "Riêng năm ngoái đã bán ra hơn 1,1 tỷ USD.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s01-05",
+     "text": "우리 돈으로 약 1조 6천억 원입니다.",
+     "tts": "우리 돈으로 약 일조 육천억 원입니다.",
+     "vi": "Tính ra tiền Hàn khoảng 1.600 tỷ won.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s01-06",
+     "text": "바다에서 거둔 김도 1년 새 30% 넘게 늘었고요.",
+     "tts": "바다에서 거둔 김도 일 년 새 삼십 퍼센트 넘게 늘었고요.",
+     "vi": "Lượng rong thu hoạch từ biển cũng tăng hơn 30% trong một năm.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s01-07",
+     "text": "많이 거두고 많이 팔았는데, 우리 밥상 김은 제일 비싸졌습니다.",
+     "vi": "Thu nhiều, bán nhiều, vậy mà rong trên mâm cơm nhà mình lại đắt nhất từ trước tới nay.",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s01-08",
+     "text": "2024년 초보다 거의 50% 오른 값이에요.",
+     "tts": "이천이십사 년 초보다 거의 오십 퍼센트 오른 값이에요.",
+     "vi": "Đắt hơn gần 50% so với đầu năm 2024.",
+     "facts": [
+      "f03"
+     ]
+    },
+    {
+     "id": "s01-09",
+     "text": "그리고 지금까지 거의 내려오지 않았습니다.",
+     "vi": "Và đến giờ gần như vẫn chưa hạ xuống.",
+     "facts": [
+      "f46"
+     ]
+    },
+    {
+     "id": "s01-10",
+     "text": "\"이제 김도 아껴 먹어요.\"",
+     "vi": "\"Giờ đến rong biển cũng phải ăn dè.\"",
+     "facts": []
+    },
+    {
+     "id": "s01-11",
+     "text": "\"손주 김밥 싸 줄 때나 한 봉지 뜯지요.\"",
+     "vi": "\"Chỉ khi cuốn kimbap cho cháu mới bóc một gói.\"",
+     "facts": []
+    },
+    {
+     "id": "s01-12",
+     "text": "대체 왜, 많이 거두는데 김값은 안 내려오는 걸까요?",
+     "vi": "Rốt cuộc tại sao thu hoạch nhiều mà giá rong biển không xuống?",
+     "facts": []
+    },
+    {
+     "id": "s01-13",
+     "text": "흔히들 수출 탓이라고 하시죠. 외국에서 다 사 간다고요.",
+     "vi": "Người ta hay nói tại xuất khẩu, nước ngoài mua hết.",
+     "facts": []
+    },
+    {
+     "id": "s01-14",
+     "text": "맞는 말이에요. 그런데 절반만 맞습니다.",
+     "vi": "Đúng đấy. Nhưng chỉ đúng một nửa.",
+     "facts": []
+    },
+    {
+     "id": "s01-15",
+     "text": "남은 절반이 무엇인지, 오늘 차례로 짚어보겠습니다.",
+     "vi": "Nửa còn lại là gì, hôm nay ta sẽ lần lượt xem.",
+     "facts": []
+    },
+    {
+     "id": "s01-16",
+     "text": "기름 바르고 소금 뿌려 한 장씩 굽던 그 김, 기억하시죠?",
+     "vi": "Còn nhớ những lá rong quét dầu, rắc muối, nướng từng lá ngày xưa chứ?",
+     "facts": []
+    },
+    {
+     "id": "s01-17",
+     "text": "끝에선 댁 찬장의 김이 묵은 김인지, 색 하나로 가려내는 법도 알려 드릴게요.",
+     "vi": "Cuối video, tôi sẽ chỉ cách nhìn màu để biết rong trong tủ nhà mình đã cũ chưa.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "context",
+   "chapter": "이상한 일 세 가지",
+   "lines": [
+    {
+     "id": "s02-01",
+     "text": "먼저 이상한 일 세 가지부터 보시죠.",
+     "vi": "Trước hết hãy xem ba chuyện lạ.",
+     "facts": []
+    },
+    {
+     "id": "s02-02",
+     "text": "첫 번째는 바닷가에서 벌어졌습니다.",
+     "vi": "Chuyện thứ nhất xảy ra ở vùng biển.",
+     "facts": []
+    },
+    {
+     "id": "s02-03",
+     "text": "작년 1월, 산지 위판장에서 물김이 버려졌어요.",
+     "tts": "작년 일월, 산지 위판장에서 물김이 버려졌어요.",
+     "vi": "Tháng 1 năm ngoái, rong tươi bị đổ bỏ ở các chợ đấu giá vùng sản xuất.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s02-04",
+     "text": "물김은 김을 말리기 전, 바다에서 막 건진 생김입니다.",
+     "vi": "'Mulgim' là rong tươi vừa vớt từ biển, trước khi phơi khô.",
+     "facts": []
+    },
+    {
+     "id": "s02-05",
+     "text": "한 달 동안 버려진 양이 5,989톤.",
+     "tts": "한 달 동안 버려진 양이 오천구백팔십구 톤.",
+     "vi": "Lượng bị đổ trong một tháng: 5.989 tấn.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s02-06",
+     "text": "120kg 포대로 치면 약 5만 포대예요.",
+     "tts": "백이십 킬로그램 포대로 치면 약 오만 포대예요.",
+     "vi": "Quy ra bao 120kg là khoảng 5 vạn bao.",
+     "facts": [
+      "f56",
+      "f19"
+     ]
+    },
+    {
+     "id": "s02-07",
+     "text": "값도 무너졌습니다. 물김 1kg이 874원, 45%나 떨어졌어요.",
+     "tts": "값도 무너졌습니다. 물김 일 킬로그램이 팔백칠십사 원, 사십오 퍼센트나 떨어졌어요.",
+     "vi": "Giá cũng sụp: 1kg rong tươi còn 874 won, giảm tới 45%.",
+     "facts": [
+      "f14"
+     ]
+    },
+    {
+     "id": "s02-08",
+     "text": "그런데 같은 달, 마른김 도매값은 오히려 뛰었습니다.",
+     "vi": "Thế mà cùng tháng đó, giá bán buôn rong khô lại tăng vọt.",
+     "facts": [
+      "f15"
+     ]
+    },
+    {
+     "id": "s02-09",
+     "text": "1년 전 같은 달엔 100장 한 속에 6,649원이던 것이",
+     "tts": "일 년 전 같은 달엔 백 장 한 속에 육천육백사십구 원이던 것이",
+     "vi": "Cùng tháng năm trước, một bó 100 lá là 6.649 won,",
+     "facts": [
+      "f15"
+     ]
+    },
+    {
+     "id": "s02-10",
+     "text": "1만 2,023원, 두 배 가까이 됐어요.",
+     "tts": "만 이천이십삼 원, 두 배 가까이 됐어요.",
+     "vi": "thành 12.023 won, gần gấp đôi.",
+     "facts": [
+      "f15"
+     ]
+    },
+    {
+     "id": "s02-11",
+     "text": "바다에선 남아서 버리는데, 가게에선 비싸진 겁니다.",
+     "vi": "Ngoài biển thừa đến phải đổ, trong cửa hàng lại đắt lên.",
+     "facts": []
+    },
+    {
+     "id": "s02-12",
+     "text": "두 번째 이상한 일은 바다 건너 일본입니다.",
+     "vi": "Chuyện lạ thứ hai ở bên kia biển, Nhật Bản.",
+     "facts": []
+    },
+    {
+     "id": "s02-13",
+     "text": "주먹밥과 초밥에 김을 두르는 일본도 원래 김을 많이 기르는 나라예요.",
+     "vi": "Nhật vốn là nước nuôi rong biển nhiều.",
+     "facts": []
+    },
+    {
+     "id": "s02-14",
+     "text": "그런데 일본의 2024년도 김 생산이 약 59억 4천만 장.",
+     "tts": "그런데 일본의 이천이십사 년도 김 생산이 약 오십구억 사천만 장.",
+     "vi": "Nhưng sản lượng rong của Nhật năm tài khóa 2024 chỉ khoảng 5,94 tỷ lá.",
+     "facts": [
+      "f57",
+      "f25"
+     ]
+    },
+    {
+     "id": "s02-15",
+     "text": "2001년도의 절반 수준으로 줄었습니다.",
+     "tts": "이천일 년도의 절반 수준으로 줄었습니다.",
+     "vi": "Giảm còn khoảng một nửa so với năm 2001.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s02-16",
+     "text": "반대로 우리는 작년에 김 107억 장을 수출했어요.",
+     "tts": "반대로 우리는 작년에 김 백칠억 장을 수출했어요.",
+     "vi": "Ngược lại, năm ngoái ta xuất khẩu 10,7 tỷ lá rong.",
+     "facts": [
+      "f08"
+     ]
+    },
+    {
+     "id": "s02-17",
+     "text": "하루에 약 2,930만 장이 바다를 건너간 셈입니다.",
+     "tts": "하루에 약 이천구백삼십만 장이 바다를 건너간 셈입니다.",
+     "vi": "Tức là mỗi ngày khoảng 29,3 triệu lá vượt biển.",
+     "facts": [
+      "f55"
+     ]
+    },
+    {
+     "id": "s02-18",
+     "text": "일본이 1년 내내 기른 김의 약 1.8배를, 우리가 내다 판 거예요.",
+     "tts": "일본이 일 년 내내 기른 김의 약 일 점 팔 배를, 우리가 내다 판 거예요.",
+     "vi": "Ta bán ra khoảng 1,8 lần lượng rong Nhật nuôi được cả năm.",
+     "facts": [
+      "f58"
+     ]
+    },
+    {
+     "id": "s02-19",
+     "text": "세 번째는 수출되는 김의 모양입니다.",
+     "vi": "Chuyện thứ ba là dạng rong được xuất khẩu.",
+     "facts": []
+    },
+    {
+     "id": "s02-20",
+     "text": "예전엔 기름 발라 구운 조미김이 수출의 주인공이었죠.",
+     "vi": "Trước đây, rong tẩm gia vị nướng sẵn là nhân vật chính của xuất khẩu.",
+     "facts": []
+    },
+    {
+     "id": "s02-21",
+     "text": "그런데 작년 1월부터 9월까지, 마른김 수출이 1만 4,874톤.",
+     "tts": "그런데 작년 일월부터 구월까지, 마른김 수출이 만 사천팔백칠십사 톤.",
+     "vi": "Nhưng từ tháng 1 đến tháng 9 năm ngoái, xuất khẩu rong khô đạt 14.874 tấn.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s02-22",
+     "text": "처음으로 조미김을 앞질렀습니다.",
+     "vi": "Lần đầu tiên vượt rong tẩm gia vị.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s02-23",
+     "text": "바로 우리가 사다 굽고, 김밥 싸는 그 마른김이에요.",
+     "vi": "Chính là loại rong khô ta mua về nướng, cuốn kimbap.",
+     "facts": []
+    },
+    {
+     "id": "s02-24",
+     "text": "남아서 버리는데 비싸고, 남의 나라 김은 줄고,",
+     "vi": "Thừa phải đổ mà vẫn đắt, rong nước người ta thì giảm,",
+     "facts": []
+    },
+    {
+     "id": "s02-25",
+     "text": "우리 마른김은 바다를 건너갑니다.",
+     "vi": "còn rong khô của ta thì vượt biển ra đi.",
+     "facts": []
+    },
+    {
+     "id": "s02-26",
+     "text": "이 세 가지가 오늘 이야기의 실마리입니다.",
+     "vi": "Ba điều này là đầu mối của câu chuyện hôm nay.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "character",
+   "chapter": "정옥 할머니의 김",
+   "lines": [
+    {
+     "id": "s03-01",
+     "text": "여기서 한 분을 소개하겠습니다.",
+     "vi": "Xin giới thiệu một người.",
+     "facts": []
+    },
+    {
+     "id": "s03-02",
+     "text": "박정옥 할머니, 올해 일흔둘이에요.",
+     "vi": "Bà Park Jeong-ok, năm nay 72 tuổi.",
+     "facts": []
+    },
+    {
+     "id": "s03-03",
+     "text": "여러 사례를 모아 만든 가상의 인물입니다.",
+     "vi": "Đây là nhân vật hư cấu, ghép từ nhiều trường hợp.",
+     "facts": []
+    },
+    {
+     "id": "s03-04",
+     "text": "정옥 할머니는 바닷가 마을에서 자랐어요.",
+     "vi": "Bà Jeong-ok lớn lên ở một làng ven biển.",
+     "facts": []
+    },
+    {
+     "id": "s03-05",
+     "text": "겨울이면 어머니가 시장에서 생김을 한 톳씩 사 오셨죠.",
+     "vi": "Mùa đông, mẹ bà mua rong từ chợ về từng xấp.",
+     "facts": []
+    },
+    {
+     "id": "s03-06",
+     "text": "저녁상 차리기 전, 부엌엔 고소한 냄새가 퍼졌습니다.",
+     "vi": "Trước bữa tối, mùi thơm bùi lan khắp bếp.",
+     "facts": []
+    },
+    {
+     "id": "s03-07",
+     "text": "붓으로 들기름을 바르고, 소금을 솔솔 뿌리고,",
+     "vi": "Lấy chổi quét dầu tía tô, rắc chút muối,",
+     "facts": []
+    },
+    {
+     "id": "s03-08",
+     "text": "석쇠에 한 장씩 올려 연탄불에 구웠어요.",
+     "vi": "đặt từng lá lên vỉ, nướng trên bếp than tổ ong.",
+     "facts": []
+    },
+    {
+     "id": "s03-09",
+     "text": "파랗게 변하는 순간 얼른 뒤집어야 했죠.",
+     "vi": "Phải lật ngay khi lá chuyển màu xanh.",
+     "facts": []
+    },
+    {
+     "id": "s03-10",
+     "text": "1990년대까지만 해도 대부분의 집이 이렇게 김을 구웠습니다.",
+     "tts": "천구백구십 년대까지만 해도 대부분의 집이 이렇게 김을 구웠습니다.",
+     "vi": "Đến thập niên 1990, hầu hết các nhà đều nướng rong như vậy.",
+     "facts": [
+      "f69"
+     ]
+    },
+    {
+     "id": "s03-11",
+     "text": "기억하시는 분이 많을 겁니다.",
+     "vi": "Chắc nhiều quý vị còn nhớ.",
+     "facts": []
+    },
+    {
+     "id": "s03-12",
+     "text": "한 가지 옛이야기도 전해집니다.",
+     "vi": "Còn có một giai thoại xưa được truyền lại.",
+     "facts": []
+    },
+    {
+     "id": "s03-13",
+     "text": "조선의 인조 임금이 이 검은 바다풀을 맛보고,",
+     "vi": "Vua Injo thời Joseon nếm loại rong đen này,",
+     "facts": []
+    },
+    {
+     "id": "s03-14",
+     "text": "만든 사람의 성을 따 '김'이라 불렀다는 이야기예요.",
+     "vi": "rồi gọi là 'gim' theo họ người làm ra nó — chuyện kể là vậy.",
+     "facts": []
+    },
+    {
+     "id": "s03-15",
+     "text": "어디까지나 전해지는 이야기입니다.",
+     "vi": "Đó chỉ là chuyện truyền miệng.",
+     "facts": []
+    },
+    {
+     "id": "s03-16",
+     "text": "지금 정옥 할머니는 할아버지와 둘이 삽니다.",
+     "vi": "Giờ bà Jeong-ok sống hai ông bà với nhau.",
+     "facts": []
+    },
+    {
+     "id": "s03-17",
+     "text": "김은 여전히 사계절 밥상에 오르고요.",
+     "vi": "Rong biển vẫn có trên mâm cơm quanh năm.",
+     "facts": []
+    },
+    {
+     "id": "s03-18",
+     "text": "손주들이 오는 주말엔 김밥을 쌉니다.",
+     "vi": "Cuối tuần các cháu tới thì bà cuốn kimbap.",
+     "facts": []
+    },
+    {
+     "id": "s03-19",
+     "text": "그런데 지난겨울, 마트 김 진열대 앞에서 멈춰 섰어요.",
+     "vi": "Nhưng mùa đông vừa rồi, bà khựng lại trước quầy rong biển ở siêu thị.",
+     "facts": []
+    },
+    {
+     "id": "s03-20",
+     "text": "마른김 열 장에 1,515원.",
+     "tts": "마른김 열 장에 천오백십오 원.",
+     "vi": "Mười lá rong khô: 1.515 won.",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s03-21",
+     "text": "한 장에 150원이 넘게 드는 셈이에요.",
+     "tts": "한 장에 백오십 원이 넘게 드는 셈이에요.",
+     "vi": "Tính ra hơn 150 won một lá.",
+     "facts": [
+      "f51"
+     ]
+    },
+    {
+     "id": "s03-22",
+     "text": "100장 한 속이면 약 1만 5천 원어치입니다.",
+     "tts": "백 장 한 속이면 약 만 오천 원어치입니다.",
+     "vi": "Một bó 100 lá thì khoảng 15.000 won.",
+     "facts": [
+      "f52"
+     ]
+    },
+    {
+     "id": "s03-23",
+     "text": "옆 칸엔 조미김 도시락김이 한 줄로 걸려 있었죠.",
+     "vi": "Ngăn bên cạnh treo một dãy rong tẩm gói nhỏ.",
+     "facts": []
+    },
+    {
+     "id": "s03-24",
+     "text": "\"구워 놓은 걸 살까, 마른김을 사서 내가 구울까.\"",
+     "vi": "\"Mua loại nướng sẵn, hay mua rong khô về tự nướng?\"",
+     "facts": []
+    },
+    {
+     "id": "s03-25",
+     "text": "\"뉴스에선 김이 수출 대박이라던데, 우리는 왜 비싸게 먹지?\"",
+     "vi": "\"Tin tức nói rong biển xuất khẩu bùng nổ, sao mình lại ăn đắt thế?\"",
+     "facts": []
+    },
+    {
+     "id": "s03-26",
+     "text": "정옥 할머니의 이 물음, 오늘 끝에서 다시 만나겠습니다.",
+     "vi": "Câu hỏi này của bà Jeong-ok, ta sẽ gặp lại ở cuối.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "term",
+   "chapter": "김값의 바닥값",
+   "lines": [
+    {
+     "id": "s04-01",
+     "text": "본론에 앞서 이름 하나를 붙여 두겠습니다.",
+     "vi": "Trước khi vào chuyện chính, xin đặt cho nó một cái tên.",
+     "facts": []
+    },
+    {
+     "id": "s04-02",
+     "text": "시장에 물건이 넘치면 보통 값이 내려가죠.",
+     "vi": "Thường thì hàng tràn chợ thì giá xuống.",
+     "facts": []
+    },
+    {
+     "id": "s04-03",
+     "text": "그런데 김값 밑에는 단단한 판자가 하나 깔려 있어요.",
+     "vi": "Nhưng dưới giá rong biển có một tấm ván cứng.",
+     "facts": []
+    },
+    {
+     "id": "s04-04",
+     "text": "아무리 내려가도, 그 판자 아래로는 잘 안 내려갑니다.",
+     "vi": "Giá có xuống mấy cũng khó lọt xuống dưới tấm ván đó.",
+     "facts": []
+    },
+    {
+     "id": "s04-05",
+     "text": "풍년이 들어도, 값은 그 판자 위에서 멈춰 버려요.",
+     "vi": "Dù được mùa, giá cũng dừng lại trên tấm ván ấy.",
+     "facts": []
+    },
+    {
+     "id": "s04-06",
+     "text": "그 판자는 우리 바다에서만 정해지지 않아요.",
+     "vi": "Tấm ván đó không chỉ được quyết định ở biển nhà mình.",
+     "facts": []
+    },
+    {
+     "id": "s04-07",
+     "text": "바다 건너 손님이 얼마를 주느냐에 따라 높아집니다.",
+     "vi": "Khách bên kia biển trả bao nhiêu thì nó nâng lên theo.",
+     "facts": []
+    },
+    {
+     "id": "s04-08",
+     "text": "오늘은 이걸 '바닥값'이라고 부르겠습니다.",
+     "vi": "Hôm nay ta gọi nó là 'giá sàn' (badakgap).",
+     "facts": []
+    },
+    {
+     "id": "s04-09",
+     "text": "김값의 바닥값.",
+     "vi": "Giá sàn của rong biển.",
+     "facts": []
+    },
+    {
+     "id": "s04-10",
+     "text": "누가 일부러 깔아 놓은 판자는 아닙니다.",
+     "vi": "Không ai cố tình đặt tấm ván đó.",
+     "facts": []
+    },
+    {
+     "id": "s04-11",
+     "text": "아무도 잘못하지 않았는데, 판자가 조금씩 올라왔어요.",
+     "vi": "Chẳng ai làm sai, vậy mà tấm ván cứ dần nâng lên.",
+     "facts": []
+    },
+    {
+     "id": "s04-12",
+     "text": "이 바닥값을 끌어올린 톱니바퀴는 세 개입니다.",
+     "vi": "Có ba bánh răng đã kéo giá sàn này lên.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "point",
+   "chapter": "첫째, 바다 건너 값",
+   "lines": [
+    {
+     "id": "s05-01",
+     "text": "첫째, 바다 건너에서 정해지는 값입니다.",
+     "vi": "Thứ nhất, cái giá được quyết định ở bên kia biển.",
+     "facts": []
+    },
+    {
+     "id": "s05-02",
+     "text": "김을 먹는 나라는 많아도, 기르는 나라는 몇 안 됩니다.",
+     "vi": "Nhiều nước ăn rong biển, nhưng nước nuôi được thì ít.",
+     "facts": []
+    },
+    {
+     "id": "s05-03",
+     "text": "우리나라 김은 세계 김 시장의 70% 이상을 차지해요.",
+     "tts": "우리나라 김은 세계 김 시장의 칠십 퍼센트 이상을 차지해요.",
+     "vi": "Rong Hàn Quốc chiếm hơn 70% thị trường rong biển thế giới.",
+     "facts": [
+      "f36"
+     ]
+    },
+    {
+     "id": "s05-04",
+     "text": "나머지 큰 축이 일본과 중국이죠.",
+     "vi": "Phần lớn còn lại là Nhật và Trung Quốc.",
+     "facts": [
+      "f71"
+     ]
+    },
+    {
+     "id": "s05-05",
+     "text": "그런데 일본 바다가 데워졌습니다.",
+     "vi": "Nhưng biển Nhật đã ấm lên.",
+     "facts": []
+    },
+    {
+     "id": "s05-06",
+     "text": "물이 늦게 식으니, 김 양식을 한 달가량 늦게 시작해요.",
+     "vi": "Nước nguội muộn nên việc nuôi rong bắt đầu trễ khoảng một tháng.",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s05-07",
+     "text": "자랄 시간이 그만큼 짧아진 거죠.",
+     "vi": "Thời gian lớn ngắn đi bấy nhiêu.",
+     "facts": []
+    },
+    {
+     "id": "s05-08",
+     "text": "그러자 일본 김 도매값이 치솟았습니다.",
+     "vi": "Thế là giá bán buôn rong ở Nhật tăng vọt.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s05-09",
+     "text": "2020년도의 두 배가 넘는, 사상 최고였습니다.",
+     "tts": "이천이십 년도의 두 배가 넘는, 사상 최고였습니다.",
+     "vi": "Hơn gấp đôi năm 2020, cao nhất lịch sử.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s05-10",
+     "text": "자기 바다에서 모자라니, 우리 김을 찾아옵니다.",
+     "vi": "Biển nhà thiếu, họ tìm đến rong của ta.",
+     "facts": []
+    },
+    {
+     "id": "s05-11",
+     "text": "작년 1월부터 9월까지 마른김을 사 간 곳을 보면,",
+     "tts": "작년 일월부터 구월까지 마른김을 사 간 곳을 보면,",
+     "vi": "Xem ai mua rong khô từ tháng 1 đến tháng 9 năm ngoái:",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s05-12",
+     "text": "중국 약 3,400톤, 태국 3,300톤, 일본 3,100톤.",
+     "tts": "중국 약 삼천사백 톤, 태국 삼천삼백 톤, 일본 삼천백 톤.",
+     "vi": "Trung Quốc khoảng 3.400 tấn, Thái Lan 3.300 tấn, Nhật 3.100 tấn.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s05-13",
+     "text": "러시아도 1,800톤을 사 갔어요.",
+     "tts": "러시아도 천팔백 톤을 사 갔어요.",
+     "vi": "Nga cũng mua 1.800 tấn.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s05-14",
+     "text": "이렇게 사 간 마른김은 그 나라에서 다시 가공됩니다.",
+     "vi": "Rong khô mua về được chế biến lại ở nước họ.",
+     "facts": []
+    },
+    {
+     "id": "s05-15",
+     "text": "손님이 몰리니 수출 값도 올랐어요.",
+     "vi": "Khách đổ về nên giá xuất khẩu cũng tăng.",
+     "facts": []
+    },
+    {
+     "id": "s05-16",
+     "text": "작년 김 수출 단가가 1kg에 29.8달러.",
+     "tts": "작년 김 수출 단가가 일 킬로그램에 이십구 점 팔 달러.",
+     "vi": "Đơn giá xuất khẩu rong năm ngoái: 29,8 USD một kg.",
+     "facts": [
+      "f09"
+     ]
+    },
+    {
+     "id": "s05-17",
+     "text": "1년 새 약 32% 올랐습니다.",
+     "tts": "일 년 새 약 삼십이 퍼센트 올랐습니다.",
+     "vi": "Tăng khoảng 32% trong một năm.",
+     "facts": [
+      "f09"
+     ]
+    },
+    {
+     "id": "s05-18",
+     "text": "여기서 꼭 짚을 게 하나 있습니다.",
+     "vi": "Có một điều cần nói rõ ở đây.",
+     "facts": []
+    },
+    {
+     "id": "s05-19",
+     "text": "해양수산부 담당자도 이렇게 설명했어요.",
+     "vi": "Chính quan chức Bộ Hải dương và Thủy sản cũng giải thích như vầy.",
+     "facts": []
+    },
+    {
+     "id": "s05-20",
+     "text": "경쟁국 생산이 줄어 오른 수출 값이,",
+     "vi": "Giá xuất khẩu tăng vì sản lượng nước cạnh tranh giảm,",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s05-21",
+     "text": "국내 값에도 그대로 반영돼 쉽게 안 내려간다고요.",
+     "vi": "phản ánh nguyên vào giá trong nước, nên giá khó xuống.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s05-22",
+     "text": "일부 보도에선 우리 김 셋 중 하나 이상이 바다를 건너간다고도 해요.",
+     "vi": "Có báo viết rằng hơn một phần ba rong của ta vượt biển ra đi.",
+     "facts": [
+      "f74"
+     ]
+    },
+    {
+     "id": "s05-23",
+     "text": "정확한 통계는 아니니, 그 정도로만 들어 두세요.",
+     "vi": "Đó không phải thống kê chính xác, xin chỉ nghe để biết.",
+     "facts": []
+    },
+    {
+     "id": "s05-24",
+     "text": "도매 쪽 숫자도 한번 보시죠.",
+     "vi": "Hãy xem thêm con số ở khâu bán buôn.",
+     "facts": []
+    },
+    {
+     "id": "s05-25",
+     "text": "마른김 한 속, 국내 값이 2023년엔 5,874원이었어요.",
+     "tts": "마른김 한 속, 국내 값이 이천이십삼 년엔 오천팔백칠십사 원이었어요.",
+     "vi": "Một bó rong khô, giá trong nước năm 2023 là 5.874 won.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s05-26",
+     "text": "같은 해 수출 값은 5,924원. 거의 같죠.",
+     "tts": "같은 해 수출 값은 오천구백이십사 원. 거의 같죠.",
+     "vi": "Cùng năm, giá xuất khẩu 5.924 won. Gần như bằng nhau.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s05-27",
+     "text": "이듬해엔 국내 값이 1만 375원으로 뛰었습니다.",
+     "tts": "이듬해엔 국내 값이 만 삼백칠십오 원으로 뛰었습니다.",
+     "vi": "Năm sau giá trong nước vọt lên 10.375 won.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s05-28",
+     "text": "1년 만에 약 77% 오른 거예요.",
+     "tts": "일 년 만에 약 칠십칠 퍼센트 오른 거예요.",
+     "vi": "Tăng khoảng 77% chỉ trong một năm.",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s05-29",
+     "text": "수출 값도 9,600원으로 나란히 올랐고요.",
+     "tts": "수출 값도 구천육백 원으로 나란히 올랐고요.",
+     "vi": "Giá xuất khẩu cũng lên song song, 9.600 won.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s05-30",
+     "text": "이 값은 밥상 위 김 봉지 값이 아니라, 공장과 도매에서 오가는 값입니다.",
+     "vi": "Đây không phải giá gói rong bán lẻ mà là giá giao dịch ở nhà máy và bán buôn.",
+     "facts": []
+    },
+    {
+     "id": "s05-31",
+     "text": "국내 값과 수출 값이 나란히 움직였어요.",
+     "vi": "Giá trong nước và giá xuất khẩu đi song song với nhau.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s05-32",
+     "text": "앞서 들은 설명대로라면, 밖에서 한 속에 1만 원 안팎을 쳐줄 때",
+     "tts": "앞서 들은 설명대로라면, 밖에서 한 속에 만 원 안팎을 쳐줄 때",
+     "vi": "Theo lời giải thích vừa nghe, khi bên ngoài trả gần 10.000 won một bó,",
+     "facts": [
+      "f10",
+      "f33"
+     ]
+    },
+    {
+     "id": "s05-33",
+     "text": "안에서 그보다 싸게 팔 사람은 드물다는 거죠.",
+     "vi": "thì hiếm ai chịu bán trong nước rẻ hơn mức đó.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s05-34",
+     "text": "욕심이라기보다, 장사가 원래 그렇습니다.",
+     "vi": "Không hẳn là tham, buôn bán vốn là vậy.",
+     "facts": []
+    },
+    {
+     "id": "s05-35",
+     "text": "다만 같은 숫자를 두고 다르게 보는 연구도 있어요.",
+     "vi": "Tuy nhiên cũng có nghiên cứu nhìn cùng những con số này theo cách khác.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s05-36",
+     "text": "그 이야기는 뒤에서 짚겠습니다.",
+     "vi": "Chuyện đó ta sẽ nói ở phần sau.",
+     "facts": []
+    },
+    {
+     "id": "s05-37",
+     "text": "이게 바닥값의 첫 번째 톱니예요.",
+     "vi": "Đây là bánh răng thứ nhất của giá sàn.",
+     "facts": []
+    },
+    {
+     "id": "s05-38",
+     "text": "그런데 바다 건너 사정만은 아닙니다.",
+     "vi": "Nhưng không chỉ là chuyện bên kia biển.",
+     "facts": []
+    },
+    {
+     "id": "s05-39",
+     "text": "우리 바다도 똑같이 데워지고 있거든요.",
+     "vi": "Biển nhà mình cũng đang ấm lên y như vậy.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "point",
+   "chapter": "둘째, 데워지는 바다",
+   "lines": [
+    {
+     "id": "s06-01",
+     "text": "둘째, 데워지는 우리 바다입니다.",
+     "vi": "Thứ hai, biển nhà mình đang ấm lên.",
+     "facts": []
+    },
+    {
+     "id": "s06-02",
+     "text": "김은 찬물에서 자라는 겨울 바다풀이에요.",
+     "vi": "Rong biển là loài rong mùa đông, lớn trong nước lạnh.",
+     "facts": []
+    },
+    {
+     "id": "s06-03",
+     "text": "1968년부터 2023년까지 56년 동안,",
+     "tts": "천구백육십팔 년부터 이천이십삼 년까지 오십육 년 동안,",
+     "vi": "Trong 56 năm từ 1968 đến 2023,",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s06-04",
+     "text": "우리 바다 겉물 온도가 1.44도 올랐습니다.",
+     "tts": "우리 바다 겉물 온도가 일 점 사사 도 올랐습니다.",
+     "vi": "nhiệt độ lớp nước mặt biển Hàn tăng 1,44 độ.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s06-05",
+     "text": "세계 평균 0.7도보다 두 배 넘게 빠른 속도예요.",
+     "tts": "세계 평균 영 점 칠 도보다 두 배 넘게 빠른 속도예요.",
+     "vi": "Nhanh hơn gấp đôi mức trung bình thế giới 0,7 độ.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s06-06",
+     "text": "물이 따뜻하면 김 씨앗을 붙이는 날이 밀립니다.",
+     "vi": "Nước ấm thì ngày gieo giống rong bị lùi lại.",
+     "facts": []
+    },
+    {
+     "id": "s06-07",
+     "text": "김발에 포자를 붙이는 일, 채묘라고 하죠.",
+     "vi": "Việc gắn bào tử lên lưới nuôi gọi là 'chaemyo'.",
+     "facts": []
+    },
+    {
+     "id": "s06-08",
+     "text": "2024년 전남 바다는 평년보다 2~4도 높았어요.",
+     "tts": "이천이십사 년 전남 바다는 평년보다 이 도에서 사 도 높았어요.",
+     "vi": "Năm 2024 biển Jeonnam ấm hơn bình thường 2–4 độ.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s06-09",
+     "text": "그래서 채묘가 평년보다 20일가량 늦어졌습니다.",
+     "tts": "그래서 채묘가 평년보다 이십 일가량 늦어졌습니다.",
+     "vi": "Nên việc gieo giống trễ khoảng 20 ngày so với mọi năm.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s06-10",
+     "text": "국립수산과학원 연구로는, 지난 20년 동안",
+     "tts": "국립수산과학원 연구로는, 지난 이십 년 동안",
+     "vi": "Theo nghiên cứu của Viện Khoa học Thủy sản Quốc gia, trong 20 năm qua",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s06-11",
+     "text": "김 씨앗을 붙일 수 있는 가장 이른 날이 해마다 조금씩 늦어졌어요.",
+     "vi": "ngày sớm nhất có thể gieo giống rong lùi dần mỗi năm.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s06-12",
+     "text": "시월 초에서 시월 중순으로, 일주일쯤 밀린 셈입니다.",
+     "vi": "Từ đầu tháng Mười sang giữa tháng Mười, lùi khoảng một tuần.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s06-13",
+     "text": "늦게 심으면 거두는 날도 줄어듭니다.",
+     "vi": "Gieo muộn thì số ngày thu hoạch cũng ít đi.",
+     "facts": []
+    },
+    {
+     "id": "s06-14",
+     "text": "지금 김을 기를 수 있는 날은 1년에 약 150일.",
+     "tts": "지금 김을 기를 수 있는 날은 일 년에 약 백오십 일.",
+     "vi": "Hiện mỗi năm có khoảng 150 ngày nuôi được rong.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s06-15",
+     "text": "2100년엔 100일도 안 될 거라는 추정이 나와 있어요.",
+     "tts": "이천백 년엔 백 일도 안 될 거라는 추정이 나와 있어요.",
+     "vi": "Có ước tính đến năm 2100 sẽ chưa tới 100 ngày.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s06-16",
+     "text": "작년 여름엔 진도 앞바다에 고수온 특보가 길게 이어졌습니다.",
+     "vi": "Hè năm ngoái, cảnh báo nước nóng ở vùng biển Jindo kéo dài.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s06-17",
+     "text": "7월 9일부터 9월 16일까지, 전년보다 11일 더 길었어요.",
+     "tts": "칠월 구일부터 구월 십육일까지, 전년보다 십일 일 더 길었어요.",
+     "vi": "Từ 9/7 đến 16/9, dài hơn năm trước 11 ngày.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s06-18",
+     "text": "어민들 말로는, 그 탓에 김 품질이 떨어졌다고 합니다.",
+     "vi": "Theo lời ngư dân, vì thế chất lượng rong giảm.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s06-19",
+     "text": "그해 11월 진도 위판장, 물김 한 포대 최고가가",
+     "tts": "그해 십일월 진도 위판장, 물김 한 포대 최고가가",
+     "vi": "Tháng 11 năm đó ở chợ đấu giá Jindo, giá cao nhất một bao rong tươi",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s06-20",
+     "text": "59만 1천 원. 1년 전 108만 원의 절반 수준이었어요.",
+     "tts": "오십구만 천 원. 일 년 전 백팔만 원의 절반 수준이었어요.",
+     "vi": "591.000 won, chỉ bằng nửa mức 1,08 triệu won năm trước.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s06-21",
+     "text": "한 위판장의 하루 값이지만, 어민 마음은 타들어 갑니다.",
+     "vi": "Đó chỉ là giá một phiên ở một chợ, nhưng lòng ngư dân như lửa đốt.",
+     "facts": []
+    },
+    {
+     "id": "s06-22",
+     "text": "그 철 김은 결국 넉넉히 났지만,",
+     "vi": "Vụ rong năm đó cuối cùng vẫn được mùa,",
+     "facts": [
+      "f46"
+     ]
+    },
+    {
+     "id": "s06-23",
+     "text": "시작부터 이렇게 흔들리는 게 요즘 바다입니다.",
+     "vi": "nhưng biển bây giờ là vậy: chao đảo ngay từ đầu vụ.",
+     "facts": []
+    },
+    {
+     "id": "s06-24",
+     "text": "그러다 보니 바다를 떠나는 집도 늘었어요.",
+     "vi": "Vì vậy số nhà bỏ biển cũng tăng.",
+     "facts": []
+    },
+    {
+     "id": "s06-25",
+     "text": "전남의 김 어가는 2021년 2,934곳에서",
+     "tts": "전남의 김 어가는 이천이십일 년 이천구백삼십사 곳에서",
+     "vi": "Số hộ nuôi rong ở Jeonnam từ 2.934 hộ năm 2021",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s06-26",
+     "text": "2025년 2,195곳으로 줄었습니다.",
+     "tts": "이천이십오 년 이천백구십오 곳으로 줄었습니다.",
+     "vi": "giảm còn 2.195 hộ năm 2025.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s06-27",
+     "text": "네 집 가운데 한 집꼴로 손을 놓은 셈이에요.",
+     "vi": "Cứ bốn nhà thì khoảng một nhà đã bỏ nghề.",
+     "facts": [
+      "f59"
+     ]
+    },
+    {
+     "id": "s06-28",
+     "text": "물론 바다가 늘 흉년인 건 아닙니다.",
+     "vi": "Tất nhiên biển không phải năm nào cũng mất mùa.",
+     "facts": []
+    },
+    {
+     "id": "s06-29",
+     "text": "작년처럼 크게 풍년이 드는 해도 있어요.",
+     "vi": "Có những năm được mùa lớn như năm ngoái.",
+     "facts": []
+    },
+    {
+     "id": "s06-30",
+     "text": "문제는 해마다 들쭉날쭉하다는 겁니다.",
+     "vi": "Vấn đề là năm được năm mất, thất thường.",
+     "facts": []
+    },
+    {
+     "id": "s06-31",
+     "text": "흉년에 한번 뛴 값은, 풍년이 와도 잘 안 내려옵니다.",
+     "vi": "Giá đã vọt lên trong năm mất mùa thì dù được mùa cũng khó hạ.",
+     "facts": [
+      "f53",
+      "f10"
+     ]
+    },
+    {
+     "id": "s06-32",
+     "text": "이게 바닥값의 두 번째 톱니예요.",
+     "vi": "Đây là bánh răng thứ hai của giá sàn.",
+     "facts": []
+    },
+    {
+     "id": "s06-33",
+     "text": "그런데 이상하지 않으세요?",
+     "vi": "Nhưng quý vị có thấy lạ không?",
+     "facts": []
+    },
+    {
+     "id": "s06-34",
+     "text": "풍년이 든 해에도 김값은 내려오지 않았잖아요.",
+     "vi": "Ngay cả năm được mùa, giá rong cũng chẳng hạ.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "point",
+   "chapter": "셋째, 바다와 밥상 사이",
+   "lines": [
+    {
+     "id": "s07-01",
+     "text": "셋째, 바다와 밥상 사이의 좁은 문입니다.",
+     "vi": "Thứ ba, cánh cửa hẹp giữa biển và mâm cơm.",
+     "facts": []
+    },
+    {
+     "id": "s07-02",
+     "text": "2024년, 정부는 김 수요가 늘 것에 대비해",
+     "tts": "이천이십사 년, 정부는 김 수요가 늘 것에 대비해",
+     "vi": "Năm 2024, để chuẩn bị cho nhu cầu tăng,",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s07-03",
+     "text": "2,700ha 규모의 새 양식장을 허가했어요.",
+     "tts": "이천칠백 헥타르 규모의 새 양식장을 허가했어요.",
+     "vi": "chính phủ cấp phép 2.700 ha bãi nuôi mới.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s07-04",
+     "text": "축구장 3,800개 규모입니다.",
+     "tts": "축구장 삼천팔백 개 규모입니다.",
+     "vi": "Cỡ 3.800 sân bóng đá.",
+     "facts": [
+      "f41"
+     ]
+    },
+    {
+     "id": "s07-05",
+     "text": "날씨까지 도와, 이듬해 1월 중순까지 물김이 14.4% 더 났어요.",
+     "tts": "날씨까지 도와, 이듬해 일월 중순까지 물김이 십사 점 사 퍼센트 더 났어요.",
+     "vi": "Thời tiết cũng thuận, đến giữa tháng 1 năm sau, rong tươi tăng 14,4%.",
+     "facts": [
+      "f42",
+      "f76"
+     ]
+    },
+    {
+     "id": "s07-06",
+     "text": "그런데 물김은 오래 두지 못합니다.",
+     "vi": "Nhưng rong tươi không để lâu được.",
+     "facts": []
+    },
+    {
+     "id": "s07-07",
+     "text": "건지자마자 씻고, 펴서, 말려야 마른김이 되죠.",
+     "vi": "Vớt lên là phải rửa, trải, phơi khô mới thành rong khô.",
+     "facts": []
+    },
+    {
+     "id": "s07-08",
+     "text": "그 일을 하는 마른김 가공 업체가 300여 곳.",
+     "tts": "그 일을 하는 마른김 가공 업체가 삼백여 곳.",
+     "vi": "Cơ sở chế biến rong khô làm việc đó có khoảng 300 nơi.",
+     "facts": [
+      "f44"
+     ]
+    },
+    {
+     "id": "s07-09",
+     "text": "대부분 작고 흩어져 있어요.",
+     "vi": "Phần lớn nhỏ lẻ và phân tán.",
+     "facts": [
+      "f44"
+     ]
+    },
+    {
+     "id": "s07-10",
+     "text": "물김이 한꺼번에 몰려오니, 말릴 공장이 모자랐습니다.",
+     "vi": "Rong tươi dồn về một lúc, nhà máy phơi sấy không đủ.",
+     "facts": []
+    },
+    {
+     "id": "s07-11",
+     "text": "공장은 하루아침에 늘지 않습니다. 기계도, 일손도, 말릴 자리도 필요하니까요.",
+     "vi": "Nhà máy không thể tăng trong một sớm một chiều: cần máy, cần người, cần chỗ phơi.",
+     "facts": []
+    },
+    {
+     "id": "s07-12",
+     "text": "물김은 공장이 없어 버려지고,",
+     "vi": "Rong tươi bị đổ vì không có nhà máy,",
+     "facts": [
+      "f43"
+     ]
+    },
+    {
+     "id": "s07-13",
+     "text": "마른김은 수요를 못 따라가는 일이 벌어진 거예요.",
+     "vi": "còn rong khô thì không theo kịp nhu cầu.",
+     "facts": [
+      "f43"
+     ]
+    },
+    {
+     "id": "s07-14",
+     "text": "작년 1월 중순, 물김 1kg이 635원까지 떨어졌는데도",
+     "tts": "작년 일월 중순, 물김 일 킬로그램이 육백삼십오 원까지 떨어졌는데도",
+     "vi": "Giữa tháng 1, rong tươi rớt xuống 635 won/kg,",
+     "facts": [
+      "f14"
+     ]
+    },
+    {
+     "id": "s07-15",
+     "text": "마른김 값은 그 전해보다 50%쯤 올라 있었습니다.",
+     "tts": "마른김 값은 그 전해보다 오십 퍼센트쯤 올라 있었습니다.",
+     "vi": "giá rong khô vẫn cao hơn năm trước khoảng 50%.",
+     "facts": [
+      "f43"
+     ]
+    },
+    {
+     "id": "s07-16",
+     "text": "정부도 작은 업체들을 묶고 키우는 방안을 검토하고 있어요.",
+     "vi": "Chính phủ cũng đang xem xét cách gom và mở rộng các cơ sở nhỏ.",
+     "facts": [
+      "f44"
+     ]
+    },
+    {
+     "id": "s07-17",
+     "text": "바다와 밥상 사이 문이 좁으니, 싼 물김이 밥상까지 못 온 거죠.",
+     "vi": "Cửa giữa biển và mâm cơm hẹp, rong tươi rẻ không đến được mâm cơm.",
+     "facts": []
+    },
+    {
+     "id": "s07-18",
+     "text": "국책 연구에서도, 도매값이 오를 때와 내릴 때",
+     "vi": "Nghiên cứu của viện nhà nước cũng thấy: khi giá bán buôn lên và khi xuống,",
+     "facts": [
+      "f77"
+     ]
+    },
+    {
+     "id": "s07-19",
+     "text": "가게 값이 움직이는 폭이 다르다고 봤어요.",
+     "vi": "giá ở cửa hàng dịch chuyển với mức khác nhau.",
+     "facts": [
+      "f77"
+     ]
+    },
+    {
+     "id": "s07-20",
+     "text": "마른김 열 장 월평균 값은 2024년 1월 1,036원.",
+     "tts": "마른김 열 장 월평균 값은 이천이십사 년 일월 천삼십육 원.",
+     "vi": "Giá trung bình tháng 10 lá rong khô, tháng 1/2024: 1.036 won.",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s07-21",
+     "text": "그 뒤로 12개월을 내리 올라 1,470원이 됐어요.",
+     "tts": "그 뒤로 십이 개월을 내리 올라 천사백칠십 원이 됐어요.",
+     "vi": "Sau đó tăng liền 12 tháng, thành 1.470 won.",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s07-22",
+     "text": "햇김이 풀리면 조금 내려오긴 합니다.",
+     "vi": "Khi rong vụ mới ra chợ thì giá có hạ một chút.",
+     "facts": [
+      "f53",
+      "f60"
+     ]
+    },
+    {
+     "id": "s07-23",
+     "text": "그러다 올해 1월 하순, 다시 1,515원으로 최고를 찍었죠.",
+     "tts": "그러다 올해 일월 하순, 다시 천오백십오 원으로 최고를 찍었죠.",
+     "vi": "Rồi cuối tháng 1 năm nay lại lập đỉnh 1.515 won.",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s07-24",
+     "text": "올해는 2년 연속 물김이 잘 났습니다.",
+     "tts": "올해는 이 년 연속 물김이 잘 났습니다.",
+     "vi": "Năm nay là năm thứ hai liền rong tươi được mùa.",
+     "facts": [
+      "f46"
+     ]
+    },
+    {
+     "id": "s07-25",
+     "text": "정부 평가로도 마른김 값은 보합세, 제자리걸음이에요.",
+     "vi": "Theo đánh giá của chính phủ, giá rong khô đi ngang, giậm chân tại chỗ.",
+     "facts": [
+      "f46"
+     ]
+    },
+    {
+     "id": "s07-26",
+     "text": "이달 시세 조사로는 열 장에 1,438원이에요.",
+     "tts": "이달 시세 조사로는 열 장에 천사백삼십팔 원이에요.",
+     "vi": "Theo khảo sát giá tháng này, 10 lá là 1.438 won.",
+     "facts": [
+      "f49"
+     ]
+    },
+    {
+     "id": "s07-27",
+     "text": "조사 방식이 달라 딱 맞춰 비교하긴 어렵지만,",
+     "vi": "Cách khảo sát khác nhau nên khó so khớp chính xác,",
+     "facts": [
+      "f49"
+     ]
+    },
+    {
+     "id": "s07-28",
+     "text": "1월 최고 때와 큰 차이가 없습니다.",
+     "tts": "일월 최고 때와 큰 차이가 없습니다.",
+     "vi": "nhưng không khác mấy so với lúc đỉnh tháng 1.",
+     "facts": [
+      "f02",
+      "f49",
+      "f46"
+     ]
+    },
+    {
+     "id": "s07-29",
+     "text": "물가와 인건비가 함께 오른 것도 한몫했다고 정부는 설명해요.",
+     "vi": "Chính phủ giải thích vật giá và chi phí nhân công cùng tăng cũng góp phần.",
+     "facts": [
+      "f75"
+     ]
+    },
+    {
+     "id": "s07-30",
+     "text": "지난 2년 김값은, 오르는 문은 넓고 내려오는 문은 좁았습니다.",
+     "vi": "Hai năm qua, giá rong biển: cửa đi lên thì rộng, cửa đi xuống thì hẹp.",
+     "facts": [
+      "f53",
+      "f02",
+      "f46"
+     ],
+     "tts": "지난 이 년 김값은, 오르는 문은 넓고 내려오는 문은 좁았습니다."
+    },
+    {
+     "id": "s07-31",
+     "text": "이게 바닥값의 세 번째 톱니예요.",
+     "vi": "Đây là bánh răng thứ ba của giá sàn.",
+     "facts": []
+    },
+    {
+     "id": "s07-32",
+     "text": "그렇다면 이 사이에서 웃는 사람은 누구일까요?",
+     "vi": "Vậy ai là người mỉm cười giữa chuyện này?",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "twist",
+   "chapter": "누가 웃고 있나",
+   "lines": [
+    {
+     "id": "s08-01",
+     "text": "그런데 여기서 이야기가 조금 뒤집힙니다.",
+     "vi": "Nhưng đến đây câu chuyện hơi đảo chiều.",
+     "facts": []
+    },
+    {
+     "id": "s08-02",
+     "text": "값이 올랐으니 어민이 웃었을 것 같지요.",
+     "vi": "Giá tăng, tưởng ngư dân sẽ vui.",
+     "facts": []
+    },
+    {
+     "id": "s08-03",
+     "text": "앞서 보셨듯, 물김 값은 해마다 오르락내리락했습니다.",
+     "vi": "Như đã thấy, giá rong tươi năm lên năm xuống.",
+     "facts": []
+    },
+    {
+     "id": "s08-04",
+     "text": "어가도 네 집 중 한 집꼴로 줄었고요.",
+     "vi": "Số hộ nuôi cũng giảm khoảng một phần tư.",
+     "facts": []
+    },
+    {
+     "id": "s08-05",
+     "text": "눈에 띄게 늘어난 건 이름난 조미김 회사들의 판매량입니다.",
+     "vi": "Thứ tăng rõ rệt là sản lượng bán của các hãng rong tẩm có tên tuổi.",
+     "facts": []
+    },
+    {
+     "id": "s08-06",
+     "text": "한 대기업 김 브랜드는 판매량이",
+     "vi": "Một thương hiệu rong của tập đoàn lớn có lượng bán",
+     "facts": [
+      "f73"
+     ]
+    },
+    {
+     "id": "s08-07",
+     "text": "2022년 1,726톤에서 작년 5,253톤으로 늘었어요.",
+     "tts": "이천이십이 년 천칠백이십육 톤에서 작년 오천이백오십삼 톤으로 늘었어요.",
+     "vi": "từ 1.726 tấn năm 2022 tăng lên 5.253 tấn năm ngoái.",
+     "facts": [
+      "f73"
+     ]
+    },
+    {
+     "id": "s08-08",
+     "text": "세 배가 넘습니다.",
+     "vi": "Hơn gấp ba.",
+     "facts": [
+      "f73"
+     ]
+    },
+    {
+     "id": "s08-09",
+     "text": "2024년 5월엔 큰 업체도 원료값 부담을 이유로 김 값을 평균 11.1% 올렸죠.",
+     "tts": "이천이십사 년 오월엔 큰 업체도 원료값 부담을 이유로 김 값을 평균 십일 점 일 퍼센트 올렸죠.",
+     "vi": "Tháng 5/2024, một hãng lớn cũng lấy lý do giá nguyên liệu, tăng giá rong trung bình 11,1%.",
+     "facts": [
+      "f72",
+      "f78"
+     ]
+    },
+    {
+     "id": "s08-10",
+     "text": "올해도 10월까지 조미김 수출은 8.7% 늘었어요.",
+     "tts": "올해도 시월까지 조미김 수출은 팔 점 칠 퍼센트 늘었어요.",
+     "vi": "Năm nay đến tháng 10, xuất khẩu rong tẩm vẫn tăng 8,7%.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s08-11",
+     "text": "적어도 판매량으로 보면, 큰 조미김 회사 쪽이 크게 늘었습니다.",
+     "vi": "Ít nhất xét theo lượng bán, phía các hãng rong tẩm lớn đã tăng mạnh.",
+     "facts": []
+    },
+    {
+     "id": "s08-12",
+     "text": "이익이 얼마인지는 확인된 숫자가 없어요.",
+     "vi": "Còn lợi nhuận bao nhiêu thì chưa có con số được xác nhận.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "fair",
+   "chapter": "공정하게 보면",
+   "lines": [
+    {
+     "id": "s09-01",
+     "text": "공정하게 짚을 게 있습니다.",
+     "vi": "Có điều cần nói cho công bằng.",
+     "facts": []
+    },
+    {
+     "id": "s09-02",
+     "text": "수출이 김값을 올렸다는 말에 반대 의견도 있어요.",
+     "vi": "Có ý kiến phản bác chuyện xuất khẩu đẩy giá rong.",
+     "facts": []
+    },
+    {
+     "id": "s09-03",
+     "text": "국책 연구기관인 한국해양수산개발원이",
+     "vi": "Viện Phát triển Hải dương Thủy sản Hàn Quốc, viện nhà nước,",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s09-04",
+     "text": "2005년부터 2025년까지 달마다 자료를 따져 봤는데,",
+     "tts": "이천오 년부터 이천이십오 년까지 달마다 자료를 따져 봤는데,",
+     "vi": "đã phân tích dữ liệu từng tháng từ 2005 đến 2025,",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s09-05",
+     "text": "수출이 늘 때마다 소비자 값이 따라 오르는 모습은 없었답니다.",
+     "vi": "và không thấy giá tiêu dùng cứ tăng theo xuất khẩu.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s09-06",
+     "text": "가게 값은 도매값과 파는 방식에 더 크게 좌우된다는 거죠.",
+     "vi": "Giá ở cửa hàng phụ thuộc nhiều hơn vào giá bán buôn và cách bán lẻ.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s09-07",
+     "text": "그래서 \"수출을 막자\"는 말도 들립니다.",
+     "vi": "Vì vậy có người nói \"cấm xuất khẩu đi\".",
+     "facts": []
+    },
+    {
+     "id": "s09-08",
+     "text": "업계에서도 수출을 막아선 풀기 어렵다고 봅니다.",
+     "vi": "Nhưng ngay trong ngành cũng cho rằng cấm xuất khẩu khó giải quyết được.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s09-09",
+     "text": "수출 값과 국내 값이 나란히 움직였다는 정부 자료도 있어요.",
+     "vi": "Cũng có số liệu của chính phủ cho thấy giá xuất khẩu và giá trong nước đi song song.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s09-10",
+     "text": "올해 수출은 10월까지 0.7% 늘어 거의 제자리였는데,",
+     "tts": "올해 수출은 시월까지 영 점 칠 퍼센트 늘어 거의 제자리였는데,",
+     "vi": "Năm nay xuất khẩu đến tháng 10 chỉ tăng 0,7%, gần như đứng yên,",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s09-11",
+     "text": "김값은 크게 내리지 않았어요.",
+     "vi": "vậy mà giá rong không hạ mấy.",
+     "facts": []
+    },
+    {
+     "id": "s09-12",
+     "text": "\"가공 업체와 중간상이 폭리를 취한다\"는 말도 있죠.",
+     "vi": "Cũng có ý kiến \"cơ sở chế biến và trung gian ăn lời quá đáng\".",
+     "facts": []
+    },
+    {
+     "id": "s09-13",
+     "text": "폭리라고 단정할 자료는 찾지 못했습니다.",
+     "vi": "Chúng tôi không tìm thấy tài liệu để khẳng định là ăn lời quá đáng.",
+     "facts": []
+    },
+    {
+     "id": "s09-14",
+     "text": "다만 도매값이 오르내릴 때 가게 값이 같은 폭으로 안 움직이는 건,",
+     "vi": "Nhưng việc giá cửa hàng không dịch chuyển cùng mức khi giá bán buôn lên xuống,",
+     "facts": [
+      "f77"
+     ]
+    },
+    {
+     "id": "s09-15",
+     "text": "앞서 본 국책 연구에서도 확인됐어요.",
+     "vi": "cũng đã được xác nhận trong nghiên cứu của viện nhà nước nói ở trên.",
+     "facts": [
+      "f77",
+      "f32"
+     ]
+    },
+    {
+     "id": "s09-16",
+     "text": "작은 공장이 많아 병목이 생긴 건 사실이고,",
+     "vi": "Đúng là nhiều xưởng nhỏ nên sinh ra nút thắt cổ chai,",
+     "facts": [
+      "f44"
+     ]
+    },
+    {
+     "id": "s09-17",
+     "text": "정부는 사재기를 막으려 합동 점검을 주기적으로 하고 있어요.",
+     "vi": "và chính phủ định kỳ kiểm tra liên ngành để chống găm hàng.",
+     "facts": [
+      "f68"
+     ]
+    },
+    {
+     "id": "s09-18",
+     "text": "\"중국, 일본이 다 쓸어 간다\"는 말은 절반쯤 맞습니다.",
+     "vi": "Câu \"Trung Quốc, Nhật vét sạch\" đúng khoảng một nửa.",
+     "facts": []
+    },
+    {
+     "id": "s09-19",
+     "text": "양으로 보면 일본, 중국, 태국, 미국이 비슷하게 나눠 갑니다.",
+     "vi": "Theo lượng, Nhật, Trung Quốc, Thái Lan, Mỹ chia nhau gần ngang nhau.",
+     "facts": [
+      "f07"
+     ]
+    },
+    {
+     "id": "s09-20",
+     "text": "어느 한 나라가 다 쓸어 가는 건 아니에요.",
+     "vi": "Không có nước nào vét sạch cả.",
+     "facts": [
+      "f07"
+     ]
+    },
+    {
+     "id": "s09-21",
+     "text": "싼 중국산 김이 섞이지 않느냐는 걱정도 있어요.",
+     "vi": "Cũng có lo ngại rong Trung Quốc rẻ bị trộn vào.",
+     "facts": []
+    },
+    {
+     "id": "s09-22",
+     "text": "2024년엔 관세를 낮춰, 김가루 같은 대량 용도에 쓰게 했죠.",
+     "tts": "이천이십사 년엔 관세를 낮춰, 김가루 같은 대량 용도에 쓰게 했죠.",
+     "vi": "Năm 2024, chính phủ còn hạ thuế để rong nhập khẩu dùng cho những chỗ cần số lượng lớn như rong vụn.",
+     "facts": [
+      "f66"
+     ]
+    },
+    {
+     "id": "s09-23",
+     "text": "다만 섞였다는 숫자는 찾지 못했습니다. 원산지 표시를 보시면 됩니다.",
+     "vi": "Nhưng không tìm thấy số liệu về việc trộn. Cứ xem nhãn xuất xứ.",
+     "facts": []
+    },
+    {
+     "id": "s09-24",
+     "text": "안전 걱정도 짧게 짚겠습니다.",
+     "vi": "Xin nói ngắn về lo ngại an toàn.",
+     "facts": []
+    },
+    {
+     "id": "s09-25",
+     "text": "카드뮴이 나와 회수된 김 제품도 있었어요.",
+     "vi": "Đã có sản phẩm rong bị thu hồi vì phát hiện cadmium.",
+     "facts": [
+      "f67"
+     ]
+    },
+    {
+     "id": "s09-26",
+     "text": "비가 많이 오면 중금속이 더 쌓인다고 합니다.",
+     "vi": "Người ta nói mưa nhiều thì kim loại nặng tích tụ nhiều hơn.",
+     "facts": [
+      "f67"
+     ]
+    },
+    {
+     "id": "s09-27",
+     "text": "정부는 중금속을 줄이는 가공 기술을 개발하고 있습니다.",
+     "vi": "Chính phủ đang phát triển công nghệ chế biến giảm kim loại nặng.",
+     "facts": [
+      "f68"
+     ]
+    },
+    {
+     "id": "s09-28",
+     "text": "미세플라스틱 이야기도 들리지만, 믿을 만한 숫자는 아직 없어요.",
+     "vi": "Cũng nghe chuyện vi nhựa, nhưng chưa có con số đáng tin.",
+     "facts": []
+    },
+    {
+     "id": "s09-29",
+     "text": "누구 하나를 탓하기엔, 톱니가 너무 여러 개입니다.",
+     "vi": "Để đổ lỗi cho một ai thì bánh răng lại quá nhiều.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "worry",
+   "chapter": "남은 걱정",
+   "lines": [
+    {
+     "id": "s10-01",
+     "text": "그래도 남는 걱정이 두 가지 있습니다.",
+     "vi": "Dù vậy vẫn còn hai mối lo.",
+     "facts": []
+    },
+    {
+     "id": "s10-02",
+     "text": "하나는 모자랄 김입니다.",
+     "vi": "Một là rong biển sẽ thiếu.",
+     "facts": []
+    },
+    {
+     "id": "s10-03",
+     "text": "2030년 마른김 수요는 2억 1000만 속으로 전망돼요.",
+     "tts": "이천삼십 년 마른김 수요는 이억 천만 속으로 전망돼요.",
+     "vi": "Nhu cầu rong khô năm 2030 dự báo 210 triệu bó.",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s10-04",
+     "text": "우리 마른김 생산은 해마다 1억 5000만 속 정도고요.",
+     "tts": "우리 마른김 생산은 해마다 일억 오천만 속 정도고요.",
+     "vi": "Sản lượng rong khô của ta mỗi năm khoảng 150 triệu bó.",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s10-05",
+     "text": "찾는 사람이 만드는 양을 훌쩍 넘는 거죠.",
+     "vi": "Người cần vượt xa lượng làm ra.",
+     "facts": []
+    },
+    {
+     "id": "s10-06",
+     "text": "또 하나는 바다입니다.",
+     "vi": "Mối lo nữa là biển.",
+     "facts": []
+    },
+    {
+     "id": "s10-07",
+     "text": "이번 겨울 연안 수온이 평년보다 약 1.8도 높을 거라는 예보가 나왔어요.",
+     "tts": "이번 겨울 연안 수온이 평년보다 약 일 점 팔 도 높을 거라는 예보가 나왔어요.",
+     "vi": "Có dự báo mùa đông này nhiệt độ nước ven biển cao hơn bình thường khoảng 1,8 độ.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s10-08",
+     "text": "새 철 물김 위판값도 지금까지 120kg에 평균 56만 6천 원,",
+     "tts": "새 철 물김 위판값도 지금까지 백이십 킬로그램에 평균 오십육만 육천 원,",
+     "vi": "Giá đấu rong tươi vụ mới tính đến nay: trung bình 566.000 won/120kg,",
+     "facts": [
+      "f61"
+     ]
+    },
+    {
+     "id": "s10-09",
+     "text": "한 수협 기준으로 작년보다 1만 2천 원 올랐습니다.",
+     "tts": "한 수협 기준으로 작년보다 만 이천 원 올랐습니다.",
+     "vi": "theo một hợp tác xã, cao hơn năm ngoái 12.000 won.",
+     "facts": [
+      "f61"
+     ]
+    },
+    {
+     "id": "s10-10",
+     "text": "멀리 보면, 2100년 김 생산이 최대 61.6% 줄 수 있다는 추정도 있어요.",
+     "tts": "멀리 보면, 이천백 년 김 생산이 최대 육십일 점 육 퍼센트 줄 수 있다는 추정도 있어요.",
+     "vi": "Xa hơn, có ước tính đến 2100 sản lượng rong có thể giảm tới 61,6%.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s10-11",
+     "text": "이게 왜 우리 일이냐면요.",
+     "vi": "Vì sao đây là chuyện của chúng ta?",
+     "facts": []
+    },
+    {
+     "id": "s10-12",
+     "text": "설 선물 김 세트, 손주 김밥, 도시락 반찬.",
+     "vi": "Hộp quà rong biển ngày Tết, kimbap của cháu, món ăn hộp cơm.",
+     "facts": []
+    },
+    {
+     "id": "s10-13",
+     "text": "우리 밥상에서 김이 빠지는 날은 거의 없으니까요.",
+     "vi": "Vì hiếm có ngày nào mâm cơm nhà mình thiếu rong biển.",
+     "facts": []
+    },
+    {
+     "id": "s10-14",
+     "text": "정부도 2028년까지 한 해 마른김의 약 30%를 보관할 창고를 늘린답니다.",
+     "tts": "정부도 이천이십팔 년까지 한 해 마른김의 약 삼십 퍼센트를 보관할 창고를 늘린답니다.",
+     "vi": "Chính phủ cũng nói sẽ mở rộng kho chứa khoảng 30% sản lượng rong khô mỗi năm đến 2028.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s10-15",
+     "text": "풍년에 쌓아 두고 흉년에 푸는, 그런 바닥 받침이 되길 바랍니다.",
+     "vi": "Mong rằng đó sẽ là tấm đệm: năm được mùa thì trữ, năm mất mùa thì xả ra.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "tips",
+   "chapter": "이번 주 할 일 세 가지",
+   "lines": [
+    {
+     "id": "s11-01",
+     "text": "그럼 우리는 무엇을 할 수 있을까요. 세 가지만 기억하세요.",
+     "vi": "Vậy ta có thể làm gì? Chỉ cần nhớ ba điều.",
+     "facts": []
+    },
+    {
+     "id": "s11-02",
+     "text": "하나, 햇김 철에 사세요.",
+     "vi": "Một, mua vào mùa rong mới.",
+     "facts": []
+    },
+    {
+     "id": "s11-03",
+     "text": "겨울부터 이른 봄까지, 새 김이 마른김으로 풀리는 때입니다.",
+     "vi": "Từ mùa đông đến đầu xuân là lúc rong mới được làm khô và ra chợ.",
+     "facts": []
+    },
+    {
+     "id": "s11-04",
+     "text": "작년 1월엔 열 장 값이 1,562원에서",
+     "tts": "작년 일월엔 열 장 값이 천오백육십이 원에서",
+     "vi": "Tháng 1 năm ngoái, giá 10 lá từ 1.562 won",
+     "facts": [
+      "f60"
+     ]
+    },
+    {
+     "id": "s11-05",
+     "text": "일주일 새 1,436원으로 내려왔어요.",
+     "tts": "일주일 새 천사백삼십육 원으로 내려왔어요.",
+     "vi": "xuống 1.436 won chỉ trong một tuần.",
+     "facts": [
+      "f60"
+     ]
+    },
+    {
+     "id": "s11-06",
+     "text": "다만 올해 1월처럼 오히려 오른 해도 있으니, 두세 곳 값을 견줘 보고 사세요.",
+     "tts": "다만 올해 일월처럼 오히려 오른 해도 있으니, 두세 곳 값을 견줘 보고 사세요.",
+     "vi": "Nhưng cũng có năm giá lại tăng như tháng 1 năm nay, nên hãy so giá hai ba chỗ rồi mua.",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s11-07",
+     "text": "수산물 할인 행사 때는 마른김이 할인 품목에 들기도 합니다.",
+     "vi": "Trong các đợt khuyến mãi hải sản, rong khô cũng hay được giảm giá.",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s11-08",
+     "text": "둘, 조미김 대신 마른김 한 속을 사서 직접 구워 보세요.",
+     "vi": "Hai, thay vì rong tẩm sẵn, hãy mua một bó rong khô về tự nướng.",
+     "facts": []
+    },
+    {
+     "id": "s11-09",
+     "text": "업계에선 조미김이 같은 양 마른김보다 2~4배 비싸게 팔린다고 봐요.",
+     "tts": "업계에선 조미김이 같은 양 마른김보다 두 배에서 네 배 비싸게 팔린다고 봐요.",
+     "vi": "Trong ngành ước tính rong tẩm bán đắt gấp 2–4 lần cùng lượng rong khô.",
+     "facts": [
+      "f30"
+     ]
+    },
+    {
+     "id": "s11-10",
+     "text": "들기름 한 숟가락, 소금 한 꼬집이면 옛 맛이 납니다.",
+     "vi": "Một thìa dầu tía tô, một nhúm muối là ra vị ngày xưa.",
+     "facts": []
+    },
+    {
+     "id": "s11-11",
+     "text": "셋, 오늘 찬장의 김 봉지를 꺼내 보세요.",
+     "vi": "Ba, hôm nay lấy gói rong trong tủ ra xem.",
+     "facts": []
+    },
+    {
+     "id": "s11-12",
+     "text": "좋은 김은 윤기가 돌고, 색과 향이 진합니다.",
+     "vi": "Rong tốt thì bóng, màu và mùi đậm.",
+     "facts": [
+      "f64"
+     ]
+    },
+    {
+     "id": "s11-13",
+     "text": "붉은빛이 돈다면, 오래됐거나 습기를 먹은 김이에요.",
+     "vi": "Nếu ngả đỏ là rong đã cũ hoặc bị ẩm.",
+     "facts": [
+      "f64"
+     ]
+    },
+    {
+     "id": "s11-14",
+     "text": "처음에 약속드린 확인법이 바로 이겁니다.",
+     "vi": "Đây chính là cách kiểm tra đã hứa ở đầu video.",
+     "facts": []
+    },
+    {
+     "id": "s11-15",
+     "text": "밀봉된 김은 보통 6개월에서 1년까지 갑니다.",
+     "tts": "밀봉된 김은 보통 육 개월에서 일 년까지 갑니다.",
+     "vi": "Rong đóng kín thường để được từ 6 tháng đến 1 năm.",
+     "facts": [
+      "f62"
+     ]
+    },
+    {
+     "id": "s11-16",
+     "text": "뜯은 김은 일주일 안에 드시는 게 좋고요.",
+     "vi": "Rong đã mở nên ăn trong một tuần.",
+     "facts": [
+      "f62"
+     ]
+    },
+    {
+     "id": "s11-17",
+     "text": "남으면 방습제를 넣어 밀폐 용기에 두거나,",
+     "vi": "Còn dư thì cho gói hút ẩm vào hộp kín,",
+     "facts": [
+      "f63"
+     ]
+    },
+    {
+     "id": "s11-18",
+     "text": "꼭 싸서 냉동실에 넣으면 맛과 향이 오래 갑니다.",
+     "vi": "hoặc bọc kỹ cho vào ngăn đá thì giữ vị và mùi lâu.",
+     "facts": [
+      "f63"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "kind": "ending",
+   "chapter": "다시, 정옥 할머니",
+   "lines": [
+    {
+     "id": "s12-01",
+     "text": "다시 정옥 할머니의 마트로 가 볼까요.",
+     "vi": "Hãy quay lại siêu thị của bà Jeong-ok.",
+     "facts": []
+    },
+    {
+     "id": "s12-02",
+     "text": "이제 할머니는 압니다.",
+     "vi": "Giờ thì bà đã hiểu.",
+     "facts": []
+    },
+    {
+     "id": "s12-03",
+     "text": "김이 비싼 건 누구 하나의 욕심 때문만은 아니라는 걸.",
+     "vi": "Rong đắt không chỉ vì lòng tham của một ai.",
+     "facts": []
+    },
+    {
+     "id": "s12-04",
+     "text": "바다 건너 값, 데워지는 바다, 좁은 가공의 문.",
+     "vi": "Giá bên kia biển, biển ấm lên, cánh cửa chế biến hẹp.",
+     "facts": []
+    },
+    {
+     "id": "s12-05",
+     "text": "세 톱니가 바닥값을 밀어 올렸다는 걸요.",
+     "vi": "Ba bánh răng đã đẩy giá sàn lên.",
+     "facts": []
+    },
+    {
+     "id": "s12-06",
+     "text": "할머니는 이번 겨울, 햇김이 풀리면 마른김 한 속을 사기로 했습니다.",
+     "vi": "Mùa đông này, khi rong mới ra chợ, bà quyết định mua một bó rong khô.",
+     "facts": []
+    },
+    {
+     "id": "s12-07",
+     "text": "반은 냉동실에 넣고, 반은 들기름 발라 굽기로요.",
+     "vi": "Nửa cho vào ngăn đá, nửa quét dầu tía tô nướng.",
+     "facts": []
+    },
+    {
+     "id": "s12-08",
+     "text": "손주들은 할머니 김이 제일 고소하다고 하겠죠.",
+     "vi": "Chắc các cháu sẽ khen rong bà nướng là thơm nhất.",
+     "facts": []
+    },
+    {
+     "id": "s12-09",
+     "text": "연탄불은 없지만, 프라이팬에 한 장씩 올려 굽는 그 냄새는 그대로일 겁니다.",
+     "vi": "Không còn bếp than tổ ong, nhưng mùi thơm khi đặt từng lá lên chảo nướng chắc vẫn như xưa.",
+     "facts": []
+    },
+    {
+     "id": "s12-10",
+     "text": "\"이제 김도 아껴 먹어요.\" 그 말은 그대로입니다.",
+     "vi": "\"Giờ rong cũng phải ăn dè.\" Câu ấy vẫn vậy.",
+     "facts": []
+    },
+    {
+     "id": "s12-11",
+     "text": "다만 이제는, 알고 아낍니다.",
+     "vi": "Chỉ là giờ đây, ta tiết kiệm một cách hiểu biết.",
+     "facts": []
+    },
+    {
+     "id": "s12-12",
+     "text": "김값의 바닥값, 언젠가 우리 밥상 쪽으로 조금 내려오길 바랍니다.",
+     "vi": "Mong rằng giá sàn của rong biển, một ngày nào đó sẽ hạ xuống phía mâm cơm nhà ta.",
+     "facts": []
+    },
+    {
+     "id": "s12-13",
+     "text": "올겨울 김 봉지를 고르실 때, 오늘 이야기가 떠오르시면 좋겠습니다.",
+     "vi": "Mùa đông này khi chọn gói rong, mong quý vị nhớ đến câu chuyện hôm nay.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "kind": "cta",
+   "chapter": "여러분의 선택은?",
+   "lines": [
+    {
+     "id": "s13-01",
+     "text": "오늘의 질문입니다.",
+     "vi": "Câu hỏi hôm nay.",
+     "facts": []
+    },
+    {
+     "id": "s13-02",
+     "text": "김, 여러분 댁은 어떻게 드세요?",
+     "vi": "Rong biển, nhà quý vị ăn thế nào?",
+     "facts": []
+    },
+    {
+     "id": "s13-03",
+     "text": "A, 마른김 사서 직접 굽는다.",
+     "vi": "A: mua rong khô về tự nướng.",
+     "facts": []
+    },
+    {
+     "id": "s13-04",
+     "text": "B, 편하게 조미김을 산다.",
+     "vi": "B: mua rong tẩm sẵn cho tiện.",
+     "facts": []
+    },
+    {
+     "id": "s13-05",
+     "text": "댓글에 A 또는 B로 남겨 주세요.",
+     "vi": "Hãy để lại A hoặc B trong bình luận.",
+     "facts": []
+    },
+    {
+     "id": "s13-06",
+     "text": "도움이 되셨다면 구독과 좋아요 부탁드립니다.",
+     "vi": "Nếu thấy hữu ích, xin đăng ký và bấm thích.",
+     "facts": []
+    },
+    {
+     "id": "s13-07",
+     "text": "오늘도 끝까지 함께해 주셔서 고맙습니다.",
+     "vi": "Cảm ơn quý vị đã ở lại đến cuối.",
+     "facts": []
+    },
+    {
+     "id": "s13-08",
+     "text": "다음 이야기에서 또 뵙겠습니다.",
+     "vi": "Hẹn gặp lại trong câu chuyện tiếp theo.",
+     "facts": []
+    }
+   ]
+  }
+ ],
+ "ab_question": {
+  "q": "김, 여러분 댁은 어떻게 드세요?",
+  "a": "마른김 사서 직접 굽는다",
+  "b": "편하게 조미김을 산다"
+ }
+}
