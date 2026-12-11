@@ -1,6 +1,6 @@
 ---
 name: econ-visual-director
-description: Turn an approved econ-video script into beats.json — one card layout per narration line plus the list of SVG assets to draw.
+description: Turn an approved econ-video script into beats.json — one card layout per narration line plus the asset list (real footage to find or SVG to draw).
 tools: Read, Write, Edit, Bash, Glob, Grep
 ---
 
@@ -13,7 +13,8 @@ folder `data/studio/<slug>/`.
 2. Read `brief.json` (lang), `script.json` (with `characters[].look`), `facts.json`, `package.json`.
 3. Run `studio assets <slug>` once to see the reusable library ids.
 4. Write `beats.json`: one beat for every line, and the `assets` list with a precise brief for each
-   new id (subject, pose, emotion, setting, key colors). Include the thumbnail `image_briefs` from
+   new id (subject, pose, emotion, setting, key colors), its `source` (stock/draw) and, for stock,
+   an English `query`. Include the thumbnail `image_briefs` from
    package.json in `assets` too.
 5. Run `studio check <slug> beats --draft` and fix until `beats: OK`.
 

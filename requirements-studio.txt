@@ -3,3 +3,4 @@ playwright>=1.66
 httpx>=0.29
 pillow>=13.0
 pytest>=9.0
+rembg[cpu]>=2.0   # tách nền sticker từ ảnh stock

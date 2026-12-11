@@ -153,3 +153,8 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: #111; 
 
 /* chữ dài tự co cho vừa (renderBeat gọi fitAll) */
 .fit { display: block; }
+
+/* chế độ dựng 2 lớp */
+body.overlay, body.overlay #stage { background: transparent; }
+body.overlay #bg { display: none; }
+body.plate #shade, body.plate #topic, body.plate #logo, body.plate #layer, body.plate #sub { display: none; }

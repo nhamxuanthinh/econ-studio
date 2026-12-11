@@ -65,17 +65,39 @@ Two cards side by side: an asset card (sticker/character) plus a data card works
 
 ```json
 "assets": [
- {"id": "bg_dairy_farm", "kind": "background", "brief": "chuồng bò sữa buổi sáng, nhìn từ cửa chuồng"},
- {"id": "milk_carton", "kind": "sticker", "brief": "hộp sữa 1L giấy, nhãn xanh dương, nghiêng nhẹ"},
- {"id": "char_moon_worried", "kind": "character", "brief": "문 씨 할머니 (xem characters.look), đứng, tay cầm hộp sữa, mặt lo lắng"},
- {"id": "polaroid_market_1980", "kind": "polaroid", "brief": "chợ truyền thống thập niên 80, xe đẩy sữa"}
+ {"id": "bg_dairy_farm", "kind": "background", "source": "stock", "query": "dairy cows barn morning",
+  "brief": "chuồng bò sữa buổi sáng, nhìn từ cửa chuồng"},
+ {"id": "milk_carton", "kind": "sticker", "source": "draw", "brief": "hộp sữa 1L giấy kiểu Hàn, chữ 우유, nghiêng nhẹ"},
+ {"id": "char_moon_worried", "kind": "character", "source": "draw", "brief": "문 씨 할머니 (xem characters.look), đứng, tay cầm hộp sữa, mặt lo lắng"},
+ {"id": "polaroid_market_1980", "kind": "polaroid", "source": "draw", "brief": "chợ truyền thống thập niên 80, xe đẩy sữa"}
 ]
 ```
+
+### Source: real footage or drawing
+
+Each asset carries `source`: `stock` (free-license footage/photo found by `econ-footage`) or `draw`
+(SVG by `econ-illustrator`). Real footage is what keeps a 20-minute video from looking flat; the
+reference channel runs darkened real footage behind every card.
+
+- **background** → `stock` video by default (the renderer blurs and darkens it). Write `query` in
+  English, concrete and filmable: "supermarket dairy aisle", "dairy cows barn morning",
+  "container ship port aerial", "milk bottling factory line". Change background every 15–25 s, so a
+  video needs 30–50 background ids; repeat one only after a gap.
+- **sticker** of a generic real object (cow, coins, tractor, cheese, grain sack) → `stock` photo,
+  cut out. An object carrying text in the video's language (a Korean milk carton, a price tag, a
+  Korean newspaper) → `draw`.
+- **character** (any named, fictional person) → always `draw`. A real stranger's photo must never
+  play the fictional 순자 할머니 or a "struggling farmer".
+- **polaroid** → `stock` photo for a place or thing ("1980s Seoul street" rarely exists; a "dairy
+  farm aerial" does); `draw` when it shows the fictional character.
+- **thumb** → `stock` photo when a real photo of the hero object exists, else `draw`.
+
+`query` is required for `stock`; the brief still describes what the picture must show.
 
 Kinds and canvases: background 1920×1080 (full scene), sticker 600×600 (single object, transparent
 background), character 500×800 (full body, transparent), polaroid 640×460 (full scene), scene
 1600×900. Reuse ids from `studio/library/` (listed by `python -m studio assets <slug>`) instead of
-redrawing them. Plan 8-14 backgrounds and 25-45 other assets per video; each character gets
+redrawing them. Plan 30-50 backgrounds (mostly stock video) and 25-45 other assets per video; each character gets
 2-4 poses with ids `char_<id>_<pose>`.
 
 `python -m studio check <slug> beats --draft` until `beats: OK`.

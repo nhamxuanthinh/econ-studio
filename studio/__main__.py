@@ -8,7 +8,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from . import checks, langs, package, project, render, sources, tts
+from . import checks, langs, package, project, render, sources, stock, tts
 from .config import FONTS, LIBRARY, S
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -47,6 +47,14 @@ def cmd_doctor(a):
               f"{lg.voice_id or f'THIẾU (python -m studio voices --lang {code})'} | kênh: {lg.channel}{mark}")
         if code in need:
             ok &= bool(lg.voice_id)
+    ks = stock.keys()
+    print("ảnh/video stock: " + ", ".join(f"{p.upper()}_API_KEY {'có' if v else 'THIẾU'}" for p, v in ks.items())
+          + ("" if any(ks.values()) else " (không có -> mọi asset phải vẽ)"))
+    try:
+        import rembg  # noqa: F401
+        print("rembg (tách nền sticker): ok")
+    except ImportError:
+        print("rembg: THIẾU (pip install \"rembg[cpu]\")")
     print(f"dữ liệu: {S.data_dir}")
     ok &= bool(S.ai33_api_key)
     return 0 if ok else 1
@@ -107,9 +115,22 @@ def cmd_assets(a):
     missing = sorted(u for u in used if not render.asset_path(a.slug, u))
     undeclared = sorted(u for u in used if u not in need and not render.asset_path(a.slug, u))
     lib = sorted(p.stem for p in LIBRARY.glob("*.svg")) if LIBRARY.is_dir() else []
-    print(json.dumps({"used": len(used), "missing": missing, "undeclared_missing": undeclared,
-                      "library": lib}, ensure_ascii=False, indent=1))
+    stock_ids = [u for u in missing if need.get(u, {}).get("source") == "stock"]
+    print(json.dumps({"used": len(used), "missing": missing,
+                      "missing_stock": stock_ids, "missing_draw": [u for u in missing if u not in stock_ids],
+                      "undeclared_missing": undeclared, "library": lib}, ensure_ascii=False, indent=1))
     return 0 if not missing else 1
+
+
+def cmd_stock_search(a):
+    r = stock.search(a.slug, a.asset, a.q, a.kind, a.n, a.provider or None)
+    print(json.dumps(r, ensure_ascii=False, indent=1))
+    return 0 if r["candidates"] else 1
+
+
+def cmd_stock_pick(a):
+    out = stock.pick(a.slug, a.asset, a.n, cutout=a.cutout, start=a.start)
+    print(out)
 
 
 def cmd_tts(a):
@@ -170,6 +191,14 @@ def main(argv=None):
     p = sp.add_parser("check"); p.add_argument("slug"); p.add_argument("what", nargs="+", choices=list(checks.ALL)); p.add_argument("--draft", action="store_true", help="chưa có ảnh: bỏ qua kiểm tra file asset"); p.set_defaults(fn=cmd_check)
     p = sp.add_parser("fetch-sources", help="tải trang nguồn vào sources/ để kiểm chứng"); p.add_argument("slug"); p.add_argument("urls", nargs="*"); p.add_argument("--force", action="store_true"); p.set_defaults(fn=lambda a: sources.fetch(a.slug, a.urls, a.force) and None)
     p = sp.add_parser("verify-facts", help="bảng fact đã/chưa khớp nguồn -> sources/verify.json"); p.add_argument("slug"); p.set_defaults(fn=lambda a: print(json.dumps(sources.report(a.slug), ensure_ascii=False, indent=1)))
+    p = sp.add_parser("stock-search", help="tìm ảnh/video free license cho một asset")
+    p.add_argument("slug"); p.add_argument("asset"); p.add_argument("--q", required=True)
+    p.add_argument("--kind", choices=("video", "photo"), default="photo"); p.add_argument("--n", type=int, default=8)
+    p.add_argument("--provider", nargs="*", choices=("pexels", "pixabay")); p.set_defaults(fn=cmd_stock_search)
+    p = sp.add_parser("stock-pick", help="tải + xử lý ứng viên số n, ghi giấy phép")
+    p.add_argument("slug"); p.add_argument("asset"); p.add_argument("n", type=int)
+    p.add_argument("--cutout", action="store_true", help="tách nền (sticker)")
+    p.add_argument("--start", type=float, default=0.0, help="giây bắt đầu cắt video"); p.set_defaults(fn=cmd_stock_pick)
     p = sp.add_parser("assets"); p.add_argument("slug"); p.set_defaults(fn=cmd_assets)
     p = sp.add_parser("preview-assets"); p.add_argument("slug"); p.add_argument("ids", nargs="*"); p.set_defaults(fn=lambda a: print(render.preview_assets(a.slug, a.ids)))
     p = sp.add_parser("tts"); p.add_argument("slug"); p.add_argument("--dry", action="store_true"); p.set_defaults(fn=cmd_tts)

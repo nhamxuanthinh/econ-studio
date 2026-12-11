@@ -10,9 +10,15 @@ from . import langs, project
 from .config import LIBRARY, S, TEMPLATES
 
 
+FPS = 30
+# Giống CSS #bg (cards.css): phóng to phủ viền, blur 5px, saturate .85, brightness .55
+BG_FILTER = "scale=2000:1125,crop=1920:1080,gblur=sigma=5,eq=saturation=0.85,colorchannelmixer=rr=0.55:gg=0.55:bb=0.55"
+VIDEO_EXT = (".mp4",)
+
+
 def asset_path(slug: str, asset_id: str) -> Path | None:
     for base in (project.pdir(slug) / "assets", LIBRARY):
-        for ext in (".svg", ".png", ".jpg"):
+        for ext in (".svg", ".png", ".jpg", ".mp4"):
             p = base / f"{asset_id}{ext}"
             if p.is_file():
                 return p
@@ -35,8 +41,18 @@ def _browser(pw):
         return pw.chromium.launch()
 
 
+def _tpl_hash() -> str:
+    return "".join(hashlib.sha1((TEMPLATES / n).read_bytes()).hexdigest()[:10] for n in ("frame.html", "cards.css", "cards.js"))
+
+
+def _file_key(p: Path) -> str:
+    st = p.stat()
+    return f"{p.name}:{st.st_size}:{int(st.st_mtime)}"
+
+
 def frame_specs(slug: str) -> list[dict]:
-    """Ghép script + beats + timeline thành danh sách khung (mỗi câu một khung)."""
+    """Ghép script + beats + timeline thành danh sách khung (mỗi câu một khung).
+    Khung = lớp thẻ trong suốt (beat.bg rỗng); nền ghi riêng ở spec["bg"] để ffmpeg ghép."""
     script = project.load(slug, "script.json")
     beats = {b["line"]: b for b in project.load(slug, "beats.json")["beats"]}
     tl = project.load(slug, "audio/timeline.json")
@@ -48,6 +64,8 @@ def frame_specs(slug: str) -> list[dict]:
         b = beats.get(ln["id"]) or {}
         bg = b.get("bg") or prev_bg
         prev_bg = bg
+        if bg and not asset_path(slug, bg):
+            raise FileNotFoundError(f"Thiếu nền '{bg}'")
         cards = []
         for c in b.get("cards") or []:
             c = dict(c)
@@ -55,11 +73,30 @@ def frame_specs(slug: str) -> list[dict]:
                 c["src"] = _url(slug, c.pop("asset"))
             cards.append(c)
         end = tl["lines"][i + 1]["start"] if i + 1 < len(tl["lines"]) else tl["duration"] + 1.5
-        specs.append({"line": ln["id"], "start": item["start"], "dur": round(end - item["start"], 3),
-                      "beat": {"bg": _url(slug, bg), "topic": b.get("topic", sec.get("chapter", "")),
+        specs.append({"line": ln["id"], "start": item["start"], "dur": round(end - item["start"], 3), "bg": bg,
+                      "beat": {"bg": "", "topic": b.get("topic", sec.get("chapter", "")),
                                "source": b.get("source", ""), "sub": ln["text"],
                                "logo": lang.channel, "lang": lang.code, "cards": cards}})
     return specs
+
+
+def _plates(slug: str, ids: set[str], page) -> dict[str, str]:
+    """Ảnh nền tĩnh đã làm mờ/tối (CSS) cho mỗi nền; nền video dùng khung poster. Dùng cho nền ảnh và cho QA."""
+    from . import stock
+
+    bdir = project.pdir(slug) / "frames" / "bg"
+    bdir.mkdir(parents=True, exist_ok=True)
+    tpl, out = _tpl_hash(), {}
+    for aid in sorted(ids):
+        src = asset_path(slug, aid)
+        h = hashlib.sha1(f"{tpl}|{_file_key(src)}".encode()).hexdigest()[:10]
+        png = bdir / f"plate_{aid}_{h}.png"
+        if not png.is_file():
+            img = stock.poster(src, bdir / f"poster_{aid}.jpg") if src.suffix in VIDEO_EXT else src
+            page.evaluate("u => window.renderPlate(u)", img.resolve().as_uri())
+            page.screenshot(path=str(png))
+        out[aid] = str(png)
+    return out
 
 
 def frames(slug: str, only: list[str] | None = None) -> list[dict]:
@@ -70,43 +107,95 @@ def frames(slug: str, only: list[str] | None = None) -> list[dict]:
     specs = frame_specs(slug)
     if only:
         specs = [s for s in specs if s["line"] in only]
-    # khoá cache gồm cả template: sửa CSS/JS thì mọi khung được vẽ lại
-    tpl = "".join(hashlib.sha1((TEMPLATES / n).read_bytes()).hexdigest() for n in ("frame.html", "cards.css", "cards.js"))
+    tpl = _tpl_hash()            # khoá cache gồm cả template: sửa CSS/JS thì mọi khung được vẽ lại
     todo = []
     for s in specs:
         h = hashlib.sha1((tpl + json.dumps(s["beat"], sort_keys=True, ensure_ascii=False)).encode()).hexdigest()[:12]
-        s["png"] = str(fdir / f"{h}.png")
+        s["png"] = str(fdir / f"ov_{h}.png")
         if not Path(s["png"]).is_file():
             todo.append(s)
-    if todo:
-        with sync_playwright() as pw:
-            br = _browser(pw)
-            page = br.new_page(viewport={"width": 1920, "height": 1080})
-            page.goto((TEMPLATES / "frame.html").resolve().as_uri())
-            for n, s in enumerate(todo, 1):
-                page.evaluate("b => window.renderBeat(b)", s["beat"])
-                page.screenshot(path=s["png"])
-                if n % 25 == 0:
-                    print(f"  khung {n}/{len(todo)}", flush=True)
-            br.close()
-    project.save(slug, "frames/frames.json", specs)
+    with sync_playwright() as pw:
+        br = _browser(pw)
+        page = br.new_page(viewport={"width": 1920, "height": 1080})
+        page.goto((TEMPLATES / "frame.html").resolve().as_uri())
+        plates = _plates(slug, {s["bg"] for s in specs if s["bg"]}, page)
+        for n, s in enumerate(todo, 1):
+            page.evaluate("b => window.renderBeat(b)", s["beat"])
+            page.screenshot(path=s["png"], omit_background=True)
+            if n % 25 == 0:
+                print(f"  khung {n}/{len(todo)}", flush=True)
+        br.close()
+    for s in specs:
+        s["plate"] = plates.get(s["bg"], "")
+    if not only:
+        project.save(slug, "frames/frames.json", specs)
     return specs
+
+
+def compose(spec: dict, size: tuple[int, int] = (1920, 1080)):
+    """Khung hoàn chỉnh (nền poster + lớp thẻ) dạng PIL, để QA."""
+    from PIL import Image
+
+    base = Image.open(spec["plate"]).convert("RGBA") if spec.get("plate") else Image.new("RGBA", (1920, 1080), "#111")
+    base.alpha_composite(Image.open(spec["png"]).convert("RGBA"))
+    return base.convert("RGB").resize(size) if size != (1920, 1080) else base.convert("RGB")
+
+
+def _bg_runs(specs: list[dict]) -> list[tuple[str, int]]:
+    """Gộp các câu liền nhau cùng nền -> [(bg, số khung)] theo khung 30fps, không trôi thời gian."""
+    runs, t = [], 0.0
+    for s in specs:
+        f0, t = round(t * FPS), t + s["dur"]
+        nf = round(t * FPS) - f0
+        if runs and runs[-1][0] == s["bg"]:
+            runs[-1] = (s["bg"], runs[-1][1] + nf)
+        else:
+            runs.append((s["bg"], nf))
+    return runs
+
+
+def _bg_segment(slug: str, bg: str, plate: str, nframes: int, k: int) -> Path:
+    sdir = project.pdir(slug) / "frames" / "bg"
+    src = asset_path(slug, bg) if bg else None
+    key = f"{BG_FILTER}|{_file_key(src) if src else 'none'}|{Path(plate).name if plate else ''}|{nframes}|{k % 2}"
+    out = sdir / f"seg_{hashlib.sha1(key.encode()).hexdigest()[:12]}.mp4"
+    if out.is_file():
+        return out
+    enc = ["-frames:v", str(nframes), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+           "-pix_fmt", "yuv420p", "-r", str(FPS), str(out)]
+    if src and src.suffix in VIDEO_EXT:          # video thật: lặp nếu đoạn dài hơn clip
+        cmd = ["-stream_loop", "-1", "-i", str(src), "-vf", f"fps={FPS},{BG_FILTER}"]
+    elif plate:                                  # ảnh tĩnh: trôi chậm cho đỡ đứng hình
+        d = max(nframes / FPS, 1)
+        x = f"96*t/{d:.2f}" if k % 2 == 0 else f"96-96*t/{d:.2f}"
+        cmd = ["-loop", "1", "-framerate", str(FPS), "-i", plate,
+               "-vf", f"scale=2016:1134,crop=1920:1080:x='{x}':y='27'"]
+    else:
+        cmd = ["-f", "lavfi", "-i", f"color=c=0x111111:s=1920x1080:r={FPS}"]
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *cmd, *enc], check=True)
+    return out
 
 
 def video(slug: str) -> Path:
     specs = project.load(slug, "frames/frames.json")
     pd = project.pdir(slug)
+    plates = {s["bg"]: s.get("plate", "") for s in specs}
+    segs = [_bg_segment(slug, bg, plates.get(bg, ""), nf, k) for k, (bg, nf) in enumerate(_bg_runs(specs)) if nf > 0]
+    bg_list = pd / "frames" / "bg_concat.txt"
+    bg_list.write_text("".join(f"file '{p.as_posix()}'\n" for p in segs), encoding="utf-8")
     lst = pd / "frames" / "concat.txt"
     body = "".join(f"file '{Path(s['png']).as_posix()}'\nduration {s['dur']:.3f}\n" for s in specs)
     body += f"file '{Path(specs[-1]['png']).as_posix()}'\n"
     lst.write_text(body, encoding="utf-8")
     out = pd / "upload" / "video.mp4"
     out.parent.mkdir(parents=True, exist_ok=True)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stats", "-f", "concat", "-safe", "0", "-i", str(lst),
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stats",
+                    "-f", "concat", "-safe", "0", "-i", str(bg_list),
+                    "-f", "concat", "-safe", "0", "-i", str(lst),
                     "-i", str(pd / "audio" / "narration.wav"),
-                    "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
-                    "-tune", "stillimage", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
-                    "-shortest", str(out)], check=True)
+                    "-filter_complex", f"[1:v]fps={FPS},format=rgba[o];[0:v][o]overlay=format=auto,format=yuv420p[v]",
+                    "-map", "[v]", "-map", "2:a", "-c:v", "libx264", "-preset", "fast", "-crf", "20",
+                    "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(out)], check=True)
     return out
 
 
@@ -147,7 +236,7 @@ def sheet(slug: str, every: int = 1, cols: int = 5, limit: int = 60) -> list[Pat
         d = ImageDraw.Draw(img)
         for i, s in enumerate(chunk):
             x, y = (i % cols) * w, (i // cols) * (h + 22)
-            img.paste(Image.open(s["png"]).resize((w, h)), (x, y))
+            img.paste(compose(s, (w, h)), (x, y))
             d.text((x + 4, y + h + 4), f"{s['line']} {s['start']:.0f}s", fill="black")
         out = project.pdir(slug) / "frames" / f"sheet_{k // limit + 1:02d}.jpg"
         img.save(out, quality=80)
@@ -160,9 +249,15 @@ def preview_assets(slug: str, ids: list[str] | None = None) -> Path:
     from playwright.sync_api import sync_playwright
 
     adir = project.pdir(slug) / "assets"
-    files = sorted(p for p in adir.glob("*.svg") if not ids or p.stem in ids)
+    from . import stock
+
+    files = sorted(p for p in adir.iterdir() if p.suffix in (".svg", ".png", ".jpg", ".mp4")
+                   and not p.stem.startswith("_") and (not ids or p.stem in ids))
+    def show(p: Path) -> Path:
+        return stock.poster(p, project.pdir(slug) / "frames" / "bg" / f"poster_{p.stem}.jpg") if p.suffix == ".mp4" else p
     cells = "".join(
-        f'<figure><img src="{p.resolve().as_uri()}"><figcaption>{p.stem}</figcaption></figure>' for p in files)
+        f'<figure><img src="{show(p).resolve().as_uri()}"><figcaption>{p.stem}{" ▶" if p.suffix == ".mp4" else ""}</figcaption></figure>'
+        for p in files)
     html = ("<html><body style='margin:0;background:#3a3631;font:16px sans-serif;color:#fff'>"
             "<style>div{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:18px}"
             "figure{margin:0;background:#2a2622;padding:10px;text-align:center}"

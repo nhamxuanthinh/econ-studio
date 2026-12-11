@@ -258,9 +258,44 @@ def beats(slug: str, need_assets: bool = True) -> list[Issue]:
                 pack = r"\d+(?:\.\d+)?\s*(?:ml|mL|L|ℓ|kg|g)\b"      # dung tích in trên bao bì: được phép
                 if any(re.search(r"\d", re.sub(pack, "", re.sub(r"<[^>]+>", "", t))) for t in texts):
                     iss.append(("error", aid, "hình có chữ số trong <text> (giá, %, năm): bỏ số, số liệu chỉ nằm trên thẻ"))
+    for x in b.get("assets", []):
+        if x.get("source", "draw") not in ("draw", "stock"):
+            iss.append(("error", x.get("id", "?"), "source phải là draw hoặc stock"))
+        if x.get("source") == "stock" and not x.get("query"):
+            iss.append(("warn", x.get("id", "?"), "asset stock nên có query (tiếng Anh) để tìm"))
+        if x.get("source") == "stock" and x.get("kind") == "character":
+            iss.append(("error", x["id"], "nhân vật hư cấu phải vẽ (source draw): không gán ảnh người thật"))
+    if need_assets:
+        iss += licenses_issues(slug, b)
     extra = set(by_line) - {ln["id"] for _, ln in _all_lines(sc)}
     if extra:
         iss.append(("error", "beats", f"beat trỏ tới câu không tồn tại: {sorted(extra)[:5]}"))
+    return iss
+
+
+def licenses_issues(slug: str, b: dict) -> list[Issue]:
+    """Mọi file không phải SVG tự vẽ (ảnh/video tải về) phải có giấy phép ghi trong licenses.json."""
+    from . import stock
+
+    iss: list[Issue] = []
+    lic = stock.licenses(slug)
+    card_ids = {c.get("asset") for bt in b.get("beats", []) for c in bt.get("cards") or []}
+    ids = {bt.get("bg") for bt in b.get("beats", [])} | card_ids
+    try:
+        ids |= set(project.load(slug, "package.json").get("thumbnail", {}).get("images", []))
+    except FileNotFoundError:
+        pass
+    for aid in sorted(i for i in ids if i):
+        ap = render.asset_path(slug, aid)
+        if not ap or ap.suffix == ".svg" or ap.parent != project.pdir(slug) / "assets":
+            continue
+        if ap.suffix in render.VIDEO_EXT and aid in card_ids:
+            iss.append(("error", aid, "video chỉ dùng làm nền (bg), không đặt trong thẻ"))
+        x = lic.get(aid) or {}
+        miss = [k for k in ("provider", "page_url", "author", "license") if not x.get(k)]
+        if miss or x.get("file") != ap.name:
+            iss.append(("error", aid, f"file tải về thiếu giấy phép trong licenses.json ({', '.join(miss) or 'file không khớp'}): "
+                                      "chỉ dùng file lấy qua `studio stock pick`"))
     return iss
 
 

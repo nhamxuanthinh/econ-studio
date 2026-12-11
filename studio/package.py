@@ -92,6 +92,11 @@ def build(slug: str) -> dict:
         names = ("、" if lang.code == "ja" else ", ").join(fic)
         d.append(ui["fic"].format(names=josa(names) if lang.code == "ko" else names))
     d.append(ui["img"])
+    from . import stock
+    used = stock.licenses(slug)
+    if used:
+        provs = sorted({{"pexels": "Pexels", "pixabay": "Pixabay"}.get(x["provider"], x["provider"]) for x in used.values()})
+        d.append(ui["stock"].format(providers=", ".join(provs)))
     d.append(ui["nums"])
     if p.get("disclaimer_extra"):
         d.append(f"{dot} {p['disclaimer_extra']}")

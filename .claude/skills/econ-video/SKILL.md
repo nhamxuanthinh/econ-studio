@@ -45,16 +45,21 @@ Each stage ends on its gate. Pass the slug in every agent prompt; agents know th
 3. **review** — dispatch `econ-reviewer`. `verdict: revise` → dispatch `econ-scriptwriter` again (it
    reads review.json) → `econ-reviewer` again. Budget: 3 rounds. Gate: `studio check <slug> review` OK.
 4. **visuals** — dispatch `econ-visual-director`. Gate: `studio check <slug> beats --draft` OK.
-5. **illustrate** — `studio assets <slug>` lists `missing`. Split them into batches of ~12
-   (backgrounds together, each character's poses together, thumbnail art in its own batch) and
-   dispatch one `econ-illustrator` per batch, up to 4 in parallel. Gate: `studio assets <slug>` exits 0
+5. **illustrate** — `studio assets <slug>` lists `missing_stock` and `missing_draw`.
+   - `missing_stock`: dispatch `econ-footage` in batches of ~10 (up to 3 in parallel). No stock key
+     in `studio doctor` → treat them all as draw. Ids it reports as no-match → set their
+     `source` to `draw` in beats.json.
+   - `missing_draw`: batches of ~12 (each character's poses together, thumbnail art in its own
+     batch), one `econ-illustrator` per batch, up to 4 in parallel.
+   Run footage first, then the draw batches (they include footage's fallbacks). Gate: `studio assets <slug>` exits 0
    and `studio check <slug> beats package` OK.
 6. **tts** — `studio tts <slug>` (ai33, a few minutes; reruns reuse finished tasks, never pay twice).
 7. **render** — `studio produce <slug>`. It renders frames, video, thumbnail, upload texts and
    prints QA sheet paths. Look at every sheet and at `upload/thumbnail.jpg` (Read the images).
    Fix what you see: overflowing or overlapping text, an empty or wrong card, a picture that does
-   not match its line, the same frame repeated. Fix in beats.json (or re-dispatch an illustrator for
-   a bad asset), then `studio produce <slug>` again; unchanged frames are cached. Gate: `verify: OK`
+   not match its line, the same frame repeated, footage that shows another country's text or a
+   recognizable face as the story's character. Fix in beats.json (or re-dispatch the footage agent
+   or an illustrator for a bad asset), then `studio produce <slug>` again; unchanged frames are cached. Gate: `verify: OK`
    and sheets that you would publish.
 8. **done** — `studio status <slug> --status done --stage done`.
 

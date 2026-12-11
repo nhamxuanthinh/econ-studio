@@ -121,3 +121,29 @@ def test_slug_sequential():
     from studio.project import slugify
     assert slugify(set(), "ko") == "01-ko"
     assert slugify({"01-ko", "02-ko"}, "ja") == "03-ja"
+
+
+def test_bg_runs_frame_exact():
+    from studio import render
+    specs = [{"bg": "a", "dur": 1.01}, {"bg": "a", "dur": 2.02}, {"bg": "b", "dur": 0.5}, {"bg": "a", "dur": 1.0}]
+    runs = render._bg_runs(specs)
+    assert [r[0] for r in runs] == ["a", "b", "a"]
+    assert sum(r[1] for r in runs) == round(sum(s["dur"] for s in specs) * render.FPS)
+
+
+def test_stock_license_gate(data):
+    from PIL import Image
+    from studio import stock
+    beats = {"beats": [{"line": "s01-01", "bg": "bg_farm", "cards": [{"type": "sticker", "asset": "cow"}]}]}
+    adir = data / "v" / "assets"
+    adir.mkdir(parents=True)
+    Image.new("RGB", (8, 8)).save(adir / "cow.jpg")
+    (adir / "bg_farm.mp4").write_bytes(b"x")
+    msgs = [i[1] for i in checks.licenses_issues("v", beats)]
+    assert msgs == ["bg_farm", "cow"]
+    lic = {k: {"provider": "pexels", "page_url": "u", "author": "a", "license": "Pexels License", "file": f}
+           for k, f in (("bg_farm", "bg_farm.mp4"), ("cow", "cow.jpg"))}
+    stock._save_licenses("v", lic)
+    assert checks.licenses_issues("v", beats) == []
+    beats["beats"][0]["cards"].append({"type": "sticker", "asset": "bg_farm"})
+    assert any("video chỉ dùng làm nền" in i[2] for i in checks.licenses_issues("v", beats))

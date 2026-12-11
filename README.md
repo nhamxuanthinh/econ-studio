@@ -83,12 +83,13 @@ thể). Trong Claude Code, gõ: `làm video từ danh sách D:\...\list.md` (ski
 
 1. Sao chép `.env.example` → `.env`, điền `AI33_API_KEY`, chọn giọng bằng
    `.venv\Scripts\python -m studio voices --lang ko` (hoặc `ja`) rồi điền `STUDIO_VOICE_ID_KO` /
-   `STUDIO_VOICE_ID_JA`. Kiểm: `python -m studio doctor`.
+   `STUDIO_VOICE_ID_JA`. Điền `PEXELS_API_KEY` / `PIXABAY_API_KEY` (miễn phí) để dùng video và ảnh
+   thật làm nền, sticker; thiếu key thì mọi hình được vẽ SVG. Kiểm: `python -m studio doctor`.
 2. File danh sách: mỗi dòng một đề tài (.txt/.md/.docx). Dòng thụt vào hoặc `ghi chú:` ngay dưới =
    ghi chú cho đề tài đó; `[x]` = bỏ qua. Ngôn ngữ: dòng `lang: ja` áp cho các đề tài bên dưới,
    hoặc `[ja] đề tài` cho riêng một dòng; mặc định `ko` (đổi bằng `studio add file --lang ja`).
 3. Đầu ra mỗi video: `data/studio/<slug>/upload/` gồm `video.mp4`, `thumbnail.jpg`, `title.txt`,
-   `description.txt`, `tags.txt`, `pinned_comment.txt`, `upload.json`. Slug bắt đầu bằng mã ngôn ngữ.
+   `description.txt`, `tags.txt`, `pinned_comment.txt`, `upload.json`. Thư mục đánh số `01-ko`, `02-ko`, `09-ja`…
 
 ### Cài trên máy mới
 
@@ -107,7 +108,8 @@ copy .env.example .env                                                       # r
 
 Các khâu: `econ-researcher` (số liệu có nguồn) → `econ-scriptwriter` (kịch bản + tiêu đề/thumbnail) →
 `econ-reviewer` (tự duyệt, kiểm nguồn, tối đa 3 vòng) → `econ-visual-director` (thẻ đồ hoạ từng câu)
-→ `econ-illustrator` (vẽ SVG) → TTS ai33 → render (Playwright + ffmpeg). Mỗi khâu có cổng kiểm tra
+→ `econ-footage` (video/ảnh free license từ Pexels, Pixabay; giấy phép ghi ở `licenses.json`) và
+`econ-illustrator` (vẽ SVG cho nhân vật và vật có chữ) → TTS ai33 → render (Playwright vẽ lớp thẻ trong suốt, ffmpeg ghép lên nền video). Mỗi khâu có cổng kiểm tra
 cứng `python -m studio check`. Luật chung: `.claude/skills/econ-video/references/`; luật riêng từng
 ngôn ngữ: `references/lang-ko.md`, `lang-ja.md`. Thêm thị trường mới = thêm một mục trong
 `studio/langs.py` + `lang-<mã>.md` + bộ font trong `studio/templates/cards.css`.

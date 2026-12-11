@@ -76,7 +76,19 @@ const CARDS = {
 
 window.CARD_TYPES = Object.keys(CARDS);
 
+// Lớp nền (plate) và lớp thẻ (overlay) vẽ riêng; ffmpeg ghép nền video/ảnh với overlay trong suốt.
+window.renderPlate = async function (url) {
+  document.body.className = "plate";
+  const im = document.getElementById("bgimg");
+  im.src = url;
+  await im.decode();
+  return true;
+};
+
 window.renderBeat = async function (b) {
+  const overlay = !b.bg;                          // không có nền -> chụp trong suốt
+  document.body.className = overlay ? "overlay" : "";
+  document.documentElement.style.background = overlay ? "transparent" : "";
   document.getElementById("bgimg").src = b.bg || "";
   document.documentElement.lang = b.lang || "ko";
   document.getElementById("topicname").textContent = b.topic || "";
