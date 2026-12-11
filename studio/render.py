@@ -70,9 +70,11 @@ def frames(slug: str, only: list[str] | None = None) -> list[dict]:
     specs = frame_specs(slug)
     if only:
         specs = [s for s in specs if s["line"] in only]
+    # khoá cache gồm cả template: sửa CSS/JS thì mọi khung được vẽ lại
+    tpl = "".join(hashlib.sha1((TEMPLATES / n).read_bytes()).hexdigest() for n in ("frame.html", "cards.css", "cards.js"))
     todo = []
     for s in specs:
-        h = hashlib.sha1(json.dumps(s["beat"], sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:12]
+        h = hashlib.sha1((tpl + json.dumps(s["beat"], sort_keys=True, ensure_ascii=False)).encode()).hexdigest()[:12]
         s["png"] = str(fdir / f"{h}.png")
         if not Path(s["png"]).is_file():
             todo.append(s)

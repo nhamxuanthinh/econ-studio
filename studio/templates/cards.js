@@ -14,13 +14,13 @@ function arc(pct, r, cx, cy, start, sweep) {
 
 const CARDS = {
   stat: (c, i) => `<div class="card stat tape ${tilt(i)}">${label(c.label)}
-      <div class="value">${esc(c.value)}<small>${esc(c.unit)}</small></div>
+      <div class="value fit">${esc(c.value)}<small>${esc(c.unit)}</small></div>
       ${c.sub ? `<div class="sub">${esc(c.sub)}</div>` : ""}</div>`,
 
   vs: (c, i) => `<div>${c.title ? `<div class="vs-title">${label(c.title)}</div>` : ""}
       <div class="card vs ${tilt(i)}">
       ${["left", "right"].map(k => { const s = c[k] || {}; return `<div class="side ${k}">
-        <div class="k">${esc(s.label)}</div><div class="v">${esc(s.value)}</div>${s.mark ? `<div class="m">${mark(s.mark)}</div>` : ""}</div>`; }).join('<div class="mid">VS</div>')}
+        <div class="k">${esc(s.label)}</div><div class="v fit">${esc(s.value)}</div>${s.mark ? `<div class="m">${mark(s.mark)}</div>` : ""}</div>`; }).join('<div class="mid">VS</div>')}
       </div></div>`,
 
   donut: (c, i) => { const p = Math.max(0, Math.min(100, +c.value || 0));
@@ -90,6 +90,15 @@ window.renderBeat = async function (b) {
     return f(c, i);
   }).join("");
   await document.fonts.ready;
+  // co chữ cho tới khi không tràn ngang (thẻ vs/stat với số dài như "1만 3천~1만 4천원")
+  for (const el of document.querySelectorAll(".fit")) {
+    const pc = getComputedStyle(el.parentElement);
+    const avail = el.parentElement.clientWidth - parseFloat(pc.paddingLeft) - parseFloat(pc.paddingRight);
+    const max = Math.min(parseFloat(getComputedStyle(el).maxWidth) || Infinity, avail - (el.closest(".vs") ? 70 : 0));  // chừa chỗ vòng VS
+    let fs = parseFloat(getComputedStyle(el).fontSize);
+    const textW = () => { const r = document.createRange(); r.selectNodeContents(el); return r.getBoundingClientRect().width; };
+    while (textW() > max && fs > 36) { fs -= 4; el.style.fontSize = fs + "px"; }
+  }
   const imgs = [...document.images].filter(im => im.getAttribute("src"));
   await Promise.all(imgs.map(im => im.decode().catch(() => { throw new Error("không tải được ảnh: " + im.src); })));
   return true;

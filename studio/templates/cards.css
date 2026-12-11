@@ -64,15 +64,15 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: #111; 
 
 /* stat */
 .stat { text-align: center; min-width: 520px; }
-.stat .value { font: 150px/1.05 var(--display); color: var(--orange); margin-top: 18px; letter-spacing: -2px; }
+.stat .value { white-space: nowrap; max-width: 1100px; font: 150px/1.05 var(--display); color: var(--orange); margin-top: 18px; letter-spacing: -2px; }
 .stat .value small { font-size: 66px; color: var(--ink); margin-left: 6px; }
 .stat .sub { font: 38px var(--body); color: var(--muted); margin-top: 8px; }
 
 /* vs */
-.vs { display: flex; align-items: stretch; gap: 0; padding: 0; overflow: visible; }
-.vs .side { padding: 34px 48px; min-width: 430px; text-align: center; display: flex; flex-direction: column; gap: 12px; justify-content: center; }
+.vs { display: flex; align-items: stretch; gap: 0; padding: 0; overflow: visible; width: 1320px; }
+.vs .side { padding: 34px 40px; min-width: 0; flex: 1 1 0; text-align: center; display: flex; flex-direction: column; gap: 12px; justify-content: center; }
 .vs .side .k { font: 40px var(--body); color: var(--muted); }
-.vs .side .v { font: 92px/1.05 var(--display); color: var(--ink); }
+.vs .side .v { font: 92px/1.05 var(--display); color: var(--ink); white-space: nowrap; max-width: 620px; }
 .vs .side .m { font: 70px/1 var(--display); }
 .vs .side.right .v { color: var(--orange); }
 .vs .mid { align-self: center; font: 64px var(--display); color: #fff; background: var(--red); width: 110px; height: 110px; border-radius: 50%;
@@ -115,7 +115,7 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: #111; 
 
 /* note */
 .note { background: #ffe66d; padding: 40px 46px; width: 560px; min-height: 380px; box-shadow: 0 16px 30px rgba(0,0,0,.45);
-  font: 62px/1.25 var(--hand); transform: rotate(2.4deg); display: flex; align-items: center; justify-content: center; text-align: center; }
+  font: 92px/1.15 var(--hand); white-space: pre-line; transform: rotate(2.4deg); display: flex; align-items: center; justify-content: center; text-align: center; }
 
 /* headline (mẩu báo) */
 .headline { background: #f1ede4; width: 1060px; padding: 34px 44px; font-family: var(--serif);
@@ -150,3 +150,6 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: #111; 
 
 /* scene: tranh lớn chiếm khung */
 .scene img { max-width: 1500px; max-height: 720px; border-radius: 12px; box-shadow: 0 20px 44px rgba(0,0,0,.55); border: 10px solid #fff; }
+
+/* chữ dài tự co cho vừa (renderBeat gọi fitAll) */
+.fit { display: block; }
