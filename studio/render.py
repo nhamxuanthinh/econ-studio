@@ -263,9 +263,11 @@ def preview_assets(slug: str, ids: list[str] | None = None) -> Path:
             "figure{margin:0;background:#2a2622;padding:10px;text-align:center}"
             "img{width:100%;height:300px;object-fit:contain;filter:drop-shadow(4px 0 0 #fff) drop-shadow(-4px 0 0 #fff)"
             " drop-shadow(0 4px 0 #fff) drop-shadow(0 -4px 0 #fff)}</style><div>" + cells + "</div></body></html>")
-    page_f = adir / "_preview.html"
+    import hashlib
+    tag = hashlib.sha1(" ".join(sorted(ids or [])).encode()).hexdigest()[:8] if ids else "all"
+    page_f = adir / f"_preview_{tag}.html"          # mỗi bộ id một file: agent song song không ghi đè nhau
     page_f.write_text(html, encoding="utf-8")
-    out = adir / "_preview.png"
+    out = adir / f"_preview_{tag}.png"
     with sync_playwright() as pw:
         br = _browser(pw)
         page = br.new_page(viewport={"width": 1600, "height": 900})
