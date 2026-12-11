@@ -152,7 +152,7 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: #111; 
 .character .tags { display: flex; gap: 12px; }
 
 /* scene: tranh lớn chiếm khung */
-.scene img { max-width: 1500px; max-height: 720px; border-radius: 12px; box-shadow: 0 20px 44px rgba(0,0,0,.55); border: 10px solid #fff; }
+.scene img { width: 1280px; height: auto; max-height: 720px; object-fit: contain; border-radius: 12px; box-shadow: 0 20px 44px rgba(0,0,0,.55); border: 10px solid #fff; }
 
 /* chữ dài tự co cho vừa (renderBeat gọi fitAll) */
 .fit { display: block; }

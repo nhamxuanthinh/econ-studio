@@ -13,3 +13,16 @@ __pycache__/
 data/analysis/channel_scan/*/
 !data/analysis/channel_scan/*.md
 !data/analysis/channel_scan/*.tsv
+
+# media tải về / dựng ra: không bao giờ đưa lên git (clip, ảnh stock, âm thanh, kho thư viện)
+*.mp4
+*.webm
+*.mkv
+*.mov
+*.m4a
+*.mp3
+*.wav
+*.part
+*.db
+*.sqlite
+data/library/
