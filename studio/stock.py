@@ -289,7 +289,9 @@ def _save_licenses(slug: str, lic: dict) -> None:
         (d / f"{k}.json").write_text(json.dumps(v, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 0.0) -> Path:
+def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 0.0, frame: bool = False,
+         crop: tuple[float, float, float, float] | None = None) -> Path:
+    """frame=True: ứng viên video (vd. YouTube CC BY) -> lấy một khung hình ở giây `start` làm ảnh."""
     import httpx
 
     cdir = project.pdir(slug) / "stock" / "cand"
@@ -312,7 +314,7 @@ def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 
             got = _yt_download(x["source_id"], raw, (start, start + MAX_CLIP + 1), 1080)
             if got != raw:
                 got.replace(raw)
-        start = 0.0 if raw.is_file() else start
+        start = 0.5 if frame else 0.0
     if not raw.is_file():
         with httpx.Client(timeout=300, follow_redirects=True) as c, c.stream("GET", x["download"], headers=UA) as r:
             r.raise_for_status()
@@ -321,7 +323,15 @@ def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 
                     f.write(chunk)
     for old in adir.glob(f"{asset}.*"):          # thay asset cũ (svg vẽ tay hoặc lần chọn trước)
         old.unlink()
-    if x["kind"] == "video":
+    if x["kind"] == "video" and frame:
+        still = raw.with_suffix(".frame.png")
+        vf = ["-vf", "crop=iw*{2}:ih*{3}:iw*{0}:ih*{1}".format(*crop)] if crop else []   # bỏ phụ đề/logo ở mép
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-i", str(raw), *vf, "-frames:v", "1",
+                        str(still)], check=True)
+        out = adir / f"{asset}.{'png' if cutout else 'jpg'}"
+        process_photo(still, out, cutout)
+        x = {**x, "kind": "photo"}
+    elif x["kind"] == "video":
         out = adir / f"{asset}.mp4"
         process_video(raw, out, start)
     else:
