@@ -45,4 +45,5 @@ reference channel's template and its known failures.
 ```
 
 `verdict` is `pass` only when all scores >= 7 and no issue has severity `error`; otherwise `revise`.
-Every issue names a line id (or `title`, `thumbnail`, `structure`) and a concrete fix.
+A follow-up round keeps earlier issues and sets `"status": "resolved"` or `"open"` on each
+(the gate ignores resolved ones). Every issue names a line id (or `title`, `thumbnail`, `structure`) and a concrete fix.

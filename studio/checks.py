@@ -164,7 +164,7 @@ def review(slug: str) -> list[Issue]:
     if r.get("verdict") != "pass":
         iss.append(("error", "review", f"reviewer chưa duyệt (verdict={r.get('verdict')})"))
     for x in r.get("issues", []):
-        if x.get("severity") == "error":
+        if x.get("severity") == "error" and x.get("status") != "resolved":
             iss.append(("error", x.get("line", "?"), x.get("problem", "")))
     return iss
 
