@@ -1,7 +1,8 @@
 """Chạy trọn tts.synthesize với ai33 giả lập trả audio giọng thật (bộ thử của eval_align) và so mốc
 từng câu trên toàn video (qua nhiều đoạn, khoảng nghỉ giữa đoạn, chuẩn hoá âm lượng) với mốc chuẩn.
 
-  python tools/eval_tts_pipeline.py <thư mục bộ thử>
+  python tools/eval_tts_pipeline.py <thư mục bộ thử> [--cues]
+  --cues: ai33 giả lập trả kèm transcript SRT (cue cắt giữa câu, mốc lệch ±0.15 s, chữ bỏ dấu câu)
 """
 from __future__ import annotations
 
@@ -16,7 +17,7 @@ import eval_align as E  # noqa: E402
 from studio import config, langs, project, tts  # noqa: E402
 
 
-def main(d: Path) -> dict:
+def main(d: Path, with_cues: bool = False) -> dict:
     secs = json.loads((d / "sections.json").read_text(encoding="utf-8"))["ja"]
     tmp = Path(tempfile.mkdtemp())
     config.S.__class__.data_dir = property(lambda self: tmp)
@@ -35,7 +36,24 @@ def main(d: Path) -> dict:
         truth[i] = starts
     ids = {}
     tts._create = lambda text, v, c: ids.setdefault(f"t{len(ids)}", text) and f"t{len(ids) - 1}"
-    tts._poll = lambda tid: {"status": "done", "metadata": {"audio_url": tid}, "credit_cost": 1}
+    srts = {}
+    if with_cues:
+        import random
+        rnd = random.Random(3)
+        for i, sec in enumerate(secs):
+            st = truth[i] + [None]
+            rows, n = [], 0
+            for k, t in enumerate(sec):
+                a = st[k] + rnd.uniform(-0.15, 0.15)
+                b = (st[k + 1] if st[k + 1] is not None else st[k] + 3) - 0.2
+                h = len(t) // 2                      # cue cắt giữa câu, như transcript thật
+                for (x, y, txt) in ((a, (a + b) / 2, t[:h]), ((a + b) / 2, b, t[h:])):
+                    n += 1
+                    f = lambda v: f"00:{int(max(v, 0) // 60):02d}:{max(v, 0) % 60:06.3f}".replace(".", ",")
+                    rows.append(f"{n}\n{f(x)} --> {f(y)}\n{txt.strip('。、！？')}\n")
+            srts["\n".join(sec)] = "\n".join(rows)
+    tts._poll = lambda tid: {"status": "done", "credit_cost": 1,
+                             "metadata": {"audio_url": tid, **({"srt": srts[ids[tid]]} if with_cues else {})}}
     tts._download = lambda url: audio[ids[url]]
     info = tts.synthesize("e", dry=False)
     # mốc chuẩn trên toàn video = đầu đoạn + mốc trong đoạn
@@ -49,4 +67,4 @@ def main(d: Path) -> dict:
 
 
 if __name__ == "__main__":
-    print(json.dumps(main(Path(sys.argv[1])), ensure_ascii=False, indent=1))
+    print(json.dumps(main(Path(sys.argv[1]), "--cues" in sys.argv), ensure_ascii=False, indent=1))

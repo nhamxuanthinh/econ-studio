@@ -141,6 +141,10 @@ def cmd_tts(a):
         al = info["align"]
         print(f"canh câu: {al['on_pause']}/{al['boundaries']} ranh giới khớp chỗ ngắt trong audio"
               + (f"; đoán (không thấy chỗ ngắt) ở đoạn {', '.join(al['guessed'])}" if al["guessed"] else ""))
+        print(f"transcript ai33 khớp kịch bản: {al.get('transcript', 0)}/{len(al['sections'])} đoạn")
+        if al.get("unspoken"):
+            print(f"CẢNH BÁO ai33 bỏ không đọc câu: {', '.join(al['unspoken'])} -> xoá file wav của đoạn đó "
+                  "trong audio/ và chạy lại tts để đọc lại (chữ không có tiếng thì phụ đề sai)")
 
 
 def cmd_voice_all(a):

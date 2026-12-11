@@ -91,14 +91,24 @@ def _download(url: str) -> bytes:
     raise RuntimeError(f"ai33: tải audio thất bại {url}")
 
 
+_TRANSCRIPT_KEYS = ("transcript", "srt", "subtitle", "transcript_url", "srt_url", "subtitle_url", "vtt_url")
+
+
 def _poll(task_id: str) -> dict:
+    """Chờ audio, rồi chờ thêm transcript tối đa S.transcript_wait giây (như yt_pipeline: ai33 có lúc
+    kẹt ở bước transcript rất lâu -> hết hạn thì dùng audio, canh câu chỉ bằng chỗ ngắt)."""
     end = time.time() + S.poll_timeout
+    audio_since = None
     while time.time() < end:
         p = _req("GET", f"{S.ai33_base_url}/v1/task/{task_id}", headers=_headers()).json()
         st = (p.get("status") or "").lower()
         meta = p.get("metadata") or {}
-        if st == "done" or (st == "doing" and meta.get("audio_url")):   # audio xong là đủ
+        if st == "done" or (meta.get("audio_url") and any(meta.get(k) for k in _TRANSCRIPT_KEYS)):
             return p
+        if meta.get("audio_url"):
+            audio_since = audio_since or time.time()
+            if time.time() - audio_since >= S.transcript_wait:
+                return {**p, "transcript_stuck": True}
         if st in ("error", "failed", "cancelled"):
             raise TaskFailed(f"ai33 task {task_id} lỗi: {p.get('error_message')}")
         time.sleep(S.poll_interval)
@@ -254,9 +264,13 @@ def synthesize(slug: str, dry: bool = False, workers: int = 6) -> dict:
             starts = [d * sum(w[:i]) / sum(w) for i in range(len(w))]
         else:                                       # giọng thật: canh theo chỗ ngắt trong audio
             cf = adir / f"{sec['id']}.{key}.cues.json"
-            anchors = [c[0] for c in json.loads(cf.read_text(encoding="utf-8"))] if cf.is_file() else None
-            starts, st = align.boundaries(d, texts, align.silences(wav), anchors)
-            stats.append({"section": sec["id"], **st})
+            cues = json.loads(cf.read_text(encoding="utf-8")) if cf.is_file() else []
+            pred, unspoken = align.script_starts(cues, texts) if cues else (None, [])
+            # transcript khớp được kịch bản -> mốc từng câu; không thì chỉ dùng đầu mỗi cue
+            starts, st = align.boundaries(d, texts, align.silences(wav),
+                                          None if pred else ([c[0] for c in cues] or None), line_anchors=pred)
+            stats.append({"section": sec["id"], **st, "transcript": bool(cues), "matched": pred is not None,
+                          "unspoken": [sec["lines"][i]["id"] for i in unspoken]})
         for i, ln in enumerate(sec["lines"]):
             end = starts[i + 1] if i + 1 < len(starts) else d
             timeline.append({"line": ln["id"], "section": sec["id"], "start": round(t + starts[i], 3),
@@ -274,6 +288,8 @@ def synthesize(slug: str, dry: bool = False, workers: int = 6) -> dict:
     if stats:
         info["align"] = {"boundaries": sum(x["snapped"] + x["unsnapped"] for x in stats),
                          "on_pause": sum(x["snapped"] for x in stats),
-                         "guessed": [x["section"] for x in stats if x["unsnapped"]], "sections": stats}
+                         "guessed": [x["section"] for x in stats if x["unsnapped"]],
+                         "transcript": sum(x["matched"] for x in stats),
+                         "unspoken": [u for x in stats for u in x["unspoken"]], "sections": stats}
     project.save(slug, "audio/timeline.json", info)
     return info

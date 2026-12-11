@@ -340,3 +340,17 @@ def test_logo_gate_blocks_youtube_with_logo(monkeypatch):
     with pytest.raises(stock.LogoFound, match="--logo-checked"):
         stock.logo_gate("v", None, False)
     assert stock.logo_gate("v", None, True)["checked_by_eye"]
+
+
+def test_script_starts_from_transcript_and_skipped_line():
+    """Khớp từng ký tự transcript ai33 (chữ nghe có sai, dấu câu khác) với kịch bản; phát hiện câu bỏ đọc."""
+    from studio import align
+
+    texts = ["우유 가격이 또 올랐습니다.", "그런데 이상한 점이 있어요.", "원유는 남아돌고 있거든요.", "왜 그럴까요?"]
+    # câu 3 bị bỏ đọc; câu 2 nghe nhầm một chữ; cue không trùng ranh giới câu
+    cues = [[0.0, 1.6, "우유 가격이 또"], [1.6, 2.4, "올랐습니다"], [2.9, 4.6, "그런데 이상한 저미 있어요"],
+            [5.1, 5.9, "왜 그럴까요"]]
+    starts, unspoken = align.script_starts(cues, texts)
+    assert unspoken == [2]
+    assert abs(starts[1] - 2.9) < 0.05 and abs(starts[3] - 5.1) < 0.05 and starts[2] is None
+    assert align.script_starts([[0, 3, "전혀 다른 문장입니다 여기"]], texts) == (None, [])

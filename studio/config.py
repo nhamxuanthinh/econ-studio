@@ -45,6 +45,7 @@ class Settings:
     tts_speed: float = _f("STUDIO_TTS_SPEED", 1.0)
     poll_interval: float = _f("AI33_POLL_INTERVAL", 5.0)
     poll_timeout: float = _f("STUDIO_TTS_TIMEOUT", 1800.0)
+    transcript_wait: float = _f("STUDIO_TRANSCRIPT_WAIT", 240.0)   # audio xong, chờ thêm transcript ai33
     section_gap: float = _f("STUDIO_SECTION_GAP", 0.45)    # giây lặng giữa 2 đoạn
 
 

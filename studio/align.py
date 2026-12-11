@@ -51,7 +51,8 @@ def weight(text: str) -> float:
 
 
 def boundaries(duration: float, texts: list[str], sil: list[tuple[float, float]],
-               anchors: list[float] | None = None) -> tuple[list[float], dict]:
+               anchors: list[float] | None = None,
+               line_anchors: list[float | None] | None = None) -> tuple[list[float], dict]:
     """Mốc bắt đầu của từng câu (câu đầu = 0) và thống kê {snapped, unsnapped, max_shift}.
 
     Chọn cho mỗi ranh giới một chỗ ngắt (khoảng lặng, mốc transcript, hoặc mốc ước tính nếu không
@@ -113,13 +114,22 @@ def boundaries(duration: float, texts: list[str], sil: list[tuple[float, float]]
             return -1.5
         return -BONUS * min(ln, CAP) / CAP + 0.3 * BONUS   # lặng ngắn (phẩy) gần như không thưởng
 
+    la = line_anchors or []
+
+    def near(k: int, j: int) -> float:
+        """Câu k bắt đầu ở chỗ ngắt j: phạt theo độ xa mốc transcript ai33 của câu k (nếu có).
+        Mốc transcript chỉ chọn đúng khoảng lặng; thời điểm vẫn lấy theo chỗ ngắt thật trong audio."""
+        if k >= len(la) or la[k] is None:
+            return 0.0
+        return min(((C[j][0] - la[k]) / 0.3) ** 2, 8.0)
+
     INF = math.inf
     f = [[INF] * M for _ in range(n)]
     back = [[-1] * M for _ in range(n)]
     for j in range(1, M - 1):                              # câu 0: từ đầu tới chỗ ngắt j
         c = seg(0, 0, j)
         if c < INF:
-            f[0][j], back[0][j] = c + bcost(j), 0
+            f[0][j], back[0][j] = c + bcost(j) + near(1, j), 0
     for i in range(1, n):
         last = i == n - 1
         for j in ([M - 1] if last else range(1, M - 1)):
@@ -131,7 +141,7 @@ def boundaries(duration: float, texts: list[str], sil: list[tuple[float, float]]
                 if c < best:
                     best, arg = c, a
             if arg >= 0:
-                f[i][j], back[i][j] = best + (0 if last else bcost(j)), arg
+                f[i][j], back[i][j] = best + (0 if last else bcost(j) + near(i + 1, j)), arg
     if f[n - 1][M - 1] == INF:                             # không có lời giải: giữ ước tính
         starts = [0.0] + [round(t, 3) for t in est]
         return starts, {"snapped": 0, "unsnapped": n - 1, "max_shift": 0.0}
@@ -152,3 +162,56 @@ def boundaries(duration: float, texts: list[str], sil: list[tuple[float, float]]
     snapped = sum(C[j][2] != 2 for j in picks)
     shift = max((abs(a - b) for a, b in zip(starts[1:], est)), default=0.0)
     return starts, {"snapped": snapped, "unsnapped": n - 1 - snapped, "max_shift": round(shift, 3)}
+
+
+_DROP = re.compile(r"[\s\W_]+", re.UNICODE)
+
+
+def script_starts(cues: list, texts: list[str], min_ratio: float = 0.6) -> tuple[list | None, list[int]]:
+    """Khớp TỪNG KÝ TỰ transcript ai33 với kịch bản (cách của yt_pipeline `dialogue._aligned_cuts`).
+    Trả (mốc bắt đầu dự đoán của từng câu theo giây trong đoạn — None cho câu không đo được,
+    các câu ai33 BỎ ĐỌC). Khớp kém (< min_ratio: transcript không phải bản đã đọc) -> (None, []).
+    Bỏ dấu cách và dấu câu trước khi so, vì transcript nhận dạng giọng nói ghi khác kịch bản."""
+    from difflib import SequenceMatcher
+
+    heard, htime = [], []                           # ký tự nghe được + giây ứng với nó
+    for a, b, t in cues:
+        s = _DROP.sub("", str(t))
+        for k, ch in enumerate(s):
+            heard.append(ch)
+            htime.append(a + (b - a) * k / max(len(s), 1))
+    script, owner = [], []
+    for i, t in enumerate(texts):
+        s = _DROP.sub("", t)
+        script += list(s)
+        owner += [i] * len(s)
+    if not heard or not script:
+        return None, []
+    sm = SequenceMatcher(None, heard, script, autojunk=False)
+    if sm.ratio() < min_ratio:
+        return None, []
+    at: dict[int, float] = {}                       # ký tự kịch bản -> giây (chỉ chỗ khớp đúng)
+    for i1, j1, n in sm.get_matching_blocks():
+        for k in range(n):
+            at[j1 + k] = htime[i1 + k]
+    starts, unspoken, j = [], [], 0
+    for i, t in enumerate(texts):
+        n = len(_DROP.sub("", t))
+        idx = range(j, j + n)
+        hit = [k for k in idx if k in at]
+        if n >= 4 and len(hit) < 0.3 * n:
+            unspoken.append(i)
+            starts.append(None)
+        elif hit:
+            k0 = hit[0]                             # ký tự khớp đầu tiên, lùi theo số ký tự bị lệch
+            starts.append(max(0.0, at[k0] - (k0 - j) * _char_sec(at, hit)))
+        else:
+            starts.append(None)
+        j += n
+    return starts, unspoken
+
+
+def _char_sec(at: dict, hit: list) -> float:
+    if len(hit) < 2:
+        return 0.12
+    return max(0.03, min(0.3, (at[hit[-1]] - at[hit[0]]) / max(hit[-1] - hit[0], 1)))
