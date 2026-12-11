@@ -131,9 +131,10 @@ def test_bg_runs_frame_exact():
     assert sum(r[1] for r in runs) == round(sum(s["dur"] for s in specs) * render.FPS)
 
 
-def test_stock_license_gate(data):
+def test_stock_license_gate(data, monkeypatch):
     from PIL import Image
     from studio import stock
+    monkeypatch.setattr(stock, "duration", lambda p: 5.9)
     beats = {"beats": [{"line": "s01-01", "bg": "bg_farm", "cards": [{"type": "sticker", "asset": "cow"}]}]}
     adir = data / "v" / "assets"
     adir.mkdir(parents=True)
@@ -147,3 +148,5 @@ def test_stock_license_gate(data):
     assert checks.licenses_issues("v", beats) == []
     beats["beats"][0]["cards"].append({"type": "sticker", "asset": "bg_farm"})
     assert any("video chỉ dùng làm nền" in i[2] for i in checks.licenses_issues("v", beats))
+    monkeypatch.setattr(stock, "duration", lambda p: 12.0)
+    assert any("< 6 s" in i[2] for i in checks.licenses_issues("v", beats))

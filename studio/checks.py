@@ -289,6 +289,8 @@ def licenses_issues(slug: str, b: dict) -> list[Issue]:
         ap = render.asset_path(slug, aid)
         if not ap or ap.suffix == ".svg" or ap.parent != project.pdir(slug) / "assets":
             continue
+        if ap.suffix in render.VIDEO_EXT and stock.duration(ap) >= stock.CLIP_LIMIT:
+            iss.append(("error", aid, f"video dài {stock.duration(ap)} s: chỉ dùng trích đoạn < {stock.CLIP_LIMIT:.0f} s"))
         if ap.suffix in render.VIDEO_EXT and aid in card_ids:
             iss.append(("error", aid, "video chỉ dùng làm nền (bg), không đặt trong thẻ"))
         x = lic.get(aid) or {}

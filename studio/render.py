@@ -157,14 +157,14 @@ def _bg_runs(specs: list[dict]) -> list[tuple[str, int]]:
 def _bg_segment(slug: str, bg: str, plate: str, nframes: int, k: int) -> Path:
     sdir = project.pdir(slug) / "frames" / "bg"
     src = asset_path(slug, bg) if bg else None
-    key = f"{BG_FILTER}|{_file_key(src) if src else 'none'}|{Path(plate).name if plate else ''}|{nframes}|{k % 2}"
+    key = f"once|{BG_FILTER}|{_file_key(src) if src else 'none'}|{Path(plate).name if plate else ''}|{nframes}|{k % 2}"
     out = sdir / f"seg_{hashlib.sha1(key.encode()).hexdigest()[:12]}.mp4"
     if out.is_file():
         return out
     enc = ["-frames:v", str(nframes), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
            "-pix_fmt", "yuv420p", "-r", str(FPS), str(out)]
-    if src and src.suffix in VIDEO_EXT:          # video thật: lặp nếu đoạn dài hơn clip
-        cmd = ["-stream_loop", "-1", "-i", str(src), "-vf", f"fps={FPS},{BG_FILTER}"]
+    if src and src.suffix in VIDEO_EXT:          # video thật chạy MỘT lần (< 6 s), rồi giữ khung cuối, không lặp
+        cmd = ["-i", str(src), "-vf", f"fps={FPS},tpad=stop_mode=clone:stop_duration={nframes / FPS + 1:.2f},{BG_FILTER}"]
     elif plate:                                  # ảnh tĩnh: trôi chậm cho đỡ đứng hình
         d = max(nframes / FPS, 1)
         x = f"96*t/{d:.2f}" if k % 2 == 0 else f"96-96*t/{d:.2f}"

@@ -81,7 +81,8 @@ reference channel runs darkened real footage behind every card.
 
 - **background** → `stock`: a video clip, or a real photo when a photo shows the line better (a
   specific place, a document, a product shelf); the renderer blurs and darkens both and pans a
-  photo slowly. Aim for roughly two thirds video, one third photo. Write `query` in
+  photo slowly. Aim for roughly two thirds video, one third photo. A stock clip is an excerpt under
+  6 s: it plays once, then the background holds its last frame. Write `query` in
   English, concrete and filmable: "supermarket dairy aisle", "dairy cows barn morning",
   "container ship port aerial", "milk bottling factory line". Change background every 15–25 s, so a
   video needs 30–50 background ids; repeat one only after a gap.

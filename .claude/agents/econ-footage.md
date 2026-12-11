@@ -22,7 +22,8 @@ on Windows or `.venv/bin/python -m studio …` on macOS/Linux.
      (Flickr, Wikimedia… under CC0/CC BY; the credit line is added to the description for you).
      Prefer a photo at least 1200 px wide.
    - Pick the candidate that shows the brief, then `studio stock-pick <slug> <id> <n>`; add
-     `--cutout` for a sticker; for video add `--start <s>` when the good part starts later.
+     `--cutout` for a sticker. A video is cut to its best 5.9 s (the owner uses only excerpts under
+     6 s); add `--start <s>` to choose where that excerpt begins.
    - Nothing fits → search again with another wording (up to 3 queries per id).
 3. Run `studio preview-assets <slug> <your ids…>` and Read the image. Redo any pick that fails the
    rules below.
@@ -30,7 +31,7 @@ on Windows or `.venv/bin/python -m studio …` on macOS/Linux.
 A pick passes when:
 - it shows the brief, and sits right for the viewer's country (Korean or Japanese street, shop,
   farm); a generic close-up (cows, grain, coins, hands, ship, factory line) is fine anywhere;
-- backgrounds are landscape; a clip is at least 10 s long with a calm camera and no strong action
+- backgrounds are landscape; a clip has at least 6 s of usable shot with a calm camera and no strong action
   that pulls the eye from the cards;
 - no readable text in another language, no brand logo as the subject, no watermark;
 - people are small, from behind, or hands only. A recognizable face must never stand for a

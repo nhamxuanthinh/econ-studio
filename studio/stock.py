@@ -28,7 +28,8 @@ LICENSES = {
 NO_KEY = {"openverse"}
 OV_LICENSES = "cc0,pdm,by"            # bỏ BY-SA (ràng buộc share-alike), NC, ND
 UA = {"User-Agent": "studio-stock/1.0"}
-MAX_CLIP = 30.0          # giây: đủ cho một đoạn nền, file nhỏ
+MAX_CLIP = 5.9           # giây: chủ kênh chỉ dùng trích đoạn video ngắn hơn 6 s (giảm rủi ro pháp lý)
+CLIP_LIMIT = 6.0
 
 
 def keys() -> dict[str, str]:
@@ -219,7 +220,8 @@ def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 
                   "author": x["author"], "author_url": x.get("author_url", ""),
                   "license": x.get("license_name") or name, "license_url": x.get("license_url") or url,
                   "attribution": x.get("attribution", ""), "upstream": x.get("upstream", ""),
-                  "query": x.get("query", ""), "file": out.name, "kind": x["kind"]}
+                  "query": x.get("query", ""), "file": out.name, "kind": x["kind"],
+                  **({"start": start, "seconds": duration(out)} if x["kind"] == "video" else {})}
     d = project.pdir(slug) / "licenses"
     d.mkdir(parents=True, exist_ok=True)
     (d / f"{asset}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -227,7 +229,7 @@ def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 
 
 
 def process_video(src: Path, out: Path, start: float = 0.0) -> None:
-    """1920x1080 phủ kín, 30fps, không tiếng, tối đa MAX_CLIP giây. Làm mờ/tối để lúc dựng mới làm."""
+    """1920x1080 phủ kín, 30fps, không tiếng, dài tối đa MAX_CLIP giây (< 6 s). Làm mờ/tối để lúc dựng mới làm."""
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-i", str(src), "-t", f"{MAX_CLIP}",
                     "-an", "-vf", "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-movflags", "+faststart", str(out)], check=True)
@@ -249,6 +251,12 @@ def process_photo(src: Path, out: Path, cutout: bool) -> None:
         cut = cut.crop(box)
     cut.thumbnail((900, 900))
     cut.save(out)
+
+
+def duration(video: Path) -> float:
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)],
+                       capture_output=True, text=True, check=True)
+    return round(float(r.stdout.strip() or 0), 2)
 
 
 def poster(video: Path, out: Path, at: float = 1.0) -> Path:
