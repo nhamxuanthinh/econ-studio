@@ -371,6 +371,8 @@ def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 
         x["attribution"] = (f'"{meta["title"]}" by {meta["channel"]}, CC BY 3.0 '
                             f'(https://www.youtube.com/watch?v={x["source_id"]})')
         x["license_name"] = "CC BY 3.0 (YouTube Creative Commons Attribution)"
+        x["author"] = x.get("author") or meta["channel"]           # kết quả tìm kiếm có khi thiếu tên kênh
+        x["author_url"] = x.get("author_url") or meta["channel_url"]
         raw = raw.with_name(f"youtube_{x['source_id']}_{start:.0f}.mp4")
         if not raw.is_file():
             got = _yt_download(x["source_id"], raw, (start, start + MAX_CLIP + 1), 1080)
