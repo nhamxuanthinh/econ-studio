@@ -73,6 +73,9 @@ Every asset in `beats.json` → `assets` carries `source`:
   YouTube, news sites or social media: cutting a clip short does not make it licensed.
 - YouTube CC widens the pool when Pixabay and Pexels lack the subject. Its clips often carry burned-in subtitles, channel logos and vlogger faces: take only a
   stretch free of them.
+- **No channel logo, ever**, faint and half-transparent watermarks included. Cut it off with
+  `--crop` when it sits at an edge, otherwise use another stretch or candidate. `stock-pick` and
+  `lib-use` detect logos in YouTube clips and refuse a pick that keeps one (`studio/logo.py`).
 - A video is used as an excerpt **under 6 s**: `stock-pick` cuts it to 5.9 s, it plays once, then
   the background holds its last frame. The gate rejects longer clips.
 - A recognizable face never plays a fictional or negative role (a "bankrupt farmer", a "greedy

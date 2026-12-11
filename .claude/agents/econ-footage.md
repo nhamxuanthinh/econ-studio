@@ -32,6 +32,17 @@ on Windows or `.venv/bin/python -m studio …` on macOS/Linux.
      Before picking one, run `studio stock-peek <slug> <id> <n>` and Read its frame grid (time
      stamps in seconds); choose a 6 s stretch with one steady shot and none of: burned-in
      subtitles, channel logo, a vlogger's face. Pass that time as `--start`.
+   - **Channel logos.** YouTube clips often carry a channel logo or a faint, half-transparent
+     watermark that the small grid hides. `stock-peek` also returns `logo` (status, boxes as
+     x0,y0,x1,y1 fractions, a suggested `crop`, and an inspection image: left = the average of
+     all frames, where a faint logo stands out sharp; right = the four corners enlarged). Read
+     that image. `stock-pick` re-checks the excerpt itself and refuses it while a logo stays in
+     the kept frame:
+     - logo found → pick again with the suggested `--crop` (it cuts the logo off and keeps 16:9),
+       or another stretch / candidate; no crop possible → another candidate;
+     - `undetermined` (a single static shot) → Read the inspection image; a logo seen → `--crop`
+       or another candidate; none seen → add `--logo-checked`.
+     The same check runs on `lib-use` for library files from YouTube.
    - A photo id (polaroid, sticker) that Pixabay, Pexels and Openverse cannot fill may come from
      one frame of a YouTube CC video: search `--kind video --provider youtube`, peek, then
      `studio stock-pick <slug> <id> <n> --start <s> --frame` (add `--cutout` for a sticker).
@@ -57,7 +68,8 @@ A pick passes when:
 - backgrounds are landscape; a clip has at least 6 s of usable shot with a calm camera and no strong action
   that pulls the eye from the cards;
 - no large readable text as the subject (a sign, a headline), no brand logo as the subject, no
-  watermark; small incidental text in the scene is fine;
+  channel logo or watermark anywhere in the frame, faint ones included (Read the preview at full
+  size, corners first); small incidental text in the scene is fine;
 - people are small, from behind, or hands only. A recognizable face must never stand for a
   fictional or negative role (a "bankrupt farmer", a "greedy dealer"): that breaks the license;
 - a cutout sticker has one clean object with whole edges on the preview.

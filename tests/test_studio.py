@@ -286,3 +286,57 @@ def test_align_snaps_lines_to_pauses(tmp_path):
     assert max(errs) < 0.15, (errs, info)
     old = [dur * sum(map(align.weight, texts[:i])) / sum(map(align.weight, texts)) for i in range(1, len(texts))]
     assert max(abs(p - q) for p, q in zip(old, truth[1:])) > 0.3      # cách chia theo chữ cũ thì lệch
+
+
+def _video(path, logo_alpha, shots, seconds=8, fps=10):
+    """Video 320x180 tổng hợp: mỗi shot một cảnh ngẫu nhiên đang trôi; logo trắng mờ ở góc trên phải."""
+    import subprocess
+    import numpy as np
+
+    rng = np.random.default_rng(1)
+    w, h, n = 320, 180, seconds * fps
+    scenes = [np.kron(rng.uniform(30, 220, (h // 6 + 2, w // 6 + 2, 3)), np.ones((6, 6, 1))) for _ in range(shots)]
+    mark = np.zeros((h, w), bool)
+    mark[12:34, 250:302] = True
+    mark[18:28, 258:294] = False               # khung chữ nhật rỗng + một vạch giữa, như chữ in
+    mark[22:24, 262:290] = True
+    frames = []
+    for i in range(n):
+        sc = scenes[i * shots // n]
+        dx = i % 6
+        f = sc[dx // 6: dx // 6 + h, dx: dx + w].copy()
+        f[mark] = f[mark] * (1 - logo_alpha) + 255 * logo_alpha
+        frames.append(f.astype(np.uint8))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}",
+                    "-r", str(fps), "-i", "-", "-pix_fmt", "yuv420p", str(path)],
+                   input=np.stack(frames).tobytes(), check=True)
+    return path
+
+
+def test_logo_scan_finds_faint_channel_logo(tmp_path):
+    from studio import logo
+
+    r = logo.scan(_video(tmp_path / "a.mp4", 0.25, shots=12), image=tmp_path / "a.jpg")
+    assert r["status"] == "logo", r
+    assert any(b[0] > 0.7 and b[1] < 0.25 for b in r["boxes"]), r["boxes"]     # góc trên phải
+    x, y, w, h = r["crop"]
+    assert w == h and w >= 0.6 and not logo.inside(r["boxes"], r["crop"])
+    assert logo.inside(r["boxes"], None) and (tmp_path / "a.jpg").is_file()
+
+    assert logo.scan(_video(tmp_path / "b.mp4", 0.0, shots=12))["status"] == "clean"
+    # một shot gần như đứng yên: không tách được logo, phải nhìn bằng mắt
+    assert logo.scan(_video(tmp_path / "c.mp4", 0.25, shots=1))["status"] == "undetermined"
+
+
+def test_logo_gate_blocks_youtube_with_logo(monkeypatch):
+    from studio import stock
+
+    monkeypatch.setattr(stock, "yt_logo", lambda vid: {"status": "logo", "boxes": [[0.8, 0.0, 1.0, 0.15]],
+                                                       "image": "x.jpg"})
+    with pytest.raises(stock.LogoFound, match="--crop"):
+        stock.logo_gate("v", None, False)
+    assert stock.logo_gate("v", (0.0, 0.2, 0.8, 0.8), False)["status"] == "logo"     # đã crop bỏ logo
+    monkeypatch.setattr(stock, "yt_logo", lambda vid: {"status": "undetermined", "boxes": [], "image": "x.jpg"})
+    with pytest.raises(stock.LogoFound, match="--logo-checked"):
+        stock.logo_gate("v", None, False)
+    assert stock.logo_gate("v", None, True)["checked_by_eye"]

@@ -130,7 +130,7 @@ def cmd_stock_search(a):
 
 def cmd_stock_pick(a):
     out = stock.pick(a.slug, a.asset, a.n, cutout=a.cutout, start=a.start, frame=a.frame,
-                     crop=tuple(map(float, a.crop.split(","))) if a.crop else None)
+                     crop=tuple(map(float, a.crop.split(","))) if a.crop else None, logo_checked=a.logo_checked)
     print(out)
 
 
@@ -232,7 +232,8 @@ def main(argv=None):
     p.set_defaults(fn=lambda a: print(json.dumps(stock.lib_search(a.words, a.kind), ensure_ascii=False, indent=1)))
     p = sp.add_parser("lib-use", help="dùng một file trong kho chung cho asset của video (chép file + giấy phép)")
     p.add_argument("slug"); p.add_argument("asset"); p.add_argument("lib_id")
-    p.set_defaults(fn=lambda a: print(stock.lib_use(a.slug, a.asset, a.lib_id)))
+    p.add_argument("--logo-checked", action="store_true", help="như stock-pick")
+    p.set_defaults(fn=lambda a: print(stock.lib_use(a.slug, a.asset, a.lib_id, a.logo_checked)))
     p = sp.add_parser("stock-peek", help="video YouTube dài: lưới khung hình có mốc giây để chọn --start")
     p.add_argument("slug"); p.add_argument("asset"); p.add_argument("n", type=int); p.add_argument("--every", type=float, default=0.0)
     p.set_defaults(fn=lambda a: print(json.dumps(stock.peek(a.slug, a.asset, a.n, a.every), ensure_ascii=False)))
@@ -242,6 +243,8 @@ def main(argv=None):
     p.add_argument("--start", type=float, default=0.0, help="giây bắt đầu cắt video")
     p.add_argument("--frame", action="store_true", help="ứng viên video: lấy khung hình ở --start làm ảnh (polaroid/sticker)")
     p.add_argument("--crop", help="x,y,w,h theo tỉ lệ 0-1 (vd 0,0,0.85,1): cắt bỏ phụ đề/logo ở mép, rồi phóng lại đủ khung")
+    p.add_argument("--logo-checked", action="store_true",
+                   help="YouTube: máy không tự dò được logo, bạn đã Read ảnh kiểm tra và không thấy logo")
     p.set_defaults(fn=cmd_stock_pick)
     p = sp.add_parser("assets"); p.add_argument("slug"); p.set_defaults(fn=cmd_assets)
     p = sp.add_parser("preview-assets"); p.add_argument("slug"); p.add_argument("ids", nargs="*"); p.set_defaults(fn=lambda a: print(render.preview_assets(a.slug, a.ids)))

@@ -42,6 +42,8 @@ A video's files live in `data/studio/<slug>/`; its deliverable is `data/studio/<
 - **Pictures** follow `references/picture-source.md`: real footage and photos first (mix target
   50–70% real, drawings fill the gaps), any country, free licenses only (YouTube only CC BY,
   clips under 6 s), every download filed in the shared library and reused from it.
+- **No channel logos:** never use a clip or still that shows a channel logo or watermark (faint
+  ones too); crop it off when it sits at an edge, else pick another (`references/picture-source.md`).
 - **Comparisons show both things:** a `vs` card whose two sides can be seen gets a picture per side.
 - **Sharp clip windows** (`clip` card) for the few moments where seeing the real scene is the
   point. How many is your call; a handful per video, never a stream of them.

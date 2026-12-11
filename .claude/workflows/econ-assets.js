@@ -82,7 +82,7 @@ const rev = await agent(
   `Slug \`${slug}\`. Independent PICTURE REVIEW (you did not pick or draw these). ${RUN} List the assets in data/studio/${slug}/beats.json, `
   + `then view them in grids of about 24: \`${S} preview-assets ${slug} <id> <id> ...\` prints a PNG path; Read every grid. `
   + 'For each picture, compare with its brief and the lines that use it (beats.json → script.json). Reject a picture that shows the wrong thing '
-  + '(e.g. a pan with other food when the line is about gim), has large text, a logo or a watermark, an identifiable face in a negative role, '
+  + '(e.g. a pan with other food when the line is about gim), has large text, a logo, a channel logo or a watermark (look at the corners: YouTube logos are often faint and half-transparent), an identifiable face in a negative role, '
   + 'a number or price when used on a number line without being drawn, is blurry or badly cropped, or a drawing that does not read. '
   + 'action "repick" = real footage should exist, try again; "draw" = draw it instead. Do not edit files.',
   { label: 'picture review', phase: 'Picture review', schema: REJ })

@@ -182,6 +182,64 @@ def _yt_download(video_id: str, out: Path, section: tuple[float, float] | None, 
     return got
 
 
+def _yt_full(video_id: str) -> Path:
+    """Bản 360p của cả video (dùng cho lưới xem trước và dò logo)."""
+    raw = RAW / f"youtube_{video_id}_360.mp4"
+    raw.parent.mkdir(parents=True, exist_ok=True)
+    if not raw.is_file():
+        got = _yt_download(video_id, raw, None, 360)
+        if got != raw:
+            got.replace(raw)
+    return raw
+
+
+def yt_logo(video_id: str) -> dict:
+    """Dò logo kênh / watermark trên toàn bộ video YouTube (kết quả lưu cạnh file 360p)."""
+    from . import logo
+
+    raw = _yt_full(video_id)
+    cache = raw.with_suffix(".logo.json")
+    if cache.is_file() and cache.stat().st_mtime >= raw.stat().st_mtime:
+        return json.loads(cache.read_text(encoding="utf-8"))
+    res = logo.scan(raw, image=raw.with_suffix(".logo.jpg"))
+    import numpy as np
+    np.save(raw.with_suffix(".mean.npy"), logo.mean_frame(raw))
+    cache.write_text(json.dumps(res, ensure_ascii=False), encoding="utf-8")
+    return res
+
+
+class LogoFound(ValueError):
+    pass
+
+
+def logo_gate(video_id: str, crop, checked: bool, cutout: bool = False, excerpt: Path | None = None) -> dict:
+    """Chủ kênh: không dùng hình có logo kênh. Logo nằm trong vùng giữ lại -> từ chối (gợi ý --crop);
+    không xác định được -> phải nhìn ảnh kiểm tra rồi chạy lại với --logo-checked."""
+    from . import logo
+
+    r = yt_logo(video_id)
+    left = logo.inside(r["boxes"], crop)
+    if left and excerpt and excerpt.is_file():      # logo kênh có khi chỉ hiện ở vài đoạn: xét đúng đoạn trích
+        import numpy as np
+        mp = _yt_full(video_id).with_suffix(".mean.npy")
+        ref = np.load(mp) if mp.is_file() else logo.mean_frame(_yt_full(video_id))
+        left = logo.present(excerpt, left, ref, 0.0, MAX_CLIP + 0.5)
+    img = r.get("image", "")
+    if r["status"] == "logo" and left and not (cutout and checked):
+        tip = (f"chạy lại với --crop {','.join(map(str, logo.suggest_crop(r['boxes'])))} để cắt bỏ logo"
+               if logo.suggest_crop(r["boxes"]) else "logo chiếm chỗ không crop được: chọn ứng viên khác")
+        raise LogoFound(f"video {video_id} có logo/watermark kênh ở {left} (tỉ lệ x0,y0,x1,y1) trong vùng giữ lại; "
+                        f"{tip}. Ảnh kiểm tra: {img}"
+                        + ("; sticker tách nền: nếu Read ảnh preview thấy logo đã bị bỏ cùng nền, thêm --logo-checked"
+                           if cutout else ""))
+    if r["status"] == "undetermined" and not checked:
+        raise LogoFound(f"video {video_id}: không tự dò được logo ({r.get('why', '')}). Read ảnh kiểm tra {img} "
+                        "(trái: trung bình mọi khung, logo mờ hiện rõ; phải: 4 góc phóng to). Thấy logo -> --crop "
+                        "bỏ nó hoặc chọn ứng viên khác; không thấy -> chạy lại với --logo-checked")
+    return {"status": r["status"], "boxes": r["boxes"], "in_excerpt": left, "crop": list(crop) if crop else None,
+            "checked_by_eye": bool(checked and (r["status"] == "undetermined" or left))}
+
+
 def peek(slug: str, asset: str, n: int, every: float = 0.0) -> dict:
     """Video YouTube dài: tải bản 360p, ghép lưới khung hình có mốc giây để chọn --start."""
     from PIL import Image, ImageDraw, ImageFont
@@ -191,12 +249,7 @@ def peek(slug: str, asset: str, n: int, every: float = 0.0) -> dict:
     if not x or x["provider"] != "youtube":
         raise ValueError(f"ứng viên {n} của {asset} không phải video YouTube")
     yt_license(x["source_id"])
-    raw = RAW / f"youtube_{x['source_id']}_360.mp4"
-    raw.parent.mkdir(parents=True, exist_ok=True)
-    if not raw.is_file():
-        got = _yt_download(x["source_id"], raw, None, 360)
-        if got != raw:
-            got.replace(raw)
+    raw = _yt_full(x["source_id"])
     dur = duration(raw)
     step = every or max(4.0, round(dur / 40))
     times = [t for t in range(0, int(dur - 1), int(step))][:60]
@@ -218,7 +271,9 @@ def peek(slug: str, asset: str, n: int, every: float = 0.0) -> dict:
     tmp.unlink(missing_ok=True)
     out = cdir / f"{asset}_peek{n}.jpg"
     img.save(out, quality=85)
-    return {"sheet": str(out), "duration": dur, "step": step}
+    lg = yt_logo(x["source_id"])
+    return {"sheet": str(out), "duration": dur, "step": step,
+            "logo": {k: lg.get(k) for k in ("status", "boxes", "crop", "image", "why") if lg.get(k) is not None}}
 
 
 SEARCH = {"pexels": _pexels, "pixabay": _pixabay, "openverse": _openverse, "youtube": _youtube}
@@ -297,7 +352,7 @@ def _save_licenses(slug: str, lic: dict) -> None:
 
 
 def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 0.0, frame: bool = False,
-         crop: tuple[float, float, float, float] | None = None) -> Path:
+         crop: tuple[float, float, float, float] | None = None, logo_checked: bool = False) -> Path:
     """frame=True: ứng viên video (vd. YouTube CC BY) -> lấy một khung hình ở giây `start` làm ảnh."""
     import httpx
 
@@ -321,6 +376,7 @@ def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 
             got = _yt_download(x["source_id"], raw, (start, start + MAX_CLIP + 1), 1080)
             if got != raw:
                 got.replace(raw)
+        x["logo"] = logo_gate(x["source_id"], crop, logo_checked, cutout, excerpt=raw)
         start = 0.5 if frame else 0.0
     if not raw.is_file():
         with httpx.Client(timeout=300, follow_redirects=True) as c, c.stream("GET", x["download"], headers=UA) as r:
@@ -350,7 +406,9 @@ def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 
                   "license": x.get("license_name") or name, "license_url": x.get("license_url") or url,
                   "attribution": x.get("attribution", ""), "upstream": x.get("upstream", ""),
                   "query": x.get("query", ""), "file": out.name, "kind": x["kind"],
-                  **({"start": src_start, "seconds": duration(out)} if x["kind"] == "video" else {})}
+                  **({"crop": list(crop)} if crop else {}), **({"logo": x["logo"]} if x.get("logo") else {}),
+                  **({"start": src_start, "seconds": duration(out)} if x["kind"] == "video" else {}),
+                  **({"start": src_start} if frame else {})}
     d = project.pdir(slug) / "licenses"
     d.mkdir(parents=True, exist_ok=True)
     (d / f"{asset}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -456,7 +514,7 @@ def lib_search(words: str, kind: str = "") -> list[dict]:
              "license": r["license"], "used_in": json.loads(r["used_in"])} for r in rows]
 
 
-def lib_use(slug: str, asset: str, lib_id: str) -> Path:
+def lib_use(slug: str, asset: str, lib_id: str, logo_checked: bool = False) -> Path:
     """Lấy một file trong kho cho asset của video này: chép file + giấy phép vào project."""
     import shutil
 
@@ -464,13 +522,22 @@ def lib_use(slug: str, asset: str, lib_id: str) -> Path:
         row = c.execute("SELECT * FROM items WHERE lib_id=?", (lib_id,)).fetchone()
     if not row:
         raise ValueError(f"không có {lib_id} trong kho")
+    old_rec = json.loads(row["record"])
+    if row["provider"] == "youtube":                 # file tải trước khi có bước dò logo cũng phải qua
+        import re as _re
+        st = old_rec.get("start")
+        if st is None and (m := _re.search(r"_s([\d.]+)", lib_id)):
+            st = float(m.group(1))
+        sec = RAW / f"youtube_{row['source_id']}_{float(st or 0):.0f}.mp4" if st is not None else None
+        old_rec["logo"] = logo_gate(row["source_id"], old_rec.get("crop"), logo_checked,
+                                    Path(row["file"]).suffix == ".png", excerpt=sec)
     adir = project.pdir(slug) / "assets"
     adir.mkdir(parents=True, exist_ok=True)
     for old in adir.glob(f"{asset}.*"):
         old.unlink()
     out = adir / f"{asset}{Path(row['file']).suffix}"
     shutil.copy2(LIB / row["file"], out)
-    rec = {**json.loads(row["record"]), "file": out.name, "library": lib_id}
+    rec = {**old_rec, "file": out.name, "library": lib_id}
     d = project.pdir(slug) / "licenses"
     d.mkdir(parents=True, exist_ok=True)
     (d / f"{asset}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
