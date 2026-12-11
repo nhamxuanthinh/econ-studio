@@ -8,7 +8,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from . import checks, langs, package, project, render, tts
+from . import checks, langs, package, project, render, sources, tts
 from .config import FONTS, LIBRARY, S
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -168,6 +168,8 @@ def main(argv=None):
     sp.add_parser("next").set_defaults(fn=cmd_next)
     p = sp.add_parser("status"); p.add_argument("slug"); p.add_argument("--status"); p.add_argument("--stage"); p.add_argument("--error"); p.set_defaults(fn=cmd_status)
     p = sp.add_parser("check"); p.add_argument("slug"); p.add_argument("what", nargs="+", choices=list(checks.ALL)); p.add_argument("--draft", action="store_true", help="chưa có ảnh: bỏ qua kiểm tra file asset"); p.set_defaults(fn=cmd_check)
+    p = sp.add_parser("fetch-sources", help="tải trang nguồn vào sources/ để kiểm chứng"); p.add_argument("slug"); p.add_argument("urls", nargs="*"); p.add_argument("--force", action="store_true"); p.set_defaults(fn=lambda a: sources.fetch(a.slug, a.urls, a.force) and None)
+    p = sp.add_parser("verify-facts", help="bảng fact đã/chưa khớp nguồn -> sources/verify.json"); p.add_argument("slug"); p.set_defaults(fn=lambda a: print(json.dumps(sources.report(a.slug), ensure_ascii=False, indent=1)))
     p = sp.add_parser("assets"); p.add_argument("slug"); p.set_defaults(fn=cmd_assets)
     p = sp.add_parser("preview-assets"); p.add_argument("slug"); p.add_argument("ids", nargs="*"); p.set_defaults(fn=lambda a: print(render.preview_assets(a.slug, a.ids)))
     p = sp.add_parser("tts"); p.add_argument("slug"); p.add_argument("--dry", action="store_true"); p.set_defaults(fn=cmd_tts)

@@ -60,7 +60,13 @@ written out in words exactly as it should be read; the lang file gives the rules
 
 ## Facts discipline
 
-- Every line with a number lists the fact ids it relies on in `facts`.
+- Every line with a number lists the fact ids it relies on in `facts`, and the gate checks that
+  every number spoken in `text` occurs in those facts (claim, value, quote, as_of). Rounding is
+  allowed (<= 5%) only when the line says so (쯤, 약, 안팎, 가량 / 約, ほど, 前後). Ranks (N위/N位)
+  and a per-unit 1 (1리터, 1인당) are exempt. A number you calculated needs a derived fact
+  (research.md); a myth you refute ("미국은 500원") needs a fact quoting where the myth appears.
+- Words without numbers are not machine-checked, so the reviewer checks every factual claim
+  (cause, "first", "most", who did what) against a quote; anything unsupported is cut.
 - Speak only what the fact says; keep the measure (retail vs farm-gate) consistent within a comparison.
 - Hedge low-confidence facts (the lang file has the hedge words).
 

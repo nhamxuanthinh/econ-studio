@@ -15,6 +15,6 @@ is `data/studio/<slug>/` under the repo root.
    prints `facts: OK`. The exception: when the paradox is genuinely unsupported, keep
    `confirmed: false` with the reason.
 
-Done when the check passes (or the paradox is honestly unconfirmed) and every fact's URL is a page
+Done when the check passes (every fact verified by quote or derived) (or the paradox is honestly unconfirmed) and every fact's URL is a page
 you actually opened. Reply with: the paradox sentence, confirmed or not, number of facts, the
 controversies found, and anything doubtful. Output files are JSON only.

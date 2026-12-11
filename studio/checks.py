@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import re
 
-from . import langs, project, render
+from . import langs, project, render, sources
 
 Issue = tuple[str, str, str]
 CARD_TYPES = {"stat", "vs", "donut", "gauge", "bars", "timeline", "checklist", "polaroid", "sticker",
@@ -48,6 +48,10 @@ def facts(slug: str) -> list[Issue]:
             iss.append(("error", fid, "thiếu source.url hoặc source.published"))
         if not claim(x):
             iss.append(("error", fid, "thiếu claim (câu dữ kiện bằng ngôn ngữ của video)"))
+    by_id = {x.get("id"): x for x in items}
+    for x in items:
+        for e in sources.verify_fact(slug, x, by_id, claim(x)):
+            iss.append(("error", x.get("id", "?"), f"chưa kiểm chứng: {e}"))
     p = f.get("paradox") or {}
     if not p.get("statement"):
         iss.append(("error", "paradox", "thiếu paradox.statement"))
@@ -70,7 +74,8 @@ def script(slug: str) -> list[Issue]:
     iss: list[Issue] = []
     sc = project.load(slug, "script.json")
     lang = langs.of(slug)
-    fact_ids = {x["id"] for x in project.load(slug, "facts.json").get("facts", [])}
+    fx_all = {x["id"]: x for x in project.load(slug, "facts.json").get("facts", [])}
+    fact_ids = set(fx_all)
     fmt = sc.get("format")
     if fmt not in FLOW:
         return [("error", "format", "format phải là 'single' hoặc 'top7'")]
@@ -112,6 +117,13 @@ def script(slug: str) -> list[Issue]:
         for fid in ln.get("facts", []):
             if fid not in fact_ids:
                 iss.append(("error", lid, f"fact '{fid}' không có trong facts.json"))
+        # mỗi con số đọc ra phải khớp số của fact câu đó dẫn (cổng chống bịa số)
+        spoken = re.sub(lang.rank_re, "", t)
+        cited = [fx_all[f] for f in ln.get("facts", []) if f in fx_all]
+        bad = sources.line_numbers_ok(spoken, cited, claim) if re.search(r"\d", spoken) else []
+        if bad:
+            iss.append(("error", lid, f"số {', '.join(f'{b:g}' for b in bad)} không khớp fact được dẫn "
+                                       f"{ln.get('facts', [])} (sai số, dẫn nhầm fact, hoặc cần fact derived)"))
     minutes = total / lang.cpm
     lo, hi = MINUTES[fmt]
     if not lo <= minutes <= hi:

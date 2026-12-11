@@ -36,7 +36,9 @@ stage is already past resumes there. A stage that still fails after its retry bu
 
 Each stage ends on its gate. Pass the slug in every agent prompt; agents know their references.
 
-1. **research** — dispatch `econ-researcher`. Gate: `studio check <slug> facts` OK. Paradox not
+1. **research** — dispatch `econ-researcher`. Gate: `studio check <slug> facts` OK — every fact
+   carries a verbatim quote found in the page saved under `sources/`, or is a derived fact the
+   gate recomputes. Never waive this gate; a fact that cannot be verified is dropped. Paradox not
    confirmed → mark failed with the researcher's reason (a video without a real paradox is the one
    thing the template cannot rescue).
 2. **script** — dispatch `econ-scriptwriter`. Gate: `studio check <slug> script package --draft` OK.

@@ -78,3 +78,40 @@ def test_card_numbers_must_match_narration_or_facts(data):
 def test_digits_need_hangul_tts(data):
     _project(data, "7,114", tts="3년 전보다 7,000원")
     assert any("tts" in i[2] for i in checks.script("t"))
+
+
+def _src(d, slug, url, text):
+    import hashlib
+    k = hashlib.sha1(url.encode()).hexdigest()[:16]
+    _write(d, slug, "sources/index.json", {url: {"ok": True, "file": f"{k}.txt"}})
+    (d / slug / "sources" / f"{k}.txt").write_text(text, encoding="utf-8")
+
+
+def test_fact_needs_verbatim_quote_with_value(data):
+    from studio import sources
+    _src(data, "v", "http://a", "기사 본문. 신선우유 1L 가격은 3,040원으로 집계됐다. 끝.")
+    ok = {"id": "f1", "claim": "우유 3,040원", "value": "3040",
+          "source": {"url": "http://a", "quote": "신선우유 1L 가격은 3,040원으로 집계됐다"}}
+    assert sources.verify_fact("v", ok, {}, ok["claim"]) == []
+    fake = dict(ok, source=dict(ok["source"], quote="신선우유 1L 가격은 3,400원으로 집계됐다"))
+    assert sources.verify_fact("v", fake, {}, fake["claim"])          # quote không có trong trang
+    wrong = dict(ok, value="3400", claim="우유 3,400원")
+    assert sources.verify_fact("v", wrong, {}, wrong["claim"])        # số không có trong quote
+
+
+def test_derived_fact_is_recomputed(data):
+    from studio import sources
+    base = {"id": "f04", "value": "124.41", "source": {"quote": "지수 124.41"}}
+    good = {"id": "f45", "value": "24.41", "derived": {"from": ["f04"], "calc": "124.41-100"}}
+    bad = {"id": "f46", "value": "30", "derived": {"from": ["f04"], "calc": "124.41-100"}}
+    assert sources.verify_fact("v", good, {"f04": base}, "") == []
+    assert sources.verify_fact("v", bad, {"f04": base}, "")
+
+
+def test_spoken_numbers_must_match_cited_facts():
+    from studio import sources
+    f = [{"claim": "신선우유 약 3,000원, 멸균 1,890원", "value": "1890"}]
+    claim = lambda x: x["claim"]
+    assert sources.line_numbers_ok("1리터가 3천 원 안팎, 멸균은 1,900원쯤", f, claim) == []
+    assert sources.line_numbers_ok("멸균은 1,900원입니다", f, claim) == [1900]   # làm tròn không báo
+    assert sources.line_numbers_ok("멸균은 2,100원쯤", f, claim) == [2100]

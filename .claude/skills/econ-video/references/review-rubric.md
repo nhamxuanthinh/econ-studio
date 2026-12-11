@@ -12,7 +12,10 @@ reference channel's template and its known failures.
    ending returns to the opening scene; the coined term recurs >= 3 times naturally.
 3. **accuracy** — open the source URL of every fact used for a number in the hook, the points
    and the tips (WebFetch); the spoken number matches the source; comparisons use one measure;
-   nothing is stated that no fact supports. A mismatch is an `error`.
+   nothing is stated that no fact supports. A mismatch is an `error`. Numbers are already
+   machine-checked against saved quotes (`studio check facts script`); spend your effort on what
+   the machine cannot see: causal claims, superlatives, attributions, and whether a quote really
+   means what the line says (measure, year, scope). An unsupported non-numeric claim is an `error`.
 4. **fairness** — fair section present; viewer controversies from facts.json are acknowledged
    briefly; no group is blamed; low-confidence numbers are hedged.
 5. **language** — natural, native (never translated-sounding) language for 60+ per `lang-<lang>.md`:
