@@ -356,7 +356,7 @@ def pick(slug: str, asset: str, n: int, *, cutout: bool = False, start: float = 
     (d / f"{asset}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
     variant = (f"_s{src_start:g}" if x["kind"] == "video" or frame else "") + ("_f" if frame else "") \
         + ("_c" if crop else "") + ("_cut" if cutout else "")
-    lib_save(slug, asset, out, rec, f"{x['provider']}_{x['source_id']}{variant}")
+    lib_save(slug, asset, out, rec, f"{x['provider']}-{x['source_id']}{variant}")
     return out
 
 
@@ -370,54 +370,107 @@ def _brief(slug: str, asset: str) -> dict:
         return {}
 
 
-def lib_save(slug: str, asset: str, out: Path, rec: dict, lib_id: str) -> str:
-    """Chép file đã xử lý + giấy phép vào kho chung (mỗi lib_id một cặp file .<ext> + .json)."""
-    import shutil
+def _db():
+    """data/library/stock/library.db: một dòng mỗi file trong kho; FTS5 để tìm theo từ khoá."""
+    import sqlite3
 
     LIB.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(out, LIB / f"{lib_id}{out.suffix}")
-    meta_f = LIB / f"{lib_id}.json"
-    old = json.loads(meta_f.read_text(encoding="utf-8")) if meta_f.is_file() else {}
+    c = sqlite3.connect(LIB / "library.db", timeout=30)
+    c.row_factory = sqlite3.Row
+    c.executescript("""
+    CREATE TABLE IF NOT EXISTS items(
+      lib_id TEXT PRIMARY KEY,           -- provider-source_id + biến thể: khoá chống trùng theo nguồn
+      sha256 TEXT,                       -- chống trùng theo nội dung (cùng ảnh ở hai nguồn)
+      file TEXT, kind TEXT, asset_kind TEXT, subject TEXT, brief TEXT, tags TEXT,
+      plain INTEGER DEFAULT 0, provider TEXT, source_id TEXT, license TEXT, record TEXT,
+      used_in TEXT DEFAULT '[]', created TEXT DEFAULT CURRENT_TIMESTAMP);
+    CREATE INDEX IF NOT EXISTS items_sha ON items(sha256);
+    CREATE VIRTUAL TABLE IF NOT EXISTS items_fts USING fts5(lib_id UNINDEXED, subject, brief, tags);
+    """)
+    return c
+
+
+def _slugify(text: str, n: int = 5) -> str:
+    import re as _re
+    words = _re.findall(r"[a-z0-9]+", text.lower())
+    stop = {"isolated", "white", "background", "the", "a", "of", "and", "with", "on", "in", "photo", "video"}
+    return "-".join([w for w in words if w not in stop][:n]) or "item"
+
+
+def _sha(path: Path) -> str:
+    import hashlib
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def lib_save(slug: str, asset: str, out: Path, rec: dict, lib_id: str) -> str:
+    """Ghi file đã xử lý vào kho chung. Đã có (cùng nguồn hoặc cùng nội dung) -> chỉ thêm nơi dùng/từ khoá."""
+    import shutil
+
     a = _brief(slug, asset)
-    used = sorted(set(old.get("used_in", [])) | {f"{slug}/{asset}"})
-    tags = sorted(set(old.get("tags", [])) | {t for t in (asset, a.get("query", ""), rec.get("query", "")) if t})
-    meta = {**rec, "lib_id": lib_id, "file": f"{lib_id}{out.suffix}", "asset_kind": a.get("kind", old.get("asset_kind", "")),
-            "brief": a.get("brief") or old.get("brief", ""), "tags": tags, "used_in": used,
-            "plain": bool(a.get("plain") or old.get("plain"))}
-    meta_f.write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+    sha = _sha(out)
+    tags_new = {t for t in (asset, a.get("query", ""), rec.get("query", "")) if t}
+    with _db() as c:
+        row = c.execute("SELECT * FROM items WHERE lib_id=?", (lib_id,)).fetchone() \
+            or c.execute("SELECT * FROM items WHERE sha256=?", (sha,)).fetchone()
+        if row:
+            used = sorted(set(json.loads(row["used_in"])) | {f"{slug}/{asset}"})
+            tags = sorted(set(json.loads(row["tags"])) | tags_new)
+            c.execute("UPDATE items SET used_in=?, tags=?, plain=MAX(plain, ?) WHERE lib_id=?",
+                      (json.dumps(used, ensure_ascii=False), json.dumps(tags, ensure_ascii=False),
+                       int(bool(a.get("plain"))), row["lib_id"]))
+            c.execute("UPDATE items_fts SET tags=? WHERE lib_id=?", (" ".join(tags), row["lib_id"]))
+            return row["lib_id"]
+        subject = _slugify(a.get("query") or rec.get("query") or asset)
+        kind = a.get("kind") or ("background" if rec.get("kind") == "video" else rec.get("kind", "photo"))
+        fname = f"{kind}__{subject}__{lib_id}{out.suffix}"
+        shutil.copy2(out, LIB / fname)
+        tags = sorted(tags_new)
+        c.execute("INSERT INTO items(lib_id, sha256, file, kind, asset_kind, subject, brief, tags, plain, provider,"
+                  " source_id, license, record, used_in) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                  (lib_id, sha, fname, rec.get("kind", ""), a.get("kind", ""), subject.replace("-", " "),
+                   a.get("brief", ""), json.dumps(tags, ensure_ascii=False), int(bool(a.get("plain"))),
+                   rec.get("provider", ""), str(rec.get("source_id", "")), rec.get("license", ""),
+                   json.dumps(rec, ensure_ascii=False), json.dumps([f"{slug}/{asset}"], ensure_ascii=False)))
+        c.execute("INSERT INTO items_fts(lib_id, subject, brief, tags) VALUES(?,?,?,?)",
+                  (lib_id, subject.replace("-", " "), a.get("brief", ""), " ".join(tags)))
     return lib_id
 
 
 def lib_search(words: str, kind: str = "") -> list[dict]:
-    """Tìm trong kho theo từ khoá (id, query, mô tả); kind: background|sticker|polaroid|… hoặc video|photo."""
-    ws = [w.lower() for w in words.split() if w]
-    out = []
-    for f in sorted(LIB.glob("*.json")) if LIB.is_dir() else []:
-        m = json.loads(f.read_text(encoding="utf-8"))
-        hay = " ".join([m["lib_id"], m.get("brief", ""), *m.get("tags", [])]).lower()
-        if kind and kind not in (m.get("asset_kind"), m.get("kind")):
-            continue
-        score = sum(w in hay for w in ws)
-        if score:
-            out.append((score, {k: m.get(k) for k in ("lib_id", "file", "kind", "asset_kind", "brief", "tags",
-                                                      "plain", "provider", "license", "used_in")}))
-    return [m for _, m in sorted(out, key=lambda t: -t[0])][:30]
+    """Tìm theo từ khoá (chủ đề, mô tả, query cũ); kind: background|sticker|polaroid|… hoặc video|photo."""
+    import re as _re
+    terms = [t for t in _re.findall(r"\w+", words.lower()) if t]
+    if not terms:
+        return []
+    q = " OR ".join(f'"{t}"*' for t in terms)
+    sql = ("SELECT i.* FROM items_fts f JOIN items i USING(lib_id) WHERE items_fts MATCH ?"
+           + (" AND (i.asset_kind=? OR i.kind=?)" if kind else "") + " ORDER BY bm25(items_fts) LIMIT 30")
+    with _db() as c:
+        rows = c.execute(sql, (q, kind, kind) if kind else (q,)).fetchall()
+    return [{"lib_id": r["lib_id"], "file": str(LIB / r["file"]), "kind": r["kind"], "asset_kind": r["asset_kind"],
+             "subject": r["subject"], "brief": r["brief"], "plain": bool(r["plain"]), "provider": r["provider"],
+             "license": r["license"], "used_in": json.loads(r["used_in"])} for r in rows]
 
 
 def lib_use(slug: str, asset: str, lib_id: str) -> Path:
     """Lấy một file trong kho cho asset của video này: chép file + giấy phép vào project."""
     import shutil
 
-    meta = json.loads((LIB / f"{lib_id}.json").read_text(encoding="utf-8"))
+    with _db() as c:
+        row = c.execute("SELECT * FROM items WHERE lib_id=?", (lib_id,)).fetchone()
+    if not row:
+        raise ValueError(f"không có {lib_id} trong kho")
     adir = project.pdir(slug) / "assets"
     adir.mkdir(parents=True, exist_ok=True)
     for old in adir.glob(f"{asset}.*"):
         old.unlink()
-    out = adir / f"{asset}{Path(meta['file']).suffix}"
-    shutil.copy2(LIB / meta["file"], out)
-    rec = {k: meta[k] for k in ("provider", "source_id", "page_url", "author", "author_url", "license", "license_url",
-                                "attribution", "upstream", "query", "kind", "start", "seconds") if k in meta}
-    rec.update(file=out.name, library=lib_id)
+    out = adir / f"{asset}{Path(row['file']).suffix}"
+    shutil.copy2(LIB / row["file"], out)
+    rec = {**json.loads(row["record"]), "file": out.name, "library": lib_id}
     d = project.pdir(slug) / "licenses"
     d.mkdir(parents=True, exist_ok=True)
     (d / f"{asset}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")

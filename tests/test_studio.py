@@ -199,3 +199,6 @@ def test_stock_library_roundtrip(data, monkeypatch, tmp_path):
     out = stock.lib_use("b", "dairy_cow", "pixabay_1_cut")
     assert out.name == "dairy_cow.png" and stock.licenses("b")["dairy_cow"]["library"] == "pixabay_1_cut"
     assert stock.lib_search("cow")[0]["used_in"] == ["a/cow", "b/dairy_cow"]
+    assert (tmp_path / "lib" / "sticker__holstein-cow__pixabay_1_cut.png").is_file()
+    stock.lib_save("a", "cow", adir / "cow.png", {**rec, "provider": "openverse"}, "openverse-9")  # cùng nội dung
+    assert len(stock.lib_search("cow")) == 1
