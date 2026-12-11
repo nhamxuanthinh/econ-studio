@@ -30,7 +30,8 @@ APPROX = re.compile(r"쯤|약\s|약\d|안팎|가량|정도|대략|어림|넘게|
                     r"約|およそ|ほど|程度|近く|超|余り|前後")
 UNIT = {"천": 1e3, "만": 1e4, "억": 1e8, "조": 1e12, "千": 1e3, "万": 1e4, "億": 1e8, "兆": 1e12}
 NUM_RE = re.compile(r"\d[\d,]*(?:\.\d+)?")
-GROUP_RE = re.compile(r"(?:\d[\d,]*(?:\.\d+)?\s*[천만억조千万億兆]\s*)+(?:\d[\d,]*(?:\.\d+)?(?![\d.,]))?")
+_U = r"(?:[천千]\s*[만억조万億兆]?|[만억조万億兆])"   # '3천만' = 3 × 천 × 만
+GROUP_RE = re.compile(r"(?:\d[\d,]*(?:\.\d+)?\s*" + _U + r"\s*)+(?:\d[\d,]*(?:\.\d+)?(?![\d.,]))?")
 
 
 # --------------------------------------------------------------------------- #
@@ -48,8 +49,11 @@ def values(text: str) -> list[set[float]]:
     taken: list[tuple[int, int]] = []
     for m in GROUP_RE.finditer(text):
         total = 0.0
-        for n, u in re.findall(r"(\d[\d,]*(?:\.\d+)?)\s*([천만억조千万億兆]?)", m.group(0)):
-            total += _f(n) * UNIT.get(u, 1)
+        for n, u in re.findall(r"(\d[\d,]*(?:\.\d+)?)\s*(" + _U + "?)", m.group(0)):
+            mult = 1.0
+            for ch in u.replace(" ", ""):
+                mult *= UNIT[ch]
+            total += _f(n) * mult
         out.append({total})
         taken.append(m.span())
     for m in NUM_RE.finditer(text):

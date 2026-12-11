@@ -172,3 +172,11 @@ def test_number_line_needs_drawn_picture(data):
     _write(data, "n", "beats.json", {"assets": [{"id": "cow", "kind": "sticker", "source": "stock", "query": "cow", "plain": True}],
         "beats": [{"line": "s01-01", "cards": [{"type": "sticker", "asset": "cow"}]}]})
     assert not [i for i in checks.beats("n", need_assets=False) if "plain" in i[2]]
+
+
+def test_korean_compound_units():
+    from studio.sources import values
+    assert values("11억 3천만 달러") == [{1.13e9}]
+    assert values("3천만 원") == [{3e7}]
+    assert values("1만 2천 명") == [{12000.0}]
+    assert values("1조 6600억원") == [{1.66e12}]
