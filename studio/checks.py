@@ -249,6 +249,15 @@ def beats(slug: str, need_assets: bool = True) -> list[Issue]:
                 iss.append(("error", ln["id"], f"số trên thẻ không khớp lời đọc/fact của đoạn: {bad}"))
         if need_assets and bt.get("bg") and not render.asset_path(slug, bt["bg"]):
             iss.append(("error", ln["id"], f"thiếu nền '{bt['bg']}'"))
+    if need_assets:   # số vẽ trong hình = số liệu không kiểm chứng (giá trên tem, %, năm)
+        ids = {bt.get("bg") for bt in b.get("beats", [])} | {c.get("asset") for bt in b.get("beats", []) for c in bt.get("cards") or []}
+        for aid in sorted(i for i in ids if i):
+            ap = render.asset_path(slug, aid)
+            if ap and ap.suffix == ".svg":
+                texts = re.findall(r"<text[^>]*>(.*?)</text>", ap.read_text(encoding="utf-8"), flags=re.S)
+                pack = r"\d+(?:\.\d+)?\s*(?:ml|mL|L|ℓ|kg|g)\b"      # dung tích in trên bao bì: được phép
+                if any(re.search(r"\d", re.sub(pack, "", re.sub(r"<[^>]+>", "", t))) for t in texts):
+                    iss.append(("error", aid, "hình có chữ số trong <text> (giá, %, năm): bỏ số, số liệu chỉ nằm trên thẻ"))
     extra = set(by_line) - {ln["id"] for _, ln in _all_lines(sc)}
     if extra:
         iss.append(("error", "beats", f"beat trỏ tới câu không tồn tại: {sorted(extra)[:5]}"))

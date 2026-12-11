@@ -15,7 +15,10 @@ reference channel's AI photos; clarity beats detail.
 - Plain SVG only: shapes, paths, gradients, `<text>` only for labels that belong to the object
   (a 우유 / 牛乳 label on a carton, a price tag), written in the video's language
   (`brief.json` → `lang`) and drawn as the target country's version of the object (won vs yen
-  price tags, Korean vs Japanese packaging and streets). No external images, no scripts, no
+  price tags, Korean vs Japanese packaging and streets). Never draw digits (prices, years, percents): numbers live only on cards, where they are
+  verified; a price tag is blank or shows ₩ alone; only a pack size printed on a package (1L,
+  200ml, 25kg) is allowed (the beats gate rejects digits in `<text>`).
+  No external images, no scripts, no
   filters heavier than a blur. Fonts: `font-family="Jua, Malgun Gothic"` for ko,
   `font-family="Yu Gothic UI, Meiryo"` for ja.
 
