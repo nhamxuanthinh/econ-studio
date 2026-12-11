@@ -9,7 +9,7 @@ export const meta = {
   ],
 }
 
-const slug = args.slug, dry = args.dry !== false
+const slug = args.slug, dry = args.dry === true   // ai33 voice by default (key + voice set 2026-12-11)
 const S = '.venv/Scripts/python -m studio'
 const RUN = 'Run from the repo root (the session working directory) in Git Bash with PYTHONIOENCODING=utf-8.'
 const REND = {

@@ -32,10 +32,11 @@ A video's files live in `data/studio/<slug>/`; its deliverable is `data/studio/<
   ("duyệt video N"). Approving a rule, a fix or a feature is not approving a video.
 - **Work end to end alone.** Take a video from the list item to the upload folder without asking
   the owner for intermediate decisions; decide yourself and report what you decided.
-- **Voice:** TTS (ai33) is not integrated yet: every video is rendered `--dry` until the owner
-  supplies the key and asks for it. Every report lists the videos still on a dry voice. Once ai33
-  is on, re-voice and re-render all of them at once with `studio voice-all` (submits every ai33 task
-  first, downloads in parallel, then renders each), QA the sheets, and re-deliver.
+- **Voice:** ai33 is on (key and Korean voice in `.env`); new videos get the real voice, and the
+  voice decides the video's length. After `studio tts`, read its "canh câu" line, the
+  transcript-matched count and any "ai33 bỏ không đọc" warning (a skipped line: delete that
+  section's wav in `audio/` and rerun `tts`). Every report lists the videos still on a dry voice;
+  re-voice old ones (`studio voice-all`) only when the owner asks.
 - **Report** in Vietnamese. Besides section 3's items, give the tokens the video cost: the sum of
   every agent's tokens for that video (research, script, reviews, visuals, footage, drawing),
   broken down by stage.
@@ -67,7 +68,7 @@ for workflows. Each takes `args`:
   Before it: `studio add` / `studio next` to get the slug; after it: report to the owner, wait.
 - `econ-assets` `{slug}` — only the pictures stage (footage + drawings + gate).
 - `econ-render` `{slug, dry}` — only render + sheet QA + fixes, up to 3 rounds.
-`dry` defaults to true (voice stays dry until the owner asks for ai33). A workflow that throws has
+`dry` defaults to false (real ai33 voice); pass `dry: true` only for a quick test render. A workflow that throws has
 marked the video failed; read its error, fix, and resume with `resumeFromRunId`.
 
 ## 2. One video
