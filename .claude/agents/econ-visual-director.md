@@ -19,6 +19,10 @@ folder `data/studio/<slug>/`.
    package.json in `assets` too.
 5. Run `studio check <slug> beats --draft` and fix until `beats: OK`.
 
+Lean on real pictures (target 70–85% of background time, 8–14 `clip` cards, real polaroids and
+stickers) and put a `focus` card on the punchline of each section (6–12 per video); both rules are
+in visual-format.md. Treat the check's warnings about these counts as work to do.
+
 Done when the check passes, every line has a beat, consecutive beats differ, and each number on a
 card is one the narration says. Reply with: beat count, card-type counts, background count, new
 asset count. Output files are JSON only.

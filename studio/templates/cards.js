@@ -73,6 +73,10 @@ const CARDS = {
 
   scene: (c) => `<div class="scene"><img src="${c.src}"></div>`,
 
+  // màn chữ nhấn ý (học từ kênh 숨은 설계): phủ tối cả khung, chữ trắng, phần trong [ ] tô vàng
+  focus: (c) => `<div class="focus"><div class="t">${esc(c.text).replace(/\[([^\]]+)\]/g, "<em>$1</em>")}</div>
+      <div class="rule"></div>${c.sub ? `<div class="s">${esc(c.sub)}</div>` : ""}</div>`,
+
   // video rõ nét trong khung (ffmpeg ghép video vào đúng ô rect); ở đây chỉ vẽ viền, bóng và chú thích bên trái
   clip: (c) => { const [x, y, w, h] = c.rect || [720, 170, 1040, 585];
     return `<div class="clipframe" style="left:${x - 18}px;top:${y - 18}px;width:${w + 36}px;height:${h + 36}px">

@@ -41,13 +41,15 @@ A video's files live in `data/studio/<slug>/`; its deliverable is `data/studio/<
   every agent's tokens for that video (research, script, reviews, visuals, footage, drawing),
   broken down by stage.
 - **Pictures** follow `references/picture-source.md`: real footage and photos first (mix target
-  50–70% real, drawings fill the gaps), any country, free licenses only (YouTube only CC BY,
+  70–85% real, drawings fill the gaps; owner's choice 2026-12-12, footage-first like 숨은 설계), any country, free licenses only (YouTube only CC BY,
   clips under 6 s), every download filed in the shared library and reused from it.
 - **No channel logos:** never use a clip or still that shows a channel logo or watermark (faint
   ones too); crop it off when it sits at an edge, else pick another (`references/picture-source.md`).
 - **Comparisons show both things:** a `vs` card whose two sides can be seen gets a picture per side.
-- **Sharp clip windows** (`clip` card) for the few moments where seeing the real scene is the
-  point. How many is your call; a handful per video, never a stream of them.
+- **Sharp clip windows** (`clip` card) wherever seeing the real scene is the point: 8–14 per
+  video, never on consecutive lines.
+- **Focus screens** (`focus` card): the punchline of each section alone on a dark screen, key word
+  in gold, 6–12 per video (`references/visual-format.md`).
 
 ## 1. Loop
 

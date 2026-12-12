@@ -8,7 +8,7 @@ from . import langs, project, render, sources
 
 Issue = tuple[str, str, str]
 CARD_TYPES = {"stat", "vs", "donut", "gauge", "bars", "timeline", "checklist", "polaroid", "sticker",
-              "character", "note", "headline", "big", "term", "question", "scene", "clip"}
+              "character", "note", "headline", "big", "term", "question", "scene", "clip", "focus"}
 ASSET_CARDS = {"polaroid", "sticker", "character", "scene", "clip"}
 FLOW = {
     "single": ["hook", "context", "character", "term", "point", "point", "point", "fair", "worry", "tips",
@@ -248,6 +248,17 @@ def beats(slug: str, need_assets: bool = True) -> list[Issue]:
                 if ap and ap.suffix not in render.VIDEO_EXT:
                     iss.append(("warn", ln["id"], f"thẻ clip không có video: '{c['asset']}' là {ap.suffix}, "
                                                   "khung hiện ảnh tĩnh rõ nét (nên tìm video thật nếu có)"))
+            if t == "focus":
+                txt = str(c.get("text", ""))
+                rows = txt.split("\n")
+                if len(cards) > 1:
+                    iss.append(("error", ln["id"], "thẻ focus đứng một mình (đã phủ tối cả màn)"))
+                if not txt.strip() or txt.count("[") != txt.count("]"):
+                    iss.append(("error", ln["id"], "thẻ focus cần text, phần tô vàng đặt trong [ ] đóng mở đủ"))
+                elif "[" not in txt:
+                    iss.append(("warn", ln["id"], "thẻ focus nên tô vàng 1 cụm từ khóa bằng [ ]"))
+                if len(rows) > 2 or any(len(re.sub(r"[\[\]]", "", r)) > 14 for r in rows):
+                    iss.append(("error", ln["id"], "thẻ focus: tối đa 2 dòng, mỗi dòng <= 14 ký tự"))
             for aid in render.card_assets(c) if need_assets else []:
                 if not render.asset_path(slug, aid):
                     iss.append(("error", ln["id"], f"thiếu asset '{aid}'"))
@@ -284,9 +295,19 @@ def beats(slug: str, need_assets: bool = True) -> list[Issue]:
                     iss.append(("error", bt["line"], f"câu có số liệu: ảnh thật '{aid}' cần \"plain\": true "
                                                      "(đã xem: không giá, nhãn, con số) hoặc đổi sang hình vẽ"))
     share = real_share(slug, b)
-    if share is not None and not 0.4 <= share <= 0.8:
-        iss.append(("warn", "beats", f"hình thật chiếm {share:.0%} thời lượng nền (nên 50–70%: "
-                                     f"{'ít: rà lại câu quay được mà đang vẽ; không có hình khớp thì giữ hình vẽ' if share < 0.4 else 'nhiều: dễ ép hình không khớp, đổi hình gần đúng sang vẽ'})"))
+    if share is not None and not 0.6 <= share <= 0.92:
+        iss.append(("warn", "beats", f"hình thật chiếm {share:.0%} thời lượng nền (nên 70–85%: "
+                                     f"{'ít: rà lại câu quay được mà đang vẽ; không có hình khớp thì giữ hình vẽ' if share < 0.6 else 'nhiều: dễ ép hình không khớp, đổi hình gần đúng sang vẽ'})"))
+    seq = [((bt.get("cards") or [{}])[0].get("type"), bt["line"]) for bt in b.get("beats", []) if bt.get("cards")]
+    n_focus = sum(t == "focus" for t, _ in seq)
+    n_clip = sum(t == "clip" for t, _ in seq)
+    if not 5 <= n_focus <= 14:
+        iss.append(("warn", "beats", f"{n_focus} màn chữ nhấn ý (focus): nên 6–12, ở câu chốt / bước ngoặt của mỗi đoạn"))
+    if n_clip < 8:
+        iss.append(("warn", "beats", f"chỉ {n_clip} thẻ clip: nên 8–14, ở những câu mà cảnh thật là điểm chính"))
+    for (t1, l1), (t2, l2) in zip(seq, seq[1:]):
+        if t1 == t2 and t1 in ("focus", "clip"):
+            iss.append(("warn", l2, f"hai thẻ {t1} liền nhau ({l1}, {l2}): xen một thẻ khác"))
     if need_assets:
         iss += licenses_issues(slug, b)
     extra = set(by_line) - {ln["id"] for _, ln in _all_lines(sc)}

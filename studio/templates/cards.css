@@ -135,6 +135,15 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: #111; 
 .big.red .t { color: var(--red); } .big.white .t { color: #fff; } .big.cyan .t { color: var(--cyan); }
 .big .s { font: 60px var(--body); color: #fff; margin-top: 26px; background: rgba(0,0,0,.6); display: inline-block; padding: 8px 30px; border-radius: 10px; }
 
+/* focus: màn chữ nhấn ý phủ tối toàn khung (dưới phụ đề, trên nhãn chủ đề) */
+.focus { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  background: radial-gradient(ellipse at 50% 46%, rgba(14,12,10,.80), rgba(0,0,0,.94) 75%); padding-bottom: 120px; text-align: center; }
+.focus .t { font: 150px/1.22 var(--display); color: #f6f1e7; white-space: pre-line; letter-spacing: .01em;
+  text-shadow: 0 6px 24px rgba(0,0,0,.7); }
+.focus .t em { font-style: normal; color: #f2b632; }
+.focus .rule { width: 180px; height: 5px; background: #f2b632; margin-top: 46px; border-radius: 3px; opacity: .9; }
+.focus .s { font: 54px var(--body); color: #cfc6b8; margin-top: 30px; }
+
 /* term: "오늘의 말" */
 .term { text-align: center; min-width: 760px; border: 6px dashed var(--orange); }
 .term .t { font: 120px var(--display); color: var(--ink); margin: 18px 0 10px; }

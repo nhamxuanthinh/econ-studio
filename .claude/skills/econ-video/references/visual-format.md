@@ -13,6 +13,15 @@ country so objects, prices and streets look local.
 - Change the card on every line. Repeat a card only to hold a list that is being read aloud.
 - `bg` changes when the place/subject changes, every 4-7 lines; the first beat must set `bg`.
 - The hook is the densest: a different card type on each of its lines, numbers on cards.
+- **Real first.** The second reference channel (숨은 설계, 2026) runs almost entirely on real
+  footage and photos: tilted polaroids of real photos over a dark blurred scene, real clips shown
+  sharp. Follow it: for every person-less object or place prefer a real polaroid, real sticker or
+  `clip` over a drawing; drawings stay for characters, local-language text and ideas
+  (picture-source.md).
+- **Focus screens.** On the punchline or turn of each section (the twist, "그런데…", the hidden
+  reason, a one-line verdict) use a `focus` card: the whole frame goes dark and one short phrase
+  stands alone, its key word in gold. About one per section, 6–12 per video, never on consecutive
+  lines; the text is a 2–8 word condensation of the line, not a copy of the subtitle.
 - Mix: per section at least 3 different types; stickers/characters/polaroids for people and
   objects, data cards for numbers, `big` for 첫째/둘째/셋째/7위 and twists, `term` when the coined
   term is introduced, `question` on the cta's A/B line.
@@ -31,7 +40,8 @@ into a picture: `stat` for one number, `vs` for then/now, `bars` for 3-5 values,
 |---|---|
 | stat | label, value, unit, sub |
 | vs | title, left {label, value, mark, asset}, right {label, value, mark, asset}; mark ✓ ✕ ↑ ↓. `asset` (optional) puts a picture above each side: use it whenever the line compares two things that can be seen (domestic vs imported pack, fresh vs old 김, big farm vs small farm); both sides get one or neither |
-| clip | asset (a real video, `.mp4`), label, caption, tag. A sharp video window (1040×585, white frame) on the right with the caption on the left: the moment the viewer should actually SEE the real thing (laver nets hauled up, a ship being loaded, toasting gim). Always the only card of its beat. The clip plays once (under 6 s) then holds its last frame, so give it 1–2 lines (about 4–9 s). How many is a judgment call: a handful per video (about 5–10 in 20 minutes), where the real scene adds most, never on consecutive lines; a number line takes one only if the asset is `plain` |
+| clip | asset (a real video, `.mp4`), label, caption, tag. A sharp video window (1040×585, white frame) on the right with the caption on the left: the moment the viewer should actually SEE the real thing (laver nets hauled up, a ship being loaded, toasting gim). Always the only card of its beat. The clip plays once (under 6 s) then holds its last frame, so give it 1–2 lines (about 4–9 s). Plan 8–14 per video (the gate warns under 8), wherever a real scene can be filmed: work, machines, harvest, ports, shops, cooking; never on consecutive lines; a number line takes one only if the asset is `plain` |
+| focus | text (1–2 lines, each <= 14 chars, `\n` between; put the key phrase in `[ ]` to color it gold: "일부러, [계산해서]", "남는 쌀이 왜\n[더 비싸졌을까]"), sub (optional small grey line). Full-frame dark screen, the subtitle stays. Always the only card of its beat |
 | donut | value (0-100), display ("62%" or "넷 중 셋"), label, sub |
 | gauge | value (0-100), label, left, right |
 | bars | title, unit, items [{label, value, display?, highlight?}] (2-5) |

@@ -90,8 +90,9 @@ for (let round = 1; round <= 2; round++) {
     `Slug \`${slug}\`. Independent REVIEW of data/studio/${slug}/beats.json against script.json (you did not write it). `
     + 'Rules: .claude/skills/econ-video/references/visual-format.md and picture-source.md, plus the owner rules in .claude/skills/econ-video/SKILL.md. '
     + 'Check every line: the card says what the line says (number, unit, direction, who); a vs card whose two sides can be seen has a picture per side; '
-    + 'clip cards are a handful (about 5–10 per 20 minutes), alone in their beat, never on consecutive lines, on lines where seeing the real scene is the point; '
-    + 'number lines use only drawn or "plain" pictures; asset briefs and source (stock vs draw) are sensible and aim at the 50–70% real target; '
+    + 'clip cards 8–14 per video, alone in their beat, never on consecutive lines, on lines where seeing the real scene is the point; '
+    + 'focus cards (dark full-screen phrase, key word in [ ]) on the punchline of each section, 6–12 per video, short and not a copy of the subtitle; '
+    + 'number lines use only drawn or "plain" pictures; asset briefs and source (stock vs draw) are sensible and aim at the 70–85% real target (real polaroids, stickers and clips wherever a camera could film it); '
     + 'no long stretch of the same card type; no card repeats the subtitle word for word. Do not edit files. '
     + 'pass = nothing a viewer would notice as wrong. Report issues by line id (or asset id) with a concrete fix.',
     { label: `visual review ${round}`, phase: 'Visual review', schema: VERDICT })
