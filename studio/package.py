@@ -119,7 +119,7 @@ def build(slug: str) -> dict:
     meta = {"title": p["title"], "description": desc, "tags": tags, "pinned_comment": pinned,
             "categoryId": "25", "defaultLanguage": lang.code, "defaultAudioLanguage": lang.code,
             "containsSyntheticMedia": True, "madeForKids": False,
-            "files": {"video": project.video_name(slug), "thumbnail": "thumbnail.jpg"},
+            "files": {"video": project.video_name(slug), "thumbnail": project.thumb_name(slug)},
             "alt_titles": p.get("titles", [])}
     project.save(slug, "upload/upload.json", meta)
     return meta

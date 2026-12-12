@@ -37,7 +37,7 @@ for (let round = 1; round <= 3; round++) {
     { label: `render ${round}`, phase: 'Render', schema: REND, effort: 'low' })
   phase('QA')
   const qa = await agent(
-    `Slug \`${slug}\`. QA the rendered video like a publisher. Read EVERY image: ${last.sheets.join(', ')} and data/studio/${slug}/upload/thumbnail.jpg. `
+    `Slug \`${slug}\`. QA the rendered video like a publisher. Read EVERY image: ${last.sheets.join(', ')} and data/studio/${slug}/upload/${slug}.jpg (the thumbnail). `
     + 'Look for: an empty card or a lone dot where a picture should be, overflowing or overlapping text, a picture that does not match its line '
     + '(e.g. a clip showing the wrong food), a picture with numbers on a number line, the same frame repeated, a broken layout. '
     + `Fix what you can in data/studio/${slug}/beats.json (swap a card, use another asset already in the project, shorten text) and run `

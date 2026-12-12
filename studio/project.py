@@ -12,7 +12,7 @@ data/studio/
     assets/*.svg                 econ-illustrator
     audio/                       TTS ai33 từng đoạn + narration.wav + timeline.json
     frames/                      PNG từng beat
-    upload/                      ĐẦU RA CUỐI: <slug>.mp4, thumbnail.jpg, title.txt, description.txt,
+    upload/                      ĐẦU RA CUỐI: <slug>.mp4, <slug>.jpg (thumbnail), title.txt, description.txt,
                                  tags.txt, pinned_comment.txt, upload.json
 """
 from __future__ import annotations
@@ -39,6 +39,14 @@ def video_name(slug: str) -> str:
 
 def video_path(slug: str) -> Path:
     return pdir(slug) / "upload" / video_name(slug)
+
+
+def thumb_name(slug: str) -> str:
+    return f"{slug}.jpg"
+
+
+def thumb_path(slug: str) -> Path:
+    return pdir(slug) / "upload" / thumb_name(slug)
 
 
 def load(slug: str, name: str, default=None):

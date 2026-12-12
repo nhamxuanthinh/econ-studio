@@ -287,7 +287,7 @@ def thumbnail(slug: str) -> Path:
             "line1": th["line1"], "line2": th["line2"], "tag": th.get("tag", ""), "gold": th.get("gold", False),
             "style": th.get("style", "band"), "arrow_at": th.get("arrow_at"),
             "lang": langs.of(slug).code}
-    out = project.pdir(slug) / "upload" / "thumbnail.jpg"
+    out = project.thumb_path(slug)
     out.parent.mkdir(parents=True, exist_ok=True)
     png = out.with_suffix(".png")
     with sync_playwright() as pw:

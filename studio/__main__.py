@@ -197,7 +197,7 @@ def cmd_produce(a):
 def cmd_verify(a):
     up = project.pdir(a.slug) / "upload"
     ok = True
-    for f in (project.video_name(a.slug), "thumbnail.jpg", "title.txt", "description.txt", "tags.txt", "pinned_comment.txt", "upload.json", "media.html"):
+    for f in (project.video_name(a.slug), project.thumb_name(a.slug), "title.txt", "description.txt", "tags.txt", "pinned_comment.txt", "upload.json", "media.html"):
         p = up / f
         print(f"  {f}: {p.stat().st_size:,} B" if p.is_file() else f"  {f}: THIẾU")
         ok &= p.is_file()
@@ -207,8 +207,8 @@ def cmd_verify(a):
         print(f"  video {vd / 60:.2f} phút (audio {ad / 60:.2f})")
         ok &= abs(vd - ad) < 3
         from PIL import Image
-        im = Image.open(up / "thumbnail.jpg")
-        ok &= im.size == (1280, 720) and (up / "thumbnail.jpg").stat().st_size < 2_000_000
+        im = Image.open(project.thumb_path(a.slug))
+        ok &= im.size == (1280, 720) and project.thumb_path(a.slug).stat().st_size < 2_000_000
         probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_name,width,height",
                                 "-of", "csv=p=0", str(project.video_path(a.slug))], capture_output=True, text=True).stdout.split()
         print("  streams:", probe)
