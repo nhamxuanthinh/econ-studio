@@ -354,3 +354,62 @@ def test_script_starts_from_transcript_and_skipped_line():
     assert unspoken == [2]
     assert abs(starts[1] - 2.9) < 0.05 and abs(starts[3] - 5.1) < 0.05 and starts[2] is None
     assert align.script_starts([[0, 3, "전혀 다른 문장입니다 여기"]], texts) == (None, [])
+
+
+def test_runs_and_groups_cover_timeline():
+    from studio import render
+    import random
+    random.seed(1)
+    specs = [{"bg": random.choice("abc"), "clip": random.choice(["", "", "x"]), "dur": random.uniform(0.4, 7)}
+             for _ in range(200)]
+    runs = render._runs(specs)
+    assert [(r["bg"], r["nf"], r["clip"]) for r in runs] == render._bg_runs(specs)
+    assert sum(sum(r["lf"]) for r in runs) == sum(r["nf"] for r in runs)
+    assert [i for r in runs for i in r["lines"]] == list(range(len(specs)))
+
+
+def _scene_inputs(tmp_path, monkeypatch, bg_kind):
+    """Dựng một cảnh thật bằng ffmpeg (x264) và trả số khung đầu ra + khung bắt đầu của từng câu."""
+    import json as _j
+    import subprocess as sp
+    from PIL import Image
+    from studio import render, project
+    monkeypatch.setenv("STUDIO_VENC", "x264")
+    render._nvenc_ok.cache_clear()
+    pdir = tmp_path / "v"
+    (pdir / "assets").mkdir(parents=True)
+    monkeypatch.setattr(project, "pdir", lambda slug: pdir)
+    Image.new("RGB", (640, 360), "blue").save(pdir / "assets" / "clip_x.png")
+    pngs, lf = [], [13, 26, 1, 4, 20]           # câu bắt đầu ở khung 39 (1,3 s): nhịp 25 fps làm lệch; câu 1 khung phải hiện
+    for i, _ in enumerate(lf):
+        im = Image.new("RGBA", (1920, 1080), (0, 0, 0, 0))
+        im.paste((255, 255, 255, 255), (0, 1000, 1920, 1080)) if i % 2 == 0 else None
+        f = tmp_path / f"ov{i}.png"
+        im.save(f)
+        pngs.append(str(f))
+    plate = ""
+    if bg_kind == "plate":
+        plate = str(tmp_path / "plate.png")
+        Image.new("RGB", (1920, 1080), "green").save(plate)
+    render._make_still("v", "clip_x", None)      # frames() tạo sẵn ảnh tĩnh cho thẻ clip
+    out, enc = render._bg_segment("v", "", plate, sum(lf), 0, "clip_x", list(zip(pngs, lf)))
+    raw = sp.run(["ffmpeg", "-loglevel", "error", "-i", str(out), "-vf", "crop=1920:40:0:1020,scale=8:1,format=gray",
+                  "-f", "rawvideo", "-"], capture_output=True).stdout
+    x, y, w, h = render.CLIP_RECT                # khung clip phải là ảnh clip (xanh dương), không phải luồng khác
+    px = sp.run(["ffmpeg", "-loglevel", "error", "-i", str(out), "-frames:v", "1", "-vf",
+                 f"crop=2:2:{x + w // 2}:{y + h // 2},format=rgb24", "-f", "rawvideo", "-"], capture_output=True).stdout
+    assert px[2] > 150 and px[0] < 80, f"khung clip sai màu: {list(px[:3])}"
+    return lf, list(raw[3::8])
+
+
+def test_scene_overlay_frame_exact_no_bg_with_clip(tmp_path, monkeypatch):
+    lf, band = _scene_inputs(tmp_path, monkeypatch, "none")
+    assert len(band) == sum(lf)
+    want = [255 if i % 2 == 0 else 0 for i, n in enumerate(lf) for _ in range(n)]
+    assert [1 if v > 128 else 0 for v in band] == [1 if v else 0 for v in want]
+
+
+def test_scene_overlay_frame_exact_plate(tmp_path, monkeypatch):
+    lf, band = _scene_inputs(tmp_path, monkeypatch, "plate")
+    want = [1 if i % 2 == 0 else 0 for i, n in enumerate(lf) for _ in range(n)]
+    assert [1 if v > 128 else 0 for v in band] == want

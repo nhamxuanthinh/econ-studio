@@ -3,7 +3,11 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import subprocess
+import uuid
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
+from functools import lru_cache
 from pathlib import Path
 
 from . import langs, project
@@ -12,9 +16,43 @@ from .config import LIBRARY, S, TEMPLATES
 
 FPS = 30
 # Giống CSS #bg (cards.css): phóng to phủ viền, blur 5px, saturate .85, brightness .55
-BG_FILTER = "scale=2000:1125,crop=1920:1080,gblur=sigma=5,eq=saturation=0.85,colorchannelmixer=rr=0.55:gg=0.55:bb=0.55"
+BG_FILTER = ("scale=1000:562,crop=960:540,gblur=sigma=2.5,eq=saturation=0.85,"
+             "colorchannelmixer=rr=0.55:gg=0.55:bb=0.55,scale=1920:1080")   # làm mờ ở nửa độ phân giải: nhanh gần gấp đôi
 VIDEO_EXT = (".mp4",)
 CLIP_RECT = (720, 170, 1040, 585)   # thẻ clip: khung video rõ nét (x, y, w, h) bên phải; chú thích bên trái
+
+
+WORKERS = int(os.environ.get("STUDIO_WORKERS", "0")) or max(2, min(6, (os.cpu_count() or 4) // 3))
+
+
+@lru_cache(maxsize=1)
+def _nvenc_ok() -> bool:
+    """GPU NVIDIA mã hoá được H.264 không (thử 1 giây). Tắt bằng STUDIO_VENC=x264."""
+    if os.environ.get("STUDIO_VENC", "auto") == "x264":
+        return False
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-f", "lavfi", "-i", "color=s=256x256:r=30",
+                        "-t", "1", "-c:v", "h264_nvenc", "-f", "null", "-"], capture_output=True)
+    return r.returncode == 0
+
+
+def venc(crf: int = 20, gpu: bool = True) -> list[str]:
+    """Tham số mã hoá H.264: NVENC (nhanh gấp nhiều lần, chất lượng tương đương CQ) hoặc libx264."""
+    if gpu and _nvenc_ok():
+        return ["-c:v", "h264_nvenc", "-preset", "p3", "-rc", "vbr", "-cq", str(crf + 1), "-b:v", "0",
+                "-pix_fmt", "yuv420p", "-g", "60"]
+    return ["-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf), "-pix_fmt", "yuv420p"]
+
+
+def _ffmpeg(args: list[str], enc_at: int, gpu: bool = True) -> str:
+    """Chạy ffmpeg với bộ mã hoá chèn ở vị trí enc_at; NVENC lỗi (hết phiên GPU...) thì chạy lại bằng libx264.
+    Trả về bộ mã hoá đã dùng ("nvenc" / "x264")."""
+    cmd = ["ffmpeg", "-y", "-loglevel", "error"]
+    if gpu and _nvenc_ok():
+        r = subprocess.run([*cmd, *args[:enc_at], *venc(), *args[enc_at:]], capture_output=True, text=True, errors="replace")
+        if r.returncode == 0:
+            return "nvenc"
+    subprocess.run([*cmd, *args[:enc_at], *venc(gpu=False), *args[enc_at:]], check=True)
+    return "x264"
 
 
 def asset_path(slug: str, asset_id: str) -> Path | None:
@@ -147,6 +185,37 @@ def _make_still(slug: str, aid: str, browser) -> Path:
     return out
 
 
+def _overlay_chunk(items: list[tuple[dict, str]]) -> int:
+    """Một tiến trình: một Chrome, vẽ lần lượt các thẻ của phần việc được chia."""
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as pw:
+        br = _browser(pw)
+        page = br.new_page(viewport={"width": 1920, "height": 1080})
+        page.goto((TEMPLATES / "frame.html").resolve().as_uri())
+        for beat, png in items:
+            page.evaluate("b => window.renderBeat(b)", beat)
+            page.screenshot(path=png, omit_background=True)
+        br.close()
+    return len(items)
+
+
+def _render_overlays(todo: list[dict]) -> None:
+    """Vẽ lớp thẻ trong suốt: ít khung thì một Chrome, nhiều khung thì chia đều cho WORKERS Chrome song song."""
+    items = list({s["png"]: (s["beat"], s["png"]) for s in todo}.values())   # cùng thẻ = cùng file: vẽ một lần
+    if not items:
+        return
+    n = min(WORKERS, max(1, len(items) // 30))
+    if n == 1:
+        _overlay_chunk(items)
+        return
+    chunks = [items[i::n] for i in range(n)]
+    done = 0
+    with ProcessPoolExecutor(n) as ex:
+        for k in ex.map(_overlay_chunk, chunks):
+            done += k
+            print(f"  khung {done}/{len(items)}", flush=True)
+
+
 def frames(slug: str, only: list[str] | None = None) -> list[dict]:
     from playwright.sync_api import sync_playwright
 
@@ -170,12 +239,8 @@ def frames(slug: str, only: list[str] | None = None) -> list[dict]:
         for cid in {s["clip"] for s in specs if s.get("clip")}:
             if asset_path(slug, cid).suffix not in VIDEO_EXT:
                 _make_still(slug, cid, br)
-        for n, s in enumerate(todo, 1):
-            page.evaluate("b => window.renderBeat(b)", s["beat"])
-            page.screenshot(path=s["png"], omit_background=True)
-            if n % 25 == 0:
-                print(f"  khung {n}/{len(todo)}", flush=True)
         br.close()
+    _render_overlays(todo)
     from . import stock
     for s in specs:
         s["plate"] = plates.get(s["bg"], "")
@@ -216,66 +281,117 @@ def _bg_runs(specs: list[dict]) -> list[tuple[str, int, str]]:
     return runs
 
 
-def _bg_segment(slug: str, bg: str, plate: str, nframes: int, k: int, clip: str = "") -> Path:
+def _bg_segment(slug: str, bg: str, plate: str, nframes: int, k: int, clip: str = "",
+                ov: list[tuple[str, int]] | None = None, gpu: bool = True) -> tuple[Path, str]:
+    """Một cảnh hoàn chỉnh trong MỘT lượt mã hoá: nền (video/ảnh trôi) + khung clip + lớp thẻ từng câu (ov: [(png, số khung)]).
+    Trả (file, bộ mã hoá). Cache theo nội dung; file mang tên bộ mã hoá để các cảnh nối được không mã hoá lại."""
     sdir = project.pdir(slug) / "frames" / "bg"
+    sdir.mkdir(parents=True, exist_ok=True)
     src = asset_path(slug, bg) if bg else None
     csrc = asset_path(slug, clip) if clip else None
     still = csrc is not None and csrc.suffix not in VIDEO_EXT
     if still:                                    # thẻ clip không có video: ảnh rõ nét trong khung
         csrc = _still_path(slug, clip)
-    key =(f"once|{BG_FILTER}|{_file_key(src) if src else 'none'}|{Path(plate).name if plate else ''}|{nframes}|{k % 2}"
-           f"|{_file_key(csrc) if csrc else ''}|{CLIP_RECT}")
-    out = sdir / f"seg_{hashlib.sha1(key.encode()).hexdigest()[:12]}.mp4"
-    if out.is_file():
-        return out
-    enc = ["-frames:v", str(nframes), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
-           "-pix_fmt", "yuv420p", "-r", str(FPS), str(out)]
-    if src and src.suffix in VIDEO_EXT:          # video thật chạy MỘT lần (< 6 s), rồi giữ khung cuối, không lặp
-        cmd = ["-i", str(src), "-vf", f"fps={FPS},tpad=stop_mode=clone:stop_duration={nframes / FPS + 1:.2f},{BG_FILTER}"]
-    elif plate:                                  # ảnh tĩnh: trôi chậm cho đỡ đứng hình
+    key = (f"scene3|{BG_FILTER}|{_file_key(src) if src else 'none'}|{Path(plate).name if plate else ''}|{nframes}|{k % 2}"
+           f"|{_file_key(csrc) if csrc else ''}|{CLIP_RECT}|{[(Path(a).name, n) for a, n in ov or []]}")
+
+    def name(enc: str) -> Path:              # tên gồm cả thiết lập mã hoá: đổi venc() thì không nối lẫn đoạn cũ
+        settings = " ".join(venc(gpu=(enc == "nvenc")))
+        return sdir / f"seg_{hashlib.sha1(f'{key}|{enc}|{settings}'.encode()).hexdigest()[:12]}.mp4"
+
+    want = "nvenc" if gpu and _nvenc_ok() else "x264"
+    if name(want).is_file():
+        return name(want), want
+
+    inputs, chains = [], []
+    if src and src.suffix in VIDEO_EXT:          # video thật chạy MỘT lần (< 6 s), lọc (mờ, tối) rồi giữ khung cuối
+        inputs += ["-i", str(src)]
+        chains.append(f"[0:v]fps={FPS},{BG_FILTER},tpad=stop_mode=clone:stop_duration={nframes / FPS + 1:.2f}[b]")
+    elif plate:                                  # ảnh tĩnh: phóng MỘT lần, lặp, mỗi khung chỉ cắt (trôi chậm)
         d = max(nframes / FPS, 1)
         x = f"96*t/{d:.2f}" if k % 2 == 0 else f"96-96*t/{d:.2f}"
-        cmd = ["-loop", "1", "-framerate", str(FPS), "-i", plate,
-               "-vf", f"scale=2016:1134,crop=1920:1080:x='{x}':y='27'"]
+        inputs += ["-i", plate]
+        chains.append(f"[0:v]scale=2016:1134,loop=loop=-1:size=1,fps={FPS},crop=1920:1080:x='{x}':y='27'[b]")
     else:
-        cmd = ["-f", "lavfi", "-i", f"color=c=0x111111:s=1920x1080:r={FPS}"]
+        inputs += ["-f", "lavfi", "-i", f"color=c=0x111111:s=1920x1080:r={FPS}"]
+        chains.append("[0:v]null[b]")
+    cur = "b"
     if csrc:                                     # thẻ clip: video rõ nét trong khung, chạy MỘT lần rồi giữ khung cuối
         x, y, w, h = CLIP_RECT
-        i = cmd.index("-vf") if "-vf" in cmd else None
-        base_vf = cmd.pop(i + 1) if i is not None else "null"
-        if i is not None:
-            cmd.pop(i)
+        n = inputs.count("-i")
+        inputs += ["-i", str(csrc)]
         if still:
-            cmd += ["-loop", "1", "-framerate", str(FPS), "-i", str(csrc), "-filter_complex",
-                    f"[0:v]{base_vf}[b];[1:v]scale={w}:{h}[c];[b][c]overlay={x}:{y}"]
+            chains.append(f"[{n}:v]scale={w}:{h},loop=loop=-1:size=1,fps={FPS}[c]")
         else:
-            cmd += ["-i", str(csrc), "-filter_complex",
-                    f"[0:v]{base_vf}[b];[1:v]fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},"
-                    f"tpad=stop_mode=clone:stop_duration={nframes / FPS + 1:.2f}[c];[b][c]overlay={x}:{y}"]
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *cmd, *enc], check=True)
-    return out
+            chains.append(f"[{n}:v]fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},"
+                          f"tpad=stop_mode=clone:stop_duration={nframes / FPS + 1:.2f}[c]")
+        chains.append(f"[{cur}][c]overlay={x}:{y}[m]")
+        cur = "m"
+    if ov:                                       # lớp thẻ: mỗi ảnh đổi sang yuva420p MỘT lần rồi mới nhân khung
+        lst = sdir / f"_ov_{uuid.uuid4().hex}.txt"
+        fr = f"option framerate {FPS}\n"          # ảnh PNG mặc định 25 fps: làm tròn mốc câu lệch 1 khung
+        body = "".join(f"file '{Path(a).as_posix()}'\n{fr}duration {n / FPS:.6f}\n" for a, n in ov if n > 0)
+        lst.write_text(body + f"file '{Path([a for a, n in ov if n > 0][-1]).as_posix()}'\n{fr}", encoding="utf-8")
+        n = inputs.count("-i")
+        inputs += ["-f", "concat", "-safe", "0", "-i", str(lst)]
+        chains.append(f"[{n}:v]format=yuva420p,fps={FPS}[o]")
+        chains.append(f"[{cur}][o]overlay=format=yuv420:eof_action=repeat[v]")
+        cur = "v"
+    tmp = sdir / f"_tmp_{uuid.uuid4().hex}.mp4"    # ghi tạm rồi đổi tên: lỗi giữa chừng không để lại file hỏng
+    args = [*inputs, "-filter_complex", ";".join(chains), "-map", f"[{cur}]", "-frames:v", str(nframes), "-an",
+            "-r", str(FPS), str(tmp)]
+    enc = _ffmpeg(args, args.index("-an"), gpu)
+    tmp.replace(name(enc))
+    if ov:
+        lst.unlink(missing_ok=True)
+    return name(enc), enc
+
+
+def _runs(specs: list[dict]) -> list[dict]:
+    """Các câu liền nhau cùng nền + clip gộp thành một cảnh, số khung tính trên dòng thời gian chung (không trôi):
+    [{k, bg, clip, nf, lines: [chỉ số câu], lf: [số khung từng câu]}]."""
+    runs, t = [], 0.0
+    for i, sp in enumerate(specs):
+        f0, t = round(t * FPS), t + sp["dur"]
+        nf = round(t * FPS) - f0
+        key = (sp["bg"], sp.get("clip", ""))
+        if runs and (runs[-1]["bg"], runs[-1]["clip"]) == key:
+            runs[-1]["nf"] += nf
+            runs[-1]["lines"].append(i)
+            runs[-1]["lf"].append(nf)
+        else:
+            runs.append({"k": len(runs), "bg": key[0], "clip": key[1], "nf": nf, "lines": [i], "lf": [nf]})
+    return runs
 
 
 def video(slug: str) -> Path:
+    """Mỗi cảnh (các câu liền nhau cùng nền) là MỘT lượt ffmpeg: nền + clip + lớp thẻ, mã hoá GPU nếu có;
+    nhiều cảnh chạy song song, rồi nối lại không mã hoá lại và ghép giọng đọc."""
     specs = project.load(slug, "frames/frames.json")
-    pd = project.pdir(slug)
+    fdir = project.pdir(slug) / "frames"
     plates = {s["bg"]: s.get("plate", "") for s in specs}
-    segs = [_bg_segment(slug, bg, plates.get(bg, ""), nf, k, clip) for k, (bg, nf, clip) in enumerate(_bg_runs(specs)) if nf > 0]
-    bg_list = pd / "frames" / "bg_concat.txt"
-    bg_list.write_text("".join(f"file '{p.as_posix()}'\n" for p in segs), encoding="utf-8")
-    lst = pd / "frames" / "concat.txt"
-    body = "".join(f"file '{Path(s['png']).as_posix()}'\nduration {s['dur']:.3f}\n" for s in specs)
-    body += f"file '{Path(specs[-1]['png']).as_posix()}'\n"
-    lst.write_text(body, encoding="utf-8")
+    runs = [r for r in _runs(specs) if r["nf"] > 0]
+
+    def scene(r: dict, gpu: bool = True) -> tuple[Path, str]:
+        ov = [(specs[i]["png"], nf) for i, nf in zip(r["lines"], r["lf"])]
+        return _bg_segment(slug, r["bg"], plates.get(r["bg"], ""), r["nf"], r["k"], r["clip"], ov, gpu)
+
+    # cảnh dài làm trước để các luồng xong gần cùng lúc
+    order = sorted(range(len(runs)), key=lambda i: -runs[i]["nf"])
+    with ThreadPoolExecutor(WORKERS) as ex:
+        done = dict(zip(order, ex.map(lambda i: scene(runs[i]), order)))
+    res = [done[i] for i in range(len(runs))]
+    if len({e for _, e in res}) > 1:             # cảnh GPU lẫn cảnh CPU (GPU hết phiên): làm lại bằng CPU cho đồng nhất
+        with ThreadPoolExecutor(WORKERS) as ex:
+            res = list(ex.map(lambda r: scene(r, gpu=False), runs))
+    lst = fdir / "scenes.txt"
+    lst.write_text("".join(f"file '{p.as_posix()}'\n" for p, _ in res), encoding="utf-8")
     out = project.video_path(slug)
     out.parent.mkdir(parents=True, exist_ok=True)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stats",
-                    "-f", "concat", "-safe", "0", "-i", str(bg_list),
-                    "-f", "concat", "-safe", "0", "-i", str(lst),
-                    "-i", str(pd / "audio" / "narration.wav"),
-                    "-filter_complex", f"[1:v]fps={FPS},format=rgba[o];[0:v][o]overlay=format=auto,format=yuv420p[v]",
-                    "-map", "[v]", "-map", "2:a", "-c:v", "libx264", "-preset", "fast", "-crf", "20",
-                    "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(out)], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
+                    "-i", str(project.pdir(slug) / "audio" / "narration.wav"), "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(out)],
+                   check=True)
     return out
 
 
