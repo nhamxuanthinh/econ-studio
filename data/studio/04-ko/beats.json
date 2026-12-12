@@ -477,7 +477,7 @@
   },
   {
    "line": "s02-14",
-   "bg": "bg_sesame_harvest",
+   "bg": "bg_sesame_harvest_real",
    "cards": [
     {
      "type": "sticker",
@@ -683,8 +683,11 @@
    "line": "s03-06",
    "cards": [
     {
-     "type": "scene",
-     "asset": "clip_sesame_threshing"
+     "type": "clip",
+     "asset": "clip_sesame_threshing_real",
+     "label": "깨 털기",
+     "caption": "막대기로 톡톡,\n우수수 쏟아지는 깨",
+     "tag": "가을 깨 수확"
     }
    ]
   },
@@ -1614,7 +1617,7 @@
   },
   {
    "line": "s06-06",
-   "bg": "bg_sesame_harvest",
+   "bg": "bg_sesame_harvest_real",
    "source": "2022년 8월 · 한국농어민신문",
    "cards": [
     {
@@ -4551,6 +4554,21 @@
    "kind": "background",
    "source": "draw",
    "brief": "cận cảnh đôi tay người lớn tuổi cầm chai thủy tinh, xoay xem nhãn sau; chữ trên nhãn mờ, không đọc được"
+  },
+  {
+   "id": "clip_sesame_threshing_real",
+   "kind": "clip",
+   "source": "stock",
+   "query": "sesame threshing beating stalks tarp",
+   "brief": "bà cụ ngồi trên bạt đập bó mè khô bằng gậy"
+  },
+  {
+   "id": "bg_sesame_harvest_real",
+   "kind": "background",
+   "source": "stock",
+   "query": "sesame harvest small field elderly farmer",
+   "brief": "ruộng mè nhỏ, bà cụ ôm bó mè vừa cắt đi trong ruộng, núi và làng phía sau",
+   "plain": true
   }
  ]
 }
