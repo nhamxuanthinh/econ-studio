@@ -392,7 +392,15 @@ def _scene_inputs(tmp_path, monkeypatch, bg_kind):
         plate = str(tmp_path / "plate.png")
         Image.new("RGB", (1920, 1080), "green").save(plate)
     render._make_still("v", "clip_x", None)      # frames() tạo sẵn ảnh tĩnh cho thẻ clip
-    out, enc = render._bg_segment("v", "", plate, sum(lf), 0, "clip_x", list(zip(pngs, lf)))
+    files, enc, _ = render._bg_segment("v", "", plate, sum(lf), 0, "clip_x", list(zip(pngs, lf)))
+    out = files[0]
+    # tách phần đầu cho chuyển cảnh: hai file, đủ khung, nối lại giống hệt bản liền
+    parts, _, last = render._bg_segment("v", "", plate, sum(lf), 0, "clip_x", list(zip(pngs, lf)), head=12, last=True)
+    assert last is not None and last.is_file()
+    cnt = [int(sp.run(["ffprobe", "-v", "error", "-count_frames", "-select_streams", "v:0", "-show_entries",
+                       "stream=nb_read_frames", "-of", "csv=p=0", str(f)], capture_output=True, text=True).stdout)
+           for f in parts]
+    assert cnt == [12, sum(lf) - 12]
     raw = sp.run(["ffmpeg", "-loglevel", "error", "-i", str(out), "-vf", "crop=1920:40:0:1020,scale=8:1,format=gray",
                   "-f", "rawvideo", "-"], capture_output=True).stdout
     x, y, w, h = render.CLIP_RECT                # khung clip phải là ảnh clip (xanh dương), không phải luồng khác
@@ -413,3 +421,32 @@ def test_scene_overlay_frame_exact_plate(tmp_path, monkeypatch):
     lf, band = _scene_inputs(tmp_path, monkeypatch, "plate")
     want = [1 if i % 2 == 0 else 0 for i, n in enumerate(lf) for _ in range(n)]
     assert [1 if v > 128 else 0 for v in band] == want
+
+
+def test_transition_plan_rules(tmp_path, monkeypatch):
+    from studio import render, project
+    pdir = tmp_path / "v"
+    (pdir / "assets").mkdir(parents=True)
+    (pdir / "licenses").mkdir()
+    monkeypatch.setattr(project, "pdir", lambda slug: pdir)
+    for a in ("real1", "real2", "real3"):
+        (pdir / "assets" / f"{a}.jpg").write_bytes(b"x")
+        (pdir / "licenses" / f"{a}.json").write_text("{}")
+    (pdir / "assets" / "drawn.svg").write_text("<svg/>")
+    secs = [("s1", "hook", "A", ["l1", "l2", "l3"]), ("s2", "character", "B", ["l4", "l5"]), ("s3", "point", "B", ["l6"]),
+            ("s4", "twist", "B", ["l7"])]
+    project.save("v", "script.json", {"sections": [{"id": i, "kind": k, "chapter": c, "lines": [{"id": x} for x in ls]}
+                                                   for i, k, c, ls in secs]})
+    rows = [("l1", "real1", ""), ("l2", "real2", ""), ("l3", "drawn", ""), ("l4", "real1", ""), ("l5", "real1", "clipx"),
+            ("l6", "real3", ""), ("l7", "real2", "")]
+    specs = [{"line": l, "bg": bg, "clip": c, "dur": 3.0, "beat": {}} for l, bg, c in rows]
+    specs[5]["beat"]["transition"] = "none"            # đạo diễn tắt chuyển cảnh ở đây
+    runs = [r for r in render._runs(specs) if r["nf"] > 0]
+    plan = render.transition_plan("v", specs, runs)
+    why = {specs[runs[i]["lines"][0]]["line"]: w for i, (_, _, w) in plan.items()}
+    assert "l2" not in why                              # thật -> thật cùng đoạn: cắt thẳng
+    assert why["l3"] == "style"                         # thật -> vẽ
+    assert why["l4"] == "story"                         # vào chương nhân vật: kể chuyện, không phải fadeblack
+    assert why["l5"] == "evidence"                      # thẻ clip hiện ra
+    assert "l6" not in why                              # ghi đè none
+    assert why["l7"] == "twist"

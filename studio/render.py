@@ -43,15 +43,22 @@ def venc(crf: int = 20, gpu: bool = True) -> list[str]:
     return ["-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf), "-pix_fmt", "yuv420p"]
 
 
-def _ffmpeg(args: list[str], enc_at: int, gpu: bool = True) -> str:
-    """Chạy ffmpeg với bộ mã hoá chèn ở vị trí enc_at; NVENC lỗi (hết phiên GPU...) thì chạy lại bằng libx264.
+ENC = "__ENC__"   # chỗ chèn tham số mã hoá trong lệnh ffmpeg (mỗi file ra một chỗ)
+
+
+def _ffmpeg(args: list[str], gpu: bool = True) -> str:
+    """Chạy ffmpeg, thay mỗi ENC bằng tham số bộ mã hoá; NVENC lỗi (hết phiên GPU...) thì chạy lại bằng libx264.
     Trả về bộ mã hoá đã dùng ("nvenc" / "x264")."""
     cmd = ["ffmpeg", "-y", "-loglevel", "error"]
+
+    def build(g: bool) -> list[str]:
+        return [*cmd, *[x for a in args for x in (venc(gpu=g) if a == ENC else [a])]]
+
     if gpu and _nvenc_ok():
-        r = subprocess.run([*cmd, *args[:enc_at], *venc(), *args[enc_at:]], capture_output=True, text=True, errors="replace")
+        r = subprocess.run(build(True), capture_output=True, text=True, errors="replace")
         if r.returncode == 0:
             return "nvenc"
-    subprocess.run([*cmd, *args[:enc_at], *venc(gpu=False), *args[enc_at:]], check=True)
+    subprocess.run(build(False), check=True)
     return "x264"
 
 
@@ -282,9 +289,14 @@ def _bg_runs(specs: list[dict]) -> list[tuple[str, int, str]]:
 
 
 def _bg_segment(slug: str, bg: str, plate: str, nframes: int, k: int, clip: str = "",
-                ov: list[tuple[str, int]] | None = None, gpu: bool = True) -> tuple[Path, str]:
+                ov: list[tuple[str, int]] | None = None, gpu: bool = True, head: int = 0,
+                last: bool = False) -> tuple[list[Path], str, Path | None]:
     """Một cảnh hoàn chỉnh trong MỘT lượt mã hoá: nền (video/ảnh trôi) + khung clip + lớp thẻ từng câu (ov: [(png, số khung)]).
-    Trả (file, bộ mã hoá). Cache theo nội dung; file mang tên bộ mã hoá để các cảnh nối được không mã hoá lại."""
+    head > 0: ra HAI file - [head khung đầu CHỈ CÓ NỀN (chưa có thẻ), phần còn lại có thẻ]; phần đầu được thay bằng
+    đoạn chuyển cảnh (nền hoà vào nền, thẻ câu mới hiện gọn từ khung đầu). last: ghi thêm khung nền cuối (PNG, chưa
+    có thẻ) cho cảnh SAU dùng làm điểm bắt đầu chuyển cảnh.
+    Trả ([file...], bộ mã hoá, PNG khung nền cuối | None). Cache theo nội dung; tên gồm bộ mã hoá để nối không mã hoá lại."""
+    head = head if 0 < head < nframes else 0
     sdir = project.pdir(slug) / "frames" / "bg"
     sdir.mkdir(parents=True, exist_ok=True)
     src = asset_path(slug, bg) if bg else None
@@ -293,15 +305,19 @@ def _bg_segment(slug: str, bg: str, plate: str, nframes: int, k: int, clip: str 
     if still:                                    # thẻ clip không có video: ảnh rõ nét trong khung
         csrc = _still_path(slug, clip)
     key = (f"scene3|{BG_FILTER}|{_file_key(src) if src else 'none'}|{Path(plate).name if plate else ''}|{nframes}|{k % 2}"
-           f"|{_file_key(csrc) if csrc else ''}|{CLIP_RECT}|{[(Path(a).name, n) for a, n in ov or []]}")
+           f"|{_file_key(csrc) if csrc else ''}|{CLIP_RECT}|{[(Path(a).name, n) for a, n in ov or []]}|head{head}")
 
     def name(enc: str) -> Path:              # tên gồm cả thiết lập mã hoá: đổi venc() thì không nối lẫn đoạn cũ
         settings = " ".join(venc(gpu=(enc == "nvenc")))
         return sdir / f"seg_{hashlib.sha1(f'{key}|{enc}|{settings}'.encode()).hexdigest()[:12]}.mp4"
 
+    def files(enc: str) -> list[Path]:
+        return [name(enc).with_suffix(".h.mp4"), name(enc).with_suffix(".b.mp4")] if head else [name(enc)]
+
     want = "nvenc" if gpu and _nvenc_ok() else "x264"
-    if name(want).is_file():
-        return name(want), want
+    last_png = name("png").with_suffix(".last.png") if last else None
+    if all(f.is_file() for f in files(want)) and (not last or last_png.is_file()):
+        return files(want), want, last_png
 
     inputs, chains = [], []
     if src and src.suffix in VIDEO_EXT:          # video thật chạy MỘT lần (< 6 s), lọc (mờ, tối) rồi giữ khung cuối
@@ -327,6 +343,14 @@ def _bg_segment(slug: str, bg: str, plate: str, nframes: int, k: int, clip: str 
                           f"tpad=stop_mode=clone:stop_duration={nframes / FPS + 1:.2f}[c]")
         chains.append(f"[{cur}][c]overlay={x}:{y}[m]")
         cur = "m"
+    pre = cur                                    # nền (+ khung clip) trước khi đè thẻ
+    uses = (["ov"] if ov else []) + (["head"] if head else []) + (["last"] if last else [])
+    if len(uses) > 1:
+        chains.append(f"[{pre}]split={len(uses)}" + "".join(f"[p_{u}]" for u in uses))
+        src_of = {u: f"p_{u}" for u in uses}
+    else:
+        src_of = {u: pre for u in uses}
+    cur = src_of.get("ov", pre)
     if ov:                                       # lớp thẻ: mỗi ảnh đổi sang yuva420p MỘT lần rồi mới nhân khung
         lst = sdir / f"_ov_{uuid.uuid4().hex}.txt"
         fr = f"option framerate {FPS}\n"          # ảnh PNG mặc định 25 fps: làm tròn mốc câu lệch 1 khung
@@ -337,14 +361,30 @@ def _bg_segment(slug: str, bg: str, plate: str, nframes: int, k: int, clip: str 
         chains.append(f"[{n}:v]format=yuva420p,fps={FPS}[o]")
         chains.append(f"[{cur}][o]overlay=format=yuv420:eof_action=repeat[v]")
         cur = "v"
-    tmp = sdir / f"_tmp_{uuid.uuid4().hex}.mp4"    # ghi tạm rồi đổi tên: lỗi giữa chừng không để lại file hỏng
-    args = [*inputs, "-filter_complex", ";".join(chains), "-map", f"[{cur}]", "-frames:v", str(nframes), "-an",
-            "-r", str(FPS), str(tmp)]
-    enc = _ffmpeg(args, args.index("-an"), gpu)
-    tmp.replace(name(enc))
+    tag = uuid.uuid4().hex                       # ghi tạm rồi đổi tên: lỗi giữa chừng không để lại file hỏng
+    if head:
+        chains.append(f"[{src_of['head']}]trim=end_frame={head}[hv];"
+                      f"[{cur}]trim=start_frame={head},setpts=PTS-STARTPTS[bv]")
+        outs = [("hv", head), ("bv", nframes - head)]
+    else:
+        outs = [(cur, nframes)]
+    tmps = [sdir / f"_tmp_{tag}_{i}.mp4" for i in range(len(outs))]
+    args = [*inputs, "-filter_complex", ";".join(chains)]
+    for (lab, n), t in zip(outs, tmps):
+        args += ["-map", f"[{lab}]", "-frames:v", str(n), ENC, "-an", "-r", str(FPS), str(t)]
+    if last:
+        chains.append(f"[{src_of['last']}]trim=start_frame={nframes - 1}:end_frame={nframes}[lv]")
+        args[args.index("-filter_complex") + 1] = ";".join(chains)
+        tmp_png = sdir / f"_tmp_{tag}.png"
+        args += ["-map", "[lv]", "-frames:v", "1", "-update", "1", str(tmp_png)]
+    enc = _ffmpeg(args, gpu)
+    for t, f in zip(tmps, files(enc)):
+        t.replace(f)
+    if last:
+        tmp_png.replace(last_png)
     if ov:
         lst.unlink(missing_ok=True)
-    return name(enc), enc
+    return files(enc), enc, last_png
 
 
 def _runs(specs: list[dict]) -> list[dict]:
@@ -364,28 +404,155 @@ def _runs(specs: list[dict]) -> list[dict]:
     return runs
 
 
+# --------------------------------------------------------------------------- chuyển cảnh (luật biên tập)
+# Mặc định là CẮT THẲNG. Hiệu ứng chỉ đặt ở chỗ nối có nghĩa, mỗi loại một nghĩa cố định (không ngẫu nhiên):
+TRANSITIONS = {
+    "chapter":   ("fadeblack", 0.8),   # sang chương mới: lặng một nhịp, người xem biết sắp sang ý khác
+    "story":     ("dissolve", 0.7),    # vào đoạn nhân vật / kết (quay lại với nhân vật): cảm giác kể chuyện
+    "twist":     ("zoomin", 0.5),      # vào cú lật: nhấn vào điều bất ngờ
+    "section":   ("fade", 0.5),        # sang đoạn khác trong cùng chương: chuyển ý nhẹ
+    "style":     ("fade", 0.4),        # hình vẽ <-> ảnh/video thật: làm mềm cú nhảy phong cách
+    "evidence":  ("smoothleft", 0.5),  # thẻ clip (bằng chứng thật) hiện ra: "bằng chứng tiếp theo"
+}
+STORY_KINDS = {"character", "ending"}
+XFADE_OK = {"fade", "dissolve", "fadeblack", "fadewhite", "wipeleft", "wiperight", "slideleft", "smoothleft",
+            "smoothright", "circleopen", "zoomin", "radial", "hblur"}
+
+
+def transition_plan(slug: str, specs: list[dict], runs: list[dict]) -> dict[int, tuple[str, int, str]]:
+    """{chỉ số cảnh: (hiệu ứng xfade, số khung, lý do)} cho các cảnh mở đầu bằng chuyển cảnh.
+    Câu đầu cảnh có thể ghi đè trong beats.json: "transition": "none" | "<tên xfade>" | "<tên xfade>:<giây>"."""
+    sc = project.load(slug, "script.json", {"sections": []})
+    sec_of = {ln["id"]: sec for sec in sc["sections"] for ln in sec["lines"]}
+
+    def real(r: dict) -> bool:
+        p = asset_path(slug, r["bg"]) if r["bg"] else None
+        if not p:
+            return False
+        lic = project.pdir(slug) / "licenses" / f"{r['bg']}.json"
+        return p.suffix != ".svg" and (lic.is_file() or p.suffix == ".mp4")
+
+    plan = {}
+    for n in range(1, len(runs)):
+        a, b = runs[n - 1], runs[n]
+        first = specs[b["lines"][0]]
+        sa, sb = sec_of.get(specs[a["lines"][-1]]["line"], {}), sec_of.get(first["line"], {})
+        why = None
+        new_sec = sb.get("id") != sa.get("id")
+        if new_sec and sb.get("kind") in STORY_KINDS:     # vào chuyện nhân vật / quay lại với nhân vật: kể chuyện
+            why = "story"
+        elif new_sec and sb.get("kind") == "twist":       # vào cú lật
+            why = "twist"
+        elif sb.get("chapter") != sa.get("chapter"):
+            why = "chapter"
+        elif new_sec:
+            why = "section"
+        elif b["clip"] and b["clip"] != a["clip"]:
+            why = "evidence"
+        elif real(a) != real(b):
+            why = "style"
+        eff, sec = TRANSITIONS[why] if why else (None, 0)
+        o = str(first.get("beat", {}).get("transition", "") or "")
+        if o:                                      # đạo diễn hình ghi đè cho đúng chỗ này
+            if o == "none":
+                eff = None
+            else:
+                e, _, d = o.partition(":")
+                if e in XFADE_OK:
+                    eff, sec, why = e, float(d) if d else (sec or 0.5), "beats"
+        nf = round(sec * FPS) if eff else 0
+        if eff and nf >= 6 and b["nf"] > nf + 2:  # cảnh quá ngắn thì cắt thẳng
+            plan[n] = (eff, nf, why)
+    return plan
+
+
+def _transition(slug: str, prev_last: Path, head_bg: Path, ov: list[tuple[str, int]], effect: str, nf: int,
+                gpu: bool = True) -> tuple[Path, str]:
+    """Đoạn chuyển nf khung: NỀN cảnh trước (khung cuối, đứng yên) hoà vào NỀN cảnh sau bằng xfade, rồi đè thẻ của
+    câu mới lên trên - chữ không bị hoà lẫn hai câu. Không đổi độ dài video."""
+    sdir = project.pdir(slug) / "frames" / "bg"
+    key = f"tr2|{prev_last.name}|{head_bg.name}|{effect}|{nf}|{[(Path(a).name, n) for a, n in ov]}"
+    want = "nvenc" if gpu and _nvenc_ok() else "x264"
+
+    def name(enc: str) -> Path:
+        settings = " ".join(venc(gpu=(enc == "nvenc")))
+        return sdir / f"tr_{hashlib.sha1(f'{key}|{enc}|{settings}'.encode()).hexdigest()[:12]}.mp4"
+
+    if name(want).is_file():
+        return name(want), want
+    tag = uuid.uuid4().hex
+    d = nf / FPS
+    fr = f"option framerate {FPS}\n"
+    lst = sdir / f"_ov_{tag}.txt"
+    body = "".join(f"file '{Path(a).as_posix()}'\n{fr}duration {n / FPS:.6f}\n" for a, n in ov if n > 0)
+    lst.write_text(body + f"file '{Path([a for a, n in ov if n > 0][-1]).as_posix()}'\n{fr}", encoding="utf-8")
+    tmp = sdir / f"_tmp_{tag}.mp4"
+    args = ["-loop", "1", "-framerate", str(FPS), "-i", str(prev_last), "-i", str(head_bg),
+            "-f", "concat", "-safe", "0", "-i", str(lst), "-filter_complex",
+            f"[0:v]format=yuv420p,trim=end_frame={nf},setpts=PTS-STARTPTS,fps={FPS}[a];"     # fps cuối: xfade cần nhịp cố định
+            f"[1:v]format=yuv420p,setpts=PTS-STARTPTS,fps={FPS}[b];"
+            f"[a][b]xfade=transition={effect}:duration={d:.4f}:offset=0[x];"
+            f"[2:v]format=yuva420p,fps={FPS}[o];[x][o]overlay=format=yuv420:eof_action=repeat[v]",
+            "-map", "[v]", "-frames:v", str(nf), ENC, "-an", "-r", str(FPS), str(tmp)]
+    enc = _ffmpeg(args, gpu)
+    tmp.replace(name(enc))
+    lst.unlink(missing_ok=True)
+    return name(enc), enc
+
+
 def video(slug: str) -> Path:
     """Mỗi cảnh (các câu liền nhau cùng nền) là MỘT lượt ffmpeg: nền + clip + lớp thẻ, mã hoá GPU nếu có;
-    nhiều cảnh chạy song song, rồi nối lại không mã hoá lại và ghép giọng đọc."""
+    nhiều cảnh chạy song song. Cảnh mở đầu bằng chuyển cảnh: phần đầu được thay bằng đoạn hoà từ khung cuối
+    cảnh trước (transition_plan). Cuối cùng nối lại không mã hoá lại và ghép giọng đọc."""
     specs = project.load(slug, "frames/frames.json")
     fdir = project.pdir(slug) / "frames"
     plates = {s["bg"]: s.get("plate", "") for s in specs}
     runs = [r for r in _runs(specs) if r["nf"] > 0]
+    plan = transition_plan(slug, specs, runs)
 
-    def scene(r: dict, gpu: bool = True) -> tuple[Path, str]:
-        ov = [(specs[i]["png"], nf) for i, nf in zip(r["lines"], r["lf"])]
-        return _bg_segment(slug, r["bg"], plates.get(r["bg"], ""), r["nf"], r["k"], r["clip"], ov, gpu)
-
-    # cảnh dài làm trước để các luồng xong gần cùng lúc
-    order = sorted(range(len(runs)), key=lambda i: -runs[i]["nf"])
-    with ThreadPoolExecutor(WORKERS) as ex:
-        done = dict(zip(order, ex.map(lambda i: scene(runs[i]), order)))
-    res = [done[i] for i in range(len(runs))]
-    if len({e for _, e in res}) > 1:             # cảnh GPU lẫn cảnh CPU (GPU hết phiên): làm lại bằng CPU cho đồng nhất
+    def build(gpu: bool) -> tuple[list[Path], set[str]]:
+        def scene(i: int):
+            r = runs[i]
+            ov = [(specs[k]["png"], nf) for k, nf in zip(r["lines"], r["lf"])]
+            return _bg_segment(slug, r["bg"], plates.get(r["bg"], ""), r["nf"], r["k"], r["clip"], ov, gpu,
+                               head=plan[i][1] if i in plan else 0, last=(i + 1) in plan)
+        order = sorted(range(len(runs)), key=lambda i: -runs[i]["nf"])     # cảnh dài làm trước
         with ThreadPoolExecutor(WORKERS) as ex:
-            res = list(ex.map(lambda r: scene(r, gpu=False), runs))
+            done = dict(zip(order, ex.map(scene, order)))
+        encs = {e for _, e, _ in done.values()}
+
+        def trans(i: int):
+            eff, nf, _ = plan[i]
+            files, prev_last = done[i][0], done[i - 1][2]
+            if len(files) < 2 or prev_last is None:
+                return None
+            r, ov, acc = runs[i], [], 0              # thẻ của các câu nằm trong phần đầu cảnh
+            for k, n in zip(r["lines"], r["lf"]):
+                take = min(n, nf - acc)
+                if take > 0:
+                    ov.append((specs[k]["png"], take))
+                acc += take
+            return _transition(slug, prev_last, files[0], ov, eff, nf, gpu)
+        with ThreadPoolExecutor(WORKERS) as ex:
+            tr = dict(zip(plan, ex.map(trans, plan)))
+        encs |= {t[1] for t in tr.values() if t}
+        seq = []
+        for i in range(len(runs)):
+            files = done[i][0]
+            if tr.get(i):
+                seq += [tr[i][0], files[1]]       # đoạn chuyển thay cho phần đầu cảnh
+            else:
+                seq += files
+        return seq, encs
+
+    seq, encs = build(True)
+    if len(encs) > 1:                             # lẫn GPU và CPU (GPU hết phiên): làm lại bằng CPU cho đồng nhất
+        seq, encs = build(False)
     lst = fdir / "scenes.txt"
-    lst.write_text("".join(f"file '{p.as_posix()}'\n" for p, _ in res), encoding="utf-8")
+    lst.write_text("".join(f"file '{p.as_posix()}'\n" for p in seq), encoding="utf-8")
+    project.save(slug, "frames/transitions.json",
+                 [{"at": round(sum(r["nf"] for r in runs[:i]) / FPS, 2), "effect": e, "sec": round(n / FPS, 2), "why": w}
+                  for i, (e, n, w) in sorted(plan.items())])
     out = project.video_path(slug)
     out.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),

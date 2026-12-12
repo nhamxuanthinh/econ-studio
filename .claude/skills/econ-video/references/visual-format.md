@@ -99,3 +99,24 @@ redrawing them. Plan 30-50 backgrounds (change every 15-25 s) and 25-45 other as
 2-4 poses with ids `char_<id>_<pose>`.
 
 `python -m studio check <slug> beats --draft` until `beats: OK`.
+
+## Transitions (editor rules, applied automatically at render)
+
+Hard cut is the default. `render.transition_plan` puts a transition only where the join means
+something, always the same effect for the same meaning (never random). Only the background
+dissolves; the new line's cards and subtitle appear clean from the first frame, and the video length
+does not change (the transition replaces the first frames of the next scene).
+
+| Join | Effect | Meaning |
+|---|---|---|
+| into a `character` / `ending` section | `dissolve` 0.7 s | storytelling, back to the person |
+| into a `twist` section | `zoomin` 0.5 s | the reveal |
+| new chapter | `fadeblack` 0.8 s | a breath, a new idea |
+| new section in the same chapter | `fade` 0.5 s | soft change of point |
+| clip card (real evidence) appears | `smoothleft` 0.5 s | "next piece of evidence" |
+| drawn <-> real background | `fade` 0.4 s | soften the style jump |
+| real -> real in the same section | cut | reportage rhythm |
+
+Override on the first line of a scene in beats.json: `"transition": "none"` or an xfade name with
+optional seconds (`"fadeblack:1.0"`, `"wipeleft"`). Use it rarely: for a deliberate hard cut into a
+shock number, or a held fade before the ending. The plan of a render is in `frames/transitions.json`.
