@@ -6,19 +6,20 @@
  ],
  "title": "\"싼 국산 참기름 안 사요\" 관세 630%에도 국산 깨 밀려난 진짜 이유",
  "thumbnail": {
+  "style": "band",
   "images": [
-   "thumb_sesame_oil_bottle"
+   "thumb_sesame_oil_photo"
   ],
-  "arrow": false,
-  "line1": "\"뒷면부터 봅니다\"",
-  "line2": "국산 참깨의 몰락",
+  "line1": "\"[뒷면]부터 봅니다\"",
+  "line2": "국산 [참깨]의 몰락",
   "tag": "깨 10알 중 9알이 수입?!",
   "image_briefs": [
    {
-    "id": "thumb_sesame_oil_bottle",
+    "id": "thumb_sesame_oil_photo",
     "kind": "thumb",
+    "source": "draw",
     "size": "1280x450",
-    "brief": "Một cảnh liền duy nhất trong căn bếp Hàn Quốc ấm áp, nắng buổi sáng chiếu xiên qua cửa sổ: nhân vật chính là MỘT chai dầu mè thủy tinh (참기름 병) cổ dài, dầu màu hổ phách óng ánh trong nắng, nắp đỏ, nhãn giấy kraft trơn không chữ, đứng thẳng giữa-phải, to chiếm hơn 1/3 khung hình. Bàn tay một bà cụ (tay áo khoác chần bông đỏ gạch) đang xoay chai để nhìn mặt sau nhãn - chỉ thấy tay, không thấy mặt buồn. Dưới chân chai là một đĩa gỗ nhỏ đầy hạt mè rang vàng, vài hạt rơi vãi trên mặt bàn gỗ. Nền mờ phía sau: kệ bếp với nồi gang và bát nhôm. Không chia đôi trước/sau, không ảnh ghép, không mũi tên, không có chữ. Màu bão hòa, tương phản mạnh, dễ nhận ra ở cỡ 160px."
+    "brief": "Ảnh thật khổ ngang: MỘT chai thủy tinh dầu mè màu hổ phách óng ánh, to, sắc nét, đặt ở nửa dưới bên phải khung hình, cạnh đĩa hạt mè rang vàng trên bàn gỗ; ánh sáng ban ngày hoặc ấm; nhãn trơn hoặc không nhãn, không chữ, không logo, không mặt người; nửa trên khung thoáng để đặt chữ"
    }
   ]
  },

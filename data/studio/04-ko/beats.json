@@ -134,7 +134,7 @@
   },
   {
    "line": "s01-09",
-   "bg": "bg_mart_oil_aisle_ko",
+   "bg": "bg_grocery_oil_shelf",
    "cards": [
     {
      "type": "sticker",
@@ -190,10 +190,8 @@
    "line": "s01-13",
    "cards": [
     {
-     "type": "big",
-     "text": "½",
-     "color": "yellow",
-     "sub": "절반만 맞아요"
+     "type": "focus",
+     "text": "맞는 말이지만\n[절반만] 맞아요"
     }
    ]
   },
@@ -256,7 +254,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "sesame_sack",
+     "asset": "sesame_sack_real",
      "tag": "깨 한 자루"
     }
    ]
@@ -397,9 +395,11 @@
    "source": "2022년 8월 · 한국농어민신문",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "sesame_powder_bag",
-     "tag": "따로 더 들어와요"
+     "type": "clip",
+     "asset": "clip_sesame_grinding",
+     "label": "깨 가루",
+     "caption": "볶은 깨 가루는\n따로 더 들어와요",
+     "tag": "볶은 깨 가루"
     }
    ]
   },
@@ -467,11 +467,8 @@
    "source": "2026년 11월 · 파이낸셜뉴스",
    "cards": [
     {
-     "type": "donut",
-     "value": 48,
-     "display": "절반도 안 돼요",
-     "label": "2000년 대비 깨밭",
-     "sub": "올해 기준"
+     "type": "focus",
+     "text": "깨밭이\n[절반도 안] 남았다"
     }
    ]
   },
@@ -480,13 +477,11 @@
    "bg": "bg_sesame_harvest_real",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "sesame_pods",
-     "tag": "올해 깨 농사"
-    },
-    {
-     "type": "note",
-     "text": "오히려\n잘됐어요"
+     "type": "clip",
+     "asset": "clip_sesame_plants_wind",
+     "label": "올해 깨 농사",
+     "caption": "올해는\n오히려 잘됐어요",
+     "tag": "깨밭"
     }
    ]
   },
@@ -673,7 +668,7 @@
    "cards": [
     {
      "type": "polaroid",
-     "asset": "polaroid_sesame_drying",
+     "asset": "polaroid_sesame_drying_real",
      "caption": "바짝 말리고",
      "tag": ""
     }
@@ -697,7 +692,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "iron_pot",
+     "asset": "iron_pot_real",
      "tag": "무쇠솥"
     },
     {
@@ -724,7 +719,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "sesame_sack",
+     "asset": "sesame_sack_real",
      "tag": "이고 방앗간에"
     }
    ]
@@ -830,10 +825,8 @@
    "line": "s03-18",
    "cards": [
     {
-     "type": "big",
-     "text": "다 참기름?",
-     "color": "white",
-     "sub": "아들의 생각"
+     "type": "focus",
+     "text": "[아무거나] 사,\n다 참기름이지"
     }
    ]
   },
@@ -907,7 +900,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "sesame_sack",
+     "asset": "sesame_sack_real",
      "tag": "내 깨로 짜 줄까?"
     }
    ]
@@ -996,9 +989,8 @@
    "line": "s04-04",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "side_door",
-     "tag": "옆으로 난 쪽문"
+     "type": "focus",
+     "text": "높은 성벽에\n[쪽문]이 여럿"
     }
    ]
   },
@@ -1033,7 +1025,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "sesame_powder_bag",
+     "asset": "sesame_powder_real",
      "tag": "'깨 가루'라는 이름"
     }
    ]
@@ -1300,12 +1292,12 @@
   },
   {
    "line": "s05-14",
-   "bg": "bg_roasted_sesame_bowl",
+   "bg": "bg_roasted_sesame_powder",
    "source": "2022년 8월 · 한국농어민신문",
    "cards": [
     {
      "type": "sticker",
-     "asset": "sesame_powder_bag",
+     "asset": "sesame_powder_real",
      "tag": "깨분"
     }
    ]
@@ -1327,7 +1319,7 @@
       "label": "깨분",
       "value": "무관세",
       "mark": "✓",
-      "asset": "sesame_powder_bag"
+      "asset": "sesame_powder_real"
      }
     }
    ]
@@ -1487,19 +1479,8 @@
    "source": "2026년 12월 · 아주경제",
    "cards": [
     {
-     "type": "vs",
-     "title": "정리하면",
-     "left": {
-      "label": "담장",
-      "value": "630%",
-      "mark": "↑",
-      "asset": "tariff_wall"
-     },
-     "right": {
-      "label": "쪽문",
-      "value": "여럿",
-      "asset": "side_door"
-     }
+     "type": "focus",
+     "text": "담장은 높지만\n[쪽문은 넓다]"
     }
    ]
   },
@@ -1545,7 +1526,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "sesame_pods",
+     "asset": "sesame_pods_real",
      "tag": "우리 깨밭 이야기"
     }
    ]
@@ -1633,13 +1614,11 @@
    "source": "2022년 8월 · 한국농어민신문",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "sickle_hand",
-     "tag": "손으로 거둬요"
-    },
-    {
-     "type": "note",
-     "text": "기계화율\n아주 낮아요"
+     "type": "clip",
+     "asset": "clip_sesame_hand_cutting",
+     "label": "손으로 거둬요",
+     "caption": "기계로 거두기\n어려운 깨",
+     "tag": "깨 수확"
     }
    ]
   },
@@ -1896,10 +1875,8 @@
    "line": "s06-26",
    "cards": [
     {
-     "type": "polaroid",
-     "asset": "polaroid_sesame_field",
-     "caption": "한 번 줄면",
-     "tag": ""
+     "type": "focus",
+     "text": "한 번 준 밭은\n[돌아오지 않는다]"
     }
    ]
   },
@@ -2126,7 +2103,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "sesame_powder_bag",
+     "asset": "sesame_powder_real",
      "tag": "대기업 참기름 주원료"
     }
    ]
@@ -2239,8 +2216,8 @@
    "line": "s07-19",
    "cards": [
     {
-     "type": "note",
-     "text": "원료가\n다를 뿐"
+     "type": "focus",
+     "text": "싼 게 나쁜 게 아니라\n[원료가 다를 뿐]"
     }
    ]
   },
@@ -2296,10 +2273,11 @@
    "line": "s07-23",
    "cards": [
     {
-     "type": "polaroid",
-     "asset": "polaroid_namul_dish",
-     "caption": "어느 나라 깨?",
-     "tag": ""
+     "type": "clip",
+     "asset": "clip_namul_mixing",
+     "label": "식당 나물",
+     "caption": "이 참기름은\n어느 나라 깨?",
+     "tag": "식당·반찬"
     }
    ]
   },
@@ -2440,7 +2418,7 @@
      "text": "이름표 바꿔\n다는 유혹"
     }
    ],
-   "bg": "bg_mart_oil_aisle_ko"
+   "bg": "bg_grocery_oil_shelf"
   },
   {
    "line": "s07-34",
@@ -2500,13 +2478,8 @@
    "line": "s08-03",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "side_door",
-     "tag": "쪽문 값어치 ↑"
-    },
-    {
-     "type": "note",
-     "text": "담이 높을수록\n쪽문이 귀해요"
+     "type": "focus",
+     "text": "담이 높을수록\n[쪽문이 귀해진다]"
     }
    ]
   },
@@ -2667,7 +2640,7 @@
   },
   {
    "line": "s08-17",
-   "bg": "bg_oil_mill_shop",
+   "bg": "bg_oil_press_mill",
    "source": "2022년 8월 · 한국농어민신문",
    "cards": [
     {
@@ -2694,7 +2667,7 @@
       "label": "식당·방앗간 깨값",
       "value": "내릴 듯",
       "mark": "↓",
-      "asset": "sesame_sack"
+      "asset": "sesame_sack_real"
      }
     }
    ]
@@ -2704,9 +2677,11 @@
    "bg": "bg_container_port",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "sesame_oil_bottle_plain",
-     "tag": "바다 밖 인기"
+     "type": "clip",
+     "asset": "clip_container_loading",
+     "label": "바다 밖으로",
+     "caption": "우리 참기름,\n바다 밖에서 인기",
+     "tag": "수출"
     }
    ]
   },
@@ -2755,7 +2730,7 @@
      "right": {
       "label": "참기름",
       "value": "내다 팔고",
-      "asset": "sesame_oil_bottle_plain"
+      "asset": "sesame_oil_bottle_real"
      }
     }
    ]
@@ -2884,7 +2859,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "sesame_powder_bag",
+     "asset": "sesame_powder_real",
      "tag": "대부분 수입 원료"
     }
    ]
@@ -2903,9 +2878,11 @@
    "bg": "bg_lab_testing",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "pesticide_sprayer",
-     "tag": "농약 범벅?"
+     "type": "clip",
+     "asset": "clip_pesticide_spraying",
+     "label": "농약?",
+     "caption": "중국 깨는\n농약 범벅?",
+     "tag": "흔한 걱정"
     }
    ]
   },
@@ -3004,11 +2981,11 @@
   },
   {
    "line": "s09-20",
-   "bg": "bg_oil_mill_shop",
+   "bg": "bg_oil_press_mill",
    "cards": [
     {
      "type": "sticker",
-     "asset": "sesame_sack",
+     "asset": "sesame_sack_real",
      "tag": "내 깨 바꿔 짠다?"
     }
    ]
@@ -3130,18 +3107,8 @@
    "line": "s09-30",
    "cards": [
     {
-     "type": "checklist",
-     "title": "누구 잘못?",
-     "items": [
-      {
-       "text": "속인 몇몇",
-       "mark": "✕"
-      },
-      {
-       "text": "나머지는 아무도",
-       "mark": "✓"
-      }
-     ]
+     "type": "focus",
+     "text": "아무도 잘못 안 했는데\n[이렇게 됐다]"
     }
    ]
   },
@@ -3307,10 +3274,8 @@
    "line": "s10-12",
    "cards": [
     {
-     "type": "character",
-     "asset": "char_sunok_reading",
-     "name": "순옥 할머니",
-     "tag": "읽는 눈"
+     "type": "focus",
+     "text": "쪽문 참깨가 늘수록\n[뒷면 읽는 눈]"
     }
    ]
   },
@@ -3365,22 +3330,11 @@
    "source": "2026년 11월 · 경남매일",
    "cards": [
     {
-     "type": "checklist",
-     "title": "경남 깨가 준 이유",
-     "items": [
-      {
-       "text": "깨밭이 줄어듦",
-       "mark": "✓"
-      },
-      {
-       "text": "폭염",
-       "mark": "✓"
-      },
-      {
-       "text": "가뭄",
-       "mark": "✓"
-      }
-     ]
+     "type": "clip",
+     "asset": "clip_crops_heat_wave",
+     "label": "폭염·가뭄",
+     "caption": "깨밭이 줄고\n날씨도 거들고",
+     "tag": "경남 깨 농사"
     }
    ]
   },
@@ -3549,7 +3503,7 @@
   },
   {
    "line": "s11-09",
-   "bg": "bg_oil_mill_shop",
+   "bg": "bg_oil_press_mill",
    "cards": [
     {
      "type": "big",
@@ -3617,7 +3571,7 @@
   },
   {
    "line": "s12-01",
-   "bg": "bg_mart_oil_aisle_ko",
+   "bg": "bg_grocery_oil_shelf",
    "cards": [
     {
      "type": "character",
@@ -3787,10 +3741,8 @@
    "line": "s12-13",
    "cards": [
     {
-     "type": "character",
-     "asset": "char_sunok_smile",
-     "name": "순옥 할머니",
-     "tag": "오늘의 결론"
+     "type": "focus",
+     "text": "그 한마디는\n[똑똑한 원칙]"
     }
    ]
   },
@@ -3884,8 +3836,7 @@
   {
    "id": "bg_sesame_oil_pouring",
    "kind": "background",
-   "source": "stock",
-   "query": "pouring sesame oil glass bowl",
+   "source": "draw",
    "brief": "dầu mè màu hổ phách rót chậm từ chai thủy tinh vào chén, cận cảnh, ánh sáng ấm; không nhãn, không chữ",
    "plain": true
   },
@@ -3946,12 +3897,6 @@
    "plain": true
   },
   {
-   "id": "bg_sesame_harvest",
-   "kind": "background",
-   "source": "draw",
-   "brief": "nông dân cắt/bó cây mè bằng tay trên ruộng, chỉ thấy từ xa hoặc từ sau lưng"
-  },
-  {
    "id": "bg_sesame_flowers",
    "kind": "background",
    "source": "stock",
@@ -3981,13 +3926,6 @@
    "source": "stock",
    "query": "sacks stacked warehouse",
    "brief": "nhà kho chất cao bao tải nông sản xếp ngay ngắn, ánh sáng từ cửa kho; không nhãn số",
-   "plain": true
-  },
-  {
-   "id": "bg_roasted_sesame_bowl",
-   "kind": "background",
-   "source": "draw",
-   "brief": "bột mè rang xay trong bát/chén, cận cảnh, màu nâu vàng; không bao bì",
    "plain": true
   },
   {
@@ -4154,12 +4092,6 @@
    "brief": "bản đồ thế giới đơn giản phong cách giấy kraft: các mũi tên đường biển từ Trung Quốc, Ấn Độ, Mỹ, Peru, châu Phi dẫn về Hàn Quốc, biểu tượng hạt mè trên tàu; không số"
   },
   {
-   "id": "bg_oil_mill_shop",
-   "kind": "background",
-   "source": "draw",
-   "brief": "tiệm ép dầu 방앗간 ngày nay trong thị trấn Hàn Quốc: biển '방앗간' và '참기름', máy rang mè inox, chai dầu xếp kệ, bao mè trên sàn"
-  },
-  {
    "id": "bg_scale_balance",
    "kind": "background",
    "source": "draw",
@@ -4178,12 +4110,6 @@
    "query": "container ship sailing ocean aerial",
    "brief": "tàu container lớn rẽ sóng giữa biển, quay từ flycam",
    "plain": true
-  },
-  {
-   "id": "clip_sesame_threshing",
-   "kind": "scene",
-   "source": "draw",
-   "brief": "dùng gậy gõ/lắc bó cây mè khô cho hạt rơi xuống tấm bạt, chỉ thấy tay"
   },
   {
    "id": "clip_roasting_sesame",
@@ -4246,13 +4172,6 @@
    "plain": true
   },
   {
-   "id": "polaroid_sesame_drying",
-   "kind": "polaroid",
-   "source": "draw",
-   "brief": "các bó cây mè dựng đứng phơi khô trên ruộng mùa thu",
-   "plain": true
-  },
-  {
    "id": "polaroid_oil_press",
    "kind": "polaroid",
    "source": "stock",
@@ -4269,12 +4188,6 @@
    "plain": true
   },
   {
-   "id": "iron_pot",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "nồi gang 무쇠솥 Hàn kiểu xưa: miệng rộng, nắp gỗ dày, tai cầm, đáy tròn, kiểu sticker; không chữ"
-  },
-  {
    "id": "travel_bag",
    "kind": "sticker",
    "source": "stock",
@@ -4288,14 +4201,6 @@
    "source": "stock",
    "query": "magnifying glass isolated",
    "brief": "kính lúp tay cầm, cắt nền",
-   "plain": true
-  },
-  {
-   "id": "sickle_hand",
-   "kind": "sticker",
-   "source": "stock",
-   "query": "sickle harvesting hand",
-   "brief": "tay cầm liềm cắt cây, cắt nền",
    "plain": true
   },
   {
@@ -4319,20 +4224,6 @@
    "kind": "sticker",
    "source": "draw",
    "brief": "bàn tay cầm điện thoại, màn hình là trang mua sắm trực tuyến kiểu Hàn với ảnh chai dầu mè và huy hiệu vương miện; không chữ số, không logo thật"
-  },
-  {
-   "id": "sesame_oil_bottle_plain",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "chai thủy tinh dầu mè màu hổ phách, nhãn trơn hoặc không nhãn"
-  },
-  {
-   "id": "pesticide_sprayer",
-   "kind": "sticker",
-   "source": "stock",
-   "query": "pesticide sprayer farmer field",
-   "brief": "bình phun thuốc trừ sâu đeo vai/tay cầm vòi phun, không thấy mặt",
-   "plain": true
   },
   {
    "id": "mung_beans",
@@ -4529,13 +4420,6 @@
    "brief": "nông dân Hàn lớn tuổi (nhân vật chung, hư cấu), đội mũ rơm, áo sơ mi kẻ, quần lao động, ủng, ôm bó cây mè, mặt mệt mỏi nhưng hiền"
   },
   {
-   "id": "thumb_sesame_oil_bottle",
-   "kind": "thumb",
-   "size": "1280x450",
-   "brief": "Một cảnh liền duy nhất trong căn bếp Hàn Quốc ấm áp, nắng buổi sáng chiếu xiên qua cửa sổ: nhân vật chính là MỘT chai dầu mè thủy tinh (참기름 병) cổ dài, dầu màu hổ phách óng ánh trong nắng, nắp đỏ, nhãn giấy kraft trơn không chữ, đứng thẳng giữa-phải, to chiếm hơn 1/3 khung hình. Bàn tay một bà cụ (tay áo khoác chần bông đỏ gạch) đang xoay chai để nhìn mặt sau nhãn - chỉ thấy tay, không thấy mặt buồn. Dưới chân chai là một đĩa gỗ nhỏ đầy hạt mè rang vàng, vài hạt rơi vãi trên mặt bàn gỗ. Nền mờ phía sau: kệ bếp với nồi gang và bát nhôm. Không chia đôi trước/sau, không ảnh ghép, không mũi tên, không có chữ. Màu bão hòa, tương phản mạnh, dễ nhận ra ở cỡ 160px.",
-   "source": "draw"
-  },
-  {
    "id": "char_old_farmer_smile",
    "kind": "character",
    "source": "draw",
@@ -4568,6 +4452,135 @@
    "source": "stock",
    "query": "sesame harvest small field elderly farmer",
    "brief": "ruộng mè nhỏ, bà cụ ôm bó mè vừa cắt đi trong ruộng, núi và làng phía sau",
+   "plain": true
+  },
+  {
+   "id": "clip_sesame_grinding",
+   "kind": "clip",
+   "source": "stock",
+   "query": "roasted sesame seeds grinding into powder mill",
+   "brief": "hạt mè rang vàng được xay thành bột mịn trong máy xay, cận cảnh, không chữ, không nhãn",
+   "plain": true
+  },
+  {
+   "id": "clip_sesame_plants_wind",
+   "kind": "clip",
+   "source": "stock",
+   "query": "sesame plants field swaying wind green pods",
+   "brief": "ruộng mè xanh tốt, quả mè chi chít trên thân, lay nhẹ trong gió, nắng đẹp",
+   "plain": true
+  },
+  {
+   "id": "clip_sesame_hand_cutting",
+   "kind": "clip",
+   "source": "stock",
+   "query": "farmer cutting sesame stalks by hand sickle",
+   "brief": "nông dân cắt thân mè bằng liềm bằng tay, chỉ thấy tay hoặc nhìn từ sau, không thấy rõ mặt",
+   "plain": true
+  },
+  {
+   "id": "clip_namul_mixing",
+   "kind": "clip",
+   "source": "stock",
+   "query": "hands mixing seasoned vegetables sesame oil bowl",
+   "brief": "đôi tay trộn rau trộn (namul) với dầu mè trong bát lớn, bếp nhà hàng, không chữ",
+   "plain": true
+  },
+  {
+   "id": "clip_container_loading",
+   "kind": "clip",
+   "source": "stock",
+   "query": "container ship loading cranes port",
+   "brief": "cẩu bốc container lên tàu ở cảng, cảnh xa, không logo hãng tàu rõ",
+   "plain": true
+  },
+  {
+   "id": "clip_pesticide_spraying",
+   "kind": "clip",
+   "source": "stock",
+   "query": "farmer spraying pesticide crop field",
+   "brief": "người nông dân phun thuốc trừ sâu trên ruộng, nhìn từ xa hoặc từ sau, không thấy rõ mặt",
+   "plain": true
+  },
+  {
+   "id": "clip_crops_heat_wave",
+   "kind": "clip",
+   "source": "stock",
+   "query": "wilting crops heat wave sun dry field",
+   "brief": "cây trồng héo rũ dưới nắng gắt, đất khô, nắng nóng; không người",
+   "plain": true
+  },
+  {
+   "id": "bg_grocery_oil_shelf",
+   "kind": "background",
+   "source": "draw",
+   "brief": "kệ dầu ăn trong siêu thị, nhiều chai dầu thủy tinh, nhìn chéo dọc kệ; không bảng giá to, không logo làm chủ thể"
+  },
+  {
+   "id": "bg_oil_press_mill",
+   "kind": "background",
+   "source": "stock",
+   "query": "oil press machine small mill pressing seeds",
+   "brief": "máy ép dầu trong xưởng ép nhỏ (như 방앗간 Hàn Quốc), dầu chảy, bao hạt bên cạnh; không biển chữ",
+   "plain": true
+  },
+  {
+   "id": "bg_roasted_sesame_powder",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bát bột mè rang xay màu nâu vàng, cận cảnh, nền gỗ; không chữ",
+   "plain": true
+  },
+  {
+   "id": "polaroid_sesame_drying_real",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "sesame bundles drying upright field",
+   "brief": "các bó thân mè dựng đứng phơi khô ngoài ruộng mùa thu, nắng vàng",
+   "plain": true
+  },
+  {
+   "id": "iron_pot_real",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "cast iron pot isolated",
+   "brief": "nồi gang đen cổ điển, nền trong suốt, không nhãn",
+   "plain": true
+  },
+  {
+   "id": "sesame_oil_bottle_real",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "chai thủy tinh dầu mè màu hổ phách, không nhãn hoặc nhãn trơn, nền trong suốt",
+   "plain": true
+  },
+  {
+   "id": "sesame_sack_real",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bao tải đay đầy hạt, miệng bao mở thấy hạt, không chữ in trên bao, nền trong suốt"
+  },
+  {
+   "id": "sesame_pods_real",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "sesame seed pods plant close up",
+   "brief": "cành mè với các quả mè xanh/khô, cận cảnh, nền trong suốt",
+   "plain": true
+  },
+  {
+   "id": "sesame_powder_real",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bát bột mè rang xay mịn màu nâu vàng, nhìn từ trên, nền trong suốt, không chữ",
+   "plain": true
+  },
+  {
+   "id": "thumb_sesame_oil_photo",
+   "kind": "thumb",
+   "source": "draw",
+   "size": "1280x720",
+   "brief": "Ảnh thật khổ ngang: MỘT chai thủy tinh dầu mè màu hổ phách óng ánh, to, sắc nét, đặt ở nửa dưới bên phải khung hình, cạnh đĩa hạt mè rang vàng trên bàn gỗ; ánh sáng ban ngày hoặc ấm; nhãn trơn hoặc không nhãn, không chữ, không logo, không mặt người; nửa trên khung thoáng để đặt chữ",
    "plain": true
   }
  ]
