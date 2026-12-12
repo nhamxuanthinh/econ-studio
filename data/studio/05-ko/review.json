@@ -1,0 +1,39 @@
+{
+ "round": 2,
+ "scores": {"hook": 8, "structure": 8, "accuracy": 8, "fairness": 9, "language": 8, "packaging": 8, "policy": 9},
+ "verdict": "pass",
+ "checked_sources": ["f01", "f02", "f03", "f04", "f05", "f06", "f07", "f08", "f10", "f11", "f13", "f14", "f16", "f17", "f22", "f25", "f28", "f29", "f33", "f34", "f35", "f36", "f37", "f38", "f39", "f46", "f48", "f54", "f55", "f56", "f59", "f64", "f68", "f69", "f70", "f71", "f72"],
+ "rules": {"Ti1": 1, "Ti2": 1, "Ti3": 1, "Ti4": 1, "Ti5": 1, "Th1": 1, "Th2": 1, "Th3": 1, "Th4": 1, "Th5": 1,
+           "H1": 1, "H2": 1, "H3": 1, "H4": 1, "H5": 1},
+ "evidence": {
+  "hook": "Tính ở 325 ký tự/phút (không khoảng trắng). H1: s01-01 (~0:05) vật + giá 1만 1,844원 + cảnh quầy cá. H2: nghịch lý xong ở s01-07 (~0:28). H3: câu hỏi 왜 ở s01-07 (~0:28), trước đó chỉ 2 số vĩ mô (22만 톤, 열에 넷; 1만 1,844원 là giá hộ gia đình). H4: ký ức 연탄불 석쇠 s01-18 (~1:09-1:15). H5: lời hứa xem 2 chỗ trên bao bì s01-17 kết thúc ~1:09 < 1:15, và được giữ ở s11-08. 5/5. HALF-RIGHT s01-12, PROMISE s01-14~16 dạng danh sách 3 điều.",
+  "structure": "hook-context-character-term-point x3-twist-fair-worry-tips-ending-cta đủ; mỗi point kết bằng bridge (s05-28/29, s06-26/27, s07-27); ending quay lại 영순 할머니 ở quầy cá; '씨알 가뭄' xuất hiện 6 lần. Lời hứa 'vì sao Na Uy cắt một nửa' nay được trả lời ở s07-19/20. Tổng ~18.6 phút (trong 15.5-19.5). Trừ nhẹ: s01-18 (ký ức) đứng sau lời hứa nên cuối hook hơi lửng.",
+  "accuracy": "Đã mở lại 세계일보 2025-11-14 (6,591원, 1도 수백㎞, và câu '지방 함량이 높아 맛이 진하지만'), 헤럴드 2026-06-22 (2천 원, 4,405/8,810, 1만905/6,223, 49.4%, 칠레산), 인사이트 533646 (2~3만원, 7만원, 1095→1790억, 64%), 경향 2026-01-04 (52%, 48% 합의, TAC 29만9천 > ICES 17만4천, lý do 남획). Ba lỗi vòng 1 đã sửa (s07-24 '2년 앞선', s10-07 '10월에', s06-21/24 quy nguyên nhân cho cá to giảm theo f68). Còn vài câu không số dựa vào nguồn đã lưu nhưng quote trong facts.json không chứa (s01-11 기름, s07-19/20) - warn.",
+  "fairness": "Đủ 5 tranh cãi (trung gian, cấm xuất, cá nội tanh, đánh bắt cá non, nhãn xuất xứ), mỗi cái 2-4 câu, không đổ lỗi (s04-11, s05-27); nguồn quảng bá Na Uy và E-mart được rào; số f17 có hedge (가능성).",
+  "language": "해요체/합니다체 tự nhiên; số trong tts đọc đúng (시 월, 유월, 열여섯 명, 스물세 가지, 일 점 칠오 배); 'A가 아니라 B' 1 lần; không dòng nào > 48 ký tự; s02-10/11 đã tách.",
+  "packaging": "Title: quote phán xét '노르웨이산 안 사요' (10 ký tự), 고등어 trong 15 ký tự đầu, 1 con số, kết 진짜 이유: Ti 5/5. Thumbnail photo 1 cảnh cá thu trên đá, tag '한 손 1만 1,844원?!', không người, ánh ngày: Th 5/5. Quote thumbnail khác title. Story 250-700 ký tự, số lấy từ facts. Vẫn thiếu arrow_at.",
+  "policy": "Nhân vật hư cấu được công bố (s03-03); 이마트/롯데마트 gọi là '한 대형마트'; không lời khuyên tài chính/y tế; 짬짜미 không khẳng định (s09-08)."
+ },
+ "issues": [
+  {"severity": "error", "status": "resolved", "line": "s07-21", "problem": "Nói '재작년 12월 6,803원' nhưng f33 ghi 6,803원 là 12/2023.", "fix": "Đã sửa thành s07-24 '그보다 2년 앞선 6,803원' (so với 12/2025)."},
+  {"severity": "error", "status": "resolved", "line": "s10-07", "problem": "'지난달 5.9달러' nhưng f25 là số tháng 10.", "fix": "Đã sửa thành '10월에 1kg 5.9달러'."},
+  {"severity": "error", "status": "resolved", "line": "s06-21", "problem": "Khẳng định giá đấu xuất khẩu kéo giá trong nước - không nguồn.", "fix": "Đã thay bằng s06-21 + s06-24 quy nguyên nhân cho cá vừa/lớn giảm (f68)."},
+  {"severity": "warn", "status": "resolved", "line": "s01-05", "problem": "H3: 5 số vĩ mô trước câu hỏi 왜.", "fix": "Đã giảm còn 22만 톤 và 열에 넷; các số khác chuyển xuống s02."},
+  {"severity": "warn", "status": "resolved", "line": "s01-21", "problem": "H5: lời hứa kiểm tra bao bì sau 1:15.", "fix": "Đã chuyển thành s01-17, kết thúc ~1:09."},
+  {"severity": "warn", "status": "resolved", "line": "s01-06", "problem": "'6만 2천 톤 남는다' không rào.", "fix": "Đã thành s02-06 '단순 비교하면…'."},
+  {"severity": "warn", "status": "resolved", "line": "s01-07", "problem": "'남아서 외국으로 팔았다' sai lý do.", "fix": "Đã thành s02-16 '셋 중 둘이 외국으로 팔려 나갔고요'."},
+  {"severity": "warn", "status": "resolved", "line": "s01-18", "problem": "Hứa giải thích vì sao Na Uy cắt nhưng không giải thích.", "fix": "Đã thêm s07-19/20 (các nước cùng cắt, khoa học khuyên cắt thêm)."},
+  {"severity": "warn", "status": "resolved", "line": "s02-12", "problem": "397톤/ngày nghe như năm nay.", "fix": "Đã thành s02-15 '작년 기준으로는…'."},
+  {"severity": "warn", "status": "resolved", "line": "s08-16", "problem": "Hạn ngạch thuế 1만 톤 là biện pháp 2025.", "fix": "Đã thành '작년엔 …'."},
+  {"severity": "warn", "status": "resolved", "line": "s08-12", "problem": "'마트들은' khái quát quá.", "fix": "Đã thành '한 대형마트는'."},
+  {"severity": "warn", "status": "resolved", "line": "s06-03", "problem": "'양식장 사료' không có trong nguồn.", "fix": "Đã thành '사료용으로 팔려서'."},
+  {"severity": "warn", "status": "resolved", "line": "s04-07", "problem": "'1천 마리로 치면 일곱 마리' giả định theo số con.", "fix": "Đã thành '백에 하나도 안 되는 셈이에요', bỏ f84."},
+  {"severity": "warn", "status": "resolved", "line": "s01-01", "problem": "f22 là giá 수입산, không riêng 노르웨이산.", "fix": "Đã thành '수입 간고등어 한 손'."},
+  {"severity": "warn", "status": "open", "line": "thumbnail", "problem": "Style photo nhưng vẫn thiếu arrow_at (packaging.md: mũi tên đỏ chỉ vào vật chính).", "fix": "Thêm \"arrow_at\": [0.55, 0.72] vào package.json → thumbnail (chỉ vào con cá thu ở nửa dưới), chỉnh lại khi có ảnh."},
+  {"severity": "warn", "status": "resolved", "line": "s02-08", "problem": "Một dòng hai câu.", "fix": "Đã tách thành s02-10/s02-11."},
+  {"severity": "warn", "status": "open", "line": "s01-11", "problem": "'노르웨이산이 더 기름져서… 맞는 말이에요' được xác nhận nhưng không có fact nào; nguồn đã lưu 세계일보 2025-11-14 có câu '지방 함량이 높아 맛이 진하지만' nhưng chưa vào facts.json.", "fix": "Researcher thêm fact từ https://www.segye.com/newsView/20251114504437 với quote '지방 함량이 높아 맛이 진하지만, 냉동·해동 과정에서 신선도가 떨어지는 단점이 있다.' và gắn vào facts của s01-11/s01-12."},
+  {"severity": "warn", "status": "open", "line": "s07-19", "problem": "'북동대서양 나라들이 … 함께 크게 줄인' và s07-20 lý do: quote của f29 không chứa việc cắt 48% hay lý do; nguồn 경향 2026-01-04 có ('지난해 대비 48% 감축하기로 합의', '남획으로 수급 위기에 놓일 수도 있기 때문'). s07-20 'các nhà khoa học nói cá thu đang giảm' không đúng chữ nguồn.", "fix": "Thêm fact 48% (quote trên) và fact lý do 남획; sửa s07-20: '과학자들은 그보다 더 줄이라고 권했고요. 너무 많이 잡으면 자원이 위태로울 수 있다는 거죠.'"},
+  {"severity": "warn", "status": "open", "line": "s05-13", "problem": "'가장 많이 꼽히는 건 바다가 더워진 겁니다' là so sánh nhất không có fact đo; nguồn chỉ nói 기후 위기로 해수온도가 오르면서 cá to giảm.", "fix": "'여러 기사가 먼저 꼽는 건 바다가 더워진 겁니다.'"},
+  {"severity": "warn", "status": "open", "line": "s01-18", "problem": "Câu ký ức 연탄불 đứng sau lời hứa, cuối hook bị lửng trước khi sang s02-01.", "fix": "Thêm sau s01-18 một dòng nối: '그 고등어 이야기, 지금부터 시작합니다.' (hoặc chuyển s01-18 lên trước s01-14 nếu vẫn kết lời hứa trước 1:15)."}
+ ]
+}

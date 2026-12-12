@@ -1,0 +1,1547 @@
+{
+  "paradox": {
+    "statement": "작년 우리 바다에서 고등어가 먹고도 남을 만큼 잡혔는데, 밥상 고등어 열에 넷은 노르웨이산입니다",
+    "confirmed": true,
+    "evidence": [
+      "f01",
+      "f02",
+      "f03",
+      "f04",
+      "f05",
+      "f06",
+      "f76",
+      "f85",
+      "f78"
+    ],
+    "note": "Nghịch lý đứng vững (số KMI qua 세계일보 6/9/2026): năm 2025 Hàn Quốc sản xuất 219,919t cá thu, tiêu thụ trong nước chỉ 157,799t (dư ~62,120t), xuất khẩu 144,954t (~2/3 sản lượng), vậy mà vẫn nhập 82,835t, 80.5% từ Na Uy (~66,682t, ~42% lượng tiêu thụ; báo 경향 nói 'khoảng một nửa'). Chìa khóa là KÍCH CỠ: cá ≥300g (loại người Hàn thích) chỉ còn 7.7% sản lượng 2025, 0.7% ở chợ cá Busan tháng 12/2025. Cá nhỏ đi châu Phi. Lưu ý thước đo: 219,919t (KMI, 고등어 tổng) khác 202,554t (해수부, 연근해) - không trộn. Bước ngoặt 2026: Na Uy cắt quota 52% -> cá nhập đắt hơn cá nội (một 손 muối: 10,905 vs 6,223원, 6/2026). Fact-check: tỷ trọng Na Uy chỉ được nói '열에 넷 이상' hoặc '절반 가까이' (~42%, f78; 경향 '절반가량', f32) - KHÔNG nói 'toàn bộ' hay 'phần lớn'."
+  },
+  "angle_note": "Kể từ 'một 손 cá thu muối' trên bàn ăn: năm ngoái biển mình dư cá thu mà cứ 10 con cá thu trên bàn ăn thì hơn 4 con là hàng Na Uy - vì sao? Ba bánh răng: (1) cá to biến mất - biển ấm lên, cá ≥300g từ 14.8% còn 7.7% (0.7% ở chợ Busan tháng 12); (2) cá nhỏ đi châu Phi - từng bán làm thức ăn chăn nuôi 2-3만원/thùng, nay châu Phi mua ăn, giá đấu Busan +48%, 2/3 sản lượng xuất khẩu; (3) Na Uy làm 'cá to đồng đều' bằng tàu lớn, nước biển -2 độ, phân 5 cỡ - và giờ chính Na Uy cắt quota 52% nên cá nhập vượt giá cá nội. Người 60+ quan tâm vì họ mua cá thu cả đời, nhớ thời 3,000원 một 손; khung là 'người mua tỉnh táo': năm nay cá nội lại rẻ hơn, cá nhỏ 300-400g vị không thua (thử mù của 해수부), biết mua mùa nào, săn 수산대전.",
+  "topic_fit": {
+    "scores": {
+      "T1": 1,
+      "T2": 2,
+      "T3": 1,
+      "T4": 1,
+      "T5": 1,
+      "T6": 1,
+      "T7": 1
+    },
+    "angle": "Một vật: một 손 (2 con) cá thu muối. Nghịch lý 'dư cá mà ăn cá nhập' (< 25 chữ: '남아서 수출하는데 노르웨이산 먹는다'). Khung: người mua tỉnh táo - năm 2026 giá đảo chiều (một 손 nhập 10,905원 vs nội 6,223원), cá nhỏ không kém vị, biết chọn cỡ/mùa/đợt giảm giá. Tránh khung 'bị lừa ăn cá Na Uy'.",
+    "verdict_quote": "이제 노르웨이산 안 사요",
+    "why": "Đủ 8/8. T3: giá một 손 cá muối (10,905 vs 6,223원) - người xem là người mua. T6: kênh gần đây làm sữa, kim, gạo, dầu mè, trứng, mật ong, táo - chưa có cá thu. verdict_quote là câu dựng theo dữ kiện (이마트 국산 +49.4%, 수입 -5%), không phải trích bình luận thật."
+  },
+  "facts": [
+    {
+      "id": "f01",
+      "claim": "2025년 국내 고등어 생산량은 21만9919톤으로 전년보다 62.5% 급증했다",
+      "claim_vi": "Năm 2025 sản lượng cá thu trong nước 219,919 tấn, tăng 62.5%.",
+      "value": "219919",
+      "unit": "톤",
+      "as_of": "2025",
+      "source": {
+        "outlet": "세계일보",
+        "title": "국민생선 고등어, 노르웨이산은 밥상에 국내산은 아프리카로…왜?",
+        "url": "https://www.segye.com/newsView/20260905500116",
+        "published": "2026-09-06",
+        "quote": "한국해양수산개발원(KMI)에 따르면, 지난해 기준 국내 고등어 생산량은 21만9919톤으로 전년(13만5331톤)과 비교해 62.5% 급증했다."
+      },
+      "confidence": "high",
+      "note": "Số KMI (tổng cá thu). Khác số 해수부 연근해 202,554t (f12) - không đặt chung một phép so."
+    },
+    {
+      "id": "f02",
+      "claim": "수출 14만4954톤을 빼면 2025년 국내에서 소비된 고등어는 15만7799톤이다",
+      "claim_vi": "Trừ xuất khẩu 144,954t, tiêu thụ nội địa 2025 là 157,799t.",
+      "value": "157799",
+      "unit": "톤",
+      "as_of": "2025",
+      "source": {
+        "outlet": "세계일보",
+        "title": "국민생선 고등어, 노르웨이산은 밥상에 국내산은 아프리카로…왜?",
+        "url": "https://www.segye.com/newsView/20260905500116",
+        "published": "2026-09-06",
+        "quote": "이 중 수출량 14만4954톤을 제외하면 국내에서 소비된 고등어는 총 15만7799톤이다."
+      },
+      "confidence": "high",
+      "note": "Tiêu thụ = sản xuất + nhập - xuất (cách tính của báo, bỏ qua tồn kho)."
+    },
+    {
+      "id": "f03",
+      "claim": "2025년 고등어 수입량은 8만2835톤으로 전년(5만9185톤)보다 40.0% 늘었다",
+      "claim_vi": "Nhập khẩu 2025: 82,835t, tăng 40%.",
+      "value": "82835",
+      "unit": "톤",
+      "as_of": "2025",
+      "source": {
+        "outlet": "세계일보",
+        "title": "국민생선 고등어, 노르웨이산은 밥상에 국내산은 아프리카로…왜?",
+        "url": "https://www.segye.com/newsView/20260905500116",
+        "published": "2026-09-06",
+        "quote": "지난해 고등어 수입량은 8만2835톤으로 전년(5만9185톤)보다 40.0% 늘었다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f04",
+      "claim": "2025년 수입 고등어 8만2835톤 중 80.5%가 노르웨이산이다",
+      "claim_vi": "80.5% cá thu nhập năm 2025 là từ Na Uy.",
+      "value": "80.5",
+      "unit": "%",
+      "as_of": "2025",
+      "source": {
+        "outlet": "세계일보",
+        "title": "국민생선 고등어, 노르웨이산은 밥상에 국내산은 아프리카로…왜?",
+        "url": "https://www.segye.com/newsView/20260905500116",
+        "published": "2026-09-06",
+        "quote": "지난해 기준 고등어 수입량은 8만2835톤인데, 이 중 80.5%가 노르웨이에서 건너왔다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f05",
+      "claim": "2022년부터 국내 생산량이 소비량보다 적었던 적은 없다",
+      "claim_vi": "Từ 2022, sản lượng trong nước chưa năm nào thấp hơn lượng tiêu thụ.",
+      "value": "2022",
+      "unit": "년",
+      "as_of": "2025",
+      "source": {
+        "outlet": "세계일보",
+        "title": "국민생선 고등어, 노르웨이산은 밥상에 국내산은 아프리카로…왜?",
+        "url": "https://www.segye.com/newsView/20260905500116",
+        "published": "2026-09-06",
+        "quote": "단순히 비교해 본다면, 2022년부터 국내 생산량이 소비량보다 적었던 적은 없다."
+      },
+      "confidence": "high",
+      "note": "So sánh tổng tấn, không tính cỡ cá."
+    },
+    {
+      "id": "f06",
+      "claim": "생산량은 62.5% 늘었는데 중·대형어 비중은 14.8%에서 7.7%로 거의 절반이 됐다",
+      "claim_vi": "Sản lượng tăng 62.5% nhưng tỷ lệ cá vừa-lớn giảm từ 14.8% xuống 7.7%.",
+      "value": "7.7",
+      "unit": "%",
+      "as_of": "2025",
+      "source": {
+        "outlet": "세계일보",
+        "title": "국민생선 고등어, 노르웨이산은 밥상에 국내산은 아프리카로…왜?",
+        "url": "https://www.segye.com/newsView/20260905500116",
+        "published": "2026-09-06",
+        "quote": "국내 고등어 생산량은 2024년에서 지난해 62.5% 늘었는데, 중·대형어가 차지하는 비중은 14.8%에서 7.7%로 거의 절반 수준으로 떨어졌다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f07",
+      "claim": "해양수산부가 분류하는 중·대형 고등어는 한 마리당 300~600g 정도다",
+      "claim_vi": "Cá thu vừa-lớn (người Hàn ưa) = 300~600g/con.",
+      "value": "300",
+      "unit": "g",
+      "as_of": "2026",
+      "source": {
+        "outlet": "세계일보",
+        "title": "국민생선 고등어, 노르웨이산은 밥상에 국내산은 아프리카로…왜?",
+        "url": "https://www.segye.com/newsView/20260905500116",
+        "published": "2026-09-06",
+        "quote": "해양수산부가 소비자 선호가 높은 중·대형 고등어로 분류하는 크기는 한 마리당 300~600g 정도다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f08",
+      "claim": "중·대형 고등어 총 생산량은 2024년 2만톤, 2025년 1만7000톤, 2026년 상반기 1만톤 수준이다",
+      "claim_vi": "Tổng cá vừa-lớn: 2024 2만t, 2025 1.7만t, nửa đầu 2026 1만t.",
+      "value": "17000",
+      "unit": "톤",
+      "as_of": "2025",
+      "source": {
+        "outlet": "세계일보",
+        "title": "국민생선 고등어, 노르웨이산은 밥상에 국내산은 아프리카로…왜?",
+        "url": "https://www.segye.com/newsView/20260905500116",
+        "published": "2026-09-06",
+        "quote": "중·대형 고등어의 총 생산량도 2024년 2만톤, 지난해 1만7000톤, 올해 상반기 1만톤 수준이다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f09",
+      "claim": "큰 고등어 기준으로 한국인은 1년에 3억5000만 마리쯤 먹는다",
+      "claim_vi": "Tính theo cá to, người Hàn ăn ~350 triệu con/năm (cá nhỏ hơn: ~600 triệu).",
+      "value": "350000000",
+      "unit": "마리",
+      "as_of": "2025",
+      "source": {
+        "outlet": "세계일보",
+        "title": "국민생선 고등어, 노르웨이산은 밥상에 국내산은 아프리카로…왜?",
+        "url": "https://www.segye.com/newsView/20260905500116",
+        "published": "2026-09-06",
+        "quote": "‘큼지막한’ 고등어를 기준으로 계산하면 1년에 3억5000만 마리쯤, 찌개용이나 혼자 먹기 좋은 구이용으로 주로 소비되는 ‘조금 작은’ 고등어라면 마릿수는 6억 마리쯤으로 더 늘어난다."
+      },
+      "confidence": "medium",
+      "note": "Ước tính quy đổi của báo."
+    },
+    {
+      "id": "f10",
+      "claim": "2026년 1~7월 고등어 수출액은 2억50만달러로 1년 전보다 196.3% 급등했다",
+      "claim_vi": "Kim ngạch xuất khẩu cá thu 1-7/2026: 200.5 triệu USD, +196.3%.",
+      "value": "196.3",
+      "unit": "%",
+      "as_of": "2026",
+      "source": {
+        "outlet": "세계일보",
+        "title": "국민생선 고등어, 노르웨이산은 밥상에 국내산은 아프리카로…왜?",
+        "url": "https://www.segye.com/newsView/20260905500116",
+        "published": "2026-09-06",
+        "quote": "한국농수산식품유통공사(aT)에 따르면 올해 1~7월 고등어 수출액은 2억50만달러로 지난해 같은 기간보다 196.3% 급등했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f11",
+      "claim": "국내산 작은 고등어는 주로 아프리카로 수출되며, 가나·코트디부아르 등 서아프리카의 수요가 크다",
+      "claim_vi": "Cá thu nhỏ của Hàn chủ yếu đi châu Phi (Ghana, Bờ Biển Ngà).",
+      "value": "",
+      "unit": "",
+      "as_of": "2026",
+      "source": {
+        "outlet": "세계일보",
+        "title": "국민생선 고등어, 노르웨이산은 밥상에 국내산은 아프리카로…왜?",
+        "url": "https://www.segye.com/newsView/20260905500116",
+        "published": "2026-09-06",
+        "quote": "국내 소비자에게 선택받지 못한 국내산 작은 고등어는 주로 수출길에 오른다. 도착지는 생선을 통째로 굽거나 튀기고 훈연해 먹는 식문화가 발달한 아프리카다. 가나와 코트디부아르 등 서아프리카 국가에서는 고등어를 비롯한 냉동 어류에 대한 수요가 크다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f12",
+      "claim": "해양수산부 기준 2025년 연근해 고등어 생산량은 20만2554톤으로 전년 대비 62.1% 증가했다",
+      "claim_vi": "Theo 해수부, sản lượng ven bờ 2025: 202,554t, +62.1%.",
+      "value": "202554",
+      "unit": "톤",
+      "as_of": "2025",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "“8000원→1만5천원” 무서워서 못 먹겠다…만만한 국민생선, 갑자기 ‘금값’된 이유 [지구, 뭐래?]",
+        "url": "https://v.daum.net/v/20260710223157271",
+        "published": "2026-07-10",
+        "quote": "해양수산부에 따르면 지난 2025년 우리나라 연근해 고등어 생산량은 20만2554톤으로 전년 대비 62.1% 증가했다."
+      },
+      "confidence": "high",
+      "note": "Thước đo 연근해 (해수부) - khác số KMI 219,919t (f01). Dùng một trong hai, nói rõ."
+    },
+    {
+      "id": "f13",
+      "claim": "2025년 12월 부산공동어시장에 위판된 고등어 중 300g 이상은 0.7%에 불과했다",
+      "claim_vi": "Tháng 12/2025, cá ≥300g chỉ chiếm 0.7% ở chợ cá Busan.",
+      "value": "0.7",
+      "unit": "%",
+      "as_of": "2025-12",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "“8000원→1만5천원” 무서워서 못 먹겠다…만만한 국민생선, 갑자기 ‘금값’된 이유 [지구, 뭐래?]",
+        "url": "https://v.daum.net/v/20260710223157271",
+        "published": "2026-07-10",
+        "quote": "한국해양수산개발원에 따르면 지난해 12월만 해도 부산공동어시장에서 위판된 소비자 선호 크기(300g 이상)의 고등어 비중은 단 0.7%에 불과했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f14",
+      "claim": "고등어를 많이 잡아도 국내에서 팔 물량이 없어 중소형 고등어는 대부분 아프리카·중국으로 수출된다",
+      "claim_vi": "Bắt nhiều mà không có cá để bán trong nước; cá nhỏ-vừa chủ yếu xuất sang châu Phi, Trung Quốc.",
+      "value": "",
+      "unit": "",
+      "as_of": "2026",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "“8000원→1만5천원” 무서워서 못 먹겠다…만만한 국민생선, 갑자기 ‘금값’된 이유 [지구, 뭐래?]",
+        "url": "https://v.daum.net/v/20260710223157271",
+        "published": "2026-07-10",
+        "quote": "고등어를 많이 잡아도, 국내에서 팔 물량이 없다는 얘기. 이에 대부분 중소형 고등어는 해외 수출품으로 취급되고 있다. 주요 수출 대상국은 아프리카 국가들과 중국이다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f15",
+      "claim": "2016년부터 2019년까지 국산 염장 고등어 평균 소매가격은 3000~3100원대였다",
+      "claim_vi": "2016-2019, cá thu muối nội giá bán lẻ TB 3,000~3,100원.",
+      "value": "3000",
+      "unit": "원",
+      "as_of": "2019",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "“8000원→1만5천원” 무서워서 못 먹겠다…만만한 국민생선, 갑자기 ‘금값’된 이유 [지구, 뭐래?]",
+        "url": "https://v.daum.net/v/20260710223157271",
+        "published": "2026-07-10",
+        "quote": "불과 5~10년 전인 2016년부터 2019년까지 국산 염장 고등어 평균 소매가격은 3000~3100원대를 유지한 바 있다."
+      },
+      "confidence": "high",
+      "note": "Giá bán lẻ, aT. Đơn vị (một con hay một 손) bài không ghi rõ - so với 6,431원 (f16) cùng chuỗi aT."
+    },
+    {
+      "id": "f16",
+      "claim": "2025년 국산 염장 고등어 평균 소매가격은 6431원으로 2024년(4859원)보다 32.4% 올랐다",
+      "claim_vi": "Giá bán lẻ cá thu muối nội 2025: 6,431원, +32.4% so với 2024.",
+      "value": "6431",
+      "unit": "원",
+      "as_of": "2025",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "“8000원→1만5천원” 무서워서 못 먹겠다…만만한 국민생선, 갑자기 ‘금값’된 이유 [지구, 뭐래?]",
+        "url": "https://v.daum.net/v/20260710223157271",
+        "published": "2026-07-10",
+        "quote": "한국농축산식품유통공사(aT)에 따르면 2025년 국산 염장 고등어의 평균 소매가격은 6431원으로 2024년(4859원)과 비교해서 32.4%(1572원) 상승한 것으로 나타났다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f17",
+      "claim": "큰 고등어가 작은 고등어보다 온난화에 더 민감해 더 빨리 북쪽으로 이동했을 가능성이 제시된다",
+      "claim_vi": "Giả thuyết: cá thu to nhạy với ấm lên hơn, di cư lên bắc nhanh hơn.",
+      "value": "",
+      "unit": "",
+      "as_of": "2026",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "“8000원→1만5천원” 무서워서 못 먹겠다…만만한 국민생선, 갑자기 ‘금값’된 이유 [지구, 뭐래?]",
+        "url": "https://v.daum.net/v/20260710223157271",
+        "published": "2026-07-10",
+        "quote": "특히 큰 고등어가 작은 고등어보다 온난화에 더 민감하게 반응해, 더 빠르게 북쪽으로 이동했을 가능성도 제시되고 있다."
+      },
+      "confidence": "medium",
+      "note": "Giả thuyết, nói kèm hedge (가능성)."
+    },
+    {
+      "id": "f18",
+      "claim": "2024년까지 6000원대였던 수입 고등어 가격은 2025년 9000원대로 뛰었다",
+      "claim_vi": "Giá cá thu nhập: 6,000원대 (2024) -> 9,000원대 (2025).",
+      "value": "9000",
+      "unit": "원",
+      "as_of": "2025",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "“8000원→1만5천원” 무서워서 못 먹겠다…만만한 국민생선, 갑자기 ‘금값’된 이유 [지구, 뭐래?]",
+        "url": "https://v.daum.net/v/20260710223157271",
+        "published": "2026-07-10",
+        "quote": "불과 2024년까지만 해도 6000원대 수준이었던 수입 고등어 가격은 2025년 9000원대로 급상승한 뒤, 올해도 지속해서 오르고 있다."
+      },
+      "confidence": "medium",
+      "note": "Nguồn không ghi đơn vị (không nói 한 손 hay 1마리). Nếu lên màn hình: bỏ đơn vị '한 손', hoặc dùng f33/f37 (ghi rõ 한 손)."
+    },
+    {
+      "id": "f19",
+      "claim": "서울 생선백반 골목에서 고등어 백반이 1만5000원 수준이 됐다",
+      "claim_vi": "Cơm cá thu ở hẻm cơm cá Seoul nay ~15,000원.",
+      "value": "15000",
+      "unit": "원",
+      "as_of": "2026",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "“8000원→1만5천원” 무서워서 못 먹겠다…만만한 국민생선, 갑자기 ‘금값’된 이유 [지구, 뭐래?]",
+        "url": "https://v.daum.net/v/20260710223157271",
+        "published": "2026-07-10",
+        "quote": "하지만 서울의 유명한 생선백반 골목 가게들에서도 현재 그 가격을 1만5000원 수준으로 책정하고 있다."
+      },
+      "confidence": "medium",
+      "note": "Quan sát của báo, không phải thống kê."
+    },
+    {
+      "id": "f20",
+      "claim": "2020~2023년 연근해 어업생산량은 평균 93만톤으로 1980년대의 60% 수준으로 줄었다",
+      "claim_vi": "Sản lượng đánh bắt ven bờ 2020-2023 TB 930 nghìn tấn, chỉ bằng 60% thập niên 1980.",
+      "value": "93",
+      "unit": "만톤",
+      "as_of": "2023",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "“8000원→1만5천원” 무서워서 못 먹겠다…만만한 국민생선, 갑자기 ‘금값’된 이유 [지구, 뭐래?]",
+        "url": "https://v.daum.net/v/20260710223157271",
+        "published": "2026-07-10",
+        "quote": "환경부(현 기후에너지환경부)가 발표한 ‘2025년 한국 기후위기 평가보고서’에 따르면 2020년대(2020~2023년) 우리나라 연근해 어업생산량은 평균 93만톤으로 1980년대(1980~1989년)와 비교해 60% 수준으로 감소했다."
+      },
+      "confidence": "high",
+      "note": "Tất cả loài, không riêng cá thu."
+    },
+    {
+      "id": "f21",
+      "claim": "11월 27일 기준 국산 고등어(대·신선냉장) 한 마리 평균 소비자가격은 4801원으로 1년 전보다 11.8% 올랐다",
+      "claim_vi": "27/11/2026: cá thu nội (lớn, ướp lạnh) 4,801원/con, +11.8%.",
+      "value": "4801",
+      "unit": "원",
+      "as_of": "2026-11",
+      "source": {
+        "outlet": "세계일보",
+        "title": "‘금생선 된 고등어’ 수입산도 1만2000원 육박…오징어·명태값도↑",
+        "url": "https://www.segye.com/newsView/20261129504920",
+        "published": "2026-11-29",
+        "quote": "29일 한국농수산식품유통공사(aT)에 따르면, 지난 27일 기준 국산 고등어(대·신선냉장) 한 마리 평균 소비자가격은 4801원으로 1년 전보다 11.8% 올랐다."
+      },
+      "confidence": "high",
+      "note": "Một CON tươi ướp lạnh; khác đơn vị với hàng nhập (một 손 muối, f22) - không so trực tiếp."
+    },
+    {
+      "id": "f22",
+      "claim": "수입산 고등어 소비자가격은 한 손에 1만1844원으로 전년보다 17.7%, 평년보다 45.7% 급등했다",
+      "claim_vi": "Cá thu nhập: 11,844원/một 손 (2 con), +17.7% so với năm trước, +45.7% so với bình niên.",
+      "value": "11844",
+      "unit": "원",
+      "as_of": "2026-11",
+      "source": {
+        "outlet": "세계일보",
+        "title": "‘금생선 된 고등어’ 수입산도 1만2000원 육박…오징어·명태값도↑",
+        "url": "https://www.segye.com/newsView/20261129504920",
+        "published": "2026-11-29",
+        "quote": "수입산 고등어 소비자가격은 한 손에 1만1844원으로 전년보다 17.7%, 평년보다 45.7% 급등했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f23",
+      "claim": "10월 고등어 생산량은 6029톤으로 작년 같은 달보다 38.3% 줄었다",
+      "claim_vi": "Sản lượng tháng 10/2026: 6,029t, -38.3% so với cùng kỳ.",
+      "value": "6029",
+      "unit": "톤",
+      "as_of": "2026-10",
+      "source": {
+        "outlet": "세계일보",
+        "title": "‘금생선 된 고등어’ 수입산도 1만2000원 육박…오징어·명태값도↑",
+        "url": "https://www.segye.com/newsView/20261129504920",
+        "published": "2026-11-29",
+        "quote": "한국해양수산개발원 수산물수급정보센터에 따르면 지난달 고등어 생산량은 6029톤(t)으로 전월보다 28.4%, 작년 동월보다 38.3% 줄었다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f24",
+      "claim": "2026년 10월까지 고등어 누적 수입량은 4만8118톤으로 지난해 같은 기간(6만7300톤)보다 28.5% 줄었다",
+      "claim_vi": "Nhập khẩu lũy kế đến 10/2026: 48,118t, -28.5%.",
+      "value": "48118",
+      "unit": "톤",
+      "as_of": "2026",
+      "source": {
+        "outlet": "세계일보",
+        "title": "‘금생선 된 고등어’ 수입산도 1만2000원 육박…오징어·명태값도↑",
+        "url": "https://www.segye.com/newsView/20261129504920",
+        "published": "2026-11-29",
+        "quote": "올해 10월까지 전체 고등어 누적 수입량은 4만8118톤으로 지난해 같은 기간(6만7300톤)보다 28.5% 감소했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f25",
+      "claim": "노르웨이산 고등어 평균 수출단가는 kg당 5.9달러로 전년 같은 달보다 15.7% 올랐다",
+      "claim_vi": "Giá xuất khẩu TB cá thu Na Uy: 5.9 USD/kg, +15.7% so với cùng tháng năm trước.",
+      "value": "5.9",
+      "unit": "달러/kg",
+      "as_of": "2026-10",
+      "source": {
+        "outlet": "세계일보",
+        "title": "‘금생선 된 고등어’ 수입산도 1만2000원 육박…오징어·명태값도↑",
+        "url": "https://www.segye.com/newsView/20261129504920",
+        "published": "2026-11-29",
+        "quote": "지난달 기준 노르웨이산 고등어 평균 수출단가는 kg당 5.9달러로, 전달(5.6달러)과 전년동월(5.1달러)과 비교해 각각 5.4%, 15.7% 올랐다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f26",
+      "claim": "해양수산부는 7월 노르웨이 등에 협상단을 보내 노르웨이산 고등어 2000톤을 확보했다",
+      "claim_vi": "Tháng 7/2026 Bộ Hải dương cử đoàn sang Na Uy, giành thêm 2,000t cá thu.",
+      "value": "2000",
+      "unit": "톤",
+      "as_of": "2026-07",
+      "source": {
+        "outlet": "세계일보",
+        "title": "‘금생선 된 고등어’ 수입산도 1만2000원 육박…오징어·명태값도↑",
+        "url": "https://www.segye.com/newsView/20261129504920",
+        "published": "2026-11-29",
+        "quote": "고등어값이 오르자 해양수산부는 지난 7월 노르웨이 등 주요 고등어 생산국에 협상단을 파견해 노르웨이산 고등어 2000톤을 확보해 국내 시장에 공급한 바 있다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f27",
+      "claim": "2026년 10월까지 노르웨이 고등어 누적 생산량은 8만2478톤으로 지난해보다 46.3% 감소했다",
+      "claim_vi": "Sản lượng cá thu Na Uy lũy kế đến 10/2026: 82,478t, -46.3%.",
+      "value": "82478",
+      "unit": "톤",
+      "as_of": "2026",
+      "source": {
+        "outlet": "세계일보",
+        "title": "‘금생선 된 고등어’ 수입산도 1만2000원 육박…오징어·명태값도↑",
+        "url": "https://www.segye.com/newsView/20261129504920",
+        "published": "2026-11-29",
+        "quote": "이에 따라 이에 10월까지 노르웨이 고등어 누적 생산량은 8만2478톤으로 지난해 같은 기간보다 46.3% 감소했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f28",
+      "claim": "노르웨이 정부는 고등어 쿼터를 16만5000t에서 7만9000t으로 52% 줄였다",
+      "claim_vi": "Na Uy cắt quota cá thu 2026 từ 165,000t xuống 79,000t (-52%).",
+      "value": "52",
+      "unit": "%",
+      "as_of": "2026",
+      "source": {
+        "outlet": "경향신문",
+        "title": "‘국민 생선’ 고등어 ‘금등어’ 되나···노르웨이산 공급 반토막",
+        "url": "https://www.khan.co.kr/article/202601041130001/",
+        "published": "2026-01-04",
+        "quote": "4일 해양수산부에 따르면 세계 최대 고등어 수출국인 노르웨이 정부는 고등어 어획량 쿼터를 지난해 16만5000t에서 올해 7만9000t으로 52% 감축하는 계획을 세웠다. 2024년(21만5000t)보다 63% 감소한 수치다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f29",
+      "claim": "북동대서양 4개 연안국의 고등어 총허용어획량은 29만9000t으로, ICES 권고 17만4000t보다 높다",
+      "claim_vi": "TAC cá thu Đông Bắc Đại Tây Dương 299,000t, vẫn cao hơn khuyến nghị khoa học ICES 174,000t.",
+      "value": "299000",
+      "unit": "톤",
+      "as_of": "2026",
+      "source": {
+        "outlet": "경향신문",
+        "title": "‘국민 생선’ 고등어 ‘금등어’ 되나···노르웨이산 공급 반토막",
+        "url": "https://www.khan.co.kr/article/202601041130001/",
+        "published": "2026-01-04",
+        "quote": "이들 북동 대서양 4개 연안 당사국은 고등어 총허용어획량(TAC)을 29만9000t으로 설정했는데, 이는 국제해양탐사협의회(ICES)가 권고한 17만4000t보다는 높은 수준이다."
+      },
+      "confidence": "high",
+      "note": "Lo ngại tương lai: quota có thể còn bị cắt tiếp."
+    },
+    {
+      "id": "f30",
+      "claim": "고등어는 2019년 해양관리협의회(MSC)의 지속 가능 어업 인증을 잃었다",
+      "claim_vi": "Năm 2019 cá thu Đông Bắc Đại Tây Dương mất chứng nhận MSC.",
+      "value": "2019",
+      "unit": "년",
+      "as_of": "2019",
+      "source": {
+        "outlet": "경향신문",
+        "title": "‘국민 생선’ 고등어 ‘금등어’ 되나···노르웨이산 공급 반토막",
+        "url": "https://www.khan.co.kr/article/202601041130001/",
+        "published": "2026-01-04",
+        "quote": "고등어는 2019년 국제 비영리기구인 해양관리협의회(MSC)의 지속 가능 어업 인증을 상실했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f31",
+      "claim": "한국이 수입하는 고등어의 80∼90%가 노르웨이산이다",
+      "claim_vi": "80~90% cá thu Hàn nhập là từ Na Uy.",
+      "value": "80",
+      "unit": "%",
+      "as_of": "2026",
+      "source": {
+        "outlet": "경향신문",
+        "title": "‘국민 생선’ 고등어 ‘금등어’ 되나···노르웨이산 공급 반토막",
+        "url": "https://www.khan.co.kr/article/202601041130001/",
+        "published": "2026-01-04",
+        "quote": "노르웨이의 어획량 감소는 수입 고등어 중 80∼90%가 노르웨이산인 한국에 타격이 될 수 있다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f32",
+      "claim": "노르웨이산 고등어는 국내 소비량의 절반가량을 차지한다",
+      "claim_vi": "Cá thu Na Uy chiếm khoảng một nửa lượng tiêu thụ trong nước.",
+      "value": "",
+      "unit": "",
+      "as_of": "2026",
+      "source": {
+        "outlet": "경향신문",
+        "title": "‘국민 생선’ 고등어 ‘금등어’ 되나···노르웨이산 공급 반토막",
+        "url": "https://www.khan.co.kr/article/202601041130001/",
+        "published": "2026-01-04",
+        "quote": "기후 위기로 국내 어획량이 급감한 데다 국내 소비량의 절반가량을 차지하는 노르웨이산 고등어마저 공급이 반토막 날 것으로 예상되기 때문이다."
+      },
+      "confidence": "medium",
+      "note": "Tự tính từ số KMI 2025 ra ~42% (f78); trong kịch bản chỉ nói '열에 넷 이상' hoặc '절반 가까이' - không nói 'phần lớn'/'toàn bộ'."
+    },
+    {
+      "id": "f33",
+      "claim": "수입산 염장 대형 고등어 한 손 소매가격은 2025년 12월 1만363원으로, 2년 전(6803원)보다 1.5배 뛰었다",
+      "claim_vi": "Một 손 cá thu nhập muối 12/2025: 10,363원, gấp 1.5 lần hai năm trước (6,803원).",
+      "value": "10363",
+      "unit": "원",
+      "as_of": "2025-12",
+      "source": {
+        "outlet": "경향신문",
+        "title": "‘국민 생선’ 고등어 ‘금등어’ 되나···노르웨이산 공급 반토막",
+        "url": "https://www.khan.co.kr/article/202601041130001/",
+        "published": "2026-01-04",
+        "quote": "한국농수산식품유통공사 자료를 보면, 수입산 염장 대형 고등어 한 손(두 마리) 소매 가격은 지난해 12월 평균 1만363원으로 1만원을 넘어섰다. 1년 전보다 28.8%, 2년 전(6803원)보다는 1.5배 뛰었다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f34",
+      "claim": "국산 냉동 고등어 중도매인 판매가격은 1㎏당 4405원으로 전년 대비 4.5% 하락했다",
+      "claim_vi": "Giá bán buôn cá thu đông lạnh nội 6/2026: 4,405원/kg, -4.5%.",
+      "value": "4405",
+      "unit": "원/kg",
+      "as_of": "2026-06",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "수입 고등어값, 국산보다 비싸졌다",
+        "url": "https://www.heraldk.com/article/2026062218304678888",
+        "published": "2026-06-22",
+        "quote": "23일 한국농수산식품유통공사(aT) 농산물유통정보(KAMIS)에 따르면 국산 냉동 고등어의 중도매인 판매가격은 이달 기준 1㎏당 4405원으로 전년 대비 4.5% 하락했다."
+      },
+      "confidence": "high",
+      "note": "Giá bán buôn (중도매), không phải bán lẻ."
+    },
+    {
+      "id": "f35",
+      "claim": "수입산 냉동 고등어 1㎏ 가격은 8810원으로 전년 대비 68.5% 급등했다",
+      "claim_vi": "Giá bán buôn cá thu đông lạnh nhập 6/2026: 8,810원/kg, +68.5%.",
+      "value": "8810",
+      "unit": "원/kg",
+      "as_of": "2026-06",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "수입 고등어값, 국산보다 비싸졌다",
+        "url": "https://www.heraldk.com/article/2026062218304678888",
+        "published": "2026-06-22",
+        "quote": "반면 수입산 냉동 고등어의 1㎏ 가격은 8810원으로, 전년 대비 68.5% 급등했다."
+      },
+      "confidence": "high",
+      "note": "Cùng thước đo với f34 (중도매, kg)."
+    },
+    {
+      "id": "f36",
+      "claim": "3년 전에는 국산 고등어가 수입산보다 2000원 가까이 비쌌다",
+      "claim_vi": "Ba năm trước cá nội đắt hơn cá nhập gần 2,000원 (kg, bán buôn).",
+      "value": "2000",
+      "unit": "원",
+      "as_of": "2023",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "수입 고등어값, 국산보다 비싸졌다",
+        "url": "https://www.heraldk.com/article/2026062218304678888",
+        "published": "2026-06-22",
+        "quote": "수입산 고등어가 국산보다 계속 비쌌던 건 아니다. 3년 전에는 국산이 수입산보다 2000원 가까이 비쌌다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f37",
+      "claim": "수입산 염장 고등어 한 손(2마리)은 1만905원, 국산 염장 고등어 한 손은 6223원이다",
+      "claim_vi": "19/6/2026: một 손 cá muối nhập 10,905원 (+28.1%), nội 6,223원 (-9.7%).",
+      "value": "6223",
+      "unit": "원",
+      "as_of": "2026-06",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "수입 고등어값, 국산보다 비싸졌다",
+        "url": "https://www.heraldk.com/article/2026062218304678888",
+        "published": "2026-06-22",
+        "quote": "19일 기준 수입산 염장 고등어 한 손(2마리)의 소매가격은 1만905원으로 전년 동기 대비 28.1% 올랐다. 평년과 비교하면 44.4% 비싸다. 반면 국산 염장 고등어 한 손의 소매가격은 6223원으로 1년 전보다 9.7% 하락했다."
+      },
+      "confidence": "high",
+      "note": "Cùng thước đo (bán lẻ, một 손 muối) - so sánh sạch nhất."
+    },
+    {
+      "id": "f38",
+      "claim": "이마트에서 1~5월 국산 고등어 매출은 49.4% 늘고 수입 고등어 매출은 5% 줄었다",
+      "claim_vi": "E-mart 1-5/2026: doanh thu cá thu nội +49.4%, nhập -5%.",
+      "value": "49.4",
+      "unit": "%",
+      "as_of": "2026",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "수입 고등어값, 국산보다 비싸졌다",
+        "url": "https://www.heraldk.com/article/2026062218304678888",
+        "published": "2026-06-22",
+        "quote": "이마트에 따르면 올해(1~5월) 국산 고등어 매출은 전년 동기 대비 49.4% 증가했다. 반면 수입 고등어 매출은 5% 감소했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f39",
+      "claim": "칠레산 고등어는 평균 크기가 노르웨이산보다 크면서 가격은 절반 수준이다",
+      "claim_vi": "Cá thu Chile to hơn cá Na Uy mà giá chỉ khoảng một nửa (E-mart bán từ 25/6/2026).",
+      "value": "",
+      "unit": "",
+      "as_of": "2026",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "수입 고등어값, 국산보다 비싸졌다",
+        "url": "https://www.heraldk.com/article/2026062218304678888",
+        "published": "2026-06-22",
+        "quote": "칠레산 고등어는 평균 크기가 노르웨이산보다 크면서도 가격은 절반 수준이다."
+      },
+      "confidence": "medium",
+      "note": "Theo E-mart (bên bán)."
+    },
+    {
+      "id": "f40",
+      "claim": "2025년 10월까지 중대형 고등어 어획 비중은 4.6%로 전년(12.9%)이나 평년(20.5%)보다 크게 줄었다",
+      "claim_vi": "Đến 10/2025, tỷ lệ cá vừa-lớn 4.6% (năm trước 12.9%, bình niên 20.5%).",
+      "value": "4.6",
+      "unit": "%",
+      "as_of": "2025",
+      "source": {
+        "outlet": "부산일보",
+        "title": "‘국내 고등어 90% 공급’ 대형선망수협, 해산 위기 면했다",
+        "url": "https://v.daum.net/v/b77IvEMVt6",
+        "published": "2026-01-07",
+        "quote": "한국해양수산개발원(KMI)에 따르면 지난해 10월까지 중대형 고등어 어획량 비중은 4.6%로 전년(12.9%)이나 평년(20.5%) 대비 최대 70% 이상 급감했다."
+      },
+      "confidence": "high",
+      "note": "Lũy kế đến tháng 10; khác số cả năm 7.7% (f06)."
+    },
+    {
+      "id": "f41",
+      "claim": "대형선망수협 조합원(선단)은 16명에서 감척으로 14명으로 줄어들 예정이다",
+      "claim_vi": "Hội tàu lưới vây lớn còn 16 thành viên, sắp xuống 14 do giảm tàu.",
+      "value": "14",
+      "unit": "명",
+      "as_of": "2026",
+      "source": {
+        "outlet": "부산일보",
+        "title": "‘국내 고등어 90% 공급’ 대형선망수협, 해산 위기 면했다",
+        "url": "https://v.daum.net/v/b77IvEMVt6",
+        "published": "2026-01-07",
+        "quote": "이날 기준 대형선망 조합원 수는 16명이나 2024년 선단 1곳, 지난해 추가로 1곳이 감척 대상으로 지정되면서 조합원 수는 14명으로 줄어들 예정이다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f42",
+      "claim": "한일어업협정은 2016년 6월을 마지막으로 협상이 난항을 겪어 상호 입어가 중단됐다",
+      "claim_vi": "Từ 6/2016 tàu Hàn không vào được vùng EEZ Nhật (Hiệp định nghề cá Hàn-Nhật bế tắc).",
+      "value": "2016",
+      "unit": "년",
+      "as_of": "2026",
+      "source": {
+        "outlet": "부산일보",
+        "title": "‘국내 고등어 90% 공급’ 대형선망수협, 해산 위기 면했다",
+        "url": "https://v.daum.net/v/b77IvEMVt6",
+        "published": "2026-01-07",
+        "quote": "한일 양국은 매년 어업협정을 체결하고 상대국 배타적경제수역(EEZ)에 입어해 왔으나, 2016년 6월을 마지막으로 현재까지 협상이 난항을 겪으면서 상호 입어가 중단되고 있다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f43",
+      "claim": "전국에 유통되는 고등어의 90% 이상을 대형선망수협이 잡는다",
+      "claim_vi": "Hơn 90% cá thu lưu thông toàn quốc do đội tàu lưới vây lớn đánh bắt.",
+      "value": "90",
+      "unit": "%",
+      "as_of": "2026",
+      "source": {
+        "outlet": "부산일보",
+        "title": "‘국내 고등어 90% 공급’ 대형선망수협, 해산 위기 면했다",
+        "url": "https://v.daum.net/v/b77IvEMVt6",
+        "published": "2026-01-07",
+        "quote": "전국으로 유통되는 고등어 90% 이상을 잡는 대형선망수협(이하 대형선망)이 조합원 수 미달로 해산 위기"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f44",
+      "claim": "대형선망은 2015년 일본 EEZ에서 잡은 고등어가 전체의 9%(약 200억원)였다",
+      "claim_vi": "Năm 2015, 9% cá thu của đội lưới vây lớn bắt trong EEZ Nhật (~20 tỷ won).",
+      "value": "9",
+      "unit": "%",
+      "as_of": "2015",
+      "source": {
+        "outlet": "뉴스토마토",
+        "title": "(꽉 막힌 한일어업협정)양국 힘겨루기에 2년간 표류…어민들만 '울상'",
+        "url": "https://newstomato.com/ReadNews.aspx?no=827378",
+        "published": "2018-05-31",
+        "quote": "대형선망의 경우 2015년 일본 EEZ에서 조업한 고등어 물량이 전체의 9%(약 200억원)를 차지하기도 했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f45",
+      "claim": "대형선망 어획량은 2015년 21만 6000여t에서 2017년 14만 4000여t으로 급감했다",
+      "claim_vi": "Sản lượng lưới vây lớn: 216 nghìn t (2015) -> 144 nghìn t (2017).",
+      "value": "144000",
+      "unit": "톤",
+      "as_of": "2017",
+      "source": {
+        "outlet": "서울신문",
+        "title": "“한·일어업협정 표류 피해 정부가 책임져라”… 해상 시위 나선 어선들",
+        "url": "https://m.go.seoul.co.kr/news/2018/04/05/20180405012016",
+        "published": "2018-04-05",
+        "quote": "대형선망업종의 경우 2015년 21만 6000여t이던 어획량이 2016년 21만여t, 지난해에는 14만 4000여t으로 급감했다."
+      },
+      "confidence": "high",
+      "note": "Tổng mẻ lưới vây lớn (gồm cả loài khác)."
+    },
+    {
+      "id": "f46",
+      "claim": "2000년대 마트 고등어는 450ｇ 안팎이었으나 2015년 무렵엔 300ｇ 내외가 대부분이다",
+      "claim_vi": "Thập niên 2000 cá thu ở siêu thị ~450g; đến 2015 phần lớn ~300g.",
+      "value": "300",
+      "unit": "g",
+      "as_of": "2015",
+      "source": {
+        "outlet": "경향신문",
+        "title": "고등어 값이 천정부지로 치솟는 까닭은?",
+        "url": "https://www.khan.co.kr/article/201505270725471",
+        "published": "2015-05-27",
+        "quote": "2000년대만 해도 대형마트 등 시중 소매점에서 파는 고등어 무게는 450ｇ 안팎이었으나 최근에는 300ｇ 내외가 대부분이다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f47",
+      "claim": "큰 고등어 감소 원인으로 중국 어선의 쌍끌이 조업, 어린 물고기 남획, 수온 변화가 꼽혔다",
+      "claim_vi": "Nguyên nhân cá to giảm (2015): tàu TQ kéo đôi, đánh bắt cá non, nhiệt độ nước thay đổi.",
+      "value": "",
+      "unit": "",
+      "as_of": "2015",
+      "source": {
+        "outlet": "경향신문",
+        "title": "고등어 값이 천정부지로 치솟는 까닭은?",
+        "url": "https://www.khan.co.kr/article/201505270725471",
+        "published": "2015-05-27",
+        "quote": "큰 고등어 어획량이 줄어든 것은 중국 어선의 쌍끌이 조업, 어린 물고기 남획, 연근해 수온 변화 등이 원인으로 꼽힌다."
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "f48",
+      "claim": "2013년 롯데마트에서 국산 고등어 판매는 22.3% 줄고 노르웨이산은 21.0% 늘었다",
+      "claim_vi": "2013 (sau rò rỉ Fukushima), Lotte Mart: cá thu nội -22.3%, Na Uy +21.0%.",
+      "value": "21.0",
+      "unit": "%",
+      "as_of": "2013",
+      "source": {
+        "outlet": "세계일보",
+        "title": "늘어나는 수산물 수입… 어민만 '골병'",
+        "url": "https://www.segye.com/newsView/20131021005496",
+        "published": "2013-10-21",
+        "quote": "고등어도 국내산은 -22.3% 감소했지만 외국산(노르웨이)은 21.0% 증가했다."
+      },
+      "confidence": "high",
+      "note": "Doanh số 1-9/2013 tại Lotte Mart; bối cảnh lo ngại Fukushima."
+    },
+    {
+      "id": "f49",
+      "claim": "한국해양수산개발원 조사에서 우리 국민이 가장 좋아하는 수산물은 고등어(14.0%)였다",
+      "claim_vi": "Khảo sát KMI 2024: hải sản yêu thích nhất là cá thu (14.0%).",
+      "value": "14.0",
+      "unit": "%",
+      "as_of": "2024",
+      "source": {
+        "outlet": "SBS Biz",
+        "title": "우리 국민, '이 생선' 가장 좋아한다",
+        "url": "https://biz.sbs.co.kr/amp/article/20000168817",
+        "published": "2024-04-28",
+        "quote": "오늘(28일) 한국해양수산개발원이 창립 40주년을 맞아 실시한 국민인식도 조사 결과를 보면 우리 국민은 좋아하는 수산물로 고등어(14.0%)를 가장 많이 꼽았습니다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f50",
+      "claim": "수산물 원산지 표시를 신뢰한다는 응답은 45.9%로 절반에 못 미쳤다",
+      "claim_vi": "Chỉ 45.9% tin nhãn xuất xứ hải sản.",
+      "value": "45.9",
+      "unit": "%",
+      "as_of": "2024",
+      "source": {
+        "outlet": "SBS Biz",
+        "title": "우리 국민, '이 생선' 가장 좋아한다",
+        "url": "https://biz.sbs.co.kr/amp/article/20000168817",
+        "published": "2024-04-28",
+        "quote": "수산물 원산지 표시와 관련해서는 신뢰한다(45.9%)는 응답은 절반에 못 미쳤고, 보통(38.8%) 내지는 신뢰하지 않는다(15.2%)는 응답이 더 많았습니다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f51",
+      "claim": "노르웨이수산물위원회 측 자료에 따르면, 노르웨이는 약 20년 전부터 고등어를 한국에 수출했고, 2023년 한국 수출량은 4만 1천 톤을 넘었다",
+      "claim_vi": "Na Uy xuất cá thu sang Hàn từ ~20 năm trước; 2023 trên 41 nghìn tấn.",
+      "value": "41000",
+      "unit": "톤",
+      "as_of": "2023",
+      "source": {
+        "outlet": "인사이트(노르웨이수산물위원회 제공 기사)",
+        "title": "“한국인이 가장 좋아하는 생선” 차갑고 청정한 바다에서 온 ‘노르웨이 고등어’가 단연코 특별한 이유",
+        "url": "https://www.insight.co.kr/news/473465",
+        "published": "2024-07-25",
+        "quote": "한국인의 고등어 사랑을 일찌감치 눈치챈 노르웨이는 약 20년 전부터 노르웨이 고등어를 한국에 수출하고 있다. 노르웨이수산물위원회에 따르면 노르웨이 고등어의 한국 수출량은 2023년 4만 1천 톤을 넘는 규모로, 국산 고등어와 함께 고등어에 진심인 국내 소비자의 수요를 맞추고 있다."
+      },
+      "confidence": "medium",
+      "note": "Bài [광고] trên insight.co.kr, dựa vào tài liệu 노르웨이수산물위원회 - quote nguyên văn nhưng là tuyên bố quảng bá. Kịch bản bắt buộc giữ hedge '노르웨이 측 설명/자료에 따르면'."
+    },
+    {
+      "id": "f52",
+      "claim": "노르웨이수산물위원회 측 자료에 따르면, 노르웨이 고등어는 잡히자마자 펌프로 끌어올려 영하 2도 바닷물 냉각 탱크에 보관된다",
+      "claim_vi": "Cá thu Na Uy được bơm lên tàu ngay và giữ trong bể nước biển -2 độ.",
+      "value": "2",
+      "unit": "도",
+      "as_of": "2024",
+      "source": {
+        "outlet": "인사이트(노르웨이수산물위원회 제공 기사)",
+        "title": "“한국인이 가장 좋아하는 생선” 차갑고 청정한 바다에서 온 ‘노르웨이 고등어’가 단연코 특별한 이유",
+        "url": "https://www.insight.co.kr/news/473465",
+        "published": "2024-07-25",
+        "quote": "노르웨이 고등어는 그물에 잡힘과 동시에 선박에 설치된 고압 펌프를 통해 끌어올려진 뒤, 영하 2도의 바닷물이 들어있는 냉각 탱크로 옮겨져 보관된다."
+      },
+      "confidence": "medium",
+      "note": "Bài [광고] trên insight.co.kr, dựa vào tài liệu 노르웨이수산물위원회 - quote nguyên văn nhưng là tuyên bố quảng bá. Kịch bản bắt buộc giữ hedge '노르웨이 측 설명/자료에 따르면'."
+    },
+    {
+      "id": "f53",
+      "claim": "노르웨이수산물위원회 측 자료에 따르면, 노르웨이 공장은 고등어 크기를 다섯 등급으로 자동 분류해 급랭 수출한다",
+      "claim_vi": "Nhà máy Na Uy tự động chia 5 cỡ rồi cấp đông xuất khẩu - cỡ đồng đều quanh năm.",
+      "value": "",
+      "unit": "",
+      "as_of": "2024",
+      "source": {
+        "outlet": "인사이트(노르웨이수산물위원회 제공 기사)",
+        "title": "“한국인이 가장 좋아하는 생선” 차갑고 청정한 바다에서 온 ‘노르웨이 고등어’가 단연코 특별한 이유",
+        "url": "https://www.insight.co.kr/news/473465",
+        "published": "2024-07-25",
+        "quote": "공장에서는 크기를 다섯 등급으로 자동으로 분류하는 기계를 통해 좋은 품질의 고등어가 선별되며 이후에 노르웨이 고등어는 바로 급랭된 상태로 수출돼 일 년 내내 일정한 품질을 유지할 수 있게 된다."
+      },
+      "confidence": "medium",
+      "note": "Bài [광고] trên insight.co.kr, dựa vào tài liệu 노르웨이수산물위원회 - quote nguyên văn nhưng là tuyên bố quảng bá. Kịch bản bắt buộc giữ hedge '노르웨이 측 설명/자료에 따르면'."
+    },
+    {
+      "id": "f54",
+      "claim": "사료용 작은 고등어는 한 상자 2~3만원대였는데 아프리카 수출로 최대 7만원에 거래되기도 했다",
+      "claim_vi": "Cá thu nhỏ làm thức ăn chăn nuôi từng 2-3만원/thùng, nay có lô lên tới 7만원 nhờ châu Phi mua để ăn.",
+      "value": "70000",
+      "unit": "원",
+      "as_of": "2025",
+      "source": {
+        "outlet": "인사이트",
+        "title": "“한국 고등어 살래요” 아프리카인들 몰리더니... 부산, 초대박 터졌다",
+        "url": "https://www.insight.co.kr/news/533646",
+        "published": "2025-12-15",
+        "quote": "기존 공동어시장에서 위판되던 사료용 고등어는 크기가 작아 국내 소비가 적고, 가격도 한 상자당 2~3만원대에 머물렀습니다. 하지만 아프리카 국가들이 이를 식용으로 활용하기 위해 수입하기 시작하면서 올해부터 가격이 최대 2배 상승했으며, 일부 물량은 한 상자당 최대 7만원에 거래되기도 했습니다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f55",
+      "claim": "2025년 부산공동어시장 고등어 위판고는 1095억원에서 1790억원으로 64% 늘었다",
+      "claim_vi": "Doanh số đấu giá cá thu chợ Busan 2025: 109.5 tỷ -> 179 tỷ won (+64%).",
+      "value": "1790",
+      "unit": "억원",
+      "as_of": "2025",
+      "source": {
+        "outlet": "인사이트",
+        "title": "“한국 고등어 살래요” 아프리카인들 몰리더니... 부산, 초대박 터졌다",
+        "url": "https://www.insight.co.kr/news/533646",
+        "published": "2025-12-15",
+        "quote": "고등어 위판량은 8만3130톤으로 지난해 약 6만7580톤보다 23% 늘었으며, 위판고는 지난해 1095억원에서 1790억원으로 64% 증가했습니다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f56",
+      "claim": "올해 부산공동어시장 고등어 평균 경매 값은 1㎏당 3,112원으로 지난해 2,102원보다 48% 올랐다",
+      "claim_vi": "Giá đấu TB cá thu chợ Busan 2026: 3,112원/kg, +48%.",
+      "value": "3112",
+      "unit": "원/kg",
+      "as_of": "2026",
+      "source": {
+        "outlet": "위드카뉴스",
+        "title": "“우리가 안 먹던 이 생선인데”…1kg 경매값 48% 뛰자 부산 선단들 ‘싱글벙글’",
+        "url": "https://car.withnews.kr/economy/mackerel-africa-feed-to-food",
+        "published": "2026-12-06",
+        "quote": "지난 2일 기준 올해 부산공동어시장의 고등어 평균 경매 값은 1㎏당 3,112원으로, 지난해 같은 기간 2,102원보다 48% 올랐다."
+      },
+      "confidence": "high",
+      "note": "Giá đấu tại cảng (산지), khác giá bán lẻ."
+    },
+    {
+      "id": "f57",
+      "claim": "고등어를 잡는 선단과 이를 사 수출하는 중도매인들이 값이 오른 덕을 보고 있다",
+      "claim_vi": "Người hưởng lợi: đội tàu và thương lái xuất khẩu.",
+      "value": "",
+      "unit": "",
+      "as_of": "2026",
+      "source": {
+        "outlet": "위드카뉴스",
+        "title": "“우리가 안 먹던 이 생선인데”…1kg 경매값 48% 뛰자 부산 선단들 ‘싱글벙글’",
+        "url": "https://car.withnews.kr/economy/mackerel-africa-feed-to-food",
+        "published": "2026-12-06",
+        "quote": "고등어를 잡는 선단과, 부산공동어시장 경매에서 이를 사 수출하는 중도매인들이 값이 오른 덕을 보고 있다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f58",
+      "claim": "이집트가 사들인 한국산 냉동 고등어는 2024년 110만 달러에서 2025년 230만 달러로 늘었다",
+      "claim_vi": "Ai Cập nhập cá thu đông lạnh Hàn: 1.1 -> 2.3 triệu USD (2024->2025).",
+      "value": "230",
+      "unit": "만 달러",
+      "as_of": "2025",
+      "source": {
+        "outlet": "위드카뉴스",
+        "title": "“우리가 안 먹던 이 생선인데”…1kg 경매값 48% 뛰자 부산 선단들 ‘싱글벙글’",
+        "url": "https://car.withnews.kr/economy/mackerel-africa-feed-to-food",
+        "published": "2026-12-06",
+        "quote": "이집트가 사들인 한국산 냉동 고등어는 2024년 110만 달러에서 지난해 230만 달러로 늘었다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f59",
+      "claim": "300~400g대 작은 고등어 네 마리를 6900원에 파는 '국민 실속 고등어'가 두 마리 9900원 대형어 대신 나왔다",
+      "claim_vi": "'Cá thu tiết kiệm': 4 con 300-400g giá 6,900원 (có trợ giá), thay cho 2 con to 9,900원.",
+      "value": "6900",
+      "unit": "원",
+      "as_of": "2026",
+      "source": {
+        "outlet": "뉴스토마토",
+        "title": "(토마토칼럼)국민 고등어의 변신",
+        "url": "https://newstomato.com/ReadNews.aspx?no=1295722",
+        "published": "2026-03-27",
+        "quote": "국민 실속 고등어는 300~400g대의 소형 고등어를 대량 공급하는 방식으로 씨알은 다소 작지만 네 마리로 구성한 6900원(해수 지원 할인가)의 고등어다. 두 마리에 9900원 하던 대형어 대신 네 마리의 6000원대 실속형 매대에는 손길이 끊이지 않았다."
+      },
+      "confidence": "high",
+      "note": "Giá có trợ giá của 해수부."
+    },
+    {
+      "id": "f60",
+      "claim": "해수부 직원 블라인드 테스트에서 작은 고등어도 맛 차이가 없다는 반응이 나왔다",
+      "claim_vi": "Thử mù của nhân viên 해수부: cá nhỏ ăn không khác vị.",
+      "value": "",
+      "unit": "",
+      "as_of": "2026",
+      "source": {
+        "outlet": "뉴스토마토",
+        "title": "(토마토칼럼)국민 고등어의 변신",
+        "url": "https://newstomato.com/ReadNews.aspx?no=1295722",
+        "published": "2026-03-27",
+        "quote": "\"작아서 걱정했는데 막상 먹어보니 맛 차이가 없다\"는 해수부 직원들의 블라인드 테스트를 현장에 반영한 결과다."
+      },
+      "confidence": "medium",
+      "note": "Thử nghiệm nội bộ của bộ, không phải nghiên cứu độc lập."
+    },
+    {
+      "id": "f61",
+      "claim": "정부는 고등어를 23가지 물가 특별 관리 품목에 포함시켰다",
+      "claim_vi": "Chính phủ đưa cá thu vào 23 mặt hàng quản lý giá đặc biệt.",
+      "value": "23",
+      "unit": "가지",
+      "as_of": "2026",
+      "source": {
+        "outlet": "뉴스토마토",
+        "title": "(토마토칼럼)국민 고등어의 변신",
+        "url": "https://newstomato.com/ReadNews.aspx?no=1295722",
+        "published": "2026-03-27",
+        "quote": "구윤철 부총리 겸 재정경제부 장관은 '비상경제 대응 방안'을 통해 돼지고기, 계란, 쌀 등 23가지 물가 특별 관리 품목에 고등어를 포함시켰다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f62",
+      "claim": "수산물 평균 유통비용은 63.5%에 이른다",
+      "claim_vi": "Chi phí lưu thông hải sản TB 63.5% giá bán; chuỗi 6 khâu.",
+      "value": "63.5",
+      "unit": "%",
+      "as_of": "2025",
+      "source": {
+        "outlet": "뉴스토마토",
+        "title": "수산물 '유통단계' 줄이고 '신선도' 높인다",
+        "url": "https://newstomato.com/ReadNews.aspx?no=1280377",
+        "published": "2025-11-04",
+        "quote": "해양수산부는 4일 높은 유통비용(평균 63.5%)과 잦은 가격 변동성 문제를 해소하기 위해 이 같은 내용의 '수산물 유통구조 개선방안'을 발표했습니다."
+      },
+      "confidence": "high",
+      "note": "Tất cả hải sản, không riêng cá thu."
+    },
+    {
+      "id": "f63",
+      "claim": "현행 수산물 유통은 생산자→산지 위판장→산지 중도매인→소비지 도매시장→소비지 중도매인→소매상의 6단계다",
+      "claim_vi": "Chuỗi 6 khâu: ngư dân -> chợ đấu cảng -> thương lái cảng -> chợ đầu mối -> thương lái tiêu thụ -> bán lẻ.",
+      "value": "6",
+      "unit": "단계",
+      "as_of": "2025",
+      "source": {
+        "outlet": "뉴스토마토",
+        "title": "수산물 '유통단계' 줄이고 '신선도' 높인다",
+        "url": "https://newstomato.com/ReadNews.aspx?no=1280377",
+        "published": "2025-11-04",
+        "quote": "현행 수산물 유통 경로는 '생산자(어업인)→산지 위판장→산지 중도매인→소비지 도매시장→소비지 중도매인→소매상'으로 6단계를 거칩니다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f64",
+      "claim": "수산대전 기간 고등어는 1인당 1만원 한도에서 30%에서 60%까지 할인된다",
+      "claim_vi": "Đợt 수산대전: cá thu giảm 30-60%, trần 10,000원/người.",
+      "value": "60",
+      "unit": "%",
+      "as_of": "2026-01",
+      "source": {
+        "outlet": "경북매일",
+        "title": "한 마리 5000원 ‘金고등어’···최대 60% 할인에 장바구니 숨통",
+        "url": "https://kbmaeil.com/article/20260108500214",
+        "published": "2026-01-08",
+        "quote": "행사 기간 고등어는 1인당 1만원 한도 내에서 30%에서 60%까지 할인된 가격에 판매된다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f65",
+      "claim": "60대 시민은 고등어가 원래 부담 없는 반찬이었는데 요즘은 가격이 너무 올라 선뜻 사기 어려웠다고 말했다",
+      "claim_vi": "Người 60+ ở Pohang: cá thu vốn là món rẻ, nay khó mua.",
+      "value": "60",
+      "unit": "대",
+      "as_of": "2026-01",
+      "source": {
+        "outlet": "경북매일",
+        "title": "한 마리 5000원 ‘金고등어’···최대 60% 할인에 장바구니 숨통",
+        "url": "https://kbmaeil.com/article/20260108500214",
+        "published": "2026-01-08",
+        "quote": "시민 박모씨(60대)는 “고등어는 원래 부담 없이 먹던 반찬거리였는데 요즘은 가격이 너무 올라서 선뜻 사기 어려웠다”며 “할인 행사를 한다고 해서 오랜만에 구매했다”고 말했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f66",
+      "claim": "전체 길이 21cm 이하 고등어는 잡을 수 없다(금지체장)",
+      "claim_vi": "Cấm đánh bắt cá thu dài ≤21cm.",
+      "value": "21",
+      "unit": "cm",
+      "as_of": "2019",
+      "source": {
+        "outlet": "데일리안",
+        "title": "4월부터 고등어-살오징어 못잡는다...“어족 자원 보호”",
+        "url": "https://m.dailian.co.kr/news/view/783853",
+        "published": "2019-03-31",
+        "quote": "이에 따라 전체 길이 21cm 이하의 고등어와 '외투장'(오징어의 눈과 다리 부분을 제외한 종모양까지 길이)이 12cm 이하인 살오징어는 잡을 수 없다."
+      },
+      "confidence": "medium",
+      "note": "Văn bản luật hiện hành có ngoại lệ: được phép nếu cá ≤21cm dưới 20% mẻ lưới (chưa mở được trang luật - nói 'có ngoại lệ' không kèm số)."
+    },
+    {
+      "id": "f67",
+      "claim": "고등어 금어기는 매년 4월 1일부터 6월 30일 사이 한 달이다",
+      "claim_vi": "Mùa cấm bắt cá thu: một tháng trong khoảng 1/4-30/6.",
+      "value": "30",
+      "unit": "일",
+      "as_of": "2023",
+      "source": {
+        "outlet": "대한민국 정책브리핑(해양수산부)",
+        "title": "감성돔·고등어·주꾸미, 5월부터 금어기 시작",
+        "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156565450",
+        "published": "2023-05-01",
+        "quote": "「수산자원관리법」은 고등어의 금어기를 매년 4월 1일부터 6월 30일까지의 기간 중 한 달을 해양수산부 장관이 정하여 고시하도록 규정하고 있다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f68",
+      "claim": "2025년 7월까지 누적 중·대형어 비중은 3.6%로 작년(17%)이나 평년(16.2%)의 5분의 1 수준이었다",
+      "claim_vi": "Đến 7/2025, tỷ lệ cá vừa-lớn chỉ 3.6% (năm trước 17%, bình niên 16.2%).",
+      "value": "3.6",
+      "unit": "%",
+      "as_of": "2025",
+      "source": {
+        "outlet": "위드카뉴스",
+        "title": "풍년인 줄 알았는데 \"이 돈 주곤 못 먹어\"… '국민 반찬' 배신에 서민들 '울상'",
+        "url": "https://car.withnews.kr/?p=90976",
+        "published": "2025-08-22",
+        "quote": "가격 상승의 핵심 원인은 중·대형 고등어의 급감이다. 올해 7월까지 누적 중·대형어 비중은 3.6%에 불과해, 작년(17%)이나 평년(16.2%)의 5분의 1 수준으로 떨어졌다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f69",
+      "claim": "7월 고등어 생산량은 2만 3,052톤으로 작년 같은 달보다 94.5% 증가했다",
+      "claim_vi": "Tháng 7/2025 sản lượng 23,052t, +94.5% - được mùa mà giá vẫn tăng.",
+      "value": "94.5",
+      "unit": "%",
+      "as_of": "2025-07",
+      "source": {
+        "outlet": "위드카뉴스",
+        "title": "풍년인 줄 알았는데 \"이 돈 주곤 못 먹어\"… '국민 반찬' 배신에 서민들 '울상'",
+        "url": "https://car.withnews.kr/?p=90976",
+        "published": "2025-08-22",
+        "quote": "한국해양수산개발원(KMI) 수산업관측센터의 자료를 보면, 7월 고등어 생산량은 2만 3,052톤으로 작년 같은 달보다 94.5%나 증가했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f70",
+      "claim": "정부는 수입산 고등어 1만 톤에 할당관세를 도입했다",
+      "claim_vi": "Chính phủ áp thuế hạn ngạch ưu đãi cho 10,000t cá thu nhập.",
+      "value": "10000",
+      "unit": "톤",
+      "as_of": "2025",
+      "source": {
+        "outlet": "위드카뉴스",
+        "title": "풍년인 줄 알았는데 \"이 돈 주곤 못 먹어\"… '국민 반찬' 배신에 서민들 '울상'",
+        "url": "https://car.withnews.kr/?p=90976",
+        "published": "2025-08-22",
+        "quote": "이에 정부는 고등어 등 대중성 어종의 수급 안정을 위해 비축수산물 1,100톤을 추가 방출하고, 수입산 고등어 1만 톤에 할당관세를 도입했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f71",
+      "claim": "냉장 고등어 산지 가격은 ㎏당 6591원으로 1년 새 100% 넘게 올랐다",
+      "claim_vi": "10/2025 giá cá thu ướp lạnh tại cảng 6,591원/kg, tăng hơn gấp đôi.",
+      "value": "6591",
+      "unit": "원/kg",
+      "as_of": "2025-10",
+      "source": {
+        "outlet": "세계일보",
+        "title": "삼겹살보다 비싼 ‘이 생선’, 1년새 두 배 ‘껑충’…무슨 일이?",
+        "url": "https://www.segye.com/newsView/20251114504437",
+        "published": "2025-11-14",
+        "quote": "지난달 냉장 고등어 산지 가격은 ㎏당 6591원으로, 1년 새 100% 넘게 상승했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f72",
+      "claim": "한 해양환경 전문가는 수온이 1도 오르면 어류 분포 범위가 수백㎞ 이동한다는 것이 여러 연구로 입증됐다고 말했다",
+      "claim_vi": "Một chuyên gia (giấu tên): nước ấm 1 độ, vùng phân bố cá dịch chuyển hàng trăm km.",
+      "value": "1",
+      "unit": "도",
+      "as_of": "2025",
+      "source": {
+        "outlet": "세계일보",
+        "title": "삼겹살보다 비싼 ‘이 생선’, 1년새 두 배 ‘껑충’…무슨 일이?",
+        "url": "https://www.segye.com/newsView/20251114504437",
+        "published": "2025-11-14",
+        "quote": "이어 “수온이 1도 오르면 어류의 분포 범위가 수백㎞ 이동하는 것은 이미 여러 연구로 입증된 사실”이라며 “고등어가 사라진 게 아닌 우리 바다를 떠난 것”이라고 설명했다."
+      },
+      "confidence": "medium",
+      "note": "Lời '한 해양환경 전문가' giấu tên (세계일보 2025-11-14). Trong kịch bản nói '한 전문가는'; không đưa số này lên màn hình như số liệu."
+    },
+    {
+      "id": "f73",
+      "claim": "국산 신선 냉장 대자 고등어 2025년 연평균 가격은 한 마리 4천689원으로 재작년보다 16.9% 올랐다",
+      "claim_vi": "Giá TB năm 2025 cá thu nội tươi (lớn): 4,689원/con, +16.9%.",
+      "value": "4689",
+      "unit": "원",
+      "as_of": "2025",
+      "source": {
+        "outlet": "YTN",
+        "title": "수입산 고등어 한 손 1만 원 넘어...지난해 12월 수산물 물가 6.2% 상승",
+        "url": "https://www.ytn.co.kr/_ln/0102_202601011013598830",
+        "published": "2026-01-01",
+        "quote": "국산 신선 냉장 대자 고등어는 지난달 평균 소매가격이 한 마리당 4천478원으로 한 달 전보다 소폭 낮아졌지만 지난해 연평균 가격은 4천689원으로 재작년보다 16.9% 상승했습니다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f74",
+      "claim": "2019년 조사에서 가장 좋아하는 수산물은 고등어가 12.3%로 1위였다",
+      "claim_vi": "KMI 2019: cá thu đứng đầu (12.3%).",
+      "value": "12.3",
+      "unit": "%",
+      "as_of": "2019",
+      "source": {
+        "outlet": "이투데이",
+        "title": "우리 국민이 가장 좋아하는 수산물은 '고등어'",
+        "url": "https://www.etoday.co.kr/news/view/1746967",
+        "published": "2019-04-19",
+        "quote": "19일 한국해양수산개발원(KMI)이 발표한 2019 해양수산 국민인식조사에 따르면 가장 좋아하는 수산물은 고등어가 12.3%로 1위를 기록했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f75",
+      "claim": "2013년 롯데마트에서 국산 고등어 판매는 22.3% 줄었다",
+      "claim_vi": "2013, Lotte Mart: doanh số cá thu nội -22.3% (cùng nguồn f48).",
+      "value": "22.3",
+      "unit": "%",
+      "as_of": "2013",
+      "source": {
+        "outlet": "세계일보",
+        "title": "늘어나는 수산물 수입… 어민만 '골병'",
+        "url": "https://www.segye.com/newsView/20131021005496",
+        "published": "2013-10-21",
+        "quote": "고등어도 국내산은 -22.3% 감소했지만 외국산(노르웨이)은 21.0% 증가했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f76",
+      "claim": "2025년 생산량에서 국내 소비량을 빼도 약 6만2천 톤이 남는다",
+      "claim_vi": "Sản lượng 2025 trừ tiêu thụ nội địa vẫn dư ~62,120t.",
+      "value": "62120",
+      "unit": "톤",
+      "as_of": "2025",
+      "source": {
+        "outlet": "세계일보",
+        "title": "국민생선 고등어, 노르웨이산은 밥상에 국내산은 아프리카로…왜?",
+        "url": "https://www.segye.com/newsView/20260905500116",
+        "published": "2026-09-06"
+      },
+      "derived": {
+        "from": [
+          "f01",
+          "f02"
+        ],
+        "calc": "219919-157799"
+      },
+      "confidence": "high",
+      "note": "Tự tính, cùng nguồn KMI."
+    },
+    {
+      "id": "f77",
+      "claim": "2025년 들여온 노르웨이산 고등어는 약 6만6700톤이다",
+      "claim_vi": "Lượng cá thu Na Uy nhập năm 2025 ~66,682t.",
+      "value": "66682",
+      "unit": "톤",
+      "as_of": "2025",
+      "source": {
+        "outlet": "세계일보",
+        "title": "국민생선 고등어, 노르웨이산은 밥상에 국내산은 아프리카로…왜?",
+        "url": "https://www.segye.com/newsView/20260905500116",
+        "published": "2026-09-06"
+      },
+      "derived": {
+        "from": [
+          "f03",
+          "f04"
+        ],
+        "calc": "82835*80.5/100"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f78",
+      "claim": "2025년 국내에서 먹은 고등어 열에 넷 이상(약 42%)이 노르웨이산이다",
+      "claim_vi": "~42% cá thu ăn ở Hàn năm 2025 là hàng Na Uy.",
+      "value": "42.26",
+      "unit": "%",
+      "as_of": "2025",
+      "source": {
+        "outlet": "세계일보",
+        "title": "국민생선 고등어, 노르웨이산은 밥상에 국내산은 아프리카로…왜?",
+        "url": "https://www.segye.com/newsView/20260905500116",
+        "published": "2026-09-06"
+      },
+      "derived": {
+        "from": [
+          "f02",
+          "f03",
+          "f04"
+        ],
+        "calc": "82835*80.5/100/157799*100"
+      },
+      "confidence": "medium",
+      "note": "Tự tính, giả định toàn bộ hàng nhập được tiêu thụ trong năm; báo 경향 nói 'khoảng một nửa'."
+    },
+    {
+      "id": "f79",
+      "claim": "2025년 고등어 수출은 하루 약 397톤꼴이다",
+      "claim_vi": "Xuất khẩu 2025 ~397 tấn mỗi ngày.",
+      "value": "397.1",
+      "unit": "톤/일",
+      "as_of": "2025",
+      "source": {
+        "outlet": "세계일보",
+        "title": "국민생선 고등어, 노르웨이산은 밥상에 국내산은 아프리카로…왜?",
+        "url": "https://www.segye.com/newsView/20260905500116",
+        "published": "2026-09-06"
+      },
+      "derived": {
+        "from": [
+          "f02"
+        ],
+        "calc": "144954/365"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f80",
+      "claim": "큰 고등어 기준 한국인은 하루 약 96만 마리를 먹는 셈이다",
+      "claim_vi": "Quy đổi: ~959 nghìn con cá thu to mỗi ngày.",
+      "value": "958904",
+      "unit": "마리/일",
+      "as_of": "2025",
+      "source": {
+        "outlet": "세계일보",
+        "title": "국민생선 고등어, 노르웨이산은 밥상에 국내산은 아프리카로…왜?",
+        "url": "https://www.segye.com/newsView/20260905500116",
+        "published": "2026-09-06"
+      },
+      "derived": {
+        "from": [
+          "f09"
+        ],
+        "calc": "350000000/365"
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "f81",
+      "claim": "같은 염장 고등어 한 손인데 수입산이 국산보다 약 1.75배 비싸다",
+      "claim_vi": "Cùng một 손 cá muối, hàng nhập đắt gấp ~1.75 lần hàng nội (6/2026).",
+      "value": "1.752",
+      "unit": "배",
+      "as_of": "2026-06",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "수입 고등어값, 국산보다 비싸졌다",
+        "url": "https://www.heraldk.com/article/2026062218304678888",
+        "published": "2026-06-22"
+      },
+      "derived": {
+        "from": [
+          "f37"
+        ],
+        "calc": "10905/6223"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f82",
+      "claim": "냉동 고등어 1㎏ 도매값은 수입산이 국산의 딱 2배다",
+      "claim_vi": "Giá bán buôn kg: hàng nhập đúng gấp 2 hàng nội (6/2026).",
+      "value": "2",
+      "unit": "배",
+      "as_of": "2026-06",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "수입 고등어값, 국산보다 비싸졌다",
+        "url": "https://www.heraldk.com/article/2026062218304678888",
+        "published": "2026-06-22"
+      },
+      "derived": {
+        "from": [
+          "f34",
+          "f35"
+        ],
+        "calc": "8810/4405"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f83",
+      "claim": "마트 고등어 무게는 2000년대의 약 3분의 2(66.7%)로 줄었다",
+      "claim_vi": "Cá thu ở siêu thị chỉ còn ~2/3 trọng lượng thập niên 2000.",
+      "value": "66.7",
+      "unit": "%",
+      "as_of": "2015",
+      "source": {
+        "outlet": "경향신문",
+        "title": "고등어 값이 천정부지로 치솟는 까닭은?",
+        "url": "https://www.khan.co.kr/article/201505270725471",
+        "published": "2015-05-27"
+      },
+      "derived": {
+        "from": [
+          "f46"
+        ],
+        "calc": "300/450*100"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f84",
+      "claim": "2025년 12월 부산공동어시장 위판 고등어 중 300g 이상은 0.7%로, 1000마리로 치면 7마리꼴이다",
+      "claim_vi": "Quy đổi minh họa: 0.7% (tỷ trọng 위판) ~ '7 con trên 1000' - chỉ là '꼴', không phải số đếm thật.",
+      "value": "7",
+      "unit": "마리",
+      "as_of": "2025-12",
+      "source": {
+        "outlet": "헤럴드경제",
+        "title": "“8000원→1만5천원” 무서워서 못 먹겠다…만만한 국민생선, 갑자기 ‘금값’된 이유 [지구, 뭐래?]",
+        "url": "https://v.daum.net/v/20260710223157271",
+        "published": "2026-07-10"
+      },
+      "derived": {
+        "from": [
+          "f13"
+        ],
+        "calc": "0.7/100*1000"
+      },
+      "confidence": "low",
+      "note": "Nguồn (헤럴드경제 2026-07-10) cho 0.7% là tỷ trọng 위판, không nói theo con hay theo khối lượng. Trên màn hình giữ '꼴' hoặc '0.7%'; không nói như số con chính xác."
+    },
+    {
+      "id": "f85",
+      "claim": "2025년 잡은 고등어 셋 중 둘(약 65.9%)은 수출됐다",
+      "claim_vi": "~2/3 sản lượng cá thu 2025 được xuất khẩu.",
+      "value": "65.91",
+      "unit": "%",
+      "as_of": "2025",
+      "source": {
+        "outlet": "세계일보",
+        "title": "국민생선 고등어, 노르웨이산은 밥상에 국내산은 아프리카로…왜?",
+        "url": "https://www.segye.com/newsView/20260905500116",
+        "published": "2026-09-06"
+      },
+      "derived": {
+        "from": [
+          "f01",
+          "f02"
+        ],
+        "calc": "144954/219919*100"
+      },
+      "confidence": "high",
+      "note": "Tự tính; xuất khẩu có thể gồm tồn kho năm trước."
+    }
+  ],
+  "controversies": [
+    {
+      "topic": "중간 유통업자 장난·담합 때문에 비싸다",
+      "what_viewers_believe": "KBS 2026.01.05 (7.7만 view) top: '업자들이 담합해서 비싸지는거임' (425 like), '중간업자들이 가격 조작질', '노르웨이 어획량 줄인다는 것도 말장난'. Video 2019 (256만 view): '고생은 어부가 하고 돈은 중간상인이'.",
+      "fact_ids": [
+        "f62",
+        "f63",
+        "f28",
+        "f27",
+        "f34",
+        "f35"
+      ],
+      "handle": "Công nhận phí lưu thông hải sản cao (TB 63.5%, chuỗi 6 khâu - 해수부 tự thừa nhận và đang rút xuống 4). Nhưng đợt tăng giá 2026 có nguyên nhân thật: Na Uy cắt quota 52%, sản lượng Na Uy -46.3%; không có bằng chứng 담합 trong nguồn đã đọc - không khẳng định."
+    },
+    {
+      "topic": "싼 건 수출하고 비싼 건 수입한다 - 수출 막아라",
+      "what_viewers_believe": "SBS 2024 (9만 view): '싼 고등어는 수출하고 비싼 고등어는 수입하고' (55 like), '국산은 후진국에 수출하고 자국민은 수입을 먹는다?', '고등어 수출하지 마라'. KBS: '수출 중단 시켜', '작은 고등어라도 팔면 사먹지'.",
+      "fact_ids": [
+        "f06",
+        "f13",
+        "f14",
+        "f54",
+        "f56",
+        "f85",
+        "f59"
+      ],
+      "handle": "Đúng một nửa: cá xuất là cá nhỏ người Hàn không mua (trước kia bán làm thức ăn chăn nuôi 2-3만원/thùng). Cấm xuất không làm cá to xuất hiện. Nhưng nhận xét 'cứ bán cá nhỏ cho tôi' có lý: 2026 đã có '국민 실속 고등어' 4 con 6,900원, thử mù không khác vị."
+    },
+    {
+      "topic": "국산은 비리고 기생충, 노르웨이산이 더 맛있다",
+      "what_viewers_believe": "Video '국산 vs 노르웨이산' 2019 (256만 view): 'cá nội bụng đầy ký sinh trùng' (875 like), 'thà ăn Na Uy cho đến khi người đánh bắt/phân phối tỉnh ra'; nhưng top 1 (1,400 like): 'cá nội đánh trong ngày ngon hơn hẳn, vấn đề là quản lý lưu thông'.",
+      "fact_ids": [
+        "f52",
+        "f53",
+        "f37",
+        "f63"
+      ],
+      "handle": "Khác biệt chủ yếu ở cỡ cá và khâu xử lý lạnh (Na Uy: bơm lên tàu, nước -2 độ, phân 5 cỡ, cấp đông ngay - nguồn quảng bá của Na Uy), không phải biển Hàn bẩn. Không có số liệu về ký sinh trùng trong nguồn đã đọc - không nói tỷ lệ."
+    },
+    {
+      "topic": "어린 고등어(망치·새끼)까지 잡아 씨를 말린다",
+      "what_viewers_believe": "SBS 2024: '총알 오징어처럼 덜 자란 새끼를 먹어서 씨를 말리더니', '30cm 이하는 방류해줘야', '대자 이외는 잡지 못하게 하라'.",
+      "fact_ids": [
+        "f66",
+        "f67",
+        "f47",
+        "f13"
+      ],
+      "handle": "Có quy định: cấm ≤21cm (có ngoại lệ tỷ lệ trong mẻ lưới), cấm bắt 1 tháng trong 4-6. Báo 2015 có kể 'đánh bắt cá non' là một nguyên nhân bên cạnh nhiệt độ nước - nói ngắn, có hedge."
+    },
+    {
+      "topic": "원산지 못 믿겠다 / 국산은 방사능 걱정",
+      "what_viewers_believe": "Bình luận: 'biển Na Uy chắc sạch hơn biển mình'. Khảo sát: chỉ 45.9% tin nhãn xuất xứ. Năm 2013 (rò rỉ Fukushima) người mua chuyển sang cá Na Uy.",
+      "fact_ids": [
+        "f50",
+        "f48",
+        "f75"
+      ],
+      "handle": "Một câu: lo ngại an toàn đã đẩy người mua sang hàng Na Uy từ 2013 (Lotte Mart: nội -22.3%, Na Uy +21.0%), nhưng đợt 2025-26 là chuyện cỡ cá và quota, không phải an toàn. Khuyên đọc nhãn xuất xứ."
+    }
+  ],
+  "viewer_beliefs_note": "Đã đọc top comment (yt-dlp, sắp theo like) của 4 video: '국산 고등어 VS 노르웨이산 고등어, 예상 뒤엎는 결과' (2019-08-21, ~256만 view); '✅노르웨이산 고등어가 한국 식탁을 장악한 이유!? [상식백과사전]' (2024-01-12, ~43만); 'SBS 아프리카서 고등어 쓸어간다…한국산 작아도 인기 이유' (2024-03-04, ~9만); 'KBS [잇슈#태그] 노르웨이산 고등어도 1만 원 훌쩍…왜 한국만 비쌀까' (2026-01-04, ~7.7만). Chủ đề lặp lại: Na Uy ngon/béo/ít tanh hơn; cá nội ký sinh trùng, xử lý kém; trách trung gian/담합; 'xuất cá rẻ, nhập cá đắt'; đánh bắt cá non; 'giá đắt rồi mà Na Uy vẫn mua?'. Không mở được bình luận Naver.",
+  "seasonal_hook": "Tháng 12/2026: 29/11 aT công bố một 손 cá thu nhập gần 12,000원 (+45.7% so với bình niên), cá nội 4,801원/con; 6/12 tin chợ cá Busan giá đấu cá thu +48% nhờ châu Phi. Mùa đông là mùa cá thu béo và mùa mâm cơm nhà; Na Uy dự kiến tiếp tục giảm cung năm sau - người xem đang thấy giá trên sạp."
+}

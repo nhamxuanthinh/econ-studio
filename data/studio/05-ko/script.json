@@ -1,0 +1,2007 @@
+{
+ "format": "single",
+ "coined_term": "씨알 가뭄",
+ "characters": [
+  {
+   "id": "youngsoon",
+   "name": "최영순 할머니",
+   "fictional": true,
+   "age": 73,
+   "look": "đồ vẽ: bà cụ Hàn 73 tuổi ở Daegu, tóc bạc uốn xoăn ngắn, áo len cardigan màu tím nhạt, áo trong cổ lọ màu kem, quần vải xám, khăn len đỏ đô quàng cổ, kéo xe đi chợ vải hoa"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s01",
+   "kind": "hook",
+   "chapter": "남는데 노르웨이산 고등어",
+   "lines": [
+    {
+     "id": "s01-01",
+     "text": "마트 생선 코너, 수입 간고등어 한 손에 1만 1,844원이 찍힙니다.",
+     "tts": "마트 생선 코너, 수입 간고등어 한 손에 만 천팔백사십사 원이 찍힙니다.",
+     "vi": "Quầy cá siêu thị, một 손 cá thu muối nhập khẩu hiện giá 11,844 won.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s01-02",
+     "text": "등 푸른 두 마리가 비닐 속에서 반짝이죠.",
+     "vi": "Hai con lưng xanh lấp lánh trong túi ni lông.",
+     "facts": []
+    },
+    {
+     "id": "s01-03",
+     "text": "여러분도 한 번쯤 들었다 놓으신 적 있으실 겁니다.",
+     "vi": "Hẳn quý vị cũng từng cầm lên rồi đặt xuống.",
+     "facts": []
+    },
+    {
+     "id": "s01-04",
+     "text": "그런데 작년 우리 바다에선 고등어가 22만 톤쯤 잡혔어요.",
+     "tts": "그런데 작년 우리 바다에선 고등어가 이십이만 톤쯤 잡혔어요.",
+     "vi": "Thế mà năm ngoái biển nước mình đánh được khoảng 220 nghìn tấn cá thu.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s01-05",
+     "text": "우리가 다 먹고도 남을 만큼이었죠.",
+     "vi": "Nhiều đến mức chúng ta ăn hết vẫn còn dư.",
+     "facts": [
+      "f76"
+     ]
+    },
+    {
+     "id": "s01-06",
+     "text": "그런데 우리 밥상 고등어는 열에 넷 넘게 노르웨이산입니다.",
+     "vi": "Vậy mà cứ 10 con cá thu trên bàn ăn thì hơn 4 con là hàng Na Uy.",
+     "facts": [
+      "f78"
+     ]
+    },
+    {
+     "id": "s01-07",
+     "text": "남는데, 왜 바다 건너온 고등어를 먹는 걸까요?",
+     "vi": "Dư thừa mà sao lại ăn cá thu vượt biển sang?",
+     "facts": []
+    },
+    {
+     "id": "s01-08",
+     "text": "시장에서 이런 말씀 하시는 분들이 늘었습니다.",
+     "vi": "Ngoài chợ ngày càng nhiều người nói thế này.",
+     "facts": []
+    },
+    {
+     "id": "s01-09",
+     "text": "\"이제 노르웨이산 안 사요. 너무 올랐어.\"",
+     "vi": "\"Giờ tôi không mua hàng Na Uy nữa. Lên giá quá.\"",
+     "facts": []
+    },
+    {
+     "id": "s01-10",
+     "text": "그럼 우리 바다에 고등어가 모자라서일까요? 아닙니다.",
+     "vi": "Vậy là do biển mình thiếu cá thu? Không phải.",
+     "facts": []
+    },
+    {
+     "id": "s01-11",
+     "text": "흔히들 노르웨이산이 더 기름져서 그렇다고 하시죠.",
+     "vi": "Người ta hay nói là vì cá Na Uy béo hơn.",
+     "facts": []
+    },
+    {
+     "id": "s01-12",
+     "text": "맞는 말이에요. 그런데 절반만 맞습니다.",
+     "vi": "Đúng. Nhưng chỉ đúng một nửa.",
+     "facts": []
+    },
+    {
+     "id": "s01-13",
+     "text": "남은 절반은 고등어의 '크기'에 숨어 있거든요.",
+     "vi": "Nửa còn lại nằm ở 'kích cỡ' con cá.",
+     "facts": []
+    },
+    {
+     "id": "s01-14",
+     "text": "작은 고등어가 어느 나라 밥상으로 가는지,",
+     "vi": "Cá thu nhỏ đi đến bàn ăn nước nào,",
+     "facts": []
+    },
+    {
+     "id": "s01-15",
+     "text": "노르웨이가 왜 갑자기 고등어를 절반으로 줄였는지,",
+     "vi": "vì sao Na Uy bỗng cắt cá thu xuống một nửa,",
+     "facts": []
+    },
+    {
+     "id": "s01-16",
+     "text": "그리고 올해 값이 거꾸로 뒤집힌 사연까지 짚어보겠습니다.",
+     "vi": "và cả chuyện năm nay giá đảo ngược - hôm nay ta lần lượt xem.",
+     "facts": []
+    },
+    {
+     "id": "s01-17",
+     "text": "끝에선 댁의 고등어 포장, 딱 두 군데만 보고 고르는 법도 알려 드릴게요.",
+     "vi": "Cuối video sẽ chỉ cách chọn cá thu chỉ nhờ nhìn đúng hai chỗ trên bao bì.",
+     "facts": []
+    },
+    {
+     "id": "s01-18",
+     "text": "연탄불 석쇠 위에서 고등어 기름이 지글지글 떨어지던 저녁, 기억하시죠?",
+     "vi": "Còn nhớ những buổi tối mỡ cá thu nhỏ xèo xèo trên vỉ than tổ ong?",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "context",
+   "chapter": "이상한 일 세 가지",
+   "lines": [
+    {
+     "id": "s02-01",
+     "text": "먼저 이상한 일 세 가지부터 보시죠.",
+     "vi": "Trước hết hãy xem ba chuyện lạ.",
+     "facts": []
+    },
+    {
+     "id": "s02-02",
+     "text": "첫 번째, 풍년인데 값이 올랐습니다.",
+     "vi": "Thứ nhất: được mùa mà giá lại tăng.",
+     "facts": []
+    },
+    {
+     "id": "s02-03",
+     "text": "작년 우리 고등어 생산량은 그 전해보다 62.5% 늘었어요.",
+     "tts": "작년 우리 고등어 생산량은 그 전해보다 육십이 점 오 퍼센트 늘었어요.",
+     "vi": "Sản lượng cá thu năm ngoái tăng 62.5% so với năm trước.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s02-04",
+     "text": "한여름 7월 한 달만 보면, 거의 두 배로 잡혔고요.",
+     "tts": "한여름 칠 월 한 달만 보면, 거의 두 배로 잡혔고요.",
+     "vi": "Riêng tháng 7, bắt được gần gấp đôi.",
+     "facts": [
+      "f69"
+     ]
+    },
+    {
+     "id": "s02-05",
+     "text": "우리가 먹은 양은 수입까지 합쳐 16만 톤쯤이었어요.",
+     "tts": "우리가 먹은 양은 수입까지 합쳐 십육만 톤쯤이었어요.",
+     "vi": "Lượng chúng ta ăn, tính cả hàng nhập, khoảng 160 nghìn tấn.",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s02-06",
+     "text": "단순 비교하면, 생산이 6만 2천 톤쯤 더 많았던 셈이죠.",
+     "tts": "단순 비교하면, 생산이 육만 이천 톤쯤 더 많았던 셈이죠.",
+     "vi": "So sánh đơn giản thì sản lượng nhiều hơn khoảng 62 nghìn tấn.",
+     "facts": [
+      "f76"
+     ]
+    },
+    {
+     "id": "s02-07",
+     "text": "그런데 국산 간고등어 평균 소매가는 오히려 6,431원으로 올랐습니다.",
+     "tts": "그런데 국산 간고등어 평균 소매가는 오히려 육천사백삼십일 원으로 올랐습니다.",
+     "vi": "Vậy mà giá bán lẻ TB cá thu muối nội lại tăng lên 6,431 won.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s02-08",
+     "text": "1년 새 32.4%나 뛴 거예요.",
+     "tts": "일 년 새 삼십이 점 사 퍼센트나 뛴 거예요.",
+     "vi": "Tăng 32.4% chỉ trong một năm.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s02-09",
+     "text": "2016년부터 2019년까지는 3천 원대였는데 말이죠.",
+     "tts": "이천십육 년부터 이천십구 년까지는 삼천 원대였는데 말이죠.",
+     "vi": "Trong khi từ 2016 đến 2019 chỉ ở mức 3 nghìn won.",
+     "facts": [
+      "f15"
+     ]
+    },
+    {
+     "id": "s02-10",
+     "text": "기사 제목이 이랬습니다.",
+     "vi": "Có bài báo đặt tít thế này.",
+     "facts": []
+    },
+    {
+     "id": "s02-11",
+     "text": "\"풍년인 줄 알았는데, 이 돈 주곤 못 먹는다.\"",
+     "vi": "\"Cứ tưởng được mùa, giá này thì chịu không ăn nổi.\"",
+     "facts": [
+      "f69"
+     ]
+    },
+    {
+     "id": "s02-12",
+     "text": "두 번째, 우리가 안 먹던 고등어가 불티나게 팔립니다.",
+     "vi": "Thứ hai: loại cá thu ta không ăn lại bán đắt như tôm tươi.",
+     "facts": []
+    },
+    {
+     "id": "s02-13",
+     "text": "올해 1월부터 7월까지 고등어 수출액이 2억 50만 달러였어요.",
+     "tts": "올해 일 월부터 칠 월까지 고등어 수출액이 이억 오십만 달러였어요.",
+     "vi": "Từ tháng 1 đến 7 năm nay, kim ngạch xuất khẩu cá thu đạt 200.5 triệu USD.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s02-14",
+     "text": "작년 같은 기간보다 196.3% 늘어난 겁니다.",
+     "tts": "작년 같은 기간보다 백구십육 점 삼 퍼센트 늘어난 겁니다.",
+     "vi": "Tăng 196.3% so với cùng kỳ năm ngoái.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s02-15",
+     "text": "작년 기준으로는 하루 약 397톤씩 배에 실려 나간 셈이에요.",
+     "tts": "작년 기준으로는 하루 약 삼백구십칠 톤씩 배에 실려 나간 셈이에요.",
+     "vi": "Tính theo năm ngoái thì mỗi ngày khoảng 397 tấn được chất lên tàu đi.",
+     "facts": [
+      "f79"
+     ]
+    },
+    {
+     "id": "s02-16",
+     "text": "작년엔 잡은 고등어 셋 중 둘이 외국으로 팔려 나갔고요.",
+     "vi": "Năm ngoái, hai phần ba số cá thu đánh được đã được bán ra nước ngoài.",
+     "facts": [
+      "f85"
+     ]
+    },
+    {
+     "id": "s02-17",
+     "text": "이 이야기, 둘째 이유에서 자세히 풀어 드리겠습니다.",
+     "vi": "Chuyện này sẽ nói kỹ ở lý do thứ hai.",
+     "facts": []
+    },
+    {
+     "id": "s02-18",
+     "text": "세 번째, 올해 처음 보는 일이 생겼습니다.",
+     "vi": "Thứ ba: năm nay xảy ra chuyện chưa từng thấy.",
+     "facts": []
+    },
+    {
+     "id": "s02-19",
+     "text": "수입 고등어가 국산보다 비싸진 거예요.",
+     "vi": "Cá thu nhập đắt hơn cá thu nội.",
+     "facts": []
+    },
+    {
+     "id": "s02-20",
+     "text": "3년 전만 해도 국산이 2천 원 가까이 더 비쌌거든요.",
+     "tts": "삼 년 전만 해도 국산이 이천 원 가까이 더 비쌌거든요.",
+     "vi": "Ba năm trước, cá nội còn đắt hơn gần 2 nghìn won.",
+     "facts": [
+      "f36"
+     ]
+    },
+    {
+     "id": "s02-21",
+     "text": "이 뒤집힘도 뒤에서 차근차근 보겠습니다.",
+     "vi": "Sự đảo ngược này cũng sẽ xem từ từ ở phía sau.",
+     "facts": []
+    },
+    {
+     "id": "s02-22",
+     "text": "고등어는 우리 국민이 가장 좋아하는 수산물 1위예요.",
+     "tts": "고등어는 우리 국민이 가장 좋아하는 수산물 일위예요.",
+     "vi": "Cá thu là hải sản được người Hàn yêu thích số 1.",
+     "facts": [
+      "f49"
+     ]
+    },
+    {
+     "id": "s02-23",
+     "text": "2024년 조사에서 14.0%가 고등어를 꼽았습니다.",
+     "tts": "이천이십사 년 조사에서 십사 퍼센트가 고등어를 꼽았습니다.",
+     "vi": "Khảo sát 2024: 14.0% chọn cá thu.",
+     "facts": [
+      "f49"
+     ]
+    },
+    {
+     "id": "s02-24",
+     "text": "큰 고등어로 치면, 우리는 한 해 3억 5천만 마리쯤 먹어요.",
+     "tts": "큰 고등어로 치면, 우리는 한 해 삼억 오천만 마리쯤 먹어요.",
+     "vi": "Tính theo cá to, mỗi năm ta ăn khoảng 350 triệu con.",
+     "facts": [
+      "f09"
+     ]
+    },
+    {
+     "id": "s02-25",
+     "text": "하루에 약 96만 마리꼴입니다.",
+     "tts": "하루에 약 구십육만 마리꼴입니다.",
+     "vi": "Khoảng 960 nghìn con mỗi ngày.",
+     "facts": [
+      "f80"
+     ]
+    },
+    {
+     "id": "s02-26",
+     "text": "이렇게 사랑받는 생선인데, 풍년에 값이 뛰고, 남는데 수입해 먹는다.",
+     "vi": "Được yêu như thế, mà được mùa thì giá tăng, dư thừa vẫn nhập về ăn.",
+     "facts": []
+    },
+    {
+     "id": "s02-27",
+     "text": "고개를 갸웃하실 겁니다.",
+     "vi": "Hẳn quý vị phải nghiêng đầu thắc mắc.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "character",
+   "chapter": "영순 할머니의 간고등어",
+   "lines": [
+    {
+     "id": "s03-01",
+     "text": "이쯤에서 한 분을 소개해 드릴게요.",
+     "vi": "Đến đây xin giới thiệu một người.",
+     "facts": []
+    },
+    {
+     "id": "s03-02",
+     "text": "대구에 사는 일흔세 살 최영순 할머니입니다.",
+     "vi": "Bà Choi Young-soon, 73 tuổi, sống ở Daegu.",
+     "facts": []
+    },
+    {
+     "id": "s03-03",
+     "text": "여러 사례를 모아 만든 가상의 인물입니다.",
+     "vi": "Đây là nhân vật hư cấu, ghép từ nhiều trường hợp.",
+     "facts": []
+    },
+    {
+     "id": "s03-04",
+     "text": "영순 할머니 어릴 적, 장날이면 어머니 손에 간고등어 한 손이 들려 있었어요.",
+     "vi": "Hồi nhỏ, cứ ngày phiên chợ là tay mẹ bà xách một 손 cá thu muối.",
+     "facts": []
+    },
+    {
+     "id": "s03-05",
+     "text": "볏짚으로 두 마리를 묶어서 들고 오셨죠.",
+     "vi": "Hai con buộc bằng rơm mang về.",
+     "facts": []
+    },
+    {
+     "id": "s03-06",
+     "text": "저녁이면 연탄불에 석쇠를 올리고,",
+     "vi": "Tối đến đặt vỉ lên lò than tổ ong,",
+     "facts": []
+    },
+    {
+     "id": "s03-07",
+     "text": "고등어 기름이 불 위로 똑똑 떨어지면, 파란 연기가 피어올랐어요.",
+     "vi": "mỡ cá nhỏ tong tong xuống lửa, khói xanh bốc lên.",
+     "facts": []
+    },
+    {
+     "id": "s03-08",
+     "text": "온 골목에 고소하고 짭짤한 냄새가 퍼졌습니다.",
+     "vi": "Mùi thơm béo mặn lan khắp con hẻm.",
+     "facts": []
+    },
+    {
+     "id": "s03-09",
+     "text": "큰 고등어 한 마리면 온 식구 밥 한 그릇씩은 너끈했죠.",
+     "vi": "Một con cá to là đủ cho cả nhà mỗi người một bát cơm.",
+     "facts": []
+    },
+    {
+     "id": "s03-10",
+     "text": "가운데 두툼한 살은 늘 아버지 몫이었고요.",
+     "vi": "Phần thịt dày giữa thân luôn dành cho bố.",
+     "facts": []
+    },
+    {
+     "id": "s03-11",
+     "text": "결혼해서는 자식들 도시락 반찬으로 고등어조림을 싸 줬습니다.",
+     "vi": "Lấy chồng rồi, bà làm cá thu kho cho con mang cơm hộp.",
+     "facts": []
+    },
+    {
+     "id": "s03-12",
+     "text": "그런데 요즘 영순 할머니에게 고민이 생겼어요.",
+     "vi": "Nhưng dạo này bà Young-soon có nỗi băn khoăn.",
+     "facts": []
+    },
+    {
+     "id": "s03-13",
+     "text": "마트에 가면 늘 사던 노르웨이산 한 손이 1만 원을 훌쩍 넘거든요.",
+     "tts": "마트에 가면 늘 사던 노르웨이산 한 손이 만 원을 훌쩍 넘거든요.",
+     "vi": "Ra siêu thị, một 손 hàng Na Uy bà vẫn mua nay vượt xa 10 nghìn won.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s03-14",
+     "text": "옆 칸 국산 고등어는 값은 싼데, 손바닥만 하게 작아 보이고요.",
+     "vi": "Cá nội ngăn bên rẻ hơn nhưng trông nhỏ bằng bàn tay.",
+     "facts": []
+    },
+    {
+     "id": "s03-15",
+     "text": "같이 장 보러 온 며느리가 그러더군요.",
+     "vi": "Con dâu đi chợ cùng nói thế này.",
+     "facts": []
+    },
+    {
+     "id": "s03-16",
+     "text": "\"어머니, 그냥 노르웨이산 사세요. 그게 살이 많아요.\"",
+     "vi": "\"Mẹ ơi, mua hàng Na Uy đi. Cá đó nhiều thịt.\"",
+     "facts": []
+    },
+    {
+     "id": "s03-17",
+     "text": "할머니는 노르웨이산을 들었다가, 가격표를 보고 내려놓았습니다.",
+     "vi": "Bà cầm hàng Na Uy lên, nhìn giá rồi đặt xuống.",
+     "facts": []
+    },
+    {
+     "id": "s03-18",
+     "text": "\"이제 노르웨이산 안 산다. 우리 바다 고등어는 다 어디 갔노?\"",
+     "vi": "\"Giờ không mua hàng Na Uy nữa. Cá thu biển mình đi đâu hết rồi?\"",
+     "facts": []
+    },
+    {
+     "id": "s03-19",
+     "text": "뉴스에선 고등어가 풍년이라는데,",
+     "vi": "Thời sự nói cá thu được mùa,",
+     "facts": []
+    },
+    {
+     "id": "s03-20",
+     "text": "정작 마트엔 큰 국산 고등어가 안 보이니 이상할 수밖에요.",
+     "vi": "mà siêu thị lại không thấy cá thu nội to, lạ là phải.",
+     "facts": []
+    },
+    {
+     "id": "s03-21",
+     "text": "영순 할머니의 이 물음, 오늘 하나씩 풀어 보겠습니다.",
+     "vi": "Câu hỏi của bà, hôm nay ta gỡ từng cái.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "term",
+   "chapter": "씨알 가뭄",
+   "lines": [
+    {
+     "id": "s04-01",
+     "text": "여기서 꼭 짚을 게 하나 있습니다.",
+     "vi": "Ở đây có một điều phải nói rõ.",
+     "facts": []
+    },
+    {
+     "id": "s04-02",
+     "text": "고등어라고 다 같은 고등어가 아니에요.",
+     "vi": "Cá thu không phải con nào cũng như nhau.",
+     "facts": []
+    },
+    {
+     "id": "s04-03",
+     "text": "해양수산부는 한 마리 300g에서 600g 정도를 중·대형 고등어로 봅니다.",
+     "tts": "해양수산부는 한 마리 삼백 그램에서 육백 그램 정도를 중대형 고등어로 봅니다.",
+     "vi": "Bộ Hải dương coi 300-600g/con là cá thu vừa-lớn.",
+     "facts": [
+      "f07"
+     ]
+    },
+    {
+     "id": "s04-04",
+     "text": "우리가 마트에서 찾는, 살 두툼한 그 고등어죠.",
+     "vi": "Chính là loại thịt dày ta tìm ở siêu thị.",
+     "facts": []
+    },
+    {
+     "id": "s04-05",
+     "text": "그런데 작년 우리 바다에서 잡은 고등어 중, 이 크기는 7.7%뿐이었어요.",
+     "tts": "그런데 작년 우리 바다에서 잡은 고등어 중, 이 크기는 칠 점 칠 퍼센트뿐이었어요.",
+     "vi": "Nhưng năm ngoái, cỡ này chỉ chiếm 7.7% số cá thu đánh được.",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s04-06",
+     "text": "작년 12월 부산공동어시장에선 300g 넘는 게 0.7%였습니다.",
+     "tts": "작년 십이 월 부산공동어시장에선 삼백 그램 넘는 게 영 점 칠 퍼센트였습니다.",
+     "vi": "Tháng 12 năm ngoái ở chợ cá Busan, loại trên 300g chỉ 0.7%.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s04-07",
+     "text": "백에 하나도 안 되는 셈이에요.",
+     "vi": "Tức là chưa tới một phần trăm.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s04-08",
+     "text": "고등어는 넘치는데, 우리가 원하는 씨알만 가뭄이 든 거죠.",
+     "vi": "Cá thu thì tràn, chỉ riêng cỡ ta muốn là hạn hán.",
+     "facts": []
+    },
+    {
+     "id": "s04-09",
+     "text": "오늘은 이걸 '씨알 가뭄'이라고 부르겠습니다.",
+     "vi": "Hôm nay ta gọi đó là 'hạn hán cỡ cá' (씨알 가뭄).",
+     "facts": []
+    },
+    {
+     "id": "s04-10",
+     "text": "톤으로 세면 풍년인데, 밥상에서 보면 흉년인 상태요.",
+     "vi": "Đếm theo tấn là được mùa, nhìn từ bàn ăn là mất mùa.",
+     "facts": []
+    },
+    {
+     "id": "s04-11",
+     "text": "아무도 잘못하지 않았는데 생긴 엇갈림이에요.",
+     "vi": "Một sự lệch pha xảy ra dù không ai làm sai.",
+     "facts": []
+    },
+    {
+     "id": "s04-12",
+     "text": "그럼 이 씨알 가뭄은 왜 생겼고, 우리 밥상을 어떻게 바꿨을까요?",
+     "vi": "Vậy hạn hán cỡ cá này vì sao sinh ra, và đã thay đổi bàn ăn ta thế nào?",
+     "facts": []
+    },
+    {
+     "id": "s04-13",
+     "text": "이유를 세 가지로 나눠 보겠습니다.",
+     "vi": "Ta chia làm ba lý do.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "point",
+   "chapter": "첫째, 사라진 큰 고등어",
+   "lines": [
+    {
+     "id": "s05-01",
+     "text": "첫째, 큰 고등어가 우리 바다에서 줄었습니다.",
+     "vi": "Thứ nhất, cá thu to ở biển mình giảm.",
+     "facts": []
+    },
+    {
+     "id": "s05-02",
+     "text": "사실 씨알이 작아진 건 어제오늘 일이 아니에요.",
+     "vi": "Thật ra cá nhỏ đi không phải chuyện mới.",
+     "facts": []
+    },
+    {
+     "id": "s05-03",
+     "text": "2000년대만 해도 마트 고등어는 450g 안팎이었습니다.",
+     "tts": "이천 년대만 해도 마트 고등어는 사백오십 그램 안팎이었습니다.",
+     "vi": "Thập niên 2000, cá thu siêu thị khoảng 450g.",
+     "facts": [
+      "f46"
+     ]
+    },
+    {
+     "id": "s05-04",
+     "text": "그게 2015년 무렵엔 300g 내외가 대부분이 됐어요.",
+     "tts": "그게 이천십오 년 무렵엔 삼백 그램 내외가 대부분이 됐어요.",
+     "vi": "Đến khoảng 2015 thì phần lớn chỉ còn quanh 300g.",
+     "facts": [
+      "f46"
+     ]
+    },
+    {
+     "id": "s05-05",
+     "text": "한 마리가 3분의 2 크기로 줄어든 셈입니다.",
+     "tts": "한 마리가 삼분의 이 크기로 줄어든 셈입니다.",
+     "vi": "Mỗi con nhỏ còn khoảng 2/3.",
+     "facts": [
+      "f83"
+     ]
+    },
+    {
+     "id": "s05-06",
+     "text": "그리고 최근 들어, 이 흐름이 훨씬 빨라졌어요.",
+     "vi": "Và gần đây, xu hướng này nhanh hơn nhiều.",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s05-07",
+     "text": "중·대형 비중이 2024년 14.8%에서 작년 7.7%로,",
+     "tts": "중대형 비중이 이천이십사 년 십사 점 팔 퍼센트에서 작년 칠 점 칠 퍼센트로,",
+     "vi": "Tỷ lệ cá vừa-lớn từ 14.8% năm 2024 xuống 7.7% năm ngoái,",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s05-08",
+     "text": "거의 절반으로 떨어졌습니다.",
+     "vi": "giảm gần một nửa.",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s05-09",
+     "text": "작년 7월까지만 보면 3.6%, 평년의 5분의 1 수준이었고요.",
+     "tts": "작년 칠 월까지만 보면 삼 점 육 퍼센트, 평년의 오분의 일 수준이었고요.",
+     "vi": "Tính đến tháng 7 năm ngoái chỉ 3.6%, bằng 1/5 bình niên.",
+     "facts": [
+      "f68"
+     ]
+    },
+    {
+     "id": "s05-10",
+     "text": "큰 고등어 총량도 2024년 2만 톤, 작년 1만 7천 톤,",
+     "tts": "큰 고등어 총량도 이천이십사 년 이만 톤, 작년 만 칠천 톤,",
+     "vi": "Tổng cá to: 20 nghìn tấn năm 2024, 17 nghìn tấn năm ngoái,",
+     "facts": [
+      "f08"
+     ]
+    },
+    {
+     "id": "s05-11",
+     "text": "올해는 상반기에 1만 톤 수준입니다.",
+     "tts": "올해는 상반기에 만 톤 수준입니다.",
+     "vi": "năm nay nửa đầu năm khoảng 10 nghìn tấn.",
+     "facts": [
+      "f08"
+     ]
+    },
+    {
+     "id": "s05-12",
+     "text": "전체는 62.5% 늘었는데, 큰 놈만 줄어든 거예요.",
+     "tts": "전체는 육십이 점 오 퍼센트 늘었는데, 큰 놈만 줄어든 거예요.",
+     "vi": "Tổng tăng 62.5%, chỉ riêng cá to giảm.",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s05-13",
+     "text": "왜 그럴까요? 가장 많이 꼽히는 건 바다가 더워진 겁니다.",
+     "vi": "Vì sao? Lý do được nêu nhiều nhất là biển ấm lên.",
+     "facts": []
+    },
+    {
+     "id": "s05-14",
+     "text": "한 전문가는 수온이 1도만 올라도 물고기 사는 곳이 수백 km 움직인다고 말합니다.",
+     "tts": "한 전문가는 수온이 일 도만 올라도 물고기 사는 곳이 수백 킬로미터 움직인다고 말합니다.",
+     "vi": "Một chuyên gia nói nhiệt độ nước tăng 1 độ là vùng sống của cá dịch hàng trăm km.",
+     "facts": [
+      "f72"
+     ]
+    },
+    {
+     "id": "s05-15",
+     "text": "큰 고등어가 작은 고등어보다 더위에 예민해서,",
+     "vi": "Cá thu to nhạy với nóng hơn cá nhỏ,",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s05-16",
+     "text": "먼저 북쪽으로 올라갔을 가능성도 거론됩니다.",
+     "vi": "nên có khả năng đã di cư lên phía bắc trước.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s05-17",
+     "text": "아직 가능성이지, 확정된 결론은 아니에요.",
+     "vi": "Đây mới là khả năng, chưa phải kết luận chắc chắn.",
+     "facts": []
+    },
+    {
+     "id": "s05-18",
+     "text": "2015년 무렵엔 다른 이유들도 함께 꼽혔습니다.",
+     "tts": "이천십오 년 무렵엔 다른 이유들도 함께 꼽혔습니다.",
+     "vi": "Khoảng năm 2015 còn có những lý do khác.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s05-19",
+     "text": "중국 어선의 쌍끌이 조업, 어린 고등어를 너무 많이 잡은 것, 그리고 수온 변화죠.",
+     "vi": "Tàu Trung Quốc kéo lưới đôi, đánh bắt quá nhiều cá non, và nhiệt độ nước thay đổi.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s05-20",
+     "text": "고기 잡을 바다가 좁아진 사정도 있어요.",
+     "vi": "Còn chuyện vùng biển đánh bắt bị thu hẹp.",
+     "facts": []
+    },
+    {
+     "id": "s05-21",
+     "text": "한일어업협정이 2016년 6월을 마지막으로 꽉 막혔거든요.",
+     "tts": "한일어업협정이 이천십육 년 유월을 마지막으로 꽉 막혔거든요.",
+     "vi": "Hiệp định nghề cá Hàn-Nhật bế tắc từ sau tháng 6/2016.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s05-22",
+     "text": "그 뒤로 우리 배가 일본 쪽 바다에 들어가지 못하고 있습니다.",
+     "vi": "Từ đó tàu ta không vào được vùng biển phía Nhật.",
+     "facts": []
+    },
+    {
+     "id": "s05-23",
+     "text": "2015년엔 대형선망이 잡은 고등어의 9%가 거기서 나왔었죠.",
+     "tts": "이천십오 년엔 대형선망이 잡은 고등어의 구 퍼센트가 거기서 나왔었죠.",
+     "vi": "Năm 2015, 9% cá thu của đội lưới vây lớn bắt ở đó.",
+     "facts": [
+      "f44"
+     ]
+    },
+    {
+     "id": "s05-24",
+     "text": "대형선망은 우리 고등어의 90% 이상을 잡는 큰 배 선단이에요.",
+     "tts": "대형선망은 우리 고등어의 구십 퍼센트 이상을 잡는 큰 배 선단이에요.",
+     "vi": "Lưới vây lớn là đội tàu lớn bắt trên 90% cá thu của ta.",
+     "facts": [
+      "f43"
+     ]
+    },
+    {
+     "id": "s05-25",
+     "text": "그 선단 조합원도 16명에서 14명으로 줄어들 예정입니다.",
+     "tts": "그 선단 조합원도 열여섯 명에서 열네 명으로 줄어들 예정입니다.",
+     "vi": "Số thành viên hội tàu đó cũng sắp giảm từ 16 xuống 14.",
+     "facts": [
+      "f41"
+     ]
+    },
+    {
+     "id": "s05-26",
+     "text": "바다는 더워지고, 어장은 좁아지고, 큰 고등어는 귀해졌습니다.",
+     "vi": "Biển nóng lên, ngư trường hẹp lại, cá to trở nên hiếm.",
+     "facts": []
+    },
+    {
+     "id": "s05-27",
+     "text": "어부들이 게을러서 생긴 일이 아니에요.",
+     "vi": "Đây không phải do ngư dân lười.",
+     "facts": []
+    },
+    {
+     "id": "s05-28",
+     "text": "그런데 남은 작은 고등어들은 다 어디로 갔을까요?",
+     "vi": "Vậy những con cá thu nhỏ còn lại đi đâu?",
+     "facts": []
+    },
+    {
+     "id": "s05-29",
+     "text": "다음은 바다 건너 아프리카 이야기입니다.",
+     "vi": "Tiếp theo là chuyện vượt biển sang châu Phi.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "point",
+   "chapter": "둘째, 아프리카로 간 작은 고등어",
+   "lines": [
+    {
+     "id": "s06-01",
+     "text": "둘째, 작은 고등어는 아프리카 밥상으로 갑니다.",
+     "vi": "Thứ hai, cá thu nhỏ đi đến bàn ăn châu Phi.",
+     "facts": []
+    },
+    {
+     "id": "s06-02",
+     "text": "우리 소비자가 잘 안 사는 작은 고등어는 원래 값이 형편없었어요.",
+     "vi": "Cá thu nhỏ người tiêu dùng ta ít mua vốn giá rất bèo.",
+     "facts": []
+    },
+    {
+     "id": "s06-03",
+     "text": "사료용으로 팔려서, 한 상자에 2~3만 원대였죠.",
+     "tts": "사료용으로 팔려서, 한 상자에 이만에서 삼만 원대였죠.",
+     "vi": "Bị bán làm thức ăn chăn nuôi, mỗi thùng chỉ 20-30 nghìn won.",
+     "facts": [
+      "f54"
+     ]
+    },
+    {
+     "id": "s06-04",
+     "text": "그런데 서아프리카 사람들이 이 고등어를 찾기 시작했습니다.",
+     "vi": "Nhưng người Tây Phi bắt đầu tìm mua loại cá này.",
+     "facts": []
+    },
+    {
+     "id": "s06-05",
+     "text": "가나, 코트디부아르 같은 나라들이에요.",
+     "vi": "Những nước như Ghana, Bờ Biển Ngà.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s06-06",
+     "text": "이 나라들은 생선을 통째로 굽고, 튀기고, 훈연해서 먹습니다.",
+     "vi": "Các nước này nướng, chiên, hun khói nguyên con.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s06-07",
+     "text": "그러니 작은 고등어가 오히려 딱 좋은 거죠.",
+     "vi": "Vậy nên cá nhỏ lại vừa hay.",
+     "facts": []
+    },
+    {
+     "id": "s06-08",
+     "text": "사료로 가던 고등어가, 남의 나라 밥상 반찬이 된 겁니다.",
+     "vi": "Cá thu từng làm thức ăn chăn nuôi thành món ăn trên bàn nước khác.",
+     "facts": []
+    },
+    {
+     "id": "s06-09",
+     "text": "한 상자 값이 최대 두 배로 오르고, 7만 원에 거래된 상자도 있었어요.",
+     "tts": "한 상자 값이 최대 두 배로 오르고, 칠만 원에 거래된 상자도 있었어요.",
+     "vi": "Giá thùng tăng tới gấp đôi, có thùng giao dịch 70 nghìn won.",
+     "facts": [
+      "f54"
+     ]
+    },
+    {
+     "id": "s06-10",
+     "text": "부산공동어시장 고등어 경매값은 올해 1kg에 3,112원입니다.",
+     "tts": "부산공동어시장 고등어 경매값은 올해 일 킬로그램에 삼천백십이 원입니다.",
+     "vi": "Giá đấu cá thu ở chợ Busan năm nay 3,112 won/kg.",
+     "facts": [
+      "f56"
+     ]
+    },
+    {
+     "id": "s06-11",
+     "text": "작년 같은 기간 2,102원보다 48% 올랐어요.",
+     "tts": "작년 같은 기간 이천백이 원보다 사십팔 퍼센트 올랐어요.",
+     "vi": "Tăng 48% so với 2,102 won cùng kỳ năm ngoái.",
+     "facts": [
+      "f56"
+     ]
+    },
+    {
+     "id": "s06-12",
+     "text": "작년 부산 어시장 고등어 판매액은 1,095억에서 1,790억 원으로,",
+     "tts": "작년 부산 어시장 고등어 판매액은 천구십오억에서 천칠백구십억 원으로,",
+     "vi": "Doanh số đấu giá cá thu Busan năm ngoái từ 109.5 tỷ lên 179 tỷ won,",
+     "facts": [
+      "f55"
+     ]
+    },
+    {
+     "id": "s06-13",
+     "text": "64% 늘었습니다.",
+     "tts": "육십사 퍼센트 늘었습니다.",
+     "vi": "tăng 64%.",
+     "facts": [
+      "f55"
+     ]
+    },
+    {
+     "id": "s06-14",
+     "text": "이집트가 사 간 우리 냉동 고등어도 110만 달러에서 230만 달러로 늘었고요.",
+     "tts": "이집트가 사 간 우리 냉동 고등어도 백십만 달러에서 이백삼십만 달러로 늘었고요.",
+     "vi": "Ai Cập mua cá thu đông lạnh Hàn tăng từ 1.1 lên 2.3 triệu USD.",
+     "facts": [
+      "f58"
+     ]
+    },
+    {
+     "id": "s06-15",
+     "text": "중국으로도 많이 나갑니다.",
+     "vi": "Cũng xuất nhiều sang Trung Quốc.",
+     "facts": [
+      "f14"
+     ]
+    },
+    {
+     "id": "s06-16",
+     "text": "그래서 작년엔 잡은 고등어 셋 중 둘이 수출됐어요.",
+     "vi": "Thế nên năm ngoái 2/3 số cá thu bắt được đã xuất khẩu.",
+     "facts": [
+      "f85"
+     ]
+    },
+    {
+     "id": "s06-17",
+     "text": "기사 표현을 빌리면, 많이 잡아도 국내에서 팔 물량이 없다는 거예요.",
+     "vi": "Mượn lời báo chí: bắt nhiều mà không có hàng để bán trong nước.",
+     "facts": [
+      "f14"
+     ]
+    },
+    {
+     "id": "s06-18",
+     "text": "여기서 잠깐, 누가 이 덕을 보고 있을까요?",
+     "vi": "Khoan, ai đang hưởng lợi từ việc này?",
+     "facts": []
+    },
+    {
+     "id": "s06-19",
+     "text": "고등어 잡는 선단, 그리고 경매에서 사서 수출하는 중도매인들입니다.",
+     "vi": "Đội tàu đánh bắt và thương lái mua ở chợ đấu để xuất khẩu.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s06-20",
+     "text": "어민에겐 사료값 받던 고등어가 제값을 받게 된 반가운 일이죠.",
+     "vi": "Với ngư dân, cá từng bán giá thức ăn chăn nuôi nay được đúng giá - chuyện vui.",
+     "facts": []
+    },
+    {
+     "id": "s06-21",
+     "text": "그사이 국내 고등어값도 크게 올랐습니다.",
+     "vi": "Trong lúc đó giá cá thu trong nước cũng tăng mạnh.",
+     "facts": []
+    },
+    {
+     "id": "s06-22",
+     "text": "냉장 고등어 산지값은 작년 가을 1kg에 6,591원.",
+     "tts": "냉장 고등어 산지값은 작년 가을 일 킬로그램에 육천오백구십일 원.",
+     "vi": "Giá tại cảng cá thu ướp lạnh mùa thu năm ngoái 6,591 won/kg.",
+     "facts": [
+      "f71"
+     ]
+    },
+    {
+     "id": "s06-23",
+     "text": "1년 새 100% 넘게 올랐어요.",
+     "tts": "일 년 새 백 퍼센트 넘게 올랐어요.",
+     "vi": "Tăng hơn 100% trong một năm.",
+     "facts": [
+      "f71"
+     ]
+    },
+    {
+     "id": "s06-24",
+     "text": "기사들은 그 핵심 원인으로 큰 고등어가 줄어든 걸 꼽아요.",
+     "vi": "Các bài báo chỉ ra nguyên nhân cốt lõi là cá thu to giảm mạnh.",
+     "facts": [
+      "f68"
+     ]
+    },
+    {
+     "id": "s06-25",
+     "text": "정리하면 이렇습니다. 큰 고등어는 귀하고, 작은 고등어는 바다 건너로.",
+     "vi": "Tóm lại: cá to hiếm, cá nhỏ vượt biển.",
+     "facts": []
+    },
+    {
+     "id": "s06-26",
+     "text": "씨알 가뭄 속에서, 우리 밥상의 빈자리를 누가 채웠을까요?",
+     "vi": "Trong hạn hán cỡ cá, ai đã lấp chỗ trống trên bàn ăn ta?",
+     "facts": []
+    },
+    {
+     "id": "s06-27",
+     "text": "다음은 저 멀리 북쪽 바다, 노르웨이입니다.",
+     "vi": "Tiếp theo là vùng biển xa phía bắc: Na Uy.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "point",
+   "chapter": "셋째, 노르웨이의 고른 씨알",
+   "lines": [
+    {
+     "id": "s07-01",
+     "text": "셋째, 노르웨이가 그 빈자리를 '고른 씨알'로 채웠습니다.",
+     "vi": "Thứ ba, Na Uy lấp chỗ trống bằng 'cỡ cá đồng đều'.",
+     "facts": []
+    },
+    {
+     "id": "s07-02",
+     "text": "노르웨이 측 설명으로는, 약 20년 전부터 우리나라에 고등어를 팔았대요.",
+     "tts": "노르웨이 측 설명으로는, 약 이십 년 전부터 우리나라에 고등어를 팔았대요.",
+     "vi": "Theo phía Na Uy, họ bán cá thu sang Hàn từ khoảng 20 năm trước.",
+     "facts": [
+      "f51"
+     ]
+    },
+    {
+     "id": "s07-03",
+     "text": "2023년엔 4만 1천 톤 넘게 보냈다고 하고요.",
+     "tts": "이천이십삼 년엔 사만 천 톤 넘게 보냈다고 하고요.",
+     "vi": "Năm 2023 họ nói đã gửi trên 41 nghìn tấn.",
+     "facts": [
+      "f51"
+     ]
+    },
+    {
+     "id": "s07-04",
+     "text": "이것도 노르웨이 측 자료에 따른 설명인데요.",
+     "vi": "Đây cũng là mô tả theo tài liệu phía Na Uy.",
+     "facts": []
+    },
+    {
+     "id": "s07-05",
+     "text": "그물에 잡히자마자 펌프로 배 위로 끌어올리고,",
+     "vi": "Vừa vào lưới là được bơm lên tàu,",
+     "facts": [
+      "f52"
+     ]
+    },
+    {
+     "id": "s07-06",
+     "text": "영하 2도 바닷물 탱크에 바로 담는다고 합니다.",
+     "tts": "영하 이 도 바닷물 탱크에 바로 담는다고 합니다.",
+     "vi": "rồi cho ngay vào bể nước biển âm 2 độ.",
+     "facts": [
+      "f52"
+     ]
+    },
+    {
+     "id": "s07-07",
+     "text": "공장에선 기계가 크기를 다섯 등급으로 나누고, 곧바로 얼려 보낸대요.",
+     "vi": "Ở nhà máy, máy chia 5 cỡ rồi cấp đông gửi đi ngay.",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s07-08",
+     "text": "그러니 일 년 내내 비슷한 크기, 비슷한 품질이 나온다는 거죠.",
+     "vi": "Nên quanh năm có cỡ và chất lượng tương tự.",
+     "facts": []
+    },
+    {
+     "id": "s07-09",
+     "text": "마트 입장에선 이만큼 편한 물건이 없습니다.",
+     "vi": "Với siêu thị, không có hàng nào tiện bằng.",
+     "facts": []
+    },
+    {
+     "id": "s07-10",
+     "text": "그래서 작년 들여온 고등어 8만 3천 톤쯤 가운데,",
+     "tts": "그래서 작년 들여온 고등어 팔만 삼천 톤쯤 가운데,",
+     "vi": "Vì thế trong khoảng 83 nghìn tấn cá thu nhập năm ngoái,",
+     "facts": [
+      "f03"
+     ]
+    },
+    {
+     "id": "s07-11",
+     "text": "80.5%가 노르웨이산이었어요.",
+     "tts": "팔십 점 오 퍼센트가 노르웨이산이었어요.",
+     "vi": "80.5% là hàng Na Uy.",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s07-12",
+     "text": "약 6만 6,700톤입니다.",
+     "tts": "약 육만 육천칠백 톤입니다.",
+     "vi": "Khoảng 66,700 tấn.",
+     "facts": [
+      "f77"
+     ]
+    },
+    {
+     "id": "s07-13",
+     "text": "우리가 먹은 고등어의 열에 넷이 넘는 양이죠.",
+     "vi": "Hơn 4/10 lượng cá thu ta ăn.",
+     "facts": [
+      "f78"
+     ]
+    },
+    {
+     "id": "s07-14",
+     "text": "남아서 판 고등어와, 모자라서 산 고등어는 서로 다른 고등어였던 겁니다.",
+     "vi": "Cá thu dư đem bán và cá thu thiếu phải mua là hai loại khác nhau.",
+     "facts": []
+    },
+    {
+     "id": "s07-15",
+     "text": "씨알 가뭄의 빈자리를 노르웨이가 채운 셈이에요.",
+     "vi": "Na Uy đã lấp chỗ trống của hạn hán cỡ cá.",
+     "facts": []
+    },
+    {
+     "id": "s07-16",
+     "text": "그런데 올해, 그 노르웨이에서 일이 터졌습니다.",
+     "vi": "Nhưng năm nay, ở Na Uy có chuyện.",
+     "facts": []
+    },
+    {
+     "id": "s07-17",
+     "text": "노르웨이 정부가 고등어 잡는 양을 16만 5천 톤에서 7만 9천 톤으로 줄인 거예요.",
+     "tts": "노르웨이 정부가 고등어 잡는 양을 십육만 오천 톤에서 칠만 구천 톤으로 줄인 거예요.",
+     "vi": "Chính phủ Na Uy cắt quota cá thu từ 165 nghìn xuống 79 nghìn tấn.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s07-18",
+     "text": "무려 52%를 깎았습니다.",
+     "tts": "무려 오십이 퍼센트를 깎았습니다.",
+     "vi": "Cắt tới 52%.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s07-19",
+     "text": "북동대서양 나라들이 올해 고등어 총어획량을 함께 크게 줄인 거예요.",
+     "vi": "Các nước Đông Bắc Đại Tây Dương cùng cắt mạnh tổng sản lượng khai thác cá thu năm nay.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s07-20",
+     "text": "과학자들은 고등어가 줄고 있다며, 그보다 더 줄이라고 권했고요.",
+     "vi": "Các nhà khoa học còn khuyên cắt sâu hơn nữa vì cá thu đang suy giảm.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s07-21",
+     "text": "실제로 10월까지 노르웨이 고등어 생산은 작년보다 46.3% 줄었어요.",
+     "tts": "실제로 시 월까지 노르웨이 고등어 생산은 작년보다 사십육 점 삼 퍼센트 줄었어요.",
+     "vi": "Thực tế đến tháng 10, sản lượng cá thu Na Uy giảm 46.3%.",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s07-22",
+     "text": "물건이 줄면 값이 오르죠.",
+     "vi": "Hàng ít thì giá tăng.",
+     "facts": []
+    },
+    {
+     "id": "s07-23",
+     "text": "수입 간고등어 한 손은 작년 12월 1만 363원으로 1만 원을 넘었습니다.",
+     "tts": "수입 간고등어 한 손은 작년 십이 월 만 삼백육십삼 원으로 만 원을 넘었습니다.",
+     "vi": "Một 손 cá thu muối nhập khẩu tháng 12 năm ngoái là 10,363 won, vượt mốc 10 nghìn won.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s07-24",
+     "text": "그보다 2년 앞선 6,803원에서 1.5배로 뛴 거예요.",
+     "tts": "그보다 이 년 앞선 육천팔백삼 원에서 일 점 오 배로 뛴 거예요.",
+     "vi": "Tăng gấp 1.5 lần so với 6,803 won của hai năm trước đó.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s07-25",
+     "text": "지난달 말엔 1만 1,844원, 평년보다 45.7% 비쌉니다.",
+     "tts": "지난달 말엔 만 천팔백사십사 원, 평년보다 사십오 점 칠 퍼센트 비쌉니다.",
+     "vi": "Cuối tháng trước là 11,844 won, đắt hơn bình niên 45.7%.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s07-26",
+     "text": "그렇게 해서 처음 말씀드린, 1만 원 넘는 한 손이 된 거예요.",
+     "tts": "그렇게 해서 처음 말씀드린, 만 원 넘는 한 손이 된 거예요.",
+     "vi": "Đó là cách ra cái 손 trên 10 nghìn won nói ở đầu.",
+     "facts": [
+      "f22",
+      "f33"
+     ]
+    },
+    {
+     "id": "s07-27",
+     "text": "그런데 올해, 이 값 이야기에 반전이 하나 숨어 있습니다.",
+     "vi": "Nhưng năm nay, chuyện giá cả còn ẩn một cú lật.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "twist",
+   "chapter": "뒤집힌 고등어값",
+   "lines": [
+    {
+     "id": "s08-01",
+     "text": "그런데 여기서 이야기가 뒤집힙니다.",
+     "vi": "Đến đây câu chuyện lật ngược.",
+     "facts": []
+    },
+    {
+     "id": "s08-02",
+     "text": "올해 6월 기준, 수입 간고등어 한 손은 1만 905원이었어요.",
+     "tts": "올해 유월 기준, 수입 간고등어 한 손은 만 구백오 원이었어요.",
+     "vi": "Tháng 6 năm nay, một 손 cá thu muối nhập 10,905 won.",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s08-03",
+     "text": "같은 날 국산 간고등어 한 손은 6,223원이었고요.",
+     "tts": "같은 날 국산 간고등어 한 손은 육천이백이십삼 원이었고요.",
+     "vi": "Cùng ngày, một 손 cá thu muối nội 6,223 won.",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s08-04",
+     "text": "같은 한 손인데 수입산이 국산의 1.75배쯤입니다.",
+     "tts": "같은 한 손인데 수입산이 국산의 일 점 칠오 배쯤입니다.",
+     "vi": "Cùng một 손 mà hàng nhập gấp khoảng 1.75 lần hàng nội.",
+     "facts": [
+      "f81"
+     ]
+    },
+    {
+     "id": "s08-05",
+     "text": "도매로 가면 차이가 더 선명해요.",
+     "vi": "Ở khâu bán buôn, chênh lệch còn rõ hơn.",
+     "facts": []
+    },
+    {
+     "id": "s08-06",
+     "text": "냉동 고등어 1kg에 국산은 4,405원, 수입산은 8,810원.",
+     "tts": "냉동 고등어 일 킬로그램에 국산은 사천사백오 원, 수입산은 팔천팔백십 원.",
+     "vi": "Cá thu đông lạnh 1kg: nội 4,405 won, nhập 8,810 won.",
+     "facts": [
+      "f34",
+      "f35"
+     ]
+    },
+    {
+     "id": "s08-07",
+     "text": "딱 두 배입니다.",
+     "vi": "Đúng gấp đôi.",
+     "facts": [
+      "f82"
+     ]
+    },
+    {
+     "id": "s08-08",
+     "text": "손님들 발길도 따라 움직였습니다.",
+     "vi": "Bước chân khách hàng cũng dịch chuyển theo.",
+     "facts": []
+    },
+    {
+     "id": "s08-09",
+     "text": "한 대형마트에선 올해 1월부터 5월까지 국산 고등어 매출이 49.4% 늘었어요.",
+     "tts": "한 대형마트에선 올해 일 월부터 오 월까지 국산 고등어 매출이 사십구 점 사 퍼센트 늘었어요.",
+     "vi": "Ở một đại siêu thị, từ tháng 1-5 năm nay doanh thu cá thu nội tăng 49.4%.",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s08-10",
+     "text": "수입 고등어 매출은 5% 줄었고요.",
+     "tts": "수입 고등어 매출은 오 퍼센트 줄었고요.",
+     "vi": "Doanh thu cá thu nhập giảm 5%.",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s08-11",
+     "text": "영순 할머니처럼, 노르웨이산을 내려놓는 분들이 많아진 거죠.",
+     "vi": "Như bà Young-soon, nhiều người đã đặt hàng Na Uy xuống.",
+     "facts": []
+    },
+    {
+     "id": "s08-12",
+     "text": "한 대형마트는 칠레산 고등어도 팔기 시작했습니다.",
+     "vi": "Một chuỗi siêu thị lớn cũng bắt đầu bán cá thu Chile.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s08-13",
+     "text": "파는 쪽 설명으로는 노르웨이산보다 크고, 값은 절반 수준이래요.",
+     "vi": "Theo bên bán, to hơn hàng Na Uy mà giá chỉ khoảng một nửa.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s08-14",
+     "text": "정부도 움직였어요.",
+     "vi": "Chính phủ cũng hành động.",
+     "facts": []
+    },
+    {
+     "id": "s08-15",
+     "text": "고등어를 물가 특별 관리 품목 23가지에 넣었어요.",
+     "tts": "고등어를 물가 특별 관리 품목 스물세 가지에 넣었어요.",
+     "vi": "Đưa cá thu vào 23 mặt hàng quản lý giá đặc biệt,",
+     "facts": [
+      "f61"
+     ]
+    },
+    {
+     "id": "s08-16",
+     "text": "작년엔 수입 고등어 1만 톤에 관세를 깎아 주기도 했고요.",
+     "tts": "작년엔 수입 고등어 만 톤에 관세를 깎아 주기도 했고요.",
+     "vi": "Năm ngoái còn giảm thuế cho 10 nghìn tấn cá thu nhập.",
+     "facts": [
+      "f70"
+     ]
+    },
+    {
+     "id": "s08-17",
+     "text": "7월엔 노르웨이에 협상단을 보내 2천 톤을 더 들여왔고요.",
+     "tts": "칠 월엔 노르웨이에 협상단을 보내 이천 톤을 더 들여왔고요.",
+     "vi": "Tháng 7 cử đoàn đàm phán sang Na Uy, nhập thêm 2 nghìn tấn.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s08-18",
+     "text": "그래도 올해 10월까지 고등어 수입량은 작년보다 28.5% 줄었습니다.",
+     "tts": "그래도 올해 시 월까지 고등어 수입량은 작년보다 이십팔 점 오 퍼센트 줄었습니다.",
+     "vi": "Dù vậy đến tháng 10, lượng nhập khẩu vẫn giảm 28.5%.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s08-19",
+     "text": "노르웨이산이 귀해지니, 국산 작은 고등어가 다시 눈에 들어온 셈이에요.",
+     "vi": "Hàng Na Uy hiếm đi, cá thu nội nhỏ lại lọt vào tầm mắt.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "fair",
+   "chapter": "공정하게 짚을 것들",
+   "lines": [
+    {
+     "id": "s09-01",
+     "text": "공정하게 짚을 게 있습니다.",
+     "vi": "Có vài điều cần nói cho công bằng.",
+     "facts": []
+    },
+    {
+     "id": "s09-02",
+     "text": "댓글에서 많이 보이는 이야기 다섯 가지를 차례로 보죠.",
+     "vi": "Ta lần lượt xem năm ý hay gặp trong bình luận.",
+     "facts": []
+    },
+    {
+     "id": "s09-03",
+     "text": "하나, 중간 상인들이 짜고 값을 올린다는 말씀.",
+     "vi": "Một: thương lái trung gian cấu kết đẩy giá.",
+     "facts": []
+    },
+    {
+     "id": "s09-04",
+     "text": "수산물 유통비용이 평균 63.5%에 이르는 건 사실이에요.",
+     "tts": "수산물 유통비용이 평균 육십삼 점 오 퍼센트에 이르는 건 사실이에요.",
+     "vi": "Đúng là chi phí lưu thông hải sản TB tới 63.5%.",
+     "facts": [
+      "f62"
+     ]
+    },
+    {
+     "id": "s09-05",
+     "text": "어부 손에서 우리 밥상까지 6단계를 거치거든요.",
+     "tts": "어부 손에서 우리 밥상까지 여섯 단계를 거치거든요.",
+     "vi": "Từ tay ngư dân đến bàn ăn phải qua 6 khâu.",
+     "facts": [
+      "f63"
+     ]
+    },
+    {
+     "id": "s09-06",
+     "text": "정부도 이 단계를 줄이겠다고 나섰고요.",
+     "vi": "Chính phủ cũng đã ra tay rút bớt các khâu.",
+     "facts": [
+      "f62"
+     ]
+    },
+    {
+     "id": "s09-07",
+     "text": "다만 올해 오른 값엔 노르웨이 쿼터 52% 감축이라는 분명한 이유가 있습니다.",
+     "tts": "다만 올해 오른 값엔 노르웨이 쿼터 오십이 퍼센트 감축이라는 분명한 이유가 있습니다.",
+     "vi": "Nhưng giá năm nay tăng có lý do rõ ràng là Na Uy cắt 52% quota.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s09-08",
+     "text": "짬짜미가 있었다는 증거는, 저희가 본 자료에선 찾지 못했어요.",
+     "vi": "Trong tài liệu chúng tôi đọc, không tìm thấy bằng chứng cấu kết.",
+     "facts": []
+    },
+    {
+     "id": "s09-09",
+     "text": "둘, 싼 건 수출하고 비싼 건 수입하니 수출을 막으라는 말씀.",
+     "vi": "Hai: xuất cá rẻ nhập cá đắt, nên cấm xuất khẩu.",
+     "facts": []
+    },
+    {
+     "id": "s09-10",
+     "text": "절반은 맞아요. 나가는 건 우리가 잘 안 사던 작은 고등어거든요.",
+     "vi": "Đúng một nửa. Cá đi xuất là cá nhỏ ta vốn ít mua.",
+     "facts": []
+    },
+    {
+     "id": "s09-11",
+     "text": "수출을 막는다고 큰 고등어가 생기진 않습니다.",
+     "vi": "Cấm xuất cũng không làm cá to xuất hiện.",
+     "facts": []
+    },
+    {
+     "id": "s09-12",
+     "text": "그래도 작은 거라도 팔면 사 먹겠다는 말씀엔 일리가 있어요. 뒤에서 다시 말씀드릴게요.",
+     "vi": "Nhưng ý 'cá nhỏ cũng được, cứ bán cho tôi' có lý. Sẽ nói lại ở sau.",
+     "facts": []
+    },
+    {
+     "id": "s09-13",
+     "text": "셋, 국산은 비리고 노르웨이산이 더 맛있다는 말씀.",
+     "vi": "Ba: cá nội tanh, cá Na Uy ngon hơn.",
+     "facts": []
+    },
+    {
+     "id": "s09-14",
+     "text": "차이는 주로 씨알 크기와, 잡은 뒤 얼마나 차갑게 다루느냐에 있어요.",
+     "vi": "Khác biệt chủ yếu ở cỡ cá và việc giữ lạnh sau khi bắt.",
+     "facts": []
+    },
+    {
+     "id": "s09-15",
+     "text": "노르웨이 자랑은 노르웨이 측 홍보 자료라는 점도 기억해 두시고요.",
+     "vi": "Hãy nhớ những lời khen Na Uy là tài liệu quảng bá của phía Na Uy.",
+     "facts": []
+    },
+    {
+     "id": "s09-16",
+     "text": "우리 바다가 더러워서라는 근거는 없습니다.",
+     "vi": "Không có căn cứ rằng biển ta bẩn.",
+     "facts": []
+    },
+    {
+     "id": "s09-17",
+     "text": "넷, 어린 고등어까지 잡아서 씨를 말린다는 걱정.",
+     "vi": "Bốn: lo đánh bắt cả cá non làm cạn kiệt giống.",
+     "facts": []
+    },
+    {
+     "id": "s09-18",
+     "text": "2015년 기사에도 어린 고기 남획이 원인 중 하나로 나와요.",
+     "tts": "이천십오 년 기사에도 어린 고기 남획이 원인 중 하나로 나와요.",
+     "vi": "Báo năm 2015 cũng nêu đánh bắt cá non là một nguyên nhân.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s09-19",
+     "text": "그래서 지금은 21cm 이하 고등어는 원칙적으로 못 잡게 돼 있고,",
+     "tts": "그래서 지금은 이십일 센티미터 이하 고등어는 원칙적으로 못 잡게 돼 있고,",
+     "vi": "Vì vậy hiện nay về nguyên tắc cấm bắt cá thu dưới 21cm,",
+     "facts": [
+      "f66"
+     ]
+    },
+    {
+     "id": "s09-20",
+     "text": "4월에서 6월 사이 한 달은 아예 고등어잡이를 쉽니다.",
+     "tts": "사 월에서 유월 사이 한 달은 아예 고등어잡이를 쉽니다.",
+     "vi": "và một tháng trong khoảng tháng 4-6 nghỉ hẳn đánh bắt.",
+     "facts": [
+      "f67"
+     ]
+    },
+    {
+     "id": "s09-21",
+     "text": "다섯, 원산지 표시를 못 믿겠다는 말씀.",
+     "vi": "Năm: không tin nhãn xuất xứ.",
+     "facts": []
+    },
+    {
+     "id": "s09-22",
+     "text": "한 조사에서 수산물 원산지 표시를 믿는다는 분은 45.9%로, 절반이 안 됐어요.",
+     "tts": "한 조사에서 수산물 원산지 표시를 믿는다는 분은 사십오 점 구 퍼센트로, 절반이 안 됐어요.",
+     "vi": "Một khảo sát: chỉ 45.9% tin nhãn xuất xứ hải sản, chưa tới một nửa.",
+     "facts": [
+      "f50"
+     ]
+    },
+    {
+     "id": "s09-23",
+     "text": "2013년엔 안전 걱정에, 한 대형마트 국산 고등어 판매가 22.3% 줄기도 했죠.",
+     "tts": "이천십삼 년엔 안전 걱정에, 한 대형마트 국산 고등어 판매가 이십이 점 삼 퍼센트 줄기도 했죠.",
+     "vi": "Năm 2013, vì lo an toàn, doanh số cá thu nội ở một đại siêu thị giảm 22.3%.",
+     "facts": [
+      "f48"
+     ]
+    },
+    {
+     "id": "s09-24",
+     "text": "하지만 요즘 노르웨이산이 많은 건 안전 문제보다 씨알과 쿼터 문제예요.",
+     "vi": "Nhưng hàng Na Uy nhiều hiện nay là chuyện cỡ cá và quota hơn là an toàn.",
+     "facts": []
+    },
+    {
+     "id": "s09-25",
+     "text": "그리고 국산값도 마냥 싸진 않습니다.",
+     "vi": "Và giá cá nội cũng không hẳn rẻ.",
+     "facts": []
+    },
+    {
+     "id": "s09-26",
+     "text": "국산 큰 고등어 생물 한 마리는 지난달 말 4,801원.",
+     "tts": "국산 큰 고등어 생물 한 마리는 지난달 말 사천팔백일 원.",
+     "vi": "Một con cá thu nội to tươi cuối tháng trước 4,801 won.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s09-27",
+     "text": "1년 전보다 11.8% 올랐어요.",
+     "tts": "일 년 전보다 십일 점 팔 퍼센트 올랐어요.",
+     "vi": "Tăng 11.8% so với năm trước.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s09-28",
+     "text": "어부도, 상인도, 노르웨이도 각자 사정이 있는 거죠.",
+     "vi": "Ngư dân, thương lái, Na Uy đều có hoàn cảnh riêng.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "worry",
+   "chapter": "남은 걱정",
+   "lines": [
+    {
+     "id": "s10-01",
+     "text": "그래도 걱정이 두 가지 남습니다.",
+     "vi": "Dù vậy vẫn còn hai nỗi lo.",
+     "facts": []
+    },
+    {
+     "id": "s10-02",
+     "text": "첫 번째 걱정은 북쪽 바다의 고등어 자원이에요.",
+     "vi": "Lo thứ nhất là nguồn cá thu ở biển phía bắc.",
+     "facts": []
+    },
+    {
+     "id": "s10-03",
+     "text": "북동대서양 나라들이 정한 올해 고등어 총어획량은 29만 9천 톤입니다.",
+     "tts": "북동대서양 나라들이 정한 올해 고등어 총어획량은 이십구만 구천 톤입니다.",
+     "vi": "Tổng sản lượng cho phép năm nay của các nước Đông Bắc Đại Tây Dương là 299 nghìn tấn.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s10-04",
+     "text": "과학자들이 권한 17만 4천 톤보다 여전히 많아요.",
+     "tts": "과학자들이 권한 십칠만 사천 톤보다 여전히 많아요.",
+     "vi": "Vẫn cao hơn mức 174 nghìn tấn các nhà khoa học khuyến nghị.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s10-05",
+     "text": "고등어는 2019년에 지속 가능 어업 인증도 잃었고요.",
+     "tts": "고등어는 이천십구 년에 지속 가능 어업 인증도 잃었고요.",
+     "vi": "Cá thu còn mất chứng nhận nghề cá bền vững năm 2019.",
+     "facts": [
+      "f30"
+     ]
+    },
+    {
+     "id": "s10-06",
+     "text": "그러니 노르웨이산이 내년에 다시 넉넉해진다고 장담하기 어렵습니다.",
+     "vi": "Nên khó mà chắc hàng Na Uy năm sau sẽ dồi dào lại.",
+     "facts": []
+    },
+    {
+     "id": "s10-07",
+     "text": "노르웨이산 수출 단가도 10월에 1kg 5.9달러로, 1년 새 15.7% 올랐어요.",
+     "tts": "노르웨이산 수출 단가도 시 월에 일 킬로그램 오 점 구 달러로, 일 년 새 십오 점 칠 퍼센트 올랐어요.",
+     "vi": "Giá xuất khẩu cá thu Na Uy tháng 10 là 5.9 USD/kg, tăng 15.7% trong một năm.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s10-08",
+     "text": "두 번째 걱정은 우리 바다예요.",
+     "vi": "Lo thứ hai là biển nước ta.",
+     "facts": []
+    },
+    {
+     "id": "s10-09",
+     "text": "지난 10월 우리 고등어 생산량은 6,029톤.",
+     "tts": "지난 시 월 우리 고등어 생산량은 육천이십구 톤.",
+     "vi": "Tháng 10 vừa qua sản lượng cá thu ta 6,029 tấn.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s10-10",
+     "text": "작년 같은 달보다 38.3% 줄었습니다.",
+     "tts": "작년 같은 달보다 삼십팔 점 삼 퍼센트 줄었습니다.",
+     "vi": "Giảm 38.3% so với cùng tháng năm ngoái.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s10-11",
+     "text": "작년 같은 풍년이 해마다 온다는 보장은 없는 거죠.",
+     "vi": "Không có gì bảo đảm năm nào cũng được mùa như năm ngoái.",
+     "facts": []
+    },
+    {
+     "id": "s10-12",
+     "text": "우리 연근해 고기잡이 전체도 1980년대의 60% 수준으로 줄었어요.",
+     "tts": "우리 연근해 고기잡이 전체도 천구백팔십 년대의 육십 퍼센트 수준으로 줄었어요.",
+     "vi": "Toàn bộ đánh bắt ven bờ của ta cũng chỉ còn 60% so với thập niên 1980.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s10-13",
+     "text": "이게 왜 우리 일이냐면요.",
+     "vi": "Vì sao đây là chuyện của chúng ta?",
+     "facts": []
+    },
+    {
+     "id": "s10-14",
+     "text": "서울 생선구이 골목의 고등어 백반이 벌써 1만 5천 원 수준이거든요.",
+     "tts": "서울 생선구이 골목의 고등어 백반이 벌써 만 오천 원 수준이거든요.",
+     "vi": "Cơm cá thu ở hẻm cá nướng Seoul đã khoảng 15 nghìn won.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s10-15",
+     "text": "한 60대 시민은 이렇게 말했습니다.",
+     "tts": "한 육십 대 시민은 이렇게 말했습니다.",
+     "vi": "Một người ngoài 60 nói thế này.",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s10-16",
+     "text": "\"원래 부담 없이 먹던 반찬인데, 요즘은 선뜻 사기 어렵다.\"",
+     "vi": "\"Vốn là món ăn chẳng phải đắn đo, giờ khó mà mua ngay.\"",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s10-17",
+     "text": "국민 생선이 국민 반찬 자리를 지키려면, 사는 우리도 요령이 필요합니다.",
+     "vi": "Để cá quốc dân giữ chỗ món ăn quốc dân, người mua như ta cũng cần mẹo.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "tips",
+   "chapter": "이번 주 고등어 고르는 법",
+   "lines": [
+    {
+     "id": "s11-01",
+     "text": "그럼 이번 주 장 보실 때 해 볼 수 있는 세 가지입니다.",
+     "vi": "Vậy đây là ba điều có thể làm khi đi chợ tuần này.",
+     "facts": []
+    },
+    {
+     "id": "s11-02",
+     "text": "하나, 씨알 욕심을 조금 내려놓으세요.",
+     "vi": "Một: bớt ham cá to một chút.",
+     "facts": []
+    },
+    {
+     "id": "s11-03",
+     "text": "올봄엔 '국민 실속 고등어'라는 게 나왔어요.",
+     "vi": "Mùa xuân này có 'cá thu tiết kiệm quốc dân'.",
+     "facts": [
+      "f59"
+     ]
+    },
+    {
+     "id": "s11-04",
+     "text": "300g에서 400g대 작은 고등어 네 마리에 6,900원.",
+     "tts": "삼백 그램에서 사백 그램대 작은 고등어 네 마리에 육천구백 원.",
+     "vi": "4 con cá thu nhỏ 300-400g giá 6,900 won.",
+     "facts": [
+      "f59"
+     ]
+    },
+    {
+     "id": "s11-05",
+     "text": "큰 것 두 마리 9,900원 대신이었죠.",
+     "tts": "큰 것 두 마리 구천구백 원 대신이었죠.",
+     "vi": "Thay cho 2 con to giá 9,900 won.",
+     "facts": [
+      "f59"
+     ]
+    },
+    {
+     "id": "s11-06",
+     "text": "해수부 직원들이 눈 가리고 먹어 보니, 맛 차이가 없더랍니다.",
+     "vi": "Nhân viên Bộ Hải dương ăn thử bịt mắt thấy không khác vị.",
+     "facts": [
+      "f60"
+     ]
+    },
+    {
+     "id": "s11-07",
+     "text": "부처 안에서 해 본 시험이지만, 조림이나 찌개엔 작은 것도 충분해요.",
+     "vi": "Dù là thử nghiệm nội bộ, nhưng kho hay hầm thì cá nhỏ cũng đủ.",
+     "facts": []
+    },
+    {
+     "id": "s11-08",
+     "text": "둘, 포장에서 두 군데만 보세요. 원산지, 그리고 무게입니다.",
+     "vi": "Hai: chỉ nhìn hai chỗ trên bao bì - xuất xứ và trọng lượng.",
+     "facts": []
+    },
+    {
+     "id": "s11-09",
+     "text": "같은 한 손이라도 국산이 수입산보다 훨씬 쌀 때가 많은 요즘입니다.",
+     "vi": "Dạo này cùng một 손, hàng nội thường rẻ hơn hàng nhập nhiều.",
+     "facts": []
+    },
+    {
+     "id": "s11-10",
+     "text": "무게를 보면 한 마리에 몇 그램인지, 값이 제값인지 바로 보입니다.",
+     "vi": "Nhìn trọng lượng là biết mỗi con bao nhiêu gram, giá có hợp lý không.",
+     "facts": []
+    },
+    {
+     "id": "s11-11",
+     "text": "셋, 할인 행사 날짜를 챙기세요.",
+     "vi": "Ba: để ý ngày khuyến mãi.",
+     "facts": []
+    },
+    {
+     "id": "s11-12",
+     "text": "정부가 하는 '수산대전' 기간엔 고등어를 30%에서 60%까지 깎아 줍니다.",
+     "tts": "정부가 하는 수산대전 기간엔 고등어를 삼십 퍼센트에서 육십 퍼센트까지 깎아 줍니다.",
+     "vi": "Trong đợt 'Susan Daejeon' của chính phủ, cá thu giảm 30-60%.",
+     "facts": [
+      "f64"
+     ]
+    },
+    {
+     "id": "s11-13",
+     "text": "한 사람당 1만 원까지라, 식구 수대로 나눠 가시면 좋습니다.",
+     "tts": "한 사람당 만 원까지라, 식구 수대로 나눠 가시면 좋습니다.",
+     "vi": "Mỗi người tối đa 10 nghìn won, nên chia theo số người trong nhà mà đi.",
+     "facts": [
+      "f64"
+     ]
+    },
+    {
+     "id": "s11-14",
+     "text": "씨알 내려놓기, 원산지와 무게 보기, 할인 날짜 챙기기. 이 세 가지면 됩니다.",
+     "vi": "Bớt ham cá to, xem xuất xứ và trọng lượng, nhớ ngày giảm giá. Ba điều thế là đủ.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "kind": "ending",
+   "chapter": "다시, 영순 할머니의 장바구니",
+   "lines": [
+    {
+     "id": "s12-01",
+     "text": "다시 영순 할머니 이야기로 돌아가 볼까요.",
+     "vi": "Quay lại câu chuyện bà Young-soon.",
+     "facts": []
+    },
+    {
+     "id": "s12-02",
+     "text": "며칠 뒤 할머니는 다시 마트 생선 코너 앞에 섰습니다.",
+     "vi": "Mấy hôm sau bà lại đứng trước quầy cá siêu thị.",
+     "facts": []
+    },
+    {
+     "id": "s12-03",
+     "text": "이번엔 노르웨이산 대신, 작은 국산 고등어 네 마리를 집었어요.",
+     "vi": "Lần này bà chọn bốn con cá thu nội nhỏ thay vì hàng Na Uy.",
+     "facts": []
+    },
+    {
+     "id": "s12-04",
+     "text": "포장 뒷면엔 국산, 그리고 한 마리 무게가 또렷이 적혀 있었죠.",
+     "vi": "Mặt sau ghi rõ 'nội địa' và trọng lượng mỗi con.",
+     "facts": []
+    },
+    {
+     "id": "s12-05",
+     "text": "연탄불은 없지만, 프라이팬에 올리니 그 냄새는 그대로였습니다.",
+     "vi": "Không còn lò than, nhưng cho lên chảo thì mùi vẫn y như xưa.",
+     "facts": []
+    },
+    {
+     "id": "s12-06",
+     "text": "\"작아도 고등어는 고등어네.\"",
+     "vi": "\"Nhỏ thì nhỏ, cá thu vẫn là cá thu.\"",
+     "facts": []
+    },
+    {
+     "id": "s12-07",
+     "text": "우리 바다엔 고등어가 남아도는데, 밥상엔 노르웨이산이 많던 이유.",
+     "vi": "Lý do biển ta dư cá thu mà bàn ăn lại nhiều hàng Na Uy.",
+     "facts": []
+    },
+    {
+     "id": "s12-08",
+     "text": "그건 고등어가 없어서가 아니라, 씨알 가뭄 때문이었습니다.",
+     "vi": "Không phải vì không có cá thu, mà vì hạn hán cỡ cá.",
+     "facts": []
+    },
+    {
+     "id": "s12-09",
+     "text": "큰 고등어는 귀해지고, 작은 고등어는 아프리카로 가고,",
+     "vi": "Cá to hiếm đi, cá nhỏ sang châu Phi,",
+     "facts": []
+    },
+    {
+     "id": "s12-10",
+     "text": "그 빈자리를 노르웨이가 채웠다가, 이제 그 노르웨이마저 줄어든 거죠.",
+     "vi": "Na Uy lấp chỗ trống, rồi giờ chính Na Uy cũng giảm.",
+     "facts": []
+    },
+    {
+     "id": "s12-11",
+     "text": "씨알 가뭄은 쉽게 끝나지 않을 수 있습니다.",
+     "vi": "Hạn hán cỡ cá có thể không sớm kết thúc.",
+     "facts": []
+    },
+    {
+     "id": "s12-12",
+     "text": "그래도 작은 고등어의 맛을 알아보는 눈이 있다면,",
+     "vi": "Nhưng nếu có con mắt nhận ra vị ngon của cá nhỏ,",
+     "facts": []
+    },
+    {
+     "id": "s12-13",
+     "text": "국민 생선은 여전히 우리 밥상에 오를 겁니다.",
+     "vi": "cá quốc dân vẫn sẽ lên bàn ăn ta.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "kind": "cta",
+   "chapter": "여러분의 선택은",
+   "lines": [
+    {
+     "id": "s13-01",
+     "text": "마지막으로 여러분께 여쭤보겠습니다.",
+     "vi": "Cuối cùng xin hỏi quý vị.",
+     "facts": []
+    },
+    {
+     "id": "s13-02",
+     "text": "고등어, 여러분은 어떻게 고르세요?",
+     "vi": "Cá thu, quý vị chọn thế nào?",
+     "facts": []
+    },
+    {
+     "id": "s13-03",
+     "text": "A, 작아도 값싼 국산 고등어.",
+     "vi": "A: cá thu nội, nhỏ nhưng rẻ.",
+     "facts": []
+    },
+    {
+     "id": "s13-04",
+     "text": "B, 비싸도 살 두툼한 수입 고등어.",
+     "vi": "B: cá thu nhập, đắt nhưng dày thịt.",
+     "facts": []
+    },
+    {
+     "id": "s13-05",
+     "text": "댓글로 A 또는 B를 남겨 주세요.",
+     "vi": "Hãy để lại A hoặc B ở phần bình luận.",
+     "facts": []
+    },
+    {
+     "id": "s13-06",
+     "text": "오늘 이야기가 도움이 되셨다면 구독과 좋아요 부탁드립니다.",
+     "vi": "Nếu thấy hữu ích, xin hãy đăng ký và bấm thích.",
+     "facts": []
+    },
+    {
+     "id": "s13-07",
+     "text": "오늘도 끝까지 함께해 주셔서 고맙습니다.",
+     "vi": "Cảm ơn quý vị đã xem đến cuối.",
+     "facts": []
+    },
+    {
+     "id": "s13-08",
+     "text": "다음 이야기에서 또 뵙겠습니다.",
+     "vi": "Hẹn gặp lại ở câu chuyện sau.",
+     "facts": []
+    }
+   ]
+  }
+ ],
+ "ab_question": {
+  "q": "고등어, 여러분은 어떻게 고르세요?",
+  "a": "작아도 값싼 국산 고등어",
+  "b": "비싸도 살 두툼한 수입 고등어"
+ }
+}

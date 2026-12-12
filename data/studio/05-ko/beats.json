@@ -1,0 +1,4666 @@
+{
+ "beats": [
+  {
+   "line": "s01-01",
+   "bg": "bg_fish_counter",
+   "source": "2026년 11월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gan_godeungeo_import",
+     "tag": "수입 간고등어 한 손"
+    },
+    {
+     "type": "stat",
+     "label": "수입 간고등어 한 손",
+     "value": "1만 1,844",
+     "unit": "원",
+     "sub": "지난달 말 소매가"
+    }
+   ]
+  },
+  {
+   "line": "s01-02",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_mackerel_glisten",
+     "label": "등 푸른 고등어",
+     "caption": "등 푸른\n고등어 두 마리",
+     "tag": "간고등어 한 손"
+    }
+   ]
+  },
+  {
+   "line": "s01-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "가격표"
+    },
+    {
+     "type": "note",
+     "text": "들었다…\n놓았다…"
+    }
+   ]
+  },
+  {
+   "line": "s01-04",
+   "bg": "bg_fishing_boats_port",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_mackerel_catch",
+     "caption": "우리 바다 고등어",
+     "tag": ""
+    },
+    {
+     "type": "stat",
+     "label": "작년 국내 고등어 생산",
+     "value": "22만",
+     "unit": "톤쯤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s01-05",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "big",
+     "text": "남아요",
+     "color": "yellow",
+     "sub": "다 먹고도 약 6만 2천 톤 더"
+    }
+   ]
+  },
+  {
+   "line": "s01-06",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_norway",
+     "tag": "노르웨이산"
+    },
+    {
+     "type": "donut",
+     "value": 42,
+     "display": "열에 넷+",
+     "label": "밥상 고등어 중 노르웨이산",
+     "sub": "작년 기준"
+    }
+   ]
+  },
+  {
+   "line": "s01-07",
+   "bg": "bg_cargo_ship_sea",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cargo_ship",
+     "tag": "바다 건너온 고등어"
+    },
+    {
+     "type": "note",
+     "text": "남는데\n왜 수입?"
+    }
+   ]
+  },
+  {
+   "line": "s01-08",
+   "bg": "bg_market_street",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_fish_market_stall",
+     "caption": "시장 생선가게",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s01-09",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "bubble_too_expensive",
+     "tag": "시장의 목소리"
+    }
+   ]
+  },
+  {
+   "line": "s01-10",
+   "cards": [
+    {
+     "type": "big",
+     "text": "아닙니다",
+     "color": "red",
+     "sub": "모자라서가 아니에요"
+    }
+   ]
+  },
+  {
+   "line": "s01-11",
+   "bg": "bg_mackerel_ice",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "흔한 설명",
+     "items": [
+      {
+       "text": "노르웨이산이 더 기름져서",
+       "mark": "✓"
+      },
+      {
+       "text": "다른 이유?",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s01-12",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "기름진 탓?\n[절반만] 정답"
+    }
+   ]
+  },
+  {
+   "line": "s01-13",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "kitchen_scale",
+     "tag": "숨은 절반"
+    },
+    {
+     "type": "big",
+     "text": "크기",
+     "color": "cyan",
+     "sub": "고등어의 '크기'"
+    }
+   ]
+  },
+  {
+   "line": "s01-14",
+   "bg": "bg_mackerel_school",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "africa_map",
+     "tag": "작은 고등어는 어디로?"
+    }
+   ]
+  },
+  {
+   "line": "s01-15",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_norway",
+     "tag": "노르웨이"
+    },
+    {
+     "type": "big",
+     "text": "½",
+     "color": "red",
+     "sub": "고등어 잡는 양을 절반으로"
+    }
+   ]
+  },
+  {
+   "line": "s01-16",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "오늘 짚을 것",
+     "items": [
+      {
+       "when": "하나",
+       "text": "작은 고등어의 행방"
+      },
+      {
+       "when": "둘",
+       "text": "노르웨이의 절반 감축"
+      },
+      {
+       "when": "셋",
+       "text": "거꾸로 뒤집힌 값"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s01-17",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "origin_label_ko",
+     "tag": "포장 두 군데"
+    },
+    {
+     "type": "note",
+     "text": "끝에서\n알려 드려요"
+    }
+   ]
+  },
+  {
+   "line": "s01-18",
+   "bg": "bg_charcoal_grill",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_charcoal_mackerel_grill",
+     "label": "연탄불 석쇠",
+     "caption": "지글지글,\n그 저녁 냄새",
+     "tag": "기억하시죠?"
+    }
+   ]
+  },
+  {
+   "line": "s02-01",
+   "bg": "bg_fish_auction_boxes",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "이상한 일 세 가지",
+     "items": [
+      {
+       "text": "풍년인데 값이 올랐다",
+       "mark": "?"
+      },
+      {
+       "text": "안 먹던 고등어가 불티",
+       "mark": "?"
+      },
+      {
+       "text": "수입이 더 비싸졌다",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-02",
+   "cards": [
+    {
+     "type": "big",
+     "text": "첫째",
+     "color": "yellow",
+     "sub": "풍년인데 값이 올랐다"
+    }
+   ]
+  },
+  {
+   "line": "s02-03",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mackerel_whole",
+     "tag": "작년 우리 고등어"
+    },
+    {
+     "type": "stat",
+     "label": "고등어 생산량",
+     "value": "+62.5",
+     "unit": "%",
+     "sub": "그 전해보다"
+    }
+   ]
+  },
+  {
+   "line": "s02-04",
+   "source": "2025년 8월 · 위드카뉴스",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_purse_seine_haul",
+     "label": "한여름 7월",
+     "caption": "거의 두 배로\n잡혔어요",
+     "tag": "7월 어획"
+    }
+   ]
+  },
+  {
+   "line": "s02-05",
+   "bg": "bg_korean_table",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "grilled_mackerel_plate",
+     "tag": "우리가 먹은 양"
+    },
+    {
+     "type": "stat",
+     "label": "작년 고등어 소비",
+     "value": "16만",
+     "unit": "톤쯤",
+     "sub": "수입 포함"
+    }
+   ]
+  },
+  {
+   "line": "s02-06",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "big",
+     "text": "+6만2천",
+     "color": "yellow",
+     "sub": "톤 · 생산이 더 많았어요 (단순 비교)"
+    }
+   ]
+  },
+  {
+   "line": "s02-07",
+   "bg": "bg_supermarket_fish_aisle",
+   "source": "2026년 7월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gan_godeungeo_kor",
+     "tag": "국산 간고등어"
+    },
+    {
+     "type": "stat",
+     "label": "국산 간고등어 평균 소매가",
+     "value": "6,431",
+     "unit": "원",
+     "sub": "작년"
+    }
+   ]
+  },
+  {
+   "line": "s02-08",
+   "source": "2026년 7월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "big",
+     "text": "+32.4%",
+     "color": "red",
+     "sub": "1년 새"
+    }
+   ]
+  },
+  {
+   "line": "s02-09",
+   "source": "2026년 7월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "국산 간고등어 소매가",
+     "left": {
+      "label": "2016~2019년",
+      "value": "3천 원대"
+     },
+     "right": {
+      "label": "작년",
+      "value": "6,431원",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s02-10",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "newspaper_ko",
+     "tag": "기사 제목"
+    }
+   ]
+  },
+  {
+   "line": "s02-11",
+   "source": "2025년 8월 · 위드카뉴스",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "위드카뉴스",
+     "title": "풍년인데 이 돈 주곤 못 먹는다",
+     "date": "작년 8월"
+    }
+   ]
+  },
+  {
+   "line": "s02-12",
+   "bg": "bg_container_port",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘째",
+     "color": "yellow",
+     "sub": "안 먹던 고등어가 불티"
+    }
+   ]
+  },
+  {
+   "line": "s02-13",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cargo_ship",
+     "tag": "수출 고등어"
+    },
+    {
+     "type": "stat",
+     "label": "올해 1~7월 고등어 수출액",
+     "value": "2억 50만",
+     "unit": "달러",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-14",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "arrow_up_export",
+     "tag": "수출 급증"
+    },
+    {
+     "type": "stat",
+     "label": "작년 같은 기간보다",
+     "value": "+196.3",
+     "unit": "%",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-15",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_container_loading",
+     "label": "하루 약 397톤",
+     "caption": "배에 실려\n나간 고등어",
+     "tag": "작년 기준"
+    }
+   ]
+  },
+  {
+   "line": "s02-16",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 65.9,
+     "display": "셋 중 둘",
+     "label": "잡은 고등어 중 수출",
+     "sub": "작년"
+    }
+   ]
+  },
+  {
+   "line": "s02-17",
+   "cards": [
+    {
+     "type": "note",
+     "text": "둘째 이유에서\n자세히"
+    }
+   ]
+  },
+  {
+   "line": "s02-18",
+   "bg": "bg_supermarket_aisle",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋째",
+     "color": "yellow",
+     "sub": "올해 처음 보는 일"
+    }
+   ]
+  },
+  {
+   "line": "s02-19",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "올해 처음",
+     "left": {
+      "label": "수입 고등어",
+      "value": "더 비싸요",
+      "mark": "↑",
+      "asset": "gan_godeungeo_import"
+     },
+     "right": {
+      "label": "국산 고등어",
+      "value": "더 싸요",
+      "mark": "↓",
+      "asset": "gan_godeungeo_kor"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s02-20",
+   "source": "2026년 6월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "뒤집힌 값",
+     "items": [
+      {
+       "when": "3년 전",
+       "text": "국산이 2천 원 가까이 비쌌다"
+      },
+      {
+       "when": "올해",
+       "text": "수입이 국산보다 비싸졌다"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-21",
+   "cards": [
+    {
+     "type": "note",
+     "text": "뒤에서\n차근차근"
+    }
+   ]
+  },
+  {
+   "line": "s02-22",
+   "bg": "bg_grilled_mackerel_plate",
+   "source": "2024년 4월 · SBS Biz",
+   "cards": [
+    {
+     "type": "big",
+     "text": "1위",
+     "color": "yellow",
+     "sub": "국민이 가장 좋아하는 수산물"
+    }
+   ]
+  },
+  {
+   "line": "s02-23",
+   "source": "2024년 4월 · SBS Biz",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 14,
+     "display": "14.0%",
+     "label": "고등어를 꼽은 사람",
+     "sub": "2024년 조사"
+    }
+   ]
+  },
+  {
+   "line": "s02-24",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mackerel_whole",
+     "tag": "큰 고등어로 치면"
+    },
+    {
+     "type": "stat",
+     "label": "한 해 먹는 고등어",
+     "value": "3억 5천만",
+     "unit": "마리쯤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-25",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "big",
+     "text": "96만",
+     "color": "cyan",
+     "sub": "하루에 먹는 고등어 (마리)"
+    }
+   ]
+  },
+  {
+   "line": "s02-26",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "풍년에 값 뛰고\n남는데 [수입]"
+    }
+   ]
+  },
+  {
+   "line": "s02-27",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "question_marks",
+     "tag": "갸웃?"
+    },
+    {
+     "type": "note",
+     "text": "이상하죠?"
+    }
+   ]
+  },
+  {
+   "line": "s03-01",
+   "bg": "bg_korean_market_alley",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "market_trolley",
+     "tag": "장바구니 주인은?"
+    }
+   ]
+  },
+  {
+   "line": "s03-02",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_youngsoon_smile",
+     "name": "최영순 할머니 (가상)",
+     "tag": "일흔세 살 · 대구"
+    }
+   ]
+  },
+  {
+   "line": "s03-03",
+   "cards": [
+    {
+     "type": "note",
+     "text": "여러 사례를 모은\n가상의 인물"
+    }
+   ]
+  },
+  {
+   "line": "s03-04",
+   "bg": "bg_old_market_day",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_youngsoon_childhood",
+     "caption": "장날 간고등어",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s03-05",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "straw_tied_mackerel",
+     "tag": "볏짚으로 두 마리"
+    }
+   ]
+  },
+  {
+   "line": "s03-06",
+   "bg": "bg_old_alley_evening",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "yeontan_briquette",
+     "tag": "연탄불"
+    }
+   ]
+  },
+  {
+   "line": "s03-07",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_old_grill_memory",
+     "caption": "그 시절 석쇠",
+     "tag": "파란 연기"
+    }
+   ]
+  },
+  {
+   "line": "s03-08",
+   "cards": [
+    {
+     "type": "note",
+     "text": "골목 가득\n고소한 냄새"
+    }
+   ]
+  },
+  {
+   "line": "s03-09",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "grilled_mackerel_plate",
+     "tag": "온 식구 한 끼"
+    }
+   ]
+  },
+  {
+   "line": "s03-10",
+   "cards": [
+    {
+     "type": "note",
+     "text": "두툼한 살 =\n아버지 몫"
+    }
+   ]
+  },
+  {
+   "line": "s03-11",
+   "bg": "bg_youngsoon_kitchen",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "dosirak_mackerel",
+     "tag": "고등어조림 도시락"
+    }
+   ]
+  },
+  {
+   "line": "s03-12",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_youngsoon_worried",
+     "name": "영순 할머니",
+     "tag": "요즘 고민"
+    }
+   ]
+  },
+  {
+   "line": "s03-13",
+   "bg": "bg_mart_fish_aisle_ko",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gan_godeungeo_import",
+     "tag": "노르웨이산 한 손"
+    },
+    {
+     "type": "stat",
+     "label": "늘 사던 노르웨이산 한 손",
+     "value": "1만",
+     "unit": "원 훌쩍",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s03-14",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "옆 칸 국산",
+     "left": {
+      "label": "노르웨이산",
+      "value": "비싸요",
+      "mark": "↑",
+      "asset": "mackerel_big"
+     },
+     "right": {
+      "label": "국산",
+      "value": "손바닥만",
+      "mark": "↓",
+      "asset": "mackerel_small"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s03-15",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_daughter_in_law",
+     "name": "며느리 (가상)",
+     "tag": "같이 장 보러"
+    }
+   ]
+  },
+  {
+   "line": "s03-16",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mackerel_big",
+     "tag": "살이 많아요"
+    },
+    {
+     "type": "note",
+     "text": "살이\n더 많대요"
+    }
+   ]
+  },
+  {
+   "line": "s03-17",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_youngsoon_putdown",
+     "name": "영순 할머니",
+     "tag": "들었다 놓았다"
+    }
+   ]
+  },
+  {
+   "line": "s03-18",
+   "cards": [
+    {
+     "type": "big",
+     "text": "안 산다",
+     "color": "red",
+     "sub": "할머니의 물음"
+    }
+   ]
+  },
+  {
+   "line": "s03-19",
+   "bg": "bg_busan_harbor",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "위드카뉴스",
+     "title": "고등어 어획 크게 늘어…풍년",
+     "date": "작년 여름"
+    }
+   ]
+  },
+  {
+   "line": "s03-20",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "풍년이라는데\n[큰 고등어]가 없다"
+    }
+   ]
+  },
+  {
+   "line": "s03-21",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_youngsoon_smile",
+     "name": "영순 할머니",
+     "tag": "물음표 풀기"
+    },
+    {
+     "type": "checklist",
+     "title": "할머니의 물음",
+     "items": [
+      {
+       "text": "우리 바다 고등어는 어디로?",
+       "mark": "?"
+      },
+      {
+       "text": "큰 고등어는 왜 없지?",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s04-01",
+   "bg": "bg_fish_sorting_market",
+   "cards": [
+    {
+     "type": "note",
+     "text": "꼭 짚을\n한 가지"
+    }
+   ]
+  },
+  {
+   "line": "s04-02",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "clip_mackerel_sorting"
+    }
+   ]
+  },
+  {
+   "line": "s04-03",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "kitchen_scale",
+     "tag": "한 마리 무게"
+    },
+    {
+     "type": "stat",
+     "label": "중·대형 고등어",
+     "value": "300~600",
+     "unit": "g",
+     "sub": "해양수산부 기준"
+    }
+   ]
+  },
+  {
+   "line": "s04-04",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mackerel_big",
+     "tag": "살 두툼한 그 고등어"
+    }
+   ]
+  },
+  {
+   "line": "s04-05",
+   "bg": "bg_mackerel_pile_ice",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 7.7,
+     "display": "7.7%",
+     "label": "작년 잡은 고등어 중 중·대형",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s04-06",
+   "source": "2026년 7월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "kitchen_scale",
+     "tag": "300g 넘는 건 드물어요"
+    },
+    {
+     "type": "stat",
+     "label": "300g 넘는 고등어",
+     "value": "0.7",
+     "unit": "%",
+     "sub": "작년 12월 · 부산공동어시장"
+    }
+   ]
+  },
+  {
+   "line": "s04-07",
+   "source": "2026년 7월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "big",
+     "text": "백에 하나",
+     "color": "red",
+     "sub": "도 안 돼요"
+    }
+   ]
+  },
+  {
+   "line": "s04-08",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "작년 우리 바다",
+     "left": {
+      "label": "고등어",
+      "value": "넘쳐요",
+      "mark": "↑",
+      "asset": "mackerel_small"
+     },
+     "right": {
+      "label": "큰 고등어",
+      "value": "가뭄",
+      "mark": "↓",
+      "asset": "mackerel_big"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s04-09",
+   "cards": [
+    {
+     "type": "term",
+     "term": "씨알 가뭄",
+     "gloss": "톤으로는 고등어가 넘치는데, 우리가 즐겨 사는 큰 고등어만 귀해진 상태",
+     "label": "오늘의 말"
+    }
+   ]
+  },
+  {
+   "line": "s04-10",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "톤으론 풍년\n밥상은 [흉년]"
+    }
+   ]
+  },
+  {
+   "line": "s04-11",
+   "bg": "bg_fishing_boats_port",
+   "cards": [
+    {
+     "type": "note",
+     "text": "아무도\n잘못 안 했는데"
+    }
+   ]
+  },
+  {
+   "line": "s04-12",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "씨알 가뭄",
+     "items": [
+      {
+       "text": "왜 생겼을까?",
+       "mark": "?"
+      },
+      {
+       "text": "밥상은 어떻게 바뀌었나?",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s04-13",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "이유 세 가지",
+     "items": [
+      {
+       "when": "첫째",
+       "text": "사라진 큰 고등어"
+      },
+      {
+       "when": "둘째",
+       "text": "아프리카로 간 작은 고등어"
+      },
+      {
+       "when": "셋째",
+       "text": "노르웨이의 고른 씨알"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-01",
+   "bg": "bg_mackerel_school",
+   "cards": [
+    {
+     "type": "big",
+     "text": "첫째",
+     "color": "yellow",
+     "sub": "사라진 큰 고등어"
+    }
+   ]
+  },
+  {
+   "line": "s05-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mackerel_small",
+     "tag": "작아진 씨알"
+    },
+    {
+     "type": "note",
+     "text": "어제오늘\n일이 아니에요"
+    }
+   ]
+  },
+  {
+   "line": "s05-03",
+   "bg": "bg_fish_market_stall",
+   "source": "2015년 5월 · 경향신문",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_mart_2000s",
+     "caption": "그때 마트 고등어",
+     "tag": ""
+    },
+    {
+     "type": "stat",
+     "label": "2000년대 마트 고등어",
+     "value": "450",
+     "unit": "g 안팎",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-04",
+   "source": "2015년 5월 · 경향신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "마트 고등어 한 마리",
+     "left": {
+      "label": "2000년대",
+      "value": "450g 안팎",
+      "asset": "mackerel_big"
+     },
+     "right": {
+      "label": "2015년 무렵",
+      "value": "300g 내외",
+      "mark": "↓",
+      "asset": "mackerel_small"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-05",
+   "source": "2015년 5월 · 경향신문",
+   "cards": [
+    {
+     "type": "big",
+     "text": "⅔",
+     "color": "red",
+     "sub": "크기로 줄었어요"
+    }
+   ]
+  },
+  {
+   "line": "s05-06",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "arrow_steep_down",
+     "tag": "더 빨라진 흐름"
+    }
+   ]
+  },
+  {
+   "line": "s05-07",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "중·대형 고등어 비중",
+     "unit": "%",
+     "items": [
+      {
+       "label": "2024년",
+       "value": 14.8,
+       "display": "14.8%"
+      },
+      {
+       "label": "작년",
+       "value": 7.7,
+       "display": "7.7%",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-08",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "big",
+     "text": "절반",
+     "color": "red",
+     "sub": "거의 반토막"
+    }
+   ]
+  },
+  {
+   "line": "s05-09",
+   "bg": "bg_purse_seine",
+   "source": "2025년 8월 · 위드카뉴스",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 3.6,
+     "display": "3.6%",
+     "label": "작년 7월까지 중·대형 비중",
+     "sub": "평년의 5분의 1"
+    }
+   ]
+  },
+  {
+   "line": "s05-10",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "큰 고등어 총량",
+     "items": [
+      {
+       "when": "2024년",
+       "text": "2만 톤"
+      },
+      {
+       "when": "작년",
+       "text": "1만 7천 톤"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-11",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mackerel_big",
+     "tag": "큰 고등어"
+    },
+    {
+     "type": "stat",
+     "label": "올해 상반기 큰 고등어",
+     "value": "1만",
+     "unit": "톤 수준",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-12",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "전체는 늘고\n[큰 놈만] 줄었다"
+    }
+   ]
+  },
+  {
+   "line": "s05-13",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_sea_sun_heat",
+     "label": "더워지는 바다",
+     "caption": "가장 많이 꼽는\n이유",
+     "tag": "수온"
+    }
+   ]
+  },
+  {
+   "line": "s05-14",
+   "bg": "bg_ocean_surface",
+   "source": "2025년 11월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "thermometer_sea",
+     "tag": "수온 1도"
+    },
+    {
+     "type": "stat",
+     "label": "물고기 사는 곳",
+     "value": "수백",
+     "unit": "km 이동",
+     "sub": "수온 1도만 올라도"
+    }
+   ]
+  },
+  {
+   "line": "s05-15",
+   "source": "2026년 7월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mackerel_big",
+     "tag": "큰 고등어"
+    },
+    {
+     "type": "note",
+     "text": "더위에\n더 예민"
+    }
+   ]
+  },
+  {
+   "line": "s05-16",
+   "source": "2026년 7월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "map_arrow_north",
+     "tag": "북쪽으로?"
+    }
+   ]
+  },
+  {
+   "line": "s05-17",
+   "cards": [
+    {
+     "type": "big",
+     "text": "가능성",
+     "color": "cyan",
+     "sub": "확정된 결론은 아니에요"
+    }
+   ]
+  },
+  {
+   "line": "s05-18",
+   "bg": "bg_fishing_fleet_night",
+   "source": "2015년 5월 · 경향신문",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "경향신문",
+     "title": "큰 고등어 왜 줄었나…원인 셋",
+     "date": "2015년 5월"
+    }
+   ]
+  },
+  {
+   "line": "s05-19",
+   "source": "2015년 5월 · 경향신문",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "2015년 무렵 꼽힌 이유",
+     "items": [
+      {
+       "text": "중국 어선 쌍끌이",
+       "mark": "✓"
+      },
+      {
+       "text": "어린 고등어 남획",
+       "mark": "✓"
+      },
+      {
+       "text": "수온 변화",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-20",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_fishing_boats_leave",
+     "label": "좁아진 어장",
+     "caption": "고기 잡을 바다가\n줄었어요",
+     "tag": "어장"
+    }
+   ]
+  },
+  {
+   "line": "s05-21",
+   "bg": "bg_sea_map_kor_jpn",
+   "source": "2026년 1월 · 부산일보",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "한일어업협정",
+     "items": [
+      {
+       "when": "2016년 6월",
+       "text": "마지막 협상"
+      },
+      {
+       "when": "그 뒤",
+       "text": "서로 입어 중단"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-22",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sea_barrier",
+     "tag": "막힌 일본 쪽 바다"
+    }
+   ]
+  },
+  {
+   "line": "s05-23",
+   "source": "2018년 5월 · 뉴스토마토",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "2015년 일본 쪽 바다에서",
+     "value": "9",
+     "unit": "%",
+     "sub": "대형선망 고등어 중"
+    }
+   ]
+  },
+  {
+   "line": "s05-24",
+   "bg": "bg_purse_seine_fleet",
+   "source": "2026년 1월 · 부산일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "fishing_boat",
+     "tag": "대형선망 선단"
+    },
+    {
+     "type": "stat",
+     "label": "우리 고등어 중",
+     "value": "90",
+     "unit": "% 이상",
+     "sub": "대형선망이 잡아요"
+    }
+   ]
+  },
+  {
+   "line": "s05-25",
+   "source": "2026년 1월 · 부산일보",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "대형선망 조합원",
+     "left": {
+      "label": "지금",
+      "value": "16명"
+     },
+     "right": {
+      "label": "예정",
+      "value": "14명",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-26",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "정리",
+     "items": [
+      {
+       "text": "바다는 더워지고",
+       "mark": "✓"
+      },
+      {
+       "text": "어장은 좁아지고",
+       "mark": "✓"
+      },
+      {
+       "text": "큰 고등어는 귀해지고",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-27",
+   "cards": [
+    {
+     "type": "note",
+     "text": "어부들 탓이\n아니에요"
+    }
+   ]
+  },
+  {
+   "line": "s05-28",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mackerel_small_pile",
+     "tag": "남은 작은 고등어"
+    },
+    {
+     "type": "big",
+     "text": "어디로?",
+     "color": "cyan",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-29",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "africa_map",
+     "tag": "다음: 아프리카"
+    }
+   ]
+  },
+  {
+   "line": "s06-01",
+   "bg": "bg_west_africa_market",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘째",
+     "color": "yellow",
+     "sub": "아프리카로 간 작은 고등어"
+    }
+   ]
+  },
+  {
+   "line": "s06-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mackerel_small",
+     "tag": "잘 안 사던 작은 고등어"
+    },
+    {
+     "type": "note",
+     "text": "값이\n형편없었죠"
+    }
+   ]
+  },
+  {
+   "line": "s06-03",
+   "bg": "bg_fish_boxes_crates",
+   "source": "2025년 12월 · 인사이트",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "fish_box_ice",
+     "tag": "사료용"
+    },
+    {
+     "type": "stat",
+     "label": "작은 고등어 한 상자",
+     "value": "2~3만",
+     "unit": "원대",
+     "sub": "사료용"
+    }
+   ]
+  },
+  {
+   "line": "s06-04",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_africa_fish_market",
+     "caption": "서아프리카 시장",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-05",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flags_ghana_ivory",
+     "tag": "가나 · 코트디부아르"
+    }
+   ]
+  },
+  {
+   "line": "s06-06",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_smoking_fish",
+     "label": "통째로 훈연",
+     "caption": "굽고, 튀기고,\n훈연해서",
+     "tag": "서아프리카 밥상"
+    }
+   ]
+  },
+  {
+   "line": "s06-07",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "smoked_fish",
+     "tag": "통째로"
+    },
+    {
+     "type": "note",
+     "text": "작은 게\n오히려 딱!"
+    }
+   ]
+  },
+  {
+   "line": "s06-08",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "사료에서\n[남의 밥상 반찬]"
+    }
+   ]
+  },
+  {
+   "line": "s06-09",
+   "bg": "bg_fish_auction_hall",
+   "source": "2025년 12월 · 인사이트",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "작은 고등어 한 상자",
+     "left": {
+      "label": "사료용",
+      "value": "2~3만 원대"
+     },
+     "right": {
+      "label": "수출 바람",
+      "value": "최대 7만 원",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s06-10",
+   "source": "2026년 12월 · 위드카뉴스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "fish_box_ice",
+     "tag": "부산공동어시장"
+    },
+    {
+     "type": "stat",
+     "label": "고등어 경매값",
+     "value": "3,112",
+     "unit": "원/kg",
+     "sub": "올해 평균"
+    }
+   ]
+  },
+  {
+   "line": "s06-11",
+   "source": "2026년 12월 · 위드카뉴스",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "고등어 경매값",
+     "unit": "원/kg",
+     "items": [
+      {
+       "label": "작년",
+       "value": 2102,
+       "display": "2,102"
+      },
+      {
+       "label": "올해",
+       "value": 3112,
+       "display": "3,112",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-12",
+   "source": "2025년 12월 · 인사이트",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "부산 어시장 고등어 판매액",
+     "left": {
+      "label": "재작년",
+      "value": "1,095억 원"
+     },
+     "right": {
+      "label": "작년",
+      "value": "1,790억 원",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s06-13",
+   "source": "2025년 12월 · 인사이트",
+   "cards": [
+    {
+     "type": "big",
+     "text": "+64%",
+     "color": "yellow",
+     "sub": "1년 새"
+    }
+   ]
+  },
+  {
+   "line": "s06-14",
+   "bg": "bg_container_ship",
+   "source": "2026년 12월 · 위드카뉴스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_egypt",
+     "tag": "이집트"
+    },
+    {
+     "type": "stat",
+     "label": "이집트가 사 간 냉동 고등어",
+     "value": "230만",
+     "unit": "달러",
+     "sub": "110만 달러에서"
+    }
+   ]
+  },
+  {
+   "line": "s06-15",
+   "source": "2026년 7월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_china",
+     "tag": "중국으로도"
+    }
+   ]
+  },
+  {
+   "line": "s06-16",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋 중 둘",
+     "sub": "작년 잡은 고등어가 수출로"
+    }
+   ]
+  },
+  {
+   "line": "s06-17",
+   "source": "2026년 7월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "헤럴드경제",
+     "title": "많이 잡아도 국내 팔 물량 없다",
+     "date": "올해 7월"
+    }
+   ]
+  },
+  {
+   "line": "s06-18",
+   "bg": "bg_fish_auction_hall",
+   "cards": [
+    {
+     "type": "note",
+     "text": "누가\n덕을 볼까?"
+    }
+   ]
+  },
+  {
+   "line": "s06-19",
+   "source": "2026년 12월 · 위드카뉴스",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_fish_auction",
+     "label": "경매장",
+     "caption": "선단과\n중도매인",
+     "tag": "덕 보는 쪽"
+    }
+   ]
+  },
+  {
+   "line": "s06-20",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_fisher_smile",
+     "name": "어민 (가상)",
+     "tag": "제값 받는 고등어"
+    }
+   ]
+  },
+  {
+   "line": "s06-21",
+   "bg": "bg_fish_counter",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "국내 고등어값도 ↑"
+    }
+   ]
+  },
+  {
+   "line": "s06-22",
+   "source": "2025년 11월 · 세계일보",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "냉장 고등어 산지값",
+     "value": "6,591",
+     "unit": "원/kg",
+     "sub": "작년 가을"
+    }
+   ]
+  },
+  {
+   "line": "s06-23",
+   "source": "2025년 11월 · 세계일보",
+   "cards": [
+    {
+     "type": "big",
+     "text": "+100%",
+     "color": "red",
+     "sub": "1년 새, 그 이상"
+    }
+   ]
+  },
+  {
+   "line": "s06-24",
+   "source": "2025년 8월 · 위드카뉴스",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "위드카뉴스",
+     "title": "큰 고등어 줄어 값 뛰었다",
+     "date": "작년 8월"
+    }
+   ]
+  },
+  {
+   "line": "s06-25",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "정리",
+     "items": [
+      {
+       "text": "큰 고등어는 귀하고",
+       "mark": "✓"
+      },
+      {
+       "text": "작은 고등어는 바다 건너로",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-26",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "empty_plate",
+     "tag": "밥상의 빈자리"
+    },
+    {
+     "type": "big",
+     "text": "누가?",
+     "color": "cyan",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-27",
+   "bg": "bg_norway_fjord",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_norway_harbor",
+     "caption": "북쪽 바다 노르웨이",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-01",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋째",
+     "color": "yellow",
+     "sub": "노르웨이의 고른 씨알"
+    }
+   ]
+  },
+  {
+   "line": "s07-02",
+   "source": "2024년 7월 · 인사이트",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_norway_fishing_vessel",
+     "caption": "노르웨이 어선",
+     "tag": "노르웨이 측 설명"
+    },
+    {
+     "type": "note",
+     "text": "약 20년 전부터\n한국에"
+    }
+   ]
+  },
+  {
+   "line": "s07-03",
+   "source": "2024년 7월 · 인사이트",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "2023년 한국에 보낸 고등어",
+     "value": "4만 1천",
+     "unit": "톤 넘게",
+     "sub": "노르웨이 측 자료"
+    }
+   ]
+  },
+  {
+   "line": "s07-04",
+   "cards": [
+    {
+     "type": "note",
+     "text": "노르웨이 측\n자료예요"
+    }
+   ]
+  },
+  {
+   "line": "s07-05",
+   "bg": "bg_norway_trawler",
+   "source": "2024년 7월 · 인사이트",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "clip_fish_pump"
+    }
+   ]
+  },
+  {
+   "line": "s07-06",
+   "source": "2024년 7월 · 인사이트",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cold_tank",
+     "tag": "냉각 탱크"
+    },
+    {
+     "type": "stat",
+     "label": "탱크 바닷물",
+     "value": "영하 2",
+     "unit": "도",
+     "sub": "노르웨이 측 설명"
+    }
+   ]
+  },
+  {
+   "line": "s07-07",
+   "source": "2024년 7월 · 인사이트",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_fish_grading",
+     "label": "크기 다섯 등급",
+     "caption": "기계가 나누고\n곧바로 얼려요",
+     "tag": "노르웨이 측 설명"
+    }
+   ]
+  },
+  {
+   "line": "s07-08",
+   "bg": "bg_fish_processing",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "frozen_fish_block",
+     "tag": "고른 씨알"
+    },
+    {
+     "type": "checklist",
+     "title": "일 년 내내",
+     "items": [
+      {
+       "text": "비슷한 크기",
+       "mark": "✓"
+      },
+      {
+       "text": "비슷한 품질",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-09",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "shopping_cart",
+     "tag": "마트 입장에선"
+    },
+    {
+     "type": "note",
+     "text": "이만큼 편한\n물건이 없죠"
+    }
+   ]
+  },
+  {
+   "line": "s07-10",
+   "bg": "bg_container_port",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cargo_ship",
+     "tag": "수입 고등어"
+    },
+    {
+     "type": "stat",
+     "label": "작년 들여온 고등어",
+     "value": "8만 3천",
+     "unit": "톤쯤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-11",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 80.5,
+     "display": "80.5%",
+     "label": "그중 노르웨이산",
+     "sub": "작년"
+    }
+   ]
+  },
+  {
+   "line": "s07-12",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_norway",
+     "tag": "노르웨이산"
+    },
+    {
+     "type": "stat",
+     "label": "작년 노르웨이산 고등어",
+     "value": "약 6만 6,700",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-13",
+   "source": "2026년 9월 · 세계일보",
+   "cards": [
+    {
+     "type": "big",
+     "text": "열에 넷+",
+     "color": "yellow",
+     "sub": "우리가 먹은 고등어 중"
+    }
+   ]
+  },
+  {
+   "line": "s07-14",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "남은 고등어 ≠\n[모자란 고등어]"
+    }
+   ]
+  },
+  {
+   "line": "s07-15",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "씨알 가뭄의 빈자리",
+     "left": {
+      "label": "국산",
+      "value": "큰 놈 귀해요",
+      "mark": "↓",
+      "asset": "mackerel_small"
+     },
+     "right": {
+      "label": "노르웨이산",
+      "value": "채웠어요",
+      "mark": "✓",
+      "asset": "mackerel_big"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s07-16",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_north_sea_trawler",
+     "label": "올해 노르웨이",
+     "caption": "그곳에서\n일이 터졌다",
+     "tag": "북대서양"
+    }
+   ]
+  },
+  {
+   "line": "s07-17",
+   "bg": "bg_north_atlantic",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "노르웨이 고등어 쿼터",
+     "left": {
+      "label": "작년",
+      "value": "16만 5천 톤"
+     },
+     "right": {
+      "label": "올해",
+      "value": "7만 9천 톤",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s07-18",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "scissors_quota",
+     "tag": "쿼터 싹둑"
+    },
+    {
+     "type": "big",
+     "text": "-52%",
+     "color": "red",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-19",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "atlantic_map",
+     "tag": "북동대서양 나라들"
+    },
+    {
+     "type": "note",
+     "text": "함께\n크게 줄였어요"
+    }
+   ]
+  },
+  {
+   "line": "s07-20",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "경향신문",
+     "title": "과학자들 \"고등어 더 줄여야\"",
+     "date": "올해 1월"
+    }
+   ]
+  },
+  {
+   "line": "s07-21",
+   "source": "2026년 11월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "fishing_boat",
+     "tag": "노르웨이 생산"
+    },
+    {
+     "type": "stat",
+     "label": "10월까지 노르웨이 고등어 생산",
+     "value": "-46.3",
+     "unit": "%",
+     "sub": "작년보다"
+    }
+   ]
+  },
+  {
+   "line": "s07-22",
+   "cards": [
+    {
+     "type": "big",
+     "text": "값 ↑",
+     "color": "red",
+     "sub": "물건이 줄면"
+    }
+   ]
+  },
+  {
+   "line": "s07-23",
+   "bg": "bg_supermarket_fish_aisle",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gan_godeungeo_import",
+     "tag": "수입 간고등어"
+    },
+    {
+     "type": "stat",
+     "label": "수입 간고등어 한 손",
+     "value": "1만 363",
+     "unit": "원",
+     "sub": "작년 12월"
+    }
+   ]
+  },
+  {
+   "line": "s07-24",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "수입 간고등어 한 손",
+     "left": {
+      "label": "2년 앞서",
+      "value": "6,803원"
+     },
+     "right": {
+      "label": "작년 12월",
+      "value": "1만 363원",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s07-25",
+   "source": "2026년 11월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "지난달 말"
+    },
+    {
+     "type": "stat",
+     "label": "수입 간고등어 한 손",
+     "value": "1만 1,844",
+     "unit": "원",
+     "sub": "평년보다 45.7% 비싸요"
+    }
+   ]
+  },
+  {
+   "line": "s07-26",
+   "source": "2026년 11월 · 세계일보",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "수입 간고등어 한 손",
+     "items": [
+      {
+       "when": "2년 앞서",
+       "text": "6,803원"
+      },
+      {
+       "when": "작년 12월",
+       "text": "1만 363원"
+      },
+      {
+       "when": "지난달 말",
+       "text": "1만 1,844원"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-27",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "question_marks",
+     "tag": "반전 하나"
+    },
+    {
+     "type": "note",
+     "text": "값 이야기에\n반전이"
+    }
+   ]
+  },
+  {
+   "line": "s08-01",
+   "bg": "bg_mackerel_ice",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "수입이 국산보다\n[비싸졌다]"
+    }
+   ]
+  },
+  {
+   "line": "s08-02",
+   "source": "2026년 6월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gan_godeungeo_import",
+     "tag": "수입 간고등어"
+    },
+    {
+     "type": "stat",
+     "label": "올해 6월 수입 한 손",
+     "value": "1만 905",
+     "unit": "원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s08-03",
+   "source": "2026년 6월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "같은 날 국산 간고등어 한 손",
+     "value": "6,223",
+     "unit": "원",
+     "sub": "수입은 1만 905원"
+    }
+   ]
+  },
+  {
+   "line": "s08-04",
+   "source": "2026년 6월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "big",
+     "text": "1.75배",
+     "sub": "수입이 국산의 약"
+    }
+   ]
+  },
+  {
+   "line": "s08-05",
+   "bg": "bg_wholesale_fish_market",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "frozen_fish_block",
+     "tag": "도매로 가면"
+    }
+   ]
+  },
+  {
+   "line": "s08-06",
+   "source": "2026년 6월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "냉동 고등어 1kg 도매값",
+     "unit": "원",
+     "items": [
+      {
+       "label": "국산",
+       "value": 4405,
+       "display": "4,405"
+      },
+      {
+       "label": "수입산",
+       "value": 8810,
+       "display": "8,810",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s08-07",
+   "source": "2026년 6월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "big",
+     "text": "2배",
+     "color": "yellow",
+     "sub": "딱 두 배"
+    }
+   ]
+  },
+  {
+   "line": "s08-08",
+   "bg": "bg_supermarket_aisle",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_supermarket_carts",
+     "label": "마트 장보기",
+     "caption": "손님들 발길이\n국산 쪽으로",
+     "tag": "발길"
+    }
+   ]
+  },
+  {
+   "line": "s08-09",
+   "source": "2026년 6월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "한 대형마트 국산 고등어 매출",
+     "value": "+49.4",
+     "unit": "%",
+     "sub": "올해 1~5월"
+    }
+   ]
+  },
+  {
+   "line": "s08-10",
+   "source": "2026년 6월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "올해 1~5월 매출",
+     "left": {
+      "label": "국산",
+      "value": "+49.4%",
+      "mark": "↑",
+      "asset": "gan_godeungeo_kor"
+     },
+     "right": {
+      "label": "수입",
+      "value": "-5%",
+      "mark": "↓",
+      "asset": "gan_godeungeo_import"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s08-11",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_youngsoon_putdown",
+     "name": "영순 할머니처럼",
+     "tag": "노르웨이산을 내려놓고"
+    }
+   ]
+  },
+  {
+   "line": "s08-12",
+   "source": "2026년 6월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_chile",
+     "tag": "칠레산 고등어"
+    }
+   ]
+  },
+  {
+   "line": "s08-13",
+   "source": "2026년 6월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "파는 쪽 설명",
+     "items": [
+      {
+       "text": "노르웨이산보다 크다",
+       "mark": "✓"
+      },
+      {
+       "text": "값은 절반 수준",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s08-14",
+   "bg": "bg_government_building",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "stamp_daechaek",
+     "tag": "물가 대책"
+    }
+   ]
+  },
+  {
+   "line": "s08-15",
+   "source": "2026년 3월 · 뉴스토마토",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "물가 특별 관리 품목",
+     "value": "23",
+     "unit": "가지",
+     "sub": "고등어 포함"
+    }
+   ]
+  },
+  {
+   "line": "s08-16",
+   "source": "2025년 8월 · 위드카뉴스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "tariff_cut",
+     "tag": "관세 인하"
+    },
+    {
+     "type": "stat",
+     "label": "수입 고등어 관세 인하",
+     "value": "1만",
+     "unit": "톤",
+     "sub": "작년"
+    }
+   ]
+  },
+  {
+   "line": "s08-17",
+   "source": "2026년 11월 · 세계일보",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "정부 대책",
+     "items": [
+      {
+       "when": "작년",
+       "text": "수입 1만 톤 관세 인하"
+      },
+      {
+       "when": "올해",
+       "text": "물가 특별 관리 품목"
+      },
+      {
+       "when": "7월",
+       "text": "노르웨이서 2천 톤 더"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s08-18",
+   "bg": "bg_container_ship",
+   "source": "2026년 11월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cargo_ship",
+     "tag": "수입량"
+    },
+    {
+     "type": "stat",
+     "label": "10월까지 고등어 수입량",
+     "value": "-28.5",
+     "unit": "%",
+     "sub": "작년보다"
+    }
+   ]
+  },
+  {
+   "line": "s08-19",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mackerel_pair_hands",
+     "tag": "다시 눈에 들어온 국산"
+    },
+    {
+     "type": "note",
+     "text": "작아도\n국산"
+    }
+   ]
+  },
+  {
+   "line": "s09-01",
+   "bg": "bg_comment_section",
+   "cards": [
+    {
+     "type": "note",
+     "text": "공정하게\n짚어 볼게요"
+    }
+   ]
+  },
+  {
+   "line": "s09-02",
+   "cards": [
+    {
+     "type": "big",
+     "text": "다섯 가지",
+     "color": "cyan",
+     "sub": "댓글에서 많이 보이는 이야기"
+    }
+   ]
+  },
+  {
+   "line": "s09-03",
+   "bg": "bg_wholesale_fish_market",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "middleman_handshake",
+     "tag": "하나: 중간 상인 탓?"
+    }
+   ]
+  },
+  {
+   "line": "s09-04",
+   "source": "2025년 11월 · 뉴스토마토",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 63.5,
+     "display": "63.5%",
+     "label": "수산물 평균 유통비용",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-05",
+   "bg": "bg_distribution_chain",
+   "source": "2025년 11월 · 뉴스토마토",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "refrigerated_truck",
+     "tag": "어부 → 밥상"
+    },
+    {
+     "type": "stat",
+     "label": "수산물 유통",
+     "value": "6",
+     "unit": "단계",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-06",
+   "source": "2025년 11월 · 뉴스토마토",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "뉴스토마토",
+     "title": "정부, 수산물 유통 단계 줄인다",
+     "date": "작년 11월"
+    }
+   ]
+  },
+  {
+   "line": "s09-07",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "scissors_quota",
+     "tag": "노르웨이 쿼터"
+    },
+    {
+     "type": "stat",
+     "label": "올해 노르웨이 쿼터",
+     "value": "-52",
+     "unit": "%",
+     "sub": "값이 오른 분명한 이유"
+    }
+   ]
+  },
+  {
+   "line": "s09-08",
+   "cards": [
+    {
+     "type": "big",
+     "text": "증거 ✕",
+     "color": "red",
+     "sub": "저희가 본 자료에선"
+    }
+   ]
+  },
+  {
+   "line": "s09-09",
+   "bg": "bg_container_port",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_reefer_loading",
+     "caption": "수출되는 고등어",
+     "tag": "둘: 수출을 막아라?"
+    }
+   ]
+  },
+  {
+   "line": "s09-10",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "나가고 들어오는 고등어",
+     "left": {
+      "label": "수출",
+      "value": "작은 고등어",
+      "asset": "mackerel_small"
+     },
+     "right": {
+      "label": "수입",
+      "value": "큰 고등어",
+      "asset": "mackerel_big"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s09-11",
+   "cards": [
+    {
+     "type": "note",
+     "text": "수출 막아도\n큰 놈은 그대로"
+    }
+   ]
+  },
+  {
+   "line": "s09-12",
+   "cards": [
+    {
+     "type": "note",
+     "text": "작은 것도\n팔면 산다\n일리 있어요"
+    }
+   ]
+  },
+  {
+   "line": "s09-13",
+   "bg": "bg_mackerel_pile_ice",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mackerel_whole",
+     "tag": "셋: 국산은 비리다?"
+    }
+   ]
+  },
+  {
+   "line": "s09-14",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "맛 차이는 어디서?",
+     "items": [
+      {
+       "text": "씨알 크기",
+       "mark": "✓"
+      },
+      {
+       "text": "잡은 뒤 얼마나 차갑게",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s09-15",
+   "cards": [
+    {
+     "type": "note",
+     "text": "노르웨이 자랑은\n홍보 자료"
+    }
+   ]
+  },
+  {
+   "line": "s09-16",
+   "cards": [
+    {
+     "type": "big",
+     "text": "근거 없음",
+     "color": "cyan",
+     "sub": "우리 바다가 더러워서?"
+    }
+   ]
+  },
+  {
+   "line": "s09-17",
+   "bg": "bg_young_fish_catch",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mackerel_small",
+     "tag": "넷: 어린 고기 남획?"
+    }
+   ]
+  },
+  {
+   "line": "s09-18",
+   "source": "2015년 5월 · 경향신문",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "경향신문",
+     "title": "어린 고등어 남획도 원인",
+     "date": "2015년 5월"
+    }
+   ]
+  },
+  {
+   "line": "s09-19",
+   "source": "2019년 3월 · 데일리안",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ruler_fish",
+     "tag": "금지체장"
+    },
+    {
+     "type": "stat",
+     "label": "잡으면 안 되는 고등어",
+     "value": "21",
+     "unit": "cm 이하",
+     "sub": "원칙적으로 금지"
+    }
+   ]
+  },
+  {
+   "line": "s09-20",
+   "source": "2023년 5월 · 대한민국 정책브리핑",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "calendar_closed",
+     "tag": "금어기"
+    },
+    {
+     "type": "note",
+     "text": "4~6월 중\n한 달 쉬어요"
+    }
+   ]
+  },
+  {
+   "line": "s09-21",
+   "bg": "bg_supermarket_fish_aisle",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "origin_label_ko",
+     "tag": "다섯: 원산지 표시"
+    }
+   ]
+  },
+  {
+   "line": "s09-22",
+   "source": "2024년 4월 · SBS Biz",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 45.9,
+     "display": "45.9%",
+     "label": "원산지 표시를 믿는다",
+     "sub": "절반이 안 돼요"
+    }
+   ]
+  },
+  {
+   "line": "s09-23",
+   "source": "2013년 10월 · 세계일보",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "2013년 한 대형마트 국산 고등어 판매",
+     "value": "-22.3",
+     "unit": "%",
+     "sub": "안전 걱정"
+    }
+   ]
+  },
+  {
+   "line": "s09-24",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "요즘 노르웨이산이 많은 이유",
+     "left": {
+      "label": "안전 문제",
+      "value": "아니에요",
+      "mark": "✕"
+     },
+     "right": {
+      "label": "씨알과 쿼터",
+      "value": "이거예요",
+      "mark": "✓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s09-25",
+   "bg": "bg_fish_counter",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "국산값도"
+    },
+    {
+     "type": "note",
+     "text": "마냥 싸진\n않아요"
+    }
+   ]
+  },
+  {
+   "line": "s09-26",
+   "source": "2026년 11월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mackerel_whole",
+     "tag": "국산 큰 고등어 생물"
+    },
+    {
+     "type": "stat",
+     "label": "한 마리",
+     "value": "4,801",
+     "unit": "원",
+     "sub": "지난달 말"
+    }
+   ]
+  },
+  {
+   "line": "s09-27",
+   "source": "2026년 11월 · 세계일보",
+   "cards": [
+    {
+     "type": "big",
+     "text": "+11.8%",
+     "color": "red",
+     "sub": "1년 전보다"
+    }
+   ]
+  },
+  {
+   "line": "s09-28",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "모두 [각자 사정]이\n있어요"
+    }
+   ]
+  },
+  {
+   "line": "s10-01",
+   "bg": "bg_north_atlantic",
+   "cards": [
+    {
+     "type": "big",
+     "text": "걱정 둘",
+     "color": "red",
+     "sub": "그래도 남는 것"
+    }
+   ]
+  },
+  {
+   "line": "s10-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "atlantic_map",
+     "tag": "첫째: 북쪽 바다 자원"
+    }
+   ]
+  },
+  {
+   "line": "s10-03",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "올해 북동대서양 고등어 총어획량",
+     "value": "29만 9천",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s10-04",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "올해 고등어 총어획량",
+     "left": {
+      "label": "정한 양",
+      "value": "29만 9천 톤",
+      "mark": "↑"
+     },
+     "right": {
+      "label": "과학자 권고",
+      "value": "17만 4천 톤"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s10-05",
+   "source": "2026년 1월 · 경향신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cert_badge_lost",
+     "tag": "지속 가능 어업 인증"
+    },
+    {
+     "type": "big",
+     "text": "인증 ✕",
+     "color": "red",
+     "sub": "2019년에 잃었어요"
+    }
+   ]
+  },
+  {
+   "line": "s10-06",
+   "cards": [
+    {
+     "type": "note",
+     "text": "내년은\n장담 못 해요"
+    }
+   ]
+  },
+  {
+   "line": "s10-07",
+   "source": "2026년 11월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_norway",
+     "tag": "노르웨이산 수출 단가"
+    },
+    {
+     "type": "stat",
+     "label": "10월 수출 단가",
+     "value": "5.9",
+     "unit": "달러/kg",
+     "sub": "1년 새 15.7% ↑"
+    }
+   ]
+  },
+  {
+   "line": "s10-08",
+   "bg": "bg_fishing_boats_port",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "fishing_boat",
+     "tag": "둘째: 우리 바다"
+    }
+   ]
+  },
+  {
+   "line": "s10-09",
+   "source": "2026년 11월 · 세계일보",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "지난 10월 우리 고등어 생산",
+     "value": "6,029",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s10-10",
+   "source": "2026년 11월 · 세계일보",
+   "cards": [
+    {
+     "type": "big",
+     "text": "-38.3%",
+     "color": "red",
+     "sub": "작년 같은 달보다"
+    }
+   ]
+  },
+  {
+   "line": "s10-11",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "풍년은\n[해마다 오지 않아요]"
+    }
+   ]
+  },
+  {
+   "line": "s10-12",
+   "source": "2026년 7월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 60,
+     "display": "60%",
+     "label": "연근해 어획, 1980년대 대비",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s10-13",
+   "bg": "bg_grill_restaurant_alley",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_grill_restaurant_table",
+     "caption": "우리 밥상 얘기",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s10-14",
+   "source": "2026년 7월 · 헤럴드경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "grilled_mackerel_plate",
+     "tag": "고등어 백반"
+    },
+    {
+     "type": "stat",
+     "label": "서울 생선구이 골목 고등어 백반",
+     "value": "1만 5천",
+     "unit": "원 수준",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s10-15",
+   "source": "2026년 1월 · 경북매일",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "경북매일",
+     "title": "고등어값에 장바구니 한숨",
+     "date": "올해 1월"
+    }
+   ]
+  },
+  {
+   "line": "s10-16",
+   "source": "2026년 1월 · 경북매일",
+   "cards": [
+    {
+     "type": "note",
+     "text": "선뜻\n못 사요"
+    }
+   ]
+  },
+  {
+   "line": "s10-17",
+   "cards": [
+    {
+     "type": "note",
+     "text": "국민 반찬,\n요령으로 지켜요"
+    }
+   ]
+  },
+  {
+   "line": "s11-01",
+   "bg": "bg_market_street",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "이번 주 세 가지",
+     "items": [
+      {
+       "when": "하나",
+       "text": "씨알 욕심 내려놓기"
+      },
+      {
+       "when": "둘",
+       "text": "원산지와 무게 보기"
+      },
+      {
+       "when": "셋",
+       "text": "할인 날짜 챙기기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-02",
+   "cards": [
+    {
+     "type": "big",
+     "text": "하나",
+     "color": "yellow",
+     "sub": "씨알 욕심 내려놓기"
+    }
+   ]
+  },
+  {
+   "line": "s11-03",
+   "source": "2026년 3월 · 뉴스토마토",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mackerel_small",
+     "tag": "국민 실속 고등어"
+    },
+    {
+     "type": "note",
+     "text": "올봄\n나왔어요"
+    }
+   ]
+  },
+  {
+   "line": "s11-04",
+   "source": "2026년 3월 · 뉴스토마토",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "four_mackerel_pack",
+     "tag": "작은 고등어 네 마리"
+    },
+    {
+     "type": "stat",
+     "label": "국민 실속 고등어",
+     "value": "6,900",
+     "unit": "원",
+     "sub": "300~400g대 네 마리"
+    }
+   ]
+  },
+  {
+   "line": "s11-05",
+   "source": "2026년 3월 · 뉴스토마토",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "9,900원 대신 6,900원",
+     "left": {
+      "label": "작은 것 네 마리",
+      "value": "6,900원",
+      "asset": "four_mackerel_pack"
+     },
+     "right": {
+      "label": "큰 것 두 마리",
+      "value": "9,900원",
+      "asset": "two_big_mackerel_pack"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s11-06",
+   "source": "2026년 3월 · 뉴스토마토",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "blindfold_taste",
+     "tag": "블라인드 시식"
+    },
+    {
+     "type": "note",
+     "text": "맛 차이\n없더래요"
+    }
+   ]
+  },
+  {
+   "line": "s11-07",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "조림·찌개엔\n[작은 것도 충분]"
+    }
+   ]
+  },
+  {
+   "line": "s11-08",
+   "bg": "bg_supermarket_fish_aisle",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "origin_label_ko",
+     "tag": "포장 두 군데"
+    },
+    {
+     "type": "big",
+     "text": "둘",
+     "color": "yellow",
+     "sub": "원산지와 무게"
+    }
+   ]
+  },
+  {
+   "line": "s11-09",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "같은 한 손",
+     "left": {
+      "label": "국산",
+      "value": "더 쌀 때가 많아요",
+      "mark": "↓",
+      "asset": "gan_godeungeo_kor"
+     },
+     "right": {
+      "label": "수입",
+      "value": "비싸요",
+      "mark": "↑",
+      "asset": "gan_godeungeo_import"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s11-10",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "kitchen_scale",
+     "tag": "한 마리 몇 그램?"
+    },
+    {
+     "type": "checklist",
+     "title": "포장 보기",
+     "items": [
+      {
+       "text": "원산지",
+       "mark": "✓"
+      },
+      {
+       "text": "무게",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-11",
+   "bg": "bg_supermarket_aisle",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋",
+     "color": "yellow",
+     "sub": "할인 날짜 챙기기"
+    }
+   ]
+  },
+  {
+   "line": "s11-12",
+   "source": "2026년 1월 · 경북매일",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "discount_tag",
+     "tag": "수산대전"
+    },
+    {
+     "type": "stat",
+     "label": "고등어 할인",
+     "value": "30~60",
+     "unit": "%",
+     "sub": "수산대전 기간"
+    }
+   ]
+  },
+  {
+   "line": "s11-13",
+   "source": "2026년 1월 · 경북매일",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "한 사람당 할인 한도",
+     "value": "1만",
+     "unit": "원",
+     "sub": "식구 수대로 나눠서"
+    }
+   ]
+  },
+  {
+   "line": "s11-14",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "이번 주 장보기",
+     "items": [
+      {
+       "text": "씨알 내려놓기",
+       "mark": "✓"
+      },
+      {
+       "text": "원산지와 무게 보기",
+       "mark": "✓"
+      },
+      {
+       "text": "할인 날짜 챙기기",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s12-01",
+   "bg": "bg_mart_fish_aisle_ko",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_youngsoon_smile",
+     "name": "영순 할머니",
+     "tag": "다시 마트"
+    }
+   ]
+  },
+  {
+   "line": "s12-02",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_fish_counter",
+     "caption": "생선 코너 앞",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s12-03",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_youngsoon_choose",
+     "name": "영순 할머니",
+     "tag": "작은 국산 네 마리"
+    },
+    {
+     "type": "sticker",
+     "asset": "four_mackerel_pack",
+     "tag": "국산 네 마리"
+    }
+   ]
+  },
+  {
+   "line": "s12-04",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "origin_label_ko",
+     "tag": "포장 뒷면"
+    },
+    {
+     "type": "checklist",
+     "title": "또렷이 적힌 것",
+     "items": [
+      {
+       "text": "국산",
+       "mark": "✓"
+      },
+      {
+       "text": "한 마리 무게",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s12-05",
+   "bg": "bg_home_kitchen_pan",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_mackerel_frying_pan",
+     "label": "프라이팬 위",
+     "caption": "그 냄새는\n그대로",
+     "tag": "영순 할머니 저녁"
+    }
+   ]
+  },
+  {
+   "line": "s12-06",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_youngsoon_happy",
+     "name": "영순 할머니",
+     "tag": "작아도 고등어"
+    }
+   ]
+  },
+  {
+   "line": "s12-07",
+   "bg": "bg_ocean_aerial",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "작년",
+     "left": {
+      "label": "우리 바다",
+      "value": "고등어 남아요",
+      "mark": "↑",
+      "asset": "mackerel_small"
+     },
+     "right": {
+      "label": "밥상",
+      "value": "노르웨이산 많아요",
+      "asset": "mackerel_big"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s12-08",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "없어서가 아니라\n[씨알 가뭄]"
+    }
+   ]
+  },
+  {
+   "line": "s12-09",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "씨알 가뭄",
+     "items": [
+      {
+       "text": "큰 고등어는 귀해지고",
+       "mark": "✓"
+      },
+      {
+       "text": "작은 고등어는 아프리카로",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s12-10",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "frozen_mackerel_carton",
+     "tag": "그 노르웨이산마저"
+    },
+    {
+     "type": "big",
+     "text": "줄었다",
+     "color": "red",
+     "sub": "노르웨이 쿼터"
+    }
+   ]
+  },
+  {
+   "line": "s12-11",
+   "cards": [
+    {
+     "type": "term",
+     "term": "씨알 가뭄",
+     "gloss": "톤으로는 고등어가 넘치는데, 우리가 즐겨 사는 큰 고등어만 귀해진 상태",
+     "label": "오늘의 말"
+    }
+   ]
+  },
+  {
+   "line": "s12-12",
+   "bg": "bg_harbor_sunset",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mackerel_small_pile",
+     "tag": "작은 고등어의 맛"
+    },
+    {
+     "type": "note",
+     "text": "알아보는\n눈"
+    }
+   ]
+  },
+  {
+   "line": "s12-13",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_korean_table",
+     "caption": "우리 밥상",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s13-01",
+   "bg": "bg_cta_board",
+   "cards": [
+    {
+     "type": "note",
+     "text": "마지막으로\n여쭤볼게요"
+    }
+   ]
+  },
+  {
+   "line": "s13-02",
+   "cards": [
+    {
+     "type": "question",
+     "q": "고등어, 여러분은 어떻게 고르세요?",
+     "a": "작아도 값싼 국산 고등어",
+     "b": "비싸도 살 두툼한 수입 고등어"
+    }
+   ]
+  },
+  {
+   "line": "s13-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mackerel_small",
+     "tag": "A"
+    },
+    {
+     "type": "big",
+     "text": "A",
+     "color": "cyan",
+     "sub": "작아도 싸게"
+    }
+   ]
+  },
+  {
+   "line": "s13-04",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mackerel_big",
+     "tag": "B"
+    },
+    {
+     "type": "big",
+     "text": "B",
+     "color": "yellow",
+     "sub": "비싸도 두툼하게"
+    }
+   ]
+  },
+  {
+   "line": "s13-05",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "comment_bubbles",
+     "tag": "댓글로 A 또는 B"
+    }
+   ]
+  },
+  {
+   "line": "s13-06",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "subscribe_like",
+     "tag": "구독 · 좋아요"
+    }
+   ]
+  },
+  {
+   "line": "s13-07",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_youngsoon_smile",
+     "name": "영순 할머니",
+     "tag": "고맙습니다"
+    }
+   ]
+  },
+  {
+   "line": "s13-08",
+   "cards": [
+    {
+     "type": "note",
+     "text": "다음 이야기에서\n또 봬요"
+    }
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "id": "bg_fish_counter",
+   "kind": "background",
+   "source": "stock",
+   "query": "supermarket fish counter ice display",
+   "brief": "quầy cá tươi siêu thị bày trên đá lạnh, ánh đèn trắng; không bảng giá, không nhãn đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_fishing_boats_port",
+   "kind": "background",
+   "source": "stock",
+   "query": "fishing boats harbor korea morning",
+   "brief": "cảng cá với nhiều tàu đánh cá neo sát nhau buổi sáng; không chữ lớn",
+   "plain": true
+  },
+  {
+   "id": "bg_cargo_ship_sea",
+   "kind": "background",
+   "source": "stock",
+   "query": "cargo ship sailing open sea",
+   "brief": "tàu hàng lớn chạy giữa biển khơi, trời trong",
+   "plain": true
+  },
+  {
+   "id": "bg_market_street",
+   "kind": "background",
+   "source": "stock",
+   "query": "traditional market street shoppers",
+   "brief": "con phố chợ truyền thống có mái che, người mua ở xa/quay lưng; không biển giá đọc được"
+  },
+  {
+   "id": "bg_mackerel_ice",
+   "kind": "background",
+   "source": "stock",
+   "query": "fresh mackerel on ice close up",
+   "brief": "nhiều con cá thu lưng xanh sọc đen nằm trên đá lạnh, cận cảnh; không nhãn, không giá",
+   "plain": true
+  },
+  {
+   "id": "bg_mackerel_school",
+   "kind": "background",
+   "source": "stock",
+   "query": "school of mackerel underwater",
+   "brief": "đàn cá thu bơi dày đặc dưới nước, ánh sáng xanh",
+   "plain": true
+  },
+  {
+   "id": "bg_charcoal_grill",
+   "kind": "background",
+   "source": "stock",
+   "query": "mackerel grilling over charcoal",
+   "brief": "cá thu nướng trên vỉ than hồng, khói bốc lên, cận cảnh",
+   "plain": true
+  },
+  {
+   "id": "bg_fish_auction_boxes",
+   "kind": "background",
+   "source": "stock",
+   "query": "fish market auction boxes floor",
+   "brief": "sàn chợ đấu giá cá với hàng dãy thùng cá thu xếp thẳng hàng, nhìn từ trên; không bảng số",
+   "plain": true
+  },
+  {
+   "id": "bg_korean_table",
+   "kind": "background",
+   "source": "stock",
+   "query": "korean home meal table side dishes grilled fish",
+   "brief": "bàn cơm gia đình Hàn với cá nướng và các món ăn kèm, nhìn từ trên; không chữ",
+   "plain": true
+  },
+  {
+   "id": "bg_supermarket_fish_aisle",
+   "kind": "background",
+   "source": "stock",
+   "query": "supermarket seafood section refrigerated",
+   "brief": "khu hải sản đông lạnh trong siêu thị, tủ mát; không bảng giá đọc được (ảnh mờ)",
+   "plain": true
+  },
+  {
+   "id": "bg_container_port",
+   "kind": "background",
+   "source": "stock",
+   "query": "container port cranes aerial",
+   "brief": "cảng container nhìn từ trên cao, cần cẩu xếp container lên tàu",
+   "plain": true
+  },
+  {
+   "id": "bg_supermarket_aisle",
+   "kind": "background",
+   "source": "stock",
+   "query": "grocery store aisle shoppers",
+   "brief": "lối đi siêu thị sáng sủa, người mua đẩy xe ở xa/quay lưng; không bảng giá đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_grilled_mackerel_plate",
+   "kind": "background",
+   "source": "stock",
+   "query": "grilled mackerel plate rice",
+   "brief": "đĩa cá thu nướng vàng da bên bát cơm trắng, cận cảnh trên bàn gỗ",
+   "plain": true
+  },
+  {
+   "id": "bg_korean_market_alley",
+   "kind": "background",
+   "source": "stock",
+   "query": "korean traditional market alley",
+   "brief": "con hẻm chợ truyền thống Hàn có mái bạt, sạp hàng hai bên; không chữ lớn"
+  },
+  {
+   "id": "bg_busan_harbor",
+   "kind": "background",
+   "source": "stock",
+   "query": "busan harbor fishing port",
+   "brief": "cảng cá lớn, tàu đánh cá cập bến, cần cẩu bốc hàng; không chữ lớn",
+   "plain": true
+  },
+  {
+   "id": "bg_fish_sorting_market",
+   "kind": "background",
+   "source": "stock",
+   "query": "workers sorting fish by size market",
+   "brief": "công nhân phân loại cá theo cỡ vào thùng ở chợ cá, chỉ thấy tay/nhìn từ xa",
+   "plain": true
+  },
+  {
+   "id": "bg_mackerel_pile_ice",
+   "kind": "background",
+   "source": "stock",
+   "query": "pile of mackerel fish crate ice",
+   "brief": "đống cá thu nhỏ đầy thùng đá lạnh, cận cảnh; không nhãn",
+   "plain": true
+  },
+  {
+   "id": "bg_fish_market_stall",
+   "kind": "background",
+   "source": "stock",
+   "query": "fish market stall whole fish",
+   "brief": "sạp cá ở chợ bày nguyên con trên đá; không bảng giá",
+   "plain": true
+  },
+  {
+   "id": "bg_purse_seine",
+   "kind": "background",
+   "source": "stock",
+   "query": "purse seine net full of fish",
+   "brief": "lưới vây đầy cá đang được kéo lên mạn tàu, cá giãy bạc lấp lánh",
+   "plain": true
+  },
+  {
+   "id": "bg_ocean_surface",
+   "kind": "background",
+   "source": "stock",
+   "query": "ocean surface sunlight heat",
+   "brief": "mặt biển lấp lánh dưới nắng gắt, chân trời nóng mờ",
+   "plain": true
+  },
+  {
+   "id": "bg_fishing_fleet_night",
+   "kind": "background",
+   "source": "draw",
+   "brief": "đội tàu đánh cá thắp đèn sáng giữa biển đêm"
+  },
+  {
+   "id": "bg_purse_seine_fleet",
+   "kind": "background",
+   "source": "stock",
+   "query": "large fishing vessels fleet sea",
+   "brief": "đội tàu đánh cá lớn chạy thành hàng trên biển, quay từ cao",
+   "plain": true
+  },
+  {
+   "id": "bg_west_africa_market",
+   "kind": "background",
+   "source": "stock",
+   "query": "west africa fish market",
+   "brief": "chợ cá ven biển Tây Phi, thuyền gỗ sơn màu, người ở xa/quay lưng",
+   "plain": true
+  },
+  {
+   "id": "bg_fish_boxes_crates",
+   "kind": "background",
+   "source": "stock",
+   "query": "fish crates stacked harbor",
+   "brief": "thùng xốp/thùng nhựa đựng cá chồng cao ở cảng; không chữ số",
+   "plain": true
+  },
+  {
+   "id": "bg_fish_auction_hall",
+   "kind": "background",
+   "source": "stock",
+   "query": "fish auction hall boxes busan",
+   "brief": "nhà đấu giá cá trong nhà, nền ướt, thùng cá xếp hàng, người mặc ủng ở xa",
+   "plain": true
+  },
+  {
+   "id": "bg_container_ship",
+   "kind": "background",
+   "source": "stock",
+   "query": "container ship loading port",
+   "brief": "tàu container đang xếp hàng ở cảng, cẩu giàn; không logo hãng tàu rõ",
+   "plain": true
+  },
+  {
+   "id": "bg_norway_fjord",
+   "kind": "background",
+   "source": "stock",
+   "query": "norway fjord fishing village",
+   "brief": "vịnh hẹp Na Uy với làng chài nhà gỗ đỏ, núi đá, nước xanh lạnh",
+   "plain": true
+  },
+  {
+   "id": "bg_norway_trawler",
+   "kind": "background",
+   "source": "stock",
+   "query": "fishing trawler north sea waves",
+   "brief": "tàu đánh cá lớn rẽ sóng biển lạnh phương Bắc, trời xám",
+   "plain": true
+  },
+  {
+   "id": "bg_fish_processing",
+   "kind": "background",
+   "source": "stock",
+   "query": "fish processing factory conveyor",
+   "brief": "nhà máy chế biến cá, băng chuyền cá chạy, công nhân chỉ thấy tay đeo găng",
+   "plain": true
+  },
+  {
+   "id": "bg_north_atlantic",
+   "kind": "background",
+   "source": "stock",
+   "query": "rough north atlantic sea waves",
+   "brief": "biển Bắc Đại Tây Dương sóng lớn, trời u ám",
+   "plain": true
+  },
+  {
+   "id": "bg_wholesale_fish_market",
+   "kind": "background",
+   "source": "stock",
+   "query": "wholesale fish market night",
+   "brief": "chợ cá đầu mối ban đêm, đèn vàng, thùng cá, người ở xa",
+   "plain": true
+  },
+  {
+   "id": "bg_government_building",
+   "kind": "background",
+   "source": "draw",
+   "brief": "tòa nhà chính phủ Hàn Quốc kiểu hiện đại vẽ phẳng, cờ Thái Cực bay trước cổng, giỏ hàng có cá thu và biểu đồ giá trên bảng; không chữ số"
+  },
+  {
+   "id": "bg_distribution_chain",
+   "kind": "background",
+   "source": "draw",
+   "brief": "ý tưởng: chuỗi sáu bước từ tàu cá -> sàn đấu giá cảng -> thương lái -> chợ đầu mối -> thương lái -> cửa hàng -> bàn ăn, nối bằng mũi tên trên con đường uốn lượn, mỗi chặng một biểu tượng nhỏ; không chữ số"
+  },
+  {
+   "id": "bg_young_fish_catch",
+   "kind": "background",
+   "source": "stock",
+   "query": "small fish caught in net",
+   "brief": "cá nhỏ mắc đầy lưới trên boong tàu, cận cảnh",
+   "plain": true
+  },
+  {
+   "id": "bg_grill_restaurant_alley",
+   "kind": "background",
+   "source": "draw",
+   "brief": "con hẻm quán cá nướng buổi tối, khói bốc từ bếp; biển hiệu mờ không đọc được"
+  },
+  {
+   "id": "bg_home_kitchen_pan",
+   "kind": "background",
+   "source": "stock",
+   "query": "home kitchen frying pan stove",
+   "brief": "bếp gia đình, chảo trên bếp ga, ánh sáng ấm buổi tối",
+   "plain": true
+  },
+  {
+   "id": "bg_ocean_aerial",
+   "kind": "background",
+   "source": "stock",
+   "query": "ocean aerial view waves",
+   "brief": "biển xanh nhìn từ trên cao, sóng nhẹ",
+   "plain": true
+  },
+  {
+   "id": "bg_harbor_sunset",
+   "kind": "background",
+   "source": "stock",
+   "query": "fishing harbor sunset",
+   "brief": "cảng cá lúc hoàng hôn, tàu neo, trời cam tím",
+   "plain": true
+  },
+  {
+   "id": "bg_old_market_day",
+   "kind": "background",
+   "source": "draw",
+   "brief": "chợ phiên (장날) ở Hàn Quốc thập niên 60, sạp cá muối, người mặc áo lao động, mái tranh/bạt, tông màu ấm hoài niệm"
+  },
+  {
+   "id": "bg_old_alley_evening",
+   "kind": "background",
+   "source": "draw",
+   "brief": "con hẻm khu nhà thấp ở Hàn thập niên 60 lúc chạng vạng, lò than tổ ong (연탄) trước cửa, khói xanh bay lên, cửa sổ sáng đèn vàng"
+  },
+  {
+   "id": "bg_youngsoon_kitchen",
+   "kind": "background",
+   "source": "draw",
+   "brief": "gian bếp nhà bà 최영순 ở Daegu: bàn bếp gỗ, nồi kho cá, cửa sổ, tủ lạnh cũ; ấm cúng"
+  },
+  {
+   "id": "bg_mart_fish_aisle_ko",
+   "kind": "background",
+   "source": "draw",
+   "brief": "quầy cá siêu thị Hàn Quốc: tủ mát bày các hộp cá thu muối (간고등어), biển treo chữ '수산' và '고등어', thẻ giá trắng không số"
+  },
+  {
+   "id": "bg_sea_map_kor_jpn",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bản đồ biển giữa Hàn Quốc và Nhật Bản, vùng biển phía Nhật tô đỏ nhạt có đường ranh nét đứt, tàu cá Hàn nhỏ dừng ở ranh giới; chữ '한국', '일본' nhỏ"
+  },
+  {
+   "id": "bg_comment_section",
+   "kind": "background",
+   "source": "draw",
+   "brief": "ý tưởng: nhiều bong bóng bình luận và biểu tượng cá thu, đồng won, dấu hỏi trôi trên nền kem; không chữ số"
+  },
+  {
+   "id": "bg_cta_board",
+   "kind": "background",
+   "source": "draw",
+   "brief": "nền kem ấm với hai con cá thu vẽ đối diện (một nhỏ trái, một lớn phải), chữ A và B lớn, bong bóng bình luận"
+  },
+  {
+   "id": "clip_mackerel_glisten",
+   "kind": "clip",
+   "source": "stock",
+   "query": "fresh mackerel fish close up glistening",
+   "brief": "cá thu lưng xanh óng ánh dưới đèn, cận cảnh xoay chậm; không nhãn",
+   "plain": true
+  },
+  {
+   "id": "clip_charcoal_mackerel_grill",
+   "kind": "clip",
+   "source": "stock",
+   "query": "grilling mackerel charcoal smoke",
+   "brief": "cá thu nướng trên vỉ than, mỡ nhỏ xuống, khói bốc; chỉ thấy tay/kẹp",
+   "plain": true
+  },
+  {
+   "id": "clip_purse_seine_haul",
+   "kind": "clip",
+   "source": "stock",
+   "query": "purse seine fishing net hauling fish",
+   "brief": "kéo lưới vây đầy cá lên tàu, cá bạc giãy; người ở xa/quay lưng; câu có số liệu: chọn ảnh không giá, không nhãn, không chữ số đọc được (plain đặt trước, econ-footage bỏ nếu ảnh chọn có)",
+   "plain": true
+  },
+  {
+   "id": "clip_container_loading",
+   "kind": "clip",
+   "source": "stock",
+   "query": "container ship loading cranes port",
+   "brief": "cẩu bốc container lên tàu ở cảng, cảnh xa, không logo hãng tàu rõ; câu có số liệu: chọn ảnh không giá, không nhãn, không chữ số đọc được (plain đặt trước, econ-footage bỏ nếu ảnh chọn có)",
+   "plain": true
+  },
+  {
+   "id": "clip_mackerel_sorting",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "tay công nhân phân loại cá thu theo cỡ vào thùng ở chợ cá"
+  },
+  {
+   "id": "clip_sea_sun_heat",
+   "kind": "clip",
+   "source": "stock",
+   "query": "sun shining over ocean heat waves",
+   "brief": "mặt trời chói chang trên biển, mặt nước lấp lánh",
+   "plain": true
+  },
+  {
+   "id": "clip_fishing_boats_leave",
+   "kind": "clip",
+   "source": "stock",
+   "query": "fishing boats leaving harbor",
+   "brief": "đoàn tàu cá rời cảng ra khơi",
+   "plain": true
+  },
+  {
+   "id": "clip_smoking_fish",
+   "kind": "clip",
+   "source": "stock",
+   "query": "smoking fish traditional oven africa",
+   "brief": "cá nguyên con xếp trên giàn hun khói truyền thống, khói bốc lên; chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "clip_fish_auction",
+   "kind": "clip",
+   "source": "stock",
+   "query": "fish auction market buyers",
+   "brief": "phiên đấu giá cá: người mua đứng quanh thùng cá, nhìn từ xa/sau lưng, mặt không rõ"
+  },
+  {
+   "id": "clip_fish_pump",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "cá được bơm từ lưới lên tàu qua ống lớn, nước và cá tuôn ra"
+  },
+  {
+   "id": "clip_fish_grading",
+   "kind": "clip",
+   "source": "stock",
+   "query": "fish grading machine conveyor factory",
+   "brief": "máy phân cỡ cá trên băng chuyền nhà máy, cá rơi vào các máng",
+   "plain": true
+  },
+  {
+   "id": "clip_north_sea_trawler",
+   "kind": "clip",
+   "source": "stock",
+   "query": "fishing vessel rough sea waves north",
+   "brief": "tàu cá lớn chồm qua sóng biển dữ, bọt tung trắng",
+   "plain": true
+  },
+  {
+   "id": "clip_mackerel_frying_pan",
+   "kind": "clip",
+   "source": "stock",
+   "query": "frying mackerel pan kitchen",
+   "brief": "cá thu được áp chảo trong chảo gia đình, mỡ xèo xèo; chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "polaroid_mackerel_catch",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "fishermen mackerel catch boat deck",
+   "brief": "boong tàu đầy cá thu vừa đánh lên, ánh nắng; người ở xa; câu có số liệu: chọn ảnh không giá, không nhãn, không chữ số đọc được (plain đặt trước, econ-footage bỏ nếu ảnh chọn có)",
+   "plain": true
+  },
+  {
+   "id": "polaroid_fish_market_stall",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "fish market stall mackerel",
+   "brief": "sạp cá ở chợ với cá thu nguyên con; không bảng giá",
+   "plain": true
+  },
+  {
+   "id": "polaroid_fish_counter",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "supermarket fish counter mackerel",
+   "brief": "quầy cá siêu thị với cá thu xếp hàng trên đá; không bảng giá, không nhãn đọc được",
+   "plain": true
+  },
+  {
+   "id": "polaroid_africa_fish_market",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "ghana fish market smoked fish",
+   "brief": "sạp cá hun khói ở chợ Tây Phi, cá xếp trong mẹt; người ở xa/không rõ mặt",
+   "plain": true
+  },
+  {
+   "id": "polaroid_norway_harbor",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "norway fishing harbor",
+   "brief": "cảng cá Na Uy, nhà gỗ đỏ, tàu cá, núi phía sau",
+   "plain": true
+  },
+  {
+   "id": "polaroid_korean_table",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "korean meal grilled mackerel rice",
+   "brief": "mâm cơm Hàn với cá thu nướng, cơm, kimchi",
+   "plain": true
+  },
+  {
+   "id": "polaroid_youngsoon_childhood",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "ảnh kỷ niệm vẽ tông sepia: cô bé 영순 (tóc ngắn đen, áo len đỏ) cạnh mẹ ở chợ phiên thập niên 60, mẹ xách hai con cá thu muối buộc dây rơm"
+  },
+  {
+   "id": "mackerel_whole",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "mackerel fish isolated white background",
+   "brief": "một con cá thu nguyên con lưng xanh sọc đen, nằm ngang; câu có số liệu: chọn ảnh không giá, không nhãn, không chữ số đọc được (plain đặt trước, econ-footage bỏ nếu ảnh chọn có)",
+   "plain": true
+  },
+  {
+   "id": "mackerel_big",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "large mackerel fish isolated",
+   "brief": "cá thu to mập, thân dày, nằm ngang; không nhãn; câu có số liệu: chọn ảnh không giá, không nhãn, không chữ số đọc được (plain đặt trước, econ-footage bỏ nếu ảnh chọn có)",
+   "plain": true
+  },
+  {
+   "id": "mackerel_small",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "small mackerel fish isolated",
+   "brief": "cá thu nhỏ thon, nằm ngang; không nhãn; câu có số liệu: chọn ảnh không giá, không nhãn, không chữ số đọc được (plain đặt trước, econ-footage bỏ nếu ảnh chọn có)",
+   "plain": true
+  },
+  {
+   "id": "grilled_mackerel_plate",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "grilled mackerel on plate isolated",
+   "brief": "đĩa cá thu nướng vàng ruộm; câu có số liệu: chọn ảnh không giá, không nhãn, không chữ số đọc được (plain đặt trước, econ-footage bỏ nếu ảnh chọn có)",
+   "plain": true
+  },
+  {
+   "id": "kitchen_scale",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "cân nhà bếp đồng hồ kim (vẽ), mặt cân chỉ có vạch, không chữ số; trên đĩa cân một con cá thu"
+  },
+  {
+   "id": "cargo_ship",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "cargo ship isolated",
+   "brief": "tàu hàng chở container, nhìn ngang; không logo; câu có số liệu: chọn ảnh không giá, không nhãn, không chữ số đọc được (plain đặt trước, econ-footage bỏ nếu ảnh chọn có)",
+   "plain": true
+  },
+  {
+   "id": "fish_box_ice",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thùng xốp trắng đầy cá thu nhỏ phủ đá vụn, nhìn chéo từ trên; câu có số liệu: chọn ảnh không nhãn, không giá, không chữ số đọc được",
+   "plain": true
+  },
+  {
+   "id": "fishing_boat",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "fishing boat isolated",
+   "brief": "tàu đánh cá cỡ lớn nhìn ngang; không số hiệu đọc được; câu có số liệu: chọn ảnh không giá, không nhãn, không chữ số đọc được (plain đặt trước, econ-footage bỏ nếu ảnh chọn có)",
+   "plain": true
+  },
+  {
+   "id": "yeontan_briquette",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "viên than tổ ong (연탄) đen có lỗ tròn"
+  },
+  {
+   "id": "smoked_fish",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "cá hun khói nguyên con màu nâu vàng"
+  },
+  {
+   "id": "empty_plate",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "empty white plate isolated",
+   "brief": "đĩa trắng trống trơn nhìn từ trên",
+   "plain": true
+  },
+  {
+   "id": "frozen_fish_block",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "khối cá thu đông lạnh phủ sương giá; không nhãn"
+  },
+  {
+   "id": "shopping_cart",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "shopping cart isolated",
+   "brief": "xe đẩy siêu thị trống",
+   "plain": true
+  },
+  {
+   "id": "refrigerated_truck",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "refrigerated truck isolated",
+   "brief": "xe tải đông lạnh nhìn ngang; không logo, không chữ; câu có số liệu: chọn ảnh không giá, không nhãn, không chữ số đọc được (plain đặt trước, econ-footage bỏ nếu ảnh chọn có)",
+   "plain": true
+  },
+  {
+   "id": "gan_godeungeo_import",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "một 손 cá thu muối nhập khẩu (hai con cá thu to lồng vào nhau) trong khay nhựa bọc màng, nhãn nhỏ chữ '노르웨이산 간고등어', không số"
+  },
+  {
+   "id": "gan_godeungeo_kor",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "một 손 cá thu muối nội (hai con cá thu nhỏ hơn) trong khay bọc màng, nhãn nhỏ chữ '국산 간고등어', không số"
+  },
+  {
+   "id": "price_tag_won",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thẻ giá siêu thị Hàn màu vàng, chỉ chữ '원' lớn, không số"
+  },
+  {
+   "id": "flag_norway",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "lá cờ Na Uy bay nhẹ"
+  },
+  {
+   "id": "flag_egypt",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "lá cờ Ai Cập bay nhẹ"
+  },
+  {
+   "id": "flag_china",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "lá cờ Trung Quốc bay nhẹ"
+  },
+  {
+   "id": "flag_chile",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "lá cờ Chile bay nhẹ, kèm con cá thu to bên dưới"
+  },
+  {
+   "id": "flags_ghana_ivory",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hai lá cờ Ghana và Bờ Biển Ngà cắm cạnh nhau"
+  },
+  {
+   "id": "africa_map",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bản đồ châu Phi màu cam, vùng Tây Phi tô đậm, con cá thu nhỏ cùng mũi tên bay tới từ phía đông"
+  },
+  {
+   "id": "atlantic_map",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bản đồ Bắc Đại Tây Dương phía đông bắc (Na Uy, Anh, Iceland, Faroe) có biểu tượng cá thu, chữ '북동대서양'"
+  },
+  {
+   "id": "origin_label_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "nhãn mặt sau gói cá Hàn: dòng '원산지: 국산' và '중량' được khoanh tròn đỏ, chỗ số để trống"
+  },
+  {
+   "id": "newspaper_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tờ báo Hàn gấp đôi, tít lớn chữ '고등어', ảnh cá thu nhỏ; không số"
+  },
+  {
+   "id": "arrow_up_export",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "mũi tên đỏ vọt lên kèm thùng cá thu và con tàu nhỏ, ý tưởng xuất khẩu tăng vọt"
+  },
+  {
+   "id": "question_marks",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "ba dấu hỏi lớn màu vàng cam quanh con cá thu nhỏ"
+  },
+  {
+   "id": "market_trolley",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "xe kéo đi chợ vải hoa của bà cụ Hàn, có hai con cá thu thò ra"
+  },
+  {
+   "id": "straw_tied_mackerel",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hai con cá thu muối buộc chung bằng dây rơm (볏짚), treo lủng lẳng"
+  },
+  {
+   "id": "dosirak_mackerel",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hộp cơm (도시락) bằng nhôm kiểu xưa mở nắp: cơm trắng và cá thu kho (고등어조림) đỏ"
+  },
+  {
+   "id": "arrow_steep_down",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "mũi tên đỏ dốc xuống rất gắt, con cá thu thu nhỏ dần theo mũi tên"
+  },
+  {
+   "id": "thermometer_sea",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "nhiệt kế đỏ cắm xuống mặt biển xanh, mặt trời nóng phía trên; không số"
+  },
+  {
+   "id": "map_arrow_north",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bản đồ đơn giản bán đảo Hàn và biển xung quanh, con cá thu to bơi theo mũi tên lên phía bắc"
+  },
+  {
+   "id": "sea_barrier",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "rào chắn đỏ trắng nổi trên mặt biển, con tàu cá nhỏ dừng lại trước rào"
+  },
+  {
+   "id": "cold_tank",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bồn nước biển lạnh trên tàu đầy cá thu, tinh thể băng xanh; không số"
+  },
+  {
+   "id": "scissors_quota",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "chiếc kéo lớn cắt đôi một con cá thu biểu tượng hạn ngạch, chữ '쿼터'"
+  },
+  {
+   "id": "tariff_cut",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thẻ hải quan chữ '관세' bị kéo cắt nhỏ lại, con cá thu bên cạnh"
+  },
+  {
+   "id": "middleman_handshake",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hai thương lái bắt tay trên thùng cá thu, nhân vật chung hư cấu; không chữ"
+  },
+  {
+   "id": "ruler_fish",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "con cá thu nhỏ nằm trên thước kẻ vàng, dấu cấm đỏ; không số trên thước"
+  },
+  {
+   "id": "calendar_closed",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tờ lịch có chữ '금어기' và dấu X đỏ trên một khối ngày, con cá thu ngủ; không số"
+  },
+  {
+   "id": "cert_badge_lost",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "huy hiệu chứng nhận xanh lá có con cá, bị gạch chéo đỏ, chữ '인증'"
+  },
+  {
+   "id": "four_mackerel_pack",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "khay bọc màng có bốn con cá thu nhỏ xếp hàng, nhãn chữ '국민 실속 고등어', không số"
+  },
+  {
+   "id": "blindfold_taste",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "người bịt mắt (nhân vật chung hư cấu) đang nếm miếng cá thu bằng đũa, dấu hỏi trên đầu"
+  },
+  {
+   "id": "discount_tag",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thẻ giảm giá đỏ chữ '수산대전' và '할인', con cá thu; không số"
+  },
+  {
+   "id": "comment_bubbles",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "ba bong bóng bình luận, hai cái ghi 'A' và 'B'"
+  },
+  {
+   "id": "subscribe_like",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "nút '구독' đỏ và biểu tượng ngón tay cái thích"
+  },
+  {
+   "id": "char_youngsoon_smile",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 최영순 73 tuổi ở Daegu (xem characters.look: tóc bạc uốn xoăn ngắn, cardigan len tím nhạt, áo trong cổ lọ kem, quần vải xám, khăn len đỏ đô quàng cổ, xe kéo đi chợ vải hoa), đứng thẳng, cười hiền, một tay kéo xe đi chợ"
+  },
+  {
+   "id": "char_youngsoon_worried",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 최영순 73 tuổi ở Daegu (xem characters.look: tóc bạc uốn xoăn ngắn, cardigan len tím nhạt, áo trong cổ lọ kem, quần vải xám, khăn len đỏ đô quàng cổ, xe kéo đi chợ vải hoa), lông mày nhướng, miệng méo, tay chạm má, lo lắng"
+  },
+  {
+   "id": "char_youngsoon_putdown",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 최영순 73 tuổi ở Daegu (xem characters.look: tóc bạc uốn xoăn ngắn, cardigan len tím nhạt, áo trong cổ lọ kem, quần vải xám, khăn len đỏ đô quàng cổ, xe kéo đi chợ vải hoa), đang đặt khay cá thu muối xuống, mắt nhìn thẻ giá, mặt chán nản"
+  },
+  {
+   "id": "char_youngsoon_choose",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 최영순 73 tuổi ở Daegu (xem characters.look: tóc bạc uốn xoăn ngắn, cardigan len tím nhạt, áo trong cổ lọ kem, quần vải xám, khăn len đỏ đô quàng cổ, xe kéo đi chợ vải hoa), hai tay cầm khay bốn con cá thu nhỏ, gật đầu hài lòng"
+  },
+  {
+   "id": "char_youngsoon_happy",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 최영순 73 tuổi ở Daegu (xem characters.look: tóc bạc uốn xoăn ngắn, cardigan len tím nhạt, áo trong cổ lọ kem, quần vải xám, khăn len đỏ đô quàng cổ, xe kéo đi chợ vải hoa), đeo tạp dề, cầm đôi đũa, cười tươi mãn nguyện sau khi nếm cá thu chiên"
+  },
+  {
+   "id": "char_daughter_in_law",
+   "kind": "character",
+   "source": "draw",
+   "brief": "con dâu bà 영순 (hư cấu), phụ nữ Hàn khoảng 45 tuổi, tóc đen buộc thấp, áo khoác phao be, quần jean, tay chỉ về phía khay cá, nói thuyết phục"
+  },
+  {
+   "id": "char_fisher_smile",
+   "kind": "character",
+   "source": "draw",
+   "brief": "ngư dân Hàn trung niên (hư cấu), mũ lưỡi trai, áo phao cam, ủng cao su, ôm thùng cá thu, cười tươi"
+  },
+  {
+   "id": "two_big_mackerel_pack",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "khay bọc màng có hai con cá thu to mập nằm cạnh nhau, cùng phong cách với four_mackerel_pack; không nhãn xuất xứ, không chữ, không số"
+  },
+  {
+   "id": "polaroid_old_grill_memory",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "ảnh kỷ niệm vẽ tông sepia: cá thu trên vỉ nướng (석쇠) đặt trên lò than tổ ong (연탄) trước cửa nhà ở hẻm Hàn thập niên 60, giọt mỡ rơi xuống lửa, khói xanh bốc lên; không người rõ mặt, không chữ"
+  },
+  {
+   "id": "clip_supermarket_carts",
+   "kind": "clip",
+   "source": "stock",
+   "query": "shoppers pushing carts supermarket from behind",
+   "brief": "người mua đẩy xe siêu thị đi dọc lối hàng, quay từ phía sau/xa, không thấy mặt; không bảng giá đọc được",
+   "plain": true
+  },
+  {
+   "id": "stamp_daechaek",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tờ văn bản 물가 대책 của chính phủ Hàn với con dấu đỏ lớn chữ '대책' đóng chéo; không số"
+  },
+  {
+   "id": "polaroid_grill_restaurant_table",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "grilled fish restaurant table korean",
+   "brief": "bàn quán cá nướng: đĩa cá thu nướng, cơm, món ăn kèm, nhìn từ trên; không chữ, không bảng giá, không người rõ mặt",
+   "plain": true
+  },
+  {
+   "id": "bubble_too_expensive",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bong bóng thoại lớn chữ '너무 올랐어!' kèm con cá thu bị gạch chéo đỏ; không số"
+  },
+  {
+   "id": "mackerel_small_pile",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "đống nhỏ cá thu nhỏ thon nằm chồng lên nhau, nền tách được; không nhãn, không giá"
+  },
+  {
+   "id": "mackerel_pair_hands",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hai bàn tay cầm hai con cá thu nguyên con, chỉ thấy tay; không nhãn"
+  },
+  {
+   "id": "polaroid_norway_fishing_vessel",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "norwegian mackerel fishing vessel",
+   "brief": "tàu đánh cá thu cỡ lớn của Na Uy trên biển lạnh hoặc cập cảng; không số hiệu/chữ đọc được rõ; câu có số liệu: chọn ảnh không giá, không nhãn, không chữ số đọc được (plain đặt trước, econ-footage bỏ nếu ảnh chọn có)",
+   "plain": true
+  },
+  {
+   "id": "frozen_mackerel_carton",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thùng carton cá thu đông lạnh, sương giá, không nhãn, không chữ, không số"
+  },
+  {
+   "id": "polaroid_reefer_loading",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "thùng cá đông lạnh được xếp vào container lạnh ở cảng, công nhân ở xa/quay lưng; không chữ số đọc được"
+  },
+  {
+   "id": "thumb_mackerel_stall",
+   "kind": "thumb",
+   "source": "stock",
+   "size": "1280x720",
+   "query": "mackerel fish market ice stall",
+   "brief": "Ảnh thật khổ ngang >= 1280 px: vài con cá thu (고등어) nguyên con lưng xanh sọc đen, to, sắc nét, xếp trên đá lạnh ở sạp cá chợ, chiếm nửa dưới hoặc một bên khung hình; ánh sáng ban ngày hoặc ấm; không chữ, không bảng giá, không logo, không mặt người nhận ra được; phần trên khung thoáng để đặt chữ",
+   "plain": true
+  },
+  {
+   "id": "polaroid_mart_2000s",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "ảnh kỷ niệm vẽ: quầy cá siêu thị Hàn những năm 2000, một con cá thu to mập nằm trên đá lạnh ở giữa; không bảng giá, không chữ, không số, tông màu hơi phai"
+  }
+ ]
+}
