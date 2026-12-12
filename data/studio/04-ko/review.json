@@ -1,0 +1,277 @@
+{
+ "round": 4,
+ "scores": {
+  "hook": 9,
+  "structure": 8,
+  "accuracy": 8,
+  "fairness": 8,
+  "language": 8,
+  "packaging": 8,
+  "policy": 8
+ },
+ "verdict": "pass",
+ "checked_sources": [
+  "f01",
+  "f02",
+  "f03",
+  "f04",
+  "f05",
+  "f06",
+  "f07",
+  "f08",
+  "f09",
+  "f10",
+  "f11",
+  "f12",
+  "f13",
+  "f14",
+  "f15",
+  "f16",
+  "f17",
+  "f18",
+  "f20",
+  "f21",
+  "f22",
+  "f23",
+  "f24",
+  "f25",
+  "f26",
+  "f28",
+  "f29",
+  "f30",
+  "f31",
+  "f32",
+  "f33",
+  "f34",
+  "f35",
+  "f36",
+  "f37",
+  "f38",
+  "f39",
+  "f40",
+  "f42",
+  "f43",
+  "f44",
+  "f45",
+  "f47",
+  "f48",
+  "f50",
+  "f52",
+  "f53",
+  "f54",
+  "f57",
+  "f58",
+  "f62",
+  "f63",
+  "f64",
+  "f65",
+  "f67",
+  "f68",
+  "f69",
+  "f70"
+ ],
+ "rules": {
+  "Ti1": 1,
+  "Ti2": 1,
+  "Ti3": 1,
+  "Ti4": 1,
+  "Ti5": 1,
+  "Th1": 1,
+  "Th2": 1,
+  "Th3": 1,
+  "Th4": 1,
+  "Th5": 1,
+  "H1": 1,
+  "H2": 1,
+  "H3": 1,
+  "H4": 1,
+  "H5": 1
+ },
+ "evidence": {
+  "hook": "H1 s01-01 '참기름 200㎖ 한 병에 3만 2,900원' (f40, asiae mở lại: khớp). H2 nghịch lý 630% vs 열에 하나 xong ở s01-08 = 155 ký tự (~28,6 s) < 160. H3 '대체 왜 ... 걸까요?' s01-11 (~41 s), trước đó 2 thống kê vĩ mô (630%, 열에 아홉/하나). Lời thú nhận s01-10, HALF-RIGHT s01-13, PROMISE s01-15 (~56 s). H4 ký ức 방앗간 s01-16 (~62 s). H5 hứa kiểm tra 2 dòng mặt sau chai s01-17 (~67 s). 5/5.",
+  "structure": "hook→context (THREE-ODD-THINGS s02-01, 6%)→character (FICTIONAL s03-03, 14%)→term (TERM-COIN s04-08, 23%)→첫째/둘째/셋째 (27%/39%/49%) với bridge s05-28/29, s06-29, s07-33→twist s08-01 (62%)→fair s09-01 (70%, hơi sớm so với 75-82%)→worry 2 mục (82%)→tips 3 (88%)→ending quay lại siêu thị của 순옥 và câu hook (s12-01, s12-12)→cta trùng ab_question. '쪽문 참깨' 6 lần. 5.915 ký tự ≈ 18,2 phút. 'A가 아니라/말고 B' ≤ 5. Tip 3 nay là một hành động (s11-09), s07-27 tách 3 dòng.",
+  "accuracy": "Vòng 4, mở lại URL: ajunews (f01 630%/40%/바지사장 4명, f33 9733억, f34 4499억 — bài không nối người số 1 với vụ mè, s08-06 nói đúng; f35 79% là của danh sách 258 người = s08-13 đúng phạm vi), foodandclimate (f02 9천 t/8만 2천 t/9분의 1 khớp; không nói phạm vi 깨분 → s02-07 đã hedge '보입니다'), asiae (f40 3만2900원/200㎖ khớp; f42 6 sản phẩm, 5 cái nguyên liệu ngoại khớp s07-14/15), agrinet (f06-f17, f64, f65 khớp; f65 là kết luận phóng viên = s08-17 '한 농업 신문'), news-wa (f50 hình dạng hạt, f52 '국산' rẻ bất thường → nghi; khớp tips s11-05, s11-11/12), etoday (f43-f45 khớp s07-25~29, s09-24~26). Bản lưu sources/: munhwa (f05 '농림축산식품부로부터 위탁을 받은 aT ... 40%' khớp s05-04), consumernews (f36/f37/f39: 1645원, 234원, 7배; tiêu đề '국산 통참깨냐, 수입산 가루냐' đỡ cho s01-03), gnmaeil (f21/f67 và nhân quả diện tích>thời tiết = s10-15/16 đã đúng). f23 đã sửa toán (<1/6). Cả 5 issue mở của vòng 3 đã xử lý; không thấy khẳng định không nguồn mới. 'studio check facts script' và 'script package --draft' đều OK.",
+  "fairness": "Fair section nêu 수입 깨 필요성 (s09-02~04), Nhật Bản 99,9%, 대기업 (s09-08~11), 중국산 농약 với hedge mẫu của báo và ý kiến độc tính thấp (s09-12~19), 방앗간 (s09-20~22), 솜방망이 (s09-23~26), 정부 수입 (s09-27~29); '속인 몇몇을 빼면, 아무도 잘못하지 않았는데' s09-30; s12-10 không đổ lỗi cho mè nhập. Cả 6 controversy trong facts.json đều được nhắc (페루 ở s10). Số tự tính có hedge (s02-17, s07-07, s05-10).",
+  "language": "해요체 tự nhiên, câu ngắn; số đổi thành 열에 아홉, 6분의 1에도 못 미칩니다, 일곱 배, 삼백 평, 조 단위에 가까운; tts đúng quy tắc lang-ko (4~6배→네 배에서 여섯 배, 1~5월→일월부터 오월까지, aT→에이티, TRQ→티알큐, 10a→십 아르, 16억→십육억, 22.3%→이십이 점 삼 퍼센트). Gate không còn cảnh báo dòng dài (s07-27 đã tách). Không có câu lặp ngoài lặp có chủ ý của câu thú nhận (s01-10/s03-22/s12-12). 'A가 아니라/말고 B' ~5 (s04-04, s07-19, s09-19, s11-13, s12-10).",
+  "packaging": "Title (gate không cảnh báo độ dài): quote phán quyết 13 ký tự '싼 국산 참기름 안 사요' (Ti1), 참기름 trong 15 ký tự đầu (Ti2), không danh từ ngành (Ti3), 1 con số 630% (Ti4), kết '국산 깨 밀려난 진짜 이유' (Ti5). Thumbnail 1 cảnh 1280x450 (Th1), chai dầu > 1/3 khung (Th2), tag '깨 10알 중 9알이 수입?!' có số lượng + ?! (Th3), chỉ thấy tay bà xoay chai (Th4), nắng sáng ấm (Th5). line1 '뒷면부터 봅니다' khác quote title; summary khớp script (3~5배 kèm năm 2022); lời hứa title được giữ ở s05-s07.",
+  "policy": "Nhân vật hư cấu nói rõ (s03-03, 가상); không lời khuyên y tế/tài chính; các vụ gian lận không nêu tên doanh nghiệp; người nợ số 1 (có tên thật trong ajunews) không bị đọc tên và không bị gán vào vụ mè (s08-06). Hãng lớn chỉ xuất hiện qua dữ kiện giá/nguyên liệu đã công bố, không nêu tên trong lời thoại."
+ },
+ "issues": [
+  {
+   "severity": "error",
+   "line": "s08-12",
+   "problem": "Nói '관세 체납 전체로 봐도, 농축수산물이 79%'. Ajunews: 1조2019억 / 1조5186억 = 79% là tổng nợ của 258 người trong danh sách nợ lớn-tái phạm được công bố, không phải toàn bộ nợ thuế hải quan. Sai phạm vi.",
+   "fix": "Đổi thành '이번에 공개된 고액 체납자 명단 전체로 봐도, 농축수산물이 79%를 차지했습니다.' (tts: '...칠십구 퍼센트를...').",
+   "status": "resolved",
+   "resolution": "Đã sửa: '이번에 공개된 고액 체납자 명단 전체로 봐도' — khớp ajunews (1조2019억/1조5186억 của danh sách 258 người)."
+  },
+  {
+   "severity": "error",
+   "line": "s05-15",
+   "problem": "'품목이 참깨와 달라서, 관세 없이 들어옵니다' là khẳng định nhân quả không có nguồn: agrinet (f08) chỉ nói 깨분 không phải mặt hàng 참깨 và có lượng miễn thuế 3.6~4만 t/năm, không nói vì khác mặt hàng nên miễn thuế.",
+   "fix": "Đổi thành '참깨와는 다른 품목으로 잡히는데, 관세 없이 들어오는 물량이 따로 있습니다.' (giữ f08), không nói 'vì khác mặt hàng'.",
+   "status": "resolved",
+   "resolution": "Đã sửa: bỏ quan hệ nhân quả, chỉ nói khác mặt hàng và có lượng miễn thuế riêng (f08)."
+  },
+  {
+   "severity": "error",
+   "line": "s11-07",
+   "problem": "'올해 국산 통참깨 참기름은 200㎖ 한 병에 3만 2,900원이었어요' biến giá của MỘT sản phẩm (백설, f40) thành giá của cả loại; consumernews còn có 샘표 국산 1,490원/10㎖ (~2만 9,800원/200㎖). Làm mốc tip sai: người xem có thể nghi oan dầu 국산 thật rẻ hơn 32,900원.",
+   "fix": "Đổi thành '올해 한 대기업의 100% 국산 통참깨 참기름은 200㎖ 한 병에 3만 2,900원이었어요.' và s11-08 thành '국산이라면서 그 몇 분의 일 값이라면, 한 번 더 들여다보실 일이죠.'",
+   "status": "resolved",
+   "resolution": "Đã sửa: '한 대기업의 100% 국산 통참깨 참기름'; s11-08 đổi thành '그 몇 분의 일 값이라면'."
+  },
+  {
+   "severity": "error",
+   "line": "s08-05",
+   "problem": "Chương s08 tên '체납 1위와 깨', s02-20→s02-21 và s08-05→s08-06 đặt người nợ số 1 (4,499억, người thật bị công bố tên) ngay trước vụ gian lận quyền nhập mè, ngụ ý là cùng một người. Ajunews không nói người số 1 thuộc 4 người vụ mè. Ngụ ý không có nguồn về một cá nhân có thể nhận diện.",
+   "fix": "Đổi chapter s08 thành '체납 명단과 깨'; bỏ s08-05 hoặc thêm ngay sau: '이분이 참깨 사건과 같은 사람인지는 기사에 나오지 않습니다.'; s02-21 đổi thành '그리고 같은 명단의 다른 사례에, 참깨 이야기가 들어 있었어요.'",
+   "status": "resolved",
+   "resolution": "Đã sửa: chapter '체납 명단과 깨', s02-21 '같은 명단의 다른 사례', s08-06 nói rõ bài báo không cho biết có phải cùng người."
+  },
+  {
+   "severity": "warn",
+   "line": "s07-09",
+   "problem": "'1kg에 1만 7,400원가량 벌어지는 셈' theo sau câu chung '세 배에서 다섯 배'; f70 chỉ là 국산 산지가 25,000 − 중국산 수입가 7,600. Người nghe không biết so với cái nào.",
+   "fix": "'중국산과 견주면 1kg에 1만 7,400원가량 벌어지는 셈이에요.'",
+   "status": "resolved",
+   "resolution": "Đã sửa: '중국산과 견주면'."
+  },
+  {
+   "severity": "warn",
+   "line": "s09-13",
+   "problem": "'중국은 지금도 참깨를 가장 많이 들여오는 나라입니다' nghĩa là Trung Quốc là nước nhập mè nhiều nhất, sai ý (ý đúng: nước Hàn nhập từ đó nhiều nhất). Số liệu f24 là 5 tháng đầu 2025.",
+   "fix": "'우리가 참깨를 가장 많이 들여오는 곳은 지금도 중국입니다.'",
+   "status": "resolved",
+   "resolution": "Đã sửa: '우리가 참깨를 가장 많이 들여오는 곳은 지금도 중국입니다.'"
+  },
+  {
+   "severity": "warn",
+   "line": "s09-29",
+   "problem": "'덜 들였다면, 참기름값은 더 뛰었을 겁니다' là suy đoán, và ngược với f65 (TRQ chủ yếu kéo giá mè ở 방앗간/식당, không phải giá dầu mè hãng lớn).",
+   "fix": "'다만 덜 들였다면, 식당과 방앗간이 쓰는 깨값은 더 올랐을 가능성이 큽니다.' (facts: f65).",
+   "status": "resolved",
+   "resolution": "Đã sửa theo f65 (giá mè của 식당/방앗간), có hedge '가능성이 큽니다'."
+  },
+  {
+   "severity": "warn",
+   "line": "s02-07",
+   "problem": "'이건 통깨만 센 숫자입니다' (và s05-17) — nguồn f02 (식량과기후) không nói 8만 2천 t có/không gồm 깨분; đây là suy luận của researcher.",
+   "fix": "Hedge: '이 숫자는 통깨 기준으로 보입니다' hoặc bổ sung fact từ 관세청 HS 1207.40 xác nhận phạm vi; sửa s05-17 tương ứng.",
+   "status": "resolved",
+   "resolution": "Đã hedge '통깨 기준으로 보입니다' và s05-17 '빠져 있는 것으로 보입니다' (foodandclimate không nêu phạm vi)."
+  },
+  {
+   "severity": "warn",
+   "line": "structure",
+   "problem": "Cấu trúc 'A가 아니라/말고/뿐 B' khoảng 7 lần (s04-04, s07-19, s09-11, s09-19, s11-05, s11-14, s12-10), vượt giới hạn 5; s07-19 và s11-05 gần như lặp ý ('나쁜 건 아닙니다').",
+   "fix": "Bỏ s11-05 (đã nói ở s07-19) và viết lại s09-11 thành '원료를 밝혀 두고 그 값에 파는 겁니다.'",
+   "status": "resolved",
+   "resolution": "Đã bỏ s11-05 và viết lại s09-11; còn đúng 5 câu dạng 'A가 아니라 B' (s04-04, s07-19, s09-19, s11-14, s12-10)."
+  },
+  {
+   "severity": "warn",
+   "line": "s04-10",
+   "problem": "'쪽문을 낸 쪽도, 그 문으로 깨를 들인 쪽도 대부분 법대로 했어요' — không có fact nào nói 'phần lớn'.",
+   "fix": "'쪽문 자체는 법으로 정해진 길입니다. 문제는 몰래 넘는 경우죠.'",
+   "status": "resolved",
+   "resolution": "Đã sửa: '쪽문 자체는 법으로 정해진 길입니다. 문제는 몰래 넘는 경우죠.'"
+  },
+  {
+   "severity": "warn",
+   "line": "title",
+   "problem": "package.summary viết '서너 배 벌어진 깨값' (3~4 lần) trong khi kịch bản và f13/f14 là 3~5 lần.",
+   "fix": "Sửa summary thành '세 배에서 다섯 배 벌어진 깨값(2022년 산지가 기준)'.",
+   "status": "resolved",
+   "resolution": "Đã sửa summary: '세 배에서 다섯 배 벌어진 깨값(2022년 산지가 기준)'."
+  },
+  {
+   "severity": "warn",
+   "line": "s06-08",
+   "problem": "'깨 농사만 짓는 전업농도 없고요' là dữ kiện từ f17 nhưng facts để trống.",
+   "fix": "Thêm \"facts\": [\"f17\"].",
+   "status": "resolved",
+   "resolution": "Đã thêm facts f17."
+  },
+  {
+   "severity": "warn",
+   "line": "s05-04",
+   "problem": "Chữ Latin 'aT' (và 'TRQ' ở s05-02) không có tts; engine có thể đọc 'at' / lạ.",
+   "fix": "Thêm tts: s05-04 '...에이티, 농수산식품유통공사가...'; s05-02 '...줄여서 티알큐라는 제도예요.'",
+   "status": "resolved",
+   "resolution": "Đã thêm tts '에이티' (s05-04) và '티알큐' (s05-02, s05-06)."
+  },
+  {
+   "severity": "warn",
+   "line": "s08-14",
+   "status": "resolved",
+   "problem": "'몰래 넘는 이들에겐 큰 돈벌이가 됐던 셈입니다' — ajunews chỉ nói họ né thuế rồi không nộp 9733억 bị truy thu; 'kiếm lớn' là suy diễn.",
+   "fix": "Đổi thành '몰래 넘는 이들에겐 큰 유혹이 됐던 셈입니다.'",
+   "resolution": "Đã sửa ở s08-15: '큰 유혹이 됐던 셈입니다'."
+  },
+  {
+   "severity": "warn",
+   "line": "s11-09",
+   "status": "resolved",
+   "problem": "Tip nêu 농산물품질관리원 nhưng facts trống; vai trò 농관원 trong xử lý vi phạm xuất xứ có ở f44 ('농관원이 밝힌').",
+   "fix": "Thêm \"facts\": [\"f44\"] cho s11-09 (không đổi lời).",
+   "resolution": "Đã gắn f44 cho dòng 농관원 (nay là s11-08)."
+  },
+  {
+   "severity": "warn",
+   "line": "s08-06",
+   "status": "resolved",
+   "problem": "Một dòng chứa 2 ý (phủ nhận liên hệ + chuyển sang vụ mè), trái quy tắc một ý một dòng; người nghe 60+ dễ lỡ câu phủ nhận quan trọng.",
+   "fix": "Tách thành s08-06 '이분이 참깨 사건 당사자인지는 기사에 없어요.' và dòng mới '같은 명단엔 이런 사례도 있었습니다.'",
+   "resolution": "Đã tách: s08-06 phủ nhận liên hệ, s08-07 chuyển sang vụ mè."
+  },
+  {
+   "severity": "warn",
+   "line": "s11-04",
+   "status": "resolved",
+   "problem": "Sau khi bỏ s11-05, id nhảy từ s11-04 sang s11-06; không lỗi gate nhưng dễ nhầm khi dựng/lồng tiếng.",
+   "fix": "Đánh lại id s11-06…s11-14 thành s11-05…s11-13 (hoặc giữ nguyên nếu pipeline dựa vào id cũ).",
+   "resolution": "Đã đánh lại id s11-05…s11-13."
+  },
+  {
+   "severity": "error",
+   "line": "s02-16",
+   "status": "resolved",
+   "problem": "'재작년 수입량과 견주면 6분의 1 남짓' sai toán: 12.572/82.000 = 0,153 (1/6,52), tức NHỎ HƠN 1/6 (0,167), không phải 'hơn 1/6 một chút'. f23 cũng ghi sai claim '6분의 1 남짓' (calc 82000/12572 = 6,52 lần nghĩa là chưa tới 1/6).",
+   "fix": "Đổi s02-16 thành '그래도 재작년 수입량과 견주면 7분의 1 남짓입니다.' (tts: '...칠분의 일 남짓입니다.'); sửa f23 claim/value thành '7분의 1 남짓' (calc 12572/82000 = 0.153), hoặc nói '6분의 1에도 못 미칩니다'.",
+   "resolution": "Đã sửa: '재작년 수입량과 견주면 6분의 1에도 못 미칩니다' (tts '육분의 일에도 못 미칩니다'); f23 claim cũng đổi thành '6분의 1에도 못 미친다' (82000/12572 = 6,52). Đúng toán."
+  },
+  {
+   "severity": "error",
+   "line": "s10-15",
+   "status": "resolved",
+   "problem": "'폭염과 가뭄에 경남 깨 생산이 22.3% 줄었어요' khẳng định nhân quả mạnh hơn nguồn: 경남매일 (f67, bản lưu sources/71734d3679ea8528.txt) viết '생산량 감소의 주요 요인은 재배면적 축소로 판단된다' (diện tích 1,936→1,619㏊, -16,4%) và chỉ nói 폭염·가뭄 '영향을 미쳤을 것으로 풀이된다'. s10-16 '깨 농사가 하늘에 크게 기댄다는 뜻' dựa trên nhân quả đó.",
+   "fix": "s10-15: '올해 경남은 깨 생산이 22.3% 줄었어요.' + dòng mới: '깨밭이 줄어든 데다, 폭염과 가뭄도 영향을 준 것으로 보입니다.' (facts f67); s10-16: '전국으로는 늘었지만, 날씨 한 번에 한 지역 깨 농사가 흔들릴 수 있다는 뜻이죠.'",
+   "resolution": "Đã sửa: s10-15 chỉ còn '올해 경남은 깨 생산이 22.3% 줄었어요' (f67 khớp '860톤 ... 1107톤보다 247톤(22.3%) 감소'); s10-16 '깨밭이 줄어든 데다, 폭염과 가뭄도 영향을 준 것으로 보입니다' đúng thứ tự nguồn (주요 요인 재배면적 축소; 폭염·가뭄 '영향을 미쳤을 것으로 풀이'); s10-17 đã hedge, nêu toàn quốc tăng (f21)."
+  },
+  {
+   "severity": "warn",
+   "line": "s07-27",
+   "status": "resolved",
+   "problem": "Một dòng 3 câu, 58 ký tự (gate cảnh báo > 48); trái quy tắc một ý một dòng, người 60+ khó theo phụ đề.",
+   "fix": "Tách thành s07-27 '장관 표창까지 받은 업체였어요.', dòng mới '대표는 스스로 참기름 명인이라 소개했고요.', dòng mới '매출은 16억 원에 달했습니다.' (tts '십육억 원'; facts f44 cho cả ba).",
+   "resolution": "Đã tách thành 3 dòng s07-27/28/29 (장관 표창 / '참기름 명인' tự xưng / 매출 16억, tts '십육억 원'), cả ba gắn f44; etoday mở lại khớp. Gate không còn cảnh báo độ dài."
+  },
+  {
+   "severity": "warn",
+   "line": "s08-17",
+   "status": "resolved",
+   "problem": "'업계에선 ... 봤어요' gán sai: trong agrinet (f65) kết luận 'TRQ chủ yếu hạ giá mè của 식당·방앗간' là phân tích của phóng viên (고성진 기자); người trong ngành (B 수입업체 관계자) chỉ nói ảnh hưởng tới cầu ở 방앗간 và chưa rõ có hạ giá hay không.",
+   "fix": "Đổi s08-17 thành '당시 한 농업 신문은, 수입을 늘리면 대기업 참기름값보다는,' giữ s08-18 (facts f65).",
+   "resolution": "Đã sửa: '당시 한 농업 신문은, 수입을 늘리면 대기업 참기름값보다는,' — agrinet mở lại: đúng là kết luận của phóng viên (고성진 기자), câu '...가능성이 크다는 것이다'."
+  },
+  {
+   "severity": "warn",
+   "line": "s11-09",
+   "status": "resolved",
+   "problem": "Tip thứ ba gộp hai việc khác nhau (đứng xem ép ở 방앗간 + nhìn hạt khi mua mè ở s11-10~13); rubric yêu cầu đúng 3 hành động, người xem dễ đếm thành 4.",
+   "fix": "Gom về một hành động: s11-09 '셋째, 방앗간에 깨를 맡기신다면, 깨부터 알고 맡기세요.'; s11-10 '깨를 사실 때 알을 보고, 짜는 날엔 곁에서 지켜보시고요.' (giữ s11-11~13).",
+   "resolution": "Đã gom: s11-09 '셋째, 방앗간에 깨를 맡기신다면, 깨부터 알고 맡기세요.' + s11-10 hướng dẫn cụ thể; đúng 3 hành động (첫째/둘째/셋째)."
+  }
+ ]
+}

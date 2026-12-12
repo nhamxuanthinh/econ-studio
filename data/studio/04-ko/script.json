@@ -1,0 +1,2139 @@
+{
+ "format": "single",
+ "coined_term": "쪽문 참깨",
+ "characters": [
+  {
+   "id": "sunok",
+   "name": "박순옥 할머니",
+   "fictional": true,
+   "age": 72,
+   "look": "đồ vẽ: bà cụ Hàn 72 tuổi, tóc bạc ngắn uốn xoăn nhẹ, áo khoác chần bông màu đỏ gạch, áo len cổ lọ màu kem, quần vải nâu, khăn len xanh rêu quàng cổ, xách giỏ đi chợ đan bằng nhựa"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s01",
+   "kind": "hook",
+   "chapter": "630% 관세에도 수입 깨",
+   "lines": [
+    {
+     "id": "s01-01",
+     "text": "참기름 200㎖ 한 병에 3만 2,900원.",
+     "tts": "참기름 이백 밀리리터 한 병에 삼만 이천구백 원.",
+     "vi": "Một chai dầu mè 200ml giá 32.900 won.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s01-02",
+     "text": "국산 통참깨만 100% 짜 넣은 병입니다.",
+     "tts": "국산 통참깨만 백 퍼센트 짜 넣은 병입니다.",
+     "vi": "Đó là chai ép 100% từ mè nguyên hạt trong nước.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s01-03",
+     "text": "수입 깨 가루로 짠 참기름과 견주면, 같은 양에 일곱 배쯤 비싸요.",
+     "vi": "So với dầu mè ép từ bột mè nhập, cùng lượng mà đắt hơn chừng bảy lần.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s01-04",
+     "text": "그런데 나라는 수입 참깨에 관세를 630%나 매깁니다.",
+     "tts": "그런데 나라는 수입 참깨에 관세를 육백삼십 퍼센트나 매깁니다.",
+     "vi": "Thế nhưng nhà nước đánh thuế nhập khẩu mè tới 630%.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s01-05",
+     "text": "이렇게 높은 담을 쳐 놨는데도,",
+     "vi": "Dựng bức tường cao đến thế, vậy mà,",
+     "facts": []
+    },
+    {
+     "id": "s01-06",
+     "text": "재작년 우리 땅에서 난 깨와 들여온 깨를 합치면,",
+     "vi": "năm kia, cộng mè trồng trong nước với mè nhập vào,",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s01-07",
+     "text": "열에 아홉이 수입입니다.",
+     "vi": "thì mười phần có chín phần là hàng nhập.",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s01-08",
+     "text": "관세는 630%인데, 국산 깨는 열에 하나꼴인 거죠.",
+     "tts": "관세는 육백삼십 퍼센트인데, 국산 깨는 열에 하나꼴인 거죠.",
+     "vi": "Thuế 630%, vậy mà mè nội chỉ khoảng một phần mười.",
+     "facts": [
+      "f01",
+      "f03"
+     ]
+    },
+    {
+     "id": "s01-09",
+     "text": "마트 참기름 진열대 앞에서 이런 말씀 하시는 분들 많습니다.",
+     "vi": "Trước kệ dầu mè ở siêu thị, nhiều người hay nói thế này.",
+     "facts": []
+    },
+    {
+     "id": "s01-10",
+     "text": "\"싼 국산 참기름은 안 사요.\"",
+     "vi": "\"Dầu mè 'hàng nội' mà rẻ thì tôi không mua.\"",
+     "facts": []
+    },
+    {
+     "id": "s01-11",
+     "text": "대체 왜, 세금 담이 이렇게 높은데 깨는 바다 건너서 오는 걸까요?",
+     "vi": "Rốt cuộc vì sao tường thuế cao thế mà mè vẫn vượt biển mà đến?",
+     "facts": []
+    },
+    {
+     "id": "s01-12",
+     "text": "흔히들 중국 깨가 워낙 싸서 그렇다고 하시죠.",
+     "vi": "Người ta hay nói là vì mè Trung Quốc rẻ quá.",
+     "facts": []
+    },
+    {
+     "id": "s01-13",
+     "text": "맞는 말이에요. 그런데 절반만 맞습니다.",
+     "vi": "Đúng vậy. Nhưng chỉ đúng một nửa.",
+     "facts": []
+    },
+    {
+     "id": "s01-14",
+     "text": "630%라는 높은 담에, 사실은 쪽문이 여럿 나 있거든요.",
+     "tts": "육백삼십 퍼센트라는 높은 담에, 사실은 쪽문이 여럿 나 있거든요.",
+     "vi": "Vì bức tường cao 630% ấy thật ra có mở nhiều cửa ngách.",
+     "facts": [
+      "f01",
+      "f05",
+      "f07",
+      "f08"
+     ]
+    },
+    {
+     "id": "s01-15",
+     "text": "남은 절반이 무엇인지, 오늘 차례로 짚어보겠습니다.",
+     "vi": "Nửa còn lại là gì, hôm nay ta sẽ lần lượt xem.",
+     "facts": []
+    },
+    {
+     "id": "s01-16",
+     "text": "가을걷이 끝나면 깨 한 자루 들고 방앗간 앞에 줄 서던 날, 기억하시죠?",
+     "vi": "Các bác còn nhớ những ngày gặt xong, xách bao mè xếp hàng trước cối xay chứ?",
+     "facts": []
+    },
+    {
+     "id": "s01-17",
+     "text": "끝에선 댁의 참기름 병 뒷면, 딱 두 줄로 확인하는 법도 알려 드릴게요.",
+     "vi": "Cuối video tôi sẽ chỉ cách kiểm tra chai dầu mè nhà mình chỉ bằng hai dòng ở mặt sau.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "context",
+   "chapter": "이상한 일 세 가지",
+   "lines": [
+    {
+     "id": "s02-01",
+     "text": "먼저 이상한 일 세 가지부터 보시죠.",
+     "vi": "Trước hết hãy xem ba chuyện lạ.",
+     "facts": []
+    },
+    {
+     "id": "s02-02",
+     "text": "첫 번째는 들어오는 깨의 양입니다.",
+     "vi": "Chuyện thứ nhất là lượng mè nhập vào.",
+     "facts": []
+    },
+    {
+     "id": "s02-03",
+     "text": "재작년 우리 땅에서 거둔 참깨는 9천 톤이었어요.",
+     "tts": "재작년 우리 땅에서 거둔 참깨는 구천 톤이었어요.",
+     "vi": "Năm kia mè thu hoạch trong nước là 9 nghìn tấn.",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s02-04",
+     "text": "같은 해 들여온 참깨는 8만 2천 톤.",
+     "tts": "같은 해 들여온 참깨는 팔만 이천 톤.",
+     "vi": "Cùng năm, mè nhập vào là 82 nghìn tấn.",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s02-05",
+     "text": "국산이 수입의 9분의 1 수준이었습니다.",
+     "tts": "국산이 수입의 구분의 일 수준이었습니다.",
+     "vi": "Hàng nội chỉ bằng khoảng 1/9 hàng nhập.",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s02-06",
+     "text": "하루로 치면 약 225톤꼴로 들어온 셈이에요.",
+     "tts": "하루로 치면 약 이백이십오 톤꼴로 들어온 셈이에요.",
+     "vi": "Tính ra mỗi ngày nhập khoảng 225 tấn.",
+     "facts": [
+      "f69"
+     ]
+    },
+    {
+     "id": "s02-07",
+     "text": "게다가 이 숫자는 통깨 기준으로 보입니다.",
+     "vi": "Mà con số này có vẻ tính theo mè nguyên hạt.",
+     "facts": []
+    },
+    {
+     "id": "s02-08",
+     "text": "참기름 짜는 데 쓰는 볶은 깨 가루는, 따로 더 들어와요.",
+     "vi": "Bột mè rang dùng để ép dầu còn nhập riêng thêm nữa.",
+     "facts": [
+      "f08"
+     ]
+    },
+    {
+     "id": "s02-09",
+     "text": "이 가루 이야기는 조금 뒤에 다시 하겠습니다.",
+     "vi": "Chuyện bột mè này lát nữa tôi sẽ nói lại.",
+     "facts": []
+    },
+    {
+     "id": "s02-10",
+     "text": "두 번째는 깨밭의 넓이입니다.",
+     "vi": "Chuyện thứ hai là diện tích ruộng mè.",
+     "facts": []
+    },
+    {
+     "id": "s02-11",
+     "text": "2000년, 전국 참깨밭은 4만 4,300헥타르였어요.",
+     "tts": "이천 년, 전국 참깨밭은 사만 사천삼백 헥타르였어요.",
+     "vi": "Năm 2000, ruộng mè cả nước là 44.300 ha.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s02-12",
+     "text": "올해는 2만 1,422헥타르입니다.",
+     "tts": "올해는 이만 천사백이십이 헥타르입니다.",
+     "vi": "Năm nay là 21.422 ha.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s02-13",
+     "text": "그사이 깨밭이 절반도 안 남은 거죠.",
+     "vi": "Trong khoảng đó ruộng mè còn chưa tới một nửa.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s02-14",
+     "text": "그런데 올해 깨 농사는 오히려 잘됐습니다.",
+     "vi": "Thế nhưng năm nay vụ mè lại được mùa.",
+     "facts": []
+    },
+    {
+     "id": "s02-15",
+     "text": "올해 거둔 참깨는 1만 2,572톤, 작년보다 16% 늘었어요.",
+     "tts": "올해 거둔 참깨는 만 이천오백칠십이 톤, 작년보다 십육 퍼센트 늘었어요.",
+     "vi": "Mè năm nay thu 12.572 tấn, tăng 16% so với năm ngoái.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s02-16",
+     "text": "그래도 재작년 수입량과 견주면 6분의 1에도 못 미칩니다.",
+     "tts": "그래도 재작년 수입량과 견주면 육분의 일에도 못 미칩니다.",
+     "vi": "Dù vậy so với lượng nhập năm kia thì còn chưa tới 1/6.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s02-17",
+     "text": "해가 서로 다른 비교지만, 차이가 얼마나 큰지는 보이시죠.",
+     "vi": "Hai năm khác nhau, nhưng cũng đủ thấy khoảng cách lớn thế nào.",
+     "facts": []
+    },
+    {
+     "id": "s02-18",
+     "text": "세 번째는 이번 달 초에 나온 명단 하나입니다.",
+     "vi": "Chuyện thứ ba là một danh sách công bố hồi đầu tháng này.",
+     "facts": []
+    },
+    {
+     "id": "s02-19",
+     "text": "관세청이 세금을 오래 안 낸 사람들 명단을 공개했는데요.",
+     "vi": "Cục Hải quan công bố danh sách những người nợ thuế lâu ngày.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s02-20",
+     "text": "개인 체납 1위가 농산물 무역업자였습니다.",
+     "tts": "개인 체납 일위가 농산물 무역업자였습니다.",
+     "vi": "Người nợ nhiều nhất là một thương nhân nông sản.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s02-21",
+     "text": "그리고 같은 명단의 다른 사례에, 참깨 이야기가 들어 있었어요.",
+     "vi": "Và trong một trường hợp khác của cùng danh sách ấy có chuyện về mè.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s02-22",
+     "text": "무슨 사연인지는 뒤에서 풀어 드리겠습니다.",
+     "vi": "Chuyện gì thì lát nữa tôi sẽ kể.",
+     "facts": []
+    },
+    {
+     "id": "s02-23",
+     "text": "깨는 넘쳐 들어오고, 깨밭은 줄고, 세금 명단엔 깨가 올랐다.",
+     "vi": "Mè ồ ạt nhập vào, ruộng mè teo lại, danh sách nợ thuế có tên mè.",
+     "facts": []
+    },
+    {
+     "id": "s02-24",
+     "text": "고개를 갸웃하실 겁니다.",
+     "vi": "Hẳn các bác thấy khó hiểu.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "character",
+   "chapter": "순옥 할머니의 참기름",
+   "lines": [
+    {
+     "id": "s03-01",
+     "text": "이쯤에서 한 분을 소개해 드릴게요.",
+     "vi": "Đến đây xin giới thiệu một người.",
+     "facts": []
+    },
+    {
+     "id": "s03-02",
+     "text": "충청도 읍내에 사는 일흔두 살 박순옥 할머니입니다.",
+     "vi": "Bà Park Sun-ok, 72 tuổi, sống ở thị trấn vùng Chungcheong.",
+     "facts": []
+    },
+    {
+     "id": "s03-03",
+     "text": "여러 사례를 모아 만든 가상의 인물입니다.",
+     "vi": "Đây là nhân vật hư cấu, ghép từ nhiều trường hợp có thật.",
+     "facts": []
+    },
+    {
+     "id": "s03-04",
+     "text": "순옥 할머니 어릴 적, 친정집 마당 한쪽엔 늘 깨밭이 있었어요.",
+     "vi": "Hồi bé, góc sân nhà bà lúc nào cũng có một luống mè.",
+     "facts": []
+    },
+    {
+     "id": "s03-05",
+     "text": "가을이면 베어 낸 깻단을 세워 바짝 말리고,",
+     "vi": "Mùa thu, cắt cây mè về dựng lên phơi khô,",
+     "facts": []
+    },
+    {
+     "id": "s03-06",
+     "text": "막대기로 톡톡 털면, 깨가 멍석 위로 우수수 쏟아졌죠.",
+     "vi": "lấy que gõ nhẹ là hạt mè rơi lả tả xuống chiếu.",
+     "facts": []
+    },
+    {
+     "id": "s03-07",
+     "text": "어머니는 그 깨를 무쇠솥에 달달 볶으셨어요.",
+     "vi": "Mẹ bà rang mè trong nồi gang, đảo đều tay.",
+     "facts": []
+    },
+    {
+     "id": "s03-08",
+     "text": "온 집 안에 고소한 냄새가 가득했습니다.",
+     "vi": "Cả nhà thơm lừng mùi mè rang.",
+     "facts": []
+    },
+    {
+     "id": "s03-09",
+     "text": "볶은 깨를 이고 방앗간에 가면,",
+     "vi": "Đội mè rang ra cối xay,",
+     "facts": []
+    },
+    {
+     "id": "s03-10",
+     "text": "기름이 한 방울씩 똑똑 떨어지는 걸 넋 놓고 보곤 했죠.",
+     "vi": "bà mê mải nhìn dầu nhỏ từng giọt, từng giọt.",
+     "facts": []
+    },
+    {
+     "id": "s03-11",
+     "text": "명절 끝에 서울 가는 자식들 가방엔,",
+     "vi": "Cuối dịp lễ, trong túi các con về Seoul",
+     "facts": []
+    },
+    {
+     "id": "s03-12",
+     "text": "신문지로 돌돌 만 참기름 병이 꼭 들어갔고요.",
+     "vi": "bao giờ cũng có chai dầu mè quấn giấy báo.",
+     "facts": []
+    },
+    {
+     "id": "s03-13",
+     "text": "그런데 요즘 순옥 할머니에게 고민이 하나 생겼습니다.",
+     "vi": "Nhưng dạo này bà Sun-ok có một nỗi băn khoăn.",
+     "facts": []
+    },
+    {
+     "id": "s03-14",
+     "text": "설을 앞두고 마트에 갔더니, 참기름 값이 병마다 천차만별이었거든요.",
+     "vi": "Gần Tết, bà ra siêu thị thì thấy giá dầu mè mỗi chai một kiểu.",
+     "facts": []
+    },
+    {
+     "id": "s03-15",
+     "text": "어떤 건 손이 갈 만큼 싸고,",
+     "vi": "Có chai rẻ đến mức muốn mua ngay,",
+     "facts": []
+    },
+    {
+     "id": "s03-16",
+     "text": "어떤 건 200㎖ 한 병에 3만 2,900원이나 했어요.",
+     "tts": "어떤 건 이백 밀리리터 한 병에 삼만 이천구백 원이나 했어요.",
+     "vi": "có chai 200ml giá tới 32.900 won.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s03-17",
+     "text": "옆에서 아들이 그러더군요.",
+     "vi": "Con trai đứng bên nói.",
+     "facts": []
+    },
+    {
+     "id": "s03-18",
+     "text": "\"엄마, 아무거나 사. 참기름이 다 참기름이지.\"",
+     "vi": "\"Mẹ ơi, mua đại một chai đi. Dầu mè nào chẳng là dầu mè.\"",
+     "facts": []
+    },
+    {
+     "id": "s03-19",
+     "text": "할머니는 병을 돌려 뒷면을 들여다봤습니다.",
+     "vi": "Bà xoay chai lại, nhìn kỹ mặt sau.",
+     "facts": []
+    },
+    {
+     "id": "s03-20",
+     "text": "깨알 같은 글씨 사이로 낯선 나라 이름이 보였어요.",
+     "vi": "Giữa những dòng chữ li ti hiện ra tên một nước xa lạ.",
+     "facts": []
+    },
+    {
+     "id": "s03-21",
+     "text": "할머니는 고개를 저었습니다.",
+     "vi": "Bà lắc đầu.",
+     "facts": []
+    },
+    {
+     "id": "s03-22",
+     "text": "\"싼 국산 참기름은 안 사요. 깨값을 내가 아는데.\"",
+     "vi": "\"Dầu mè nội mà rẻ thì tôi không mua. Giá mè thế nào tôi biết mà.\"",
+     "facts": []
+    },
+    {
+     "id": "s03-23",
+     "text": "그런데 마음 한편엔 물음표가 남았어요.",
+     "vi": "Nhưng trong lòng bà vẫn còn dấu hỏi.",
+     "facts": []
+    },
+    {
+     "id": "s03-24",
+     "text": "\"방앗간에 맡긴 내 깨는, 정말 내 깨로 짜 줄까?\"",
+     "vi": "\"Mè mình gửi ở cối xay, họ có ép đúng mè của mình không?\"",
+     "facts": []
+    },
+    {
+     "id": "s03-25",
+     "text": "\"나라에서 깨 세금을 그리 높게 매긴다는데, 왜 다 수입이야?\"",
+     "vi": "\"Nghe nói nhà nước đánh thuế mè cao lắm, sao toàn hàng nhập thế?\"",
+     "facts": []
+    },
+    {
+     "id": "s03-26",
+     "text": "순옥 할머니의 이 물음표, 오늘 하나씩 풀어 보겠습니다.",
+     "vi": "Những dấu hỏi ấy của bà Sun-ok, hôm nay ta gỡ từng cái.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "term",
+   "chapter": "쪽문 참깨",
+   "lines": [
+    {
+     "id": "s04-01",
+     "text": "여기서 꼭 짚을 게 하나 있습니다.",
+     "vi": "Ở đây có một điều phải nói rõ.",
+     "facts": []
+    },
+    {
+     "id": "s04-02",
+     "text": "수입 참깨 관세 630%, 숫자만 보면 높은 성벽이에요.",
+     "tts": "수입 참깨 관세 육백삼십 퍼센트, 숫자만 보면 높은 성벽이에요.",
+     "vi": "Thuế mè nhập 630%, nhìn con số thì như một bức thành cao.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s04-03",
+     "text": "이 세율대로라면, 깨값보다 세금이 여섯 배 넘게 붙거든요.",
+     "vi": "Theo thuế suất ấy thì tiền thuế gấp hơn sáu lần giá mè.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s04-04",
+     "text": "그런데 이 성벽엔 정문 말고, 옆으로 난 쪽문이 여럿 있습니다.",
+     "vi": "Nhưng bức thành này ngoài cổng chính còn có nhiều cửa ngách mở bên hông.",
+     "facts": []
+    },
+    {
+     "id": "s04-05",
+     "text": "세금을 40%만 내는 문,",
+     "tts": "세금을 사십 퍼센트만 내는 문,",
+     "vi": "Cửa chỉ phải nộp thuế 40%,",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s04-06",
+     "text": "세금이 아예 없는 문,",
+     "vi": "cửa không phải nộp thuế,",
+     "facts": [
+      "f07"
+     ]
+    },
+    {
+     "id": "s04-07",
+     "text": "'깨 가루'라는 다른 이름으로 드나드는 문까지요.",
+     "vi": "cả cửa cho mè đi qua dưới cái tên khác là 'bột mè'.",
+     "facts": [
+      "f08"
+     ]
+    },
+    {
+     "id": "s04-08",
+     "text": "오늘은 이렇게 옆문으로 들어오는 깨를 '쪽문 참깨'라고 부르겠습니다.",
+     "vi": "Hôm nay ta gọi mè vào bằng cửa hông như thế là 'mè cửa ngách'.",
+     "facts": []
+    },
+    {
+     "id": "s04-09",
+     "text": "시중 참기름 대부분은 수입 통참깨나 수입 깨 가루로 짭니다.",
+     "vi": "Phần lớn dầu mè bán ngoài thị trường ép từ mè hạt nhập hoặc bột mè nhập.",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s04-10",
+     "text": "쪽문 자체는 법으로 정해진 길입니다. 문제는 몰래 넘는 경우죠.",
+     "vi": "Bản thân cửa ngách là lối đi do luật định. Vấn đề là những kẻ lén vượt qua.",
+     "facts": []
+    },
+    {
+     "id": "s04-11",
+     "text": "그런데 왜 이런 쪽문들이 생겼을까요?",
+     "vi": "Vậy vì sao lại có những cửa ngách này?",
+     "facts": []
+    },
+    {
+     "id": "s04-12",
+     "text": "이유를 세 가지로 나눠 보겠습니다.",
+     "vi": "Ta chia lý do thành ba phần.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "point",
+   "chapter": "첫째, 담장에 난 쪽문",
+   "lines": [
+    {
+     "id": "s05-01",
+     "text": "첫째, 담장에 난 쪽문들입니다.",
+     "vi": "Thứ nhất, những cửa ngách trên bức tường.",
+     "facts": []
+    },
+    {
+     "id": "s05-02",
+     "text": "첫 번째 쪽문은 '저율 관세 할당', 줄여서 TRQ라는 제도예요.",
+     "vi": "Cửa ngách thứ nhất là chế độ hạn ngạch thuế suất thấp, gọi tắt là TRQ.",
+     "facts": [
+      "f57"
+     ],
+     "tts": "첫 번째 쪽문은 '저율 관세 할당', 줄여서 티알큐라는 제도예요."
+    },
+    {
+     "id": "s05-03",
+     "text": "정해진 물량까지는 630% 대신 40%만 매기는 겁니다.",
+     "tts": "정해진 물량까지는 육백삼십 퍼센트 대신 사십 퍼센트만 매기는 겁니다.",
+     "vi": "Trong lượng quy định thì chỉ đánh 40% thay vì 630%.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s05-04",
+     "text": "농식품부 위탁을 받은 aT, 농수산식품유통공사가 추천해 주면 됩니다.",
+     "vi": "Chỉ cần được aT, Tổng công ty Lưu thông Nông thủy sản thực phẩm, được Bộ Nông nghiệp ủy thác, đề cử.",
+     "facts": [
+      "f05"
+     ],
+     "tts": "농식품부 위탁을 받은 에이티, 농수산식품유통공사가 추천해 주면 됩니다."
+    },
+    {
+     "id": "s05-05",
+     "text": "그럼 이 물량이 얼마나 될까요?",
+     "vi": "Vậy lượng ấy là bao nhiêu?",
+     "facts": []
+    },
+    {
+     "id": "s05-06",
+     "text": "십여 년 전 보도를 보면, 약속된 TRQ 물량은 6,731톤이었어요.",
+     "tts": "십여 년 전 보도를 보면, 약속된 티알큐 물량은 육천칠백삼십일 톤이었어요.",
+     "vi": "Theo bài báo hơn mười năm trước, lượng TRQ cam kết là 6.731 tấn.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s05-07",
+     "text": "그런데 물가 안정을 이유로, 해마다 그 4~6배를 들여왔다고 합니다.",
+     "tts": "그런데 물가 안정을 이유로, 해마다 그 네 배에서 여섯 배를 들여왔다고 합니다.",
+     "vi": "Nhưng với lý do bình ổn giá, mỗi năm đã nhập gấp 4~6 lần lượng đó.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s05-08",
+     "text": "40% 관세로 들이기로 한 물량은 2020년 5만 4천 톤,",
+     "tts": "사십 퍼센트 관세로 들이기로 한 물량은 이천이십 년 오만 사천 톤,",
+     "vi": "Lượng dự kiến nhập với thuế 40%: năm 2020 là 54 nghìn tấn,",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s05-09",
+     "text": "2021년 6만 4천 톤, 2022년엔 6만 7천 톤이었습니다.",
+     "tts": "이천이십일 년 육만 사천 톤, 이천이십이 년엔 육만 칠천 톤이었습니다.",
+     "vi": "năm 2021 là 64 nghìn tấn, năm 2022 là 67 nghìn tấn.",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s05-10",
+     "text": "예전에 보도된 약속 물량의 약 10배예요.",
+     "tts": "예전에 보도된 약속 물량의 약 열 배예요.",
+     "vi": "Khoảng gấp 10 lần lượng cam kết từng được đưa tin.",
+     "facts": [
+      "f58"
+     ]
+    },
+    {
+     "id": "s05-11",
+     "text": "두 번째 쪽문은 중국과 맺은 자유무역협정입니다.",
+     "vi": "Cửa ngách thứ hai là hiệp định thương mại tự do với Trung Quốc.",
+     "facts": [
+      "f07"
+     ]
+    },
+    {
+     "id": "s05-12",
+     "text": "이 협정 덕에 해마다 참깨 2만 4천 톤이 관세 없이 들어와요.",
+     "tts": "이 협정 덕에 해마다 참깨 이만 사천 톤이 관세 없이 들어와요.",
+     "vi": "Nhờ hiệp định này mỗi năm 24 nghìn tấn mè vào không thuế.",
+     "facts": [
+      "f07"
+     ]
+    },
+    {
+     "id": "s05-13",
+     "text": "세 번째 쪽문은 이름부터 다릅니다.",
+     "vi": "Cửa ngách thứ ba thì ngay cái tên đã khác.",
+     "facts": []
+    },
+    {
+     "id": "s05-14",
+     "text": "참깨를 볶아 빻은 '볶음참깨분말', 흔히 깨분이라고 하죠.",
+     "vi": "Bột mè rang nghiền, thường gọi là 'kkae-bun'.",
+     "facts": [
+      "f08"
+     ]
+    },
+    {
+     "id": "s05-15",
+     "text": "참깨와는 다른 품목으로 잡히는데, 관세 없이 들어오는 물량이 따로 있습니다.",
+     "vi": "Nó được tính là mặt hàng khác với mè, và có riêng một lượng được vào không thuế.",
+     "facts": [
+      "f08"
+     ]
+    },
+    {
+     "id": "s05-16",
+     "text": "그 양이 해마다 3만 6천에서 4만 톤이나 돼요.",
+     "tts": "그 양이 해마다 삼만 육천에서 사만 톤이나 돼요.",
+     "vi": "Mỗi năm tới 36~40 nghìn tấn.",
+     "facts": [
+      "f08"
+     ]
+    },
+    {
+     "id": "s05-17",
+     "text": "앞서 말씀드린 통깨 수입량엔, 이 가루가 빠져 있는 것으로 보입니다.",
+     "vi": "Con số mè nhập nói ở trên có vẻ chưa tính phần bột này.",
+     "facts": [
+      "f02",
+      "f08"
+     ]
+    },
+    {
+     "id": "s05-18",
+     "text": "그리고 올해, 쪽문이 두 개 더 열렸습니다.",
+     "vi": "Và năm nay mở thêm hai cửa ngách nữa.",
+     "facts": []
+    },
+    {
+     "id": "s05-19",
+     "text": "미국산 참깨는 2012년부터 관세를 조금씩 내려,",
+     "tts": "미국산 참깨는 이천십이 년부터 관세를 조금씩 내려,",
+     "vi": "Mè Mỹ được giảm thuế dần từ năm 2012,",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s05-20",
+     "text": "올해 2026년부터 관세가 사라졌어요.",
+     "tts": "올해 이천이십육 년부터 관세가 사라졌어요.",
+     "vi": "và từ năm nay, 2026, thuế đã về không.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s05-21",
+     "text": "페루산 참깨와 참기름도, 630%이던 관세가 올해부터 없어졌습니다.",
+     "tts": "페루산 참깨와 참기름도, 육백삼십 퍼센트이던 관세가 올해부터 없어졌습니다.",
+     "vi": "Mè và dầu mè Peru cũng vậy, thuế 630% đã bị xóa từ năm nay.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s05-22",
+     "text": "문이 많으면, 그 문을 몰래 넘보는 사람도 생기죠.",
+     "vi": "Cửa nhiều thì cũng có kẻ lén dòm ngó.",
+     "facts": []
+    },
+    {
+     "id": "s05-23",
+     "text": "40% 쪽문으로 들어갈 수 있는 권리, 수입권은 공매로 팝니다.",
+     "tts": "사십 퍼센트 쪽문으로 들어갈 수 있는 권리, 수입권은 공매로 팝니다.",
+     "vi": "Quyền đi qua cửa 40%, tức quyền nhập khẩu, được bán đấu giá công khai.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s05-24",
+     "text": "이 수입권을 바지사장을 내세워 부정하게 따낸 이들이 있었어요.",
+     "vi": "Đã có người dựng giám đốc bù nhìn để gian lận trúng quyền nhập này.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s05-25",
+     "text": "이게 아까 그 체납 명단과 이어지는데, 뒤에서 마저 하겠습니다.",
+     "vi": "Chuyện này nối với danh sách nợ thuế lúc nãy, lát nữa tôi kể tiếp.",
+     "facts": []
+    },
+    {
+     "id": "s05-26",
+     "text": "정리하면, 630% 담장은 높지만 쪽문은 넓습니다.",
+     "tts": "정리하면, 육백삼십 퍼센트 담장은 높지만 쪽문은 넓습니다.",
+     "vi": "Tóm lại, bức tường 630% thì cao nhưng cửa ngách lại rộng.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s05-27",
+     "text": "쪽문 참깨가 우리 부엌까지 들어오는 길이 이렇게 여럿인 거죠.",
+     "vi": "Mè cửa ngách có nhiều đường như thế để vào tới bếp nhà ta.",
+     "facts": []
+    },
+    {
+     "id": "s05-28",
+     "text": "그런데 문이 넓다고, 우리 깨밭까지 줄어야 했을까요?",
+     "vi": "Nhưng cửa rộng thì ruộng mè nhà mình có nhất thiết phải teo lại không?",
+     "facts": []
+    },
+    {
+     "id": "s05-29",
+     "text": "다음은 우리 깨밭 이야기입니다.",
+     "vi": "Tiếp theo là chuyện ruộng mè của ta.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "point",
+   "chapter": "둘째, 줄어든 깨밭",
+   "lines": [
+    {
+     "id": "s06-01",
+     "text": "둘째, 우리 깨밭이 버티기 힘들어졌습니다.",
+     "vi": "Thứ hai, ruộng mè của ta khó trụ nổi.",
+     "facts": []
+    },
+    {
+     "id": "s06-02",
+     "text": "2000년 4만 4,300헥타르이던 깨밭은,",
+     "tts": "이천 년 사만 사천삼백 헥타르이던 깨밭은,",
+     "vi": "Ruộng mè từng là 44.300 ha năm 2000,",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s06-03",
+     "text": "2012년에 이미 2만 5,100헥타르로 줄어 있었어요.",
+     "tts": "이천십이 년에 이미 이만 오천백 헥타르로 줄어 있었어요.",
+     "vi": "đến năm 2012 đã giảm còn 25.100 ha.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s06-04",
+     "text": "왜 이렇게 줄었을까요?",
+     "vi": "Vì sao lại giảm đến thế?",
+     "facts": []
+    },
+    {
+     "id": "s06-05",
+     "text": "국립식량과학원 연구사의 설명은 이렇습니다.",
+     "vi": "Nhà nghiên cứu của Viện Khoa học Lương thực Quốc gia giải thích thế này.",
+     "facts": []
+    },
+    {
+     "id": "s06-06",
+     "text": "깨 농사짓는 분들은 대부분 나이 드신 분, 작은 농가예요.",
+     "vi": "Người trồng mè phần lớn là người cao tuổi, hộ nhỏ.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s06-07",
+     "text": "기계로 거두기도 어렵습니다. 기계화율이 아주 낮거든요.",
+     "vi": "Thu hoạch bằng máy cũng khó. Vì tỷ lệ cơ giới hóa rất thấp.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s06-08",
+     "text": "깨 농사만 짓는 전업농도 없고요.",
+     "vi": "Cũng không có hộ chuyên trồng mè.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s06-09",
+     "text": "다른 작물과 섞어 짓고, 한 해 두 번 짓는 땅에 끼워 심는 경우가 많대요.",
+     "vi": "Thường trồng xen với cây khác, hoặc trồng chen trên đất làm hai vụ một năm.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s06-10",
+     "text": "순옥 할머니 친정처럼, 베고 말리고 터는 게 다 손일이죠.",
+     "vi": "Giống nhà bà Sun-ok ngày xưa, cắt, phơi, đập đều làm bằng tay.",
+     "facts": []
+    },
+    {
+     "id": "s06-11",
+     "text": "그러다 2020년 여름, 큰 타격이 왔습니다.",
+     "tts": "그러다 이천이십 년 여름, 큰 타격이 왔습니다.",
+     "vi": "Rồi mùa hè năm 2020, một cú đánh lớn ập đến.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s06-12",
+     "text": "장마가 50일 넘게 이어졌거든요.",
+     "tts": "장마가 오십 일 넘게 이어졌거든요.",
+     "vi": "Mùa mưa dầm kéo dài hơn 50 ngày.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s06-13",
+     "text": "15% 정도를 지키던 자급률이, 그 뒤 10%로 떨어졌습니다.",
+     "tts": "십오 퍼센트 정도를 지키던 자급률이, 그 뒤 십 퍼센트로 떨어졌습니다.",
+     "vi": "Tỷ lệ tự cấp vốn giữ quanh 15%, sau đó tụt xuống 10%.",
+     "facts": [
+      "f15",
+      "f16"
+     ]
+    },
+    {
+     "id": "s06-14",
+     "text": "2021년 거둔 깨는 1만 톤 정도였어요.",
+     "tts": "이천이십일 년 거둔 깨는 만 톤 정도였어요.",
+     "vi": "Năm 2021 thu được khoảng 10 nghìn tấn mè.",
+     "facts": [
+      "f15"
+     ]
+    },
+    {
+     "id": "s06-15",
+     "text": "깨가 귀해지니 값은 뛰었죠.",
+     "vi": "Mè hiếm thì giá vọt lên.",
+     "facts": []
+    },
+    {
+     "id": "s06-16",
+     "text": "2022년 산지에서 국산 참깨는 1kg에 2만 5천~2만 8천 원으로 예상됐어요.",
+     "tts": "이천이십이 년 산지에서 국산 참깨는 일 킬로그램에 이만 오천에서 이만 팔천 원으로 예상됐어요.",
+     "vi": "Năm 2022, giá mè nội tại ruộng dự kiến 25~28 nghìn won/kg.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s06-17",
+     "text": "2019년 1만 4천 원의 두 배쯤입니다.",
+     "tts": "이천십구 년 만 사천 원의 두 배쯤입니다.",
+     "vi": "Gấp chừng hai lần mức 14 nghìn won năm 2019.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s06-18",
+     "text": "농가엔 반가운 값이었지만,",
+     "vi": "Giá ấy là tin vui cho nhà nông, nhưng",
+     "facts": []
+    },
+    {
+     "id": "s06-19",
+     "text": "바로 그 무렵, 40% 관세로 들이는 물량은 늘고 있었습니다.",
+     "tts": "바로 그 무렵, 사십 퍼센트 관세로 들이는 물량은 늘고 있었습니다.",
+     "vi": "đúng lúc đó, lượng nhập với thuế 40% lại đang tăng.",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s06-20",
+     "text": "농민들 사이에선 생산 기반이 또 흔들린다는 걱정이 나왔고요.",
+     "vi": "Trong giới nông dân dấy lên lo ngại nền sản xuất lại lung lay.",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s06-21",
+     "text": "물론 좋은 소식도 있습니다.",
+     "vi": "Tất nhiên cũng có tin vui.",
+     "facts": []
+    },
+    {
+     "id": "s06-22",
+     "text": "올해는 날씨가 좋아, 10a 그러니까 삼백 평쯤에서 59kg씩 거뒀어요.",
+     "tts": "올해는 날씨가 좋아, 십 아르 그러니까 삼백 평쯤에서 오십구 킬로그램씩 거뒀어요.",
+     "vi": "Năm nay thời tiết thuận, cứ 10a, tức khoảng 300 pyeong, thu được 59kg.",
+     "facts": [
+      "f68"
+     ]
+    },
+    {
+     "id": "s06-23",
+     "text": "작년보다 4.5% 늘어난 겁니다.",
+     "tts": "작년보다 사 점 오 퍼센트 늘어난 겁니다.",
+     "vi": "Tăng 4,5% so với năm ngoái.",
+     "facts": [
+      "f68"
+     ]
+    },
+    {
+     "id": "s06-24",
+     "text": "깨 같은 작물에 주는 지원금 덕에, 깨밭도 11% 넓어졌고요.",
+     "tts": "깨 같은 작물에 주는 지원금 덕에, 깨밭도 십일 퍼센트 넓어졌고요.",
+     "vi": "Nhờ tiền hỗ trợ cho những cây trồng như mè, ruộng mè cũng rộng thêm 11%.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s06-25",
+     "text": "기계로 거둘 수 있는 새 품종 '로움'도 2027년부터 보급됩니다.",
+     "tts": "기계로 거둘 수 있는 새 품종 로움도 이천이십칠 년부터 보급됩니다.",
+     "vi": "Giống mới 'Roum' thu hoạch được bằng máy cũng sẽ phổ biến từ năm 2027.",
+     "facts": [
+      "f62"
+     ]
+    },
+    {
+     "id": "s06-26",
+     "text": "그래도 한 번 줄어든 밭은, 쉽게 돌아오지 않습니다.",
+     "vi": "Nhưng ruộng đã teo một lần thì khó mà trở lại.",
+     "facts": []
+    },
+    {
+     "id": "s06-27",
+     "text": "올해 늘었다는 깨밭도, 2000년의 절반에 못 미치니까요.",
+     "tts": "올해 늘었다는 깨밭도, 이천 년의 절반에 못 미치니까요.",
+     "vi": "Ruộng mè dù năm nay có tăng cũng chưa bằng nửa năm 2000.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s06-28",
+     "text": "쪽문 참깨가 빈자리를 채운 건, 어찌 보면 자연스러운 일이었죠.",
+     "vi": "Mè cửa ngách lấp chỗ trống, xét ra cũng là điều tự nhiên.",
+     "facts": []
+    },
+    {
+     "id": "s06-29",
+     "text": "그런데 마지막 이유가 남았습니다. 바로 값이에요.",
+     "vi": "Nhưng còn lý do cuối cùng. Đó là giá.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "point",
+   "chapter": "셋째, 벌어진 깨값",
+   "lines": [
+    {
+     "id": "s07-01",
+     "text": "셋째, 국산 깨와 수입 깨의 값 차이입니다.",
+     "vi": "Thứ ba, chênh lệch giá giữa mè nội và mè nhập.",
+     "facts": []
+    },
+    {
+     "id": "s07-02",
+     "text": "2022년, 업계 사람들 이야기를 들어 보면요.",
+     "tts": "이천이십이 년, 업계 사람들 이야기를 들어 보면요.",
+     "vi": "Năm 2022, nghe người trong ngành kể thế này.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s07-03",
+     "text": "깨분 수입가는 1kg에 3천 원대,",
+     "tts": "깨분 수입가는 일 킬로그램에 삼천 원대,",
+     "vi": "Giá nhập bột mè khoảng 3 nghìn won/kg,",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s07-04",
+     "text": "인도나 나이지리아 참깨는 1kg에 5천 원,",
+     "tts": "인도나 나이지리아 참깨는 일 킬로그램에 오천 원,",
+     "vi": "mè Ấn Độ hay Nigeria 5 nghìn won/kg,",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s07-05",
+     "text": "중국산 참깨는 1kg에 7,600원 정도였습니다.",
+     "tts": "중국산 참깨는 일 킬로그램에 칠천육백 원 정도였습니다.",
+     "vi": "mè Trung Quốc khoảng 7.600 won/kg.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s07-06",
+     "text": "같은 해 국산은 산지에서 1kg에 2만 5천 원이 넘을 걸로 봤죠.",
+     "tts": "같은 해 국산은 산지에서 일 킬로그램에 이만 오천 원이 넘을 걸로 봤죠.",
+     "vi": "Cùng năm, mè nội tại ruộng được dự kiến trên 25 nghìn won/kg.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s07-07",
+     "text": "거래 단계가 달라 딱 맞는 비교는 아니지만,",
+     "vi": "Khâu giao dịch khác nhau nên không so khớp hoàn toàn, nhưng",
+     "facts": []
+    },
+    {
+     "id": "s07-08",
+     "text": "대략 세 배에서 다섯 배 차이입니다.",
+     "vi": "đại khái chênh từ ba đến năm lần.",
+     "facts": [
+      "f13",
+      "f14"
+     ]
+    },
+    {
+     "id": "s07-09",
+     "text": "중국산과 견주면 1kg에 1만 7,400원가량 벌어지는 셈이에요.",
+     "tts": "중국산과 견주면 일 킬로그램에 만 칠천사백 원가량 벌어지는 셈이에요.",
+     "vi": "So với mè Trung Quốc thì mỗi kg chênh khoảng 17.400 won.",
+     "facts": [
+      "f70"
+     ]
+    },
+    {
+     "id": "s07-10",
+     "text": "이러니 큰 회사들은 어떤 원료를 쓸까요?",
+     "vi": "Thế thì các công ty lớn dùng nguyên liệu gì?",
+     "facts": []
+    },
+    {
+     "id": "s07-11",
+     "text": "깨분은 수입 참깨보다도 1.5~2배 싸서,",
+     "tts": "깨분은 수입 참깨보다도 일 점 오 배에서 두 배 싸서,",
+     "vi": "Bột mè còn rẻ hơn mè nhập 1,5~2 lần,",
+     "facts": [
+      "f09"
+     ]
+    },
+    {
+     "id": "s07-12",
+     "text": "대기업 참기름의 주원료가 됐습니다.",
+     "vi": "nên trở thành nguyên liệu chính của dầu mè hãng lớn.",
+     "facts": [
+      "f09"
+     ]
+    },
+    {
+     "id": "s07-13",
+     "text": "2018년 판매액으로 보면, 큰 회사 세 곳이 가게 참기름의 85%를 차지했고요.",
+     "tts": "이천십팔 년 판매액으로 보면, 큰 회사 세 곳이 가게 참기름의 팔십오 퍼센트를 차지했고요.",
+     "vi": "Theo doanh số năm 2018, ba hãng lớn chiếm 85% dầu mè bán lẻ.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s07-14",
+     "text": "올해 두 대형 회사의 참기름 6개를 살펴본 기사가 있습니다.",
+     "tts": "올해 두 대형 회사의 참기름 여섯 개를 살펴본 기사가 있습니다.",
+     "vi": "Năm nay có bài báo xem xét 6 loại dầu mè của hai hãng lớn.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s07-15",
+     "text": "국산 통참깨 제품 하나를 빼고, 5개가 외국산 원재료였어요.",
+     "tts": "국산 통참깨 제품 하나를 빼고, 다섯 개가 외국산 원재료였어요.",
+     "vi": "Trừ một sản phẩm mè nguyên hạt trong nước, 5 loại dùng nguyên liệu ngoại.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s07-16",
+     "text": "10㎖로 따지면, 가장 비싼 '100% 국산 통참깨' 참기름은 1,645원.",
+     "tts": "십 밀리리터로 따지면, 가장 비싼 백 퍼센트 국산 통참깨 참기름은 천육백사십오 원.",
+     "vi": "Tính theo 10ml, loại đắt nhất '100% mè nguyên hạt nội' là 1.645 won.",
+     "facts": [
+      "f36"
+     ]
+    },
+    {
+     "id": "s07-17",
+     "text": "볶은 깨 가루 100%로 짠 가장 싼 참기름은 234원.",
+     "tts": "볶은 깨 가루 백 퍼센트로 짠 가장 싼 참기름은 이백삼십사 원.",
+     "vi": "Loại rẻ nhất ép từ 100% bột mè rang là 234 won.",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s07-18",
+     "text": "일곱 배 차이가 바로 여기서 나옵니다.",
+     "vi": "Chênh bảy lần là từ đây mà ra.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s07-19",
+     "text": "싼 참기름이 나쁜 건 아닙니다. 원료가 다를 뿐이에요.",
+     "vi": "Dầu mè rẻ không phải là xấu. Chỉ là nguyên liệu khác.",
+     "facts": []
+    },
+    {
+     "id": "s07-20",
+     "text": "그리고 우리가 마트에서 사는 병은, 참기름의 일부예요.",
+     "vi": "Và chai ta mua ở siêu thị chỉ là một phần dầu mè.",
+     "facts": []
+    },
+    {
+     "id": "s07-21",
+     "text": "가게에서 팔리는 건 30%뿐이고,",
+     "tts": "가게에서 팔리는 건 삼십 퍼센트뿐이고,",
+     "vi": "Bán lẻ chỉ chiếm 30%,",
+     "facts": [
+      "f64"
+     ]
+    },
+    {
+     "id": "s07-22",
+     "text": "70%는 식품 공장과 식당으로 갑니다.",
+     "tts": "칠십 퍼센트는 식품 공장과 식당으로 갑니다.",
+     "vi": "70% đi vào nhà máy thực phẩm và nhà hàng.",
+     "facts": [
+      "f64"
+     ]
+    },
+    {
+     "id": "s07-23",
+     "text": "식당 나물에 든 참기름이 어느 나라 깨인지는, 알기 어렵죠.",
+     "vi": "Dầu mè trong món rau trộn ở quán là mè nước nào thì khó mà biết.",
+     "facts": []
+    },
+    {
+     "id": "s07-24",
+     "text": "그런데 이 값 차이는, 나쁜 마음도 부릅니다.",
+     "vi": "Nhưng chênh lệch giá này cũng gọi lòng tham.",
+     "facts": []
+    },
+    {
+     "id": "s07-25",
+     "text": "충북 충주의 한 업체는 중국·인도 참깨 60톤으로 기름을 짜서,",
+     "tts": "충북 충주의 한 업체는 중국 인도 참깨 육십 톤으로 기름을 짜서,",
+     "vi": "Một doanh nghiệp ở Chungju, Chungbuk ép dầu từ 60 tấn mè Trung Quốc, Ấn Độ,",
+     "facts": [
+      "f43"
+     ]
+    },
+    {
+     "id": "s07-26",
+     "text": "국산이라고 속여 팔다 대표가 구속됐어요.",
+     "vi": "rồi bán giả là hàng nội, giám đốc đã bị bắt giam.",
+     "facts": [
+      "f43"
+     ]
+    },
+    {
+     "id": "s07-27",
+     "text": "장관 표창까지 받은 업체였어요.",
+     "vi": "Công ty từng nhận cả bằng khen bộ trưởng.",
+     "facts": [
+      "f44"
+     ]
+    },
+    {
+     "id": "s07-28",
+     "text": "대표는 스스로 '참기름 명인'이라 소개했고요.",
+     "tts": "대표는 스스로 참기름 명인이라 소개했고요.",
+     "vi": "Ông chủ tự xưng là 'danh nhân dầu mè'.",
+     "facts": [
+      "f44"
+     ]
+    },
+    {
+     "id": "s07-29",
+     "text": "매출은 16억 원에 달했습니다.",
+     "tts": "매출은 십육억 원에 달했습니다.",
+     "vi": "Doanh thu lên tới 1,6 tỷ won.",
+     "facts": [
+      "f44"
+     ]
+    },
+    {
+     "id": "s07-30",
+     "text": "대전의 한 업체는 국산 값의 20%밖에 안 되는 중국산 원료로 짜서,",
+     "tts": "대전의 한 업체는 국산 값의 이십 퍼센트밖에 안 되는 중국산 원료로 짜서,",
+     "vi": "Một doanh nghiệp ở Daejeon ép từ nguyên liệu Trung Quốc giá chỉ bằng 20% hàng nội,",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s07-31",
+     "text": "'100% 국산'이라고 붙여 팔았습니다.",
+     "tts": "백 퍼센트 국산이라고 붙여 팔았습니다.",
+     "vi": "rồi dán nhãn '100% hàng nội' để bán.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s07-32",
+     "text": "한때 유명 온라인 쇼핑몰에서 참기름 판매 1위까지 올랐어요.",
+     "tts": "한때 유명 온라인 쇼핑몰에서 참기름 판매 일위까지 올랐어요.",
+     "vi": "Có lúc còn đứng số 1 doanh số dầu mè trên một sàn mua sắm trực tuyến nổi tiếng.",
+     "facts": [
+      "f48"
+     ]
+    },
+    {
+     "id": "s07-33",
+     "text": "값이 몇 배씩 벌어지면, 이름표를 바꿔 다는 유혹도 그만큼 커집니다.",
+     "vi": "Giá chênh mấy lần thì cám dỗ đổi nhãn cũng lớn chừng ấy.",
+     "facts": []
+    },
+    {
+     "id": "s07-34",
+     "text": "순옥 할머니의 '싼 국산은 안 산다'는 원칙, 바로 여기서 힘을 씁니다.",
+     "vi": "Nguyên tắc 'hàng nội mà rẻ thì không mua' của bà Sun-ok phát huy tác dụng chính ở đây.",
+     "facts": []
+    },
+    {
+     "id": "s07-35",
+     "text": "그런데 이야기는 여기서 끝나지 않습니다.",
+     "vi": "Nhưng câu chuyện chưa dừng ở đây.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "twist",
+   "chapter": "체납 명단과 깨",
+   "lines": [
+    {
+     "id": "s08-01",
+     "text": "그런데 여기서 이야기가 뒤집힙니다.",
+     "vi": "Nhưng đến đây câu chuyện lật ngược.",
+     "facts": []
+    },
+    {
+     "id": "s08-02",
+     "text": "630%라는 높은 담은, 국산 깨를 지키려고 쌓은 거죠.",
+     "tts": "육백삼십 퍼센트라는 높은 담은, 국산 깨를 지키려고 쌓은 거죠.",
+     "vi": "Bức tường cao 630% được dựng lên để bảo vệ mè trong nước.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s08-03",
+     "text": "그런데 담이 높을수록, 쪽문 하나의 값어치도 커집니다.",
+     "vi": "Nhưng tường càng cao thì giá trị của một cửa ngách càng lớn.",
+     "facts": []
+    },
+    {
+     "id": "s08-04",
+     "text": "아까 말씀드린 관세청 체납 명단, 기억하시죠?",
+     "vi": "Danh sách nợ thuế của Cục Hải quan lúc nãy, các bác còn nhớ chứ?",
+     "facts": []
+    },
+    {
+     "id": "s08-05",
+     "text": "개인 체납 1위는 4,499억 원을 안 낸 농산물 무역업자였어요.",
+     "tts": "개인 체납 일위는 사천사백구십구억 원을 안 낸 농산물 무역업자였어요.",
+     "vi": "Người nợ số 1 là thương nhân nông sản không nộp 449,9 tỷ won.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s08-06",
+     "text": "이분이 참깨 사건 당사자인지는 기사에 없어요.",
+     "vi": "Báo không nói người này có phải người trong vụ mè hay không.",
+     "facts": []
+    },
+    {
+     "id": "s08-07",
+     "text": "같은 명단엔 이런 사례도 있었습니다.",
+     "vi": "Cùng danh sách còn có trường hợp như thế này.",
+     "facts": []
+    },
+    {
+     "id": "s08-08",
+     "text": "체납자 4명이 바지사장을 내세워, 참깨 수입권 공매를 부정하게 따냈어요.",
+     "tts": "체납자 네 명이 바지사장을 내세워, 참깨 수입권 공매를 부정하게 따냈어요.",
+     "vi": "4 người nợ thuế dựng giám đốc bù nhìn, gian lận trúng đấu giá quyền nhập mè.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s08-09",
+     "text": "630%가 붙을 깨를, 40%로 들여온 겁니다.",
+     "tts": "육백삼십 퍼센트가 붙을 깨를, 사십 퍼센트로 들여온 겁니다.",
+     "vi": "Mè lẽ ra chịu 630% thì họ nhập với 40%.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s08-10",
+     "text": "나중에 그렇게 피한 세금을 물리게 됐는데,",
+     "vi": "Sau đó bị truy thu số thuế đã né,",
+     "facts": []
+    },
+    {
+     "id": "s08-11",
+     "text": "이들이 내지 않은 돈이 9,733억 원입니다.",
+     "tts": "이들이 내지 않은 돈이 구천칠백삼십삼억 원입니다.",
+     "vi": "số tiền họ chưa nộp là 973,3 tỷ won.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s08-12",
+     "text": "조 단위에 가까운 돈이죠.",
+     "vi": "Gần chạm mức nghìn tỷ won.",
+     "facts": []
+    },
+    {
+     "id": "s08-13",
+     "text": "이번에 공개된 고액 체납자 명단 전체로 봐도, 농축수산물이 79%를 차지했습니다.",
+     "tts": "이번에 공개된 고액 체납자 명단 전체로 봐도, 농축수산물이 칠십구 퍼센트를 차지했습니다.",
+     "vi": "Xét toàn bộ danh sách người nợ thuế lớn vừa công bố, nông-lâm-thủy sản chiếm 79%.",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s08-14",
+     "text": "높은 담이 국산 깨를 지켜 주는 한편,",
+     "vi": "Bức tường cao vừa che chắn cho mè nội,",
+     "facts": []
+    },
+    {
+     "id": "s08-15",
+     "text": "몰래 넘는 이들에겐 큰 유혹이 됐던 셈입니다.",
+     "vi": "vừa thành cám dỗ lớn cho kẻ lén vượt qua.",
+     "facts": []
+    },
+    {
+     "id": "s08-16",
+     "text": "득을 본 쪽이 또 있습니다.",
+     "vi": "Còn có bên khác được lợi.",
+     "facts": []
+    },
+    {
+     "id": "s08-17",
+     "text": "당시 한 농업 신문은, 수입을 늘리면 대기업 참기름값보다는,",
+     "vi": "Khi đó một tờ báo nông nghiệp nhận định tăng nhập khẩu thì thay vì giá dầu mè hãng lớn,",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s08-18",
+     "text": "식당과 방앗간이 쓰는 깨값이 내려갈 가능성이 크다고 봤어요.",
+     "vi": "khả năng cao giá mè mà quán ăn và cối xay dùng mới giảm.",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s08-19",
+     "text": "그리고 우리 참기름은 지금, 바다 밖에서 인기입니다.",
+     "vi": "Còn dầu mè nước ta bây giờ đang được chuộng ở nước ngoài.",
+     "facts": []
+    },
+    {
+     "id": "s08-20",
+     "text": "작년 참기름 수출은 28% 늘었고,",
+     "tts": "작년 참기름 수출은 이십팔 퍼센트 늘었고,",
+     "vi": "Năm ngoái xuất khẩu dầu mè tăng 28%,",
+     "facts": [
+      "f63"
+     ]
+    },
+    {
+     "id": "s08-21",
+     "text": "올 상반기엔 843만 달러로 같은 기간 역대 최대였어요.",
+     "tts": "올 상반기엔 팔백사십삼만 달러로 같은 기간 역대 최대였어요.",
+     "vi": "nửa đầu năm nay đạt 8,43 triệu USD, cao nhất cùng kỳ từ trước tới nay.",
+     "facts": [
+      "f63"
+     ]
+    },
+    {
+     "id": "s08-22",
+     "text": "깨는 들여오고, 고소한 기름은 내다 파는 나라가 된 거죠.",
+     "vi": "Thành ra ta là nước nhập mè, rồi bán dầu thơm ra ngoài.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "fair",
+   "chapter": "공정하게 보면",
+   "lines": [
+    {
+     "id": "s09-01",
+     "text": "공정하게 짚을 게 있습니다.",
+     "vi": "Có những điều cần nói cho công bằng.",
+     "facts": []
+    },
+    {
+     "id": "s09-02",
+     "text": "수입 깨가 없었다면 어땠을까요?",
+     "vi": "Nếu không có mè nhập thì sao?",
+     "facts": []
+    },
+    {
+     "id": "s09-03",
+     "text": "국산이 열에 하나꼴이니, 참기름은 훨씬 귀한 물건이 됐을 겁니다.",
+     "vi": "Mè nội chỉ chừng một phần mười, dầu mè hẳn đã thành món quý hiếm hơn nhiều.",
+     "facts": [
+      "f03"
+     ]
+    },
+    {
+     "id": "s09-04",
+     "text": "정부가 물가 안정을 이유로 수입을 늘린 데도, 나름의 사정이 있었던 거죠.",
+     "vi": "Chính phủ tăng nhập với lý do bình ổn giá cũng có cái lý của nó.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s09-05",
+     "text": "옆 나라 일본은 더합니다.",
+     "vi": "Nước láng giềng Nhật Bản còn hơn thế.",
+     "facts": []
+    },
+    {
+     "id": "s09-06",
+     "text": "일본에서 도는 참깨는 99.9%가 수입이에요.",
+     "tts": "일본에서 도는 참깨는 구십구 점 구 퍼센트가 수입이에요.",
+     "vi": "Mè lưu thông ở Nhật 99,9% là hàng nhập.",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s09-07",
+     "text": "자급률 0.1%로도, 깨는 일본 밥상의 단골 재료랍니다.",
+     "tts": "자급률 영 점 일 퍼센트로도, 깨는 일본 밥상의 단골 재료랍니다.",
+     "vi": "Tự cấp chỉ 0,1% mà mè vẫn là nguyên liệu quen thuộc trên mâm cơm Nhật.",
+     "facts": [
+      "f54"
+     ]
+    },
+    {
+     "id": "s09-08",
+     "text": "'차라리 대기업 참기름이 낫다'는 말씀도 많이 하시죠.",
+     "vi": "Nhiều người cũng nói 'thà mua dầu mè hãng lớn còn hơn'.",
+     "facts": []
+    },
+    {
+     "id": "s09-09",
+     "text": "절반은 맞습니다. 큰 회사 제품은 뒷면에 원재료를 밝혀 둡니다.",
+     "vi": "Đúng một nửa. Sản phẩm hãng lớn ghi rõ nguyên liệu ở mặt sau.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s09-10",
+     "text": "다만 대부분 수입 통참깨나 수입 깨 가루예요.",
+     "vi": "Có điều phần lớn là mè hạt nhập hoặc bột mè nhập.",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s09-11",
+     "text": "원료를 밝혀 두고 그 값에 파는 겁니다.",
+     "vi": "Họ ghi rõ nguyên liệu và bán đúng giá ấy.",
+     "facts": []
+    },
+    {
+     "id": "s09-12",
+     "text": "'중국 깨는 농약 범벅'이라는 말씀도 있죠.",
+     "vi": "Cũng có người nói 'mè Trung Quốc đẫm thuốc trừ sâu'.",
+     "facts": []
+    },
+    {
+     "id": "s09-13",
+     "text": "우리가 참깨를 가장 많이 들여오는 곳은 지금도 중국입니다.",
+     "vi": "Nơi ta nhập mè nhiều nhất đến nay vẫn là Trung Quốc.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s09-14",
+     "text": "작년 1~5월에만 약 1만 4,753톤이었어요.",
+     "tts": "작년 일월부터 오월까지만 약 만 사천칠백오십삼 톤이었어요.",
+     "vi": "Riêng tháng 1~5 năm ngoái đã khoảng 14.753 tấn.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s09-15",
+     "text": "그런데 중국 깨가 유독 위험하다는 자료는 찾지 못했습니다.",
+     "vi": "Nhưng tôi không tìm được tài liệu nào cho thấy mè Trung Quốc đặc biệt nguy hiểm.",
+     "facts": []
+    },
+    {
+     "id": "s09-16",
+     "text": "오히려 한 신문사가 맡긴 검사에선, 미국산 참깨에서",
+     "vi": "Ngược lại, trong một xét nghiệm do một tờ báo gửi, ở mè Mỹ",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s09-17",
+     "text": "국내 기준의 19배인 농약 성분이 나왔어요.",
+     "tts": "국내 기준의 십구 배인 농약 성분이 나왔어요.",
+     "vi": "đã phát hiện dư lượng thuốc trừ cỏ gấp 19 lần ngưỡng trong nước.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s09-18",
+     "text": "공식 검사가 아닌 신문사 의뢰였고, 독성이 낮다는 전문가 말도 함께 실렸죠.",
+     "vi": "Đó là xét nghiệm báo tự đặt, không phải kiểm tra chính thức, và bài cũng dẫn ý kiến chuyên gia rằng độc tính thấp.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s09-19",
+     "text": "결국 어느 나라 깨냐보다, 얼마나 꼼꼼히 검사하느냐가 중요합니다.",
+     "vi": "Rốt cuộc điều quan trọng là kiểm tra kỹ đến đâu hơn là mè nước nào.",
+     "facts": []
+    },
+    {
+     "id": "s09-20",
+     "text": "'방앗간에서 내 깨를 바꿔 짠다'는 의심도 있습니다.",
+     "vi": "Cũng có nghi ngờ 'cối xay đánh tráo mè của mình'.",
+     "facts": []
+    },
+    {
+     "id": "s09-21",
+     "text": "값 차이가 크니, 그런 유혹이 있을 수는 있겠죠.",
+     "vi": "Giá chênh lớn thì cám dỗ ấy có thể có.",
+     "facts": [
+      "f70"
+     ]
+    },
+    {
+     "id": "s09-22",
+     "text": "하지만 그런 일이 흔하다는 통계는 찾지 못했습니다.",
+     "vi": "Nhưng tôi không tìm thấy thống kê nào cho thấy việc đó phổ biến.",
+     "facts": []
+    },
+    {
+     "id": "s09-23",
+     "text": "'처벌이 솜방망이'라는 말씀엔 일리가 있습니다.",
+     "vi": "Ý kiến 'phạt nhẹ như không' thì có lý.",
+     "facts": []
+    },
+    {
+     "id": "s09-24",
+     "text": "충주 업체 대표는 구속됐지만,",
+     "vi": "Giám đốc doanh nghiệp Chungju bị bắt giam, nhưng",
+     "facts": [
+      "f43"
+     ]
+    },
+    {
+     "id": "s09-25",
+     "text": "수입 깨로 짠 참기름은 '위해 식품'으로 보기 어려워, 회수는 어렵다고 해요.",
+     "vi": "dầu mè ép từ mè nhập khó bị coi là 'thực phẩm độc hại', nên khó thu hồi.",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s09-26",
+     "text": "판매한 홈쇼핑이 환불해 주는 선에서 그친 거죠.",
+     "vi": "Chỉ dừng ở mức kênh mua sắm truyền hình hoàn tiền.",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s09-27",
+     "text": "'정부가 수입만 늘려 농가를 죽인다'는 말씀도 있습니다.",
+     "vi": "Cũng có ý kiến 'chính phủ chỉ tăng nhập, giết chết nhà nông'.",
+     "facts": []
+    },
+    {
+     "id": "s09-28",
+     "text": "약속 물량의 약 10배를 들이기로 한 해가 있었던 건 사실이에요.",
+     "tts": "약속 물량의 약 열 배를 들이기로 한 해가 있었던 건 사실이에요.",
+     "vi": "Đúng là có năm dự kiến nhập khoảng gấp 10 lần lượng cam kết.",
+     "facts": [
+      "f58"
+     ]
+    },
+    {
+     "id": "s09-29",
+     "text": "다만 덜 들였다면, 식당과 방앗간이 쓰는 깨값은 더 올랐을 가능성이 큽니다.",
+     "vi": "Nhưng nếu nhập ít hơn thì giá mè mà quán ăn và cối xay dùng nhiều khả năng còn tăng hơn.",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s09-30",
+     "text": "속인 몇몇을 빼면, 아무도 잘못하지 않았는데 이렇게 된 겁니다.",
+     "vi": "Trừ vài kẻ gian, không ai làm sai mà mọi chuyện vẫn thành ra thế này.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "worry",
+   "chapter": "남은 걱정 두 가지",
+   "lines": [
+    {
+     "id": "s10-01",
+     "text": "그래도 남은 걱정이 두 가지 있습니다.",
+     "vi": "Dù vậy vẫn còn hai mối lo.",
+     "facts": []
+    },
+    {
+     "id": "s10-02",
+     "text": "첫 번째는 올해 새로 열린 페루 쪽문입니다.",
+     "vi": "Thứ nhất là cửa ngách Peru vừa mở năm nay.",
+     "facts": []
+    },
+    {
+     "id": "s10-03",
+     "text": "페루산 참깨는 작년에 660톤 들어왔어요.",
+     "tts": "페루산 참깨는 작년에 육백육십 톤 들어왔어요.",
+     "vi": "Năm ngoái mè Peru nhập 660 tấn.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s10-04",
+     "text": "그런데 참기름은 다른 나라 깨로 짜도,",
+     "vi": "Nhưng dầu mè dù ép từ mè nước khác,",
+     "facts": [
+      "f30"
+     ]
+    },
+    {
+     "id": "s10-05",
+     "text": "페루에서 짜기만 하면 페루산으로 인정됩니다.",
+     "vi": "chỉ cần ép ở Peru là được công nhận hàng Peru.",
+     "facts": [
+      "f30"
+     ]
+    },
+    {
+     "id": "s10-06",
+     "text": "관세 없는 페루산으로 둔갑하지 않을까, 걱정이 나오는 이유죠.",
+     "vi": "Đó là lý do người ta lo sẽ có hàng 'đội lốt' Peru không thuế.",
+     "facts": [
+      "f30"
+     ]
+    },
+    {
+     "id": "s10-07",
+     "text": "실제로 관세 없는 페루산 녹두는, 업체 12곳이 원산지를 속인 걸로 판정됐어요.",
+     "tts": "실제로 관세 없는 페루산 녹두는, 업체 열두 곳이 원산지를 속인 걸로 판정됐어요.",
+     "vi": "Thực tế với đậu xanh Peru miễn thuế, 12 doanh nghiệp bị kết luận giả xuất xứ.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s10-08",
+     "text": "물량 1,267톤, 추징한 관세만 182억 원이었습니다.",
+     "tts": "물량 천이백육십칠 톤, 추징한 관세만 백팔십이억 원이었습니다.",
+     "vi": "Khối lượng 1.267 tấn, thuế truy thu tới 18,2 tỷ won.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s10-09",
+     "text": "미국산 참깨도 2029년까지는 7,121톤이라는 안전장치 물량이 있지만,",
+     "tts": "미국산 참깨도 이천이십구 년까지는 칠천백이십일 톤이라는 안전장치 물량이 있지만,",
+     "vi": "Mè Mỹ cũng có lượng tự vệ 7.121 tấn đến năm 2029, nhưng",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s10-10",
+     "text": "2030년엔 이마저 사라집니다.",
+     "tts": "이천삼십 년엔 이마저 사라집니다.",
+     "vi": "đến năm 2030 thì cả cái đó cũng mất.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s10-11",
+     "text": "이게 왜 우리 일이냐면요,",
+     "vi": "Vì sao đây là chuyện của chúng ta?",
+     "facts": []
+    },
+    {
+     "id": "s10-12",
+     "text": "쪽문 참깨가 늘수록, 병 뒷면을 읽는 눈이 더 중요해지거든요.",
+     "vi": "Vì mè cửa ngách càng nhiều thì con mắt đọc mặt sau chai càng quan trọng.",
+     "facts": []
+    },
+    {
+     "id": "s10-13",
+     "text": "두 번째는 날씨입니다.",
+     "vi": "Thứ hai là thời tiết.",
+     "facts": []
+    },
+    {
+     "id": "s10-14",
+     "text": "2020년엔 50일 넘는 장마가 깨밭을 무너뜨렸죠.",
+     "tts": "이천이십 년엔 오십 일 넘는 장마가 깨밭을 무너뜨렸죠.",
+     "vi": "Năm 2020, mưa dầm hơn 50 ngày đã đánh sập ruộng mè.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s10-15",
+     "text": "올해 경남은 깨 생산이 22.3% 줄었어요.",
+     "tts": "올해 경남은 깨 생산이 이십이 점 삼 퍼센트 줄었어요.",
+     "vi": "Năm nay sản lượng mè ở Gyeongnam giảm 22,3%.",
+     "facts": [
+      "f67"
+     ]
+    },
+    {
+     "id": "s10-16",
+     "text": "깨밭이 줄어든 데다, 폭염과 가뭄도 영향을 준 것으로 보입니다.",
+     "vi": "Ruộng mè thu hẹp, cộng thêm nắng nóng và hạn hán có lẽ cũng ảnh hưởng.",
+     "facts": [
+      "f67"
+     ]
+    },
+    {
+     "id": "s10-17",
+     "text": "전국으로는 늘었지만, 날씨 한 번에 한 지역 깨 농사가 흔들릴 수 있다는 뜻이죠.",
+     "vi": "Cả nước thì tăng, nhưng một đợt thời tiết xấu có thể làm lung lay vụ mè cả một vùng.",
+     "facts": [
+      "f21",
+      "f67"
+     ]
+    },
+    {
+     "id": "s10-18",
+     "text": "국산 깨가 귀해질수록, '국산' 이름표를 탐내는 사람도 늘 수 있습니다.",
+     "vi": "Mè nội càng hiếm thì kẻ thèm nhãn 'hàng nội' cũng có thể nhiều thêm.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "tips",
+   "chapter": "이번 주 할 일 세 가지",
+   "lines": [
+    {
+     "id": "s11-01",
+     "text": "그럼 이번 주에 해 보실 일 세 가지입니다.",
+     "vi": "Vậy đây là ba việc các bác làm được trong tuần này.",
+     "facts": []
+    },
+    {
+     "id": "s11-02",
+     "text": "첫째, 참기름 병 뒷면에서 딱 두 줄만 보세요.",
+     "vi": "Thứ nhất, ở mặt sau chai dầu mè, chỉ cần xem hai dòng.",
+     "facts": []
+    },
+    {
+     "id": "s11-03",
+     "text": "한 줄은 원재료명입니다. 통참깨인지, 참깨분인지 적혀 있어요.",
+     "vi": "Một dòng là tên nguyên liệu: ghi là mè nguyên hạt hay bột mè.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s11-04",
+     "text": "또 한 줄은 원산지예요. 국산인지, 어느 나라인지 나옵니다.",
+     "vi": "Dòng kia là xuất xứ: hàng nội hay nước nào.",
+     "facts": []
+    },
+    {
+     "id": "s11-05",
+     "text": "둘째, '국산'인데 유난히 싸면 일단 의심하세요.",
+     "vi": "Thứ hai, ghi 'hàng nội' mà rẻ bất thường thì cứ nghi đã.",
+     "facts": [
+      "f52"
+     ]
+    },
+    {
+     "id": "s11-06",
+     "text": "올해 한 대기업의 100% 국산 통참깨 참기름은 200㎖에 3만 2,900원이었어요.",
+     "tts": "올해 한 대기업의 백 퍼센트 국산 통참깨 참기름은 이백 밀리리터에 삼만 이천구백 원이었어요.",
+     "vi": "Năm nay dầu mè 100% mè nguyên hạt nội của một hãng lớn là 32.900 won một chai 200ml.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s11-07",
+     "text": "국산이라면서 그 몇 분의 일 값이라면, 한 번 더 들여다보실 일이죠.",
+     "vi": "Ghi hàng nội mà giá chỉ bằng một phần mấy chừng ấy thì nên xem kỹ thêm lần nữa.",
+     "facts": []
+    },
+    {
+     "id": "s11-08",
+     "text": "영수증과 병은 버리지 말고, 이상하면 농산물품질관리원에 알리세요.",
+     "vi": "Đừng vứt hóa đơn và chai, thấy lạ thì báo cho Cục Quản lý Chất lượng Nông sản.",
+     "facts": [
+      "f44"
+     ]
+    },
+    {
+     "id": "s11-09",
+     "text": "셋째, 방앗간에 깨를 맡기신다면, 깨부터 알고 맡기세요.",
+     "vi": "Thứ ba, nếu gửi mè ở cối xay, hãy biết rõ mè của mình trước khi gửi.",
+     "facts": []
+    },
+    {
+     "id": "s11-10",
+     "text": "깨를 사실 때 알을 보고, 짜는 날엔 곁에서 지켜보시고요.",
+     "vi": "Khi mua mè thì nhìn hạt, hôm ép thì đứng bên xem.",
+     "facts": []
+    },
+    {
+     "id": "s11-11",
+     "text": "국산 깨는 알이 길쭉하고 크기가 들쭉날쭉하며, 씨눈이 뾰족한 편이에요.",
+     "vi": "Mè nội hạt dài, to nhỏ không đều, mầm nhọn.",
+     "facts": [
+      "f50"
+     ]
+    },
+    {
+     "id": "s11-12",
+     "text": "중국산은 통통하고 납작하며, 크기가 고른 편이고요.",
+     "vi": "Mè Trung Quốc hạt mẩy, dẹt, đều hạt.",
+     "facts": [
+      "f50"
+     ]
+    },
+    {
+     "id": "s11-13",
+     "text": "물론 눈으로 보는 생활 요령일 뿐, 정확한 검사는 아닙니다.",
+     "vi": "Tất nhiên đó chỉ là mẹo nhìn bằng mắt, không phải xét nghiệm chính xác.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "kind": "ending",
+   "chapter": "다시, 순옥 할머니",
+   "lines": [
+    {
+     "id": "s12-01",
+     "text": "다시 순옥 할머니의 마트로 돌아가 볼까요.",
+     "vi": "Ta quay lại siêu thị của bà Sun-ok nhé.",
+     "facts": []
+    },
+    {
+     "id": "s12-02",
+     "text": "할머니는 진열대 앞에서 병 두 개를 나란히 들었습니다.",
+     "vi": "Bà cầm hai chai đặt cạnh nhau trước kệ.",
+     "facts": []
+    },
+    {
+     "id": "s12-03",
+     "text": "하나는 '국산 통참깨', 하나는 '참깨분, 수입산'.",
+     "vi": "Một chai 'mè nguyên hạt nội', một chai 'bột mè, nhập khẩu'.",
+     "facts": []
+    },
+    {
+     "id": "s12-04",
+     "text": "둘 다 뒷면에 정직하게 적혀 있었어요.",
+     "vi": "Cả hai đều ghi trung thực ở mặt sau.",
+     "facts": []
+    },
+    {
+     "id": "s12-05",
+     "text": "할머니가 아들에게 말했습니다.",
+     "vi": "Bà nói với con trai.",
+     "facts": []
+    },
+    {
+     "id": "s12-06",
+     "text": "\"나물 무칠 건 비싼 국산으로, 볶음에 넣을 건 싼 걸로 하자.\"",
+     "vi": "\"Trộn rau thì dùng chai nội đắt, còn xào nấu thì dùng chai rẻ.\"",
+     "facts": []
+    },
+    {
+     "id": "s12-07",
+     "text": "\"싼 건 싼 대로 정직하면 돼. 싼데 국산이라는 게 수상한 거지.\"",
+     "vi": "\"Rẻ mà trung thực thì được. Rẻ mà ghi hàng nội mới đáng ngờ.\"",
+     "facts": []
+    },
+    {
+     "id": "s12-08",
+     "text": "630% 높은 담에 난 여러 개의 쪽문.",
+     "tts": "육백삼십 퍼센트 높은 담에 난 여러 개의 쪽문.",
+     "vi": "Bức tường cao 630% với nhiều cửa ngách.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s12-09",
+     "text": "그 문으로 들어온 쪽문 참깨가, 오늘 우리 밥상의 참기름을 채웁니다.",
+     "vi": "Mè cửa ngách vào qua những cửa ấy đang làm đầy dầu mè trên mâm cơm ta hôm nay.",
+     "facts": []
+    },
+    {
+     "id": "s12-10",
+     "text": "쪽문 참깨를 탓할 일은 아닙니다.",
+     "vi": "Không có gì đáng trách ở mè cửa ngách.",
+     "facts": []
+    },
+    {
+     "id": "s12-11",
+     "text": "다만 '국산' 이름표가 붙었을 때, 한 번 더 보시면 됩니다.",
+     "vi": "Chỉ cần khi thấy nhãn 'hàng nội' thì nhìn thêm một lần.",
+     "facts": []
+    },
+    {
+     "id": "s12-12",
+     "text": "\"싼 국산 참기름은 안 사요.\"",
+     "vi": "\"Dầu mè nội mà rẻ thì tôi không mua.\"",
+     "facts": []
+    },
+    {
+     "id": "s12-13",
+     "text": "오늘 보니, 그 한마디가 참 똑똑한 원칙이었습니다.",
+     "vi": "Hôm nay mới thấy, câu nói ấy là một nguyên tắc rất khôn ngoan.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "kind": "cta",
+   "chapter": "여러분의 선택은?",
+   "lines": [
+    {
+     "id": "s13-01",
+     "text": "오늘의 질문입니다.",
+     "vi": "Câu hỏi hôm nay.",
+     "facts": []
+    },
+    {
+     "id": "s13-02",
+     "text": "참기름, 여러분은 어떻게 고르세요?",
+     "vi": "Dầu mè, các bác chọn thế nào?",
+     "facts": []
+    },
+    {
+     "id": "s13-03",
+     "text": "A, 비싸도 국산 통참깨.",
+     "vi": "A, đắt cũng mua mè nguyên hạt nội.",
+     "facts": []
+    },
+    {
+     "id": "s13-04",
+     "text": "B, 수입 깨라도 값이 먼저.",
+     "vi": "B, mè nhập cũng được, giá là trên hết.",
+     "facts": []
+    },
+    {
+     "id": "s13-05",
+     "text": "댓글에 A 또는 B로 남겨 주세요.",
+     "vi": "Hãy để lại A hoặc B ở phần bình luận.",
+     "facts": []
+    },
+    {
+     "id": "s13-06",
+     "text": "도움이 되셨다면 구독과 좋아요 부탁드립니다.",
+     "vi": "Nếu thấy hữu ích, xin hãy đăng ký và bấm thích.",
+     "facts": []
+    },
+    {
+     "id": "s13-07",
+     "text": "오늘도 끝까지 함께해 주셔서 고맙습니다.",
+     "vi": "Cảm ơn các bác hôm nay đã xem đến cuối.",
+     "facts": []
+    },
+    {
+     "id": "s13-08",
+     "text": "다음 이야기에서 또 뵙겠습니다.",
+     "vi": "Hẹn gặp lại ở câu chuyện sau.",
+     "facts": []
+    }
+   ]
+  }
+ ],
+ "ab_question": {
+  "q": "참기름, 여러분은 어떻게 고르세요?",
+  "a": "비싸도 국산 통참깨",
+  "b": "수입 깨라도 값이 먼저"
+ }
+}

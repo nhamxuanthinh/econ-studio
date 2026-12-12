@@ -1,0 +1,4556 @@
+{
+ "beats": [
+  {
+   "line": "s01-01",
+   "bg": "bg_sesame_oil_pouring",
+   "source": "2026년 6월 · 아시아경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "oil_bottle_kor_whole",
+     "tag": "국산 통참깨"
+    },
+    {
+     "type": "stat",
+     "label": "참기름 200㎖ 한 병",
+     "value": "3만 2,900",
+     "unit": "원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s01-02",
+   "source": "2026년 6월 · 아시아경제",
+   "cards": [
+    {
+     "type": "big",
+     "text": "100%",
+     "color": "yellow",
+     "sub": "국산 통참깨만"
+    }
+   ]
+  },
+  {
+   "line": "s01-03",
+   "source": "2026년 6월 · 소비자가 만드는 신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "같은 양 참기름",
+     "left": {
+      "label": "국산 통참깨",
+      "value": "약 7배",
+      "mark": "↑",
+      "asset": "oil_bottle_kor_whole"
+     },
+     "right": {
+      "label": "수입 깨 가루",
+      "value": "싸요",
+      "mark": "↓",
+      "asset": "oil_bottle_import_powder"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s01-04",
+   "source": "2026년 12월 · 아주경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "tariff_wall",
+     "tag": "수입 참깨"
+    },
+    {
+     "type": "stat",
+     "label": "수입 참깨 관세",
+     "value": "630",
+     "unit": "%",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s01-05",
+   "bg": "bg_great_wall_gates",
+   "cards": [
+    {
+     "type": "note",
+     "text": "이렇게\n높은 담인데"
+    }
+   ]
+  },
+  {
+   "line": "s01-06",
+   "source": "2026년 7월 · 사단법인 식량과기후",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_sesame_field",
+     "caption": "우리 땅 깨",
+     "tag": ""
+    },
+    {
+     "type": "sticker",
+     "asset": "cargo_ship",
+     "tag": "들여온 깨"
+    }
+   ]
+  },
+  {
+   "line": "s01-07",
+   "bg": "bg_container_port",
+   "source": "2026년 7월 · 사단법인 식량과기후",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 90,
+     "display": "열에 아홉",
+     "label": "수입 참깨",
+     "sub": "재작년 기준"
+    }
+   ]
+  },
+  {
+   "line": "s01-08",
+   "source": "2026년 12월 · 아주경제",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "높은 담, 적은 국산",
+     "left": {
+      "label": "관세",
+      "value": "630%",
+      "mark": "↑"
+     },
+     "right": {
+      "label": "국산 깨",
+      "value": "열에 하나",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s01-09",
+   "bg": "bg_mart_oil_aisle_ko",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "참기름 진열대"
+    }
+   ]
+  },
+  {
+   "line": "s01-10",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "fake_kor_label",
+     "tag": "싼데 국산?"
+    },
+    {
+     "type": "big",
+     "text": "✕",
+     "color": "red",
+     "sub": "이런 병은 패스"
+    }
+   ]
+  },
+  {
+   "line": "s01-11",
+   "bg": "bg_cargo_ship_sea",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_cargo_ship_sea",
+     "label": "바다 건너",
+     "caption": "세금 담이 높은데\n왜 배로 올까?",
+     "tag": "수입 참깨"
+    }
+   ]
+  },
+  {
+   "line": "s01-12",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_china",
+     "tag": "중국 깨"
+    },
+    {
+     "type": "note",
+     "text": "워낙\n싸서?"
+    }
+   ]
+  },
+  {
+   "line": "s01-13",
+   "cards": [
+    {
+     "type": "big",
+     "text": "½",
+     "color": "yellow",
+     "sub": "절반만 맞아요"
+    }
+   ]
+  },
+  {
+   "line": "s01-14",
+   "bg": "bg_great_wall_gates",
+   "source": "2026년 12월 · 아주경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "side_door",
+     "tag": "쪽문"
+    },
+    {
+     "type": "checklist",
+     "title": "630% 담의 쪽문",
+     "items": [
+      {
+       "text": "40% 관세 문",
+       "mark": "✓"
+      },
+      {
+       "text": "FTA 무관세 문",
+       "mark": "✓"
+      },
+      {
+       "text": "깨 가루 문",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s01-15",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "오늘 짚을 것",
+     "items": [
+      {
+       "when": "첫째",
+       "text": "담장에 난 쪽문"
+      },
+      {
+       "when": "둘째",
+       "text": "줄어든 깨밭"
+      },
+      {
+       "when": "셋째",
+       "text": "벌어진 깨값"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s01-16",
+   "bg": "bg_old_mill_queue",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sesame_sack",
+     "tag": "깨 한 자루"
+    }
+   ]
+  },
+  {
+   "line": "s01-17",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "bottle_back_label",
+     "tag": "병 뒷면"
+    },
+    {
+     "type": "big",
+     "text": "두 줄",
+     "color": "cyan",
+     "sub": "끝에서 알려 드려요"
+    }
+   ]
+  },
+  {
+   "line": "s02-01",
+   "bg": "bg_sesame_seeds_closeup",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "이상한 일 세 가지",
+     "items": [
+      {
+       "text": "들어오는 깨",
+       "mark": "?"
+      },
+      {
+       "text": "줄어든 깨밭",
+       "mark": "?"
+      },
+      {
+       "text": "세금 명단",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-02",
+   "cards": [
+    {
+     "type": "big",
+     "text": "첫째",
+     "color": "yellow",
+     "sub": "들어오는 깨의 양"
+    }
+   ]
+  },
+  {
+   "line": "s02-03",
+   "source": "2026년 7월 · 사단법인 식량과기후",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sesame_seeds_pile",
+     "tag": "우리 깨"
+    },
+    {
+     "type": "stat",
+     "label": "재작년 국산 참깨",
+     "value": "9천",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-04",
+   "bg": "bg_grain_ship_unloading",
+   "source": "2026년 7월 · 사단법인 식량과기후",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "재작년 참깨",
+     "left": {
+      "label": "국산",
+      "value": "9천 톤",
+      "asset": "sesame_seeds_pile"
+     },
+     "right": {
+      "label": "수입",
+      "value": "8만 2천 톤",
+      "mark": "↑",
+      "asset": "cargo_ship"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s02-05",
+   "source": "2026년 7월 · 사단법인 식량과기후",
+   "cards": [
+    {
+     "type": "big",
+     "text": "9분의 1",
+     "color": "red",
+     "sub": "국산 ÷ 수입"
+    }
+   ]
+  },
+  {
+   "line": "s02-06",
+   "source": "2026년 7월 · 사단법인 식량과기후",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cargo_ship",
+     "tag": "하루에"
+    },
+    {
+     "type": "stat",
+     "label": "하루 들어오는 참깨",
+     "value": "약 225",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-07",
+   "cards": [
+    {
+     "type": "note",
+     "text": "통깨\n기준"
+    }
+   ]
+  },
+  {
+   "line": "s02-08",
+   "bg": "bg_food_factory_line",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sesame_powder_bag",
+     "tag": "따로 더 들어와요"
+    }
+   ]
+  },
+  {
+   "line": "s02-09",
+   "cards": [
+    {
+     "type": "note",
+     "text": "가루 이야기는\n뒤에서"
+    }
+   ]
+  },
+  {
+   "line": "s02-10",
+   "bg": "bg_sesame_field",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘째",
+     "color": "yellow",
+     "sub": "깨밭의 넓이"
+    }
+   ]
+  },
+  {
+   "line": "s02-11",
+   "source": "2014년 1월 · 한국농정신문",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_sesame_field",
+     "caption": "그때 깨밭",
+     "tag": ""
+    },
+    {
+     "type": "stat",
+     "label": "2000년 참깨밭",
+     "value": "4만 4,300",
+     "unit": "ha",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-12",
+   "source": "2026년 11월 · 파이낸셜뉴스",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "전국 참깨밭",
+     "left": {
+      "label": "2000년",
+      "value": "4만 4,300ha"
+     },
+     "right": {
+      "label": "올해",
+      "value": "2만 1,422ha",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s02-13",
+   "source": "2026년 11월 · 파이낸셜뉴스",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 48,
+     "display": "절반도 안 돼요",
+     "label": "2000년 대비 깨밭",
+     "sub": "올해 기준"
+    }
+   ]
+  },
+  {
+   "line": "s02-14",
+   "bg": "bg_sesame_harvest",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sesame_pods",
+     "tag": "올해 깨 농사"
+    },
+    {
+     "type": "note",
+     "text": "오히려\n잘됐어요"
+    }
+   ]
+  },
+  {
+   "line": "s02-15",
+   "source": "2026년 11월 · 경남매일",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "올해 거둔 참깨",
+     "value": "1만 2,572",
+     "unit": "톤",
+     "sub": "작년보다 16% ↑"
+    }
+   ]
+  },
+  {
+   "line": "s02-16",
+   "source": "2026년 11월 · 경남매일",
+   "cards": [
+    {
+     "type": "big",
+     "text": "6분의 1",
+     "color": "red",
+     "sub": "재작년 수입량의 이만큼도 안 돼요"
+    }
+   ]
+  },
+  {
+   "line": "s02-17",
+   "cards": [
+    {
+     "type": "note",
+     "text": "해는 다르지만\n차이는 커요"
+    }
+   ]
+  },
+  {
+   "line": "s02-18",
+   "bg": "bg_customs_office_ko",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋째",
+     "color": "yellow",
+     "sub": "명단 하나"
+    }
+   ]
+  },
+  {
+   "line": "s02-19",
+   "source": "2026년 12월 · 아주경제",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "아주경제",
+     "title": "관세청, 고액 체납자 명단 공개",
+     "date": "이번 달 초"
+    }
+   ]
+  },
+  {
+   "line": "s02-20",
+   "source": "2026년 12월 · 아주경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "customs_list_board",
+     "tag": "체납 명단"
+    },
+    {
+     "type": "big",
+     "text": "1위",
+     "color": "red",
+     "sub": "농산물 무역업자"
+    }
+   ]
+  },
+  {
+   "line": "s02-21",
+   "source": "2026년 12월 · 아주경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sesame_seeds_pile",
+     "tag": "참깨?!"
+    },
+    {
+     "type": "note",
+     "text": "같은 명단에\n참깨가"
+    }
+   ]
+  },
+  {
+   "line": "s02-22",
+   "cards": [
+    {
+     "type": "big",
+     "text": "???",
+     "color": "white",
+     "sub": "뒤에서 풀어 드려요"
+    }
+   ]
+  },
+  {
+   "line": "s02-23",
+   "bg": "bg_sesame_seeds_closeup2",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "이상한 일 세 가지",
+     "items": [
+      {
+       "text": "수입 8만 2천 톤",
+       "mark": "↑"
+      },
+      {
+       "text": "깨밭 절반 아래",
+       "mark": "↓"
+      },
+      {
+       "text": "체납 명단에 깨",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-24",
+   "cards": [
+    {
+     "type": "note",
+     "text": "고개가\n갸웃?"
+    }
+   ]
+  },
+  {
+   "line": "s03-01",
+   "bg": "bg_rural_village",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_sesame_field",
+     "caption": "한 분의 이야기",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s03-02",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunok_smile",
+     "name": "박순옥 할머니 (가상)",
+     "tag": "일흔두 살 · 충청도"
+    }
+   ]
+  },
+  {
+   "line": "s03-03",
+   "cards": [
+    {
+     "type": "note",
+     "text": "여러 사례로\n만든 가상 인물"
+    }
+   ]
+  },
+  {
+   "line": "s03-04",
+   "bg": "bg_childhood_yard",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_sunok_childhood",
+     "caption": "친정집 깨밭",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s03-05",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_sesame_drying",
+     "caption": "바짝 말리고",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s03-06",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "clip_sesame_threshing"
+    }
+   ]
+  },
+  {
+   "line": "s03-07",
+   "bg": "bg_old_kitchen_iron_pot",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "iron_pot",
+     "tag": "무쇠솥"
+    },
+    {
+     "type": "note",
+     "text": "달달\n볶기"
+    }
+   ]
+  },
+  {
+   "line": "s03-08",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_roasting_sesame",
+     "label": "고소한 냄새",
+     "caption": "볶은 깨 냄새가\n온 집 안에",
+     "tag": "가을"
+    }
+   ]
+  },
+  {
+   "line": "s03-09",
+   "bg": "bg_old_mill",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sesame_sack",
+     "tag": "이고 방앗간에"
+    }
+   ]
+  },
+  {
+   "line": "s03-10",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_oil_press",
+     "caption": "똑똑 떨어지는 기름",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s03-11",
+   "bg": "bg_holiday_bus_terminal",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "travel_bag",
+     "tag": "서울 가는 가방"
+    }
+   ]
+  },
+  {
+   "line": "s03-12",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "oil_bottle_newspaper",
+     "tag": "신문지 참기름"
+    }
+   ]
+  },
+  {
+   "line": "s03-13",
+   "bg": "bg_mart_oil_aisle_ko",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunok_worried",
+     "name": "순옥 할머니",
+     "tag": "요즘 고민"
+    }
+   ]
+  },
+  {
+   "line": "s03-14",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "천차만별"
+    },
+    {
+     "type": "note",
+     "text": "병마다\n값이 달라요"
+    }
+   ]
+  },
+  {
+   "line": "s03-15",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "oil_bottle_import_powder",
+     "tag": "손이 가는 값"
+    }
+   ]
+  },
+  {
+   "line": "s03-16",
+   "source": "2026년 6월 · 아시아경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "oil_bottle_kor_whole",
+     "tag": "비싼 병"
+    },
+    {
+     "type": "stat",
+     "label": "200㎖ 한 병",
+     "value": "3만 2,900",
+     "unit": "원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s03-17",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_son_shrug",
+     "name": "아들 (가상)",
+     "tag": "옆에서 한마디"
+    }
+   ]
+  },
+  {
+   "line": "s03-18",
+   "cards": [
+    {
+     "type": "big",
+     "text": "다 참기름?",
+     "color": "white",
+     "sub": "아들의 생각"
+    }
+   ]
+  },
+  {
+   "line": "s03-19",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunok_reading",
+     "name": "순옥 할머니",
+     "tag": "뒷면 확인"
+    },
+    {
+     "type": "sticker",
+     "asset": "bottle_back_label",
+     "tag": "병 뒷면"
+    }
+   ],
+   "bg": "bg_hands_reading_label"
+  },
+  {
+   "line": "s03-20",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "magnifier",
+     "tag": "깨알 같은 글씨"
+    },
+    {
+     "type": "note",
+     "text": "낯선\n나라 이름"
+    }
+   ]
+  },
+  {
+   "line": "s03-21",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunok_worried",
+     "name": "순옥 할머니",
+     "tag": "고개를 저어요"
+    }
+   ]
+  },
+  {
+   "line": "s03-22",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunok_confident",
+     "name": "순옥 할머니",
+     "tag": "깨값은 내가 알아"
+    }
+   ]
+  },
+  {
+   "line": "s03-23",
+   "bg": "bg_sunok_kitchen",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunok_worried",
+     "name": "순옥 할머니",
+     "tag": "물음표"
+    }
+   ]
+  },
+  {
+   "line": "s03-24",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sesame_sack",
+     "tag": "내 깨로 짜 줄까?"
+    }
+   ]
+  },
+  {
+   "line": "s03-25",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "tariff_wall",
+     "tag": "깨 세금은 높은데"
+    },
+    {
+     "type": "note",
+     "text": "왜 다\n수입이야?"
+    }
+   ]
+  },
+  {
+   "line": "s03-26",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunok_smile",
+     "name": "순옥 할머니",
+     "tag": "물음표 풀기"
+    },
+    {
+     "type": "checklist",
+     "title": "할머니의 물음표",
+     "items": [
+      {
+       "text": "방앗간, 내 깨 맞나?",
+       "mark": "?"
+      },
+      {
+       "text": "세금 높은데 왜 수입?",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s04-01",
+   "bg": "bg_great_wall_gates",
+   "cards": [
+    {
+     "type": "big",
+     "text": "!",
+     "color": "yellow",
+     "sub": "630%의 진짜 모습"
+    }
+   ]
+  },
+  {
+   "line": "s04-02",
+   "source": "2026년 12월 · 아주경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "tariff_wall",
+     "tag": "숫자만 보면"
+    },
+    {
+     "type": "big",
+     "text": "630%",
+     "color": "red",
+     "sub": "높은 성벽"
+    }
+   ]
+  },
+  {
+   "line": "s04-03",
+   "source": "2026년 12월 · 아주경제",
+   "cards": [
+    {
+     "type": "big",
+     "text": "6배 넘게",
+     "color": "red",
+     "sub": "깨값보다 세금이"
+    }
+   ]
+  },
+  {
+   "line": "s04-04",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "side_door",
+     "tag": "옆으로 난 쪽문"
+    }
+   ]
+  },
+  {
+   "line": "s04-05",
+   "source": "2022년 12월 · 문화일보",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "첫 번째 문",
+     "value": "40",
+     "unit": "%",
+     "sub": "세금을 이만큼만"
+    }
+   ]
+  },
+  {
+   "line": "s04-06",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "big",
+     "text": "0%",
+     "color": "cyan",
+     "sub": "중국과 FTA"
+    }
+   ]
+  },
+  {
+   "line": "s04-07",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sesame_powder_bag",
+     "tag": "'깨 가루'라는 이름"
+    }
+   ]
+  },
+  {
+   "line": "s04-08",
+   "cards": [
+    {
+     "type": "term",
+     "term": "쪽문 참깨",
+     "gloss": "높은 관세 담의 옆문(저율 관세·FTA·깨 가루)으로 들어오는 수입 깨",
+     "label": "오늘의 말"
+    }
+   ]
+  },
+  {
+   "line": "s04-09",
+   "bg": "bg_food_factory_line",
+   "source": "2026년 6월 · 소비자가 만드는 신문",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "시중 참기름 원료",
+     "items": [
+      {
+       "text": "수입 통참깨",
+       "mark": "✓"
+      },
+      {
+       "text": "수입 깨 가루",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s04-10",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "쪽문",
+     "left": {
+      "label": "법으로 정한 길",
+      "value": "합법",
+      "mark": "✓"
+     },
+     "right": {
+      "label": "몰래 넘기",
+      "value": "불법",
+      "mark": "✕"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s04-11",
+   "cards": [
+    {
+     "type": "big",
+     "text": "왜?",
+     "color": "yellow",
+     "sub": "쪽문이 생긴 이유"
+    }
+   ]
+  },
+  {
+   "line": "s04-12",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋",
+     "color": "yellow",
+     "sub": "이유 세 가지"
+    }
+   ]
+  },
+  {
+   "line": "s05-01",
+   "bg": "bg_customs_containers",
+   "cards": [
+    {
+     "type": "big",
+     "text": "첫째",
+     "color": "yellow",
+     "sub": "담장에 난 쪽문들"
+    }
+   ]
+  },
+  {
+   "line": "s05-02",
+   "source": "2014년 1월 · 한국농정신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "trq_ticket",
+     "tag": "TRQ"
+    },
+    {
+     "type": "note",
+     "text": "저율 관세\n할당"
+    }
+   ]
+  },
+  {
+   "line": "s05-03",
+   "source": "2014년 1월 · 한국농정신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "정해진 물량까지",
+     "left": {
+      "label": "정문",
+      "value": "630%",
+      "mark": "✕"
+     },
+     "right": {
+      "label": "TRQ 쪽문",
+      "value": "40%",
+      "mark": "✓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-04",
+   "source": "2022년 12월 · 문화일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "at_recommend_doc",
+     "tag": "aT 추천"
+    }
+   ]
+  },
+  {
+   "line": "s05-05",
+   "cards": [
+    {
+     "type": "big",
+     "text": "얼마나?",
+     "color": "cyan",
+     "sub": "TRQ 물량"
+    }
+   ]
+  },
+  {
+   "line": "s05-06",
+   "source": "2014년 1월 · 한국농정신문",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "한국농정신문",
+     "title": "참깨 TRQ 약속 물량 6,731톤",
+     "date": "십여 년 전"
+    }
+   ]
+  },
+  {
+   "line": "s05-07",
+   "source": "2014년 1월 · 한국농정신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "해마다 들여온 양",
+     "value": "4~6",
+     "unit": "배",
+     "sub": "약속 물량의"
+    }
+   ]
+  },
+  {
+   "line": "s05-08",
+   "bg": "bg_warehouse_sacks",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "40% 관세 물량",
+     "items": [
+      {
+       "when": "2020년",
+       "text": "5만 4천 톤"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-09",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "40% 관세 물량",
+     "items": [
+      {
+       "when": "2020년",
+       "text": "5만 4천 톤"
+      },
+      {
+       "when": "2021년",
+       "text": "6만 4천 톤"
+      },
+      {
+       "when": "2022년",
+       "text": "6만 7천 톤"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-10",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "big",
+     "text": "약 10배",
+     "color": "red",
+     "sub": "예전 약속 물량의"
+    }
+   ]
+  },
+  {
+   "line": "s05-11",
+   "bg": "bg_cargo_ship_sea",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_china",
+     "tag": "두 번째 쪽문"
+    },
+    {
+     "type": "note",
+     "text": "중국과\nFTA"
+    }
+   ]
+  },
+  {
+   "line": "s05-12",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "한중FTA 무관세 참깨",
+     "value": "2만 4천",
+     "unit": "톤",
+     "sub": "해마다"
+    }
+   ]
+  },
+  {
+   "line": "s05-13",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋째 문",
+     "color": "yellow",
+     "sub": "이름부터 달라요"
+    }
+   ]
+  },
+  {
+   "line": "s05-14",
+   "bg": "bg_roasted_sesame_bowl",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sesame_powder_bag",
+     "tag": "깨분"
+    }
+   ]
+  },
+  {
+   "line": "s05-15",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "다른 품목",
+     "left": {
+      "label": "참깨",
+      "value": "630%",
+      "mark": "✕",
+      "asset": "sesame_seeds_pile"
+     },
+     "right": {
+      "label": "깨분",
+      "value": "무관세",
+      "mark": "✓",
+      "asset": "sesame_powder_bag"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-16",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "무관세 깨분",
+     "value": "3만 6천~4만",
+     "unit": "톤",
+     "sub": "해마다"
+    }
+   ]
+  },
+  {
+   "line": "s05-17",
+   "source": "2026년 7월 · 사단법인 식량과기후",
+   "cards": [
+    {
+     "type": "note",
+     "text": "통깨 수입량엔\n빠져 있어요"
+    }
+   ]
+  },
+  {
+   "line": "s05-18",
+   "bg": "bg_world_map_routes",
+   "cards": [
+    {
+     "type": "big",
+     "text": "+2",
+     "color": "cyan",
+     "sub": "올해 열린 쪽문"
+    }
+   ]
+  },
+  {
+   "line": "s05-19",
+   "source": "2025년 7월 · 농민신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_usa",
+     "tag": "미국산 참깨"
+    },
+    {
+     "type": "timeline",
+     "title": "미국산 참깨 관세",
+     "items": [
+      {
+       "when": "2012년",
+       "text": "조금씩 내림"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-20",
+   "source": "2025년 7월 · 농민신문",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "미국산 참깨 관세",
+     "items": [
+      {
+       "when": "2012년",
+       "text": "조금씩 내림"
+      },
+      {
+       "when": "2026년",
+       "text": "관세 사라짐"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-21",
+   "source": "2025년 12월 · 농민신문(다음 뉴스)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_peru",
+     "tag": "페루산"
+    },
+    {
+     "type": "vs",
+     "title": "페루산 참깨·참기름",
+     "left": {
+      "label": "전",
+      "value": "630%"
+     },
+     "right": {
+      "label": "올해부터",
+      "value": "0%",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-22",
+   "bg": "bg_customs_inspection",
+   "cards": [
+    {
+     "type": "note",
+     "text": "문이 많으면\n넘보는 사람도"
+    }
+   ]
+  },
+  {
+   "line": "s05-23",
+   "source": "2026년 12월 · 아주경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "trq_ticket",
+     "tag": "수입권 공매"
+    },
+    {
+     "type": "stat",
+     "label": "수입권으로 내는 관세",
+     "value": "40",
+     "unit": "%",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-24",
+   "source": "2026년 12월 · 아주경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "straw_boss",
+     "tag": "바지사장"
+    }
+   ]
+  },
+  {
+   "line": "s05-25",
+   "cards": [
+    {
+     "type": "big",
+     "text": "???",
+     "color": "white",
+     "sub": "체납 명단과 연결"
+    }
+   ]
+  },
+  {
+   "line": "s05-26",
+   "source": "2026년 12월 · 아주경제",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "정리하면",
+     "left": {
+      "label": "담장",
+      "value": "630%",
+      "mark": "↑",
+      "asset": "tariff_wall"
+     },
+     "right": {
+      "label": "쪽문",
+      "value": "여럿",
+      "asset": "side_door"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-27",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "쪽문 참깨가 오는 길",
+     "items": [
+      {
+       "when": "저율 관세",
+       "text": "40%"
+      },
+      {
+       "when": "한중FTA",
+       "text": "무관세"
+      },
+      {
+       "when": "깨분",
+       "text": "무관세"
+      },
+      {
+       "when": "미국·페루",
+       "text": "올해 무관세"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-28",
+   "bg": "bg_sesame_field",
+   "cards": [
+    {
+     "type": "note",
+     "text": "우리 깨밭까지\n줄어야 했나?"
+    }
+   ]
+  },
+  {
+   "line": "s05-29",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sesame_pods",
+     "tag": "우리 깨밭 이야기"
+    }
+   ]
+  },
+  {
+   "line": "s06-01",
+   "bg": "bg_farmer_field",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘째",
+     "color": "yellow",
+     "sub": "버티기 힘든 깨밭"
+    }
+   ]
+  },
+  {
+   "line": "s06-02",
+   "source": "2014년 1월 · 한국농정신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "2000년 깨밭",
+     "value": "4만 4,300",
+     "unit": "ha",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-03",
+   "source": "2014년 1월 · 한국농정신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "참깨 재배면적",
+     "left": {
+      "label": "2000년",
+      "value": "4만 4,300ha"
+     },
+     "right": {
+      "label": "2012년",
+      "value": "2만 5,100ha",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s06-04",
+   "cards": [
+    {
+     "type": "big",
+     "text": "왜?",
+     "color": "yellow",
+     "sub": "깨밭이 절반 아래로"
+    }
+   ]
+  },
+  {
+   "line": "s06-05",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "research_clipboard",
+     "tag": "국립식량과학원 설명"
+    }
+   ]
+  },
+  {
+   "line": "s06-06",
+   "bg": "bg_sesame_harvest",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_old_farmer",
+     "name": "깨 농가 (가상)",
+     "tag": "고령·소농"
+    }
+   ]
+  },
+  {
+   "line": "s06-07",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sickle_hand",
+     "tag": "손으로 거둬요"
+    },
+    {
+     "type": "note",
+     "text": "기계화율\n아주 낮아요"
+    }
+   ]
+  },
+  {
+   "line": "s06-08",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "big",
+     "text": "전업농 ✕",
+     "color": "red",
+     "sub": "깨 농사만 짓는 집"
+    }
+   ]
+  },
+  {
+   "line": "s06-09",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "깨 농사 방식",
+     "items": [
+      {
+       "text": "다른 작물과 섞어 짓기",
+       "mark": "✓"
+      },
+      {
+       "text": "두 번 짓는 땅에 끼워 심기",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-10",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_sunok_childhood",
+     "caption": "다 손일",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-11",
+   "bg": "bg_heavy_rain_field",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "big",
+     "text": "2020년",
+     "color": "red",
+     "sub": "여름, 큰 타격"
+    }
+   ]
+  },
+  {
+   "line": "s06-12",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_heavy_rain",
+     "label": "장마",
+     "caption": "50일 넘게\n이어진 비",
+     "tag": "2020년 여름"
+    }
+   ]
+  },
+  {
+   "line": "s06-13",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "참깨 자급률",
+     "left": {
+      "label": "그 전",
+      "value": "15%"
+     },
+     "right": {
+      "label": "그 뒤",
+      "value": "10%",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s06-14",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "2021년 거둔 깨",
+     "value": "1만",
+     "unit": "톤",
+     "sub": "정도"
+    }
+   ]
+  },
+  {
+   "line": "s06-15",
+   "bg": "bg_sesame_seeds_closeup",
+   "cards": [
+    {
+     "type": "note",
+     "text": "귀해지니\n값이 뛰었죠"
+    }
+   ]
+  },
+  {
+   "line": "s06-16",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "2022년 산지 국산 참깨",
+     "value": "2만 5천~2만 8천",
+     "unit": "원/kg",
+     "sub": "예상"
+    }
+   ]
+  },
+  {
+   "line": "s06-17",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "국산 참깨 1kg",
+     "left": {
+      "label": "2019년",
+      "value": "1만 4천 원"
+     },
+     "right": {
+      "label": "2022년",
+      "value": "약 2배",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s06-18",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_old_farmer_smile",
+     "name": "깨 농가 (가상)",
+     "tag": "반가운 값"
+    }
+   ]
+  },
+  {
+   "line": "s06-19",
+   "bg": "bg_warehouse_sacks",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "40% 관세 물량",
+     "value": "6만 7천",
+     "unit": "톤",
+     "sub": "2022년"
+    }
+   ]
+  },
+  {
+   "line": "s06-20",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "한국농어민신문",
+     "title": "수입 늘자 깨 농가 걱정 커져",
+     "date": "2022년 8월"
+    }
+   ]
+  },
+  {
+   "line": "s06-21",
+   "bg": "bg_sesame_flowers",
+   "cards": [
+    {
+     "type": "big",
+     "text": "좋은 소식",
+     "color": "cyan",
+     "sub": "올해 깨 농사"
+    }
+   ]
+  },
+  {
+   "line": "s06-22",
+   "source": "2026년 11월 · 파이낸셜뉴스",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "10a당 수확량",
+     "value": "59",
+     "unit": "kg",
+     "sub": "삼백 평쯤에서"
+    }
+   ]
+  },
+  {
+   "line": "s06-23",
+   "source": "2026년 11월 · 파이낸셜뉴스",
+   "cards": [
+    {
+     "type": "big",
+     "text": "+4.5%",
+     "color": "cyan",
+     "sub": "작년보다"
+    }
+   ]
+  },
+  {
+   "line": "s06-24",
+   "source": "2026년 11월 · 파이낸셜뉴스",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "깨밭 넓이",
+     "value": "11",
+     "unit": "% ↑",
+     "sub": "작물 지원금 덕"
+    }
+   ]
+  },
+  {
+   "line": "s06-25",
+   "bg": "bg_harvester_field",
+   "source": "2026년 9월 · 더팩트",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "new_variety_seed_bag",
+     "tag": "새 품종 '로움'"
+    },
+    {
+     "type": "stat",
+     "label": "로움 보급",
+     "value": "2027",
+     "unit": "년부터",
+     "sub": "기계로 수확"
+    }
+   ]
+  },
+  {
+   "line": "s06-26",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_sesame_field",
+     "caption": "한 번 줄면",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-27",
+   "source": "2026년 11월 · 파이낸셜뉴스",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 48,
+     "display": "절반 못 미쳐",
+     "label": "2000년 대비 올해 깨밭",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-28",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "side_door",
+     "tag": "빈자리 채운 쪽문 참깨"
+    }
+   ]
+  },
+  {
+   "line": "s06-29",
+   "cards": [
+    {
+     "type": "big",
+     "text": "값",
+     "color": "yellow",
+     "sub": "마지막 이유"
+    }
+   ]
+  },
+  {
+   "line": "s07-01",
+   "bg": "bg_market_seeds",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋째",
+     "color": "yellow",
+     "sub": "벌어진 깨값"
+    }
+   ]
+  },
+  {
+   "line": "s07-02",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "한국농어민신문",
+     "title": "업계가 말하는 참깨 수입가",
+     "date": "2022년"
+    }
+   ]
+  },
+  {
+   "line": "s07-03",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "1kg 수입가",
+     "unit": "",
+     "items": [
+      {
+       "label": "깨분",
+       "value": 3000,
+       "display": "3천원대"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-04",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "1kg 수입가",
+     "unit": "",
+     "items": [
+      {
+       "label": "깨분",
+       "value": 3000,
+       "display": "3천원대"
+      },
+      {
+       "label": "인도 등",
+       "value": 5000,
+       "display": "5천원"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-05",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "1kg 수입가",
+     "unit": "",
+     "items": [
+      {
+       "label": "깨분",
+       "value": 3000,
+       "display": "3천원대"
+      },
+      {
+       "label": "인도 등",
+       "value": 5000,
+       "display": "5천원"
+      },
+      {
+       "label": "중국산",
+       "value": 7600,
+       "display": "7,600원",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-06",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "2022년 1kg 값",
+     "left": {
+      "label": "국산 (산지)",
+      "value": "2만 5천 원+",
+      "mark": "↑",
+      "asset": "seed_korean"
+     },
+     "right": {
+      "label": "중국산",
+      "value": "7,600원",
+      "mark": "↓",
+      "asset": "seed_chinese"
+     }
+    }
+   ],
+   "bg": "bg_sesame_seeds_closeup2"
+  },
+  {
+   "line": "s07-07",
+   "cards": [
+    {
+     "type": "note",
+     "text": "거래 단계가\n달라요"
+    }
+   ]
+  },
+  {
+   "line": "s07-08",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "big",
+     "text": "3~5배",
+     "color": "red",
+     "sub": "대략 이만큼 차이"
+    }
+   ]
+  },
+  {
+   "line": "s07-09",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "중국산과 차이",
+     "value": "1만 7,400",
+     "unit": "원/kg",
+     "sub": "2022년 기준"
+    }
+   ]
+  },
+  {
+   "line": "s07-10",
+   "bg": "bg_corporate_office",
+   "cards": [
+    {
+     "type": "note",
+     "text": "큰 회사는\n어떤 원료?"
+    }
+   ]
+  },
+  {
+   "line": "s07-11",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "원료 값",
+     "left": {
+      "label": "수입 참깨",
+      "value": "비싸요",
+      "mark": "↑",
+      "asset": "sesame_seeds_pile"
+     },
+     "right": {
+      "label": "깨분",
+      "value": "1.5~2배 싸요",
+      "mark": "↓",
+      "asset": "sesame_powder_bag"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s07-12",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sesame_powder_bag",
+     "tag": "대기업 참기름 주원료"
+    }
+   ]
+  },
+  {
+   "line": "s07-13",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 85,
+     "display": "85%",
+     "label": "큰 회사 세 곳",
+     "sub": "2018년 가게 참기름 판매액"
+    }
+   ]
+  },
+  {
+   "line": "s07-14",
+   "bg": "bg_mart_oil_aisle_ko",
+   "source": "2026년 6월 · 아시아경제",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "아시아경제",
+     "title": "대형 두 곳 참기름 6개 살펴보니",
+     "date": "올해 6월"
+    }
+   ]
+  },
+  {
+   "line": "s07-15",
+   "source": "2026년 6월 · 아시아경제",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "참기름 6개 원재료",
+     "items": [
+      {
+       "text": "국산 통참깨 1개",
+       "mark": "✓"
+      },
+      {
+       "text": "외국산 원재료 5개",
+       "mark": "✕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-16",
+   "source": "2026년 6월 · 소비자가 만드는 신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "oil_bottle_kor_whole",
+     "tag": "100% 국산 통참깨"
+    },
+    {
+     "type": "stat",
+     "label": "10㎖당",
+     "value": "1,645",
+     "unit": "원",
+     "sub": "가장 비싼 참기름"
+    }
+   ]
+  },
+  {
+   "line": "s07-17",
+   "source": "2026년 6월 · 소비자가 만드는 신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "oil_bottle_import_powder",
+     "tag": "깨 가루 100%"
+    },
+    {
+     "type": "stat",
+     "label": "10㎖당",
+     "value": "234",
+     "unit": "원",
+     "sub": "가장 싼 참기름"
+    }
+   ]
+  },
+  {
+   "line": "s07-18",
+   "source": "2026년 6월 · 소비자가 만드는 신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "10㎖당 값",
+     "left": {
+      "label": "국산 통참깨",
+      "value": "1,645원",
+      "mark": "↑",
+      "asset": "oil_bottle_kor_whole"
+     },
+     "right": {
+      "label": "깨 가루",
+      "value": "234원",
+      "mark": "↓",
+      "asset": "oil_bottle_import_powder"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s07-19",
+   "cards": [
+    {
+     "type": "note",
+     "text": "원료가\n다를 뿐"
+    }
+   ]
+  },
+  {
+   "line": "s07-20",
+   "bg": "bg_restaurant_kitchen",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "shopping_basket",
+     "tag": "마트에서 사는 병"
+    }
+   ]
+  },
+  {
+   "line": "s07-21",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 30,
+     "display": "30%",
+     "label": "가게에서 팔리는 참기름",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-22",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "참기름 가는 곳",
+     "unit": "%",
+     "items": [
+      {
+       "label": "가게",
+       "value": 30,
+       "display": "30%"
+      },
+      {
+       "label": "식품 공장·식당",
+       "value": 70,
+       "display": "70%",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-23",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_namul_dish",
+     "caption": "어느 나라 깨?",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-24",
+   "bg": "bg_gavel_court",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "fake_kor_label",
+     "tag": "값 차이 = 유혹"
+    }
+   ]
+  },
+  {
+   "line": "s07-25",
+   "source": "2021년 12월 · 이투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sesame_sack",
+     "tag": "중국·인도 참깨"
+    },
+    {
+     "type": "stat",
+     "label": "충주 업체가 쓴 참깨",
+     "value": "60",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-26",
+   "source": "2021년 12월 · 이투데이",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "이투데이",
+     "title": "충주 참기름 업체 대표 구속",
+     "date": "2021년"
+    }
+   ]
+  },
+  {
+   "line": "s07-27",
+   "source": "2021년 12월 · 이투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "award_certificate",
+     "tag": "장관 표창"
+    }
+   ]
+  },
+  {
+   "line": "s07-28",
+   "source": "2021년 12월 · 이투데이",
+   "cards": [
+    {
+     "type": "big",
+     "text": "명인?",
+     "color": "red",
+     "sub": "스스로 붙인 이름"
+    }
+   ]
+  },
+  {
+   "line": "s07-29",
+   "source": "2021년 12월 · 이투데이",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "충주 업체 매출",
+     "value": "16",
+     "unit": "억 원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-30",
+   "source": "2021년 11월 · SBS",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 20,
+     "display": "20%",
+     "label": "국산 값의",
+     "sub": ""
+    }
+   ],
+   "bg": "bg_parcel_boxes"
+  },
+  {
+   "line": "s07-31",
+   "source": "2021년 11월 · SBS",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "대전 업체 참기름",
+     "left": {
+      "label": "원료",
+      "value": "중국산",
+      "asset": "flag_china"
+     },
+     "right": {
+      "label": "이름표",
+      "value": "100% 국산",
+      "mark": "✕",
+      "asset": "fake_kor_label"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s07-32",
+   "source": "2021년 11월 · SBS",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "phone_shopping",
+     "tag": "온라인 쇼핑몰"
+    },
+    {
+     "type": "big",
+     "text": "1위",
+     "color": "red",
+     "sub": "참기름 판매"
+    }
+   ]
+  },
+  {
+   "line": "s07-33",
+   "cards": [
+    {
+     "type": "note",
+     "text": "이름표 바꿔\n다는 유혹"
+    }
+   ],
+   "bg": "bg_mart_oil_aisle_ko"
+  },
+  {
+   "line": "s07-34",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunok_confident",
+     "name": "순옥 할머니",
+     "tag": "싼 국산은 안 산다"
+    }
+   ]
+  },
+  {
+   "line": "s07-35",
+   "cards": [
+    {
+     "type": "big",
+     "text": "아직!",
+     "color": "white",
+     "sub": "이야기는 계속"
+    }
+   ]
+  },
+  {
+   "line": "s08-01",
+   "bg": "bg_great_wall_gates",
+   "cards": [
+    {
+     "type": "big",
+     "text": "반전",
+     "color": "red",
+     "sub": "이야기가 뒤집혀요"
+    }
+   ]
+  },
+  {
+   "line": "s08-02",
+   "source": "2026년 12월 · 아주경제",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "높은 담의 목적",
+     "left": {
+      "label": "담",
+      "value": "630%",
+      "asset": "tariff_wall"
+     },
+     "right": {
+      "label": "지킬 것",
+      "value": "국산 깨",
+      "asset": "sesame_pods"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s08-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "side_door",
+     "tag": "쪽문 값어치 ↑"
+    },
+    {
+     "type": "note",
+     "text": "담이 높을수록\n쪽문이 귀해요"
+    }
+   ]
+  },
+  {
+   "line": "s08-04",
+   "bg": "bg_customs_office_ko",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "customs_list_board",
+     "tag": "관세청 체납 명단"
+    }
+   ]
+  },
+  {
+   "line": "s08-05",
+   "source": "2026년 12월 · 아주경제",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "개인 체납 1위",
+     "value": "4,499",
+     "unit": "억 원",
+     "sub": "농산물 무역업자"
+    }
+   ]
+  },
+  {
+   "line": "s08-06",
+   "cards": [
+    {
+     "type": "note",
+     "text": "같은 사람?\n기사엔 없어요"
+    }
+   ]
+  },
+  {
+   "line": "s08-07",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "아주경제",
+     "title": "참깨 수입권 공매 부정 낙찰",
+     "date": "이번 달"
+    }
+   ]
+  },
+  {
+   "line": "s08-08",
+   "source": "2026년 12월 · 아주경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "straw_boss",
+     "tag": "체납자 4명의 바지사장"
+    }
+   ]
+  },
+  {
+   "line": "s08-09",
+   "source": "2026년 12월 · 아주경제",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "참깨 관세",
+     "left": {
+      "label": "원래",
+      "value": "630%",
+      "mark": "✕"
+     },
+     "right": {
+      "label": "몰래 받은 문",
+      "value": "40%",
+      "mark": "↓"
+     }
+    }
+   ],
+   "bg": "bg_customs_containers"
+  },
+  {
+   "line": "s08-10",
+   "cards": [
+    {
+     "type": "note",
+     "text": "피한 세금\n물리게 됐지만"
+    }
+   ]
+  },
+  {
+   "line": "s08-11",
+   "source": "2026년 12월 · 아주경제",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "내지 않은 돈",
+     "value": "9,733",
+     "unit": "억 원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s08-12",
+   "cards": [
+    {
+     "type": "big",
+     "text": "조 단위",
+     "color": "red",
+     "sub": "에 가까운 돈"
+    }
+   ]
+  },
+  {
+   "line": "s08-13",
+   "source": "2026년 12월 · 아주경제",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 79,
+     "display": "79%",
+     "label": "고액 체납 중 농축수산물",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s08-14",
+   "bg": "bg_sesame_field",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "tariff_wall",
+     "tag": "국산 깨 지킴이"
+    }
+   ]
+  },
+  {
+   "line": "s08-15",
+   "cards": [
+    {
+     "type": "big",
+     "text": "유혹",
+     "color": "red",
+     "sub": "몰래 넘는 이들에겐"
+    }
+   ]
+  },
+  {
+   "line": "s08-16",
+   "cards": [
+    {
+     "type": "big",
+     "text": "또 있다",
+     "color": "cyan",
+     "sub": "득을 본 쪽"
+    }
+   ]
+  },
+  {
+   "line": "s08-17",
+   "bg": "bg_oil_mill_shop",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "한국농어민신문",
+     "title": "수입 늘면 식당·방앗간 깨값 ↓",
+     "date": "당시"
+    }
+   ]
+  },
+  {
+   "line": "s08-18",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "수입을 늘리면",
+     "left": {
+      "label": "대기업 참기름값",
+      "value": "덜 내려요",
+      "asset": "oil_bottle_import_powder"
+     },
+     "right": {
+      "label": "식당·방앗간 깨값",
+      "value": "내릴 듯",
+      "mark": "↓",
+      "asset": "sesame_sack"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s08-19",
+   "bg": "bg_container_port",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sesame_oil_bottle_plain",
+     "tag": "바다 밖 인기"
+    }
+   ]
+  },
+  {
+   "line": "s08-20",
+   "source": "2026년 9월 · 더팩트",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "작년 참기름 수출",
+     "value": "28",
+     "unit": "% ↑",
+     "sub": "늘었어요"
+    }
+   ]
+  },
+  {
+   "line": "s08-21",
+   "source": "2026년 9월 · 더팩트",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cargo_ship",
+     "tag": "역대 최대"
+    },
+    {
+     "type": "stat",
+     "label": "올 상반기 참기름 수출",
+     "value": "843",
+     "unit": "만 달러",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s08-22",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "우리나라는",
+     "left": {
+      "label": "깨",
+      "value": "들여오고",
+      "asset": "sesame_seeds_pile"
+     },
+     "right": {
+      "label": "참기름",
+      "value": "내다 팔고",
+      "asset": "sesame_oil_bottle_plain"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s09-01",
+   "bg": "bg_scale_balance",
+   "cards": [
+    {
+     "type": "big",
+     "text": "공정하게",
+     "color": "white",
+     "sub": "짚을 것"
+    }
+   ]
+  },
+  {
+   "line": "s09-02",
+   "cards": [
+    {
+     "type": "big",
+     "text": "만약?",
+     "color": "white",
+     "sub": "수입 깨 없이"
+    }
+   ]
+  },
+  {
+   "line": "s09-03",
+   "source": "2026년 7월 · 사단법인 식량과기후",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "oil_bottle_kor_whole",
+     "tag": "귀한 물건"
+    },
+    {
+     "type": "donut",
+     "value": 10,
+     "display": "열에 하나",
+     "label": "국산 깨",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-04",
+   "source": "2014년 1월 · 한국농정신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "물가 안정"
+    },
+    {
+     "type": "note",
+     "text": "나름의\n사정"
+    }
+   ]
+  },
+  {
+   "line": "s09-05",
+   "bg": "bg_japan_food",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_japan",
+     "tag": "옆 나라 일본"
+    }
+   ]
+  },
+  {
+   "line": "s09-06",
+   "source": "2026년 9월 · nippon.com",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 99.9,
+     "display": "99.9%",
+     "label": "일본 참깨 중 수입",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-07",
+   "source": "2026년 9월 · nippon.com",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "일본 참깨 자급률",
+     "value": "0.1",
+     "unit": "%",
+     "sub": "그래도 밥상 단골"
+    }
+   ]
+  },
+  {
+   "line": "s09-08",
+   "bg": "bg_supermarket_aisle",
+   "cards": [
+    {
+     "type": "note",
+     "text": "차라리\n대기업이 낫다?"
+    }
+   ]
+  },
+  {
+   "line": "s09-09",
+   "source": "2026년 6월 · 아시아경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "bottle_back_label",
+     "tag": "원재료 표시"
+    },
+    {
+     "type": "note",
+     "text": "원재료\n밝혀요"
+    }
+   ]
+  },
+  {
+   "line": "s09-10",
+   "source": "2026년 6월 · 소비자가 만드는 신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sesame_powder_bag",
+     "tag": "대부분 수입 원료"
+    }
+   ]
+  },
+  {
+   "line": "s09-11",
+   "cards": [
+    {
+     "type": "note",
+     "text": "밝혀 두고\n그 값에 팔아요"
+    }
+   ]
+  },
+  {
+   "line": "s09-12",
+   "bg": "bg_lab_testing",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "pesticide_sprayer",
+     "tag": "농약 범벅?"
+    }
+   ]
+  },
+  {
+   "line": "s09-13",
+   "source": "2025년 7월 · 농민신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_china",
+     "tag": "가장 많이 들여오는 곳"
+    }
+   ]
+  },
+  {
+   "line": "s09-14",
+   "source": "2025년 7월 · 농민신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cargo_ship",
+     "tag": "중국에서"
+    },
+    {
+     "type": "stat",
+     "label": "작년 1~5월 중국산 참깨",
+     "value": "1만 4,753",
+     "unit": "톤",
+     "sub": "약"
+    }
+   ]
+  },
+  {
+   "line": "s09-15",
+   "cards": [
+    {
+     "type": "note",
+     "text": "중국 깨만 위험?\n자료 없음"
+    }
+   ]
+  },
+  {
+   "line": "s09-16",
+   "source": "2025년 7월 · 농민신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_usa",
+     "tag": "신문사 의뢰 검사"
+    }
+   ]
+  },
+  {
+   "line": "s09-17",
+   "source": "2025년 7월 · 농민신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "미국산 참깨 농약 성분",
+     "value": "19",
+     "unit": "배",
+     "sub": "국내 기준 대비"
+    }
+   ]
+  },
+  {
+   "line": "s09-18",
+   "source": "2025년 7월 · 농민신문",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "함께 볼 점",
+     "items": [
+      {
+       "text": "공식 검사",
+       "mark": "✕"
+      },
+      {
+       "text": "독성 낮다는 전문가 말",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s09-19",
+   "cards": [
+    {
+     "type": "big",
+     "text": "검사가 먼저",
+     "color": "cyan",
+     "sub": "어느 나라 깨보다"
+    }
+   ]
+  },
+  {
+   "line": "s09-20",
+   "bg": "bg_oil_mill_shop",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sesame_sack",
+     "tag": "내 깨 바꿔 짠다?"
+    }
+   ]
+  },
+  {
+   "line": "s09-21",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "국산·중국산 값 차이",
+     "value": "1만 7,400",
+     "unit": "원/kg",
+     "sub": "2022년"
+    }
+   ]
+  },
+  {
+   "line": "s09-22",
+   "cards": [
+    {
+     "type": "big",
+     "text": "통계 ✕",
+     "color": "white",
+     "sub": "흔하다는 근거"
+    }
+   ]
+  },
+  {
+   "line": "s09-23",
+   "bg": "bg_gavel_court",
+   "cards": [
+    {
+     "type": "big",
+     "text": "일리 있음",
+     "color": "yellow",
+     "sub": "솜방망이 처벌?"
+    }
+   ]
+  },
+  {
+   "line": "s09-24",
+   "source": "2021년 12월 · 이투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "handcuffs",
+     "tag": "충주 대표 구속"
+    }
+   ]
+  },
+  {
+   "line": "s09-25",
+   "source": "2021년 12월 · 이투데이",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "수입 깨 참기름",
+     "items": [
+      {
+       "text": "'위해 식품'?",
+       "mark": "✕"
+      },
+      {
+       "text": "회수 어려움",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s09-26",
+   "source": "2021년 12월 · 이투데이",
+   "cards": [
+    {
+     "type": "note",
+     "text": "홈쇼핑\n환불로 끝"
+    }
+   ]
+  },
+  {
+   "line": "s09-27",
+   "bg": "bg_farmer_field",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_old_farmer",
+     "name": "깨 농가 (가상)",
+     "tag": "농가를 죽인다?"
+    }
+   ]
+  },
+  {
+   "line": "s09-28",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "big",
+     "text": "약 10배",
+     "color": "red",
+     "sub": "약속 물량의"
+    }
+   ]
+  },
+  {
+   "line": "s09-29",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_namul_dish",
+     "caption": "식당 깨값 ↑?",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-30",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "누구 잘못?",
+     "items": [
+      {
+       "text": "속인 몇몇",
+       "mark": "✕"
+      },
+      {
+       "text": "나머지는 아무도",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s10-01",
+   "bg": "bg_world_map_routes",
+   "cards": [
+    {
+     "type": "big",
+     "text": "두 가지",
+     "color": "white",
+     "sub": "남은 걱정"
+    }
+   ]
+  },
+  {
+   "line": "s10-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_peru",
+     "tag": "페루 쪽문"
+    }
+   ]
+  },
+  {
+   "line": "s10-03",
+   "source": "2025년 12월 · 농민신문(다음 뉴스)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sesame_sack",
+     "tag": "페루산 참깨"
+    },
+    {
+     "type": "stat",
+     "label": "작년 페루산 참깨",
+     "value": "660",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s10-04",
+   "source": "2025년 12월 · 농민신문(다음 뉴스)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sesame_seeds_pile",
+     "tag": "다른 나라 깨"
+    }
+   ]
+  },
+  {
+   "line": "s10-05",
+   "source": "2025년 12월 · 농민신문(다음 뉴스)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_peru",
+     "tag": "페루에서 짜면"
+    },
+    {
+     "type": "note",
+     "text": "페루산\n인정"
+    }
+   ]
+  },
+  {
+   "line": "s10-06",
+   "source": "2025년 12월 · 농민신문(다음 뉴스)",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둔갑?",
+     "color": "red",
+     "sub": "관세 없는 페루산으로"
+    }
+   ]
+  },
+  {
+   "line": "s10-07",
+   "bg": "bg_customs_inspection",
+   "source": "2025년 12월 · 농민신문(다음 뉴스)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mung_beans",
+     "tag": "페루산 녹두"
+    },
+    {
+     "type": "stat",
+     "label": "원산지 속인 업체",
+     "value": "12",
+     "unit": "곳",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s10-08",
+   "source": "2025년 12월 · 농민신문(다음 뉴스)",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "추징한 관세",
+     "value": "182",
+     "unit": "억 원",
+     "sub": "물량 1,267톤"
+    }
+   ]
+  },
+  {
+   "line": "s10-09",
+   "source": "2025년 7월 · 농민신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_usa",
+     "tag": "미국산 참깨"
+    },
+    {
+     "type": "stat",
+     "label": "안전장치 물량",
+     "value": "7,121",
+     "unit": "톤",
+     "sub": "2029년까지"
+    }
+   ]
+  },
+  {
+   "line": "s10-10",
+   "source": "2025년 7월 · 농민신문",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "미국산 참깨",
+     "items": [
+      {
+       "when": "2029년까지",
+       "text": "안전장치 7,121톤"
+      },
+      {
+       "when": "2030년",
+       "text": "이마저 사라져요"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s10-11",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "bottle_back_label",
+     "tag": "내 장바구니 일"
+    }
+   ]
+  },
+  {
+   "line": "s10-12",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunok_reading",
+     "name": "순옥 할머니",
+     "tag": "읽는 눈"
+    }
+   ]
+  },
+  {
+   "line": "s10-13",
+   "bg": "bg_heavy_rain_field",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘째",
+     "color": "yellow",
+     "sub": "날씨"
+    }
+   ]
+  },
+  {
+   "line": "s10-14",
+   "source": "2022년 8월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "깨밭 날씨",
+     "items": [
+      {
+       "when": "2020년",
+       "text": "50일 넘는 장마"
+      },
+      {
+       "when": "올해 경남",
+       "text": "가뭄·폭염"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s10-15",
+   "bg": "bg_drought_field",
+   "source": "2026년 11월 · 경남매일",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "올해 경남 깨 생산",
+     "value": "22.3",
+     "unit": "% ↓",
+     "sub": "줄었어요"
+    }
+   ]
+  },
+  {
+   "line": "s10-16",
+   "source": "2026년 11월 · 경남매일",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "경남 깨가 준 이유",
+     "items": [
+      {
+       "text": "깨밭이 줄어듦",
+       "mark": "✓"
+      },
+      {
+       "text": "폭염",
+       "mark": "✓"
+      },
+      {
+       "text": "가뭄",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s10-17",
+   "source": "2026년 11월 · 경남매일",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "올해 깨 생산",
+     "left": {
+      "label": "전국",
+      "value": "16%",
+      "mark": "↑"
+     },
+     "right": {
+      "label": "경남",
+      "value": "22.3%",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s10-18",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "fake_kor_label",
+     "tag": "'국산' 이름표"
+    }
+   ]
+  },
+  {
+   "line": "s11-01",
+   "bg": "bg_kitchen_morning",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "이번 주 할 일",
+     "items": [
+      {
+       "text": "뒷면 두 줄 보기",
+       "mark": "✓"
+      },
+      {
+       "text": "싼 '국산'은 의심",
+       "mark": "✓"
+      },
+      {
+       "text": "방앗간 깨 알기",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "bottle_back_label",
+     "tag": "병 뒷면"
+    },
+    {
+     "type": "big",
+     "text": "첫째",
+     "color": "yellow",
+     "sub": "딱 두 줄"
+    }
+   ]
+  },
+  {
+   "line": "s11-03",
+   "source": "2026년 6월 · 아시아경제",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "첫 줄: 원재료명",
+     "items": [
+      {
+       "text": "통참깨",
+       "mark": "✓"
+      },
+      {
+       "text": "참깨분",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-04",
+   "cards": [
+    {
+     "type": "note",
+     "text": "둘째 줄:\n원산지"
+    }
+   ]
+  },
+  {
+   "line": "s11-05",
+   "source": "2026년 8월 · 뉴스와",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘째",
+     "color": "yellow",
+     "sub": "싼 '국산'은 의심"
+    }
+   ]
+  },
+  {
+   "line": "s11-06",
+   "source": "2026년 6월 · 아시아경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "oil_bottle_kor_whole",
+     "tag": "100% 국산 통참깨"
+    },
+    {
+     "type": "stat",
+     "label": "200㎖ 한 병",
+     "value": "3만 2,900",
+     "unit": "원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s11-07",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "그 몇 분의 일 값이면?"
+    }
+   ]
+  },
+  {
+   "line": "s11-08",
+   "source": "2021년 12월 · 이투데이",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "이상하면",
+     "items": [
+      {
+       "text": "영수증 보관",
+       "mark": "✓"
+      },
+      {
+       "text": "병 보관",
+       "mark": "✓"
+      },
+      {
+       "text": "농산물품질관리원에 알리기",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-09",
+   "bg": "bg_oil_mill_shop",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋째",
+     "color": "yellow",
+     "sub": "깨부터 알고 맡기기"
+    }
+   ]
+  },
+  {
+   "line": "s11-10",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_oil_dripping",
+     "label": "짜는 날",
+     "caption": "곁에서\n지켜보세요",
+     "tag": "방앗간"
+    }
+   ]
+  },
+  {
+   "line": "s11-11",
+   "source": "2026년 8월 · 뉴스와",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "seed_korean",
+     "tag": "국산 깨"
+    },
+    {
+     "type": "note",
+     "text": "길쭉·들쭉날쭉\n씨눈 뾰족"
+    }
+   ]
+  },
+  {
+   "line": "s11-12",
+   "source": "2026년 8월 · 뉴스와",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "깨알 비교",
+     "left": {
+      "label": "국산",
+      "value": "길쭉·뾰족",
+      "asset": "seed_korean"
+     },
+     "right": {
+      "label": "중국산",
+      "value": "통통·납작",
+      "asset": "seed_chinese"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s11-13",
+   "cards": [
+    {
+     "type": "note",
+     "text": "생활 요령일 뿐\n검사는 아니에요"
+    }
+   ]
+  },
+  {
+   "line": "s12-01",
+   "bg": "bg_mart_oil_aisle_ko",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunok_smile",
+     "name": "순옥 할머니",
+     "tag": "다시 마트"
+    }
+   ]
+  },
+  {
+   "line": "s12-02",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "할머니의 두 병",
+     "left": {
+      "label": "국산 통참깨",
+      "value": "비싸요",
+      "mark": "↑",
+      "asset": "oil_bottle_kor_whole"
+     },
+     "right": {
+      "label": "참깨분·수입산",
+      "value": "싸요",
+      "mark": "↓",
+      "asset": "oil_bottle_import_powder"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s12-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "bottle_back_label",
+     "tag": "두 병의 뒷면"
+    }
+   ]
+  },
+  {
+   "line": "s12-04",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "정직한 표시",
+     "items": [
+      {
+       "text": "국산 통참깨",
+       "mark": "✓"
+      },
+      {
+       "text": "참깨분·수입산",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s12-05",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_son_shrug",
+     "name": "아들",
+     "tag": "듣는 중"
+    }
+   ]
+  },
+  {
+   "line": "s12-06",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunok_confident",
+     "name": "순옥 할머니",
+     "tag": "할머니의 선택"
+    },
+    {
+     "type": "checklist",
+     "title": "이렇게 쓰자",
+     "items": [
+      {
+       "text": "나물: 비싼 국산",
+       "mark": "✓"
+      },
+      {
+       "text": "볶음: 싼 것",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s12-07",
+   "cards": [
+    {
+     "type": "note",
+     "text": "싼데 국산?\n그게 수상해"
+    }
+   ]
+  },
+  {
+   "line": "s12-08",
+   "bg": "bg_great_wall_gates",
+   "source": "2026년 12월 · 아주경제",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "side_door",
+     "tag": "여러 개의 쪽문"
+    },
+    {
+     "type": "big",
+     "text": "630%",
+     "color": "red",
+     "sub": "높은 담"
+    }
+   ]
+  },
+  {
+   "line": "s12-09",
+   "cards": [
+    {
+     "type": "term",
+     "term": "쪽문 참깨",
+     "gloss": "높은 관세 담의 옆문(저율 관세·FTA·깨 가루)으로 들어오는 수입 깨",
+     "label": "오늘의 말"
+    }
+   ]
+  },
+  {
+   "line": "s12-10",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "side_door",
+     "tag": "탓할 일 아님"
+    }
+   ]
+  },
+  {
+   "line": "s12-11",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "fake_kor_label",
+     "tag": "한 번 더 보기"
+    }
+   ]
+  },
+  {
+   "line": "s12-12",
+   "bg": "bg_sesame_oil_pouring",
+   "cards": [
+    {
+     "type": "big",
+     "text": "안 사요",
+     "color": "red",
+     "sub": "똑똑한 원칙"
+    }
+   ]
+  },
+  {
+   "line": "s12-13",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunok_smile",
+     "name": "순옥 할머니",
+     "tag": "오늘의 결론"
+    }
+   ]
+  },
+  {
+   "line": "s13-01",
+   "bg": "bg_comment_board",
+   "cards": [
+    {
+     "type": "big",
+     "text": "질문",
+     "color": "yellow",
+     "sub": "오늘의"
+    }
+   ]
+  },
+  {
+   "line": "s13-02",
+   "cards": [
+    {
+     "type": "question",
+     "q": "참기름 고를 때 나는?",
+     "a": "비싸도 국산 통참깨",
+     "b": "수입 깨라도 값이 먼저"
+    }
+   ]
+  },
+  {
+   "line": "s13-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "oil_bottle_kor_whole",
+     "tag": "A"
+    }
+   ]
+  },
+  {
+   "line": "s13-04",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "oil_bottle_import_powder",
+     "tag": "B 값이 먼저"
+    }
+   ]
+  },
+  {
+   "line": "s13-05",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "comment_bubble",
+     "tag": "A 또는 B"
+    }
+   ]
+  },
+  {
+   "line": "s13-06",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "subscribe_button",
+     "tag": "구독·좋아요"
+    }
+   ]
+  },
+  {
+   "line": "s13-07",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunok_smile",
+     "name": "순옥 할머니",
+     "tag": "고맙습니다"
+    }
+   ]
+  },
+  {
+   "line": "s13-08",
+   "cards": [
+    {
+     "type": "big",
+     "text": "다음 편",
+     "color": "cyan",
+     "sub": "또 만나요"
+    }
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "id": "bg_sesame_oil_pouring",
+   "kind": "background",
+   "source": "stock",
+   "query": "pouring sesame oil glass bowl",
+   "brief": "dầu mè màu hổ phách rót chậm từ chai thủy tinh vào chén, cận cảnh, ánh sáng ấm; không nhãn, không chữ",
+   "plain": true
+  },
+  {
+   "id": "bg_container_port",
+   "kind": "background",
+   "source": "stock",
+   "query": "container port cranes aerial",
+   "brief": "cảng container nhìn từ trên cao, cần cẩu xếp container lên tàu",
+   "plain": true
+  },
+  {
+   "id": "bg_cargo_ship_sea",
+   "kind": "background",
+   "source": "stock",
+   "query": "cargo ship sailing open sea",
+   "brief": "tàu hàng lớn chạy giữa biển khơi, trời trong",
+   "plain": true
+  },
+  {
+   "id": "bg_sesame_seeds_closeup",
+   "kind": "background",
+   "source": "stock",
+   "query": "sesame seeds close up falling",
+   "brief": "hạt mè trắng/vàng nhạt rơi hoặc đầy khung, cận cảnh macro; không bao bì, không chữ",
+   "plain": true
+  },
+  {
+   "id": "bg_sesame_seeds_closeup2",
+   "kind": "background",
+   "source": "stock",
+   "query": "roasted sesame seeds macro",
+   "brief": "hạt mè rang vàng nâu cận cảnh trên mặt gỗ hoặc trong chén, ánh sáng ấm; khác cảnh bg_sesame_seeds_closeup",
+   "plain": true
+  },
+  {
+   "id": "bg_grain_ship_unloading",
+   "kind": "background",
+   "source": "stock",
+   "query": "grain ship unloading port",
+   "brief": "tàu hàng rời đang dỡ ngũ cốc ở cảng, băng chuyền/gầu ngoạm; không chữ lớn",
+   "plain": true
+  },
+  {
+   "id": "bg_food_factory_line",
+   "kind": "background",
+   "source": "stock",
+   "query": "food factory production line bottles",
+   "brief": "dây chuyền nhà máy thực phẩm đóng chai, công nhân chỉ thấy xa/tay; không nhãn đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_sesame_field",
+   "kind": "background",
+   "source": "stock",
+   "query": "sesame plants field",
+   "brief": "ruộng cây mè xanh mọc thẳng hàng, có quả mè dọc thân, trời nắng",
+   "plain": true
+  },
+  {
+   "id": "bg_sesame_harvest",
+   "kind": "background",
+   "source": "draw",
+   "brief": "nông dân cắt/bó cây mè bằng tay trên ruộng, chỉ thấy từ xa hoặc từ sau lưng"
+  },
+  {
+   "id": "bg_sesame_flowers",
+   "kind": "background",
+   "source": "stock",
+   "query": "sesame flowers bloom field",
+   "brief": "hoa mè trắng hồng nở trên cây mè xanh, gió nhẹ, nắng đẹp",
+   "plain": true
+  },
+  {
+   "id": "bg_rural_village",
+   "kind": "background",
+   "source": "stock",
+   "query": "rural village fields mountains korea",
+   "brief": "làng quê nhỏ giữa ruộng và núi thấp, mái nhà thấp, buổi sáng",
+   "plain": true
+  },
+  {
+   "id": "bg_customs_containers",
+   "kind": "background",
+   "source": "stock",
+   "query": "container terminal stacks",
+   "brief": "bãi container chồng cao ở cảng, xe nâng di chuyển; không chữ lớn đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_warehouse_sacks",
+   "kind": "background",
+   "source": "stock",
+   "query": "sacks stacked warehouse",
+   "brief": "nhà kho chất cao bao tải nông sản xếp ngay ngắn, ánh sáng từ cửa kho; không nhãn số",
+   "plain": true
+  },
+  {
+   "id": "bg_roasted_sesame_bowl",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bột mè rang xay trong bát/chén, cận cảnh, màu nâu vàng; không bao bì",
+   "plain": true
+  },
+  {
+   "id": "bg_customs_inspection",
+   "kind": "background",
+   "source": "stock",
+   "query": "customs officer inspecting cargo container",
+   "brief": "nhân viên hải quan kiểm tra container hàng ở cảng, nhìn từ xa/sau lưng, mặt không rõ",
+   "plain": true
+  },
+  {
+   "id": "bg_farmer_field",
+   "kind": "background",
+   "source": "stock",
+   "query": "farmer working field rural",
+   "brief": "nông dân lớn tuổi làm việc trên ruộng khô, nhìn từ xa/sau lưng",
+   "plain": true
+  },
+  {
+   "id": "bg_heavy_rain_field",
+   "kind": "background",
+   "source": "stock",
+   "query": "heavy rain field",
+   "brief": "mưa lớn dầm dề trút xuống cánh đồng, nước đọng thành vũng",
+   "plain": true
+  },
+  {
+   "id": "bg_harvester_field",
+   "kind": "background",
+   "source": "stock",
+   "query": "combine harvester field",
+   "brief": "máy gặt chạy trên cánh đồng mùa thu",
+   "plain": true
+  },
+  {
+   "id": "bg_market_seeds",
+   "kind": "background",
+   "source": "stock",
+   "query": "market stall sesame seeds sacks no price signs",
+   "brief": "sạp chợ bày các thúng/bao hạt mè, đậu, ngũ cốc; chỉ lấy cảnh KHÔNG có bảng giá/thẻ giá viết tay nào (không số, không chữ đọc được). Nếu không có cảnh như vậy thì dùng bg_sesame_seeds_closeup2 thay thế.",
+   "plain": true
+  },
+  {
+   "id": "bg_corporate_office",
+   "kind": "background",
+   "source": "stock",
+   "query": "corporate office building exterior",
+   "brief": "tòa nhà văn phòng công ty lớn bằng kính, nhìn từ dưới lên; không logo",
+   "plain": true
+  },
+  {
+   "id": "bg_restaurant_kitchen",
+   "kind": "background",
+   "source": "stock",
+   "query": "restaurant kitchen cooking gas flame",
+   "brief": "bếp nhà hàng đang nấu, lửa bếp ga, đầu bếp chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "bg_gavel_court",
+   "kind": "background",
+   "source": "stock",
+   "query": "judge gavel courtroom",
+   "brief": "búa gỗ thẩm phán trên bàn gỗ trong phòng xử án, cận cảnh",
+   "plain": true
+  },
+  {
+   "id": "bg_japan_food",
+   "kind": "background",
+   "source": "stock",
+   "query": "japanese food sesame seeds sprinkle",
+   "brief": "món ăn Nhật (cơm, rau trộn) được rắc mè trắng, cận cảnh; không chữ"
+  },
+  {
+   "id": "bg_supermarket_aisle",
+   "kind": "background",
+   "source": "stock",
+   "query": "grocery store aisle shoppers",
+   "brief": "lối đi siêu thị sáng sủa, người mua đẩy xe ở xa/quay lưng; không bảng giá đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_lab_testing",
+   "kind": "background",
+   "source": "stock",
+   "query": "food safety laboratory testing",
+   "brief": "phòng thí nghiệm an toàn thực phẩm, ống nghiệm, máy phân tích, chỉ thấy tay đeo găng",
+   "plain": true
+  },
+  {
+   "id": "bg_drought_field",
+   "kind": "background",
+   "source": "stock",
+   "query": "dry cracked soil drought field",
+   "brief": "đất ruộng khô nứt nẻ dưới nắng gắt, cây héo",
+   "plain": true
+  },
+  {
+   "id": "bg_kitchen_morning",
+   "kind": "background",
+   "source": "stock",
+   "query": "home kitchen table morning sunlight",
+   "brief": "bàn bếp gia đình buổi sáng, nắng qua cửa sổ, vài lọ gia vị; không nhãn đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_great_wall_gates",
+   "kind": "background",
+   "source": "draw",
+   "brief": "minh họa ý niệm: một bức tường thành đá rất cao chắn ngang (tượng trưng thuế 630%, không ghi số), dưới chân tường có vài cánh cửa nhỏ (쪽문) hé mở, những bao hạt mè và tàu nhỏ đi qua cửa; trời xanh, phía trước là cánh đồng mè Hàn Quốc"
+  },
+  {
+   "id": "bg_mart_oil_aisle_ko",
+   "kind": "background",
+   "source": "draw",
+   "brief": "lối đi kệ dầu ăn trong siêu thị Hàn Quốc: nhiều chai dầu mè thủy tinh nắp đỏ/vàng xếp hàng, biển treo '참기름' lớn, thẻ giá đỏ để trống (không số), ánh đèn trắng ấm"
+  },
+  {
+   "id": "bg_old_mill_queue",
+   "kind": "background",
+   "source": "draw",
+   "brief": "trước cửa tiệm ép dầu (방앗간) ở thị trấn quê Hàn thập niên 80: biển gỗ '방앗간', mấy người xếp hàng ôm bao mè, lá thu vàng, khói nhẹ"
+  },
+  {
+   "id": "bg_customs_office_ko",
+   "kind": "background",
+   "source": "draw",
+   "brief": "sảnh tòa nhà cơ quan hải quan Hàn Quốc: biển '관세청' trên tường, bảng thông báo dán danh sách (dòng kẻ, không số), sàn đá sáng"
+  },
+  {
+   "id": "bg_childhood_yard",
+   "kind": "background",
+   "source": "draw",
+   "brief": "sân nhà quê Hàn thập niên 60: nhà mái ngói thấp, một góc ruộng mè, các bó cây mè dựng đứng phơi nắng, chiếu rơm 멍석 trải sân, trời thu trong"
+  },
+  {
+   "id": "bg_old_kitchen_iron_pot",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bếp quê Hàn xưa (부엌) với bếp lò đất 아궁이, nồi gang lớn 무쇠솥 đang rang mè, khói thơm bốc lên, ánh lửa ấm"
+  },
+  {
+   "id": "bg_old_mill",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bên trong tiệm ép dầu quê xưa: máy ép dầu bằng sắt, chai dầu mè hứng từng giọt, bao mè dưới sàn, ánh đèn vàng"
+  },
+  {
+   "id": "bg_holiday_bus_terminal",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bến xe buýt liên tỉnh Hàn Quốc dịp Tết (명절): con cháu xách túi quà, mẹ già tiễn, biển '서울' trên xe; không số"
+  },
+  {
+   "id": "bg_sunok_kitchen",
+   "kind": "background",
+   "source": "draw",
+   "brief": "căn bếp nhà bà 순옥 hiện nay ở thị trấn Chungcheong: bàn gỗ, chai dầu mè, rổ rau, cửa sổ nhìn ra vườn, ánh chiều"
+  },
+  {
+   "id": "bg_world_map_routes",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bản đồ thế giới đơn giản phong cách giấy kraft: các mũi tên đường biển từ Trung Quốc, Ấn Độ, Mỹ, Peru, châu Phi dẫn về Hàn Quốc, biểu tượng hạt mè trên tàu; không số"
+  },
+  {
+   "id": "bg_oil_mill_shop",
+   "kind": "background",
+   "source": "draw",
+   "brief": "tiệm ép dầu 방앗간 ngày nay trong thị trấn Hàn Quốc: biển '방앗간' và '참기름', máy rang mè inox, chai dầu xếp kệ, bao mè trên sàn"
+  },
+  {
+   "id": "bg_scale_balance",
+   "kind": "background",
+   "source": "draw",
+   "brief": "minh họa ý niệm: chiếc cân đĩa lớn, một bên bao mè nhập khẩu, bên kia chai dầu mè Hàn, nền kem ấm; không chữ số"
+  },
+  {
+   "id": "bg_comment_board",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bảng bần (corkboard) dán nhiều mẩu giấy bình luận màu, hai thẻ lớn 'A' và 'B', bên cạnh chai dầu mè; nền ấm"
+  },
+  {
+   "id": "clip_cargo_ship_sea",
+   "kind": "clip",
+   "source": "stock",
+   "query": "container ship sailing ocean aerial",
+   "brief": "tàu container lớn rẽ sóng giữa biển, quay từ flycam",
+   "plain": true
+  },
+  {
+   "id": "clip_sesame_threshing",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "dùng gậy gõ/lắc bó cây mè khô cho hạt rơi xuống tấm bạt, chỉ thấy tay"
+  },
+  {
+   "id": "clip_roasting_sesame",
+   "kind": "clip",
+   "source": "stock",
+   "query": "roasting sesame seeds pan",
+   "brief": "đảo rang hạt mè trong chảo, hạt chuyển vàng, chỉ thấy tay và chảo",
+   "plain": true
+  },
+  {
+   "id": "clip_heavy_rain",
+   "kind": "clip",
+   "source": "stock",
+   "query": "heavy rain falling farmland",
+   "brief": "mưa xối xả trên ruộng, nước chảy tràn bờ",
+   "plain": true
+  },
+  {
+   "id": "clip_oil_dripping",
+   "kind": "clip",
+   "source": "stock",
+   "query": "sesame oil press dripping",
+   "brief": "máy ép dầu nhỏ giọt dầu mè vàng óng chảy vào chai/phễu",
+   "plain": true
+  },
+  {
+   "id": "sesame_seeds_pile",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "sesame seeds pile isolated",
+   "brief": "một đống/nắm hạt mè trắng, nền trong suốt; không bao bì",
+   "plain": true
+  },
+  {
+   "id": "cargo_ship",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "cargo ship isolated",
+   "brief": "tàu hàng chở container, cắt nền; không chữ đọc được",
+   "plain": true
+  },
+  {
+   "id": "sesame_sack",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bao tải đay căng đầy hạt mè, miệng bao mở thấy hạt mè trắng ngà tràn ra; không nhãn, không chữ số"
+  },
+  {
+   "id": "sesame_pods",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "cành cây mè có nhiều quả mè xanh dọc thân, cắt nền"
+  },
+  {
+   "id": "polaroid_sesame_field",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "sesame field rows",
+   "brief": "ruộng mè xanh thẳng hàng dưới trời nắng",
+   "plain": true
+  },
+  {
+   "id": "polaroid_sesame_drying",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "các bó cây mè dựng đứng phơi khô trên ruộng mùa thu",
+   "plain": true
+  },
+  {
+   "id": "polaroid_oil_press",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "oil press machine dripping oil",
+   "brief": "máy ép dầu đang nhỏ giọt dầu vàng óng",
+   "plain": true
+  },
+  {
+   "id": "polaroid_namul_dish",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "korean namul side dishes sesame",
+   "brief": "đĩa rau trộn kiểu Hàn (nhật 나물) rắc mè, bóng dầu mè",
+   "plain": true
+  },
+  {
+   "id": "iron_pot",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "nồi gang 무쇠솥 Hàn kiểu xưa: miệng rộng, nắp gỗ dày, tai cầm, đáy tròn, kiểu sticker; không chữ"
+  },
+  {
+   "id": "travel_bag",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "travel bag isolated",
+   "brief": "túi du lịch/túi xách vải, cắt nền; không logo",
+   "plain": true
+  },
+  {
+   "id": "magnifier",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "magnifying glass isolated",
+   "brief": "kính lúp tay cầm, cắt nền",
+   "plain": true
+  },
+  {
+   "id": "sickle_hand",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "sickle harvesting hand",
+   "brief": "tay cầm liềm cắt cây, cắt nền",
+   "plain": true
+  },
+  {
+   "id": "shopping_basket",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "shopping basket isolated",
+   "brief": "giỏ mua hàng siêu thị bằng nhựa, trống hoặc có vài món không nhãn",
+   "plain": true
+  },
+  {
+   "id": "handcuffs",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "handcuffs isolated",
+   "brief": "còng tay kim loại, cắt nền",
+   "plain": true
+  },
+  {
+   "id": "phone_shopping",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bàn tay cầm điện thoại, màn hình là trang mua sắm trực tuyến kiểu Hàn với ảnh chai dầu mè và huy hiệu vương miện; không chữ số, không logo thật"
+  },
+  {
+   "id": "sesame_oil_bottle_plain",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "chai thủy tinh dầu mè màu hổ phách, nhãn trơn hoặc không nhãn"
+  },
+  {
+   "id": "pesticide_sprayer",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "pesticide sprayer farmer field",
+   "brief": "bình phun thuốc trừ sâu đeo vai/tay cầm vòi phun, không thấy mặt",
+   "plain": true
+  },
+  {
+   "id": "mung_beans",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "mung beans pile isolated",
+   "brief": "đống hạt đậu xanh, cắt nền; không bao bì",
+   "plain": true
+  },
+  {
+   "id": "oil_bottle_kor_whole",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "chai dầu mè Hàn thủy tinh cổ dài, dầu hổ phách đậm, nắp đỏ, nhãn kem ghi '국산 통참깨' và '참기름', có '200ml'; không giá, không số khác"
+  },
+  {
+   "id": "oil_bottle_import_powder",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "chai dầu mè nhựa trong rẻ tiền, dầu vàng nhạt, nắp vàng, nhãn ghi '참기름' và nhỏ '참깨분 · 수입산'; không giá, không số"
+  },
+  {
+   "id": "tariff_wall",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bức tường gạch/đá cao sừng sững có biển '관세' (không số), vài hạt mè nhỏ dưới chân, nét tranh dán"
+  },
+  {
+   "id": "side_door",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "một cánh cửa gỗ nhỏ (쪽문) hé mở trên bức tường đá, ánh sáng lọt qua, vài hạt mè lăn qua cửa"
+  },
+  {
+   "id": "price_tag_won",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thẻ giá siêu thị Hàn màu đỏ vàng, chữ '₩' lớn, không chữ số"
+  },
+  {
+   "id": "flag_china",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "lá cờ Trung Quốc tung bay trên cán nhỏ, kèm vài hạt mè, kiểu sticker"
+  },
+  {
+   "id": "flag_usa",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "lá cờ Mỹ tung bay trên cán nhỏ, kiểu sticker"
+  },
+  {
+   "id": "flag_peru",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "lá cờ Peru (đỏ-trắng-đỏ dọc, không cần quốc huy chi tiết) trên cán nhỏ, kiểu sticker"
+  },
+  {
+   "id": "flag_japan",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "lá cờ Nhật Bản trên cán nhỏ cạnh chén mè, kiểu sticker"
+  },
+  {
+   "id": "bottle_back_label",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "mặt sau nhãn chai dầu mè Hàn phóng to: hai dòng được khoanh đỏ '원재료명' và '원산지', các dòng chữ khác là vạch xám mờ; không số"
+  },
+  {
+   "id": "sesame_powder_bag",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bao giấy kraft lớn ghi '볶음참깨분말' và '수입', miệng bao mở để lộ bột mè nâu vàng; không số"
+  },
+  {
+   "id": "customs_list_board",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tờ danh sách dài kẹp trên bảng, tiêu đề '체납자 명단' và logo kiểu '관세청' đơn giản, các dòng tên làm mờ; không số"
+  },
+  {
+   "id": "trq_ticket",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tấm vé/giấy phép màu xanh như vé vào cửa, chữ 'TRQ' và '수입권', con dấu đỏ, có hình hạt mè; không số"
+  },
+  {
+   "id": "at_recommend_doc",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tờ giấy văn bản '추천서' có dấu đỏ tròn và chữ 'aT', kẹp với bao mè nhỏ; không số"
+  },
+  {
+   "id": "straw_boss",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hình người giả bù nhìn mặc vest quá rộng (바지사장), dây con rối nối lên trên tới bàn tay bóng đen; mặt đơn giản không giống người thật"
+  },
+  {
+   "id": "research_clipboard",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bảng kẹp hồ sơ ghi '국립식량과학원', có hình cây mè và biểu đồ đơn giản không số, kèm kính"
+  },
+  {
+   "id": "oil_bottle_newspaper",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "chai dầu mè quấn trong tờ báo Hàn cũ (chữ Hàn mờ, không số), buộc dây cao su, kiểu quà mẹ gửi con"
+  },
+  {
+   "id": "award_certificate",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tấm bằng khen Hàn '표창장' viền vàng trong khung gỗ, dấu đỏ; không số, không tên thật"
+  },
+  {
+   "id": "fake_kor_label",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "miếng nhãn dán hình tròn ghi '국산' bị bóc dở một góc lộ ra nhãn '수입' bên dưới; không số"
+  },
+  {
+   "id": "new_variety_seed_bag",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "túi giống mè mới ghi '로움' và '신품종', hình cây mè và máy gặt nhỏ; không số"
+  },
+  {
+   "id": "seed_korean",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hạt mè Hàn phóng to: dài, kích thước không đều, mầm hạt nhọn, màu ngà vàng"
+  },
+  {
+   "id": "seed_chinese",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hạt mè Trung Quốc phóng to: tròn mập, dẹt, kích thước đều nhau, màu trắng ngà"
+  },
+  {
+   "id": "comment_bubble",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hai bong bóng bình luận lớn chứa chữ 'A' và 'B', màu vàng và xanh"
+  },
+  {
+   "id": "subscribe_button",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "nút đỏ '구독' và biểu tượng ngón tay cái 좋아요, kiểu sticker"
+  },
+  {
+   "id": "polaroid_sunok_childhood",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "ảnh kỷ niệm vẽ: cô bé 순옥 (tóc bob đen, áo len đỏ gạch) đứng cạnh mẹ mặc hanbok lao động bên bó cây mè phơi trong sân quê thập niên 60, tông màu sepia ấm"
+  },
+  {
+   "id": "char_sunok_smile",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 박순옥 72 tuổi (xem characters.look: tóc bạc ngắn uốn xoăn nhẹ, áo khoác chần bông đỏ gạch, áo len cổ lọ kem, quần nâu, khăn len xanh rêu, giỏ đi chợ nhựa đan), đứng thẳng, cười hiền, một tay xách giỏ đi chợ"
+  },
+  {
+   "id": "char_sunok_worried",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 박순옥 72 tuổi (xem characters.look: tóc bạc ngắn uốn xoăn nhẹ, áo khoác chần bông đỏ gạch, áo len cổ lọ kem, quần nâu, khăn len xanh rêu, giỏ đi chợ nhựa đan), đứng trước kệ, lông mày nhướng lên, miệng méo, tay cầm hai chai dầu mè đang phân vân"
+  },
+  {
+   "id": "char_sunok_reading",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 박순옥 72 tuổi (xem characters.look: tóc bạc ngắn uốn xoăn nhẹ, áo khoác chần bông đỏ gạch, áo len cổ lọ kem, quần nâu, khăn len xanh rêu, giỏ đi chợ nhựa đan), cầm chai dầu mè xoay ra sau, nheo mắt đọc nhãn, kính lão trễ mũi"
+  },
+  {
+   "id": "char_sunok_confident",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 박순옥 72 tuổi (xem characters.look: tóc bạc ngắn uốn xoăn nhẹ, áo khoác chần bông đỏ gạch, áo len cổ lọ kem, quần nâu, khăn len xanh rêu, giỏ đi chợ nhựa đan), giơ một ngón tay lên như dạy bảo, cười tự tin, tay kia ôm chai dầu mè"
+  },
+  {
+   "id": "char_son_shrug",
+   "kind": "character",
+   "source": "draw",
+   "brief": "con trai bà 순옥, đàn ông Hàn khoảng 45 tuổi, tóc ngắn đen, áo khoác phao xám, quần jean, nhún vai cười xuề xòa, đẩy xe đẩy siêu thị"
+  },
+  {
+   "id": "char_old_farmer",
+   "kind": "character",
+   "source": "draw",
+   "brief": "nông dân Hàn lớn tuổi (nhân vật chung, hư cấu), đội mũ rơm, áo sơ mi kẻ, quần lao động, ủng, ôm bó cây mè, mặt mệt mỏi nhưng hiền"
+  },
+  {
+   "id": "thumb_sesame_oil_bottle",
+   "kind": "thumb",
+   "size": "1280x450",
+   "brief": "Một cảnh liền duy nhất trong căn bếp Hàn Quốc ấm áp, nắng buổi sáng chiếu xiên qua cửa sổ: nhân vật chính là MỘT chai dầu mè thủy tinh (참기름 병) cổ dài, dầu màu hổ phách óng ánh trong nắng, nắp đỏ, nhãn giấy kraft trơn không chữ, đứng thẳng giữa-phải, to chiếm hơn 1/3 khung hình. Bàn tay một bà cụ (tay áo khoác chần bông đỏ gạch) đang xoay chai để nhìn mặt sau nhãn - chỉ thấy tay, không thấy mặt buồn. Dưới chân chai là một đĩa gỗ nhỏ đầy hạt mè rang vàng, vài hạt rơi vãi trên mặt bàn gỗ. Nền mờ phía sau: kệ bếp với nồi gang và bát nhôm. Không chia đôi trước/sau, không ảnh ghép, không mũi tên, không có chữ. Màu bão hòa, tương phản mạnh, dễ nhận ra ở cỡ 160px.",
+   "source": "draw"
+  },
+  {
+   "id": "char_old_farmer_smile",
+   "kind": "character",
+   "source": "draw",
+   "brief": "cùng nông dân Hàn lớn tuổi như char_old_farmer (hư cấu): mũ rơm, áo sơ mi kẻ, quần lao động, ủng; đứng thẳng, cười tươi rạng rỡ, hai tay ôm bó cây mè khô, vui vì giá mè lên"
+  },
+  {
+   "id": "bg_parcel_boxes",
+   "kind": "background",
+   "source": "stock",
+   "query": "parcel boxes delivery warehouse",
+   "brief": "kho hàng thương mại điện tử: thùng carton bưu kiện xếp chồng trên băng chuyền; không nhãn, không chữ số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_hands_reading_label",
+   "kind": "background",
+   "source": "draw",
+   "brief": "cận cảnh đôi tay người lớn tuổi cầm chai thủy tinh, xoay xem nhãn sau; chữ trên nhãn mờ, không đọc được"
+  }
+ ]
+}

@@ -1,0 +1,1330 @@
+{
+  "paradox": {
+    "statement": "수입 참깨 관세는 630%나 되는데, 생산과 수입을 합친 참깨 중 국산은 열에 하나꼴입니다",
+    "confirmed": true,
+    "evidence": [
+      "f01",
+      "f02",
+      "f04",
+      "f06",
+      "f07",
+      "f08"
+    ],
+    "note": "Nghịch lý đứng vững: thuế danh nghĩa 630% (관세청 công bố 7/12/2026), nhưng năm 2024 sản xuất trong nước 9천 톤 so với nhập khẩu 8만 2천 톤 (식량과기후 tổng hợp từ 관세청/USDA) -> trong tổng sản xuất+nhập, hàng nội chỉ ~9.9% (tỷ lệ tự tính, không phải 자급률; chưa tính tồn kho, xuất khẩu, bột mè/dầu mè nhập). Lý do: bức tường 630% có nhiều cửa: TRQ vận hành thuế 40% (6.7만 t năm 2022, ~10 lần mức cam kết 6,731 t theo báo 2014), FTA Hàn-Trung miễn thuế 2.4만 t/năm, bột mè rang (깨분) miễn thuế 3.6~4만 t/năm; từ 2026 mè Mỹ và mè/dầu mè Peru về 0%. Lưu ý thước đo: 자급률 các năm từ nhiều nguồn khác nhau (13% năm 2013, 15% năm 2018, 8.2% năm 2020, ~10% năm 2021) - không trộn với 9.9% thành một chuỗi. Sản lượng 2026 tăng lên 1만 2572 t (+16%) nhưng vẫn chỉ hơn 1/6 lượng nhập năm 2024 (hai năm khác nhau)."
+  },
+  "angle_note": "Kể từ chai dầu mè trong bếp: 'thuế 630% mà sao 10 hạt mè có 9 hạt nhập?' Ba bánh răng: (1) bức tường 630% có cửa - TRQ 40%, FTA Trung Quốc 0%, bột mè rang 0%, nay thêm Mỹ/Peru 0%; (2) ruộng mè trong nước teo lại - nông dân già, làm tay, mưa dầm 2020 xóa sổ, diện tích 2000→2026 còn chưa tới một nửa; (3) chênh giá 3~5 lần nên dầu mè hãng lớn dùng bột mè nhập, và kẻ gian 'đổi nhãn' thành 국산. Người 60+ quan tâm vì họ mua dầu mè cả đời, hay mang mè ra 방앗간, mua quà Tết có dầu mè; họ là người tỉnh táo: biết đọc 원재료명 (통참깨/참깨분, 원산지), biết giá 국산 thật phải ở mức nào, không bị bán giá 국산 cho hàng nhập.",
+  "topic_fit": {
+    "scores": {
+      "T1": 1,
+      "T2": 2,
+      "T3": 1,
+      "T4": 1,
+      "T5": 1,
+      "T6": 1,
+      "T7": 1
+    },
+    "angle": "Một vật: chai dầu mè (참기름 한 병). Đổi khung từ 'tưởng là hàng nội mà bị lừa' (T5=0) sang 'người đọc nhãn là người thắng': thuế 630% mà 10 hạt có 9 hạt nhập - vì sao, và dầu mè 100% 국산 통참깨 10㎖당 1,645원 vs dầu bột mè nhập 10㎖당 234원 (~7배) khác nhau ở đâu, kiểm tra 2 dòng trên nhãn để không trả giá 국산 cho mè nhập.",
+    "verdict_quote": "싼 국산 참기름은 안 사요",
+    "why": "Đủ điểm. T3: theo 10㎖, dầu mè 국산 통참깨 1,645원 vs dầu bột mè 234원 (~7배, so sánh của 소비자가 만드는 신문); giá niêm yết thật: chai 200㎖ 국산 통참깨 32,900원 (아시아경제). 4,680원 chỉ là quy đổi 234원×20, nếu dùng phải ghi '환산'. T5: khung 'tự bảo vệ tiền, biết đọc nhãn' chứ không 'bị lừa'. T6: kênh gần đây làm sữa, kim, gạo - chưa có mè."
+  },
+  "facts": [
+    {
+      "id": "f01",
+      "claim": "수입 참깨에는 630%의 고세율이 붙고, 수입권 공매로 받으면 40% 저세율로 들어온다 (관세청 체납자 4명 사례)",
+      "claim_vi": "Mè nhập khẩu chịu thuế 630%; trúng quyền nhập qua đấu giá thì chỉ 40%.",
+      "value": "630",
+      "unit": "%",
+      "as_of": "2026",
+      "source": {
+        "outlet": "아주경제",
+        "title": "관세 체납 1위는 농산물 무역업자 4499억…고액·상습 체납자 명단 공개",
+        "url": "https://www.ajunews.com/view/20261208100839849",
+        "published": "2026-12-08",
+        "quote": "관세청이 공개한 주요 체납 사례를 보면 체납자 4명은 630%의 고세율이 붙는 수입 참깨를 40% 저세율로 들여올 수 있는 ‘수입권 공매’에 이른바 바지사장을 내세워 부정하게 낙찰받았다."
+      },
+      "confidence": "high",
+      "note": "630% là thuế ngoài hạn ngạch; 40% là thuế trong hạn ngạch TRQ."
+    },
+    {
+      "id": "f02",
+      "claim": "2024년 국내 참깨 생산은 9천 톤으로 같은 해 참깨 수입 8만 2천 톤의 9분의 1 수준이다",
+      "claim_vi": "Năm 2024 sản xuất mè trong nước 9 nghìn tấn, chỉ bằng 1/9 lượng nhập 82 nghìn tấn.",
+      "value": "8만 2천",
+      "unit": "톤",
+      "as_of": "2024",
+      "source": {
+        "outlet": "사단법인 식량과기후",
+        "title": "한국 식용유 수급 — 대두유 53%, 원료 사실상 전량 수입",
+        "url": "https://www.foodandclimate.or.kr/2026/07/24/edible-oil-supply/",
+        "published": "2026-07-24",
+        "quote": "2024년 국내 참깨 생산은 9천 톤으로 같은 해 참깨 수입 8만 2천 톤의 9분의 1 수준이다."
+      },
+      "confidence": "medium",
+      "note": "Tổ chức nghiên cứu tổng hợp từ 관세청 수출입무역통계·USDA FAS 서울; nhập khẩu = hạt mè (chưa gồm bột mè rang, dầu mè)."
+    },
+    {
+      "id": "f03",
+      "claim": "생산과 수입을 합친 참깨 중 국산은 열에 하나꼴(약 9.9%, 2024)이다",
+      "claim_vi": "Trong tổng mè (sản xuất + nhập), hàng nội chỉ ~9.9%.",
+      "value": "9.89",
+      "unit": "%",
+      "as_of": "2024",
+      "source": {
+        "outlet": "사단법인 식량과기후",
+        "title": "한국 식용유 수급 — 대두유 53%, 원료 사실상 전량 수입",
+        "url": "https://www.foodandclimate.or.kr/2026/07/24/edible-oil-supply/",
+        "published": "2026-07-24"
+      },
+      "derived": {
+        "from": [
+          "f02"
+        ],
+        "calc": "9000/(9000+82000)*100"
+      },
+      "confidence": "medium",
+      "note": "Tỷ lệ tự tính 9,000/(9,000+82,000), không phải 자급률 chính thức; bỏ qua tồn kho, xuất khẩu, và bột mè rang (깨분)/dầu mè nhập (nếu tính thì tỷ lệ nhập còn cao hơn). Không gọi là 자급률, không đặt chung chuỗi với 13% (2013), 15% (2018), 8.2% (2020), 10% (2021)."
+    },
+    {
+      "id": "f04",
+      "claim": "참깨 열에 아홉(약 90%)은 수입이다",
+      "claim_vi": "Khoảng 90% mè là hàng nhập.",
+      "value": "90.1",
+      "unit": "%",
+      "as_of": "2024",
+      "source": {
+        "outlet": "사단법인 식량과기후",
+        "title": "한국 식용유 수급 — 대두유 53%, 원료 사실상 전량 수입",
+        "url": "https://www.foodandclimate.or.kr/2026/07/24/edible-oil-supply/",
+        "published": "2026-07-24"
+      },
+      "derived": {
+        "from": [
+          "f02"
+        ],
+        "calc": "82000/(9000+82000)*100"
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "f05",
+      "claim": "참깨 관세는 630%지만 aT 추천을 받아 수입하면 40%로 내려간다",
+      "claim_vi": "Thuế mè 630% nhưng nhập qua đề cử của aT thì còn 40%.",
+      "value": "40",
+      "unit": "%",
+      "as_of": "2022",
+      "source": {
+        "outlet": "문화일보",
+        "title": "‘참깨’ 수입상이 4483억원 관세 체납… 개인 중 최고액",
+        "url": "https://www.munhwa.com/article/11335083",
+        "published": "2022-12-23",
+        "quote": "참깨의 관세는 630%에 달하는데 농림축산식품부로부터 위탁을 받은 한국농수산식품유통공사(aT)의 추천을 받아 수입하는 경우 40%로 내려간다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f06",
+      "claim": "정부의 40% 관세 참깨 TRQ 운용 물량은 2020년 5만4000톤, 2021년 6만4000톤, 2022년 6만7000톤으로 늘었다",
+      "claim_vi": "Lượng TRQ vận hành (kế hoạch) thuế 40%: 54 nghìn t (2020) → 64 nghìn t (2021) → 67 nghìn t (2022).",
+      "value": "6만7000",
+      "unit": "톤",
+      "as_of": "2022",
+      "source": {
+        "outlet": "한국농어민신문",
+        "title": "‘물가관리’ 덫에 걸린 참깨…산지 생산기반 또 흔든다",
+        "url": "https://www.agrinet.co.kr/news/curationView.html?idxno=311457",
+        "published": "2022-08-05",
+        "quote": "40% 관세가 적용되는 참깨 TRQ 물량은 코로나 국면에서 증가 추세다. 2020년 5만4000톤, 2021년 6만4000톤, 올해 6만7000톤으로 몸집을 키우고 있다."
+      },
+      "confidence": "high",
+      "note": "Lượng TRQ vận hành (kế hoạch) của chính phủ, không phải lượng nhập thực tế. Luôn nói 'TRQ 운용 물량' kèm năm."
+    },
+    {
+      "id": "f07",
+      "claim": "한중FTA로 매년 무관세 참깨 2만4000톤이 들어온다",
+      "claim_vi": "FTA Hàn-Trung: mỗi năm 24 nghìn tấn mè Trung Quốc vào miễn thuế.",
+      "value": "2만4000",
+      "unit": "톤",
+      "as_of": "2022",
+      "source": {
+        "outlet": "한국농어민신문",
+        "title": "‘물가관리’ 덫에 걸린 참깨…산지 생산기반 또 흔든다",
+        "url": "https://www.agrinet.co.kr/news/curationView.html?idxno=311457",
+        "published": "2022-08-05",
+        "quote": "한중FTA 발효로 인해 매년 수입하는 무관세 참깨 물량 2만4000톤이 있고, ‘참깨’ 품목은 아니지만 참기름에 쓰이는 가공품인 ‘볶음참깨분말’(깨분)의 무관세 물량도 매년 3만6000~4만톤이나 된다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f08",
+      "claim": "참기름에 쓰이는 볶음참깨분말(깨분)도 매년 3만6000~4만톤이 무관세로 들어온다",
+      "claim_vi": "Bột mè rang dùng ép dầu: 36~40 nghìn tấn/năm vào miễn thuế.",
+      "value": "3만6000",
+      "unit": "톤",
+      "as_of": "2022",
+      "source": {
+        "outlet": "한국농어민신문",
+        "title": "‘물가관리’ 덫에 걸린 참깨…산지 생산기반 또 흔든다",
+        "url": "https://www.agrinet.co.kr/news/curationView.html?idxno=311457",
+        "published": "2022-08-05",
+        "quote": "한중FTA 발효로 인해 매년 수입하는 무관세 참깨 물량 2만4000톤이 있고, ‘참깨’ 품목은 아니지만 참기름에 쓰이는 가공품인 ‘볶음참깨분말’(깨분)의 무관세 물량도 매년 3만6000~4만톤이나 된다."
+      },
+      "confidence": "high",
+      "note": "깨분 không nằm trong số nhập 'hạt mè' ở f02 -> phần nhập thực tế cho dầu mè còn lớn hơn."
+    },
+    {
+      "id": "f09",
+      "claim": "깨분은 수입 참깨보다 1.5~2배 싸서 대기업 참기름의 주원료가 되고 있다",
+      "claim_vi": "Bột mè rang rẻ hơn mè nhập 1.5~2 lần nên là nguyên liệu chính của dầu mè hãng lớn.",
+      "value": "1.5",
+      "unit": "배",
+      "as_of": "2022",
+      "source": {
+        "outlet": "한국농어민신문",
+        "title": "‘물가관리’ 덫에 걸린 참깨…산지 생산기반 또 흔든다",
+        "url": "https://www.agrinet.co.kr/news/curationView.html?idxno=311457",
+        "published": "2022-08-05",
+        "quote": "이 깨분은 수입 참깨보다 가격이 1.5~2배 저렴해 대기업들이 만드는 참기름 제품의 주원료가 되고 있다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f10",
+      "claim": "2018년 판매액 기준 오뚜기(513억원)·CJ제일제당(387억원)·사조해표(85억원)가 참기름 소매시장의 85%를 차지했다",
+      "claim_vi": "Năm 2018 ba hãng lớn chiếm 85% thị trường bán lẻ dầu mè.",
+      "value": "85",
+      "unit": "%",
+      "as_of": "2018",
+      "source": {
+        "outlet": "한국농어민신문",
+        "title": "‘물가관리’ 덫에 걸린 참깨…산지 생산기반 또 흔든다",
+        "url": "https://www.agrinet.co.kr/news/curationView.html?idxno=311457",
+        "published": "2022-08-05",
+        "quote": "2018년 판매액 기준 오뚜기(513억원)와 CJ제일제당(387억원), 사조해표(85억원)가 85% 점유율을 보이고 있다."
+      },
+      "confidence": "medium",
+      "note": "Số cũ (2018), chỉ kênh bán lẻ."
+    },
+    {
+      "id": "f11",
+      "claim": "깨분 수입가는 ㎏당 3000원대, 인도·나이지리아 참깨는 ㎏당 5000원, 중국산 참깨는 ㎏당 7600원 정도다",
+      "claim_vi": "Giá nhập: bột mè ~3,000원/kg; mè Ấn Độ/Nigeria 5,000원; mè Trung Quốc ~7,600원.",
+      "value": "7600",
+      "unit": "원/kg",
+      "as_of": "2022",
+      "source": {
+        "outlet": "한국농어민신문",
+        "title": "‘물가관리’ 덫에 걸린 참깨…산지 생산기반 또 흔든다",
+        "url": "https://www.agrinet.co.kr/news/curationView.html?idxno=311457",
+        "published": "2022-08-05",
+        "quote": "참깨 수입 및 유통 업계의 복수 관계자에 따르면 깨분의 수입 가격은 ㎏당 3000원대 수준이다. 반면 인도·나이지리아 참깨는 ㎏당 5000원, 중국산 참깨는 ㎏당 7600원 정도로 차이가 분명하다."
+      },
+      "confidence": "medium",
+      "note": "Giá nhập/bán buôn theo người trong ngành (2022), không phải giá bán lẻ."
+    },
+    {
+      "id": "f12",
+      "claim": "산지 국산 참깨는 참기름 업체와 ㎏당 2만5000~2만8000원에 거래될 전망으로, 2019년 1만4000원의 2배가량이다",
+      "claim_vi": "Mè nội tại ruộng (2022) bán cho xưởng dầu 25~28 nghìn원/kg, gấp đôi 2019 (14 nghìn).",
+      "value": "2만5000",
+      "unit": "원/kg",
+      "as_of": "2022",
+      "source": {
+        "outlet": "한국농어민신문",
+        "title": "‘물가관리’ 덫에 걸린 참깨…산지 생산기반 또 흔든다",
+        "url": "https://www.agrinet.co.kr/news/curationView.html?idxno=311457",
+        "published": "2022-08-05",
+        "quote": "8월 수확이 한참 진행되고 있는 산지 참깨 농가에 따르면 참기름 업체와 거래하는 가격은 ㎏당 2만5000~2만8000원 정도로 예상하고 있는데, 2019년 1만4000원에 비해 2배가량 높다."
+      },
+      "confidence": "medium",
+      "note": "Giá tại ruộng (산지) dự kiến, không phải bán lẻ."
+    },
+    {
+      "id": "f13",
+      "claim": "2022년 산지가 기준, 국산 참깨(㎏당 2만5000원 예상)는 업계가 말한 중국산 수입가(㎏당 7600원)의 약 3.3배로, 수입산과는 대략 3~5배 차이다",
+      "claim_vi": "Theo giá tại ruộng năm 2022: mè nội ~3.3 lần giá nhập mè Trung Quốc; với mè nhập nói chung chênh khoảng 3~5 lần.",
+      "value": "3.29",
+      "unit": "배",
+      "as_of": "2022",
+      "source": {
+        "outlet": "한국농어민신문",
+        "title": "‘물가관리’ 덫에 걸린 참깨…산지 생산기반 또 흔든다",
+        "url": "https://www.agrinet.co.kr/news/curationView.html?idxno=311457",
+        "published": "2022-08-05"
+      },
+      "derived": {
+        "from": [
+          "f11",
+          "f12"
+        ],
+        "calc": "25000/7600"
+      },
+      "confidence": "medium",
+      "note": "Chia giá tại ruộng dự kiến 2022 (25,000~28,000원/kg) cho giá nhập do người trong ngành nói (7,600 và 5,000원/kg) - hai khâu chuỗi cung ứng khác nhau. Chỉ dùng như cỡ chênh lệch thô, ghi năm: '2022년 산지가 기준 대략 3~5배'; không trình bày như chênh lệch giá bán lẻ hiện nay."
+    },
+    {
+      "id": "f14",
+      "claim": "국산 참깨는 인도·나이지리아산(㎏당 5000원)의 약 5배다",
+      "claim_vi": "Mè nội gấp ~5 lần mè Ấn Độ/Nigeria.",
+      "value": "5",
+      "unit": "배",
+      "as_of": "2022",
+      "source": {
+        "outlet": "한국농어민신문",
+        "title": "‘물가관리’ 덫에 걸린 참깨…산지 생산기반 또 흔든다",
+        "url": "https://www.agrinet.co.kr/news/curationView.html?idxno=311457",
+        "published": "2022-08-05"
+      },
+      "derived": {
+        "from": [
+          "f11",
+          "f12"
+        ],
+        "calc": "25000/5000"
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "f15",
+      "claim": "2021년 국내 참깨 생산량은 1만톤 정도로, 자급률은 과거 15%에서 10%로 떨어졌다",
+      "claim_vi": "2021 sản lượng ~10 nghìn tấn, tự cấp giảm từ 15% xuống 10%.",
+      "value": "10",
+      "unit": "%",
+      "as_of": "2021",
+      "source": {
+        "outlet": "한국농어민신문",
+        "title": "‘물가관리’ 덫에 걸린 참깨…산지 생산기반 또 흔든다",
+        "url": "https://www.agrinet.co.kr/news/curationView.html?idxno=311457",
+        "published": "2022-08-05",
+        "quote": "2021년 국내 참깨 생산량은 1만톤 정도로, 자급률은 과거 15%에서 10%로 하락한 상황이다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f16",
+      "claim": "자급률을 15% 정도로 유지하다 2020년 50일 넘게 이어진 장마로 생산 기반이 크게 무너졌다",
+      "claim_vi": "Mùa mưa dầm hơn 50 ngày năm 2020 đánh sập nền sản xuất mè.",
+      "value": "50",
+      "unit": "일",
+      "as_of": "2020",
+      "source": {
+        "outlet": "한국농어민신문",
+        "title": "‘물가관리’ 덫에 걸린 참깨…산지 생산기반 또 흔든다",
+        "url": "https://www.agrinet.co.kr/news/curationView.html?idxno=311457",
+        "published": "2022-08-05",
+        "quote": "국내 자급률을 15% 정도로 유지해 왔다가 2020년 50일 넘게 지속된 장마 피해로 인해 생산 기반이 크게 무너진 이후 2021년, 2022년 국내 생산량이 조금씩 회복되는 단계"
+      },
+      "confidence": "high",
+      "note": "Lời 농업연구사 국립식량과학원."
+    },
+    {
+      "id": "f17",
+      "claim": "국내 참깨는 고령농·소농이 대부분이고 기계화율이 낮으며 전업농이 없어 자급 기반 유지가 힘들다",
+      "claim_vi": "Nông dân trồng mè chủ yếu là người già, hộ nhỏ, cơ giới hóa thấp, không có hộ chuyên canh.",
+      "value": "",
+      "unit": "",
+      "as_of": "2022",
+      "source": {
+        "outlet": "한국농어민신문",
+        "title": "‘물가관리’ 덫에 걸린 참깨…산지 생산기반 또 흔든다",
+        "url": "https://www.agrinet.co.kr/news/curationView.html?idxno=311457",
+        "published": "2022-08-05",
+        "quote": "대부분 고령농과 소농이 많다는 점, 기계화율이 굉장히 저조하다는 점, 전업농이 없고 복합영농 형태에다 이모작으로 많이 심는다는 점 등으로 자급 기반을 유지하기가 굉장히 힘든 상황"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f18",
+      "claim": "참깨 재배면적은 2000년 4만4,300ha에서 2012년 2만5,100ha로 줄었다",
+      "claim_vi": "Diện tích mè: 44,300ha (2000) → 25,100ha (2012).",
+      "value": "4만4,300",
+      "unit": "ha",
+      "as_of": "2012",
+      "source": {
+        "outlet": "한국농정신문",
+        "title": "aT, 참깨 수입국 늘려",
+        "url": "http://www.ikpnews.net/news/articleView.html?idxno=20424",
+        "published": "2014-01-26",
+        "quote": "2000년 참깨 재배면적은 4만4,300ha였지만 2012년엔 2만5,100ha로 줄었다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f19",
+      "claim": "2025년 참깨 생산량은 1만 1천톤으로 전년보다 20.4% 늘었다",
+      "claim_vi": "2025: sản lượng mè 11 nghìn tấn, +20.4%.",
+      "value": "20.4",
+      "unit": "%",
+      "as_of": "2025",
+      "source": {
+        "outlet": "국가데이터처",
+        "title": "2025년 재배면적(확정) 및 농작물생산량조사 결과 -고추,참깨,고랭지감자-",
+        "url": "https://mods.go.kr/board.es?act=view&bid=228&list_no=439388&mid=a10301010000",
+        "published": "2025-11-21",
+        "quote": "참깨 생산량은 1만 1천톤으로 전년보다 20.4% 증가"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f20",
+      "claim": "2026년 참깨 생산량은 1만3000톤으로 16.0% 늘었고, 전략작물직불제 영향으로 재배면적은 2만1422㏊로 11.0% 증가했다",
+      "claim_vi": "2026: sản lượng 13 nghìn tấn (+16%), diện tích 21,422ha (+11%) nhờ trợ cấp cây trồng chiến lược.",
+      "value": "1만3000",
+      "unit": "톤",
+      "as_of": "2026",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "양호한 기상여건에 올해 고추 생산량 3.1% 증가…참깨·고랭지감자도 늘어",
+        "url": "https://www.fnnews.com/news/202611200933514088",
+        "published": "2026-11-20",
+        "quote": "참깨 생산량은 1만3000톤으로 전년 대비 16.0% 늘었다. 전략작물직불제 등 농업정책의 영향으로 재배면적이 2만1422㏊로 11.0% 증가했다."
+      },
+      "confidence": "high",
+      "note": "국가데이터처 '2026년 고추, 참깨, 고랭지감자 생산량조사'."
+    },
+    {
+      "id": "f21",
+      "claim": "전국 참깨 생산량은 1만 835톤에서 1만 2572톤으로 16.0% 늘었다",
+      "claim_vi": "Sản lượng chính xác: 10,835 t (2025) → 12,572 t (2026).",
+      "value": "1만 2572",
+      "unit": "톤",
+      "as_of": "2026",
+      "source": {
+        "outlet": "경남매일",
+        "title": "가뭄·폭염에 경남 고추·참깨 생산 급감",
+        "url": "https://www.gnmaeil.com/news/articleView.html?idxno=599197",
+        "published": "2026-11-22",
+        "quote": "전국 참깨 생산량은 같은 기간 1만 835톤에서 1만 2572톤으로 16.0% 증가했다."
+      },
+      "confidence": "high",
+      "note": "Bài 경남매일 duyệt 22/11/2026."
+    },
+    {
+      "id": "f22",
+      "claim": "2026년 재배면적은 2000년의 약 48%, 절반에도 못 미친다",
+      "claim_vi": "Diện tích 2026 chỉ bằng ~48% năm 2000.",
+      "value": "48.4",
+      "unit": "%",
+      "as_of": "2026",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "양호한 기상여건에 올해 고추 생산량 3.1% 증가…참깨·고랭지감자도 늘어",
+        "url": "https://www.fnnews.com/news/202611200933514088",
+        "published": "2026-11-20"
+      },
+      "derived": {
+        "from": [
+          "f18",
+          "f20"
+        ],
+        "calc": "21422/44300*100"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f23",
+      "claim": "올해(2026) 국산 생산량 1만 2572톤은 재작년(2024년) 수입량 8만 2천 톤의 6분의 1에도 못 미친다",
+      "claim_vi": "Sản lượng nội 2026 còn chưa tới 1/6 lượng nhập năm 2024 (hai năm khác nhau).",
+      "value": "6.52",
+      "unit": "배",
+      "as_of": "2026",
+      "source": {
+        "outlet": "경남매일",
+        "title": "가뭄·폭염에 경남 고추·참깨 생산 급감",
+        "url": "https://www.gnmaeil.com/news/articleView.html?idxno=599197",
+        "published": "2026-11-22"
+      },
+      "derived": {
+        "from": [
+          "f02",
+          "f21"
+        ],
+        "calc": "82000/12572"
+      },
+      "confidence": "medium",
+      "note": "Tỷ lệ tự tính, so hai năm khác nhau (sản xuất 2026 vs nhập 2024) vì chưa có số nhập 2026. Giữ hedge trên màn hình và lời đọc: '올해 생산량도 재작년 수입량의 6분의 1에도 못 미친다'; không nói như tỷ lệ cùng năm."
+    },
+    {
+      "id": "f24",
+      "claim": "2025년 1∼5월 미국산 참깨 1460.8t은 중국(1만4753.4t)·인도(4648t)·부르키나파소(1800t)에 이은 네번째 규모였다",
+      "claim_vi": "5 tháng đầu 2025: Trung Quốc vẫn là nguồn mè nhập số 1 (14,753t), Mỹ đã lên thứ 4.",
+      "value": "1만4753.4",
+      "unit": "t",
+      "as_of": "2025",
+      "source": {
+        "outlet": "농민신문",
+        "title": "‘미국산 참깨’ 내년 관세 없어지는데…안전성 관리는 ‘미비’",
+        "url": "https://www.nongmin.com/article/20250704500682",
+        "published": "2025-07-06",
+        "quote": "올해는 1∼5월에만 1460.8t이 수입되며 급증세를 보이고 있다. 이는 중국(1만4753.4t)·인도(4648t)·부르키나파소(1800t)에 이은 네번째 규모다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f25",
+      "claim": "미국산 참깨 관세는 2012년부터 단계적으로 내려 15년차인 2026년 무관세가 됐다",
+      "claim_vi": "Mè Mỹ: thuế giảm dần từ 2012, về 0% năm 2026.",
+      "value": "2026",
+      "unit": "년",
+      "as_of": "2026",
+      "source": {
+        "outlet": "농민신문",
+        "title": "‘미국산 참깨’ 내년 관세 없어지는데…안전성 관리는 ‘미비’",
+        "url": "https://www.nongmin.com/article/20250704500682",
+        "published": "2025-07-06",
+        "quote": "미국산 참깨는 한·미 FTA가 발효된 2012년부터 관세가 단계적으로 철폐되다 15년차인 2026년 무관세로 전환된다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f26",
+      "claim": "미국산 참깨는 2026∼2029년 7121t 세이프가드 쿼터가 유지되다 2030년 폐지된다",
+      "claim_vi": "Hạn ngạch tự vệ cho mè Mỹ 7,121t/năm đến 2029, bỏ năm 2030.",
+      "value": "7121",
+      "unit": "t",
+      "as_of": "2026",
+      "source": {
+        "outlet": "농민신문",
+        "title": "‘미국산 참깨’ 내년 관세 없어지는데…안전성 관리는 ‘미비’",
+        "url": "https://www.nongmin.com/article/20250704500682",
+        "published": "2025-07-06",
+        "quote": "ASG 쿼터는 2026∼2029년 7121t으로 유지되다 2030년 폐지돼 국내 농가 보호막이 완전히 걷힌다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f27",
+      "claim": "미국산 참깨 수입가는 ㎏당 1.8달러로, 42% 관세를 붙여도 중국산(2.4달러)과 큰 차이가 없다",
+      "claim_vi": "Mè Mỹ 1.8 USD/kg, kể cả thuế 42% vẫn ngang mè Trung Quốc 2.4 USD.",
+      "value": "2.4",
+      "unit": "달러/kg",
+      "as_of": "2025",
+      "source": {
+        "outlet": "농민신문",
+        "title": "‘미국산 참깨’ 내년 관세 없어지는데…안전성 관리는 ‘미비’",
+        "url": "https://www.nongmin.com/article/20250704500682",
+        "published": "2025-07-06",
+        "quote": "수입가격은 1㎏당 평균 1.8달러로 추정된다. 42%의 관세를 적용하더라도 중국산(2.4달러)과 큰 차이를 보이지 않아 수입이 늘어난 것으로 파악된다."
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "f28",
+      "claim": "미국산 참깨에서 국내 허용기준(0.05㎎/㎏)의 19배인 글리포세이트(0.934㎎/㎏)가 검출됐다",
+      "claim_vi": "Mẫu mè Mỹ có glyphosate gấp 19 lần ngưỡng cho phép của Hàn Quốc.",
+      "value": "19",
+      "unit": "배",
+      "as_of": "2025",
+      "source": {
+        "outlet": "농민신문",
+        "title": "‘미국산 참깨’ 내년 관세 없어지는데…안전성 관리는 ‘미비’",
+        "url": "https://www.nongmin.com/article/20250704500682",
+        "published": "2025-07-06",
+        "quote": "본지가 최근 한 전문 분석기관에 미국산 참깨에 대한 글리포세이트 잔류농약검사를 의뢰한 결과 국내 허용기준(0.05㎎/㎏)의 19배에 달하는 수치(0.934㎎/㎏)가 나왔다."
+      },
+      "confidence": "medium",
+      "note": "Mẫu do báo tự gửi kiểm, không phải kết quả kiểm dịch chính thức; cùng bài có chuyên gia nói glyphosate độc tính thấp (ADI 0.8㎎/㎏)."
+    },
+    {
+      "id": "f29",
+      "claim": "페루산 참깨·참기름은 630%이던 관세가 단계적으로 철폐돼 이행 16년차인 2026년부터 무관세다",
+      "claim_vi": "Mè và dầu mè Peru: từ 630% về 0% từ năm 2026.",
+      "value": "2026",
+      "unit": "년",
+      "as_of": "2026",
+      "source": {
+        "outlet": "농민신문(다음 뉴스)",
+        "title": "‘무관세’ 페루산 둔갑 농산물 또 밀려들라",
+        "url": "https://v.daum.net/v/4iLTGWSrgN",
+        "published": "2025-12-26",
+        "quote": "페루산 참깨·참기름은 FTA 발효 이후 630%이던 관세가 단계적으로 철폐돼 이행 16년차가 되는 2026년부터 무관세로 전환된다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f30",
+      "claim": "참기름은 다른 나라 참깨를 원료로 써도 페루에서 짜면 페루산으로 인정된다",
+      "claim_vi": "Dầu mè ép ở Peru từ mè nước khác vẫn được tính là hàng Peru (lỗ hổng xuất xứ).",
+      "value": "",
+      "unit": "",
+      "as_of": "2026",
+      "source": {
+        "outlet": "농민신문(다음 뉴스)",
+        "title": "‘무관세’ 페루산 둔갑 농산물 또 밀려들라",
+        "url": "https://v.daum.net/v/4iLTGWSrgN",
+        "published": "2025-12-26",
+        "quote": "참깨는 페루산으로 인정받으려면 ‘완전생산기준’을 충족해야 하지만 참기름은 타 국가의 참깨를 원료로 하더라도 페루에서 생산하면 페루산으로 인정받을 수 있다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f31",
+      "claim": "앞서 무관세 페루산 녹두는 12개 업체 1267t이 원산지 위조로 판정돼 182억원이 추징됐다",
+      "claim_vi": "Tiền lệ: đậu xanh 'Peru' giả xuất xứ 1,267t, truy thu 18.2 tỷ원.",
+      "value": "182",
+      "unit": "억원",
+      "as_of": "2021",
+      "source": {
+        "outlet": "농민신문(다음 뉴스)",
+        "title": "‘무관세’ 페루산 둔갑 농산물 또 밀려들라",
+        "url": "https://v.daum.net/v/4iLTGWSrgN",
+        "published": "2025-12-26",
+        "quote": "관세청은 12개 업체가 수입한 물량 1267t이 원산지를 위조한 것으로 판단, 182억원의 관세를 추징했다."
+      },
+      "confidence": "high",
+      "note": "2021 là năm nhập lô đậu xanh; bài không nêu năm truy thu. Nghi ngờ 6549t nhưng chỉ 1267t bị xác định giả xuất xứ và truy thu."
+    },
+    {
+      "id": "f32",
+      "claim": "2025년 페루산 참깨는 660t이 수입됐다",
+      "claim_vi": "Năm 2025 nhập 660t mè Peru.",
+      "value": "660",
+      "unit": "t",
+      "as_of": "2025",
+      "source": {
+        "outlet": "농민신문(다음 뉴스)",
+        "title": "‘무관세’ 페루산 둔갑 농산물 또 밀려들라",
+        "url": "https://v.daum.net/v/4iLTGWSrgN",
+        "published": "2025-12-26",
+        "quote": "올해 페루산 참깨는 660t이 수입됐다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f33",
+      "claim": "참깨 수입권 공매를 부정 낙찰받은 체납자들은 추징된 관세 9733억원을 내지 않았다",
+      "claim_vi": "Nhóm gian lận quyền nhập mè 40% không nộp 973.3 tỷ원 thuế bị truy thu.",
+      "value": "9733",
+      "unit": "억원",
+      "as_of": "2026",
+      "source": {
+        "outlet": "아주경제",
+        "title": "관세 체납 1위는 농산물 무역업자 4499억…고액·상습 체납자 명단 공개",
+        "url": "https://www.ajunews.com/view/20261208100839849",
+        "published": "2026-12-08",
+        "quote": "이들은 저세율로 통관해 관세를 회피했다가 추징된 9733억원을 내지 않았다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f34",
+      "claim": "2026년 관세 개인 체납액 1위는 4499억원을 체납한 농산물 무역업자였다",
+      "claim_vi": "Người nợ thuế hải quan lớn nhất 2026 là thương nhân nông sản: 449.9 tỷ원.",
+      "value": "4499",
+      "unit": "억원",
+      "as_of": "2026",
+      "source": {
+        "outlet": "아주경제",
+        "title": "관세 체납 1위는 농산물 무역업자 4499억…고액·상습 체납자 명단 공개",
+        "url": "https://www.ajunews.com/view/20261208100839849",
+        "published": "2026-12-08",
+        "quote": "개인 체납액 1위는 4499억원을 체납한 농산물 무역업자였다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f35",
+      "claim": "관세 체납액 가운데 농축수산물이 1조2019억원으로 전체의 79%였다",
+      "claim_vi": "79% tiền nợ thuế hải quan là nông thủy sản.",
+      "value": "79",
+      "unit": "%",
+      "as_of": "2026",
+      "source": {
+        "outlet": "아주경제",
+        "title": "관세 체납 1위는 농산물 무역업자 4499억…고액·상습 체납자 명단 공개",
+        "url": "https://www.ajunews.com/view/20261208100839849",
+        "published": "2026-12-08",
+        "quote": "품목별로도 농축수산물 체납액이 1조2019억원으로 전체의 79%였다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f36",
+      "claim": "10㎖당 가장 비싼 참기름은 '백설 100% 국산 통참깨 참기름'(1645원)이다",
+      "claim_vi": "Dầu mè đắt nhất: loại 100% mè nội nguyên hạt, 1,645원/10㎖.",
+      "value": "1645",
+      "unit": "원/10㎖",
+      "as_of": "2026",
+      "source": {
+        "outlet": "소비자가 만드는 신문",
+        "title": "\"국산 통참깨냐, 수입산 가루냐\" 참기름 가격 무려 7배 차이...CJ제일제당 10㎖당 1645원, 사조대림 234원",
+        "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=757523",
+        "published": "2026-06-22",
+        "quote": "10㎖당 가격으로 환산했을 때 가장 비싼 제품은 CJ제일제당 '백설 100% 국산 통참깨 참기름(1645원)'이다."
+      },
+      "confidence": "high",
+      "note": "Giá bán lẻ quy đổi 10㎖."
+    },
+    {
+      "id": "f37",
+      "claim": "볶음참깨가루 100%로 만든 '해표 고소한 참기름'은 10㎖당 234원으로 가장 쌌다",
+      "claim_vi": "Dầu mè rẻ nhất làm từ 100% bột mè rang: 234원/10㎖.",
+      "value": "234",
+      "unit": "원/10㎖",
+      "as_of": "2026",
+      "source": {
+        "outlet": "소비자가 만드는 신문",
+        "title": "\"국산 통참깨냐, 수입산 가루냐\" 참기름 가격 무려 7배 차이...CJ제일제당 10㎖당 1645원, 사조대림 234원",
+        "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=757523",
+        "published": "2026-06-22",
+        "quote": "반면 볶음참깨가루 100%를 사용한 사조대림 '해표 고소한 참기름'은 10㎖당 가격이 234원으로 가장 저렴했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f38",
+      "claim": "시중 참기름 대부분은 수입산 통참깨나 수입산 참깨분을 쓴다",
+      "claim_vi": "Phần lớn dầu mè bán trên thị trường dùng mè hạt hoặc bột mè nhập khẩu.",
+      "value": "",
+      "unit": "",
+      "as_of": "2026",
+      "source": {
+        "outlet": "소비자가 만드는 신문",
+        "title": "\"국산 통참깨냐, 수입산 가루냐\" 참기름 가격 무려 7배 차이...CJ제일제당 10㎖당 1645원, 사조대림 234원",
+        "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=757523",
+        "published": "2026-06-22",
+        "quote": "시중에 판매되는 대부분의 참기름이 수입산 통참깨나 수입산 참깨분을 사용하는 것과 달리 해당 제품들은 국산 참깨를 사용하다 보니 가격이 상대적으로 높게 형성된 것으로 풀이된다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f39",
+      "claim": "같은 참기름이라도 10㎖ 값이 약 7배 차이 난다",
+      "claim_vi": "Giá 10㎖ chênh ~7 lần.",
+      "value": "7.03",
+      "unit": "배",
+      "as_of": "2026",
+      "source": {
+        "outlet": "소비자가 만드는 신문",
+        "title": "\"국산 통참깨냐, 수입산 가루냐\" 참기름 가격 무려 7배 차이...CJ제일제당 10㎖당 1645원, 사조대림 234원",
+        "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=757523",
+        "published": "2026-06-22"
+      },
+      "derived": {
+        "from": [
+          "f36",
+          "f37"
+        ],
+        "calc": "1645/234"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f40",
+      "claim": "'백설 100% 국산 통참깨 참기름' 200㎖ 한 병은 3만2900원에 팔리고 있다",
+      "claim_vi": "Chai 200㎖ dầu mè 100% mè nội: 32,900원.",
+      "value": "3만2900",
+      "unit": "원",
+      "as_of": "2026",
+      "source": {
+        "outlet": "아시아경제",
+        "title": "젠슨 황도 반한 'K고소함'…참기름의 모든 것[맛잘알X파일]",
+        "url": "https://view.asiae.co.kr/article/2026062515415028267",
+        "published": "2026-06-28",
+        "quote": "6개 제품 중 가장 가격대가 높은 '백설 100% 국산 통참깨 참기름'은 국산 통참깨를 100% 사용한 제품으로, 200㎖ 용량 제품이 현재 3만2900원에 판매 중입니다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f41",
+      "claim": "10㎖당 234원 기준으로 200㎖를 환산하면 약 4,680원이다(실제 판매가가 아닌 환산값)",
+      "claim_vi": "Quy đổi (không phải giá niêm yết): theo 234원/10㎖, 200㎖ tương đương ~4,680원.",
+      "value": "4680",
+      "unit": "원",
+      "as_of": "2026",
+      "source": {
+        "outlet": "소비자가 만드는 신문",
+        "title": "\"국산 통참깨냐, 수입산 가루냐\" 참기름 가격 무려 7배 차이...CJ제일제당 10㎖당 1645원, 사조대림 234원",
+        "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=757523",
+        "published": "2026-06-22"
+      },
+      "derived": {
+        "from": [
+          "f37",
+          "f40"
+        ],
+        "calc": "234*200/10"
+      },
+      "confidence": "medium",
+      "note": "Chỉ là quy đổi 234원/10㎖ × 20; nguồn không có chai 200㎖ giá 4,680원. Trên màn hình/lời đọc phải ghi '10㎖당 234원 기준 200㎖ 환산 약 4,680원', không đặt như bảng giá cạnh 32,900원 (giá niêm yết thật). Ưu tiên so theo 10㎖: 1,645원 vs 234원 (~7배) - so sánh của chính nguồn."
+    },
+    {
+      "id": "f42",
+      "claim": "오뚜기·CJ제일제당 6개 제품 중 2개는 참깨가루, 4개는 통참깨로 만들었고, 국산 통참깨 제품을 뺀 5개는 외국산 원재료였다",
+      "claim_vi": "6 sản phẩm của 2 hãng lớn: 5 dùng nguyên liệu ngoại.",
+      "value": "5",
+      "unit": "개",
+      "as_of": "2026",
+      "source": {
+        "outlet": "아시아경제",
+        "title": "젠슨 황도 반한 'K고소함'…참기름의 모든 것[맛잘알X파일]",
+        "url": "https://view.asiae.co.kr/article/2026062515415028267",
+        "published": "2026-06-28",
+        "quote": "28일 식품 업계에 따르면 오뚜기와 CJ제일제당 2개 사의 6개 제품 중 2개는 참깨가루(참깨분), 4개 제품은 통참깨로 제조됐습니다. 두 원재료를 섞은 제품은 없었으며, '백설 100% 국산 통참깨참기름'을 제외한 5개 제품은 외국산 원재료를 사용했습니다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f43",
+      "claim": "충주의 한 업체는 중국·인도산 참깨 60톤으로 짠 참기름을 국내산으로 속여 팔다 구속됐다",
+      "claim_vi": "Vụ Chungju: 60 tấn mè Trung/Ấn ép dầu rồi ghi là hàng nội; chủ bị bắt.",
+      "value": "60",
+      "unit": "톤",
+      "as_of": "2021",
+      "source": {
+        "outlet": "이투데이",
+        "title": "명인이 만들었다던 참기름, 알고 보니 중국산…판매한 홈쇼핑 “환불”",
+        "url": "https://www.etoday.co.kr/news/view/2086751",
+        "published": "2021-12-14",
+        "quote": "충북 충주 소재의 농업회사법인 대표 A 씨는 지난해 1월부터 올해 5월까지 중국과 인도에서 수입한 참깨 60톤으로 만든 참기름을 국내산으로 속여 판매한 것으로 드러나 최근 구속됐다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f44",
+      "claim": "이 업체는 장관 표창을 받은 곳이었고, 대표는 스스로 '참기름 명인'이라 소개했으며, 매출은 16억 원에 달했다",
+      "claim_vi": "Công ty từng nhận bằng khen bộ trưởng; chủ tự xưng 'danh nhân dầu mè' (không phải danh hiệu chính thức); doanh thu 1.6 tỷ원.",
+      "value": "16",
+      "unit": "억원",
+      "as_of": "2021",
+      "source": {
+        "outlet": "이투데이",
+        "title": "명인이 만들었다던 참기름, 알고 보니 중국산…판매한 홈쇼핑 “환불”",
+        "url": "https://www.etoday.co.kr/news/view/2086751",
+        "published": "2021-12-14",
+        "quote": "농관원이 밝힌 해당 업체의 매출은 16억 원에 달하는 것으로 알려졌다."
+      },
+      "confidence": "medium",
+      "note": "16억 원 là 매출 theo 농관원 (이투데이). 뉴시스 (f46) nói 60t mè nhập được ép thành khoảng 19억 원 dầu mè (quy mô sản xuất, không phải doanh thu) - hai con số đo khác nhau; video dùng 16억 và ghi nguồn 이투데이/농관원. Bằng khen bộ trưởng cấp cho công ty (공로: 국산 농산물 고부가가치 상품화); 'A씨는 자신을 참기름 명인으로 소개' - danh hiệu tự xưng."
+    },
+    {
+      "id": "f45",
+      "claim": "수입 참깨로 만든 참기름은 '위해 식품'이 아니라 회수 조치가 어렵다",
+      "claim_vi": "Dầu mè làm từ mè nhập không bị coi là thực phẩm độc hại nên không thu hồi được, chỉ hoàn tiền.",
+      "value": "",
+      "unit": "",
+      "as_of": "2021",
+      "source": {
+        "outlet": "이투데이",
+        "title": "명인이 만들었다던 참기름, 알고 보니 중국산…판매한 홈쇼핑 “환불”",
+        "url": "https://www.etoday.co.kr/news/view/2086751",
+        "published": "2021-12-14",
+        "quote": "다만 수입 참깨로 만든 참기름을 ‘위해 식품’으로 분류하기는 어려워 회수 조치는 어려울 것으로 보인다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f46",
+      "claim": "이들은 국산과 수입산 참깨의 가격 차이로 6억원을 챙겼다",
+      "claim_vi": "Lợi bất chính từ chênh giá: 600 triệu원.",
+      "value": "6",
+      "unit": "억원",
+      "as_of": "2021",
+      "source": {
+        "outlet": "뉴시스",
+        "title": "수입산 참깨로 짠 참기름, 국산 속여 판 업자 적발",
+        "url": "https://mobile.newsis.com/view.html?ar_id=NISX20211209_0001682844",
+        "published": "2021-12-09",
+        "quote": "이들은 국산 참깨와 수입산 참깨의 가격 차이를 이용해 6억원을 가로챈 것으로 조사됐다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f47",
+      "claim": "대전 업체는 국산 가격의 20%에 불과한 중국산 원료로 참기름을 짜 100% 국산으로 팔았다",
+      "claim_vi": "Vụ Daejeon: nguyên liệu Trung Quốc giá chỉ 20% hàng nội, bán ghi '100% 국산'.",
+      "value": "20",
+      "unit": "%",
+      "as_of": "2021",
+      "source": {
+        "outlet": "SBS",
+        "title": "\"어쩐지 싸더니\" 중국산 참기름, 100% 국산으로 속여",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1006523445",
+        "published": "2021-11-05",
+        "quote": "국산 가격의 20%에 불과한 중국산 원료로 참기름 등을 만든 뒤 100% 국산 제품으로 속여 팔아온 일당이 국립농산물품질관리원에 적발됐습니다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f48",
+      "claim": "이 업체는 2021년 1월 유명 온라인 쇼핑몰 참기름 판매 1위에 오르기도 했다",
+      "claim_vi": "Từng đứng số 1 doanh số dầu mè trên sàn TMĐT lớn (1/2021).",
+      "value": "1",
+      "unit": "위",
+      "as_of": "2021",
+      "source": {
+        "outlet": "SBS",
+        "title": "\"어쩐지 싸더니\" 중국산 참기름, 100% 국산으로 속여",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1006523445",
+        "published": "2021-11-05",
+        "quote": "국내 유명 온라인 쇼핑몰에서 2021년 1월에 참기름 판매 부문 1위에 오르기도 했습니다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f49",
+      "claim": "이데일리 보도(농관원 조사)에 따르면 대전 업체는 원산지를 속여 총 4억 4000만 원 상당의 부당이익을 챙겼다",
+      "claim_vi": "Theo 이데일리 (điều tra 농관원): doanh nghiệp Daejeon thu lợi bất chính tổng ~440 triệu원.",
+      "value": "4억 4000만",
+      "unit": "원",
+      "as_of": "2021",
+      "source": {
+        "outlet": "이데일리",
+        "title": "중국산 참기름을 '100% 국산'으로…판매 1위한 이 업체",
+        "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01699046629242768",
+        "published": "2021-11-05",
+        "quote": "이로 인해 업체는 총 4억 4000만 원의 상당의 부당이익을 취한 것으로 조사됐다."
+      },
+      "confidence": "medium",
+      "note": "Số tiền khác nhau giữa các báo: 이데일리 4억 4000만 원; SBS (nguồn f47/f48) nói khoảng 2억 8천만 원 từ tháng 6 năm trước. Nếu dùng số tiền thì ghi nguồn '이데일리/농관원, 총 4억 4000만 원 상당', không ghép với cảnh/số SBS; hoặc bỏ số tiền, chỉ giữ chi tiết 'top 1 bán chạy online 1/2021' (SBS xác nhận)."
+    },
+    {
+      "id": "f50",
+      "claim": "국산 참깨는 알이 길쭉하고 크기가 고르지 않으며 씨눈이 뾰족하고, 중국산은 통통·납작하고 크기가 균일하다",
+      "claim_vi": "Mẹo nhận biết: mè nội hạt dài, không đều, mầm nhọn; mè Trung Quốc tròn dẹt, đều hạt.",
+      "value": "",
+      "unit": "",
+      "as_of": "2026",
+      "source": {
+        "outlet": "뉴스와",
+        "title": "마트서 산 ‘국산 참깨’가 수상하다면… 이 세 가지만 확인하세요",
+        "url": "https://www.news-wa.com/article/life/lifeinfo/2026/08/29/20260829500069",
+        "published": "2026-08-29",
+        "quote": "국산 참깨는 알이 비교적 길쭉하고 크기가 고르지 않다. 결정적으로 껍질이 얇아 끝부분의 씨눈이 뾰족하게 살아있다. 반면 중국산은 알이 통통하고 납작하며 크기가 균일한 편이다."
+      },
+      "confidence": "medium",
+      "note": "Mẹo phổ thông, không phải phương pháp kiểm nghiệm chính thức."
+    },
+    {
+      "id": "f51",
+      "claim": "참깨는 지방이 많아 산패가 빠르니 개봉 후 밀폐 용기에 담아 서늘한 곳이나 냉장 보관해야 한다",
+      "claim_vi": "Mẹo bảo quản: mè nhiều dầu dễ ôi, sau khi mở cho vào hộp kín, để mát hoặc tủ lạnh.",
+      "value": "",
+      "unit": "",
+      "as_of": "2026",
+      "source": {
+        "outlet": "뉴스와",
+        "title": "마트서 산 ‘국산 참깨’가 수상하다면… 이 세 가지만 확인하세요",
+        "url": "https://www.news-wa.com/article/life/lifeinfo/2026/08/29/20260829500069",
+        "published": "2026-08-29",
+        "quote": "참깨는 지방 성분이 많아 산패가 빠르므로, 개봉 후에는 반드시 밀폐 용기에 담아 서늘한 곳이나 냉장 보관해야 고소함을 오래 유지할 수 있다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f52",
+      "claim": "마트에서 유독 싼 '국산' 표시 참깨는 일단 의심해 볼 필요가 있다",
+      "claim_vi": "Mẹo: hàng ghi 'nội' mà rẻ bất thường thì nên nghi.",
+      "value": "",
+      "unit": "",
+      "as_of": "2026",
+      "source": {
+        "outlet": "뉴스와",
+        "title": "마트서 산 ‘국산 참깨’가 수상하다면… 이 세 가지만 확인하세요",
+        "url": "https://www.news-wa.com/article/life/lifeinfo/2026/08/29/20260829500069",
+        "published": "2026-08-29",
+        "quote": "마트에서 유독 저렴한 가격에 ‘국산’이라는 스티커가 붙어 있다면 일단 의심의 눈초리를 보낼 필요가 있다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f53",
+      "claim": "일본에서 유통되는 참깨의 99.9%는 수입품이다",
+      "claim_vi": "Nhật Bản: 99.9% mè lưu thông là hàng nhập.",
+      "value": "99.9",
+      "unit": "%",
+      "as_of": "2026",
+      "source": {
+        "outlet": "nippon.com",
+        "title": "芝麻：憑藉精進料理與天婦羅普及並深植人心──即使自給率僅0.1%也是和食不可或缺的食材",
+        "url": "https://www.nippon.com/hk/japan-topics/c15333/",
+        "published": "2026-09-13",
+        "quote": "但實際上在日本國內流通的芝麻有 99.9% 是來自非洲、中南美洲及東南亞的進口品。"
+      },
+      "confidence": "high",
+      "note": "So sánh nước ngoài: Nhật còn phụ thuộc hơn Hàn (tự cấp 0.1%)."
+    },
+    {
+      "id": "f54",
+      "claim": "일본의 참깨 자급률은 0.1%에 불과하다",
+      "claim_vi": "Tỷ lệ tự cấp mè của Nhật chỉ 0.1%.",
+      "value": "0.1",
+      "unit": "%",
+      "as_of": "2026",
+      "source": {
+        "outlet": "nippon.com",
+        "title": "芝麻：憑藉精進料理與天婦羅普及並深植人心──即使自給率僅0.1%也是和食不可或缺的食材",
+        "url": "https://www.nippon.com/hk/japan-topics/c15333/",
+        "published": "2026-09-13",
+        "quote": "芝麻：憑藉精進料理與天婦羅普及並深植人心──即使自給率僅0.1%也是和食不可或缺的食材"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f55",
+      "claim": "2012년 자료 기준 일반 참깨 수입량은 국내 생산량의 8.6배에 달했다",
+      "claim_vi": "Tài liệu 2012: lượng nhập gấp 8.6 lần sản xuất trong nước.",
+      "value": "8.6",
+      "unit": "배",
+      "as_of": "2012",
+      "source": {
+        "outlet": "농촌진흥청 농사로(RDA인테러뱅)",
+        "title": "참깨, 오관돌파(五關突破)",
+        "url": "https://nongsaro.go.kr/portal/ps/psv/psvr/psvrc/rdaInterDtl.ps?cntntsNo=34300&menuId=PS00063",
+        "published": "2012-12-05",
+        "quote": "수입이 해마다 늘어나, 일반 참깨로 수입되는 양이 국내 생산량의 8.6배에 달하는 규모이다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f56",
+      "claim": "2013년 국내 참깨 생산량은 1만2,000톤, 자급률은 13%였고 수입은 7만7,413톤이었다",
+      "claim_vi": "Năm 2013: sản xuất 12,000t, tự cấp 13%, nhập 77,413t.",
+      "value": "13",
+      "unit": "%",
+      "as_of": "2013",
+      "source": {
+        "outlet": "한국농정신문",
+        "title": "aT, 참깨 수입국 늘려",
+        "url": "http://www.ikpnews.net/news/articleView.html?idxno=20424",
+        "published": "2014-01-26",
+        "quote": "지난해 국내 참깨 생산량은 1만2,000톤으로 국내자급률은 13%에 그치고 있다. 반면 수입 산 참깨는 지난해 7만7,413톤이 수입됐다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f57",
+      "claim": "참깨 TRQ 약속 물량은 6,731톤이지만 aT는 물가 안정을 이유로 매년 그 4~6배를 수입해 왔다",
+      "claim_vi": "Cam kết TRQ chỉ 6,731t nhưng aT nhập gấp 4~6 lần mỗi năm vì bình ổn giá.",
+      "value": "6,731",
+      "unit": "톤",
+      "as_of": "2013",
+      "source": {
+        "outlet": "한국농정신문",
+        "title": "aT, 참깨 수입국 늘려",
+        "url": "http://www.ikpnews.net/news/articleView.html?idxno=20424",
+        "published": "2014-01-26",
+        "quote": "한편 참깨의 TRQ 물량은 6,731톤으로 저율관세 40%가 붙고, 이 물량을 넘어서면 630%의 고율관세가 붙는다. 하지만 물가 안정을 이유로 aT는 매년 참깨 TRQ 물량의 4~6배를 초과 수입하고 있다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f58",
+      "claim": "2022년 TRQ 운용 물량(6만7000톤)은 2014년 보도된 약속 물량(6,731톤)의 약 10배다",
+      "claim_vi": "TRQ vận hành 2022 ~gấp 10 lần mức cam kết 6,731t (theo bài báo 2014).",
+      "value": "9.95",
+      "unit": "배",
+      "as_of": "2022",
+      "source": {
+        "outlet": "한국농어민신문",
+        "title": "‘물가관리’ 덫에 걸린 참깨…산지 생산기반 또 흔든다",
+        "url": "https://www.agrinet.co.kr/news/curationView.html?idxno=311457",
+        "published": "2022-08-05"
+      },
+      "derived": {
+        "from": [
+          "f06",
+          "f57"
+        ],
+        "calc": "67000/6731"
+      },
+      "confidence": "medium",
+      "note": "Tỷ lệ tự tính: lượng vận hành kế hoạch 2022 (agrinet) / mức cam kết theo 한국농정신문 2014; không phải lượng nhập thực tế. Nói kèm hedge '2014년 보도된 약속 물량'."
+    },
+    {
+      "id": "f59",
+      "claim": "2018년 기준 국산 참깨 자급률은 15%로 대부분 수입에 의존했다",
+      "claim_vi": "Năm 2018 tự cấp mè 15%.",
+      "value": "15",
+      "unit": "%",
+      "as_of": "2018",
+      "source": {
+        "outlet": "팜인사이트",
+        "title": "국산참깨 자급률 끌어올린다",
+        "url": "https://www.farminsight.net/news/articleView.html?idxno=6165",
+        "published": "2020-05-14",
+        "quote": "지난 2018년 기준 국산 참깨자급률은 15%로, 대부분 참깨는 수입에 의존하고 있다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f60",
+      "claim": "2020년 기준 국내 참깨 자급률은 8.2% 수준이다",
+      "claim_vi": "Năm 2020 (năm mưa dầm) tự cấp chỉ 8.2%.",
+      "value": "8.2",
+      "unit": "%",
+      "as_of": "2020",
+      "source": {
+        "outlet": "데일리안",
+        "title": "참깨에 진심인 니카라과…가공품 개발로 농가 소득 쑥쑥 [新농사직썰-케이팜⑨]",
+        "url": "https://www.dailian.co.kr/news/view/1393352",
+        "published": "2024-08-08",
+        "quote": "지난 2020년 기준 국내 참깨 자급률은 8.2% 수준이다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f61",
+      "claim": "농진청 신품종 '슬기'·'로움'은 리그난이 1ｇ당 13~14㎎으로 외국산·일반 참깨(4~5㎎)의 약 3배다",
+      "claim_vi": "Giống mới Seulgi/Roum: lignan gấp ~3 lần mè ngoại.",
+      "value": "3",
+      "unit": "배",
+      "as_of": "2026",
+      "source": {
+        "outlet": "더팩트",
+        "title": "리그난 3배 참깨·오메가3 들깨…'K-기름' 프리미엄 시장 공력",
+        "url": "https://news.tf.co.kr/read/economy/2366683.htm",
+        "published": "2026-09-16",
+        "quote": "리그난 함량은 1ｇ당 13~14㎎으로 외국산·일반 참깨의 4~5㎎보다 약 3배 많다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f62",
+      "claim": "기계 수확이 가능한 '로움'은 2027년부터 보급된다",
+      "claim_vi": "Giống 'Roum' thu hoạch bằng máy được, phổ biến từ 2027.",
+      "value": "2027",
+      "unit": "년",
+      "as_of": "2026",
+      "source": {
+        "outlet": "더팩트",
+        "title": "리그난 3배 참깨·오메가3 들깨…'K-기름' 프리미엄 시장 공력",
+        "url": "https://news.tf.co.kr/read/economy/2366683.htm",
+        "published": "2026-09-16",
+        "quote": "참깨 '로움'은 2027년부터 한국농업기술진흥원을 통해 보급하고"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f63",
+      "claim": "지난해 참기름 수출액은 28% 늘었고, 올해 상반기 수출액은 843만달러로 같은 기간 역대 최대였다",
+      "claim_vi": "Phía 'được lợi': xuất khẩu dầu mè 2025 +28%, nửa đầu 2026 đạt 8.43 triệu USD kỷ lục.",
+      "value": "843",
+      "unit": "만달러",
+      "as_of": "2026",
+      "source": {
+        "outlet": "더팩트",
+        "title": "리그난 3배 참깨·오메가3 들깨…'K-기름' 프리미엄 시장 공력",
+        "url": "https://news.tf.co.kr/read/economy/2366683.htm",
+        "published": "2026-09-16",
+        "quote": "지난해 참기름 수출액은 전년보다 28% 증가했으며, 올해 상반기 수출액도 843만달러로 같은 기간 역대 최대치를 기록했다."
+      },
+      "confidence": "high",
+      "note": "Phần lớn dầu mè xuất khẩu ép từ mè nhập."
+    },
+    {
+      "id": "f64",
+      "claim": "참기름은 소매 비중이 30%에 불과하고 70%는 식품제조업체·외식업체로 간다",
+      "claim_vi": "70% dầu mè đi vào nhà máy thực phẩm, nhà hàng - người ăn khó thấy xuất xứ.",
+      "value": "70",
+      "unit": "%",
+      "as_of": "2022",
+      "source": {
+        "outlet": "한국농어민신문",
+        "title": "‘물가관리’ 덫에 걸린 참깨…산지 생산기반 또 흔든다",
+        "url": "https://www.agrinet.co.kr/news/curationView.html?idxno=311457",
+        "published": "2022-08-05",
+        "quote": "하지만 소매채널 비중이 30%에 불과하고 나머지 70%가 식품제조업체 및 외식업체에서 유통되고 있으며"
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "f65",
+      "claim": "TRQ 확대는 대기업 참기름보다 식당·방앗간이 쓰는 중국산·국산 참깨 값을 낮추는 쪽으로 작용할 가능성이 크다",
+      "claim_vi": "Nhập thêm TRQ chủ yếu kéo giá mè nội/Trung Quốc ở 방앗간, không làm rẻ dầu mè hãng lớn.",
+      "value": "",
+      "unit": "",
+      "as_of": "2022",
+      "source": {
+        "outlet": "한국농어민신문",
+        "title": "‘물가관리’ 덫에 걸린 참깨…산지 생산기반 또 흔든다",
+        "url": "https://www.agrinet.co.kr/news/curationView.html?idxno=311457",
+        "published": "2022-08-05",
+        "quote": "즉, TRQ 수입 방침은 대기업 참기름 제품의 가격 하락보다는 중소업체나 식당, 방앗간 등에서 사용하는 중국산 혹은 국산 참깨의 가격을 낮추는 측면으로 작용될 가능성이 크다는 것이다."
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "f66",
+      "claim": "우리나라는 전체 참깨 소비량의 80% 이상을 수입에 의존하며 중국 의존도가 매우 높다",
+      "claim_vi": "Trên 80% lượng tiêu thụ mè phụ thuộc nhập, đặc biệt từ Trung Quốc.",
+      "value": "80",
+      "unit": "%",
+      "as_of": "2019",
+      "source": {
+        "outlet": "한국국제농업개발학회지(KCI)",
+        "title": "세계 참깨 교역구조 변화가 한국의 참깨 수급에 미치는 영향",
+        "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002453849",
+        "published": "2019",
+        "quote": "최근 전체 소비량의 80% 이상을 수입에 의존하고 있으며, 여전히 중국으로부터의 수입 의존도가 매우 높다."
+      },
+      "confidence": "high",
+      "note": "published: chỉ biết năm 2019 (vol.31 no.1)."
+    },
+    {
+      "id": "f67",
+      "claim": "폭염·가뭄에 경남 참깨 생산량은 860톤으로 1107톤보다 22.3% 줄었다",
+      "claim_vi": "Lo ngại khí hậu: Gyeongnam năm 2026 giảm 22.3% vì nắng nóng, hạn.",
+      "value": "22.3",
+      "unit": "%",
+      "as_of": "2026",
+      "source": {
+        "outlet": "경남매일",
+        "title": "가뭄·폭염에 경남 고추·참깨 생산 급감",
+        "url": "https://www.gnmaeil.com/news/articleView.html?idxno=599197",
+        "published": "2026-11-22",
+        "quote": "올해 경남의 참깨 생산량은 860톤으로 지난해 1107톤보다 247톤(22.3%) 감소했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f68",
+      "claim": "2026년 참깨 10a당 생산량은 59㎏으로 4.5% 늘었다",
+      "claim_vi": "Năng suất 2026: 59kg/1000㎡ (+4.5%).",
+      "value": "59",
+      "unit": "kg/10a",
+      "as_of": "2026",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "양호한 기상여건에 올해 고추 생산량 3.1% 증가…참깨·고랭지감자도 늘어",
+        "url": "https://www.fnnews.com/news/202611200933514088",
+        "published": "2026-11-20",
+        "quote": "성장기(5∼6월) 평균기온과 수확기(9월) 일조시간 등 기상 여건이 좋아 10a당 생산량도 59㎏으로 4.5% 늘었다."
+      },
+      "confidence": "high",
+      "note": "10a = 1,000㎡ (~300평)."
+    },
+    {
+      "id": "f69",
+      "claim": "수입 참깨 8만 2천 톤은 하루 약 225톤꼴이다",
+      "claim_vi": "Quy đổi: nhập ~225 tấn mè mỗi ngày.",
+      "value": "224.7",
+      "unit": "톤/일",
+      "as_of": "2024",
+      "source": {
+        "outlet": "사단법인 식량과기후",
+        "title": "한국 식용유 수급 — 대두유 53%, 원료 사실상 전량 수입",
+        "url": "https://www.foodandclimate.or.kr/2026/07/24/edible-oil-supply/",
+        "published": "2026-07-24"
+      },
+      "derived": {
+        "from": [
+          "f02"
+        ],
+        "calc": "82000/365"
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "f70",
+      "claim": "2022년 기준 국산 참깨 산지 예상가와 업계가 말한 중국산 수입가는 1㎏에 1만7400원가량 벌어진다",
+      "claim_vi": "Năm 2022: giá tại ruộng mè nội dự kiến và giá nhập mè Trung Quốc (theo người trong ngành) chênh ~17,400원/kg.",
+      "value": "17400",
+      "unit": "원/kg",
+      "as_of": "2022",
+      "source": {
+        "outlet": "한국농어민신문",
+        "title": "‘물가관리’ 덫에 걸린 참깨…산지 생산기반 또 흔든다",
+        "url": "https://www.agrinet.co.kr/news/curationView.html?idxno=311457",
+        "published": "2022-08-05"
+      },
+      "derived": {
+        "from": [
+          "f11",
+          "f12"
+        ],
+        "calc": "25000-7600"
+      },
+      "confidence": "medium",
+      "note": "Giá tại ruộng (dự kiến) vs giá nhập, năm 2022 - hai khâu khác nhau; con số thô, ghi năm, không phải chênh lệch giá bán lẻ hiện tại."
+    },
+    {
+      "id": "f71",
+      "claim": "국산 참기름 200㎖ 한 병(3만2900원) 값이면 깨분 참기름 약 7병을 살 수 있다",
+      "claim_vi": "Quy đổi: tiền một chai 200㎖ dầu mè nội = ~7 chai dầu bột mè cùng dung tích.",
+      "value": "7.03",
+      "unit": "병",
+      "as_of": "2026",
+      "source": {
+        "outlet": "아시아경제",
+        "title": "젠슨 황도 반한 'K고소함'…참기름의 모든 것[맛잘알X파일]",
+        "url": "https://view.asiae.co.kr/article/2026062515415028267",
+        "published": "2026-06-28"
+      },
+      "derived": {
+        "from": [
+          "f40",
+          "f41"
+        ],
+        "calc": "32900/4680"
+      },
+      "confidence": "medium"
+    }
+  ],
+  "controversies": [
+    {
+      "topic": "방앗간 깨 바꿔치기 - 내가 가져간 국산 깨를 수입산으로 바꿔 짠다",
+      "what_viewers_believe": "Bình luận top (부천상동시장, 29만 view): 'mang mè nội ra 방앗간 ép mà mùi không thơm, chắc bị đổi'; 'trừ khi tự mua mè mang đến thì đều trộn'. KBS 2021 (10만 view): 'phải đứng xem ép tận nơi'.",
+      "fact_ids": [
+        "f13",
+        "f47",
+        "f70"
+      ],
+      "handle": "Thừa nhận động cơ có thật (năm 2022 theo giá tại ruộng vs giá nhập, chênh thô ~3~5 lần, ~17,400원/kg). Không có số liệu cho thấy phổ biến; khuyên: đứng xem ép, mang mè đã biết nguồn, hỏi xuất xứ mè dùng ở tiệm."
+    },
+    {
+      "topic": "중국산은 농약·방부제 범벅이라 못 믿는다",
+      "what_viewers_believe": "Top comment: 'cá nhồi chì, bia... mè thì cho gì vào? đồ Trung Quốc chết tiệt'; 'kiểm tra hải quan hoàn hảo là nói dối'; 'mè ngoại để mấy năm không mọt vì tẩm thuốc'.",
+      "fact_ids": [
+        "f24",
+        "f28"
+      ],
+      "handle": "Nói ngắn: Trung Quốc vẫn là nguồn số 1 (14,753t/5 tháng 2025). Không có số cho thấy mè TQ nguy hiểm hơn; ngược lại mẫu mè Mỹ báo Nongmin gửi kiểm có glyphosate gấp 19 lần ngưỡng - vấn đề là kiểm định, không phải quốc tịch. Ghi rõ là mẫu của báo, chuyên gia nói độc tính thấp."
+    },
+    {
+      "topic": "처벌이 솜방망이, 업체 이름도 안 밝힌다",
+      "what_viewers_believe": "KBS 2021: 'sao không công khai tên công ty'; 'phạt nhẹ nên tái phạm'; 'đến giờ vẫn bán trên sàn'.",
+      "fact_ids": [
+        "f43",
+        "f45",
+        "f44"
+      ],
+      "handle": "Vụ Chungju chủ bị bắt giam; nhưng sản phẩm không bị thu hồi vì không phải 'thực phẩm độc hại', chỉ hoàn tiền. Thừa nhận lỗ hổng; khuyên giữ hóa đơn/nhãn, báo 농관원 nếu nghi (không đọc số điện thoại vì chưa kiểm chứng)."
+    },
+    {
+      "topic": "차라리 대기업 참기름이 낫다 / 대기업도 다 수입 깨분",
+      "what_viewers_believe": "KBS 2021: 'thà mua dầu mè hãng lớn, ít ra ghi xuất xứ đúng'.",
+      "fact_ids": [
+        "f09",
+        "f10",
+        "f38",
+        "f42"
+      ],
+      "handle": "Đúng một nửa: hãng lớn ghi đúng nhãn, nhưng 5/6 sản phẩm của 2 hãng lớn dùng nguyên liệu ngoại, nhiều loại là bột mè rang nhập miễn thuế. Rẻ là có lý do, không phải gian - chỉ cần đọc 원재료명."
+    },
+    {
+      "topic": "정부가 물가 잡으려고 수입을 늘려 국산 농가를 죽인다 / 관세 630%는 허울",
+      "what_viewers_believe": "Bình luận: 'không nhập TQ thì quán ăn không có lãi' và ngược lại nông dân: 'mè nội bán khó vì đắt'.",
+      "fact_ids": [
+        "f06",
+        "f57",
+        "f58",
+        "f65",
+        "f33"
+      ],
+      "handle": "Fair: TRQ 운용 물량 6.7만t (2022, kế hoạch) ~10 lần mức cam kết 6,731t theo báo 2014; ngành lo ngại hạ giá mè nội. Mặt kia: không nhập thì giá dầu mè tăng vọt. Thêm: chính kẽ hở 630%/40% sinh ra gian lận đấu giá, truy thu 9,733억원 chưa nộp (2026)."
+    },
+    {
+      "topic": "FTA로 미국·페루산 무관세 - 페루산 둔갑 우려",
+      "what_viewers_believe": "Ít thấy trong bình luận nhưng là tin mới 2026, dễ bị hỏi.",
+      "fact_ids": [
+        "f25",
+        "f29",
+        "f30",
+        "f31"
+      ],
+      "handle": "Nói 1-2 câu ở phần tương lai: từ 2026 mè Mỹ và mè/dầu mè Peru 0%; dầu mè ép ở Peru từ mè nước khác vẫn là 'hàng Peru'; tiền lệ đậu xanh Peru 1,267t giả xuất xứ."
+    }
+  ],
+  "viewer_beliefs_note": "Đã đọc top comment (yt-dlp, sắp theo like) của 3 video: '참기름집 사장님이 알려주는 국내산 VS 중국산 VS 수입산 차이점' (부천상동시장, 2023-04-30, ~29만 view); KBS '‘국산 참기름’ 이라더니…중국산 대량유통' (2021-11-04, ~10만 view); '참기름 몇병? 중국산! 방앗간 사장님 알려두는 구별 법' (솔바위농원, 2025-09-10, ~7만 view). Chủ đề lặp lại: ghét/ngờ mè Trung Quốc (thuốc, chất bảo quản), nghi 방앗간 đổi mè, đòi công khai tên doanh nghiệp và phạt nặng, 'dầu do bố mẹ ở quê ép mới là thật', 'thà mua hãng lớn'. Một bình luận của người bán: 'dầu mè nội khó bán vì bị chê đắt'. Không mở được bình luận Naver.",
+  "seasonal_hook": "Tháng 12/2026: 관세청 vừa công bố (7/12) danh sách nợ thuế - số 1 là thương nhân nông sản 4,499억, có nhóm gian lận quyền nhập mè 630%→40% nợ 9,733억; 국가데이터처 (20/11) công bố sản lượng mè 2026 tăng 16%; 2026 là năm đầu mè Mỹ và mè/dầu mè Peru về 0% thuế. Sắp tới Tết âm lịch (2/2027) - mùa hộp quà dầu mè và đợt kiểm tra xuất xứ dịp lễ của 농관원; cuối năm cũng là lúc nhiều nhà mang mè vụ mới ra 방앗간 ép dầu."
+}
