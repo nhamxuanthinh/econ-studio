@@ -118,7 +118,7 @@ chạy trong test và trong hook trước commit. Sau khi clone, bật hook mộ
    ghi chú cho đề tài đó; `[x]` = bỏ qua. Ngôn ngữ: dòng `lang: ja` áp cho các đề tài bên dưới,
    hoặc `[ja] đề tài` cho riêng một dòng; mặc định `ko` (đổi bằng `studio add file --lang ja`).
 3. Đầu ra mỗi video: `data/upload/<slug>/` gồm `<slug>.mp4`, `<slug>.jpg` (thumbnail), `title.txt`,
-   `description.txt`, `tags.txt`, `pinned_comment.txt`, `script.txt` (kịch bản lời đọc), `script_vi.txt` (kịch bản + dịch tiếng Việt), `upload.json`. Thư mục đánh số `01-ko`, `02-ko`, `09-ja`…
+   `description.txt`, `tags.txt`, `pinned_comment.txt`, `<slug>_script.txt` (lời đọc), `<slug>_script_vi.txt` (kịch bản + dịch tiếng Việt), `<slug>_kich_ban_goc.md` (kịch bản gốc), `upload.json`. Thư mục đánh số `01-ko`, `02-ko`, `09-ja`…
 
 ### Cài trên máy mới
 

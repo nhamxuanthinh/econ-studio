@@ -128,23 +128,58 @@ def build(slug: str) -> dict:
     return meta
 
 
+def script_files(slug: str) -> list[str]:
+    """Tên file kịch bản trong thư mục upload, mang số video để không lẫn giữa các video."""
+    return [f"{slug}_script.txt", f"{slug}_script_vi.txt", f"{slug}_kich_ban_goc.md"]
+
+
 def write_script(slug: str) -> None:
-    """Kịch bản lời đọc: script.txt = đúng chữ đưa vào giọng đọc (tts), script_vi.txt = câu gốc + bản dịch tiếng Việt."""
+    """<slug>_script.txt = đúng chữ đưa vào giọng đọc (tts); <slug>_script_vi.txt = câu gốc + tiếng Việt;
+    <slug>_kich_ban_goc.md = kịch bản gốc (script.json) dạng dễ đọc: đoạn, nhân vật, nguồn số liệu từng câu."""
     sc = project.load(slug, "script.json")
+    fx = {x["id"]: x for x in project.load(slug, "facts.json")["facts"]}
+    p = project.load(slug, "package.json")
     up = project.upload_dir(slug)
+    for old in ("script.txt", "script_vi.txt"):
+        (up / old).unlink(missing_ok=True)
     starts = {name: t for t, name in chapters(slug)}
+    f_voice, f_vi, f_md = script_files(slug)
     voice, vi, last = [], [], None
+    md = [f"# Kịch bản gốc · {slug}", "", f"**Tiêu đề:** {p.get('title', '')}", "",
+          f"- Video: `{project.video_name(slug)}` · ngôn ngữ: {langs.of(slug).code}",
+          f"- Thuật ngữ tự đặt: {sc.get('coined_term', '')}"]
+    for c in sc.get("characters", []):
+        md.append(f"- Nhân vật: {c['name']}" + (f", {c['age']} tuổi" if c.get("age") else "")
+                  + (" (hư cấu)" if c.get("fictional") else ""))
+    ab = sc.get("ab_question") or {}
+    if ab:
+        md.append(f"- Câu hỏi A/B: {ab.get('q', '')} — A. {ab.get('a', '')} / B. {ab.get('b', '')}")
+    md += ["", "Mỗi câu: **câu gốc** · *cách đọc cho giọng máy* (nếu khác) · → tiếng Việt · nguồn số liệu.", ""]
+    n = 0
     for sec in sc["sections"]:
         name = sec.get("chapter") or sec["id"]
         if name != last:
             head = f"[{starts.get(name, '')}] {name}".strip()
             for out in (voice, vi):
                 out += (["", ""] if out else []) + [head, ""]
+            md += ["", f"## {head}", ""]
             last = name
+        md += [f"### {sec['id']} · {sec.get('kind', '')}", ""]
         for ln in sec["lines"]:
+            n += 1
             voice.append(ln.get("tts") or ln["text"])
             vi.append(ln["text"])
             if ln.get("vi"):
                 vi.append(f"  → {ln['vi']}")
-    (up / "script.txt").write_text("\n".join(voice).strip() + "\n", encoding="utf-8")
-    (up / "script_vi.txt").write_text("\n".join(vi).strip() + "\n", encoding="utf-8")
+            md.append(f"{n}. **{ln['text']}**")
+            if ln.get("tts") and ln["tts"] != ln["text"]:
+                md.append(f"   - đọc: *{ln['tts']}*")
+            if ln.get("vi"):
+                md.append(f"   - → {ln['vi']}")
+            src = [f"{fid} ({fx[fid]['source'].get('outlet', '')}, {fx[fid]['source'].get('published', '')})"
+                   for fid in ln.get("facts", []) if fid in fx]
+            if src:
+                md.append(f"   - nguồn: {'; '.join(src)}")
+    (up / f_voice).write_text("\n".join(voice).strip() + "\n", encoding="utf-8")
+    (up / f_vi).write_text("\n".join(vi).strip() + "\n", encoding="utf-8")
+    (up / f_md).write_text("\n".join(md).strip() + "\n", encoding="utf-8")
