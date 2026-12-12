@@ -1,0 +1,1986 @@
+{
+ "format": "single",
+ "coined_term": "믿음값",
+ "characters": [
+  {
+   "id": "sunja",
+   "name": "박순자 할머니",
+   "fictional": true,
+   "age": 70,
+   "look": "đồ vẽ: bà cụ Hàn 70 tuổi ở Cheongju, tóc bạc uốn ngắn, áo len cardigan màu đỏ gạch, áo trong cổ lọ màu kem, quần vải xám, đeo kính lúp nhỏ trên dây đeo cổ, tay ôm bình mật lớn 2,4kg gói khăn bojagi màu hồng"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s01",
+   "kind": "hook",
+   "chapter": "남는 꿀, 못 믿는 꿀",
+   "lines": [
+    {
+     "id": "s01-01",
+     "text": "설 앞둔 마트 선물 코너, 2.4kg 꿀 큰 병을 들면 손목이 묵직합니다.",
+     "tts": "설 앞둔 마트 선물 코너, 이 점 사 킬로그램 꿀 큰 병을 들면 손목이 묵직합니다.",
+     "vi": "Quầy quà Tết trong siêu thị trước Seollal, nhấc bình mật lớn 2,4kg lên là cổ tay trĩu xuống.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s01-02",
+     "text": "병을 기울이면 노란 꿀이 천천히, 아주 천천히 흘러내리죠.",
+     "vi": "Nghiêng bình, mật vàng chảy xuống chậm, thật chậm.",
+     "facts": []
+    },
+    {
+     "id": "s01-03",
+     "text": "여러분도 그 병 앞에서 한참 망설여 보셨을 겁니다.",
+     "vi": "Hẳn quý vị cũng từng đứng trước bình mật ấy mà do dự hồi lâu.",
+     "facts": []
+    },
+    {
+     "id": "s01-04",
+     "text": "\"이거, 진짜 꿀 맞나?\" 하고요.",
+     "vi": "Tự hỏi: \"Cái này có đúng là mật thật không?\"",
+     "facts": []
+    },
+    {
+     "id": "s01-05",
+     "text": "그런데 올여름 국산 꿀은 창고에 1만 드럼 넘게 남아 있었습니다.",
+     "tts": "그런데 올여름 국산 꿀은 창고에 만 드럼 넘게 남아 있었습니다.",
+     "vi": "Thế nhưng mùa hè năm nay mật nội tồn trong kho hơn 1 vạn thùng phuy.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s01-06",
+     "text": "이 큰 병에 담으면 약 120만 병이에요.",
+     "tts": "이 큰 병에 담으면 약 백이십만 병이에요.",
+     "vi": "Đóng vào bình lớn này thì được khoảng 1,2 triệu bình.",
+     "facts": [
+      "f55"
+     ]
+    },
+    {
+     "id": "s01-07",
+     "text": "그런데 사는 쪽은 베트남 꿀로 발길을 돌립니다.",
+     "vi": "Vậy mà người mua lại quay sang mật Việt Nam.",
+     "facts": []
+    },
+    {
+     "id": "s01-08",
+     "text": "올해 8개월 만에 들어온 베트남 꿀이 이미 작년 1년 치를 넘었어요.",
+     "tts": "올해 팔 개월 만에 들어온 베트남 꿀이 이미 작년 일 년 치를 넘었어요.",
+     "vi": "Mật Việt nhập trong 8 tháng năm nay đã vượt cả năm ngoái.",
+     "facts": [
+      "f14",
+      "f15"
+     ]
+    },
+    {
+     "id": "s01-09",
+     "text": "진짜 꿀은 남아도는데, 대체 왜 진짜 꿀을 못 찾는 걸까요?",
+     "vi": "Mật thật thì thừa, vậy rốt cuộc vì sao người ta không tìm được mật thật?",
+     "facts": []
+    },
+    {
+     "id": "s01-10",
+     "text": "꿀 이야기에 꼭 달리는 댓글이 있습니다.",
+     "vi": "Chuyện mật ong nào cũng có một bình luận quen thuộc.",
+     "facts": []
+    },
+    {
+     "id": "s01-11",
+     "text": "\"진짜 꿀이면 사 먹죠. 그걸 알 수가 있어야지요.\"",
+     "vi": "\"Mật thật thì tôi mua chứ. Nhưng phải biết được nó thật đã.\"",
+     "facts": []
+    },
+    {
+     "id": "s01-14",
+     "text": "흔히들 국산 꿀이 너무 비싸서라고 하시죠.",
+     "vi": "Người ta hay nói là do mật nội đắt quá.",
+     "facts": []
+    },
+    {
+     "id": "s01-15",
+     "text": "맞는 말이에요. 그런데 절반만 맞습니다.",
+     "vi": "Đúng vậy. Nhưng chỉ đúng một nửa.",
+     "facts": []
+    },
+    {
+     "id": "s01-16",
+     "text": "남은 절반은 꿀병에 붙은 '믿음'에 숨어 있습니다.",
+     "vi": "Nửa còn lại nằm ở 'lòng tin' gắn trên bình mật.",
+     "facts": []
+    },
+    {
+     "id": "s01-21",
+     "text": "명절이면 꿀 큰 병 하나 들고 사돈댁 가던 길, 기억하시죠?",
+     "vi": "Quý vị còn nhớ những dịp lễ xách một bình mật lớn sang nhà thông gia chứ?",
+     "facts": []
+    },
+    {
+     "id": "s01-20",
+     "text": "댁에 있는 꿀병도 뒷면 딱 한 줄로 가려내는 법, 끝에서 알려 드릴게요.",
+     "vi": "Cách nhận ra chỉ bằng một dòng chữ ở mặt sau bình mật nhà quý vị, cuối video tôi sẽ chỉ.",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s01-17",
+     "text": "그 전에, 왜 우리나라에서만 설탕 먹은 벌의 꿀이 꿀로 팔리는지,",
+     "vi": "Trước đó, vì sao chỉ ở Hàn Quốc mật của ong ăn đường lại được bán như mật,",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s01-18",
+     "text": "베트남 꿀이 국산 옷을 입어도 꿀만 보고 가려낼 검사법은 2028년에야 나온다는 사실,",
+     "tts": "베트남 꿀이 국산 옷을 입어도 꿀만 보고 가려낼 검사법은 이천이십팔 년에야 나온다는 사실,",
+     "vi": "chuyện mật Việt đội lốt mật nội, mà phép thử phân biệt chỉ từ chính mật ong phải tới năm 2028 mới có,",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s01-19",
+     "text": "그리고 등급 도장 찍힌 국산 꿀이 왜 그렇게 드문지까지 짚어보겠습니다.",
+     "vi": "và cả lý do mật nội có dấu xếp hạng lại hiếm đến thế - hôm nay ta lần lượt xem.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s01-22",
+     "text": "그 꿀병이 지금 어떤 처지인지, 같이 보시죠.",
+     "vi": "Cùng xem bình mật ấy giờ ra sao nhé.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "context",
+   "chapter": "이상한 일 세 가지",
+   "lines": [
+    {
+     "id": "s02-01",
+     "text": "먼저 이상한 일 세 가지부터 보시죠.",
+     "vi": "Trước hết, hãy xem ba chuyện lạ.",
+     "facts": []
+    },
+    {
+     "id": "s02-02",
+     "text": "하나, 벌은 줄었는데 꿀은 넘쳤습니다.",
+     "vi": "Một: ong thì giảm, mà mật lại thừa.",
+     "facts": []
+    },
+    {
+     "id": "s02-03",
+     "text": "몇 해째 겨울마다 꿀벌이 사라진다는 뉴스, 들어 보셨을 겁니다.",
+     "vi": "Mấy năm nay mùa đông nào cũng có tin ong mật biến mất, chắc quý vị đã nghe.",
+     "facts": []
+    },
+    {
+     "id": "s02-04",
+     "text": "최근 2년 연속, 겨울을 나다 피해를 입은 벌 무리가 24%를 넘었어요.",
+     "tts": "최근 이 년 연속, 겨울을 나다 피해를 입은 벌 무리가 이십사 퍼센트를 넘었어요.",
+     "vi": "Hai năm liền gần đây, tỉ lệ đàn ong bị thiệt hại qua đông vượt 24%.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s02-05",
+     "text": "벌 무리 넷 가운데 하나꼴입니다.",
+     "vi": "Cứ bốn đàn thì một đàn.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s02-06",
+     "text": "겨울에 일찍 새끼를 키우기 시작한 일벌은 수명이 확 줄어듭니다.",
+     "vi": "Ong thợ bắt đầu nuôi ấu trùng sớm vào mùa đông thì tuổi thọ giảm mạnh.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s02-07",
+     "text": "150일 살던 벌이 40일까지 줄어든다고 해요.",
+     "tts": "백오십 일 살던 벌이 사십 일까지 줄어든다고 해요.",
+     "vi": "Con ong vốn sống 150 ngày rút xuống còn 40 ngày.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s02-08",
+     "text": "통계로 보면 전국 꿀 생산은 2022년부터 작년까지 57.1% 줄었습니다.",
+     "tts": "통계로 보면 전국 꿀 생산은 이천이십이 년부터 작년까지 오십칠 점 일 퍼센트 줄었습니다.",
+     "vi": "Theo thống kê, sản lượng mật cả nước từ 2022 đến năm ngoái giảm 57,1%.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s02-09",
+     "text": "절반 넘게 줄어든 셈이죠.",
+     "vi": "Tức là giảm hơn một nửa.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s02-10",
+     "text": "올해도 꿀을 뜬 벌통은 평년보다 28% 적었어요.",
+     "tts": "올해도 꿀을 뜬 벌통은 평년보다 이십팔 퍼센트 적었어요.",
+     "vi": "Năm nay số thùng ong được quay mật cũng ít hơn năm thường 28%.",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s02-11",
+     "text": "그런데 올봄 아까시꽃이 필 무렵, 이야기가 달라졌습니다.",
+     "vi": "Nhưng mùa xuân năm nay, khi hoa keo nở, câu chuyện đổi khác.",
+     "facts": []
+    },
+    {
+     "id": "s02-12",
+     "text": "벌통 하나가 낸 꿀이 평년의 두 배 가까이 늘어난 겁니다.",
+     "vi": "Mỗi thùng ong cho lượng mật gần gấp đôi năm thường.",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s02-13",
+     "text": "양봉농협은 올해 아까시꿀이 작년의 3배쯤 될 걸로 내다봤어요.",
+     "tts": "양봉농협은 올해 아까시꿀이 작년의 세 배쯤 될 걸로 내다봤어요.",
+     "vi": "HTX nuôi ong ước tính mật keo năm nay khoảng gấp 3 năm ngoái.",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s02-14",
+     "text": "둘, 그 꿀이 고스란히 창고에 쌓였습니다.",
+     "vi": "Hai: số mật đó chất nguyên trong kho.",
+     "facts": []
+    },
+    {
+     "id": "s02-15",
+     "text": "한국양봉농협은 조합원이 뜬 꿀을 전부 사들입니다.",
+     "vi": "HTX Nuôi ong Hàn Quốc mua toàn bộ mật do xã viên quay.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s02-16",
+     "text": "6월까지 사들인 아까시꿀만 2,014톤,",
+     "tts": "유월까지 사들인 아까시꿀만 이천십사 톤,",
+     "vi": "Riêng mật keo mua vào tới tháng 6 đã là 2.014 tấn,",
+     "facts": [
+      "f07"
+     ]
+    },
+    {
+     "id": "s02-17",
+     "text": "작년 한 해 사들인 984톤의 두 배를 이미 넘었어요.",
+     "tts": "작년 한 해 사들인 구백팔십사 톤의 두 배를 이미 넘었어요.",
+     "vi": "đã hơn gấp đôi 984 tấn mua cả năm ngoái.",
+     "facts": [
+      "f07"
+     ]
+    },
+    {
+     "id": "s02-18",
+     "text": "꿀은 288kg짜리 드럼통에 담겨 쌓입니다.",
+     "tts": "꿀은 이백팔십팔 킬로그램짜리 드럼통에 담겨 쌓입니다.",
+     "vi": "Mật được đóng trong thùng phuy 288kg rồi chất lên.",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s02-19",
+     "text": "팔레트 위로 세 단씩, 벽처럼 올라가 있죠.",
+     "vi": "Mỗi pallet chồng ba tầng, cao lên như bức tường.",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s02-20",
+     "text": "지하 저장고는 3,000드럼 규모인데,",
+     "tts": "지하 저장고는 삼천 드럼 규모인데,",
+     "vi": "Kho ngầm chứa được 3.000 thùng,",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s02-21",
+     "text": "보관 중인 꿀은 1만 드럼을 넘습니다.",
+     "tts": "보관 중인 꿀은 만 드럼을 넘습니다.",
+     "vi": "mà mật đang giữ thì vượt 1 vạn thùng.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s02-22",
+     "text": "나머지는 임시로 지은 창고에 들어가 있어요.",
+     "vi": "Phần còn lại nằm trong kho tạm dựng thêm.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s02-23",
+     "text": "무게로 치면 약 2,880톤입니다.",
+     "tts": "무게로 치면 약 이천팔백팔십 톤입니다.",
+     "vi": "Tính theo trọng lượng là khoảng 2.880 tấn.",
+     "facts": [
+      "f03"
+     ]
+    },
+    {
+     "id": "s02-24",
+     "text": "조합장은 이렇게 말했습니다.",
+     "vi": "Chủ nhiệm HTX nói thế này.",
+     "facts": []
+    },
+    {
+     "id": "s02-25",
+     "text": "\"남으면 할인해서 팔아야 하니, 비싸게 사서 싸게 파는 셈\"이라고요.",
+     "vi": "\"Mật thừa thì phải giảm giá mà bán, coi như mua đắt bán rẻ.\"",
+     "facts": [
+      "f08"
+     ]
+    },
+    {
+     "id": "s02-26",
+     "text": "셋, 그런데도 손님은 바다 건너 꿀을 찾습니다.",
+     "vi": "Ba: vậy mà khách lại tìm mật bên kia biển.",
+     "facts": []
+    },
+    {
+     "id": "s02-27",
+     "text": "베트남산 꿀 수입은 2023년 407.8톤이었어요.",
+     "tts": "베트남산 꿀 수입은 이천이십삼 년 사백칠 점 팔 톤이었어요.",
+     "vi": "Mật Việt nhập năm 2023 là 407,8 tấn.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s02-28",
+     "text": "작년엔 1,480.5톤으로 늘었고요.",
+     "tts": "작년엔 천사백팔십 점 오 톤으로 늘었고요.",
+     "vi": "Năm ngoái tăng lên 1.480,5 tấn.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s02-29",
+     "text": "올해는 8월까지만 1,856.9톤이 들어왔습니다.",
+     "tts": "올해는 팔월까지만 천팔백오십육 점 구 톤이 들어왔습니다.",
+     "vi": "Năm nay chỉ tới tháng 8 đã nhập 1.856,9 tấn.",
+     "facts": [
+      "f14"
+     ]
+    },
+    {
+     "id": "s02-30",
+     "text": "큰 꿀병으로 치면 약 77만 병이에요.",
+     "tts": "큰 꿀병으로 치면 약 칠십칠만 병이에요.",
+     "vi": "Quy ra bình lớn là khoảng 77 vạn bình.",
+     "facts": [
+      "f56"
+     ]
+    },
+    {
+     "id": "s02-31",
+     "text": "8개월 만에 2023년 1년 치의 4.5배를 넘은 겁니다.",
+     "tts": "팔 개월 만에 이천이십삼 년 일 년 치의 사 점 오 배를 넘은 겁니다.",
+     "vi": "Chỉ 8 tháng đã vượt 4,5 lần lượng cả năm 2023.",
+     "facts": [
+      "f15"
+     ]
+    },
+    {
+     "id": "s02-32",
+     "text": "창고엔 국산 꿀이 쌓이고, 장바구니엔 베트남 꿀이 담기는 겁니다.",
+     "vi": "Kho thì chất mật nội, còn giỏ đi chợ thì đựng mật Việt.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "character",
+   "chapter": "순자 할머니의 꿀 큰 병",
+   "lines": [
+    {
+     "id": "s03-01",
+     "text": "이쯤에서 한 분을 소개해 드릴게요.",
+     "vi": "Đến đây xin giới thiệu một người.",
+     "facts": []
+    },
+    {
+     "id": "s03-02",
+     "text": "충북 청주에 사는 일흔 살 박순자 할머니입니다.",
+     "vi": "Bà Park Sun-ja, 70 tuổi, sống ở Cheongju, Chungbuk.",
+     "facts": []
+    },
+    {
+     "id": "s03-03",
+     "text": "여러 사례를 모아 만든 가상의 인물입니다.",
+     "vi": "Đây là nhân vật hư cấu tổng hợp từ nhiều trường hợp.",
+     "facts": []
+    },
+    {
+     "id": "s03-04",
+     "text": "순자 할머니에게 꿀은 그냥 단것이 아니었습니다.",
+     "vi": "Với bà Sun-ja, mật ong không chỉ là đồ ngọt.",
+     "facts": []
+    },
+    {
+     "id": "s03-05",
+     "text": "어릴 적 감기에 걸리면 어머니가 꿀물을 타 주셨대요.",
+     "vi": "Hồi nhỏ mỗi lần cảm, mẹ bà pha nước mật cho uống.",
+     "facts": []
+    },
+    {
+     "id": "s03-06",
+     "text": "뜨거운 물에 꿀 한 숟가락을 넣고 휘휘 저으면,",
+     "vi": "Cho một thìa mật vào nước nóng, khuấy đều,",
+     "facts": []
+    },
+    {
+     "id": "s03-07",
+     "text": "달큰한 냄새가 방 안 가득 퍼졌답니다.",
+     "vi": "mùi ngọt dịu lan khắp phòng.",
+     "facts": []
+    },
+    {
+     "id": "s03-08",
+     "text": "시집간 뒤로는 명절마다 꿀 큰 병을 샀어요.",
+     "vi": "Lấy chồng rồi, lễ Tết nào bà cũng mua bình mật lớn.",
+     "facts": []
+    },
+    {
+     "id": "s03-09",
+     "text": "시부모님께 하나, 친정어머니께 하나.",
+     "vi": "Một bình cho bố mẹ chồng, một bình cho mẹ đẻ.",
+     "facts": []
+    },
+    {
+     "id": "s03-10",
+     "text": "보자기에 싸서 두 손으로 들고 가면 그렇게 뿌듯했대요.",
+     "vi": "Gói trong khăn bojagi, hai tay xách đi mà thấy tự hào.",
+     "facts": []
+    },
+    {
+     "id": "s03-11",
+     "text": "그런데 언제부턴가 꿀 앞에서 자꾸 멈칫하게 됐습니다.",
+     "vi": "Nhưng từ lúc nào đó, bà cứ khựng lại trước quầy mật.",
+     "facts": []
+    },
+    {
+     "id": "s03-12",
+     "text": "동네에서 \"그 꿀 다 설탕물이래\" 하는 말을 들은 뒤부터요.",
+     "vi": "Từ khi nghe hàng xóm bảo: \"Mật đó toàn nước đường thôi.\"",
+     "facts": []
+    },
+    {
+     "id": "s03-13",
+     "text": "시골 장에서 산 꿀이 겨울에 하얗게 굳자,",
+     "vi": "Bình mật mua ở chợ quê đông cứng trắng lại vào mùa đông,",
+     "facts": []
+    },
+    {
+     "id": "s03-14",
+     "text": "옆집 할머니가 \"가짜라서 굳는 거야\" 하셨대요.",
+     "vi": "bà cụ nhà bên nói: \"Giả nên mới đông đấy.\"",
+     "facts": []
+    },
+    {
+     "id": "s03-15",
+     "text": "정말 그런지, 할머니는 지금도 모릅니다.",
+     "vi": "Có đúng vậy không, đến giờ bà vẫn không biết.",
+     "facts": []
+    },
+    {
+     "id": "s03-16",
+     "text": "올해도 설이 다가옵니다.",
+     "vi": "Năm nay Seollal lại đến gần.",
+     "facts": []
+    },
+    {
+     "id": "s03-17",
+     "text": "손주가 대학에 붙은 기념으로 사돈댁에 꿀을 보내고 싶대요.",
+     "vi": "Bà muốn gửi mật sang nhà thông gia mừng cháu đỗ đại học.",
+     "facts": []
+    },
+    {
+     "id": "s03-18",
+     "text": "마트에 가 보니 국산 꿀 큰 병 옆에 수입 꿀 병이 나란히 놓여 있었습니다.",
+     "vi": "Ra siêu thị, cạnh bình mật nội lớn là những bình mật nhập khẩu xếp hàng.",
+     "facts": []
+    },
+    {
+     "id": "s03-19",
+     "text": "국산을 사자니 진짜인지 모르겠고,",
+     "vi": "Mua mật nội thì không biết có thật không,",
+     "facts": []
+    },
+    {
+     "id": "s03-20",
+     "text": "수입을 사자니 사돈 볼 낯이 없고요.",
+     "vi": "mua mật ngoại thì ngại mặt với thông gia.",
+     "facts": []
+    },
+    {
+     "id": "s03-21",
+     "text": "할머니가 딸에게 전화로 물었대요.",
+     "vi": "Bà gọi điện hỏi con gái.",
+     "facts": []
+    },
+    {
+     "id": "s03-22",
+     "text": "\"얘, 요새 진짜 꿀은 어디서 사니?\"",
+     "vi": "\"Con ơi, dạo này mật thật mua ở đâu?\"",
+     "facts": []
+    },
+    {
+     "id": "s03-23",
+     "text": "딸도 선뜻 대답을 못 했답니다.",
+     "vi": "Con gái cũng không trả lời ngay được.",
+     "facts": []
+    },
+    {
+     "id": "s03-24",
+     "text": "오늘은 순자 할머니의 이 질문에 차근차근 답해 보겠습니다.",
+     "vi": "Hôm nay ta sẽ lần lượt trả lời câu hỏi này của bà Sun-ja.",
+     "facts": []
+    },
+    {
+     "id": "s03-25",
+     "text": "할머니가 결국 어떤 꿀을 골랐는지는, 끝에서 말씀드릴게요.",
+     "vi": "Cuối cùng bà chọn mật gì, tôi sẽ kể ở cuối video.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "term",
+   "chapter": "믿음값",
+   "lines": [
+    {
+     "id": "s04-01",
+     "text": "여기서 꼭 짚을 게 하나 있습니다.",
+     "vi": "Ở đây có một điều nhất định phải nói.",
+     "facts": []
+    },
+    {
+     "id": "s04-02",
+     "text": "꿀 한 병 값에는 꿀만 들어 있지 않아요.",
+     "vi": "Giá một bình mật không chỉ có mật trong đó.",
+     "facts": []
+    },
+    {
+     "id": "s04-03",
+     "text": "\"이건 진짜다\" 하고 믿을 수 있는 값도 함께 들어 있습니다.",
+     "vi": "Mà còn có cả phần giá của việc tin được \"cái này là thật\".",
+     "facts": []
+    },
+    {
+     "id": "s04-04",
+     "text": "오늘은 이걸 '믿음값'이라고 부르겠습니다.",
+     "vi": "Hôm nay ta gọi nó là 'giá lòng tin'.",
+     "facts": []
+    },
+    {
+     "id": "s04-05",
+     "text": "믿음값이 제대로 서 있으면 어떻게 될까요?",
+     "vi": "Khi giá lòng tin đứng vững thì sao?",
+     "facts": []
+    },
+    {
+     "id": "s04-06",
+     "text": "진짜 꿀은 제값을 받고, 사는 사람은 마음 놓고 삽니다.",
+     "vi": "Mật thật được đúng giá, người mua yên tâm mua.",
+     "facts": []
+    },
+    {
+     "id": "s04-07",
+     "text": "그런데 믿음값이 무너지면 거꾸로 됩니다.",
+     "vi": "Nhưng khi giá lòng tin sụp đổ, mọi thứ đảo ngược.",
+     "facts": []
+    },
+    {
+     "id": "s04-08",
+     "text": "진짜 꿀도 가짜 취급을 받고,",
+     "vi": "Mật thật cũng bị coi như mật giả,",
+     "facts": []
+    },
+    {
+     "id": "s04-09",
+     "text": "사는 사람은 \"어차피 못 믿을 바엔 싼 걸로\" 하고 돌아서죠.",
+     "vi": "người mua thì quay đi: \"Đằng nào cũng không tin được thì lấy loại rẻ.\"",
+     "facts": []
+    },
+    {
+     "id": "s04-10",
+     "text": "업계도 같은 말을 합니다.",
+     "vi": "Giới trong ngành cũng nói vậy.",
+     "facts": []
+    },
+    {
+     "id": "s04-11",
+     "text": "수입이 늘어난 건 국산이 비싸서만은 아니라는 거예요.",
+     "vi": "Nhập khẩu tăng không chỉ vì hàng nội đắt.",
+     "facts": [
+      "f48"
+     ]
+    },
+    {
+     "id": "s04-12",
+     "text": "국산 꿀에 대한 소비자의 근본적인 불신 때문이라고 봅니다.",
+     "vi": "Mà vì sự bất tín căn bản của người tiêu dùng với mật nội.",
+     "facts": [
+      "f48"
+     ]
+    },
+    {
+     "id": "s04-13",
+     "text": "창고에 진짜 꿀이 산더미인데, 믿음값은 바닥까지 떨어진 거죠.",
+     "vi": "Kho thì mật thật chất đống, mà giá lòng tin rơi xuống đáy.",
+     "facts": []
+    },
+    {
+     "id": "s04-14",
+     "text": "그럼 믿음값은 어디서, 왜 깎였을까요?",
+     "vi": "Vậy giá lòng tin bị bào mòn ở đâu, vì sao?",
+     "facts": []
+    },
+    {
+     "id": "s04-15",
+     "text": "크게 세 군데에서 새고 있습니다.",
+     "vi": "Nó đang rò rỉ ở ba chỗ lớn.",
+     "facts": []
+    },
+    {
+     "id": "s04-16",
+     "text": "하나씩 차례로 보시죠.",
+     "vi": "Ta lần lượt xem từng chỗ.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "point",
+   "chapter": "첫째, 설탕 먹은 벌의 꿀",
+   "lines": [
+    {
+     "id": "s05-01",
+     "text": "첫째, 꿀병 속에 '설탕 먹은 벌의 꿀'이 함께 팔립니다.",
+     "vi": "Thứ nhất: 'mật của ong ăn đường' cũng được bán chung trong bình mật.",
+     "facts": []
+    },
+    {
+     "id": "s05-02",
+     "text": "이름은 사양꿀, 또는 사양벌꿀이라고 합니다.",
+     "vi": "Tên gọi là 사양꿀 hay 사양벌꿀 (mật nuôi đường).",
+     "facts": []
+    },
+    {
+     "id": "s05-03",
+     "text": "벌에게 꽃꿀 대신 설탕을 먹여서 받아 낸 꿀이에요.",
+     "vi": "Là mật lấy từ ong được cho ăn đường thay mật hoa.",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s05-04",
+     "text": "2016년, 식약처가 식품 기준에 새로 넣어 식품으로 인정했습니다.",
+     "tts": "이천십육 년, 식약처가 식품 기준에 새로 넣어 식품으로 인정했습니다.",
+     "vi": "Năm 2016, Bộ An toàn Thực phẩm đưa vào tiêu chuẩn và công nhận là thực phẩm.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s05-05",
+     "text": "2017년부터는 벌꿀과 나눠서 표시하게 했고요.",
+     "tts": "이천십칠 년부터는 벌꿀과 나눠서 표시하게 했고요.",
+     "vi": "Từ 2017 thì bắt ghi nhãn tách biệt với mật ong.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s05-06",
+     "text": "그런데 믿기 어려우시겠지만,",
+     "vi": "Nhưng có lẽ khó tin,",
+     "facts": []
+    },
+    {
+     "id": "s05-07",
+     "text": "식약처가 따져 보니, 이 사양꿀을 식품으로 파는 나라는 한국뿐이었습니다.",
+     "vi": "Bộ An toàn Thực phẩm và Dược phẩm rà lại thì nước bán loại mật nuôi đường này như thực phẩm chỉ có Hàn Quốc.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s05-08",
+     "text": "국제식품규격위원회도, 유럽연합도, 일본도",
+     "vi": "Ủy ban Codex, Liên minh châu Âu, cả Nhật Bản",
+     "facts": [
+      "f30"
+     ]
+    },
+    {
+     "id": "s05-09",
+     "text": "사양꿀을 따로 된 식품 유형으로 두지 않아요.",
+     "vi": "đều không đặt mật nuôi đường thành một loại thực phẩm riêng.",
+     "facts": [
+      "f30"
+     ]
+    },
+    {
+     "id": "s05-10",
+     "text": "그럼 사양꿀은 얼마나 될까요?",
+     "vi": "Vậy mật nuôi đường chiếm bao nhiêu?",
+     "facts": []
+    },
+    {
+     "id": "s05-11",
+     "text": "국내 꿀 시장의 약 35%가 사양꿀이라는 추정이 있습니다.",
+     "tts": "국내 꿀 시장의 약 삼십오 퍼센트가 사양꿀이라는 추정이 있습니다.",
+     "vi": "Có ước tính khoảng 35% thị trường mật trong nước là mật nuôi đường.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s05-12",
+     "text": "꿀 세 병 가운데 한 병 남짓이라는 얘기죠.",
+     "vi": "Tức là cứ ba bình thì hơn một bình.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s05-13",
+     "text": "생산도 크게 늘었어요.",
+     "vi": "Sản lượng cũng tăng mạnh.",
+     "facts": []
+    },
+    {
+     "id": "s05-14",
+     "text": "2014년 3,200톤이던 사양꿀이",
+     "tts": "이천십사 년 삼천이백 톤이던 사양꿀이",
+     "vi": "Mật nuôi đường từ 3.200 tấn năm 2014",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s05-15",
+     "text": "2021년엔 6,529톤, 104%나 늘었습니다.",
+     "tts": "이천이십일 년엔 육천오백이십구 톤, 백사 퍼센트나 늘었습니다.",
+     "vi": "đến 2021 thành 6.529 tấn, tăng tới 104%.",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s05-16",
+     "text": "왜 이렇게 늘었을까요?",
+     "vi": "Vì sao tăng nhiều thế?",
+     "facts": []
+    },
+    {
+     "id": "s05-17",
+     "text": "농가 말로는 사양꿀은 뜨는 비용이 천연꿀의 5분의 1이라고 합니다.",
+     "tts": "농가 말로는 사양꿀은 뜨는 비용이 천연꿀의 오분의 일이라고 합니다.",
+     "vi": "Theo lời nông hộ, chi phí quay mật nuôi đường chỉ bằng 1/5 mật tự nhiên.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s05-18",
+     "text": "값이 싸니 찾는 사람도 많고요.",
+     "vi": "Giá rẻ nên người tìm mua cũng nhiều.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s05-19",
+     "text": "문제는 이름과 표시입니다.",
+     "vi": "Vấn đề nằm ở tên gọi và nhãn mác.",
+     "facts": []
+    },
+    {
+     "id": "s05-20",
+     "text": "사양꿀 병에는 이런 문구를 적어야 해요.",
+     "vi": "Bình mật nuôi đường phải ghi dòng chữ này.",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s05-21",
+     "text": "'꿀벌이 설탕을 먹고 저장해 생산한 꿀'.",
+     "vi": "'Mật do ong ăn đường rồi tích trữ mà làm ra'.",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s05-22",
+     "text": "그런데 그 글자 크기 기준이 12포인트입니다.",
+     "tts": "그런데 그 글자 크기 기준이 십이 포인트입니다.",
+     "vi": "Nhưng cỡ chữ quy định chỉ là 12 point.",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s05-23",
+     "text": "앞면엔 '꿀'이라고 크게 적혀 있으니, 눈이 먼저 그리로 가죠.",
+     "vi": "Mặt trước ghi chữ 'mật' to, nên mắt nhìn vào đó trước.",
+     "facts": []
+    },
+    {
+     "id": "s05-24",
+     "text": "빵이나 떡도 마찬가지입니다.",
+     "vi": "Bánh mì, bánh gạo cũng vậy.",
+     "facts": []
+    },
+    {
+     "id": "s05-25",
+     "text": "한 제빵 대기업의 '꿀' 이름 붙은 빵과 떡 38개 가운데",
+     "tts": "한 제빵 대기업의 꿀 이름 붙은 빵과 떡 서른여덟 개 가운데",
+     "vi": "Trong 38 loại bánh có chữ 'mật' trong tên của một hãng bánh lớn,",
+     "facts": [
+      "f36"
+     ]
+    },
+    {
+     "id": "s05-26",
+     "text": "천연꿀로 표기된 건 4개뿐이었어요.",
+     "tts": "천연꿀로 표기된 건 네 개뿐이었어요.",
+     "vi": "chỉ 4 loại ghi là mật tự nhiên.",
+     "facts": [
+      "f36"
+     ]
+    },
+    {
+     "id": "s05-27",
+     "text": "꿀 음료도 상당수에 사양꿀이 들어간 것으로 알려졌습니다.",
+     "vi": "Nhiều loại nước uống mật ong cũng được cho là có mật nuôi đường.",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s05-28",
+     "text": "게다가 맛으로는 가려내기도 어렵습니다.",
+     "vi": "Hơn nữa, nếm cũng khó phân biệt.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s05-29",
+     "text": "천연꿀과 사양꿀은 탄소동위원소 검사를 해야 구별됩니다.",
+     "vi": "Mật tự nhiên và mật nuôi đường phải đo đồng vị carbon mới phân biệt được.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s05-30",
+     "text": "2024년 국정감사에서 농식품부 장관은 이름에 '설탕'을 넣겠다고 했습니다.",
+     "tts": "이천이십사 년 국정감사에서 농식품부 장관은 이름에 설탕을 넣겠다고 했습니다.",
+     "vi": "Tại phiên chất vấn Quốc hội 2024, Bộ trưởng Nông nghiệp nói sẽ đưa chữ 'đường' vào tên.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s05-31",
+     "text": "하지만 생산자 단체끼리 입장이 달라, 아직 이름은 그대로인 것으로 보입니다.",
+     "vi": "Nhưng các hội sản xuất bất đồng, nên có vẻ tên gọi vẫn như cũ.",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s05-32",
+     "text": "국산 꿀이라 샀는데 사양꿀이었다면, 믿음값은 그만큼 깎입니다.",
+     "vi": "Mua tưởng là mật nội mà hóa ra mật nuôi đường, thì giá lòng tin bị bào mòn chừng ấy.",
+     "facts": []
+    },
+    {
+     "id": "s05-33",
+     "text": "그런데 여기서 끝이 아닙니다.",
+     "vi": "Nhưng chưa hết.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "point",
+   "chapter": "둘째, 국산 옷 입은 수입 꿀",
+   "lines": [
+    {
+     "id": "s06-01",
+     "text": "둘째, 베트남 꿀이 국산 옷을 입으면 꿀만 보고는 가려내기 어렵습니다.",
+     "vi": "Thứ hai: mật Việt đội lốt mật nội thì chỉ nhìn vào mật rất khó phân biệt.",
+     "facts": []
+    },
+    {
+     "id": "s06-02",
+     "text": "먼저 베트남 꿀이 왜 늘었는지부터 보죠.",
+     "vi": "Trước hết hãy xem vì sao mật Việt tăng.",
+     "facts": []
+    },
+    {
+     "id": "s06-03",
+     "text": "한국과 베트남이 맺은 자유무역협정, FTA 때문입니다.",
+     "vi": "Là do Hiệp định thương mại tự do Hàn - Việt, FTA.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s06-04",
+     "text": "베트남 꿀 관세가 해마다 조금씩 내려왔어요.",
+     "vi": "Thuế nhập mật Việt giảm dần từng năm.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s06-05",
+     "text": "올해는 48.6% 수준까지 낮아졌습니다.",
+     "tts": "올해는 사십팔 점 육 퍼센트 수준까지 낮아졌습니다.",
+     "vi": "Năm nay đã xuống mức 48,6%.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s06-06",
+     "text": "그리고 2029년부터는 관세가 아예 없어집니다.",
+     "tts": "그리고 이천이십구 년부터는 관세가 아예 없어집니다.",
+     "vi": "Và từ năm 2029 thuế sẽ về 0 hẳn.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s06-07",
+     "text": "올해 1월부터 3월까지 들어온 꿀은 713톤이 넘었어요.",
+     "tts": "올해 일 월부터 삼 월까지 들어온 꿀은 칠백십삼 톤이 넘었어요.",
+     "vi": "Mật nhập từ tháng 1 đến tháng 3 năm nay vượt 713 tấn.",
+     "facts": [
+      "f49"
+     ]
+    },
+    {
+     "id": "s06-08",
+     "text": "작년 같은 기간 202톤의 3배가 넘습니다.",
+     "tts": "작년 같은 기간 이백이 톤의 세 배가 넘습니다.",
+     "vi": "Hơn gấp 3 lần 202 tấn cùng kỳ năm ngoái.",
+     "facts": [
+      "f49"
+     ]
+    },
+    {
+     "id": "s06-09",
+     "text": "그 가운데 676톤, 95.3%가 베트남산이었다고 합니다.",
+     "tts": "그 가운데 육백칠십육 톤, 구십오 점 삼 퍼센트가 베트남산이었다고 합니다.",
+     "vi": "Trong đó 676 tấn, tức 95,3%, là mật Việt.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s06-10",
+     "text": "꿀을 수입하는 것 자체는 법을 어긴 게 아닙니다.",
+     "vi": "Bản thân việc nhập mật không vi phạm pháp luật.",
+     "facts": []
+    },
+    {
+     "id": "s06-11",
+     "text": "문제는 그 꿀이 국산으로 둔갑할 때예요.",
+     "vi": "Vấn đề là khi số mật đó đội lốt mật nội.",
+     "facts": []
+    },
+    {
+     "id": "s06-12",
+     "text": "2023년엔 국산과 베트남산을 섞은 꿀 864kg이",
+     "tts": "이천이십삼 년엔 국산과 베트남산을 섞은 꿀 팔백육십사 킬로그램이",
+     "vi": "Năm 2023, 864kg mật trộn mật nội với mật Việt",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s06-13",
+     "text": "원산지를 거짓으로 표시해 형사입건됐습니다.",
+     "vi": "bị khởi tố hình sự vì ghi sai xuất xứ.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s06-14",
+     "text": "업계 검사에서도 이런 일이 나왔어요.",
+     "vi": "Trong kiểm tra của ngành cũng phát hiện chuyện như vậy.",
+     "facts": []
+    },
+    {
+     "id": "s06-15",
+     "text": "국산 천연꿀이라며 검사를 맡긴 꿀 가운데",
+     "vi": "Trong số mật được gửi kiểm tra với danh nghĩa mật tự nhiên nội,",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s06-16",
+     "text": "36드럼, 1만 368kg이 베트남산이라는 판명을 받았습니다.",
+     "tts": "서른여섯 드럼, 만 삼백육십팔 킬로그램이 베트남산이라는 판명을 받았습니다.",
+     "vi": "36 thùng phuy, 10.368kg bị xác định là mật Việt.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s06-17",
+     "text": "다만 정식 검사법이 아닌, '합리적 판명'이었다고 합니다.",
+     "vi": "Tuy vậy đó là 'phán định hợp lý', chưa phải phương pháp kiểm định chính thức.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s06-18",
+     "text": "왜 정식 검사법이 없을까요?",
+     "vi": "Sao lại không có phương pháp chính thức?",
+     "facts": []
+    },
+    {
+     "id": "s06-19",
+     "text": "꿀만 보고 원산지를 가리는 검정법이 아직 없기 때문입니다.",
+     "vi": "Vì chưa có phép thử xác định xuất xứ chỉ từ chính mật ong.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s06-20",
+     "text": "국립농산물품질관리원이 개발 중인데, 목표 시점이 2028년이에요.",
+     "tts": "국립농산물품질관리원이 개발 중인데, 목표 시점이 이천이십팔 년이에요.",
+     "vi": "Cơ quan Quản lý chất lượng nông sản quốc gia đang phát triển, mục tiêu là năm 2028.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s06-21",
+     "text": "관세가 없어지기 바로 한 해 전입니다.",
+     "vi": "Ngay trước năm thuế về 0 một năm.",
+     "facts": [
+      "f22",
+      "f17"
+     ]
+    },
+    {
+     "id": "s06-22",
+     "text": "그때까지는 둔갑한 꿀을 꿀만 보고 잡아내기 어렵다는 얘기죠.",
+     "vi": "Nghĩa là tới lúc đó, khó bắt được mật đội lốt nếu chỉ dựa vào mật.",
+     "facts": []
+    },
+    {
+     "id": "s06-23",
+     "text": "사는 사람 입장에선 어떨까요?",
+     "vi": "Đứng ở phía người mua thì sao?",
+     "facts": []
+    },
+    {
+     "id": "s06-24",
+     "text": "국산 값을 치렀는데 속은 베트남 꿀일 수 있다는 의심,",
+     "vi": "Nỗi nghi trả giá mật nội mà ruột có thể là mật Việt,",
+     "facts": []
+    },
+    {
+     "id": "s06-25",
+     "text": "이 의심이 국산 꿀 전체의 믿음값을 깎습니다.",
+     "vi": "chính nỗi nghi đó bào mòn giá lòng tin của toàn bộ mật nội.",
+     "facts": []
+    },
+    {
+     "id": "s06-26",
+     "text": "다음은 마지막, 셋째 이유입니다.",
+     "vi": "Tiếp theo là lý do thứ ba, cũng là cuối cùng.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "point",
+   "chapter": "셋째, 도장 찍힌 꿀은 드물다",
+   "lines": [
+    {
+     "id": "s07-01",
+     "text": "셋째, 진짜를 증명하는 도장이 너무 드뭅니다.",
+     "vi": "Thứ ba: con dấu chứng minh hàng thật quá hiếm.",
+     "facts": []
+    },
+    {
+     "id": "s07-02",
+     "text": "우리나라에도 꿀 등급제가 있습니다.",
+     "vi": "Hàn Quốc cũng có chế độ xếp hạng mật ong.",
+     "facts": []
+    },
+    {
+     "id": "s07-03",
+     "text": "1+, 1, 2등급으로 나눠 매기는 제도예요.",
+     "tts": "일 플러스, 일, 이 등급으로 나눠 매기는 제도예요.",
+     "vi": "Là chế độ chia hạng 1+, 1 và 2.",
+     "facts": [
+      "f09"
+     ]
+    },
+    {
+     "id": "s07-04",
+     "text": "축산물품질평가원이 맡고 있죠.",
+     "vi": "Do Viện Đánh giá chất lượng sản phẩm chăn nuôi phụ trách.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s07-05",
+     "text": "이 등급은 국내산 천연꿀만 받을 수 있어요.",
+     "vi": "Hạng này chỉ dành cho mật tự nhiên trong nước.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s07-06",
+     "text": "사양꿀이나 수입 꿀은 아예 대상이 아닙니다.",
+     "vi": "Mật nuôi đường hay mật nhập khẩu hoàn toàn không thuộc diện.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s07-07",
+     "text": "등급 표시가 있으면, 국산 천연꿀이라는 뜻이죠.",
+     "vi": "Có dấu hạng nghĩa là mật tự nhiên nội.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s07-08",
+     "text": "그런데 국산 꿀 등급제 참여율은 3%에 불과합니다.",
+     "tts": "그런데 국산 꿀 등급제 참여율은 삼 퍼센트에 불과합니다.",
+     "vi": "Nhưng tỉ lệ tham gia xếp hạng của mật nội chỉ có 3%.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s07-09",
+     "text": "백 가운데 셋만 이 제도 안에 들어와 있다는 얘기예요.",
+     "vi": "Tức là trăm phần chỉ có ba nằm trong chế độ này.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s07-10",
+     "text": "왜 이렇게 적을까요?",
+     "vi": "Sao lại ít thế?",
+     "facts": []
+    },
+    {
+     "id": "s07-11",
+     "text": "검사가 몰리는 5월에서 9월 사이엔",
+     "tts": "검사가 몰리는 오월에서 구월 사이엔",
+     "vi": "Từ tháng 5 đến tháng 9, khi việc kiểm tra dồn lại,",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s07-12",
+     "text": "꿀 검사가 두 달 넘게 밀린다고 합니다.",
+     "vi": "việc kiểm tra mật bị chậm hơn hai tháng.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s07-13",
+     "text": "꿀을 한창 뜨는 철에 검사 창구가 막히는 셈이죠.",
+     "vi": "Đúng mùa quay mật thì cửa kiểm tra lại tắc.",
+     "facts": []
+    },
+    {
+     "id": "s07-14",
+     "text": "또 하나, 국산 꿀은 약 70%가 직거래로 팔립니다.",
+     "tts": "또 하나, 국산 꿀은 약 칠십 퍼센트가 직거래로 팔립니다.",
+     "vi": "Thêm nữa, khoảng 70% mật nội được bán trực tiếp.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s07-15",
+     "text": "농가가 아는 사람, 단골에게 바로 파는 거예요.",
+     "vi": "Nông hộ bán thẳng cho người quen, khách quen.",
+     "facts": []
+    },
+    {
+     "id": "s07-16",
+     "text": "아는 사이엔 도장보다 얼굴을 믿으니까요.",
+     "vi": "Giữa người quen thì tin mặt người hơn tin con dấu.",
+     "facts": []
+    },
+    {
+     "id": "s07-17",
+     "text": "하지만 낯선 사람에겐 그 얼굴이 보이지 않습니다.",
+     "vi": "Nhưng với người lạ thì không thấy được gương mặt ấy.",
+     "facts": []
+    },
+    {
+     "id": "s07-18",
+     "text": "이제 값을 한번 보시죠.",
+     "vi": "Giờ hãy xem giá.",
+     "facts": []
+    },
+    {
+     "id": "s07-19",
+     "text": "작년 양봉농협이 1+등급 아까시꿀을 사들인 값은 1kg에 1만 2,500원.",
+     "tts": "작년 양봉농협이 일 플러스 등급 아까시꿀을 사들인 값은 일 킬로그램에 만 이천오백 원.",
+     "vi": "Năm ngoái HTX nuôi ong mua mật keo hạng 1+ với giá 12.500 won/kg.",
+     "facts": [
+      "f09"
+     ]
+    },
+    {
+     "id": "s07-20",
+     "text": "큰 병 2.4kg으로 치면 약 3만 원입니다.",
+     "tts": "큰 병 이 점 사 킬로그램으로 치면 약 삼만 원입니다.",
+     "vi": "Quy ra bình lớn 2,4kg là khoảng 3 vạn won.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s07-21",
+     "text": "병값, 포장값은 빼고 농가가 받는 몫이에요.",
+     "vi": "Đó là phần nông dân nhận, chưa tính bình và bao bì.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s07-22",
+     "text": "게다가 빈 꿀병 같은 자재값은 1~2년 사이 두 배로 뛰었다고 합니다.",
+     "tts": "게다가 빈 꿀병 같은 자재값은 일이 년 사이 두 배로 뛰었다고 합니다.",
+     "vi": "Thêm nữa, giá vật tư như bình rỗng đựng mật đã tăng gấp đôi trong 1-2 năm.",
+     "facts": [
+      "f44"
+     ]
+    },
+    {
+     "id": "s07-23",
+     "text": "한 농가 직거래 글을 보면, 검사받은 아카시아꿀 큰 병이 5만 원이었어요.",
+     "tts": "한 농가 직거래 글을 보면, 검사받은 아카시아꿀 큰 병이 오만 원이었어요.",
+     "vi": "Theo một tin rao bán trực tiếp của một nông hộ, bình mật keo lớn đã qua kiểm là 5 vạn won.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s07-24",
+     "text": "최고 등급 꿀을 넘겨도 농가가 받는 값은 한 병에 3만 원 정도.",
+     "tts": "최고 등급 꿀을 넘겨도 농가가 받는 값은 한 병에 삼만 원 정도.",
+     "vi": "Bán mật hạng cao nhất, giá nông dân nhận cũng chỉ khoảng 3 vạn won một bình.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s07-25",
+     "text": "그런데 사는 쪽은 그 값에도 \"진짜냐\"고 묻습니다.",
+     "vi": "Vậy mà bên mua ở giá đó vẫn hỏi: \"Có thật không?\"",
+     "facts": []
+    },
+    {
+     "id": "s07-26",
+     "text": "이게 왜 우리 일이냐면요.",
+     "vi": "Vì sao đây là chuyện của chúng ta?",
+     "facts": []
+    },
+    {
+     "id": "s07-27",
+     "text": "진짜 꿀이 제값을 못 받으면, 꿀을 뜨는 농가가 버티기 어렵기 때문입니다.",
+     "vi": "Vì nếu mật thật không được đúng giá, nông hộ quay mật khó trụ nổi.",
+     "facts": []
+    },
+    {
+     "id": "s07-28",
+     "text": "실제로 전국 양봉농가는 5년 만에 30% 줄었다고 해요.",
+     "tts": "실제로 전국 양봉농가는 오 년 만에 삼십 퍼센트 줄었다고 해요.",
+     "vi": "Thực tế số hộ nuôi ong cả nước giảm 30% trong 5 năm.",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s07-29",
+     "text": "믿음값이 무너지면, 정직한 꿀이 설 자리도 좁아지는 거죠.",
+     "vi": "Giá lòng tin sụp đổ thì chỗ đứng của mật trung thực cũng hẹp lại.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "fair",
+   "chapter": "공정하게 짚을 것들",
+   "lines": [
+    {
+     "id": "s08-01",
+     "text": "한쪽 얘기만 하면 안 되니, 공정하게 짚을 게 있습니다.",
+     "vi": "Không thể chỉ nói một phía, nên có mấy điều cần nói cho công bằng.",
+     "facts": []
+    },
+    {
+     "id": "s08-02",
+     "text": "먼저, 베트남 꿀을 사는 분들이 잘못하신 게 아닙니다.",
+     "vi": "Trước hết, người mua mật Việt không hề làm sai.",
+     "facts": []
+    },
+    {
+     "id": "s08-03",
+     "text": "정식으로 들여온 꿀이고, 고르는 건 사는 사람의 권리예요.",
+     "vi": "Đó là mật nhập chính ngạch, và chọn mua là quyền của người mua.",
+     "facts": []
+    },
+    {
+     "id": "s08-04",
+     "text": "값도 싸고 진하고 맛있다는 분도 많습니다.",
+     "vi": "Nhiều người còn bảo vừa rẻ, vừa đặc, vừa ngon.",
+     "facts": []
+    },
+    {
+     "id": "s08-05",
+     "text": "다만 하나만 기억해 주세요.",
+     "vi": "Chỉ xin nhớ một điều.",
+     "facts": []
+    },
+    {
+     "id": "s08-06",
+     "text": "국산이라고 비싸게 샀는데, 속은 베트남 꿀일 수도 있다는 점입니다.",
+     "vi": "Mua đắt vì tưởng mật nội, nhưng ruột có thể là mật Việt.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s08-07",
+     "text": "다음으로, 관세를 두고 정부 탓을 하는 목소리도 있습니다.",
+     "vi": "Tiếp theo, có ý kiến đổ lỗi cho chính phủ về thuế.",
+     "facts": []
+    },
+    {
+     "id": "s08-08",
+     "text": "하지만 관세가 해마다 내려가는 건 FTA 때 정해 둔 일정이에요.",
+     "vi": "Nhưng việc thuế giảm hằng năm là lộ trình đã định khi ký FTA.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s08-09",
+     "text": "어느 한 정부가 올해 갑자기 내린 게 아닙니다.",
+     "vi": "Không phải một chính phủ nào đó đột ngột hạ trong năm nay.",
+     "facts": []
+    },
+    {
+     "id": "s08-10",
+     "text": "농식품부는 이달 중순쯤 제2차 양봉산업 육성 종합계획 초안을 내고,",
+     "tts": "농식품부는 이달 중순쯤 제이 차 양봉산업 육성 종합계획 초안을 내고,",
+     "vi": "Bộ Nông nghiệp sẽ công bố dự thảo Kế hoạch tổng thể phát triển ngành nuôi ong lần 2 vào giữa tháng này,",
+     "facts": [
+      "f58"
+     ]
+    },
+    {
+     "id": "s08-11",
+     "text": "내년부터 시행할 예정이라고 밝혔습니다.",
+     "vi": "và cho biết dự kiến thi hành từ năm sau.",
+     "facts": [
+      "f58"
+     ]
+    },
+    {
+     "id": "s08-12",
+     "text": "또 하나, 사양꿀 자체가 나쁜 음식은 아닙니다.",
+     "vi": "Một điều nữa, bản thân mật nuôi đường không phải thực phẩm xấu.",
+     "facts": []
+    },
+    {
+     "id": "s08-13",
+     "text": "정식으로 인정된 식품이고, 값이 싸서 찾는 분도 많아요.",
+     "vi": "Đó là thực phẩm được công nhận chính thức, rẻ nên cũng nhiều người tìm.",
+     "facts": [
+      "f28",
+      "f33"
+     ]
+    },
+    {
+     "id": "s08-14",
+     "text": "문제는 사양꿀이 아니라, 모르고 산다는 데 있습니다.",
+     "vi": "Vấn đề không phải mật nuôi đường, mà là mua mà không biết.",
+     "facts": []
+    },
+    {
+     "id": "s08-15",
+     "text": "\"차라리 미국 꿀이나 뉴질랜드 꿀을 사겠다\"는 분도 계시죠.",
+     "vi": "Cũng có người nói: \"Thà mua mật Mỹ hay mật New Zealand.\"",
+     "facts": []
+    },
+    {
+     "id": "s08-16",
+     "text": "유럽연합이나 일본엔 사양꿀이라는 식품 유형이 따로 없긴 합니다.",
+     "vi": "Đúng là EU hay Nhật Bản không có loại thực phẩm riêng gọi là mật nuôi đường.",
+     "facts": [
+      "f30"
+     ]
+    },
+    {
+     "id": "s08-17",
+     "text": "그런데 미국도 요즘 꿀이 모자랍니다.",
+     "vi": "Nhưng Mỹ dạo này cũng thiếu mật.",
+     "facts": []
+    },
+    {
+     "id": "s08-18",
+     "text": "작년 미국 꿀 생산은 한 해 전보다 14% 줄었어요.",
+     "tts": "작년 미국 꿀 생산은 한 해 전보다 십사 퍼센트 줄었어요.",
+     "vi": "Năm ngoái sản lượng mật Mỹ giảm 14% so với năm trước.",
+     "facts": [
+      "f46"
+     ]
+    },
+    {
+     "id": "s08-19",
+     "text": "양봉가가 받는 꿀값은 1파운드에 3.05달러, 27% 올랐고요.",
+     "tts": "양봉가가 받는 꿀값은 일 파운드에 삼 점 영오 달러, 이십칠 퍼센트 올랐고요.",
+     "vi": "Giá người nuôi ong nhận là 3,05 đô/pound, tăng 27%.",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s08-20",
+     "text": "수입 꿀이 언제까지나 쌀 거라고 장담하긴 어렵습니다.",
+     "vi": "Khó mà chắc mật nhập sẽ rẻ mãi.",
+     "facts": []
+    },
+    {
+     "id": "s08-21",
+     "text": "\"농협이 수입 꿀을 국산으로 판다\"는 말도 돕니다.",
+     "vi": "Cũng có lời đồn \"HTX bán mật nhập thành mật nội\".",
+     "facts": []
+    },
+    {
+     "id": "s08-22",
+     "text": "보도로 확인된 사례는 찾지 못했습니다.",
+     "vi": "Chúng tôi không tìm thấy trường hợp nào được báo chí xác nhận.",
+     "facts": []
+    },
+    {
+     "id": "s08-23",
+     "text": "오히려 양봉농협은 남는 꿀을 할인해 팔아야 할 처지라고 해요.",
+     "vi": "Ngược lại, HTX nuôi ong đang ở thế phải giảm giá bán mật thừa.",
+     "facts": [
+      "f08"
+     ]
+    },
+    {
+     "id": "s08-24",
+     "text": "식품업체를 찾아가 국산 천연꿀을 원료로 써 달라고 부탁도 했습니다.",
+     "vi": "Họ còn tìm đến các công ty thực phẩm, xin dùng mật tự nhiên nội làm nguyên liệu.",
+     "facts": [
+      "f50"
+     ]
+    },
+    {
+     "id": "s08-25",
+     "text": "액상과당이나 사양꿀과 값이 4~5배 차이 나니 쉽지 않았대요.",
+     "tts": "액상과당이나 사양꿀과 값이 네다섯 배 차이 나니 쉽지 않았대요.",
+     "vi": "Nhưng chênh giá 4-5 lần so với siro fructose hay mật nuôi đường nên không dễ.",
+     "facts": [
+      "f50"
+     ]
+    },
+    {
+     "id": "s08-26",
+     "text": "그래도 지금 조합의 천연꿀을 쓰는 식품업체가 약 50곳입니다.",
+     "tts": "그래도 지금 조합의 천연꿀을 쓰는 식품업체가 약 오십 곳입니다.",
+     "vi": "Dù vậy hiện có khoảng 50 công ty thực phẩm dùng mật tự nhiên của HTX.",
+     "facts": [
+      "f51"
+     ]
+    },
+    {
+     "id": "s08-27",
+     "text": "이렇게 보면 누구 한 사람의 잘못이라기보다,",
+     "vi": "Nhìn vậy thì không hẳn là lỗi của riêng ai,",
+     "facts": []
+    },
+    {
+     "id": "s08-28",
+     "text": "진짜인지 확인할 길이 좁은 게 문제입니다.",
+     "vi": "mà là con đường để xác minh hàng thật quá hẹp.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "worry",
+   "chapter": "남은 걱정",
+   "lines": [
+    {
+     "id": "s09-01",
+     "text": "그럼 남은 걱정은 무엇일까요?",
+     "vi": "Vậy điều còn lo là gì?",
+     "facts": []
+    },
+    {
+     "id": "s09-02",
+     "text": "첫 번째는 꿀벌 그 자체입니다.",
+     "vi": "Thứ nhất là chính con ong.",
+     "facts": []
+    },
+    {
+     "id": "s09-03",
+     "text": "꿀벌은 꿀만 만드는 게 아니에요.",
+     "vi": "Ong mật không chỉ làm ra mật.",
+     "facts": []
+    },
+    {
+     "id": "s09-04",
+     "text": "꽃가루를 옮겨 과일과 채소가 열매를 맺게 하죠.",
+     "vi": "Chúng chuyền phấn để rau quả đậu trái.",
+     "facts": []
+    },
+    {
+     "id": "s09-05",
+     "text": "꽃가루받이에 기대는 농업 가치가 한 해 6조 원이 넘는다고 합니다.",
+     "tts": "꽃가루받이에 기대는 농업 가치가 한 해 육조 원이 넘는다고 합니다.",
+     "vi": "Giá trị nông nghiệp dựa vào thụ phấn được cho là hơn 6 nghìn tỷ won mỗi năm.",
+     "facts": [
+      "f43"
+     ]
+    },
+    {
+     "id": "s09-06",
+     "text": "그런데 벌이 꿀을 뜨는 아까시나무도 크게 줄었어요.",
+     "vi": "Nhưng cây keo - nơi ong lấy mật - cũng giảm mạnh.",
+     "facts": []
+    },
+    {
+     "id": "s09-07",
+     "text": "1970~80년대 32만 헥타르이던 아까시나무 면적이",
+     "tts": "천구백칠십에서 팔십 년대 삼십이만 헥타르이던 아까시나무 면적이",
+     "vi": "Diện tích cây keo từng là 32 vạn ha vào thập niên 1970-80",
+     "facts": [
+      "f52"
+     ]
+    },
+    {
+     "id": "s09-08",
+     "text": "2020년엔 3만 6,000헥타르로 줄었습니다.",
+     "tts": "이천이십 년엔 삼만 육천 헥타르로 줄었습니다.",
+     "vi": "đến năm 2020 chỉ còn 3,6 vạn ha.",
+     "facts": [
+      "f52"
+     ]
+    },
+    {
+     "id": "s09-09",
+     "text": "열에 하나 남짓만 남은 셈이죠.",
+     "vi": "Tức là chỉ còn khoảng một phần mười.",
+     "facts": [
+      "f52"
+     ]
+    },
+    {
+     "id": "s09-10",
+     "text": "올해 같은 풍년이 해마다 온다고 장담할 수는 없다는 뜻입니다.",
+     "vi": "Nghĩa là không thể chắc năm nào cũng được mùa như năm nay.",
+     "facts": []
+    },
+    {
+     "id": "s09-11",
+     "text": "두 번째는 국산 꿀 농가의 셈법입니다.",
+     "vi": "Thứ hai là bài toán của nông hộ mật nội.",
+     "facts": []
+    },
+    {
+     "id": "s09-12",
+     "text": "수입 꿀이 늘면 국산 천연꿀 판매액이 7.5에서 17% 줄 수 있다는 분석이 있어요.",
+     "tts": "수입 꿀이 늘면 국산 천연꿀 판매액이 칠 점 오에서 십칠 퍼센트 줄 수 있다는 분석이 있어요.",
+     "vi": "Có phân tích rằng mật nhập tăng thì doanh thu mật tự nhiên nội có thể giảm 7,5-17%.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s09-13",
+     "text": "생산액으로는 200억 원가량 줄 수 있다고 합니다.",
+     "tts": "생산액으로는 이백억 원가량 줄 수 있다고 합니다.",
+     "vi": "Giá trị sản xuất có thể giảm khoảng 200 tỷ won.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s09-14",
+     "text": "게다가 2029년이면 베트남 꿀 관세가 사라집니다.",
+     "tts": "게다가 이천이십구 년이면 베트남 꿀 관세가 사라집니다.",
+     "vi": "Hơn nữa, tới năm 2029 thuế với mật Việt sẽ không còn.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s09-15",
+     "text": "그 전에 믿음값을 다시 세우지 못하면,",
+     "vi": "Nếu trước đó không dựng lại được giá lòng tin,",
+     "facts": []
+    },
+    {
+     "id": "s09-16",
+     "text": "창고의 진짜 꿀은 계속 할인 딱지를 달고 나올지도 모릅니다.",
+     "vi": "thì mật thật trong kho có lẽ sẽ tiếp tục ra chợ với nhãn giảm giá.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "tips",
+   "chapter": "이번 주 꿀병 고르는 법",
+   "lines": [
+    {
+     "id": "s10-01",
+     "text": "그럼 이번 주 꿀 사실 때 해 볼 수 있는 세 가지입니다.",
+     "vi": "Vậy đây là ba việc quý vị có thể làm khi mua mật tuần này.",
+     "facts": []
+    },
+    {
+     "id": "s10-02",
+     "text": "하나, 꿀병을 뒤집어 뒷면 작은 글씨를 읽어 보세요.",
+     "vi": "Một: lật bình mật, đọc dòng chữ nhỏ ở mặt sau.",
+     "facts": []
+    },
+    {
+     "id": "s10-03",
+     "text": "'꿀벌이 설탕을 먹고 저장해 생산한 꿀'.",
+     "vi": "'Mật do ong ăn đường rồi tích trữ mà làm ra'.",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s10-04",
+     "text": "이 문구가 있으면 사양꿀입니다.",
+     "vi": "Có dòng này là mật nuôi đường.",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s10-05",
+     "text": "앞면에 '꿀'이라고 크게 적혀 있어도 마찬가지예요.",
+     "vi": "Dù mặt trước có ghi to chữ 'mật' cũng vậy.",
+     "facts": []
+    },
+    {
+     "id": "s10-06",
+     "text": "글씨가 작으니 돋보기를 챙겨 가셔도 좋습니다.",
+     "vi": "Chữ nhỏ nên mang theo kính lúp cũng tốt.",
+     "facts": []
+    },
+    {
+     "id": "s10-07",
+     "text": "사양꿀이 나쁘다는 게 아니라, 알고 사시자는 겁니다.",
+     "vi": "Không phải mật nuôi đường là xấu, mà là hãy biết rồi hãy mua.",
+     "facts": []
+    },
+    {
+     "id": "s10-08",
+     "text": "둘, 등급 표시를 찾아보세요.",
+     "vi": "Hai: tìm dấu xếp hạng.",
+     "facts": []
+    },
+    {
+     "id": "s10-09",
+     "text": "1+, 1, 2등급 표시는 국내산 천연꿀만 받을 수 있습니다.",
+     "tts": "일 플러스, 일, 이 등급 표시는 국내산 천연꿀만 받을 수 있습니다.",
+     "vi": "Dấu hạng 1+, 1, 2 chỉ dành cho mật tự nhiên nội.",
+     "facts": [
+      "f09",
+      "f57"
+     ]
+    },
+    {
+     "id": "s10-10",
+     "text": "이 표시가 있으면 사양꿀도, 수입 꿀도 아니라는 뜻이에요.",
+     "vi": "Có dấu này nghĩa là không phải mật nuôi đường, cũng không phải mật nhập.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s10-11",
+     "text": "아직은 드물어서 찾기 어려우실 수 있지만,",
+     "vi": "Hiện còn hiếm nên có thể khó tìm,",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s10-12",
+     "text": "선물용이라면 그만한 수고를 들일 만합니다.",
+     "vi": "nhưng nếu để biếu thì đáng bỏ công.",
+     "facts": []
+    },
+    {
+     "id": "s10-13",
+     "text": "셋, 집에서 하는 꿀 감별법은 믿지 마세요.",
+     "vi": "Ba: đừng tin các mẹo thử mật tại nhà.",
+     "facts": []
+    },
+    {
+     "id": "s10-15",
+     "text": "꿀이 흐르는 모양이나 굳는 걸로는 사양꿀인지 알 수 없습니다.",
+     "vi": "Nhìn mật chảy hay đông lại thì không biết được có phải mật nuôi đường hay không.",
+     "facts": []
+    },
+    {
+     "id": "s10-16",
+     "text": "맛으로도 어렵고, 탄소동위원소 검사로만 가려지니까요.",
+     "vi": "Nếm cũng khó, chỉ có đo đồng vị carbon mới phân biệt được.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s10-17",
+     "text": "순자 할머니 꿀이 하얗게 굳은 것도, 가짜라는 증거는 못 됩니다.",
+     "vi": "Bình mật của bà Sun-ja đông trắng cũng không phải bằng chứng là mật giả.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s10-18",
+     "text": "직거래로 사신다면, 검사받은 꿀인지 꼭 물어보세요.",
+     "vi": "Nếu mua trực tiếp, nhất định hãy hỏi mật đã qua kiểm tra chưa.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s10-19",
+     "text": "검사 결과를 보여 달라고 하셔도 실례가 아닙니다.",
+     "vi": "Xin xem kết quả kiểm tra cũng không phải bất lịch sự.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "ending",
+   "chapter": "다시, 순자 할머니의 꿀",
+   "lines": [
+    {
+     "id": "s11-01",
+     "text": "다시 순자 할머니 이야기로 돌아가 볼까요.",
+     "vi": "Quay lại câu chuyện của bà Sun-ja nhé.",
+     "facts": []
+    },
+    {
+     "id": "s11-02",
+     "text": "할머니는 딸과 함께 마트 꿀 코너 앞에 다시 섰습니다.",
+     "vi": "Bà cùng con gái lại đứng trước quầy mật trong siêu thị.",
+     "facts": []
+    },
+    {
+     "id": "s11-03",
+     "text": "이번엔 큰 병을 들자마자 뒤집어 봤어요.",
+     "vi": "Lần này vừa nhấc bình lớn lên là bà lật ngay ra sau.",
+     "facts": []
+    },
+    {
+     "id": "s11-04",
+     "text": "돋보기를 대고 뒷면 작은 글씨부터 읽었답니다.",
+     "vi": "Bà đưa kính lúp đọc dòng chữ nhỏ mặt sau trước.",
+     "facts": []
+    },
+    {
+     "id": "s11-05",
+     "text": "설탕이라는 말이 있는지, 등급 표시는 있는지.",
+     "vi": "Có chữ 'đường' không, có dấu hạng không.",
+     "facts": []
+    },
+    {
+     "id": "s11-06",
+     "text": "결국 할머니는 등급 표시가 붙은 국산 아까시꿀 한 병을 골랐습니다.",
+     "vi": "Cuối cùng bà chọn một bình mật keo nội có dấu hạng.",
+     "facts": []
+    },
+    {
+     "id": "s11-07",
+     "text": "사돈댁에 보낼 꿀이니, 믿을 수 있는 걸로요.",
+     "vi": "Mật gửi nhà thông gia thì phải là thứ tin được.",
+     "facts": []
+    },
+    {
+     "id": "s11-08",
+     "text": "집에서 먹을 꿀은 뒷면을 확인하고 값싼 걸로 고르셨대요.",
+     "vi": "Còn mật dùng ở nhà thì bà xem mặt sau rồi chọn loại rẻ.",
+     "facts": []
+    },
+    {
+     "id": "s11-09",
+     "text": "할머니가 웃으며 말씀하셨대요.",
+     "vi": "Bà cười nói.",
+     "facts": []
+    },
+    {
+     "id": "s11-10",
+     "text": "\"이제 알고 사니까, 마음이 편하네.\"",
+     "vi": "\"Giờ biết rồi mới mua nên thấy yên tâm.\"",
+     "facts": []
+    },
+    {
+     "id": "s11-11",
+     "text": "올여름 창고엔 진짜 꿀이 1만 드럼 넘게 쌓여 있었습니다.",
+     "tts": "올여름 창고엔 진짜 꿀이 만 드럼 넘게 쌓여 있었습니다.",
+     "vi": "Mùa hè năm nay trong kho chất hơn 1 vạn thùng mật thật.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s11-12",
+     "text": "진짜 꿀은 있습니다. 모자란 건 믿음값이에요.",
+     "vi": "Mật thật thì có. Cái thiếu là giá lòng tin.",
+     "facts": []
+    },
+    {
+     "id": "s11-13",
+     "text": "그 믿음값은 꿀병 뒷면 한 줄, 등급 도장 하나에서 다시 시작됩니다.",
+     "vi": "Và giá lòng tin ấy bắt đầu lại từ một dòng chữ mặt sau bình mật, một con dấu xếp hạng.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "kind": "cta",
+   "chapter": "여러분의 선택은",
+   "lines": [
+    {
+     "id": "s12-01",
+     "text": "마지막으로 여러분께 여쭤보겠습니다.",
+     "vi": "Cuối cùng, xin hỏi quý vị.",
+     "facts": []
+    },
+    {
+     "id": "s12-02",
+     "text": "꿀, 여러분은 어떻게 고르세요?",
+     "vi": "Mật ong, quý vị chọn thế nào?",
+     "facts": []
+    },
+    {
+     "id": "s12-03",
+     "text": "A, 표시를 확인하고 비싸도 국산 천연꿀.",
+     "vi": "A: xem nhãn, đắt cũng mua mật tự nhiên nội.",
+     "facts": []
+    },
+    {
+     "id": "s12-04",
+     "text": "B, 어차피 못 믿을 바엔 싸고 진한 수입 꿀.",
+     "vi": "B: đằng nào cũng không tin được thì mua mật nhập rẻ mà đặc.",
+     "facts": []
+    },
+    {
+     "id": "s12-05",
+     "text": "댓글로 A 또는 B를 남겨 주세요.",
+     "vi": "Hãy để lại A hoặc B trong phần bình luận.",
+     "facts": []
+    },
+    {
+     "id": "s12-06",
+     "text": "오늘 이야기가 도움이 되셨다면 구독과 좋아요 부탁드립니다.",
+     "vi": "Nếu câu chuyện hôm nay có ích, xin hãy đăng ký và bấm thích.",
+     "facts": []
+    },
+    {
+     "id": "s12-07",
+     "text": "오늘도 끝까지 함께해 주셔서 고맙습니다.",
+     "vi": "Cảm ơn quý vị đã xem đến cuối.",
+     "facts": []
+    },
+    {
+     "id": "s12-08",
+     "text": "다음 이야기에서 또 뵙겠습니다.",
+     "vi": "Hẹn gặp lại ở câu chuyện sau.",
+     "facts": []
+    }
+   ]
+  }
+ ],
+ "ab_question": {
+  "q": "꿀, 여러분은 어떻게 고르세요?",
+  "a": "표시를 확인하고 비싸도 국산 천연꿀",
+  "b": "어차피 못 믿을 바엔 싸고 진한 수입 꿀"
+ }
+}

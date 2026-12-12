@@ -1,0 +1,4695 @@
+{
+ "beats": [
+  {
+   "line": "s01-01",
+   "bg": "bg_mart_gift_aisle",
+   "source": "2026년 6월 · 다음 카페 개인농산물판매 게시글",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_jar_big",
+     "tag": "꿀 큰 병"
+    },
+    {
+     "type": "stat",
+     "label": "설 선물 코너 꿀 큰 병",
+     "value": "2.4",
+     "unit": "kg",
+     "sub": "들면 손목이 묵직"
+    }
+   ]
+  },
+  {
+   "line": "s01-02",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_honey_pour",
+     "label": "꿀",
+     "caption": "천천히,\n아주 천천히",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s01-03",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_shopper_hand",
+     "caption": "한참 망설임",
+     "tag": "그 병 앞에서"
+    }
+   ]
+  },
+  {
+   "line": "s01-04",
+   "cards": [
+    {
+     "type": "big",
+     "text": "진짜?",
+     "color": "red",
+     "sub": "마트 앞 고민"
+    }
+   ]
+  },
+  {
+   "line": "s01-05",
+   "bg": "bg_honey_warehouse_drums",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_drum",
+     "tag": "국산 꿀 드럼"
+    },
+    {
+     "type": "stat",
+     "label": "창고에 남은 국산 꿀",
+     "value": "1",
+     "unit": "만 드럼+",
+     "sub": "올여름"
+    }
+   ]
+  },
+  {
+   "line": "s01-06",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_jar_big",
+     "tag": "2.4kg 큰 병"
+    },
+    {
+     "type": "big",
+     "text": "120만 병",
+     "color": "yellow",
+     "sub": "약, 큰 병으로"
+    }
+   ]
+  },
+  {
+   "line": "s01-07",
+   "bg": "bg_cargo_ship_sea",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_vietnam",
+     "tag": "베트남 꿀"
+    },
+    {
+     "type": "note",
+     "text": "발길은\n바다 건너로"
+    }
+   ]
+  },
+  {
+   "line": "s01-08",
+   "source": "2026년 10월 · 데일리안",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "올해 8개월 베트남 꿀 수입",
+     "value": "1,856.9",
+     "unit": "톤",
+     "sub": "벌써 작년 1년 치 넘음"
+    }
+   ]
+  },
+  {
+   "line": "s01-09",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "진짜 꿀은 남는데\n왜 [못 찾을까]"
+    }
+   ]
+  },
+  {
+   "line": "s01-10",
+   "bg": "bg_phone_comments",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "comment_bubbles",
+     "tag": "꼭 달리는 댓글"
+    }
+   ]
+  },
+  {
+   "line": "s01-11",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_phone_scroll",
+     "caption": "댓글",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "확인할\n길이 없다"
+    }
+   ]
+  },
+  {
+   "line": "s01-14",
+   "bg": "bg_honey_shelf_blur",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "국산 vs 수입",
+     "left": {
+      "label": "국산",
+      "value": "비싸다?",
+      "asset": "honey_jar_domestic"
+     },
+     "right": {
+      "label": "수입",
+      "value": "싸다",
+      "asset": "honey_jar_imported"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s01-15",
+   "cards": [
+    {
+     "type": "big",
+     "text": "½",
+     "color": "yellow",
+     "sub": "절반만 맞는 말"
+    }
+   ]
+  },
+  {
+   "line": "s01-16",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "남은 절반은\n[믿음]에 있다"
+    }
+   ]
+  },
+  {
+   "line": "s01-21",
+   "bg": "bg_holiday_highway",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_bojagi_gift",
+     "caption": "명절 꿀 선물",
+     "tag": "기억나시죠?"
+    }
+   ]
+  },
+  {
+   "line": "s01-20",
+   "source": "2024년 4월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "jar_back_label",
+     "tag": "꿀병 뒷면"
+    },
+    {
+     "type": "note",
+     "text": "뒷면\n딱 한 줄"
+    }
+   ]
+  },
+  {
+   "line": "s01-17",
+   "bg": "bg_lab_glassware",
+   "source": "2024년 4월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_bees_syrup_feeder",
+     "caption": "설탕 먹은 벌",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "왜\n우리나라만?"
+    }
+   ]
+  },
+  {
+   "line": "s01-18",
+   "source": "2026년 11월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "꿀만 보고 원산지 가리는 검사법",
+     "items": [
+      {
+       "when": "지금",
+       "text": "아직 없음"
+      },
+      {
+       "when": "2028년",
+       "text": "개발 목표"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s01-19",
+   "source": "2026년 12월 · 푸드투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "grade_stamp",
+     "tag": "등급 도장"
+    },
+    {
+     "type": "donut",
+     "value": 3,
+     "display": "3%",
+     "label": "등급제 참여 국산 꿀",
+     "sub": "드물다"
+    }
+   ]
+  },
+  {
+   "line": "s01-22",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "trust_seal_cracked",
+     "tag": "그 꿀병"
+    },
+    {
+     "type": "note",
+     "text": "꿀병의\n처지"
+    }
+   ]
+  },
+  {
+   "line": "s02-01",
+   "bg": "bg_apiary_rows",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋",
+     "color": "white",
+     "sub": "이상한 일 세 가지"
+    }
+   ]
+  },
+  {
+   "line": "s02-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honeybee",
+     "tag": "꿀벌"
+    },
+    {
+     "type": "note",
+     "text": "벌은 줄고\n꿀은 넘쳤다"
+    }
+   ]
+  },
+  {
+   "line": "s02-03",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_bees_hive_entrance",
+     "label": "꿀벌",
+     "caption": "겨울마다\n사라지는 벌",
+     "tag": "하나"
+    }
+   ]
+  },
+  {
+   "line": "s02-04",
+   "bg": "bg_beehives_winter",
+   "source": "2026년 11월 · 경기일보",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 24,
+     "display": "24%+",
+     "label": "겨울나다 피해 입은 벌 무리",
+     "sub": "최근 2년 연속"
+    }
+   ]
+  },
+  {
+   "line": "s02-05",
+   "source": "2026년 11월 · 경기일보",
+   "cards": [
+    {
+     "type": "big",
+     "text": "넷 중 하나",
+     "color": "red",
+     "sub": "벌 무리 피해"
+    }
+   ]
+  },
+  {
+   "line": "s02-06",
+   "source": "2026년 3월 · 뉴데일리 경제",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_brood_comb",
+     "caption": "일찍 키운 새끼",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "일벌 수명\n확 줄어"
+    }
+   ]
+  },
+  {
+   "line": "s02-07",
+   "source": "2026년 3월 · 뉴데일리 경제",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "일벌 수명",
+     "left": {
+      "label": "보통",
+      "value": "150일"
+     },
+     "right": {
+      "label": "겨울에 일찍 키우면",
+      "value": "40일",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s02-08",
+   "bg": "bg_beekeeper_frame",
+   "source": "2026년 11월 · 경기일보",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "전국 꿀 생산",
+     "value": "57.1",
+     "unit": "% ↓",
+     "sub": "2022년 → 작년"
+    }
+   ]
+  },
+  {
+   "line": "s02-09",
+   "source": "2026년 11월 · 경기일보",
+   "cards": [
+    {
+     "type": "big",
+     "text": "절반↓",
+     "color": "red",
+     "sub": "넘게 줄어든 꿀"
+    }
+   ]
+  },
+  {
+   "line": "s02-10",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "beehive_box",
+     "tag": "꿀 뜬 벌통"
+    },
+    {
+     "type": "stat",
+     "label": "꿀을 뜬 벌통",
+     "value": "28",
+     "unit": "% ↓",
+     "sub": "평년보다"
+    }
+   ]
+  },
+  {
+   "line": "s02-11",
+   "bg": "bg_acacia_bloom",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "clip_bees_acacia"
+    }
+   ]
+  },
+  {
+   "line": "s02-12",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "beehive_box",
+     "tag": "벌통 하나"
+    },
+    {
+     "type": "big",
+     "text": "×2",
+     "color": "yellow",
+     "sub": "평년의 두 배 가까이"
+    }
+   ]
+  },
+  {
+   "line": "s02-13",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honeycomb",
+     "tag": "아까시꿀"
+    },
+    {
+     "type": "stat",
+     "label": "올해 아까시꿀 전망",
+     "value": "3",
+     "unit": "배",
+     "sub": "작년보다 · 양봉농협"
+    }
+   ]
+  },
+  {
+   "line": "s02-14",
+   "bg": "bg_warehouse_drums_wall",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘",
+     "color": "white",
+     "sub": "창고에 쌓인 꿀"
+    }
+   ]
+  },
+  {
+   "line": "s02-15",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_honey_delivery",
+     "caption": "전량 수매",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "조합원 꿀\n전부"
+    }
+   ]
+  },
+  {
+   "line": "s02-16",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "6월까지 사들인 아까시꿀",
+     "value": "2,014",
+     "unit": "톤",
+     "sub": "한국양봉농협"
+    }
+   ]
+  },
+  {
+   "line": "s02-17",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "아까시꿀 수매",
+     "items": [
+      {
+       "label": "작년 한 해",
+       "value": 984,
+       "display": "984톤"
+      },
+      {
+       "label": "올해 6월까지",
+       "value": 2014,
+       "display": "2,014톤",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-18",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_drum",
+     "tag": "꿀 드럼"
+    },
+    {
+     "type": "stat",
+     "label": "드럼 한 통",
+     "value": "288",
+     "unit": "kg",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-19",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_drum_stack",
+     "caption": "세 단씩, 벽처럼",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-20",
+   "bg": "bg_underground_storage",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "지하 저장고",
+     "value": "3,000",
+     "unit": "드럼",
+     "sub": "규모"
+    }
+   ]
+  },
+  {
+   "line": "s02-21",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "저장고 vs 보관 중인 꿀",
+     "left": {
+      "label": "지하 저장고",
+      "value": "3,000드럼"
+     },
+     "right": {
+      "label": "보관 중",
+      "value": "1만 드럼+",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s02-22",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_temp_warehouse",
+     "caption": "임시 창고",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "넘친 꿀은\n임시 창고로"
+    }
+   ]
+  },
+  {
+   "line": "s02-23",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "창고 속 꿀 무게",
+     "value": "약 2,880",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-24",
+   "bg": "bg_coop_office",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "microphone",
+     "tag": "조합장"
+    },
+    {
+     "type": "note",
+     "text": "조합장의 말"
+    }
+   ]
+  },
+  {
+   "line": "s02-25",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "축산경제신문",
+     "title": "양봉농협 \"남는 꿀 할인 판매\"",
+     "date": "2026년 8월"
+    }
+   ]
+  },
+  {
+   "line": "s02-26",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_cargo_ship",
+     "label": "바다 건너",
+     "caption": "셋, 손님은\n바다 건너 꿀로",
+     "tag": "셋"
+    }
+   ]
+  },
+  {
+   "line": "s02-27",
+   "bg": "bg_container_port",
+   "source": "2026년 10월 · 데일리안",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_vietnam",
+     "tag": "베트남산"
+    },
+    {
+     "type": "stat",
+     "label": "베트남산 꿀 수입",
+     "value": "407.8",
+     "unit": "톤",
+     "sub": "2023년"
+    }
+   ]
+  },
+  {
+   "line": "s02-28",
+   "source": "2026년 10월 · 데일리안",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "베트남산 꿀 수입",
+     "items": [
+      {
+       "label": "2023년",
+       "value": 407.8,
+       "display": "407.8톤"
+      },
+      {
+       "label": "작년",
+       "value": 1480.5,
+       "display": "1,480.5톤",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-29",
+   "source": "2026년 10월 · 데일리안",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "베트남산 꿀 수입",
+     "items": [
+      {
+       "label": "2023년",
+       "value": 407.8,
+       "display": "407.8톤"
+      },
+      {
+       "label": "작년",
+       "value": 1480.5,
+       "display": "1,480.5톤"
+      },
+      {
+       "label": "올해 8월까지",
+       "value": 1856.9,
+       "display": "1,856.9톤",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-30",
+   "source": "2026년 10월 · 데일리안",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_jar_big",
+     "tag": "큰 병으로"
+    },
+    {
+     "type": "stat",
+     "label": "큰 꿀병으로 치면",
+     "value": "약 77",
+     "unit": "만 병",
+     "sub": ""
+    }
+   ],
+   "bg": "bg_honey_shelf_blur"
+  },
+  {
+   "line": "s02-31",
+   "source": "2026년 10월 · 데일리안",
+   "cards": [
+    {
+     "type": "big",
+     "text": "4.5배+",
+     "color": "red",
+     "sub": "8개월 만에, 2023년 1년 치의"
+    }
+   ]
+  },
+  {
+   "line": "s02-32",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "창고엔 국산\n장바구니엔 [베트남]"
+    }
+   ]
+  },
+  {
+   "line": "s03-01",
+   "bg": "bg_cheongju_street",
+   "cards": [
+    {
+     "type": "note",
+     "text": "한 분을\n소개합니다"
+    }
+   ]
+  },
+  {
+   "line": "s03-02",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_smile",
+     "name": "박순자 할머니 (가상)",
+     "tag": "일흔 살"
+    },
+    {
+     "type": "note",
+     "text": "충북 청주"
+    }
+   ]
+  },
+  {
+   "line": "s03-03",
+   "cards": [
+    {
+     "type": "big",
+     "text": "가상",
+     "color": "white",
+     "sub": "여러 사례를 모아 만든 인물"
+    }
+   ]
+  },
+  {
+   "line": "s03-04",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_jar_big",
+     "tag": "할머니의 꿀"
+    },
+    {
+     "type": "note",
+     "text": "그냥 단것이\n아니었다"
+    }
+   ]
+  },
+  {
+   "line": "s03-05",
+   "bg": "bg_childhood_room",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_mother_honey_tea",
+     "caption": "어머니의 꿀물",
+     "tag": "어릴 적"
+    }
+   ]
+  },
+  {
+   "line": "s03-06",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "clip_honey_tea_stir"
+    }
+   ]
+  },
+  {
+   "line": "s03-07",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_tea_cup",
+     "tag": "꿀물"
+    },
+    {
+     "type": "note",
+     "text": "달큰한 냄새\n방 안 가득"
+    }
+   ]
+  },
+  {
+   "line": "s03-08",
+   "bg": "bg_holiday_visit",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "bojagi_honey_gift",
+     "tag": "명절마다 큰 병"
+    }
+   ]
+  },
+  {
+   "line": "s03-09",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "명절 꿀 선물",
+     "items": [
+      {
+       "text": "시부모님께 하나",
+       "mark": "✓"
+      },
+      {
+       "text": "친정어머니께 하나",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s03-10",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_gift",
+     "name": "박순자 할머니 (가상)",
+     "tag": "뿌듯했던 날"
+    }
+   ]
+  },
+  {
+   "line": "s03-11",
+   "bg": "bg_sunja_living",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_worried",
+     "name": "박순자 할머니 (가상)",
+     "tag": "언제부턴가"
+    }
+   ]
+  },
+  {
+   "line": "s03-12",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sugar_cubes",
+     "tag": "소문 한마디"
+    },
+    {
+     "type": "note",
+     "text": "동네 소문:\n설탕물?"
+    }
+   ]
+  },
+  {
+   "line": "s03-13",
+   "bg": "bg_rural_market",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_crystallized_honey",
+     "caption": "하얗게 굳은 꿀",
+     "tag": "시골 장"
+    }
+   ]
+  },
+  {
+   "line": "s03-14",
+   "cards": [
+    {
+     "type": "big",
+     "text": "가짜?",
+     "color": "red",
+     "sub": "옆집 할머니 말"
+    }
+   ]
+  },
+  {
+   "line": "s03-15",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_worried",
+     "name": "박순자 할머니 (가상)",
+     "tag": "지금도 몰라요"
+    },
+    {
+     "type": "note",
+     "text": "정말\n그럴까?"
+    }
+   ]
+  },
+  {
+   "line": "s03-16",
+   "bg": "bg_hanok_winter",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "calendar_seollal",
+     "tag": "설이 다가온다"
+    }
+   ]
+  },
+  {
+   "line": "s03-17",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "graduation_cap",
+     "tag": "손주 대학 합격"
+    },
+    {
+     "type": "note",
+     "text": "사돈댁에\n꿀 선물"
+    }
+   ]
+  },
+  {
+   "line": "s03-18",
+   "bg": "bg_mart_honey_shelf_ko",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "나란히 놓인 두 병",
+     "left": {
+      "label": "국산 꿀",
+      "value": "국산",
+      "asset": "honey_jar_domestic"
+     },
+     "right": {
+      "label": "수입 꿀",
+      "value": "수입",
+      "asset": "honey_jar_imported"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s03-19",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_jar_domestic",
+     "tag": "국산"
+    },
+    {
+     "type": "note",
+     "text": "국산은\n진짜인지 몰라"
+    }
+   ]
+  },
+  {
+   "line": "s03-20",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_jar_imported",
+     "tag": "수입"
+    },
+    {
+     "type": "note",
+     "text": "수입은\n사돈 볼 낯이…"
+    }
+   ]
+  },
+  {
+   "line": "s03-21",
+   "bg": "bg_apartment_evening",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "smartphone",
+     "tag": "딸에게 전화"
+    },
+    {
+     "type": "note",
+     "text": "할머니의\n전화"
+    }
+   ]
+  },
+  {
+   "line": "s03-22",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_phone",
+     "name": "박순자 할머니 (가상)",
+     "tag": "딸에게 묻다"
+    },
+    {
+     "type": "note",
+     "text": "딸에게\n물어본 말"
+    }
+   ]
+  },
+  {
+   "line": "s03-23",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "딸도\n[말문이 막혔다]"
+    }
+   ]
+  },
+  {
+   "line": "s03-24",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "할머니의 질문",
+     "items": [
+      {
+       "text": "진짜 꿀 고르는 법",
+       "mark": "?"
+      },
+      {
+       "text": "믿을 수 있는 표시",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s03-25",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_smile",
+     "name": "박순자 할머니 (가상)",
+     "tag": "끝에서 공개"
+    },
+    {
+     "type": "note",
+     "text": "어떤 꿀을\n골랐을까?"
+    }
+   ]
+  },
+  {
+   "line": "s04-01",
+   "bg": "bg_honey_jar_window",
+   "cards": [
+    {
+     "type": "note",
+     "text": "꼭 짚을\n한 가지"
+    }
+   ]
+  },
+  {
+   "line": "s04-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_dipper",
+     "tag": "꿀 한 병"
+    },
+    {
+     "type": "note",
+     "text": "꿀값 =\n꿀 + ?"
+    }
+   ]
+  },
+  {
+   "line": "s04-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "trust_seal",
+     "tag": "믿을 수 있는 값"
+    },
+    {
+     "type": "note",
+     "text": "진짜라는\n보증"
+    }
+   ]
+  },
+  {
+   "line": "s04-04",
+   "cards": [
+    {
+     "type": "term",
+     "term": "믿음값",
+     "gloss": "\"이건 진짜다\" 하고 믿을 수 있어서 꿀값에 함께 붙는 값",
+     "label": "오늘의 말"
+    }
+   ]
+  },
+  {
+   "line": "s04-05",
+   "bg": "bg_balance_scale",
+   "cards": [
+    {
+     "type": "big",
+     "text": "튼튼하면?",
+     "color": "cyan",
+     "sub": "믿음값이 제대로 서 있으면"
+    }
+   ]
+  },
+  {
+   "line": "s04-06",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "믿음값이 서 있으면",
+     "items": [
+      {
+       "text": "진짜 꿀은 제값",
+       "mark": "✓"
+      },
+      {
+       "text": "사는 사람은 안심",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s04-07",
+   "cards": [
+    {
+     "type": "big",
+     "text": "거꾸로",
+     "color": "red",
+     "sub": "믿음값이 무너지면"
+    }
+   ]
+  },
+  {
+   "line": "s04-08",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "fake_stamp",
+     "tag": "가짜 취급"
+    },
+    {
+     "type": "note",
+     "text": "억울한\n진짜 꿀"
+    }
+   ]
+  },
+  {
+   "line": "s04-09",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "shopping_basket",
+     "tag": "싼 쪽으로"
+    },
+    {
+     "type": "note",
+     "text": "손님은\n돌아선다"
+    }
+   ]
+  },
+  {
+   "line": "s04-10",
+   "bg": "bg_beekeeper_apiary",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "megaphone",
+     "tag": "업계 목소리"
+    }
+   ]
+  },
+  {
+   "line": "s04-11",
+   "source": "2026년 4월 · 축산신문",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "축산신문",
+     "title": "꿀 수입 급증, 비싸서만이 아니다",
+     "date": "2026년 4월"
+    }
+   ]
+  },
+  {
+   "line": "s04-12",
+   "source": "2026년 4월 · 축산신문",
+   "cards": [
+    {
+     "type": "big",
+     "text": "불신",
+     "color": "red",
+     "sub": "국산 꿀을 못 믿는 마음"
+    }
+   ]
+  },
+  {
+   "line": "s04-13",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "꿀은 산더미\n믿음값은 [바닥]"
+    }
+   ]
+  },
+  {
+   "line": "s04-14",
+   "bg": "bg_trust_leak",
+   "cards": [
+    {
+     "type": "big",
+     "text": "어디서?",
+     "color": "yellow",
+     "sub": "믿음값이 깎인 곳"
+    }
+   ]
+  },
+  {
+   "line": "s04-15",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "믿음값이 새는 곳",
+     "items": [
+      {
+       "text": "설탕 먹은 벌의 꿀",
+       "mark": "?"
+      },
+      {
+       "text": "국산 옷 입은 수입 꿀",
+       "mark": "?"
+      },
+      {
+       "text": "드문 등급 도장",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s04-16",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "magnifier",
+     "tag": "하나씩 차례로"
+    }
+   ]
+  },
+  {
+   "line": "s05-01",
+   "bg": "bg_bee_syrup_feeder",
+   "cards": [
+    {
+     "type": "big",
+     "text": "첫째",
+     "color": "yellow",
+     "sub": "설탕 먹은 벌의 꿀"
+    }
+   ]
+  },
+  {
+   "line": "s05-02",
+   "cards": [
+    {
+     "type": "term",
+     "term": "사양꿀",
+     "gloss": "사양벌꿀. 꽃꿀 대신 설탕을 먹인 벌에게서 받아 낸 꿀",
+     "label": "알아 둘 말"
+    }
+   ]
+  },
+  {
+   "line": "s05-03",
+   "source": "2024년 4월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_bees_sugar_feeder",
+     "label": "사양",
+     "caption": "꽃꿀 대신\n설탕을 먹인다",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-04",
+   "bg": "bg_government_office",
+   "source": "2024년 4월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "big",
+     "text": "2016",
+     "color": "yellow",
+     "sub": "식품으로 인정"
+    }
+   ]
+  },
+  {
+   "line": "s05-05",
+   "source": "2016년 12월 · 식품의약품안전처",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "사양꿀이 걸어온 길",
+     "items": [
+      {
+       "when": "2016년",
+       "text": "식품으로 인정"
+      },
+      {
+       "when": "2017년",
+       "text": "벌꿀과 나눠 표시"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-06",
+   "cards": [
+    {
+     "type": "note",
+     "text": "믿기\n어렵겠지만…"
+    }
+   ]
+  },
+  {
+   "line": "s05-07",
+   "source": "2024년 4월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "사양꿀 파는 나라\n[한국뿐]"
+    }
+   ]
+  },
+  {
+   "line": "s05-08",
+   "bg": "bg_world_map",
+   "source": "2024년 4월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "globe",
+     "tag": "다른 나라는"
+    },
+    {
+     "type": "note",
+     "text": "국제기준·EU·\n일본은?"
+    }
+   ]
+  },
+  {
+   "line": "s05-09",
+   "source": "2024년 4월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "사양꿀, 따로 된 식품 유형?",
+     "items": [
+      {
+       "text": "국제식품규격위원회",
+       "mark": "✕"
+      },
+      {
+       "text": "유럽연합",
+       "mark": "✕"
+      },
+      {
+       "text": "일본",
+       "mark": "✕"
+      },
+      {
+       "text": "한국",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-10",
+   "bg": "bg_honey_jars_row",
+   "cards": [
+    {
+     "type": "big",
+     "text": "얼마나?",
+     "color": "cyan",
+     "sub": "사양꿀은"
+    }
+   ]
+  },
+  {
+   "line": "s05-11",
+   "source": "2026년 12월 · 푸드투데이",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 35,
+     "display": "약 35%",
+     "label": "국내 꿀 시장 속 사양꿀",
+     "sub": "추정"
+    }
+   ]
+  },
+  {
+   "line": "s05-12",
+   "source": "2026년 12월 · 푸드투데이",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋 중 하나",
+     "color": "red",
+     "sub": "꿀 세 병에 한 병 남짓"
+    }
+   ]
+  },
+  {
+   "line": "s05-13",
+   "cards": [
+    {
+     "type": "note",
+     "text": "생산도\n껑충"
+    }
+   ]
+  },
+  {
+   "line": "s05-14",
+   "bg": "bg_sugar_sacks",
+   "source": "2024년 6월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "2014년 사양꿀 생산",
+     "value": "3,200",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-15",
+   "source": "2024년 6월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "사양꿀 생산 (104% ↑)",
+     "items": [
+      {
+       "label": "2014년",
+       "value": 3200,
+       "display": "3,200톤"
+      },
+      {
+       "label": "2021년",
+       "value": 6529,
+       "display": "6,529톤",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-16",
+   "cards": [
+    {
+     "type": "big",
+     "text": "왜?",
+     "color": "yellow",
+     "sub": "이렇게 늘었을까"
+    }
+   ]
+  },
+  {
+   "line": "s05-17",
+   "source": "2025년 6월 · 경인일보",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "꿀 뜨는 비용",
+     "left": {
+      "label": "천연꿀",
+      "value": "기준",
+      "asset": "honeycomb"
+     },
+     "right": {
+      "label": "사양꿀",
+      "value": "5분의 1",
+      "mark": "↓",
+      "asset": "sugar_cubes"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-18",
+   "source": "2025년 6월 · 경인일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sugar_cubes",
+     "tag": "싼 원료"
+    },
+    {
+     "type": "note",
+     "text": "싸니까\n찾는 사람도"
+    }
+   ]
+  },
+  {
+   "line": "s05-19",
+   "bg": "bg_hand_honey_jar",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "jar_front_label",
+     "tag": "이름과 표시"
+    },
+    {
+     "type": "note",
+     "text": "앞면은\n'꿀'"
+    }
+   ]
+  },
+  {
+   "line": "s05-20",
+   "source": "2024년 4월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "big",
+     "text": "의무 문구",
+     "color": "red",
+     "sub": "사양꿀 병에 꼭"
+    }
+   ]
+  },
+  {
+   "line": "s05-21",
+   "source": "2024년 4월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "jar_back_label",
+     "tag": "뒷면 문구"
+    },
+    {
+     "type": "note",
+     "text": "뒷면의\n이 한 줄"
+    }
+   ]
+  },
+  {
+   "line": "s05-22",
+   "source": "2024년 4월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "그 문구 글자 크기 기준",
+     "value": "12",
+     "unit": "포인트",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-23",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "꿀병 앞면 vs 뒷면",
+     "left": {
+      "label": "앞면",
+      "value": "꿀",
+      "asset": "jar_front_label"
+     },
+     "right": {
+      "label": "뒷면",
+      "value": "작은 글씨",
+      "asset": "jar_back_label"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-24",
+   "bg": "bg_bakery_shelf",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_honey_bread",
+     "caption": "'꿀' 붙은 빵",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "빵·떡 속\n'꿀'"
+    }
+   ]
+  },
+  {
+   "line": "s05-25",
+   "source": "2024년 6월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "'꿀' 이름 붙은 빵·떡",
+     "value": "38",
+     "unit": "개",
+     "sub": "한 제빵 대기업"
+    }
+   ]
+  },
+  {
+   "line": "s05-26",
+   "source": "2024년 6월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "'꿀' 이름 빵·떡",
+     "items": [
+      {
+       "label": "전체",
+       "value": 38,
+       "display": "38개"
+      },
+      {
+       "label": "천연꿀 표기",
+       "value": 4,
+       "display": "4개",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-27",
+   "source": "2024년 6월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_drink",
+     "tag": "꿀 음료"
+    },
+    {
+     "type": "note",
+     "text": "꿀 음료에도\n사양꿀"
+    }
+   ]
+  },
+  {
+   "line": "s05-28",
+   "bg": "bg_honey_spoon",
+   "source": "2024년 4월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "big",
+     "text": "맛으론 몰라",
+     "color": "red",
+     "sub": "천연꿀과 사양꿀"
+    }
+   ]
+  },
+  {
+   "line": "s05-29",
+   "source": "2024년 4월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_lab_isotope",
+     "label": "탄소동위원소 검사",
+     "caption": "검사를 해야\n가려진다",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-30",
+   "bg": "bg_national_assembly",
+   "source": "2024년 10월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "쿠키뉴스",
+     "title": "장관 \"사양꿀 이름에 설탕\"",
+     "date": "2024년 10월"
+    }
+   ]
+  },
+  {
+   "line": "s05-31",
+   "source": "2025년 6월 · 경인일보",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "사양꿀 이름 바꾸기",
+     "items": [
+      {
+       "text": "장관의 약속",
+       "mark": "✓"
+      },
+      {
+       "text": "생산자 단체 합의",
+       "mark": "✕"
+      },
+      {
+       "text": "이름 변경",
+       "mark": "✕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-32",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "사양꿀이었다면\n[믿음값]이 깎인다"
+    }
+   ]
+  },
+  {
+   "line": "s05-33",
+   "cards": [
+    {
+     "type": "note",
+     "text": "하나 더\n있다"
+    }
+   ]
+  },
+  {
+   "line": "s06-01",
+   "bg": "bg_vietnam_countryside",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘째",
+     "color": "cyan",
+     "sub": "국산 옷 입은 수입 꿀"
+    }
+   ]
+  },
+  {
+   "line": "s06-02",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_vietnam_apiary",
+     "caption": "베트남 양봉장",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "왜\n늘었을까?"
+    }
+   ]
+  },
+  {
+   "line": "s06-03",
+   "source": "2026년 4월 · 축산신문",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_container_port",
+     "label": "한-베트남 FTA",
+     "caption": "자유무역협정이\n관세를 낮췄다",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-04",
+   "bg": "bg_container_yard",
+   "source": "2026년 10월 · 데일리안",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "tariff_stairs_down",
+     "tag": "관세, 해마다 조금씩"
+    }
+   ]
+  },
+  {
+   "line": "s06-05",
+   "source": "2026년 4월 · 축산신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "올해 베트남 꿀 관세",
+     "value": "48.6",
+     "unit": "%",
+     "sub": "수준까지 낮아짐"
+    }
+   ]
+  },
+  {
+   "line": "s06-06",
+   "source": "2026년 10월 · 데일리안",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "베트남 꿀 관세",
+     "items": [
+      {
+       "when": "올해",
+       "text": "48.6%"
+      },
+      {
+       "when": "2029년",
+       "text": "관세 0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-07",
+   "bg": "bg_drums_loading",
+   "source": "2026년 4월 · 축산신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "올해 1~3월 수입 꿀",
+     "value": "713",
+     "unit": "톤+",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-08",
+   "source": "2026년 4월 · 축산신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "1~3월 꿀 수입",
+     "left": {
+      "label": "작년",
+      "value": "202톤"
+     },
+     "right": {
+      "label": "올해",
+      "value": "713톤",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s06-09",
+   "source": "2026년 4월 · 축산신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_vietnam",
+     "tag": "베트남산"
+    },
+    {
+     "type": "donut",
+     "value": 95.3,
+     "display": "95.3%",
+     "label": "수입 꿀 중 베트남산",
+     "sub": "676톤"
+    }
+   ]
+  },
+  {
+   "line": "s06-10",
+   "bg": "bg_customs_cargo",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "꿀 수입",
+     "items": [
+      {
+       "text": "수입 자체는 합법",
+       "mark": "✓"
+      },
+      {
+       "text": "국산으로 둔갑",
+       "mark": "✕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-11",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "jar_disguise",
+     "tag": "국산으로 둔갑"
+    }
+   ]
+  },
+  {
+   "line": "s06-12",
+   "source": "2026년 10월 · 데일리안",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "국산·베트남산 섞은 꿀",
+     "value": "864",
+     "unit": "kg",
+     "sub": "2023년"
+    }
+   ]
+  },
+  {
+   "line": "s06-13",
+   "source": "2026년 10월 · 데일리안",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "데일리안",
+     "title": "섞은 꿀, 원산지 거짓 표시 입건",
+     "date": "2026년"
+    }
+   ]
+  },
+  {
+   "line": "s06-14",
+   "bg": "bg_lab_samples",
+   "cards": [
+    {
+     "type": "note",
+     "text": "업계 검사에서도\n나왔다"
+    }
+   ]
+  },
+  {
+   "line": "s06-15",
+   "source": "2026년 9월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_drum",
+     "tag": "검사 의뢰"
+    },
+    {
+     "type": "note",
+     "text": "국산 천연꿀이라며\n맡긴 꿀"
+    }
+   ]
+  },
+  {
+   "line": "s06-16",
+   "source": "2026년 9월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "베트남산 판명",
+     "value": "36",
+     "unit": "드럼",
+     "sub": "1만 368kg"
+    }
+   ]
+  },
+  {
+   "line": "s06-17",
+   "source": "2026년 9월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "big",
+     "text": "합리적 판명",
+     "color": "yellow",
+     "sub": "정식 검사법이 아닌"
+    }
+   ]
+  },
+  {
+   "line": "s06-18",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "magnifier",
+     "tag": "정식 검사법?"
+    },
+    {
+     "type": "note",
+     "text": "검사법이\n없는 이유"
+    }
+   ]
+  },
+  {
+   "line": "s06-19",
+   "source": "2026년 11월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_test_tube",
+     "tag": "꿀만 봐선 못 가림"
+    }
+   ]
+  },
+  {
+   "line": "s06-20",
+   "bg": "bg_research_lab",
+   "source": "2026년 11월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "원산지 검정법",
+     "items": [
+      {
+       "when": "지금",
+       "text": "국립농산물품질관리원 개발 중"
+      },
+      {
+       "when": "2028년",
+       "text": "목표"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-21",
+   "source": "2026년 11월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "한 해 차이",
+     "items": [
+      {
+       "when": "2028년",
+       "text": "검정법 목표"
+      },
+      {
+       "when": "2029년",
+       "text": "관세 0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-22",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "그때까지는\n[잡아내기 어렵다]"
+    }
+   ]
+  },
+  {
+   "line": "s06-23",
+   "bg": "bg_mart_honey_shelf_ko",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "shopping_basket",
+     "tag": "사는 사람 입장"
+    }
+   ]
+  },
+  {
+   "line": "s06-24",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "치른 값 vs 속",
+     "left": {
+      "label": "치른 값",
+      "value": "국산",
+      "asset": "honey_jar_domestic"
+     },
+     "right": {
+      "label": "속은?",
+      "value": "베트남 꿀",
+      "mark": "✕",
+      "asset": "honey_jar_imported"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s06-25",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "trust_seal_cracked",
+     "tag": "깎이는 믿음값"
+    },
+    {
+     "type": "note",
+     "text": "국산 꿀 전체\n믿음값 ↓"
+    }
+   ]
+  },
+  {
+   "line": "s06-26",
+   "cards": [
+    {
+     "type": "note",
+     "text": "마지막,\n셋째 이유"
+    }
+   ]
+  },
+  {
+   "line": "s07-01",
+   "bg": "bg_grade_documents",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋째",
+     "color": "red",
+     "sub": "도장 찍힌 꿀은 드물다"
+    }
+   ]
+  },
+  {
+   "line": "s07-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "grade_stamp",
+     "tag": "꿀 등급제"
+    }
+   ]
+  },
+  {
+   "line": "s07-03",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "꿀 등급",
+     "items": [
+      {
+       "text": "1+등급",
+       "mark": "✓"
+      },
+      {
+       "text": "1등급",
+       "mark": "✓"
+      },
+      {
+       "text": "2등급",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-04",
+   "source": "2026년 11월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_lab_grading",
+     "caption": "등급 검사",
+     "tag": "축산물품질평가원"
+    }
+   ]
+  },
+  {
+   "line": "s07-05",
+   "source": "2026년 11월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "등급 받을 수 있는 꿀",
+     "items": [
+      {
+       "text": "국내산 천연꿀",
+       "mark": "✓"
+      },
+      {
+       "text": "그 밖의 꿀",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-06",
+   "source": "2026년 11월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "등급 받을 수 있는 꿀",
+     "items": [
+      {
+       "text": "국내산 천연꿀",
+       "mark": "✓"
+      },
+      {
+       "text": "사양꿀",
+       "mark": "✕"
+      },
+      {
+       "text": "수입 꿀",
+       "mark": "✕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-07",
+   "source": "2026년 11월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "grade_stamp",
+     "tag": "등급 표시"
+    },
+    {
+     "type": "note",
+     "text": "등급 표시 =\n국산 천연꿀"
+    }
+   ]
+  },
+  {
+   "line": "s07-08",
+   "bg": "bg_honey_jars_row",
+   "source": "2026년 12월 · 푸드투데이",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 3,
+     "display": "3%",
+     "label": "국산 꿀 등급제 참여율",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-09",
+   "source": "2026년 12월 · 푸드투데이",
+   "cards": [
+    {
+     "type": "big",
+     "text": "백 중 셋",
+     "color": "yellow",
+     "sub": "제도 안에 들어온 꿀"
+    }
+   ]
+  },
+  {
+   "line": "s07-10",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "magnifier",
+     "tag": "왜?"
+    },
+    {
+     "type": "note",
+     "text": "백 중 셋,\n왜?"
+    }
+   ]
+  },
+  {
+   "line": "s07-11",
+   "bg": "bg_lab_queue",
+   "source": "2026년 12월 · 푸드투데이",
+   "cards": [
+    {
+     "type": "big",
+     "text": "5~9월",
+     "color": "yellow",
+     "sub": "검사가 몰리는 철"
+    }
+   ]
+  },
+  {
+   "line": "s07-12",
+   "source": "2026년 12월 · 푸드투데이",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "꿀 검사 대기",
+     "value": "2",
+     "unit": "달 넘게",
+     "sub": "5~9월"
+    }
+   ]
+  },
+  {
+   "line": "s07-13",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_honey_extractor",
+     "label": "채밀",
+     "caption": "한창 뜨는 철,\n창구는 막힘",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-14",
+   "bg": "bg_farmers_market",
+   "source": "2026년 5월 · 축산신문",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 70,
+     "display": "약 70%",
+     "label": "직거래로 팔리는 국산 꿀",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-15",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_market_stall",
+     "caption": "직거래 매대",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "아는 사람,\n단골에게 바로"
+    }
+   ]
+  },
+  {
+   "line": "s07-16",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "무엇을 믿나",
+     "left": {
+      "label": "낯선 곳",
+      "value": "도장",
+      "asset": "grade_stamp"
+     },
+     "right": {
+      "label": "아는 사이",
+      "value": "얼굴",
+      "mark": "✓",
+      "asset": "handshake_hands"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s07-17",
+   "cards": [
+    {
+     "type": "note",
+     "text": "낯선 사람에겐\n얼굴이 안 보여"
+    }
+   ]
+  },
+  {
+   "line": "s07-18",
+   "bg": "bg_warehouse_drums_wall",
+   "cards": [
+    {
+     "type": "big",
+     "text": "값",
+     "color": "white",
+     "sub": "이제 값을 보면"
+    }
+   ]
+  },
+  {
+   "line": "s07-19",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "작년 1+등급 아까시꿀 수매가",
+     "value": "1만 2,500",
+     "unit": "원/kg",
+     "sub": "양봉농협"
+    }
+   ]
+  },
+  {
+   "line": "s07-20",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_jar_big",
+     "tag": "큰 병"
+    },
+    {
+     "type": "stat",
+     "label": "큰 병 2.4kg이면",
+     "value": "약 3",
+     "unit": "만 원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-21",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "약 3만 원은",
+     "items": [
+      {
+       "text": "병값 빠짐",
+       "mark": "✕"
+      },
+      {
+       "text": "포장값 빠짐",
+       "mark": "✕"
+      },
+      {
+       "text": "농가 몫",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-22",
+   "bg": "bg_empty_jars",
+   "source": "2026년 4월 · 경북매일",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "빈 꿀병 같은 자재값",
+     "value": "×2",
+     "unit": "",
+     "sub": "1~2년 사이"
+    }
+   ]
+  },
+  {
+   "line": "s07-23",
+   "source": "2026년 6월 · 다음 카페 개인농산물판매 게시글",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_jar_big",
+     "tag": "검사받은 큰 병"
+    },
+    {
+     "type": "stat",
+     "label": "직거래 아카시아꿀 큰 병",
+     "value": "5",
+     "unit": "만 원",
+     "sub": "한 농가 글"
+    }
+   ]
+  },
+  {
+   "line": "s07-24",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "큰 병 한 병 값",
+     "left": {
+      "label": "직거래 글",
+      "value": "5만 원"
+     },
+     "right": {
+      "label": "농협에 넘기면",
+      "value": "약 3만 원",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s07-25",
+   "cards": [
+    {
+     "type": "big",
+     "text": "진짜냐?",
+     "color": "red",
+     "sub": "그 값에도 묻는다"
+    }
+   ]
+  },
+  {
+   "line": "s07-26",
+   "bg": "bg_apiary_abandoned",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honeybee",
+     "tag": "우리 일"
+    },
+    {
+     "type": "note",
+     "text": "우리 식탁\n이야기"
+    }
+   ]
+  },
+  {
+   "line": "s07-27",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "beehive_box",
+     "tag": "꿀 뜨는 농가"
+    },
+    {
+     "type": "note",
+     "text": "농가가\n버티기 어렵다"
+    }
+   ]
+  },
+  {
+   "line": "s07-28",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "전국 양봉농가",
+     "value": "30",
+     "unit": "% ↓",
+     "sub": "5년 만에"
+    }
+   ]
+  },
+  {
+   "line": "s07-29",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "정직한 꿀이\n[밀려난다]"
+    }
+   ]
+  },
+  {
+   "line": "s08-01",
+   "bg": "bg_balance_scale",
+   "cards": [
+    {
+     "type": "big",
+     "text": "공정하게",
+     "color": "white",
+     "sub": "한쪽 얘기만 하면 안 되니"
+    }
+   ]
+  },
+  {
+   "line": "s08-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_jar_imported",
+     "tag": "베트남 꿀"
+    },
+    {
+     "type": "note",
+     "text": "사는 분이\n잘못한 게 아님"
+    }
+   ]
+  },
+  {
+   "line": "s08-03",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "베트남 꿀",
+     "items": [
+      {
+       "text": "정식으로 들여온 꿀",
+       "mark": "✓"
+      },
+      {
+       "text": "고르는 건 권리",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s08-04",
+   "bg": "bg_honey_dipper_jar",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_dipper",
+     "tag": "싸고 진하고"
+    },
+    {
+     "type": "note",
+     "text": "맛있다는\n분도 많다"
+    }
+   ]
+  },
+  {
+   "line": "s08-05",
+   "cards": [
+    {
+     "type": "big",
+     "text": "딱 하나",
+     "color": "yellow",
+     "sub": "기억할 것"
+    }
+   ]
+  },
+  {
+   "line": "s08-06",
+   "source": "2026년 9월 · 한국농어민신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "국산이라던 꿀, 베트남산 판명",
+     "value": "36",
+     "unit": "드럼",
+     "sub": "1만 368kg"
+    }
+   ]
+  },
+  {
+   "line": "s08-07",
+   "bg": "bg_government_building",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "megaphone",
+     "tag": "정부 탓?"
+    }
+   ]
+  },
+  {
+   "line": "s08-08",
+   "source": "2026년 10월 · 데일리안",
+   "cards": [
+    {
+     "type": "note",
+     "text": "FTA 때\n정해진 일정"
+    }
+   ]
+  },
+  {
+   "line": "s08-09",
+   "cards": [
+    {
+     "type": "big",
+     "text": "갑자기?",
+     "color": "white",
+     "sub": "어느 한 정부 일이 아님"
+    }
+   ]
+  },
+  {
+   "line": "s08-10",
+   "source": "2026년 12월 · 푸드투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "plan_document",
+     "tag": "제2차 종합계획"
+    },
+    {
+     "type": "note",
+     "text": "이달 중순\n초안"
+    }
+   ]
+  },
+  {
+   "line": "s08-11",
+   "source": "2026년 12월 · 푸드투데이",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "양봉산업 육성 종합계획",
+     "items": [
+      {
+       "when": "이달 중순",
+       "text": "초안"
+      },
+      {
+       "when": "내년",
+       "text": "시행 예정"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s08-12",
+   "bg": "bg_sugar_sacks",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sugar_cubes",
+     "tag": "사양꿀"
+    },
+    {
+     "type": "note",
+     "text": "사양꿀은\n죄가 없다"
+    }
+   ]
+  },
+  {
+   "line": "s08-13",
+   "source": "2024년 4월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "사양꿀",
+     "items": [
+      {
+       "text": "정식 인정 식품",
+       "mark": "✓"
+      },
+      {
+       "text": "값이 싸다",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s08-14",
+   "cards": [
+    {
+     "type": "big",
+     "text": "모르고",
+     "color": "red",
+     "sub": "문제는 모르고 산다는 것"
+    }
+   ]
+  },
+  {
+   "line": "s08-15",
+   "bg": "bg_us_apiary",
+   "cards": [
+    {
+     "type": "note",
+     "text": "차라리 미국·\n뉴질랜드 꿀?"
+    }
+   ]
+  },
+  {
+   "line": "s08-16",
+   "source": "2024년 4월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "사양꿀 식품 유형",
+     "items": [
+      {
+       "text": "유럽연합",
+       "mark": "✕"
+      },
+      {
+       "text": "일본",
+       "mark": "✕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s08-17",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_us_beekeeper",
+     "label": "미국 양봉장",
+     "caption": "미국도\n꿀이 모자라다",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s08-18",
+   "source": "2026년 3월 · RFD-TV",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "작년 미국 꿀 생산",
+     "value": "14",
+     "unit": "% ↓",
+     "sub": "한 해 전보다"
+    }
+   ]
+  },
+  {
+   "line": "s08-19",
+   "source": "2026년 3월 · RFD-TV",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_usa",
+     "tag": "미국"
+    },
+    {
+     "type": "stat",
+     "label": "양봉가가 받는 꿀값",
+     "value": "3.05",
+     "unit": "달러/파운드",
+     "sub": "27% ↑"
+    }
+   ]
+  },
+  {
+   "line": "s08-20",
+   "cards": [
+    {
+     "type": "big",
+     "text": "장담 못 해",
+     "color": "yellow",
+     "sub": "수입 꿀이 언제까지나 쌀까"
+    }
+   ]
+  },
+  {
+   "line": "s08-21",
+   "bg": "bg_warehouse_drums_wall",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "comment_bubbles",
+     "tag": "도는 말"
+    },
+    {
+     "type": "note",
+     "text": "농협이 수입 꿀을\n국산으로?"
+    }
+   ]
+  },
+  {
+   "line": "s08-22",
+   "cards": [
+    {
+     "type": "big",
+     "text": "못 찾음",
+     "color": "white",
+     "sub": "보도로 확인된 사례"
+    }
+   ]
+  },
+  {
+   "line": "s08-23",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "discount_tag",
+     "tag": "남는 꿀은 할인"
+    }
+   ]
+  },
+  {
+   "line": "s08-24",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_food_factory",
+     "label": "식품업체",
+     "caption": "국산 천연꿀을\n원료로 써 주세요",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s08-25",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "원료값",
+     "left": {
+      "label": "액상과당·사양꿀",
+      "value": "기준",
+      "asset": "sugar_cubes"
+     },
+     "right": {
+      "label": "국산 천연꿀",
+      "value": "4~5배",
+      "mark": "↑",
+      "asset": "honey_drum"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s08-26",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "조합 천연꿀 쓰는 식품업체",
+     "value": "약 50",
+     "unit": "곳",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s08-27",
+   "bg": "bg_honey_jar_window",
+   "cards": [
+    {
+     "type": "note",
+     "text": "누구 한 사람의\n잘못이라기보다"
+    }
+   ]
+  },
+  {
+   "line": "s08-28",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "범인은 없다\n[확인할 길]이 좁다"
+    }
+   ]
+  },
+  {
+   "line": "s09-01",
+   "bg": "bg_bee_flower_macro",
+   "cards": [
+    {
+     "type": "note",
+     "text": "남은 걱정은?"
+    }
+   ]
+  },
+  {
+   "line": "s09-02",
+   "cards": [
+    {
+     "type": "big",
+     "text": "하나",
+     "color": "yellow",
+     "sub": "꿀벌 그 자체"
+    }
+   ]
+  },
+  {
+   "line": "s09-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honeybee",
+     "tag": "꿀벌"
+    },
+    {
+     "type": "note",
+     "text": "꽃가루도\n옮긴다"
+    }
+   ]
+  },
+  {
+   "line": "s09-04",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_bee_pollinating",
+     "label": "꽃가루받이",
+     "caption": "과일과 채소가\n열매를 맺는다",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-05",
+   "bg": "bg_orchard_blossom",
+   "source": "2026년 4월 · 경북매일",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "꽃가루받이에 기대는 농업 가치",
+     "value": "6",
+     "unit": "조 원+",
+     "sub": "한 해"
+    }
+   ]
+  },
+  {
+   "line": "s09-06",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_acacia_tree",
+     "caption": "아까시나무",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "이 나무도\n크게 줄었다"
+    }
+   ]
+  },
+  {
+   "line": "s09-07",
+   "bg": "bg_forest_hillside",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "1970~80년대 아까시나무",
+     "value": "32",
+     "unit": "만 ㏊",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-08",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "아까시나무 면적",
+     "left": {
+      "label": "1970~80년대",
+      "value": "32만 ㏊"
+     },
+     "right": {
+      "label": "2020년",
+      "value": "3만 6,000㏊",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s09-09",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "big",
+     "text": "열에 하나",
+     "color": "red",
+     "sub": "남짓만 남은 셈"
+    }
+   ]
+  },
+  {
+   "line": "s09-10",
+   "cards": [
+    {
+     "type": "note",
+     "text": "풍년이 해마다?\n장담 못 해"
+    }
+   ]
+  },
+  {
+   "line": "s09-11",
+   "bg": "bg_farm_ledger",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘",
+     "color": "cyan",
+     "sub": "국산 꿀 농가의 셈법"
+    }
+   ]
+  },
+  {
+   "line": "s09-12",
+   "source": "2026년 12월 · 푸드투데이",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "국산 천연꿀 판매액 감소 (분석)",
+     "items": [
+      {
+       "label": "적게 보면",
+       "value": 7.5,
+       "display": "−7.5%"
+      },
+      {
+       "label": "많게 보면",
+       "value": 17,
+       "display": "−17%",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s09-13",
+   "source": "2026년 12월 · 푸드투데이",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "줄 수 있는 생산액",
+     "value": "200",
+     "unit": "억 원",
+     "sub": "가량"
+    }
+   ]
+  },
+  {
+   "line": "s09-14",
+   "source": "2026년 10월 · 데일리안",
+   "cards": [
+    {
+     "type": "big",
+     "text": "2029",
+     "color": "red",
+     "sub": "베트남 꿀 관세 0"
+    }
+   ]
+  },
+  {
+   "line": "s09-15",
+   "bg": "bg_honey_warehouse_drums",
+   "cards": [
+    {
+     "type": "note",
+     "text": "그 전에\n믿음값 못 세우면"
+    }
+   ]
+  },
+  {
+   "line": "s09-16",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "진짜 꿀에\n[할인 딱지]"
+    }
+   ]
+  },
+  {
+   "line": "s10-01",
+   "bg": "bg_mart_honey_shelf_ko",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "이번 주 해 볼 세 가지",
+     "items": [
+      {
+       "text": "뒷면 작은 글씨 읽기",
+       "mark": "✓"
+      },
+      {
+       "text": "등급 표시 찾기",
+       "mark": "✓"
+      },
+      {
+       "text": "집 감별법 믿지 않기",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s10-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "jar_back_label",
+     "tag": "뒤집어서"
+    },
+    {
+     "type": "big",
+     "text": "하나",
+     "color": "yellow",
+     "sub": "뒷면 작은 글씨"
+    }
+   ]
+  },
+  {
+   "line": "s10-03",
+   "source": "2024년 4월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "magnifier",
+     "tag": "뒷면에서"
+    },
+    {
+     "type": "note",
+     "text": "'설탕'\n찾기"
+    }
+   ]
+  },
+  {
+   "line": "s10-04",
+   "source": "2024년 4월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "big",
+     "text": "사양꿀",
+     "color": "red",
+     "sub": "이 문구가 있으면"
+    }
+   ]
+  },
+  {
+   "line": "s10-05",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "앞면 vs 뒷면",
+     "left": {
+      "label": "앞면",
+      "value": "꿀",
+      "asset": "jar_front_label"
+     },
+     "right": {
+      "label": "뒷면",
+      "value": "사양꿀",
+      "asset": "jar_back_label"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s10-06",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_magnifier_label",
+     "caption": "돋보기 챙기기",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s10-07",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "나쁜 게 아니라\n[알고 사자]"
+    }
+   ]
+  },
+  {
+   "line": "s10-08",
+   "bg": "bg_honeycomb_macro",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘",
+     "color": "cyan",
+     "sub": "등급 표시 찾기"
+    }
+   ]
+  },
+  {
+   "line": "s10-09",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "grade_stamp",
+     "tag": "등급 표시"
+    },
+    {
+     "type": "checklist",
+     "title": "국내산 천연꿀만",
+     "items": [
+      {
+       "text": "1+등급",
+       "mark": "✓"
+      },
+      {
+       "text": "1등급",
+       "mark": "✓"
+      },
+      {
+       "text": "2등급",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s10-10",
+   "source": "2026년 11월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "등급 표시가 있으면",
+     "items": [
+      {
+       "text": "사양꿀",
+       "mark": "✕"
+      },
+      {
+       "text": "수입 꿀",
+       "mark": "✕"
+      },
+      {
+       "text": "국산 천연꿀",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s10-11",
+   "source": "2026년 12월 · 푸드투데이",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 3,
+     "display": "3%",
+     "label": "등급제 참여",
+     "sub": "아직 드물다"
+    }
+   ]
+  },
+  {
+   "line": "s10-12",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "bojagi_honey_gift",
+     "tag": "선물용이라면"
+    },
+    {
+     "type": "note",
+     "text": "그만한 수고\n들일 만"
+    }
+   ]
+  },
+  {
+   "line": "s10-13",
+   "bg": "bg_kitchen_honey",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋",
+     "color": "white",
+     "sub": "집 감별법은 믿지 마세요"
+    }
+   ]
+  },
+  {
+   "line": "s10-15",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_honey_drizzle",
+     "label": "흐르는 모양",
+     "caption": "흐름·굳기로는\n알 수 없다",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s10-16",
+   "source": "2024년 4월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "사양꿀 가리기",
+     "items": [
+      {
+       "text": "맛",
+       "mark": "✕"
+      },
+      {
+       "text": "탄소동위원소 검사",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s10-17",
+   "source": "2024년 4월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_crystallized_honey",
+     "caption": "굳어도 가짜 아님",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "가짜라는\n증거 못 됨"
+    }
+   ]
+  },
+  {
+   "line": "s10-18",
+   "bg": "bg_farmers_market",
+   "source": "2026년 6월 · 다음 카페 개인농산물판매 게시글",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_jar_big",
+     "tag": "직거래 꿀"
+    },
+    {
+     "type": "note",
+     "text": "직거래라면\n검사받았나 묻기"
+    }
+   ]
+  },
+  {
+   "line": "s10-19",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "test_report",
+     "tag": "보여 달라 해도 실례 아님"
+    }
+   ]
+  },
+  {
+   "line": "s11-01",
+   "bg": "bg_sunja_living",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_smile",
+     "name": "박순자 할머니 (가상)",
+     "tag": "다시, 순자 할머니"
+    }
+   ]
+  },
+  {
+   "line": "s11-02",
+   "bg": "bg_mart_honey_shelf_ko",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_shopper_hand",
+     "caption": "다시 꿀 코너",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "딸과\n함께"
+    }
+   ]
+  },
+  {
+   "line": "s11-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "jar_back_label",
+     "tag": "들자마자 뒤집기"
+    }
+   ]
+  },
+  {
+   "line": "s11-04",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_reading",
+     "name": "박순자 할머니 (가상)",
+     "tag": "돋보기로 뒷면부터"
+    }
+   ]
+  },
+  {
+   "line": "s11-05",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "할머니의 확인",
+     "items": [
+      {
+       "text": "설탕이라는 말",
+       "mark": "?"
+      },
+      {
+       "text": "등급 표시",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-06",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_gift",
+     "name": "박순자 할머니 (가상)",
+     "tag": "등급 표시 국산 아까시꿀"
+    },
+    {
+     "type": "sticker",
+     "asset": "grade_stamp",
+     "tag": "등급"
+    }
+   ]
+  },
+  {
+   "line": "s11-07",
+   "cards": [
+    {
+     "type": "note",
+     "text": "사돈댁엔\n믿을 수 있는 꿀"
+    }
+   ]
+  },
+  {
+   "line": "s11-08",
+   "bg": "bg_honey_jar_window",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "할머니의 선택",
+     "items": [
+      {
+       "text": "사돈댁: 등급 국산",
+       "mark": "✓"
+      },
+      {
+       "text": "집: 뒷면 보고 싼 꿀",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-09",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_sunja_smile",
+     "name": "박순자 할머니 (가상)",
+     "tag": "웃으며"
+    }
+   ]
+  },
+  {
+   "line": "s11-10",
+   "cards": [
+    {
+     "type": "note",
+     "text": "알고 사니\n편안"
+    }
+   ]
+  },
+  {
+   "line": "s11-11",
+   "bg": "bg_honey_warehouse_drums",
+   "source": "2026년 8월 · 축산경제신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honey_drum",
+     "tag": "진짜 꿀"
+    },
+    {
+     "type": "stat",
+     "label": "올여름 창고 속 진짜 꿀",
+     "value": "1",
+     "unit": "만 드럼+",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s11-12",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "모자란 건\n[믿음값]"
+    }
+   ]
+  },
+  {
+   "line": "s11-13",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "믿음값 다시 세우기",
+     "items": [
+      {
+       "text": "꿀병 뒷면 한 줄",
+       "mark": "✓"
+      },
+      {
+       "text": "등급 도장 하나",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s12-01",
+   "bg": "bg_honey_dipper_jar",
+   "cards": [
+    {
+     "type": "note",
+     "text": "마지막\n질문"
+    }
+   ]
+  },
+  {
+   "line": "s12-02",
+   "cards": [
+    {
+     "type": "question",
+     "q": "꿀, 여러분은 어떻게 고르세요?",
+     "a": "표시 확인, 비싸도 국산 천연꿀",
+     "b": "못 믿을 바엔 싸고 진한 수입 꿀"
+    }
+   ]
+  },
+  {
+   "line": "s12-03",
+   "cards": [
+    {
+     "type": "big",
+     "text": "A",
+     "color": "yellow",
+     "sub": "표시 보고 국산"
+    }
+   ]
+  },
+  {
+   "line": "s12-04",
+   "cards": [
+    {
+     "type": "big",
+     "text": "B",
+     "color": "cyan",
+     "sub": "싸고 진한 수입"
+    }
+   ]
+  },
+  {
+   "line": "s12-05",
+   "cards": [
+    {
+     "type": "note",
+     "text": "댓글로\nA 또는 B"
+    }
+   ]
+  },
+  {
+   "line": "s12-06",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "thumbs_up",
+     "tag": "구독·좋아요"
+    }
+   ]
+  },
+  {
+   "line": "s12-07",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honeycomb",
+     "tag": "끝까지"
+    },
+    {
+     "type": "note",
+     "text": "고맙습니다"
+    }
+   ]
+  },
+  {
+   "line": "s12-08",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "honeybee",
+     "tag": "또 만나요"
+    }
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "id": "bg_mart_gift_aisle",
+   "kind": "background",
+   "source": "draw",
+   "brief": "quầy quà Tết trong siêu thị, mờ hậu cảnh: kệ hộp quà gói giấy, người mua nhỏ ở xa nhìn từ phía sau; chỉ chọn khung không có thẻ giá, dung tích hay chữ số nào đọc được; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_honey_warehouse_drums",
+   "kind": "background",
+   "source": "draw",
+   "brief": "kho chứa thùng phuy thép xếp trên pallet ba tầng như bức tường, ánh đèn kho; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_cargo_ship_sea",
+   "kind": "background",
+   "source": "stock",
+   "query": "cargo container ship at sea aerial",
+   "brief": "tàu container chạy trên biển nhìn từ trên cao; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_phone_comments",
+   "kind": "background",
+   "source": "draw",
+   "brief": "nền ý tưởng: màn hình điện thoại lớn đầy bong bóng bình luận tiếng Hàn (chữ nhỏ mờ, không số) quanh một bình mật ong, tông kem ấm"
+  },
+  {
+   "id": "bg_honey_shelf_blur",
+   "kind": "background",
+   "source": "draw",
+   "brief": "kệ cửa hàng xếp nhiều hũ mật ong vàng, mờ, không thấy nhãn; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_holiday_highway",
+   "kind": "background",
+   "source": "stock",
+   "query": "highway traffic jam evening car lights",
+   "brief": "đường cao tốc kẹt xe buổi chiều mùa lễ, dải đèn xe dài (đường về quê dịp Tết Hàn Quốc); không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_lab_glassware",
+   "kind": "background",
+   "source": "stock",
+   "query": "laboratory glassware test tubes",
+   "brief": "phòng thí nghiệm với ống nghiệm, bình thủy tinh trên bàn, ánh sáng trắng; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_apiary_rows",
+   "kind": "background",
+   "source": "stock",
+   "query": "beehives rows apiary field",
+   "brief": "trại ong: nhiều thùng ong gỗ xếp hàng trên cánh đồng/sườn đồi, ong bay; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_beehives_winter",
+   "kind": "background",
+   "source": "stock",
+   "query": "beehives in snow winter",
+   "brief": "thùng ong phủ tuyết mùa đông, cảnh vắng lạnh; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_beekeeper_frame",
+   "kind": "background",
+   "source": "stock",
+   "query": "beekeeper holding honeycomb frame bees",
+   "brief": "người nuôi ong (đeo mạng che mặt, thấy từ xa/từ phía sau) nhấc cầu sáp đầy ong; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_acacia_bloom",
+   "kind": "background",
+   "source": "stock",
+   "query": "black locust acacia flowers blooming bees",
+   "brief": "chùm hoa keo trắng (black locust / 아까시) nở rộ, ong bay quanh; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_warehouse_drums_wall",
+   "kind": "background",
+   "source": "draw",
+   "brief": "kho công nghiệp với dãy thùng phuy dài, xe nâng ở xa; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_underground_storage",
+   "kind": "background",
+   "source": "draw",
+   "brief": "kho chứa dưới lòng đất, trần bê tông thấp, hàng hóa xếp dài; không bảng giá, không nhãn hay con số đọc được"
+  },
+  {
+   "id": "bg_coop_office",
+   "kind": "background",
+   "source": "stock",
+   "brief": "văn phòng: bàn làm việc, tủ hồ sơ, cửa sổ; không bảng giá, không nhãn hay con số đọc được",
+   "query": "office desk files window",
+   "plain": true
+  },
+  {
+   "id": "bg_container_port",
+   "kind": "background",
+   "source": "stock",
+   "query": "container port cranes loading",
+   "brief": "cảng container với cần cẩu đang bốc dỡ; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_cheongju_street",
+   "kind": "background",
+   "source": "stock",
+   "query": "korean small city street autumn",
+   "brief": "phố một thành phố nhỏ Hàn Quốc (kiểu Cheongju), hàng cây, người đi bộ nhỏ ở xa; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_childhood_room",
+   "kind": "background",
+   "source": "draw",
+   "brief": "căn phòng sưởi nền ondol Hàn Quốc thập niên 60: tường giấy, cửa giấy hanji, chăn bông, ấm nước trên bàn thấp, tông sepia ấm như ký ức"
+  },
+  {
+   "id": "bg_holiday_visit",
+   "kind": "background",
+   "source": "draw",
+   "brief": "cổng nhà thông gia ở Hàn Quốc ngày lễ Seollal: cổng gỗ, sân nhỏ, giày xếp ở hiên, trời đông trong"
+  },
+  {
+   "id": "bg_sunja_living",
+   "kind": "background",
+   "source": "draw",
+   "brief": "phòng khách căn hộ của bà cụ Hàn ở Cheongju: ghế sofa, bàn thấp, ảnh gia đình trên tường, chậu cây, tông kem ấm"
+  },
+  {
+   "id": "bg_rural_market",
+   "kind": "background",
+   "source": "draw",
+   "brief": "chợ phiên nông thôn ngoài trời, các sạp dưới mái bạt, người nhỏ ở xa; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_hanok_winter",
+   "kind": "background",
+   "source": "stock",
+   "query": "hanok traditional korean house snow",
+   "brief": "nhà hanok truyền thống phủ tuyết mùa đông; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_mart_honey_shelf_ko",
+   "kind": "background",
+   "source": "draw",
+   "brief": "kệ mật ong trong siêu thị, nhiều hũ mật vàng xếp hàng; không bảng giá, không nhãn hay con số đọc được"
+  },
+  {
+   "id": "bg_apartment_evening",
+   "kind": "background",
+   "source": "stock",
+   "query": "korean apartment buildings evening lights",
+   "brief": "khu chung cư Hàn Quốc buổi tối, cửa sổ sáng đèn; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_honey_jar_window",
+   "kind": "background",
+   "source": "stock",
+   "query": "honey jar on windowsill sunlight",
+   "brief": "hũ mật ong thủy tinh trơn trên bậu cửa sổ, nắng chiếu xuyên qua mật vàng óng; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_balance_scale",
+   "kind": "background",
+   "source": "draw",
+   "brief": "nền ý tưởng: cái cân đòn lớn, một bên đĩa là bình mật ong, bên kia là dấu tích vàng (niềm tin), nền kem ấm"
+  },
+  {
+   "id": "bg_beekeeper_apiary",
+   "kind": "background",
+   "source": "stock",
+   "query": "beekeeper working apiary smoker",
+   "brief": "người nuôi ong dùng ống hun khói bên thùng ong, nhìn từ xa/phía sau; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_trust_leak",
+   "kind": "background",
+   "source": "draw",
+   "brief": "nền ý tưởng: bình mật ong lớn có ba vết nứt, mật rỉ ra ba chỗ, nền tối ấm"
+  },
+  {
+   "id": "bg_bee_syrup_feeder",
+   "kind": "background",
+   "source": "stock",
+   "query": "beekeeper feeding bees sugar syrup feeder",
+   "brief": "khay cho ong ăn nước đường trong thùng ong, ong bâu quanh; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_government_office",
+   "kind": "background",
+   "source": "stock",
+   "query": "government office building exterior",
+   "brief": "tòa nhà cơ quan nhà nước hiện đại, không biển chữ to; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_world_map",
+   "kind": "background",
+   "source": "draw",
+   "brief": "nền ý tưởng: bản đồ thế giới phẳng tông kem, Hàn Quốc tô vàng nổi bật, châu Âu và Nhật Bản tô xám, không chữ số"
+  },
+  {
+   "id": "bg_honey_jars_row",
+   "kind": "background",
+   "source": "stock",
+   "query": "row of honey jars golden light",
+   "brief": "dãy hũ mật ong thủy tinh trơn không nhãn xếp hàng, ánh vàng; chỉ chọn khung không có thẻ giá, dung tích hay chữ số nào đọc được; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_sugar_sacks",
+   "kind": "background",
+   "source": "stock",
+   "query": "white sugar pile close up",
+   "brief": "đống đường cát trắng chụp cận; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_hand_honey_jar",
+   "kind": "background",
+   "source": "draw",
+   "brief": "tay cầm hũ mật ong thủy tinh cận cảnh, nhãn mờ không đọc được; chỉ chọn khung không có chữ số đọc được; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_bakery_shelf",
+   "kind": "background",
+   "source": "stock",
+   "query": "bakery bread display shelf",
+   "brief": "tủ bày bánh mì trong tiệm bánh; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_honey_spoon",
+   "kind": "background",
+   "source": "stock",
+   "query": "honey spoon dripping close up",
+   "brief": "thìa mật ong nhỏ giọt cận cảnh; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_national_assembly",
+   "kind": "background",
+   "source": "stock",
+   "query": "national assembly building seoul",
+   "brief": "tòa nhà Quốc hội Hàn Quốc (mái vòm xanh) ở Yeouido; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_vietnam_countryside",
+   "kind": "background",
+   "source": "stock",
+   "query": "vietnam countryside rice fields aerial",
+   "brief": "đồng quê Việt Nam nhìn từ trên cao, ruộng lúa xanh; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_container_yard",
+   "kind": "background",
+   "source": "stock",
+   "query": "container yard stacked shipping containers",
+   "brief": "bãi container chồng nhiều tầng; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_drums_loading",
+   "kind": "background",
+   "source": "draw",
+   "brief": "xe nâng bốc thùng phuy lên xe tải/container; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_customs_cargo",
+   "kind": "background",
+   "source": "stock",
+   "query": "customs inspection cargo container open",
+   "brief": "container mở cửa để kiểm hàng, người nhỏ ở xa; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_lab_samples",
+   "kind": "background",
+   "source": "stock",
+   "query": "laboratory sample analysis gloves pipette",
+   "brief": "tay đeo găng dùng pipet trong phòng thí nghiệm; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_research_lab",
+   "kind": "background",
+   "source": "stock",
+   "query": "scientist laboratory research equipment",
+   "brief": "phòng nghiên cứu với máy phân tích, người nhỏ từ phía sau; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_grade_documents",
+   "kind": "background",
+   "source": "draw",
+   "brief": "nền ý tưởng: xấp giấy chứng nhận tiếng Hàn trên bàn với con dấu đỏ '등급' lớn, không số"
+  },
+  {
+   "id": "bg_lab_queue",
+   "kind": "background",
+   "source": "stock",
+   "query": "laboratory sample bottles rack rows",
+   "brief": "giá đựng nhiều lọ mẫu xếp hàng dài chờ kiểm nghiệm; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_farmers_market",
+   "kind": "background",
+   "source": "stock",
+   "query": "honey jars close up wooden table outdoor",
+   "brief": "cận cảnh hũ mật ong trơn trên bàn gỗ ngoài trời kiểu sạp chợ, không biển hiệu, không thẻ giá; chỉ chọn khung không có chữ số đọc được; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_empty_jars",
+   "kind": "background",
+   "source": "stock",
+   "query": "empty glass jars rows",
+   "brief": "dãy hũ thủy tinh rỗng; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_apiary_abandoned",
+   "kind": "background",
+   "source": "draw",
+   "brief": "thùng ong cũ bỏ hoang trên bãi cỏ; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_honey_dipper_jar",
+   "kind": "background",
+   "source": "stock",
+   "query": "honey dipper jar close up",
+   "brief": "que múc mật gỗ trong hũ mật, mật vàng chảy; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_government_building",
+   "kind": "background",
+   "source": "stock",
+   "query": "government complex building exterior",
+   "brief": "khu tòa nhà chính phủ, không biển chữ to; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_us_apiary",
+   "kind": "background",
+   "source": "stock",
+   "query": "beekeeper apiary field usa",
+   "brief": "trại ong ngoài đồng ở Mỹ, hàng thùng ong trắng; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_bee_flower_macro",
+   "kind": "background",
+   "source": "stock",
+   "query": "honeybee on flower macro",
+   "brief": "ong mật đậu trên hoa cận cảnh; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_orchard_blossom",
+   "kind": "background",
+   "source": "stock",
+   "query": "apple orchard blossom spring",
+   "brief": "vườn táo nở hoa mùa xuân; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_forest_hillside",
+   "kind": "background",
+   "source": "stock",
+   "query": "deciduous forest hillside spring",
+   "brief": "sườn đồi rừng cây lá rộng mùa xuân; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_farm_ledger",
+   "kind": "background",
+   "source": "stock",
+   "brief": "người nuôi ong đứng giữa các thùng ong ngoài cánh đồng, nhìn từ phía sau; không chữ số, không bảng giá, không nhãn hay con số đọc được",
+   "query": "beekeeper standing among beehives field",
+   "plain": true
+  },
+  {
+   "id": "bg_honeycomb_macro",
+   "kind": "background",
+   "source": "stock",
+   "query": "honeycomb macro golden",
+   "brief": "tổ sáp mật ong cận cảnh vàng óng; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_kitchen_honey",
+   "kind": "background",
+   "source": "stock",
+   "query": "kitchen table honey jar",
+   "brief": "bàn bếp gia đình có hũ mật ong trơn; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "clip_honey_pour",
+   "kind": "clip",
+   "source": "stock",
+   "query": "honey pouring slow motion jar",
+   "brief": "video thật dưới 6 giây: mật ong vàng rót chảy chậm từ bình nghiêng; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "clip_bees_hive_entrance",
+   "kind": "clip",
+   "source": "stock",
+   "query": "bees hive entrance flying",
+   "brief": "video thật dưới 6 giây: ong bay ra vào cửa tổ; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "clip_bees_acacia",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "video thật dưới 6 giây: ong hút mật trên chùm hoa keo trắng (black locust); không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "clip_cargo_ship",
+   "kind": "clip",
+   "source": "stock",
+   "query": "container ship sailing ocean",
+   "brief": "video thật dưới 6 giây: tàu container lướt trên biển; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "clip_honey_tea_stir",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "video thật dưới 6 giây: khuấy một thìa mật ong vào cốc nước nóng, hơi bốc lên; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "clip_bees_sugar_feeder",
+   "kind": "clip",
+   "source": "stock",
+   "query": "bees drinking sugar syrup feeder",
+   "brief": "video thật dưới 6 giây: ong bâu uống nước đường trong khay cho ăn; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "clip_lab_isotope",
+   "kind": "clip",
+   "source": "stock",
+   "query": "lab technician sample analysis machine",
+   "brief": "video thật dưới 6 giây: kỹ thuật viên (thấy tay hoặc từ phía sau) đưa mẫu vào máy phân tích; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "clip_container_port",
+   "kind": "clip",
+   "source": "stock",
+   "query": "container port crane loading ship",
+   "brief": "video thật dưới 6 giây: cần cẩu cảng bốc container lên tàu; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "clip_honey_extractor",
+   "kind": "clip",
+   "source": "stock",
+   "query": "honey extractor spinning frames",
+   "brief": "video thật dưới 6 giây: máy quay ly tâm vắt mật từ cầu sáp, mật chảy ra; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "clip_us_beekeeper",
+   "kind": "clip",
+   "source": "stock",
+   "query": "beekeeper inspecting hive frames",
+   "brief": "video thật dưới 6 giây: người nuôi ong (từ xa/phía sau, đeo mạng) kiểm tra cầu ong ngoài đồng; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "clip_food_factory",
+   "kind": "clip",
+   "source": "stock",
+   "query": "food factory production line",
+   "brief": "video thật dưới 6 giây: dây chuyền sản xuất thực phẩm trong nhà máy, không logo; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "clip_bee_pollinating",
+   "kind": "clip",
+   "source": "stock",
+   "query": "bee pollinating fruit blossom",
+   "brief": "video thật dưới 6 giây: ong thụ phấn hoa cây ăn quả; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "clip_honey_drizzle",
+   "kind": "clip",
+   "source": "stock",
+   "query": "honey drizzle dipper slow",
+   "brief": "video thật dưới 6 giây: mật ong chảy thành dòng từ que múc; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "honey_jar_big",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "large glass jar of honey isolated",
+   "brief": "bình thủy tinh lớn đầy mật ong vàng (kiểu bình 2,4kg của Hàn), nắp vàng, không nhãn; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "honey_drum",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thùng phuy thép đứng, sơn trơn; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "flag_vietnam",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "lá cờ Việt Nam bay; không bảng giá, không nhãn hay con số đọc được",
+   "query": "vietnam flag waving",
+   "plain": true
+  },
+  {
+   "id": "flag_usa",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "lá cờ Mỹ bay; không bảng giá, không nhãn hay con số đọc được",
+   "query": "american flag waving",
+   "plain": true
+  },
+  {
+   "id": "comment_bubbles",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "ba bong bóng bình luận chồng lên nhau, có dấu '?' và dòng chữ Hàn nhỏ '진짜 꿀?', không số"
+  },
+  {
+   "id": "smartphone",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "smartphone isolated hand",
+   "brief": "điện thoại thông minh, màn hình tối/trống; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "jar_back_label",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "mặt sau bình mật ong Hàn Quốc: nhãn phụ chữ nhỏ tiếng Hàn, có dòng '꿀벌이 설탕을 먹고 저장해 생산한 꿀' gạch chân, không chữ số"
+  },
+  {
+   "id": "jar_front_label",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "mặt trước bình mật ong Hàn Quốc với chữ '꿀' thật to trên nhãn, không số"
+  },
+  {
+   "id": "sugar_cubes",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "white sugar cubes pile isolated",
+   "brief": "đống viên đường trắng; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "grade_stamp",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "con dấu tròn đỏ kiểu Hàn Quốc ghi '등급' (chứng nhận hạng mật ong), không chữ số"
+  },
+  {
+   "id": "honeybee",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "honeybee isolated",
+   "brief": "một con ong mật rõ nét, cánh mở; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "beehive_box",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "wooden beehive box isolated",
+   "brief": "thùng ong gỗ kiểu Langstroth; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "honeycomb",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "honeycomb piece isolated",
+   "brief": "miếng tổ sáp đầy mật; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "microphone",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "micro phỏng vấn; không bảng giá, không nhãn hay con số đọc được",
+   "query": "microphone isolated",
+   "plain": true
+  },
+  {
+   "id": "bojagi_honey_gift",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bình mật lớn gói trong khăn bojagi hồng thắt nút trên đỉnh, quà Tết Hàn Quốc"
+  },
+  {
+   "id": "honey_tea_cup",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "cup of hot honey tea isolated",
+   "brief": "cốc trà mật ong nóng, hơi bốc; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "calendar_seollal",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tờ lịch bàn Hàn Quốc chỉ ghi chữ '설' lớn với hoa văn truyền thống, không số"
+  },
+  {
+   "id": "graduation_cap",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "mũ tốt nghiệp đen; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "honey_jar_domestic",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bình mật lớn Hàn Quốc nhãn '국산 꿀', không số"
+  },
+  {
+   "id": "honey_jar_imported",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bình mật nhãn '수입 꿀', kiểu dáng khác, không số"
+  },
+  {
+   "id": "trust_seal",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "huy hiệu niềm tin: con dấu vàng tròn có dấu tích lớn, gợi 'đáng tin', không chữ"
+  },
+  {
+   "id": "fake_stamp",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "con dấu đỏ ghi '가짜?' nghiêng, kiểu Hàn"
+  },
+  {
+   "id": "shopping_basket",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "empty shopping basket isolated",
+   "brief": "giỏ siêu thị nhựa trống; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "megaphone",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "loa cầm tay; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "magnifier",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "magnifying glass isolated",
+   "brief": "kính lúp tay cầm; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "globe",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "world globe isolated",
+   "brief": "quả địa cầu để bàn; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "honey_drink",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "chai nước uống mật ong kiểu Hàn với nhãn '꿀' (không số, không thương hiệu)"
+  },
+  {
+   "id": "tariff_stairs_down",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "ý tưởng: bậc thang đi xuống với mũi tên, trên bậc đầu chữ '관세', không số"
+  },
+  {
+   "id": "jar_disguise",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "ý tưởng: bình mật đội mũ và khoác áo có nhãn '국산' như đồ hóa trang, lộ ra góc nhãn khác bên trong, không số"
+  },
+  {
+   "id": "honey_test_tube",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "ống nghiệm chứa mật ong; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "trust_seal_cracked",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "con dấu niềm tin vàng có dấu tích nhưng nứt vỡ làm đôi"
+  },
+  {
+   "id": "honey_dipper",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "wooden honey dipper isolated",
+   "brief": "que múc mật gỗ đọng mật; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "plan_document",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tập tài liệu chính phủ Hàn Quốc ghi '양봉산업 육성 종합계획', không chữ số"
+  },
+  {
+   "id": "discount_tag",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thẻ đỏ '할인' kiểu siêu thị Hàn Quốc, không số"
+  },
+  {
+   "id": "test_report",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tờ phiếu kết quả kiểm nghiệm tiếng Hàn '검사 성적서' với con dấu, không chữ số"
+  },
+  {
+   "id": "thumbs_up",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "biểu tượng ngón cái giơ lên và chuông đăng ký, dạng sticker"
+  },
+  {
+   "id": "polaroid_bojagi_gift",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "ảnh cũ: người mẹ Hàn cầm bình mật gói bojagi hồng đứng trước cổng nhà thông gia ngày lễ"
+  },
+  {
+   "id": "polaroid_brood_comb",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "bee brood honeycomb frame close up",
+   "brief": "cầu sáp có ấu trùng ong (nhộng) cận cảnh; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "polaroid_drum_stack",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "thùng phuy chồng ba tầng trên pallet như bức tường; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "polaroid_temp_warehouse",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "nhà kho tạm dạng lều bạt lớn; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "polaroid_mother_honey_tea",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "ảnh cũ sepia: người mẹ Hàn thập niên 60 đưa bát nước mật cho bé gái (박순자 hồi nhỏ, tóc ngắn) đắp chăn trong phòng ondol"
+  },
+  {
+   "id": "polaroid_crystallized_honey",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "crystallized honey jar",
+   "brief": "hũ mật ong kết tinh trắng đục; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "polaroid_lab_grading",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "phòng kiểm nghiệm chất lượng thực phẩm, tay đeo găng cầm mẫu; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "polaroid_market_stall",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "sạp bán mật ong ở chợ nông sản, hũ mật trơn; không bảng giá, không nhãn hay con số đọc được"
+  },
+  {
+   "id": "polaroid_acacia_tree",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "black locust tree blossom",
+   "brief": "cây keo trắng (black locust / 아까시나무) nở hoa; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "char_sunja_smile",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 박순자 70 tuổi ở Cheongju, Hàn Quốc (xem characters.look: tóc bạc uốn ngắn, cardigan đỏ gạch, áo cổ lọ kem, quần vải xám, kính lúp nhỏ đeo dây ở cổ), đứng thẳng, cười hiền, hai tay đan trước bụng"
+  },
+  {
+   "id": "char_sunja_gift",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 박순자 70 tuổi ở Cheongju, Hàn Quốc (xem characters.look: tóc bạc uốn ngắn, cardigan đỏ gạch, áo cổ lọ kem, quần vải xám, kính lúp nhỏ đeo dây ở cổ), hai tay ôm bình mật lớn gói khăn bojagi hồng, mặt tự hào vui vẻ"
+  },
+  {
+   "id": "char_sunja_worried",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 박순자 70 tuổi ở Cheongju, Hàn Quốc (xem characters.look: tóc bạc uốn ngắn, cardigan đỏ gạch, áo cổ lọ kem, quần vải xám, kính lúp nhỏ đeo dây ở cổ), tay cầm bình mật trơn, lông mày nhướng, miệng mím lo lắng, đầu hơi nghiêng"
+  },
+  {
+   "id": "char_sunja_reading",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 박순자 70 tuổi ở Cheongju, Hàn Quốc (xem characters.look: tóc bạc uốn ngắn, cardigan đỏ gạch, áo cổ lọ kem, quần vải xám, kính lúp nhỏ đeo dây ở cổ), lật ngược bình mật, đưa kính lúp lên đọc nhãn sau, mặt chăm chú"
+  },
+  {
+   "id": "thumb_honey_jar",
+   "kind": "thumb",
+   "source": "stock",
+   "size": "1280x720",
+   "query": "large glass jar golden honey wooden table",
+   "brief": "Ảnh thật khổ ngang >= 1280 px: một bình thủy tinh lớn đầy mật ong vàng óng (kiểu bình mật 2,4kg của Hàn), chụp cận, to, sắc nét, đặt trên bàn gỗ, chiếm nửa dưới hoặc một bên khung hình; có thể có thìa gỗ nhỏ giọt mật; ánh sáng ban ngày hoặc ấm, mật ánh lên trong suốt; không chữ, không nhãn hiệu, không logo, không mặt người nhận ra được; phần trên khung thoáng để đặt chữ",
+   "plain": true
+  },
+  {
+   "id": "polaroid_shopper_hand",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "hand reaching for honey jar on store shelf",
+   "brief": "chỉ thấy bàn tay người mua với tới hũ mật ong trên kệ, không thấy mặt; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "polaroid_phone_scroll",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "hands scrolling smartphone",
+   "brief": "hai bàn tay lướt điện thoại, màn hình mờ không đọc được; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "polaroid_bees_syrup_feeder",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "bees on sugar syrup feeder",
+   "brief": "ong bâu khay nước đường trong thùng ong; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "polaroid_honey_bread",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "honey bread bakery",
+   "brief": "bánh mì phết/rưới mật ong trong tiệm bánh; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "polaroid_vietnam_apiary",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "vietnam beekeeper apiary",
+   "brief": "trại ong ở Việt Nam, thùng ong dưới tán cây, người từ xa/phía sau, không thấy mặt; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "polaroid_honey_delivery",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "xe tải chở thùng phuy mật đến kho, người từ xa không thấy mặt; không bảng giá, không nhãn hay con số đọc được"
+  },
+  {
+   "id": "polaroid_magnifier_label",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "magnifying glass over small print label",
+   "brief": "kính lúp đặt trên dòng chữ nhỏ của nhãn, chữ mờ không đọc được; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "handshake_hands",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "handshake hands close up",
+   "brief": "hai bàn tay bắt nhau ở chợ nông sản, chỉ thấy tay, không mặt; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "char_sunja_phone",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 박순자 70 tuổi ở Cheongju, Hàn Quốc (xem characters.look: tóc bạc uốn ngắn, cardigan đỏ gạch, áo cổ lọ kem, quần vải xám, kính lúp nhỏ đeo dây ở cổ), áp điện thoại di động lên tai, mặt băn khoăn, lông mày chau, đầu hơi nghiêng"
+  }
+ ]
+}

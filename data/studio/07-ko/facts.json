@@ -1,0 +1,1118 @@
+{
+ "paradox": {
+  "statement": "국산 천연꿀은 양봉농협 창고에만 1만 드럼 넘게 남았는데, 사는 사람들은 '진짜 꿀이 어디 있냐'며 베트남 꿀로 갑니다",
+  "confirmed": true,
+  "evidence": [
+   "f01",
+   "f03",
+   "f07",
+   "f14",
+   "f16",
+   "f48",
+   "f49"
+  ],
+  "note": "Nghịch lý đứng vững với số 2026: kho của 한국양봉농협 đang giữ hơn 1 vạn thùng phuy (288kg/thùng, ~2.880 tấn), riêng tháng 6 đã mua vào 2.014 tấn mật keo (gấp đôi cả năm 2025), trong khi mật Việt Nam nhập 8 tháng đầu 2026 (1.856,9 tấn) đã vượt cả năm 2025 và gấp 4,55 lần 2023; báo ngành nói thẳng lý do không chỉ là giá mà là 'sự bất tín căn bản' của người mua với mật nội. CẢNH BÁO số đo: sản lượng mật toàn quốc có hai nguồn lệch nhau - 경기도 (gốc thống kê nhà nước) nói 2025 chỉ 4.799 tấn (-57,1% so với 2022), còn ước tính của 양봉농협 nói mật keo 2026 = 36.745 tấn = 'gấp 3 năm ngoái'. Không đặt hai số này cạnh nhau trong một câu; số 4.799 chỉ dùng cho xu hướng 2022-2025, số 36.745 chỉ để nói 'năm nay được mùa'."
+ },
+ "angle_note": "Góc mới (khác video 22/11 của kênh mẫu 'mật thừa cả thùng phuy'): KHÔNG kể 'ong chết mà mật lại thừa', mà kể chuyện LÒNG TIN quanh bình mật 2,4kg: mật thật đang nằm đầy kho, còn người mua thì 'chỉ cần là mật thật thì tôi mua' - vì nhãn 사양벌꿀 chữ 12pt, 35% thị trường là mật nuôi đường, mật Việt đội lốt mật nội chưa có cách xét nghiệm (2028 mới xong), và chỉ 3% nông hộ tham gia chấm hạng. Người 60+ là người mua/biếu mật hũ lớn cả đời và từng nghi 'mật giả' - video cho họ đúng một phần và đưa 3 cách tự kiểm bình mật nhà mình.",
+ "topic_fit": {
+  "scores": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "T4": 1,
+   "T5": 1,
+   "T6": 0,
+   "T7": 1
+  },
+  "angle": "Một vật: bình mật lớn 2,4kg (꿀 큰 병). Nghịch lý < 25 chữ: '진짜 꿀은 남는데 진짜 꿀을 못 찾는다'. Khung người mua tỉnh táo: nghi ngờ của bạn có cơ sở (사양꿀 hợp pháp chỉ ở Hàn, nhãn nhỏ, đội lốt nguồn gốc), nhưng mật thật đang thừa trong kho - học đọc nhãn '설탕을 먹고', dấu hạng 1+, nguồn gốc, thì mua đúng giá: nông dân chỉ được ~3 vạn won/2,4kg hạng 1+.",
+  "verdict_quote": "진짜 꿀이면 사 먹죠",
+  "why": "T6 = 0: kênh mẫu đăng video mật ong 'thừa cả thùng phuy' ngày 22/11/2026 (129k view), cùng vật; đã đổi khung sang lòng tin/nhãn mác nên nghịch lý khác, nhưng vật vẫn trùng nên chấm 0 cho trung thực. Tổng 7/8."
+ },
+ "facts": [
+  {
+   "id": "f01",
+   "claim": "한국양봉농협이 보관 중인 꿀은 1만 드럼을 넘는다",
+   "claim_vi": "Kho của 한국양봉농협 đang giữ hơn 1 vạn thùng phuy mật",
+   "value": "1만",
+   "unit": "드럼",
+   "as_of": "2026-08",
+   "source": {
+    "outlet": "축산경제신문",
+    "title": "[지금 이곳에선] 한국양봉농협 - 벌꿀 풍작의 역설, 전량 수매로 농가와 시장 모두 지킨다",
+    "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=82400",
+    "published": "2026-08-14",
+    "quote": "지하 저장시설은 3000드럼 규모다. 조합이 보관 중인 물량은 1만 드럼을 넘는다. 나머지는 가설창고 몫이다."
+   },
+   "confidence": "high",
+   "note": "Tồn kho của riêng 양봉농협 (chỉ nhận mật của xã viên, mua toàn bộ). Kho ngầm chỉ chứa 3.000 thùng, phần còn lại để trong kho tạm mái bạt."
+  },
+  {
+   "id": "f02",
+   "claim": "꿀 드럼 한 통은 288kg이다",
+   "claim_vi": "Một thùng phuy mật = 288kg",
+   "value": "288",
+   "unit": "kg",
+   "as_of": "2026-08",
+   "source": {
+    "outlet": "축산경제신문",
+    "title": "[지금 이곳에선] 한국양봉농협 - 벌꿀 풍작의 역설, 전량 수매로 농가와 시장 모두 지킨다",
+    "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=82400",
+    "published": "2026-08-14",
+    "quote": "안으로 들어서면 288㎏짜리 벌꿀 드럼이 팔레트 위로 3단씩 올라가 벽을 이룬다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f03",
+   "claim": "창고의 꿀 1만 드럼은 약 2880톤이다",
+   "claim_vi": "1 vạn thùng ≈ 2.880 tấn mật",
+   "value": "2880",
+   "unit": "톤",
+   "derived": {
+    "from": [
+     "f01",
+     "f02"
+    ],
+    "calc": "10000*288/1000"
+   },
+   "source": {
+    "outlet": "축산경제신문",
+    "title": "[지금 이곳에선] 한국양봉농협",
+    "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=82400",
+    "published": "2026-08-14"
+   },
+   "confidence": "medium",
+   "note": "Cận dưới: 'hơn 1 vạn thùng'."
+  },
+  {
+   "id": "f04",
+   "claim": "양봉농협이 추정한 올해 아까시꿀 생산량은 3만6745톤으로 지난해의 3배다",
+   "claim_vi": "양봉농협 ước tính sản lượng mật keo năm nay 36.745 tấn, gấp 3 năm ngoái",
+   "value": "3만6745",
+   "unit": "톤",
+   "as_of": "2026",
+   "source": {
+    "outlet": "축산경제신문",
+    "title": "[지금 이곳에선] 한국양봉농협",
+    "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=82400",
+    "published": "2026-08-14",
+    "quote": "조합이 추정한 올해 아까시꿀 생산량은 3만6745톤. 평년작이던 2017년보다 26% 많고 지난해의 3배다."
+   },
+   "confidence": "medium",
+   "note": "Ước tính của hợp tác xã, KHÔNG cùng thước đo với số thống kê 4.799 tấn (f19). Không so sánh trực tiếp."
+  },
+  {
+   "id": "f05",
+   "claim": "올해 꿀을 뜬 벌통은 평년보다 28% 적었다",
+   "claim_vi": "Số đàn ong đi lấy mật năm nay ít hơn bình thường 28%",
+   "value": "28",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "축산경제신문",
+    "title": "[지금 이곳에선] 한국양봉농협",
+    "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=82400",
+    "published": "2026-08-14",
+    "quote": "정작 벌통은 줄었다. 월동 피해와 봄철 봉군 증식 부진으로 채밀군이 평년보다 28% 적었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f06",
+   "claim": "그런데도 벌통 하나가 낸 꿀이 평년의 두 배 가까이 늘었다",
+   "claim_vi": "Nhưng mỗi thùng ong cho mật gần gấp đôi năm thường",
+   "value": "",
+   "unit": "",
+   "as_of": "2026",
+   "source": {
+    "outlet": "축산경제신문",
+    "title": "[지금 이곳에선] 한국양봉농협",
+    "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=82400",
+    "published": "2026-08-14",
+    "quote": "그런데도 총량이 뛴 것은 벌통 하나가 낸 꿀이 평년의 두 배 가까이 늘었기 때문이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f07",
+   "claim": "6월까지 양봉농협이 사들인 아까시꿀은 2014톤으로 지난해 984톤의 두 배를 넘었다",
+   "claim_vi": "Đến tháng 6 양봉농협 đã thu mua 2.014 tấn mật keo, hơn gấp đôi cả năm ngoái (984 tấn)",
+   "value": "2014",
+   "unit": "톤",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "축산경제신문",
+    "title": "[지금 이곳에선] 한국양봉농협",
+    "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=82400",
+    "published": "2026-08-14",
+    "quote": "6월까지 수매한 아까시꿀이 2014톤, 6993드럼. 지난해 아까시꿀 수매량 984톤의 두 배를 이미 넘었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f08",
+   "claim": "조합장은 남은 꿀을 할인해 팔아야 해 비싸게 사서 싸게 파는 셈이라고 했다",
+   "claim_vi": "Chủ tịch HTX: mật thừa phải bán giảm giá, tức là mua đắt bán rẻ",
+   "value": "",
+   "unit": "",
+   "as_of": "2026",
+   "source": {
+    "outlet": "축산경제신문",
+    "title": "[지금 이곳에선] 한국양봉농협",
+    "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=82400",
+    "published": "2026-08-14",
+    "quote": "김 조합장은 “수매한 꿀이 남으면 할인해서 팔아야 하니 비싸게 사서 싸게 파는 셈”이라며"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f09",
+   "claim": "지난해 아까시꿀 1+등급 수매가는 1kg에 1만2500원이었다",
+   "claim_vi": "Giá HTX thu mua mật keo hạng 1+ năm ngoái: 12.500 won/kg",
+   "value": "1만2500",
+   "unit": "원/kg",
+   "as_of": "2025",
+   "source": {
+    "outlet": "축산경제신문",
+    "title": "[지금 이곳에선] 한국양봉농협",
+    "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=82400",
+    "published": "2026-08-14",
+    "quote": "조합은 정부의 벌꿀 등급제에 따라 1+·1·2등급별로 수매가를 달리해 고품질 생산을 유도한다. 지난해 아까시꿀 1+등급 수매가는 ㎏당 1만2500원이었다."
+   },
+   "confidence": "high",
+   "note": "Giá trại (farm-gate) HTX trả nông dân, không phải giá bán lẻ."
+  },
+  {
+   "id": "f10",
+   "claim": "한 양봉농가 직거래 글에서 검사받은 아카시아꿀 2.4kg 한 병은 5만 원이었다",
+   "claim_vi": "Một nông hộ bán trực tiếp: bình mật keo 2,4kg (có kiểm nghiệm) giá 5 vạn won",
+   "value": "50000",
+   "unit": "원",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "다음 카페 개인농산물판매 게시글",
+    "title": "농직영 햇꿀 화분 로얄제리 프로폴리스 스틱꿀 페트병 벌집채꿀등",
+    "url": "https://m.cafe.daum.net/D6love/aRNZ/43612?svc=AXZ",
+    "published": "2026-06-20",
+    "quote": "아카시아꿀 야생화꿀 1병2.4키로 50000원(2병부터 택비무료)"
+   },
+   "confidence": "low",
+   "note": "Một tin rao bán lẻ của một hộ, chỉ minh họa mức giá; cùng tin có loại 'tạp hoa 2,4kg 3 vạn'. Kịch bản phải rào '한 농가 직거래 기준'."
+  },
+  {
+   "id": "f11",
+   "claim": "1+등급 꿀도 농협에 넘기면 2.4kg 한 병 몫이 약 3만 원이다",
+   "claim_vi": "Mật hạng 1+ bán cho HTX: một bình 2,4kg nông dân được ~3 vạn won",
+   "value": "30000",
+   "unit": "원",
+   "derived": {
+    "from": [
+     "f09",
+     "f10"
+    ],
+    "calc": "12500*2.4"
+   },
+   "source": {
+    "outlet": "축산경제신문",
+    "title": "[지금 이곳에선] 한국양봉농협",
+    "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=82400",
+    "published": "2026-08-14"
+   },
+   "confidence": "medium",
+   "note": "Giá thu mua 2025 × 2,4kg; chưa tính bình, đóng gói."
+  },
+  {
+   "id": "f12",
+   "claim": "베트남산 벌꿀 수입량은 2023년 407.8t에서 2025년 1480.5t으로 늘었다",
+   "claim_vi": "Nhập mật Việt Nam: 407,8 tấn (2023) → 1.480,5 tấn (2025)",
+   "value": "1480.5",
+   "unit": "톤",
+   "as_of": "2025",
+   "source": {
+    "outlet": "데일리안",
+    "title": "[2026 국감] 베트남산 벌꿀 급증하는데…원산지 판별법은 ‘개발 중’",
+    "url": "https://www.dailian.co.kr/news/view/1704490",
+    "published": "2026-10-22",
+    "quote": "베트남산 벌꿀 수입량은 2023년 407.8t에서 2024년 1161.2t, 2025년 1480.5t으로 증가했다."
+   },
+   "confidence": "high",
+   "note": "Số liệu nộp cho nghị sĩ 이양수 (국감 2026)."
+  },
+  {
+   "id": "f13",
+   "claim": "2024년 베트남산 벌꿀 수입량은 1161.2t이었다",
+   "claim_vi": "Năm 2024 nhập 1.161,2 tấn mật Việt",
+   "value": "1161.2",
+   "unit": "톤",
+   "as_of": "2024",
+   "source": {
+    "outlet": "데일리안",
+    "title": "[2026 국감] 베트남산 벌꿀 급증하는데…원산지 판별법은 ‘개발 중’",
+    "url": "https://www.dailian.co.kr/news/view/1704490",
+    "published": "2026-10-22",
+    "quote": "베트남산 벌꿀 수입량은 2023년 407.8t에서 2024년 1161.2t, 2025년 1480.5t으로 증가했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f14",
+   "claim": "올해는 8월까지 베트남산 벌꿀 1856.9t이 들어와 이미 지난해 전체 수입량을 넘었다",
+   "claim_vi": "8 tháng đầu 2026 đã nhập 1.856,9 tấn mật Việt, vượt cả năm 2025",
+   "value": "1856.9",
+   "unit": "톤",
+   "as_of": "2026-08",
+   "source": {
+    "outlet": "데일리안",
+    "title": "[2026 국감] 베트남산 벌꿀 급증하는데…원산지 판별법은 ‘개발 중’",
+    "url": "https://www.dailian.co.kr/news/view/1704490",
+    "published": "2026-10-22",
+    "quote": "올해는 8월까지 1856.9t이 수입돼 이미 지난해 전체 수입량을 넘어섰다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f15",
+   "claim": "베트남산 꿀 수입은 8개월 만에 2023년 1년치의 4.5배를 넘었다",
+   "claim_vi": "Nhập mật Việt trong 8 tháng 2026 đã gấp hơn 4,5 lần cả năm 2023",
+   "value": "4.55",
+   "unit": "배",
+   "derived": {
+    "from": [
+     "f12",
+     "f14"
+    ],
+    "calc": "1856.9/407.8"
+   },
+   "source": {
+    "outlet": "데일리안",
+    "title": "[2026 국감] 베트남산 벌꿀 급증하는데…원산지 판별법은 ‘개발 중’",
+    "url": "https://www.dailian.co.kr/news/view/1704490",
+    "published": "2026-10-22"
+   },
+   "confidence": "high",
+   "note": "So 8 tháng 2026 với cả năm 2023, nên là cận dưới. Trên màn hình: '8개월 만에 2023년 1년치의 4.5배 이상', không nói '3년 새 4.55배'."
+  },
+  {
+   "id": "f16",
+   "claim": "올해 베트남산 벌꿀 관세는 48.6%로 낮아졌고, 석 달간 수입 꿀의 95.3%인 676톤이 베트남산이었다",
+   "claim_vi": "Thuế mật Việt năm nay hạ xuống 48,6%; quý I, 95,3% mật nhập (676 tấn) là hàng Việt",
+   "value": "48.6",
+   "unit": "%",
+   "as_of": "2026-03",
+   "source": {
+    "outlet": "축산신문",
+    "title": "벌꿀 수입, 전년대비 3배 이상 급증…국내 양봉산업 ‘직격탄’에 속수무책",
+    "url": "https://www.chuksannews.co.kr/news/article.html?no=271052",
+    "published": "2026-04-07",
+    "quote": "특히 이 중 한·베트남 FTA 체결에 따른 벌꿀 수입 관세가 올해 48.6% 수준으로 낮아지면서, 베트남산 벌꿀 수입량이 전체 95.3%에 달하는 676톤으로, 베트남산 벌꿀이 전체 벌꿀 수입량의 상승을 견인하고 있는 것으로 나타났다."
+   },
+   "confidence": "high",
+   "note": "95,3% là số của 축산신문; không tự tính lại trên màn hình từ 713 tấn (f49) vì 676/713 = 94,8%, số của báo không khớp hẳn."
+  },
+  {
+   "id": "f17",
+   "claim": "베트남산 벌꿀 관세는 2029년부터 사라진다",
+   "claim_vi": "Từ 2029 mật Việt Nam được miễn thuế hoàn toàn (FTA Hàn-Việt)",
+   "value": "2029",
+   "unit": "년",
+   "as_of": "2026",
+   "source": {
+    "outlet": "데일리안",
+    "title": "[2026 국감] 베트남산 벌꿀 급증하는데…원산지 판별법은 ‘개발 중’",
+    "url": "https://www.dailian.co.kr/news/view/1704490",
+    "published": "2026-10-22",
+    "quote": "한·베트남 FTA에 따라 베트남산 벌꿀에 대한 관세는 단계적으로 낮아지고 있으며 2029년부터는 무관세로 개방될 예정이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f18",
+   "claim": "국내에 풀리는 꿀 가운데 수입꿀 비중은 2022년 7.9%에서 지난해 34.0%로 커졌다",
+   "claim_vi": "Tỉ trọng mật nhập trong mật lưu thông trong nước: 7,9% (2022) → 34,0% (2025)",
+   "value": "34.0",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "경기일보",
+    "title": "꽃나무는 덜 심고 질병관리도 부족…국산 꿀 3년 새 57% 급감 [꿀 떨어지는 소리, 벌 떠난 자리 上]",
+    "url": "https://kyeonggi.com/article/20261101580298",
+    "published": "2026-11-02",
+    "quote": "1일 경기도에 따르면 전국 벌꿀 생산량은 2022년 1만1천192톤에서 지난해 4천799톤으로 57.1% 감소했다. 같은 기간 수입량은 963톤에서 2천476톤으로 2.6배 늘었다. 국내에 풀리는 꿀 가운데 수입꿀 비중도 7.9%에서 34.0%로 커졌다."
+   },
+   "confidence": "medium",
+   "note": "Số của 경기도 (gốc thống kê quốc gia). Mẫu số = sản xuất + nhập; không gồm mật tồn kho. Bài duyệt 2026-11-02; số liệu ghi '1일' (2026-11-01)."
+  },
+  {
+   "id": "f19",
+   "claim": "전국 벌꿀 생산량은 2022년 1만1천192톤에서 지난해 4천799톤으로 57.1% 줄었다",
+   "claim_vi": "Sản lượng mật toàn quốc 11.192 tấn (2022) → 4.799 tấn (2025), -57,1%",
+   "value": "57.1",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "경기일보",
+    "title": "꽃나무는 덜 심고 질병관리도 부족…국산 꿀 3년 새 57% 급감 [꿀 떨어지는 소리, 벌 떠난 자리 上]",
+    "url": "https://kyeonggi.com/article/20261101580298",
+    "published": "2026-11-02",
+    "quote": "1일 경기도에 따르면 전국 벌꿀 생산량은 2022년 1만1천192톤에서 지난해 4천799톤으로 57.1% 감소했다."
+   },
+   "confidence": "medium",
+   "note": "Thống kê khác hẳn ước tính 양봉농협 (f04). 2026 là năm được mùa, nên số này chỉ nói 2022-2025. Bài duyệt 2026-11-02; số liệu ghi '1일' (2026-11-01)."
+  },
+  {
+   "id": "f20",
+   "claim": "국산 천연꿀로 검사 의뢰된 꿀 가운데 36드럼(1만368kg)이 베트남산으로 판명됐다",
+   "claim_vi": "Trong mật 'nội địa' gửi đi kiểm, 36 thùng (10.368kg) bị xác định là mật Việt",
+   "value": "36",
+   "unit": "드럼",
+   "as_of": "2026",
+   "source": {
+    "outlet": "한국농어민신문",
+    "title": "[사설] 벌꿀 원산지 판별 분석법 개발 시급",
+    "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=407000",
+    "published": "2026-09-04",
+    "quote": "실제로 국내 양봉업체가 농촌진흥청, 한국양봉협회, 한국양봉농협 등에 의뢰해 검사한 결과 국내산 천연꿀 가운데 36드럼(1만368kg)이 베트남산이란 합리적 판명을 받았다."
+   },
+   "confidence": "medium",
+   "note": "'합리적 판명' - chưa phải phép thử pháp lý (chưa có phương pháp chính thức). Nói có rào."
+  },
+  {
+   "id": "f21",
+   "claim": "2023년 국산·베트남산을 섞은 벌꿀 864kg이 원산지 거짓표시로 형사입건됐다",
+   "claim_vi": "2023: 864kg mật trộn nội-Việt ghi sai xuất xứ bị khởi tố",
+   "value": "864",
+   "unit": "kg",
+   "as_of": "2023",
+   "source": {
+    "outlet": "데일리안",
+    "title": "[2026 국감] 베트남산 벌꿀 급증하는데…원산지 판별법은 ‘개발 중’",
+    "url": "https://www.dailian.co.kr/news/view/1704490",
+    "published": "2026-10-22",
+    "quote": "2023년에는 베트남산 벌꿀 152kg과 국산·베트남산 혼합 벌꿀 864kg의 거짓표시 사례가 적발돼 형사입건됐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f22",
+   "claim": "꿀 자체로 원산지를 가리는 검정법은 아직 없고, 개발 목표 시점은 2028년이다",
+   "claim_vi": "Chưa có phép thử xuất xứ trên chính mật; mục tiêu hoàn thành 2028",
+   "value": "2028",
+   "unit": "년",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "축산경제신문",
+    "title": "벌꿀 무관세 코앞… 원산지 판별 공백",
+    "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=83597",
+    "published": "2026-11-06",
+    "quote": "국립농산물품질관리원이 개발을 추진하고 있으나 목표 시점은 무관세 전년인 2028년이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f23",
+   "claim": "사양벌꿀이 국내 벌꿀 시장의 약 35%를 차지하는 것으로 추정된다",
+   "claim_vi": "Mật nuôi bằng đường (사양벌꿀) ước chiếm ~35% thị trường mật",
+   "value": "35",
+   "unit": "%",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "푸드투데이",
+    "title": "베트남산 벌꿀 수입 급증…송옥주 의원, 광역 꿀벌지원센터 입법 추진",
+    "url": "https://www.foodtoday.or.kr/news/article.html?no=210251",
+    "published": "2026-12-01",
+    "quote": "발표에서는 사양벌꿀이 국내 벌꿀 시장의 약 35%를 차지하는 것으로 추정된다는 분석이 나왔다."
+   },
+   "confidence": "medium",
+   "note": "Ước tính trình bày ở hội thảo Quốc hội 30/11/2026; dùng hedge '추정'."
+  },
+  {
+   "id": "f24",
+   "claim": "국산 벌꿀 등급제 참여율은 3%에 불과하다",
+   "claim_vi": "Chỉ 3% mật nội tham gia chấm hạng",
+   "value": "3",
+   "unit": "%",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "푸드투데이",
+    "title": "베트남산 벌꿀 수입 급증…송옥주 의원, 광역 꿀벌지원센터 입법 추진",
+    "url": "https://www.foodtoday.or.kr/news/article.html?no=210251",
+    "published": "2026-12-01",
+    "quote": "국산 벌꿀 등급제 참여율이 3%에 불과한 현실도 지적됐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f25",
+   "claim": "검사가 몰리는 5~9월엔 꿀 검사가 두 달 이상 밀린다",
+   "claim_vi": "Mùa cao điểm (tháng 5-9) kiểm nghiệm mật chậm hơn 2 tháng",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "푸드투데이",
+    "title": "베트남산 벌꿀 수입 급증…송옥주 의원, 광역 꿀벌지원센터 입법 추진",
+    "url": "https://www.foodtoday.or.kr/news/article.html?no=210251",
+    "published": "2026-12-01",
+    "quote": "특히 “협회의 검사 인프라 부족으로 성수기(5월~9월) 꿀 검사가 두 달이상 지연되고 있다”며"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f26",
+   "claim": "수입꿀이 늘면 국산 천연꿀 판매액이 7.5~17% 줄고 생산액은 200억원가량 줄 수 있다는 분석이다",
+   "claim_vi": "Mật nhập tăng có thể làm doanh số mật nội giảm 7,5-17%, giá trị sản xuất mất ~20 tỷ won",
+   "value": "200억",
+   "unit": "원",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "푸드투데이",
+    "title": "베트남산 벌꿀 수입 급증…송옥주 의원, 광역 꿀벌지원센터 입법 추진",
+    "url": "https://www.foodtoday.or.kr/news/article.html?no=210251",
+    "published": "2026-12-01",
+    "quote": "수입 벌꿀 증가로 국산 천연벌꿀의 판매액이 7.5~17% 감소하고, 생산액은 200억원 가량 줄 수 있다"
+   },
+   "confidence": "medium",
+   "note": "Dự báo của GS 정철의."
+  },
+  {
+   "id": "f27",
+   "claim": "사양꿀은 ‘꿀벌이 설탕을 먹고 저장해 생산한 꿀’이라는 문구를 12포인트 글자로 적으면 된다",
+   "claim_vi": "Mật nuôi đường chỉ cần ghi câu 'ong ăn đường rồi làm ra' bằng chữ cỡ 12pt",
+   "value": "12",
+   "unit": "포인트",
+   "as_of": "2024",
+   "source": {
+    "outlet": "쿠키뉴스",
+    "title": "[단독] 해외선 설탕꿀인데…한국만 식품 인정하는 ‘사양벌꿀’ [꿀 없는 꿀벌①]",
+    "url": "https://v.daum.net/v/20240424060701264",
+    "published": "2024-04-24",
+    "quote": "제품으로 유통할 땐 ‘꿀벌이 설탕을 먹고 저장해 생산한 꿀’이라는 문구를 12포인트 크기 글자로 명시해야 한다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f28",
+   "claim": "사양꿀은 2016년 식품 기준에 새로 들어가 식품으로 인정됐다",
+   "claim_vi": "Năm 2016 사양꿀 được đưa vào quy chuẩn thực phẩm",
+   "value": "2016",
+   "unit": "년",
+   "as_of": "2016",
+   "source": {
+    "outlet": "쿠키뉴스",
+    "title": "[단독] 해외선 설탕꿀인데…한국만 식품 인정하는 ‘사양벌꿀’ [꿀 없는 꿀벌①]",
+    "url": "https://v.daum.net/v/20240424060701264",
+    "published": "2024-04-24",
+    "quote": "식약처는 이를 검토하고도 지난 2016년 ‘식품의 기준 및 규격’에 규정을 신설하며 사양꿀을 식품으로 인정했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f29",
+   "claim": "사양꿀을 식품으로 파는 나라는 한국뿐이다",
+   "claim_vi": "Hàn Quốc là nước duy nhất cho bán 사양꿀 như thực phẩm",
+   "value": "",
+   "unit": "",
+   "as_of": "2024",
+   "source": {
+    "outlet": "쿠키뉴스",
+    "title": "[단독] 해외선 설탕꿀인데…한국만 식품 인정하는 ‘사양벌꿀’ [꿀 없는 꿀벌①]",
+    "url": "https://v.daum.net/v/20240424060701264",
+    "published": "2024-04-24",
+    "quote": "식약처가 규정 신설 당시 해외사례를 검토한 결과 사양꿀을 식품으로 판매하는 나라는 한국 뿐이다."
+   },
+   "confidence": "high",
+   "note": "Theo rà soát của 식약처 lúc lập quy định (2016)."
+  },
+  {
+   "id": "f30",
+   "claim": "CODEX와 EU, 일본은 사양꿀을 별도 식품 유형으로 두지 않는다",
+   "claim_vi": "CODEX, EU, Nhật không có loại thực phẩm '사양꿀'",
+   "value": "",
+   "unit": "",
+   "as_of": "2024",
+   "source": {
+    "outlet": "쿠키뉴스",
+    "title": "[단독] 해외선 설탕꿀인데…한국만 식품 인정하는 ‘사양벌꿀’ [꿀 없는 꿀벌①]",
+    "url": "https://v.daum.net/v/20240424060701264",
+    "published": "2024-04-24",
+    "quote": "23일 식품의약품안전처로부터 입수한 자료에 따르면 국제식품규격위원회(CODEX), 유럽연합(EU), 일본 등은 벌꿀류 중 ‘사양꿀’을 별도의 식품 유형으로 정하고 있지 않다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f31",
+   "claim": "식약처는 2017년부터 사양벌꿀과 벌꿀을 구분해 표시하도록 했다",
+   "claim_vi": "Từ 2017 bắt buộc ghi phân biệt 사양벌꿀 và 벌꿀",
+   "value": "2017",
+   "unit": "년",
+   "as_of": "2017",
+   "source": {
+    "outlet": "식품의약품안전처",
+    "title": "설탕 먹여 만든 사양벌꿀 시리즈 2탄",
+    "url": "https://www.mfds.go.kr/brd/m_861/view.do?seq=25318",
+    "published": "2016-12-13",
+    "quote": "식품의약품안전처(이하 식약처)에서는 2017년 부터 올바른 정보 제공 및 안전한 먹거리 제공을 위하여 사양벌꿀과 벌꿀을 구분하여 표시하도록 하였다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f32",
+   "claim": "사양꿀과 천연꿀은 맛으로는 구별이 어렵고 탄소동위원소 측정으로 가려야 한다",
+   "claim_vi": "Không phân biệt được bằng vị; phải đo đồng vị carbon",
+   "value": "",
+   "unit": "",
+   "as_of": "2024",
+   "source": {
+    "outlet": "쿠키뉴스",
+    "title": "[단독] 해외선 설탕꿀인데…한국만 식품 인정하는 ‘사양벌꿀’ [꿀 없는 꿀벌①]",
+    "url": "https://v.daum.net/v/20240424060701264",
+    "published": "2024-04-24",
+    "quote": "실제 천연벌꿀과 사양꿀은 맛으로는 구별이 어렵고 탄소동위원소측정법을 이용해 판별해야 한다."
+   },
+   "confidence": "high",
+   "note": "Mẹo 'thả vào nước, đốt, xem kết tinh' KHÔNG có cơ sở; đừng khuyên."
+  },
+  {
+   "id": "f33",
+   "claim": "사양꿀은 채밀 비용이 천연꿀의 5분의1에 불과하다는 게 농가 설명이다",
+   "claim_vi": "Nông dân: chi phí lấy mật nuôi đường chỉ bằng 1/5 mật tự nhiên",
+   "value": "5분의1",
+   "unit": "",
+   "as_of": "2025",
+   "source": {
+    "outlet": "경인일보",
+    "title": "설탕벌꿀? 천연벌꿀?… 양봉농가는 분통",
+    "url": "https://www.kyeongin.com/article/1744721",
+    "published": "2025-06-30",
+    "quote": "채밀 비용이 천연벌꿀의 5분의1에 불과해 생산 유혹이 크고, 가격이 저렴해 소비자들에게 인기도 많다"
+   },
+   "confidence": "medium",
+   "note": "Lời một nông hộ sản xuất mật tự nhiên."
+  },
+  {
+   "id": "f34",
+   "claim": "2024년 국정감사에서 농식품부 장관은 사양꿀 이름에 설탕을 넣도록 바꾸겠다고 했다",
+   "claim_vi": "Quốc hội 2024: Bộ trưởng NN hứa đổi tên 사양꿀 cho có chữ 'đường'",
+   "value": "",
+   "unit": "",
+   "as_of": "2024-10",
+   "source": {
+    "outlet": "쿠키뉴스",
+    "title": "송미령 농식품부 장관 “사양벌꿀 명칭에 ‘설탕’ 넣겠다”",
+    "url": "https://www.kukinews.com/article/view/kuk202410250024",
+    "published": "2024-10-25",
+    "quote": "“국민이 명확하게 이해하도록 사양꿀 명칭에 설탕을 넣도록 바꾸려고 한다”고 밝혔다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f35",
+   "claim": "식약처는 생산자 단체 입장이 달라 합의된 명칭이 나와야 고시 개정을 검토한다는 입장이다",
+   "claim_vi": "식약처: các hội sản xuất chưa thống nhất, có tên chung mới sửa quy chuẩn (tên chưa đổi)",
+   "value": "",
+   "unit": "",
+   "as_of": "2025-06",
+   "source": {
+    "outlet": "경인일보",
+    "title": "설탕벌꿀? 천연벌꿀?… 양봉농가는 분통",
+    "url": "https://www.kyeongin.com/article/1744721",
+    "published": "2025-06-30",
+    "quote": "꿀 생산자 단체 간 입장이 다른 상황이라 합의된 명칭이 도출되면 고시 개정을 검토할 계획"
+   },
+   "confidence": "medium",
+   "note": "Không tìm thấy tin đã đổi tên trong 2025-2026; kịch bản nói '아직 이름은 그대로' có rào."
+  },
+  {
+   "id": "f36",
+   "claim": "한 제빵 대기업의 꿀 이름 빵·떡 38개 중 천연꿀 표기 제품은 4개뿐이었다",
+   "claim_vi": "SPC삼립: 38 sản phẩm tên có chữ 'mật', chỉ 4 dùng mật tự nhiên",
+   "value": "4",
+   "unit": "개",
+   "as_of": "2024-06",
+   "source": {
+    "outlet": "쿠키뉴스",
+    "title": "“사양꿀 구매하셨나요? 자연을 학대하셨습니다” [꿀벌을 찾아서②]",
+    "url": "https://www.kukinews.com/article/view/kuk202406040207",
+    "published": "2024-06-07",
+    "quote": "SPC삼립의 경우 제품명에 ‘꿀’이 들어간 빵류·떡류 등 38개 제품 중 ‘벌꿀(천연꿀)’로 표기된 제품은 꿀카스테라 등 4개가 전부였다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f37",
+   "claim": "시중 꿀 음료 19개 중 14개에 사양꿀이 들어 있었다",
+   "claim_vi": "19 loại nước mật ong trên thị trường, 14 loại dùng 사양꿀",
+   "value": "14",
+   "unit": "개",
+   "as_of": "2024-06",
+   "source": {
+    "outlet": "쿠키뉴스",
+    "title": "“사양꿀 구매하셨나요? 자연을 학대하셨습니다” [꿀벌을 찾아서②]",
+    "url": "https://www.kukinews.com/article/view/kuk202406040207",
+    "published": "2024-06-07",
+    "quote": "시중에 판매중인 꿀 음료 19개 제품 중 델몬트·썬키스트·미닛메이드 등 14개 제품에도 사양꿀이 함유됐다."
+   },
+   "confidence": "low",
+   "note": "Không mở được bài (kukinews trả 403); snippet tìm kiếm chỉ xác nhận f36, f38 cùng bài, không xác nhận '19 trong 14'. Không đưa con số lên màn hình; nếu cần chỉ nói 'đa số nước mật ong đóng chai dùng 사양꿀' kèm hedge."
+  },
+  {
+   "id": "f38",
+   "claim": "사양꿀 생산량은 2014년 3200톤에서 2021년 6529톤으로 104% 늘었다",
+   "claim_vi": "Sản lượng 사양꿀: 3.200 tấn (2014) → 6.529 tấn (2021), +104%",
+   "value": "104",
+   "unit": "%",
+   "as_of": "2021",
+   "source": {
+    "outlet": "쿠키뉴스",
+    "title": "“사양꿀 구매하셨나요? 자연을 학대하셨습니다” [꿀벌을 찾아서②]",
+    "url": "https://www.kukinews.com/article/view/kuk202406040207",
+    "published": "2024-06-07",
+    "quote": "농촌진흥청이 한국양봉농협과 한국양봉협회 자료를 인용해 확인한 결과에도 지난 2014년 3200톤이었던 사양꿀은 생산량은 2021년 6529톤으로 104%가 늘었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f39",
+   "claim": "최근 2년 연속 꿀벌 월동기 피해율은 24%를 웃돌아 벌 무리 넷 중 하나꼴이었다",
+   "claim_vi": "2 năm liền tỉ lệ thiệt hại mùa đông > 24%, cứ 4 đàn mất 1",
+   "value": "24",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "경기일보",
+    "title": "“바글바글해야 하는데”...빈 벌통만 덩그러니 [꿀 떨어지는 소리, 벌 떠난 자리 上]",
+    "url": "https://kyeonggi.com/article/20261101580318",
+    "published": "2026-11-02",
+    "quote": "농촌진흥청에 따르면 최근 2년 연속 국내 꿀벌의 월동기 피해율은 24%를 웃돌았다. 벌 무리 네 곳 가운데 한 곳꼴이다."
+   },
+   "confidence": "high",
+   "note": "Bài duyệt 2026-11-02; số liệu ghi '1일' (2026-11-01)."
+  },
+  {
+   "id": "f40",
+   "claim": "2021~2022년 겨울 월동 중 꿀벌 피해는 40만 봉군, 약 14.9%였다",
+   "claim_vi": "Đông 2021-2022: thiệt hại 400 nghìn đàn (~14,9%)",
+   "value": "40만",
+   "unit": "봉군",
+   "as_of": "2022",
+   "source": {
+    "outlet": "대한민국 정책브리핑(농림축산식품부)",
+    "title": "월동꿀벌 피해 조기회복 및 재발방지대책 발표(사전)",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=156553932",
+    "published": "2023-02-22",
+    "quote": "지난 2021년, 2022년 동절기의 경우에는 월동 중 피해 규모가 40만 봉군, 약 14.9%로 크게 나타났습니다만"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f41",
+   "claim": "2022년 12월 꿀벌 봉군 수는 전년보다 8.2% 줄어 247만 봉군이었다",
+   "claim_vi": "12/2022 còn 2,47 triệu đàn, -8,2% so với năm trước",
+   "value": "247만",
+   "unit": "봉군",
+   "as_of": "2022-12",
+   "source": {
+    "outlet": "대한민국 정책브리핑(농림축산식품부)",
+    "title": "월동꿀벌 피해 조기회복 및 재발방지대책 발표(사전)",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=156553932",
+    "published": "2023-02-22",
+    "quote": "이에 따라 작년 12월 현재 꿀벌 사육 봉군 수는 전년 동월 대비 8.2% 감소한 247만 봉군으로 조사되었습니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f42",
+   "claim": "겨울에 일찍 육아를 시작한 일벌의 수명은 150일에서 40일까지 줄어든다",
+   "claim_vi": "Ong thợ bị 'lừa' nuôi con giữa đông: tuổi thọ 150 → 40 ngày",
+   "value": "40",
+   "unit": "일",
+   "as_of": "2026-03",
+   "source": {
+    "outlet": "뉴데일리 경제",
+    "title": "이상기후에 꿀벌 집단 폐사 빈번 … 농진청, 꿀벌 월동 환경 유지 기술 개발",
+    "url": "https://biz.newdaily.co.kr/site/data/html/2026/03/25/2026032500258.amp.html",
+    "published": "2026-03-25",
+    "quote": "육아활동을 시작한 일벌의 수명은 호르몬 변화로 기존 150일에서 40일까지 줄어든다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f43",
+   "claim": "꽃가루받이에 기대는 농업 가치는 연간 6조 원이 넘는다",
+   "claim_vi": "Giá trị nông nghiệp nhờ ong thụ phấn > 6 nghìn tỷ won/năm",
+   "value": "6조",
+   "unit": "원",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "경북매일",
+    "title": "“나갔다 하면 다 죽어 돌아온다”⋯꿀벌 떼죽음 부른 ‘4월의 저주’",
+    "url": "https://kbmaeil.com/article/20260421500294",
+    "published": "2026-04-21",
+    "quote": "화분매개에 의존하는 농업 가치가 연간 6조 원을 상회하는 만큼"
+   },
+   "confidence": "medium",
+   "note": "Lời GS 정철의."
+  },
+  {
+   "id": "f44",
+   "claim": "꿀병 값은 1~2년 사이 100% 올라 두 배가 됐다",
+   "claim_vi": "Giá bình đựng mật tăng 100% (gấp đôi) trong 1-2 năm",
+   "value": "100",
+   "unit": "%",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "경북매일",
+    "title": "“나갔다 하면 다 죽어 돌아온다”⋯꿀벌 떼죽음 부른 ‘4월의 저주’",
+    "url": "https://kbmaeil.com/article/20260421500294",
+    "published": "2026-04-21",
+    "quote": "나무 벌통(83%↑), 꿀병(100%↑) 등 자재 가격은 1~2년 사이 두 배로 뛰었다."
+   },
+   "confidence": "medium",
+   "note": "Lời kể của nông dân/ báo địa phương, không phải chỉ số giá."
+  },
+  {
+   "id": "f45",
+   "claim": "미국은 2025년 꿀값이 파운드당 3.05달러로 27% 올랐다",
+   "claim_vi": "Mỹ 2025: giá mật bình quân 3,05 USD/pound, +27%",
+   "value": "3.05",
+   "unit": "달러/파운드",
+   "as_of": "2025",
+   "source": {
+    "outlet": "RFD-TV",
+    "title": "U.S. Honey Production Falls As Prices Jump Higher",
+    "url": "https://www.rfdtv.com/u-s-honey-production-falls-as-prices-jump-higher",
+    "published": "2026-03-16",
+    "quote": "U.S. honey prices averaged $3.05 per pound in 2025, a 27 percent increase from $2.41 in 2024."
+   },
+   "confidence": "high",
+   "note": "Giá bán của người nuôi ong (USDA NASS), không phải giá lẻ."
+  },
+  {
+   "id": "f46",
+   "claim": "미국 꿀 생산은 2025년 전년보다 14% 줄었다",
+   "claim_vi": "Mỹ 2025: sản lượng 116 triệu pound, -14%",
+   "value": "14",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "RFD-TV",
+    "title": "U.S. Honey Production Falls As Prices Jump Higher",
+    "url": "https://www.rfdtv.com/u-s-honey-production-falls-as-prices-jump-higher",
+    "published": "2026-03-16",
+    "quote": "U.S. honey production totaled 116 million pounds in 2025, down 14 percent from the previous year."
+   },
+   "confidence": "high",
+   "note": "Tổng 116 triệu pound (USDA NASS)."
+  },
+  {
+   "id": "f47",
+   "claim": "국내 벌꿀은 직거래 비중이 약 70%에 달한다",
+   "claim_vi": "Khoảng 70% mật nội bán trực tiếp (không qua kiểm định trung gian)",
+   "value": "70",
+   "unit": "%",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "축산신문",
+    "title": "작황 회복에도 양봉농가 시름은 여전",
+    "url": "https://www.chuksannews.co.kr/news/article.html?no=271795",
+    "published": "2026-05-27",
+    "quote": "또한 국내 벌꿀 유통 구조는 직거래 비중이 약 70%에 달해 시장 상황 변화에 따라 농가 수익이 크게 흔들리는 특성을 보인다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f48",
+   "claim": "업계는 수입 급증이 단순히 국산이 비싸서가 아니라 국산 벌꿀에 대한 소비자의 근본적 불신 때문이라고 본다",
+   "claim_vi": "Ngành tự nhận: không chỉ vì đắt, mà vì người mua mất lòng tin căn bản vào mật nội",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "축산신문",
+    "title": "벌꿀 수입, 전년대비 3배 이상 급증…국내 양봉산업 ‘직격탄’에 속수무책",
+    "url": "https://www.chuksannews.co.kr/news/article.html?no=271052",
+    "published": "2026-04-07",
+    "quote": "이는 단순히 국산 벌꿀이 ‘비싸서’가 아니라, 그동안 국산 벌꿀에 대한 소비자의 근본적인 불신이 쉽게 해소되지 않고 있음을 여실히 보여주는 상징적인 사례인 점을 지적하며"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f49",
+   "claim": "올해 1~3월 벌꿀 수입은 713톤으로 지난해 같은 기간 202톤의 3배가 넘었다",
+   "claim_vi": "Quý I/2026 nhập 713 tấn mật, gấp >3 lần cùng kỳ (202 tấn)",
+   "value": "713",
+   "unit": "톤",
+   "as_of": "2026-03",
+   "source": {
+    "outlet": "축산신문",
+    "title": "벌꿀 수입, 전년대비 3배 이상 급증…국내 양봉산업 ‘직격탄’에 속수무책",
+    "url": "https://www.chuksannews.co.kr/news/article.html?no=271052",
+    "published": "2026-04-07",
+    "quote": "식품의약품안전처에 따르면 지난 1분기(1~3월) 동안 벌꿀류 총수입량은 713톤(벌집꿀 포함)을 넘어서며 전년동기 202톤에 비해 3배 이상 급증한 것으로 나타났다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f50",
+   "claim": "식품업체 원료로 국산 천연꿀은 액상과당이나 사양벌꿀보다 값이 4~5배 비쌌다",
+   "claim_vi": "Làm nguyên liệu, mật nội tự nhiên đắt gấp 4-5 lần si-rô/사양꿀",
+   "value": "",
+   "unit": "",
+   "as_of": "2026",
+   "source": {
+    "outlet": "축산경제신문",
+    "title": "[지금 이곳에선] 한국양봉농협",
+    "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=82400",
+    "published": "2026-08-14",
+    "quote": "액상과당이나 사양벌꿀 대신 국산 천연벌꿀을 원료로 써 달라는 제안이었다. 값은 4~5배 차이가 났다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f51",
+   "claim": "양봉농협의 천연꿀을 원료로 쓰는 식품업체는 약 50곳이다",
+   "claim_vi": "Khoảng 50 doanh nghiệp thực phẩm dùng mật tự nhiên của HTX",
+   "value": "50",
+   "unit": "곳",
+   "as_of": "2026",
+   "source": {
+    "outlet": "축산경제신문",
+    "title": "[지금 이곳에선] 한국양봉농협",
+    "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=82400",
+    "published": "2026-08-14",
+    "quote": "지금 조합의 천연벌꿀을 쓰는 식품업체는 약 50곳이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f52",
+   "claim": "아까시나무 면적은 1970~80년대 32만㏊에서 2020년 3만6000㏊로 줄었다",
+   "claim_vi": "Diện tích cây keo: 320 nghìn ha (thập niên 70-80) → 36 nghìn ha (2020)",
+   "value": "3만6000",
+   "unit": "㏊",
+   "as_of": "2020",
+   "source": {
+    "outlet": "축산경제신문",
+    "title": "[지금 이곳에선] 한국양봉농협",
+    "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=82400",
+    "published": "2026-08-14",
+    "quote": "1970~80년대 32만㏊이던 아까시나무 면적은 2020년 3만6000㏊로 줄었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f53",
+   "claim": "전국 양봉농가는 5년 만에 30% 줄었다",
+   "claim_vi": "Số hộ nuôi ong cả nước giảm 30% trong 5 năm",
+   "value": "30",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "축산경제신문",
+    "title": "[지금 이곳에선] 한국양봉농협",
+    "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=82400",
+    "published": "2026-08-14",
+    "quote": "전국 양봉농가도 5년 만에 30% 감소했다"
+   },
+   "confidence": "medium",
+   "note": "Bài không nêu mốc năm cụ thể."
+  },
+  {
+   "id": "f54",
+   "claim": "경기도의 한봉 꿀 브랜드·포장 지원은 30개소 4천920만원으로, 올해 처음 편성됐다",
+   "claim_vi": "Gyeonggi: hỗ trợ thương hiệu/bao bì mật ong 한봉 (ong nội, 30 điểm) chỉ 49,2 triệu won, năm nay mới lần đầu có (so với 5,7 tỷ won cho dự án cạnh tranh + hiện đại hóa, xem note)",
+   "value": "4천920만",
+   "unit": "원",
+   "as_of": "2026",
+   "source": {
+    "outlet": "경기일보",
+    "title": "벌통 채워도 팔 길이 없다…꿀벌 농가 “브랜드·유통 지원을” [꿀 떨어지는 소리, 벌 떠난 자리 下]",
+    "url": "https://kyeonggi.com/article/20261102580508",
+    "published": "2026-11-03",
+    "quote": "품질검사비와 포장재·용기 등을 지원하는 한봉 꿀 브랜드 지원사업(30개소, 4천920만원)은 올해 주민참여예산으로 처음 편성됐다."
+   },
+   "confidence": "medium",
+   "note": "4.920만원 chỉ là chương trình thương hiệu mật 한봉 (ong nội), lần đầu cấp từ ngân sách dân tham gia; 57억원 là 경쟁력강화 + 현대화 (thức ăn, thuốc, máy quay mật, thùng...). Không gọi là 'hỗ trợ thương hiệu duy nhất' cho cả ngành. Trên màn hình: '한봉 꿀 브랜드·포장 지원 4,920만원 vs 사육·생산 57억원 (경기도)' hoặc dẫn nguyên tiêu đề phụ của 경기일보. Câu 57억원: '...‘경쟁력강화 사업’과 ...‘현대화 사업’의 사업비는 총 57억원이다.'"
+  },
+  {
+   "id": "f55",
+   "claim": "창고의 1만 드럼을 2.4kg 병에 담으면 약 120만 병이다",
+   "claim_vi": "1 vạn thùng đóng bình 2,4kg ≈ 1,2 triệu bình",
+   "value": "120만",
+   "unit": "병",
+   "derived": {
+    "from": [
+     "f01",
+     "f02",
+     "f10"
+    ],
+    "calc": "10000*288/2.4"
+   },
+   "source": {
+    "outlet": "축산경제신문",
+    "title": "[지금 이곳에선] 한국양봉농협",
+    "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=82400",
+    "published": "2026-08-14"
+   },
+   "confidence": "medium",
+   "note": "Quy đổi đời thường; cận dưới."
+  },
+  {
+   "id": "f56",
+   "claim": "올해 8월까지 들어온 베트남 꿀은 2.4kg 병으로 약 77만 병이다",
+   "claim_vi": "Mật Việt nhập 8 tháng 2026 ≈ 77 vạn bình 2,4kg",
+   "value": "77만",
+   "unit": "병",
+   "derived": {
+    "from": [
+     "f14",
+     "f10"
+    ],
+    "calc": "1856.9*1000/2.4"
+   },
+   "source": {
+    "outlet": "데일리안",
+    "title": "[2026 국감] 베트남산 벌꿀 급증하는데…원산지 판별법은 ‘개발 중’",
+    "url": "https://www.dailian.co.kr/news/view/1704490",
+    "published": "2026-10-22"
+   },
+   "confidence": "medium",
+   "note": "Quy đổi đời thường."
+  },
+  {
+   "id": "f57",
+   "claim": "축산물품질평가원 벌꿀 등급제는 국내산 천연꿀만을 대상으로 한다",
+   "claim_vi": "Chấm hạng mật (1+, 1, 2) chỉ áp dụng cho mật tự nhiên nội địa",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "축산경제신문",
+    "title": "벌꿀 무관세 코앞… 원산지 판별 공백",
+    "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=83597",
+    "published": "2026-11-06",
+    "quote": "길주애 축산물품질평가원 과장은 등급제가 국내산 천연꿀만을 대상으로 한다는 점을 차별성으로 꼽으면서도"
+   },
+   "confidence": "high",
+   "note": "Mẹo: bình có dấu hạng 1+/1/2 của 축평원 = mật tự nhiên nội đã qua kiểm."
+  },
+  {
+   "id": "f58",
+   "claim": "농식품부는 이달 중순께 제2차 양봉산업 육성 종합계획 초안을 내고 내년에 시행할 예정이다",
+   "claim_vi": "Giữa tháng 12/2026 Bộ NN công bố dự thảo Kế hoạch tổng thể ngành nuôi ong lần 2, áp dụng từ 2027",
+   "value": "2",
+   "unit": "차",
+   "as_of": "2026-12",
+   "source": {
+    "outlet": "푸드투데이",
+    "title": "베트남산 벌꿀 수입 급증…송옥주 의원, 광역 꿀벌지원센터 입법 추진",
+    "url": "https://www.foodtoday.or.kr/news/article.html?no=210251",
+    "published": "2026-12-01",
+    "quote": "한편 농식품부는 이달 중순께 제2차 양봉산업 육성 종합계획 초안을 발표하고 의견을 수렴하고 보완해서 내년에 시행할 예정이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f59",
+   "claim": "1차 계획은 봉군당 꿀 생산량을 13.7㎏에서 30㎏으로 높이겠다고 했다",
+   "claim_vi": "Kế hoạch lần 1 (2022) hứa nâng mật/đàn từ 13,7kg lên 30kg - đã không đạt",
+   "value": "30",
+   "unit": "kg",
+   "as_of": "2022",
+   "source": {
+    "outlet": "경기일보",
+    "title": "“꿀벌 지키는 일이 농업 지키는 일”…양봉 지원, 판 다시 짜야 [꿀 떨어지는 소리, 벌 떠난 자리 下]",
+    "url": "https://www.kyeonggi.com/article/20261102580561",
+    "published": "2026-11-02",
+    "quote": "이를 통해 벌 무리(봉군)당 꿀 생산량을 13.7㎏에서 30㎏으로 높이고, 올해까지 양봉산업 규모를 6천600억원에서 1조원으로, 농가소득을 4천100만원에서 5천만원으로 키우겠다는 목표를 세웠다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f60",
+   "claim": "식약처는 사양꿀이 아닌 벌꿀에 ‘천연’ 표시를 허용하는 고시안을 행정예고했다",
+   "claim_vi": "식약처 dự thảo cho phép ghi chữ '천연' (tự nhiên) trên mật không phải 사양꿀",
+   "value": "",
+   "unit": "",
+   "as_of": "2025-05",
+   "source": {
+    "outlet": "경인일보",
+    "title": "설탕벌꿀? 천연벌꿀?… 양봉농가는 분통",
+    "url": "https://www.kyeongin.com/article/1744721",
+    "published": "2025-06-30",
+    "quote": "“사양벌꿀·사양벌집꿀을 제외한 벌꿀에 ‘천연’ 표시를 허용한다”고 행정예고했다."
+   },
+   "confidence": "medium",
+   "note": "Chưa xác minh được dự thảo đã thành quy định chính thức chưa; kịch bản chỉ nói 'thêm cách nhận biết' có rào."
+  }
+ ],
+ "controversies": [
+  {
+   "topic": "가짜꿀·설탕꿀 불신",
+   "what_viewers_believe": "진짜 꿀이면 사 먹겠다 / 국산꿀은 다 설탕물이다 / 꿀은 부자지간도 못 믿는다 (bình luận top của video mật 22/11: 49, 40, 36 like)",
+   "fact_ids": [
+    "f23",
+    "f27",
+    "f28",
+    "f29",
+    "f30",
+    "f31",
+    "f32",
+    "f36",
+    "f37",
+    "f38",
+    "f48"
+   ],
+   "handle": "Công nhận phần đúng: 사양꿀 hợp pháp chỉ ở Hàn, ~35% thị trường (추정), nhãn chữ 12pt, đồ uống/bánh 'mật' phần lớn dùng 사양꿀. Nhưng 'tất cả là giả' sai: HTX đang tồn hơn 1 vạn thùng mật tự nhiên đã kiểm đồng vị carbon; chỉ ra cách đọc nhãn và dấu hạng."
+  },
+  {
+   "topic": "베트남꿀이 싸고 더 진하다",
+   "what_viewers_believe": "베트남 꿀이 국산 값의 1/3~1/4인데 더 진하고 맛있다, 국산 사 먹은 내가 바보",
+   "fact_ids": [
+    "f12",
+    "f14",
+    "f15",
+    "f16",
+    "f17",
+    "f20",
+    "f21",
+    "f22"
+   ],
+   "handle": "FAIR: mật nhập hợp pháp, người mua có quyền chọn rẻ. Nhưng nói thêm rủi ro: mật Việt bị trộn/đội lốt 'nội' (36 thùng, 864kg bị khởi tố) và chưa có phép thử xuất xứ tới 2028 - cái bạn trả tiền 'nội' có thể là mật Việt. Không nêu giá 1/3-1/4 như sự thật (không có nguồn kiểm được)."
+  },
+  {
+   "topic": "정부·정당 탓 (FTA, 수입 무한정)",
+   "what_viewers_believe": "정권이 수입꿀을 무한정 들여와 농가가 죽는다 / FTA 피해 보상하라",
+   "fact_ids": [
+    "f16",
+    "f17",
+    "f58",
+    "f59"
+   ],
+   "handle": "Trung lập: thuế giảm dần theo lịch đã định sẵn trong FTA Hàn-Việt (48,6% năm 2026), 2029 về 0% - không phải quyết định của một chính phủ. Nói kế hoạch lần 2 sắp ra; không bình luận đảng phái."
+  },
+  {
+   "topic": "차라리 코스트코 미국꿀·마누카",
+   "what_viewers_believe": "설탕꿀 살 바엔 코스트코 미국산 진짜꿀이나 뉴질랜드 마누카 산다",
+   "fact_ids": [
+    "f30",
+    "f45",
+    "f46"
+   ],
+   "handle": "Ngắn: ở Mỹ/EU không có loại '사양꿀' nên nhãn 'honey' = mật hoa; nhưng Mỹ cũng thiếu mật, giá trại tăng 27% năm 2025 - mật ngoại không rẻ mãi."
+  },
+  {
+   "topic": "농협 수매·유통 마진",
+   "what_viewers_believe": "농협이 수입산을 국산으로 판다 / 가게에선 비싼데 농가는 못 번다",
+   "fact_ids": [
+    "f09",
+    "f10",
+    "f11",
+    "f08",
+    "f47"
+   ],
+   "handle": "Nông dân hạng 1+ chỉ được ~3 vạn/2,4kg (12.500 won/kg), bình bán lẻ 5 vạn+ (một hộ, rào). HTX nói phải bán giảm giá mật tồn. Không có bằng chứng 농협 đội lốt - không nhắc cáo buộc đó như sự thật."
+  }
+ ],
+ "seasonal_hook": "Tháng 12: mùa mua quà Tết (설 2027) - bình mật lớn là quà biếu kinh điển của người 60+; cùng lúc Bộ NN công bố dự thảo Kế hoạch nuôi ong lần 2 giữa tháng 12, và từ 27/11/2026 mật nhập dùng cho nuôi ong phải kiểm dịch. Mật Việt 8 tháng đã vượt cả năm 2025 (tin 국감 22/10)."
+}

@@ -1,0 +1,194 @@
+{
+ "round": 2,
+ "scores": {
+  "hook": 9,
+  "structure": 9,
+  "accuracy": 8,
+  "fairness": 8,
+  "language": 8,
+  "packaging": 8,
+  "policy": 9
+ },
+ "verdict": "pass",
+ "checked_sources": [
+  "f01",
+  "f02",
+  "f03",
+  "f04",
+  "f05",
+  "f06",
+  "f07",
+  "f08",
+  "f09",
+  "f10",
+  "f11",
+  "f12",
+  "f14",
+  "f15",
+  "f16",
+  "f17",
+  "f19",
+  "f20",
+  "f21",
+  "f22",
+  "f23",
+  "f24",
+  "f25",
+  "f26",
+  "f27",
+  "f28",
+  "f29",
+  "f30",
+  "f32",
+  "f35",
+  "f36",
+  "f39",
+  "f42",
+  "f43",
+  "f44",
+  "f47",
+  "f48",
+  "f49",
+  "f50",
+  "f51",
+  "f52",
+  "f53",
+  "f55",
+  "f56",
+  "f57",
+  "f58"
+ ],
+ "rules": {
+  "Ti1": 1,
+  "Ti2": 1,
+  "Ti3": 1,
+  "Ti4": 1,
+  "Ti5": 1,
+  "Th1": 1,
+  "Th2": 1,
+  "Th3": 1,
+  "Th4": 1,
+  "Th5": 1,
+  "H1": 1,
+  "H2": 1,
+  "H3": 1,
+  "H4": 1,
+  "H5": 1
+ },
+ "score_evidence": {
+  "hook": "H1 ok (s01-01 2.4kg jar, wrist weight, 0:00-0:06). H2 ok (1만 드럼 s01-05 + Vietnamese honey overtook last year s01-08 by ~0:34; paradox stated by 0:28). H3 ok ('대체 왜' s01-09 at ~0:34, 2 macro stats before). H4 now ok: home memory s01-21 (명절 꿀 큰 병, 사돈댁) at ~0:56. H5 now ok: own-jar check promise s01-20 at ~1:01. 5/5. Viewer quote reframed as a common comment (s01-10), HALF-RIGHT s01-15, 3-item promise s01-17..19.",
+  "structure": "Unchanged flow hook-context-character(가상, s03-03)-term-3 points-fair-worry-3 tips-ending-cta; bridges s05-33, s06-26, s07-29; ending returns to 순자 할머니 at the mart and answers s03-25; '믿음값' recurs 11+ times.",
+  "accuracy": "Rechecked the changed lines against saved source text (sources/): s06-14/15 '업계 검사' matches agrinet 407000 (국내 양봉업체가 농진청·양봉협회·양봉농협에 의뢰), hedged by s06-17; s01-18/s06-01/s06-19/s06-22 now scoped to 'a test on the honey itself' as in chukkyung 83597 (f22); s05-07 scoped to MFDS review (f29); s07-22 now material cost (f44); s07-24 '3만 원 정도' = 12,500×2.4 (f09/f11); s01-05/s11-11 '올여름' matches the August 14 article (f01); s08-22 no longer claims absence; s10-15 rephrased to the fact's scope (f32 note). Derived f55 (2,880t/2.4kg≈120만) and f56 (1,856.9t/2.4kg≈77만) recomputed OK. studio check script --draft: OK.",
+  "fairness": "All 5 controversies still covered in s08 (Vietnamese-honey buyers not at fault, FTA schedule, 사양꿀 legal food, US shortage, 농협 rumour with a 'not confirmed by reports' hedge); no group blamed; low-confidence f10/f23/f37 hedged.",
+  "language": "Natural 해요체/합니다체, short lines, everyday quantities; month readings fixed in s02-16, s02-29, s07-11. One leftover split reading in s06-07 tts ('일 월부터 삼 월까지').",
+  "packaging": "Title 40 chars, one number, buyer verdict quote, object noun first, ends '안 팔리는 진짜 이유' (Ti 5/5). Photo thumbnail: one honey jar, warm light, tag with won figure + ?!, quotes differ (Th 5/5). arrow_at still missing for photo style. Story 250-700 chars, Korean, numbers from facts.",
+  "policy": "Fictional character disclosed; bakery company unnamed; no medical advice; the market quote is now presented as a recurring comment, not an interview."
+ },
+ "issues": [
+  {
+   "severity": "error",
+   "line": "s06-14",
+   "problem": "'올해는 더 큰 일이 있었어요' dates the 36-drum (10,368kg) case to this year; the agrinet editorial (f20, 2026-09-04) gives no date for the test, and calling a 'reasonable determination' a bigger case than a criminal prosecution is editorial.",
+   "fix": "Replace with '업계 검사에서도 이런 일이 나왔어요.' and keep s06-15..s06-17 unchanged (s06-17 already hedges '합리적 판명').",
+   "status": "resolved"
+  },
+  {
+   "severity": "error",
+   "line": "s01-18",
+   "problem": "'베트남 꿀이 국산 옷을 입어도 2028년까지는 가려낼 길이 없다' overstates f22: what is missing is a test on the honey itself; enforcement by import records and invoices exists and caught the 864kg case (f21). 2028 is only a development target.",
+   "fix": "'베트남 꿀이 국산 옷을 입어도, 꿀만 보고 가려낼 검사법은 2028년에야 나온다는 사실,' (tts: 이천이십팔 년).",
+   "status": "resolved"
+  },
+  {
+   "severity": "error",
+   "line": "s06-01",
+   "problem": "'가려낼 방법이 없습니다' is stated as absolute, but the same section shows documentary enforcement prosecuted a mixed-origin case (s06-12/13) and f22/dailian say only an analysis-based test is missing.",
+   "fix": "'둘째, 베트남 꿀이 국산 옷을 입으면 꿀만 보고는 가려내기 어렵습니다.'",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s01-20",
+   "problem": "H5: the promise of a check on the viewer's own jar starts at ~1:20, after the 1:15 limit; H4: the home memory s01-21 starts at ~1:25, after the 0:55-1:20 window. Together they cap the hook at 6.",
+   "fix": "Cut s01-12/s01-13 (the 풍년 point is made again in s02-11..13, saves ~6 s), then reorder the end of the hook: s01-14, s01-15, s01-16, s01-21 (memory, ~1:00), s01-20 (check promise, ~1:08), then s01-17, s01-18, s01-19, s01-22.",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s07-22",
+   "problem": "f44 (kbmaeil) is the beekeeper's material cost: '나무 벌통(83%↑), 꿀병(100%↑) 등 자재 가격'. '그 꿀병 값마저 두 배로 뛰었다' sounds like the retail price of a jar of honey doubled.",
+   "fix": "'게다가 빈 꿀병 같은 자재값은 1~2년 사이 두 배로 뛰었다고 합니다.' (tts: 일이 년)",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s11-11",
+   "problem": "'창고엔 지금도 … 1만 드럼 넘게' – f01 is the stock in the August 14 article; nothing supports 'still now' in December.",
+   "fix": "'올여름 창고엔 진짜 꿀이 1만 드럼 넘게 쌓여 있었습니다.' Likewise s01-05 '지금' → '올여름'.",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s01-10",
+   "problem": "'시장에서 꿀을 고르던 어르신 한 분은 이렇게 말씀하십니다' presents a real encounter; the quote comes from YouTube comments (controversies[0]), not an interview.",
+   "fix": "'꿀 이야기에 꼭 달리는 댓글이 있습니다.' and keep s01-11 as the quote.",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s05-07",
+   "problem": "f29 is scoped to MFDS's review of foreign cases when the rule was created in 2016 ('규정 신설 당시 해외사례를 검토한 결과'); the line states it as a current, absolute fact.",
+   "fix": "'식약처가 따져 보니, 이 사양꿀을 식품으로 파는 나라는 한국뿐이었습니다.'",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s07-24",
+   "problem": "'3만 원 남짓' implies a bit more than 30,000; 12,500 × 2.4kg = 30,000 exactly, and it is the 2025 purchase price (gross, not what is left in hand).",
+   "fix": "'최고 등급 꿀을 넘겨도 농가가 받는 값은 한 병에 3만 원 정도.' (tts: 삼만 원)",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s10-15",
+   "problem": "Water-drop, flame and crystallisation tests are named as useless, but no fact covers them; f32 only says taste cannot tell 사양꿀 from 천연꿀 and a carbon-isotope test is needed.",
+   "fix": "Either add a fact (e.g. 농촌진흥청/한국소비자원 on crystallisation of natural honey) or rephrase to '모양이나 굳는 걸로는 사양꿀인지 알 수 없습니다.' and keep s10-16/17.",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s08-22",
+   "problem": "'그런 증거는 지금까지 확인되지 않았습니다' is a claim of absence that no fact supports.",
+   "fix": "'보도로 확인된 사례는 찾지 못했습니다.'",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "thumbnail",
+   "problem": "style 'photo' has no arrow_at; packaging.md asks for the red arrow on the hero object.",
+   "fix": "Add \"arrow_at\": [0.55, 0.7] (adjust to the jar's position after the photo is chosen).",
+   "status": "open"
+  },
+  {
+   "severity": "warn",
+   "line": "s02-16",
+   "problem": "tts '유 월' / s02-29 '팔 월' split the month word; Korean reads 유월, 팔월 as one word.",
+   "fix": "tts '유월까지 사들인 …' and '올해는 팔월까지만 …'; also s07-11 '오월에서 구월 사이엔'.",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s06-07",
+   "status": "open",
+   "problem": "tts '일 월부터 삼 월까지' splits the month words, same as the round-1 issue on s02-16.",
+   "fix": "tts: '올해 일월부터 삼월까지 들어온 꿀은 칠백십삼 톤이 넘었어요.'"
+  },
+  {
+   "severity": "warn",
+   "line": "s08-10",
+   "status": "open",
+   "problem": "'이달 중순쯤' comes from a 2026-12-01 article (f58); if the video airs after mid-December the draft may already be out and 'this month' reads stale.",
+   "fix": "'농식품부는 12월 중순쯤 … 초안을 내고' or, if published, '초안을 내놓았고'."
+  }
+ ]
+}
