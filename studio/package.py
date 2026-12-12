@@ -124,4 +124,27 @@ def build(slug: str) -> dict:
             "files": {"video": project.video_name(slug), "thumbnail": project.thumb_name(slug)},
             "alt_titles": p.get("titles", [])}
     (up / "upload.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+    write_script(slug)
     return meta
+
+
+def write_script(slug: str) -> None:
+    """Kịch bản lời đọc: script.txt = đúng chữ đưa vào giọng đọc (tts), script_vi.txt = câu gốc + bản dịch tiếng Việt."""
+    sc = project.load(slug, "script.json")
+    up = project.upload_dir(slug)
+    starts = {name: t for t, name in chapters(slug)}
+    voice, vi, last = [], [], None
+    for sec in sc["sections"]:
+        name = sec.get("chapter") or sec["id"]
+        if name != last:
+            head = f"[{starts.get(name, '')}] {name}".strip()
+            for out in (voice, vi):
+                out += (["", ""] if out else []) + [head, ""]
+            last = name
+        for ln in sec["lines"]:
+            voice.append(ln.get("tts") or ln["text"])
+            vi.append(ln["text"])
+            if ln.get("vi"):
+                vi.append(f"  → {ln['vi']}")
+    (up / "script.txt").write_text("\n".join(voice).strip() + "\n", encoding="utf-8")
+    (up / "script_vi.txt").write_text("\n".join(vi).strip() + "\n", encoding="utf-8")

@@ -197,7 +197,7 @@ def cmd_produce(a):
 def cmd_verify(a):
     up = project.upload_dir(a.slug)
     ok = True
-    for f in (project.video_name(a.slug), project.thumb_name(a.slug), "title.txt", "description.txt", "tags.txt", "pinned_comment.txt", "upload.json", "media.html"):
+    for f in (project.video_name(a.slug), project.thumb_name(a.slug), "title.txt", "description.txt", "tags.txt", "pinned_comment.txt", "script.txt", "script_vi.txt", "upload.json", "media.html"):
         p = up / f
         print(f"  {f}: {p.stat().st_size:,} B" if p.is_file() else f"  {f}: THIẾU")
         ok &= p.is_file()
