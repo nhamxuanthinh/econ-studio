@@ -1,0 +1,4625 @@
+{
+ "beats": [
+  {
+   "line": "s01-01",
+   "bg": "bg_mart_egg_fridge",
+   "source": "2026년 12월 · 파이낸셜뉴스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_tray_30",
+     "tag": "계란 한 판"
+    },
+    {
+     "type": "stat",
+     "label": "마트 계란 한 판",
+     "value": "6,892",
+     "unit": "원",
+     "sub": "특란 30개 평균"
+    }
+   ]
+  },
+  {
+   "line": "s01-02",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "clip_egg_tray_lift"
+    }
+   ]
+  },
+  {
+   "line": "s01-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "가격표"
+    },
+    {
+     "type": "note",
+     "text": "들었다…\n놓았다…"
+    }
+   ]
+  },
+  {
+   "line": "s01-04",
+   "bg": "bg_hens_cage_rows",
+   "source": "2026년 11월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "hen_white",
+     "tag": "알 낳는 닭"
+    },
+    {
+     "type": "stat",
+     "label": "알 낳는 닭",
+     "value": "9.8",
+     "unit": "% ↑",
+     "sub": "평년보다, 열에 하나쯤"
+    }
+   ]
+  },
+  {
+   "line": "s01-05",
+   "source": "2026년 12월 · 파이낸셜뉴스",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "농장 값 (특란 10개)",
+     "left": {
+      "label": "작년",
+      "value": "1,740원"
+     },
+     "right": {
+      "label": "올해",
+      "value": "1,652원",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s01-06",
+   "source": "2026년 12월 · 파이낸셜뉴스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_tray_30",
+     "tag": "마트 한 판"
+    },
+    {
+     "type": "stat",
+     "label": "작년 12월과 차이",
+     "value": "12",
+     "unit": "원",
+     "sub": "마트 한 판 값"
+    }
+   ]
+  },
+  {
+   "line": "s01-07",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "닭은 늘었는데\n[값은 그대로]"
+    }
+   ]
+  },
+  {
+   "line": "s01-08",
+   "bg": "bg_market_shoppers",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "shopping_basket",
+     "tag": "장바구니"
+    }
+   ]
+  },
+  {
+   "line": "s01-09",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_single",
+     "tag": "계란"
+    },
+    {
+     "type": "note",
+     "text": "닭이 많다면서\n계란값은 왜?"
+    }
+   ]
+  },
+  {
+   "line": "s01-10",
+   "cards": [
+    {
+     "type": "big",
+     "text": "???",
+     "color": "red",
+     "sub": "중간 상인이 다 떼먹었나?"
+    }
+   ]
+  },
+  {
+   "line": "s01-11",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "magnifier",
+     "tag": "자세히 보면"
+    },
+    {
+     "type": "note",
+     "text": "그렇게만\n보긴 어려워요"
+    }
+   ]
+  },
+  {
+   "line": "s01-12",
+   "bg": "bg_disinfection_workers",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "뉴스",
+     "title": "조류독감 또 번져…계란값 비상",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "line": "s01-13",
+   "cards": [
+    {
+     "type": "big",
+     "text": "½",
+     "color": "yellow",
+     "sub": "절반만 맞는 말"
+    }
+   ]
+  },
+  {
+   "line": "s01-14",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cage_old",
+     "tag": "닭장 크기"
+    },
+    {
+     "type": "note",
+     "text": "값 정하는 방식\n+ 닭장 크기"
+    }
+   ]
+  },
+  {
+   "line": "s01-15",
+   "bg": "bg_stairs_concept",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "stairs_up",
+     "tag": "계단처럼"
+    },
+    {
+     "type": "big",
+     "text": "계단",
+     "color": "yellow",
+     "sub": "한번 오르면 버티는 값"
+    }
+   ]
+  },
+  {
+   "line": "s01-16",
+   "source": "2026년 5월 · 뉴시스",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_cage_hens",
+     "caption": "옛날 닭장",
+     "tag": ""
+    },
+    {
+     "type": "stat",
+     "label": "닭장 기준 바뀌는 때",
+     "value": "9",
+     "unit": "월",
+     "sub": "내년"
+    }
+   ]
+  },
+  {
+   "line": "s01-17",
+   "source": "2026년 5월 · 머니투데이(뉴스1)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "megaphone",
+     "tag": "누가 불렀나"
+    },
+    {
+     "type": "stat",
+     "label": "계란값을 불러 온 세월",
+     "value": "60",
+     "unit": "년 넘게",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s01-18",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_shell_code",
+     "tag": "껍데기 숫자"
+    },
+    {
+     "type": "note",
+     "text": "숫자 딱 하나\n보고 고르기"
+    }
+   ]
+  },
+  {
+   "line": "s01-19",
+   "bg": "bg_lunchbox_memory",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "lunchbox_fried_egg",
+     "tag": "양은 도시락"
+    }
+   ]
+  },
+  {
+   "line": "s01-20",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_frying_egg",
+     "label": "계란 프라이",
+     "caption": "그 계란,\n지금 어디쯤?",
+     "tag": "같이 보시죠"
+    }
+   ]
+  },
+  {
+   "line": "s02-01",
+   "bg": "bg_egg_grading_line",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋",
+     "color": "white",
+     "sub": "이상한 일 세 가지"
+    }
+   ]
+  },
+  {
+   "line": "s02-02",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_hens_cage_eating",
+     "label": "산란계",
+     "caption": "첫 번째,\n닭이 넘친다",
+     "tag": "첫째"
+    }
+   ]
+  },
+  {
+   "line": "s02-03",
+   "bg": "bg_layer_barn_wide",
+   "source": "2026년 11월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "hen_brown",
+     "tag": "산란계"
+    },
+    {
+     "type": "stat",
+     "label": "평년 11월 산란계",
+     "value": "7,654",
+     "unit": "만 마리",
+     "sub": "올해는 이보다 많을 전망"
+    }
+   ]
+  },
+  {
+   "line": "s02-04",
+   "source": "2026년 11월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "11월 산란계 마릿수",
+     "items": [
+      {
+       "label": "평년보다",
+       "value": 9.8,
+       "display": "+9.8%",
+       "highlight": true
+      },
+      {
+       "label": "작년보다",
+       "value": 4.1,
+       "display": "+4.1%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-05",
+   "source": "2026년 11월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "eggs_pile",
+     "tag": "하루 계란"
+    },
+    {
+     "type": "stat",
+     "label": "11월 하루 계란 생산",
+     "value": "5,059",
+     "unit": "만 개",
+     "sub": "예상"
+    }
+   ]
+  },
+  {
+   "line": "s02-06",
+   "source": "2026년 11월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "big",
+     "text": "+2.3%",
+     "color": "cyan",
+     "sub": "작년 같은 달보다"
+    }
+   ]
+  },
+  {
+   "line": "s02-07",
+   "bg": "bg_farm_exterior",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_egg_farm",
+     "caption": "두 번째, 농장 값",
+     "tag": "둘째"
+    }
+   ]
+  },
+  {
+   "line": "s02-08",
+   "source": "2026년 12월 · 파이낸셜뉴스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_trays_stacked",
+     "tag": "농장에서 넘기는 특란"
+    },
+    {
+     "type": "stat",
+     "label": "특란 10개 산지가격",
+     "value": "1,652",
+     "unit": "원",
+     "sub": "11월 하순"
+    }
+   ]
+  },
+  {
+   "line": "s02-09",
+   "source": "2026년 12월 · 파이낸셜뉴스",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "특란 10개 산지가격",
+     "left": {
+      "label": "1년 전",
+      "value": "1,740원"
+     },
+     "right": {
+      "label": "지금",
+      "value": "1,652원",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s02-10",
+   "bg": "bg_mart_egg_fridge",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋째",
+     "color": "red",
+     "sub": "마트 값은 버틴다"
+    }
+   ]
+  },
+  {
+   "line": "s02-11",
+   "source": "2026년 11월 · 파이낸셜뉴스(뉴시스)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_tray_30",
+     "tag": "마트 한 판"
+    },
+    {
+     "type": "stat",
+     "label": "11월 5일 마트 한 판",
+     "value": "7,354",
+     "unit": "원",
+     "sub": "특란 30개 평균"
+    }
+   ]
+  },
+  {
+   "line": "s02-12",
+   "source": "2026년 11월 · 파이낸셜뉴스(뉴시스)",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "마트 한 판 값",
+     "left": {
+      "label": "작년 11월 평균",
+      "value": "6,499원"
+     },
+     "right": {
+      "label": "11월 5일",
+      "value": "7,354원",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s02-13",
+   "source": "2026년 11월 · 파이낸셜뉴스(뉴시스)",
+   "cards": [
+    {
+     "type": "big",
+     "text": "+855원",
+     "color": "red",
+     "sub": "한 판에 더 낸 돈"
+    }
+   ]
+  },
+  {
+   "line": "s02-14",
+   "source": "2026년 12월 · 파이낸셜뉴스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "지금 한 판"
+    },
+    {
+     "type": "stat",
+     "label": "지금 마트 한 판",
+     "value": "6,892",
+     "unit": "원",
+     "sub": "작년 이맘때와 거의 같음"
+    }
+   ]
+  },
+  {
+   "line": "s02-15",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "닭↑ 농장 값↓\n[마트 값만 그대로]"
+    }
+   ]
+  },
+  {
+   "line": "s02-16",
+   "bg": "bg_egg_trays_warehouse",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "desk_calendar",
+     "tag": "시간을 거슬러"
+    },
+    {
+     "type": "note",
+     "text": "몇 해 전\n한 판 값은?"
+    }
+   ]
+  },
+  {
+   "line": "s02-17",
+   "source": "2026년 6월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_tray_30",
+     "tag": "그때 한 판"
+    },
+    {
+     "type": "stat",
+     "label": "2020년 6월 한 판",
+     "value": "5,145",
+     "unit": "원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-18",
+   "source": "2026년 6월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "1년 새 46.5% ↑",
+     "left": {
+      "label": "2020년 6월",
+      "value": "5,145원"
+     },
+     "right": {
+      "label": "1년 뒤",
+      "value": "7,535원",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s02-19",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "올해 1~8월 평균 한 판",
+     "value": "7,139",
+     "unit": "원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-20",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "한 판 평균 값 (1~8월)",
+     "items": [
+      {
+       "label": "작년",
+       "value": 6792,
+       "display": "6,792원"
+      },
+      {
+       "label": "올해",
+       "value": 7139,
+       "display": "7,139원",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-21",
+   "bg": "bg_stairs_real",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "stairs_up",
+     "tag": "한번 올라서면"
+    },
+    {
+     "type": "note",
+     "text": "한번 오르면\n안 내려와"
+    }
+   ]
+  },
+  {
+   "line": "s02-22",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_egg_crack_bowl",
+     "label": "우리 밥상 계란",
+     "caption": "하루에\n거의 한 알씩",
+     "tag": "장바구니"
+    }
+   ]
+  },
+  {
+   "line": "s03-01",
+   "bg": "bg_suwon_apartments",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "shopping_basket",
+     "tag": "오늘의 주인공"
+    },
+    {
+     "type": "note",
+     "text": "한 분을\n소개합니다"
+    }
+   ]
+  },
+  {
+   "line": "s03-02",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_malsoon_smile",
+     "name": "김말순 할머니 (가상)",
+     "tag": "일흔두 살"
+    },
+    {
+     "type": "note",
+     "text": "경기도 수원"
+    }
+   ]
+  },
+  {
+   "line": "s03-03",
+   "cards": [
+    {
+     "type": "big",
+     "text": "가상",
+     "color": "white",
+     "sub": "여러 사례를 모아"
+    }
+   ]
+  },
+  {
+   "line": "s03-04",
+   "bg": "bg_picnic_memory",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_picnic_memory",
+     "caption": "계란이 귀하던 시절",
+     "tag": "옛날"
+    }
+   ]
+  },
+  {
+   "line": "s03-05",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "boiled_eggs_two",
+     "tag": "소풍날 삶은 계란 두 알"
+    }
+   ]
+  },
+  {
+   "line": "s03-06",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_boiled_egg_peel",
+     "label": "삶은 계란",
+     "caption": "톡 깨면\n하얀 김",
+     "tag": "소풍날"
+    }
+   ]
+  },
+  {
+   "line": "s03-07",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "coarse_salt",
+     "tag": "굵은 소금"
+    },
+    {
+     "type": "note",
+     "text": "콕 찍어 먹던\n그 맛"
+    }
+   ]
+  },
+  {
+   "line": "s03-08",
+   "bg": "bg_old_kitchen_draw",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_trays_stacked",
+     "tag": "판으로 들여놓던 시절"
+    },
+    {
+     "type": "note",
+     "text": "자식 셋"
+    }
+   ]
+  },
+  {
+   "line": "s03-09",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "lunchbox_fried_egg",
+     "tag": "도시락 계란 프라이"
+    }
+   ]
+  },
+  {
+   "line": "s03-10",
+   "cards": [
+    {
+     "type": "big",
+     "text": "사흘",
+     "color": "yellow",
+     "sub": "한 판이 바닥나던 시간"
+    }
+   ]
+  },
+  {
+   "line": "s03-11",
+   "bg": "bg_malsoon_kitchen_now",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_malsoon_worried",
+     "name": "김말순 할머니 (가상)",
+     "tag": "지금은 혼자"
+    }
+   ]
+  },
+  {
+   "line": "s03-12",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_tray_30",
+     "tag": "한 판"
+    },
+    {
+     "type": "note",
+     "text": "혼자 먹기엔\n한 판이 많다"
+    }
+   ]
+  },
+  {
+   "line": "s03-13",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_box_10",
+     "tag": "열 개들이"
+    },
+    {
+     "type": "note",
+     "text": "몇 해 전부터\n열 개들이"
+    }
+   ]
+  },
+  {
+   "line": "s03-14",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_malsoon_surprised",
+     "name": "김말순 할머니 (가상)",
+     "tag": "올봄"
+    },
+    {
+     "type": "big",
+     "text": "깜짝!",
+     "color": "red",
+     "sub": "상자 값을 보고"
+    }
+   ]
+  },
+  {
+   "line": "s03-15",
+   "bg": "bg_supermarket_aisle",
+   "source": "2026년 3월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_box_10",
+     "tag": "열 개들이"
+    },
+    {
+     "type": "stat",
+     "label": "3월 계란 10개 평균",
+     "value": "3,902",
+     "unit": "원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s03-16",
+   "source": "2026년 3월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "1년 새 21.1% ↑",
+     "left": {
+      "label": "1년 전",
+      "value": "3,222원"
+     },
+     "right": {
+      "label": "올해 3월",
+      "value": "3,902원",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s03-17",
+   "source": "2026년 3월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_single",
+     "tag": "한 알"
+    },
+    {
+     "type": "stat",
+     "label": "한 알로 치면",
+     "value": "약 390",
+     "unit": "원",
+     "sub": "열 개들이 기준"
+    }
+   ]
+  },
+  {
+   "line": "s03-18",
+   "bg": "bg_tv_evening_draw",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_malsoon_worried",
+     "name": "김말순 할머니 (가상)",
+     "tag": "그날 저녁"
+    }
+   ]
+  },
+  {
+   "line": "s03-19",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "저녁 뉴스",
+     "title": "산란계 늘어 계란 넉넉",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "line": "s03-20",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_malsoon_phone",
+     "name": "김말순 할머니 (가상)",
+     "tag": "손녀에게 전화"
+    }
+   ]
+  },
+  {
+   "line": "s03-21",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "닭이 늘었다는데\n[왜 비싸니?]"
+    }
+   ]
+  },
+  {
+   "line": "s03-22",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "smartphone",
+     "tag": "대학생 손녀"
+    },
+    {
+     "type": "note",
+     "text": "선뜻 대답을\n못 했어요"
+    }
+   ],
+   "bg": "bg_suwon_apartments"
+  },
+  {
+   "line": "s03-23",
+   "cards": [
+    {
+     "type": "big",
+     "text": "Q",
+     "color": "cyan",
+     "sub": "말순 할머니의 질문"
+    }
+   ]
+  },
+  {
+   "line": "s03-24",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_malsoon_smile",
+     "name": "김말순 할머니 (가상)",
+     "tag": "끝에서 공개"
+    },
+    {
+     "type": "note",
+     "text": "어떤 계란을\n골랐을까?"
+    }
+   ]
+  },
+  {
+   "line": "s04-01",
+   "bg": "bg_egg_farm_aerial",
+   "cards": [
+    {
+     "type": "note",
+     "text": "꼭 짚을 것\n하나"
+    }
+   ]
+  },
+  {
+   "line": "s04-02",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘",
+     "color": "yellow",
+     "sub": "계란값은 두 가지"
+    }
+   ]
+  },
+  {
+   "line": "s04-03",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "계란값 두 가지",
+     "left": {
+      "label": "산지 가격",
+      "value": "농장",
+      "asset": "hen_white"
+     },
+     "right": {
+      "label": "소비자 가격",
+      "value": "마트",
+      "asset": "shopping_basket"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s04-04",
+   "source": "2026년 11월 · 파이낸셜뉴스(뉴시스)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_tray_30",
+     "tag": "특란 한 판"
+    },
+    {
+     "type": "stat",
+     "label": "11월 6일 산지가격",
+     "value": "5,039",
+     "unit": "원",
+     "sub": "특란 30개"
+    }
+   ]
+  },
+  {
+   "line": "s04-05",
+   "source": "2026년 11월 · 파이낸셜뉴스(뉴시스)",
+   "cards": [
+    {
+     "type": "big",
+     "text": "-6.5%",
+     "color": "cyan",
+     "sub": "작년 11월 평균보다"
+    }
+   ]
+  },
+  {
+   "line": "s04-06",
+   "bg": "bg_mart_checkout",
+   "source": "2026년 11월 · 파이낸셜뉴스(뉴시스)",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "같은 때 한 판 값",
+     "left": {
+      "label": "산지",
+      "value": "5,039원",
+      "asset": "hen_white"
+     },
+     "right": {
+      "label": "마트",
+      "value": "7,354원",
+      "mark": "↑",
+      "asset": "egg_tray_30"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s04-07",
+   "source": "2026년 11월 · 파이낸셜뉴스(뉴시스)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "delivery_truck",
+     "tag": "농장 → 마트"
+    },
+    {
+     "type": "stat",
+     "label": "농장 → 마트 한 판",
+     "value": "+2,315",
+     "unit": "원",
+     "sub": "붙는 값"
+    }
+   ]
+  },
+  {
+   "line": "s04-08",
+   "source": "2026년 11월 · 파이낸셜뉴스(뉴시스)",
+   "cards": [
+    {
+     "type": "big",
+     "text": "+77원",
+     "color": "yellow",
+     "sub": "한 알로 치면"
+    }
+   ]
+  },
+  {
+   "line": "s04-09",
+   "bg": "bg_stairs_concept",
+   "cards": [
+    {
+     "type": "note",
+     "text": "계란값의\n묘한 버릇"
+    }
+   ]
+  },
+  {
+   "line": "s04-10",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "stairs_up",
+     "tag": "오를 땐"
+    },
+    {
+     "type": "note",
+     "text": "한 칸씩\n성큼 ↑"
+    }
+   ]
+  },
+  {
+   "line": "s04-11",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "stairs_down_blocked",
+     "tag": "내릴 땐"
+    },
+    {
+     "type": "note",
+     "text": "좀처럼\n안 내려와"
+    }
+   ]
+  },
+  {
+   "line": "s04-12",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "scene_stairs_sitting"
+    }
+   ]
+  },
+  {
+   "line": "s04-13",
+   "cards": [
+    {
+     "type": "term",
+     "term": "계단값",
+     "gloss": "한번 오른 계란값이 계단 위에 눌러앉은 상태",
+     "label": "오늘의 말"
+    }
+   ],
+   "bg": "bg_stairs_real"
+  },
+  {
+   "line": "s04-14",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "계단 위에\n[눌러앉은 값]"
+    }
+   ]
+  },
+  {
+   "line": "s04-15",
+   "cards": [
+    {
+     "type": "big",
+     "text": "✕",
+     "color": "white",
+     "sub": "누군가의 작품 아님"
+    }
+   ]
+  },
+  {
+   "line": "s04-16",
+   "cards": [
+    {
+     "type": "big",
+     "text": "왜?",
+     "color": "yellow",
+     "sub": "계단값은 어떻게 생겼나"
+    }
+   ]
+  },
+  {
+   "line": "s04-17",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "이유 세 가지",
+     "items": [
+      {
+       "text": "조류독감",
+       "mark": "?"
+      },
+      {
+       "text": "넓어지는 닭장",
+       "mark": "?"
+      },
+      {
+       "text": "오래 불러 온 값",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-01",
+   "bg": "bg_quarantine_checkpoint",
+   "cards": [
+    {
+     "type": "big",
+     "text": "첫째",
+     "color": "red",
+     "sub": "조류독감이 한 칸 올렸다"
+    }
+   ]
+  },
+  {
+   "line": "s05-02",
+   "source": "2026년 5월 · 머니투데이(뉴스1)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "hen_white",
+     "tag": "산란계"
+    },
+    {
+     "type": "stat",
+     "label": "지난겨울 살처분 산란계",
+     "value": "1,134",
+     "unit": "만 마리",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-03",
+   "source": "2026년 6월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 13.7,
+     "display": "13.7%",
+     "label": "전체 산란계 중",
+     "sub": "살처분 비율"
+    }
+   ]
+  },
+  {
+   "line": "s05-04",
+   "cards": [
+    {
+     "type": "big",
+     "text": "1/7",
+     "color": "red",
+     "sub": "살처분된 산란계"
+    }
+   ]
+  },
+  {
+   "line": "s05-05",
+   "source": "2026년 5월 · 머니투데이(뉴스1)",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "겨울 살처분 산란계",
+     "items": [
+      {
+       "label": "2020~2021년 겨울",
+       "value": 1696,
+       "display": "1,696만"
+      },
+      {
+       "label": "지난겨울",
+       "value": 1134,
+       "display": "1,134만",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-06",
+   "bg": "bg_chicks_brooder",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "hen_brown",
+     "tag": "닭"
+    },
+    {
+     "type": "note",
+     "text": "스위치 ✕\n시간 ○"
+    }
+   ]
+  },
+  {
+   "line": "s05-07",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_chicks_brooder",
+     "label": "새로 들인 병아리",
+     "caption": "병아리를 들여도\n바로 알은 없다",
+     "tag": "빈 닭장"
+    }
+   ]
+  },
+  {
+   "line": "s05-08",
+   "source": "2026년 6월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "chick",
+     "tag": "병아리"
+    },
+    {
+     "type": "stat",
+     "label": "첫 알까지",
+     "value": "18",
+     "unit": "주",
+     "sub": "넉 달"
+    }
+   ]
+  },
+  {
+   "line": "s05-09",
+   "source": "2026년 6월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "병아리에서 알까지",
+     "left": {
+      "label": "첫 알",
+      "value": "18주"
+     },
+     "right": {
+      "label": "제대로 낳기",
+      "value": "24주",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-10",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "겨울에 비운 닭장",
+     "items": [
+      {
+       "when": "겨울",
+       "text": "닭장 비움"
+      },
+      {
+       "when": "봄",
+       "text": "병아리 채움"
+      },
+      {
+       "when": "가을",
+       "text": "제 몫"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-11",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "stairs_up",
+     "tag": "그동안"
+    },
+    {
+     "type": "note",
+     "text": "모자란 만큼\n값은 버틴다"
+    }
+   ]
+  },
+  {
+   "line": "s05-12",
+   "bg": "bg_research_office",
+   "source": "2026년 6월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "report_kreri",
+     "tag": "한국농촌경제연구원"
+    }
+   ]
+  },
+  {
+   "line": "s05-13",
+   "source": "2026년 6월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "1,000만 마리 살처분하면",
+     "value": "10.8",
+     "unit": "% ↓",
+     "sub": "계란 생산"
+    }
+   ]
+  },
+  {
+   "line": "s05-14",
+   "source": "2026년 6월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "1,000만 마리 살처분 시",
+     "left": {
+      "label": "생산",
+      "value": "-10.8%",
+      "mark": "↓"
+     },
+     "right": {
+      "label": "농장 값",
+      "value": "+16.5%",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-15",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "조금 모자라도\n[값은 크게 뛴다]"
+    }
+   ]
+  },
+  {
+   "line": "s05-16",
+   "bg": "bg_winter_farm_snow",
+   "cards": [
+    {
+     "type": "note",
+     "text": "겨울마다\n되풀이"
+    }
+   ]
+  },
+  {
+   "line": "s05-17",
+   "source": "2026년 11월 · 파이낸셜뉴스(뉴시스)",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "올겨울 산란계 농장 첫 감염",
+     "value": "11",
+     "unit": "일 빨라",
+     "sub": "작년보다"
+    }
+   ]
+  },
+  {
+   "line": "s05-18",
+   "source": "2026년 12월 · 파이낸셜뉴스",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_quarantine",
+     "caption": "방역 현장",
+     "tag": ""
+    },
+    {
+     "type": "stat",
+     "label": "지난달 살처분",
+     "value": "45만 4천",
+     "unit": "마리",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-19",
+   "source": "2026년 12월 · 파이낸셜뉴스",
+   "cards": [
+    {
+     "type": "big",
+     "text": "12~1월",
+     "color": "red",
+     "sub": "감염이 몰리는 고비"
+    }
+   ]
+  },
+  {
+   "line": "s05-20",
+   "bg": "bg_egg_grading_line",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "magnifier",
+     "tag": "이상한 점"
+    },
+    {
+     "type": "note",
+     "text": "이상한 게\n하나 더"
+    }
+   ]
+  },
+  {
+   "line": "s05-21",
+   "source": "2026년 5월 · 머니투데이(뉴스1)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "eggs_pile",
+     "tag": "하루 계란"
+    },
+    {
+     "type": "stat",
+     "label": "작년 하루 계란 생산",
+     "value": "4,932",
+     "unit": "만 개",
+     "sub": "역대 최대"
+    }
+   ]
+  },
+  {
+   "line": "s05-22",
+   "source": "2026년 5월 · 머니투데이(뉴스1)",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "사료값 (1kg)",
+     "left": {
+      "label": "내리기 전",
+      "value": "549원"
+     },
+     "right": {
+      "label": "내린 뒤",
+      "value": "529원",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-23",
+   "source": "2026년 5월 · 머니투데이(뉴스1)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_single",
+     "tag": "한 알"
+    },
+    {
+     "type": "stat",
+     "label": "농장 값 (한 알)",
+     "value": "178.8",
+     "unit": "원",
+     "sub": ""
+    }
+   ],
+   "bg": "bg_hens_cage_rows"
+  },
+  {
+   "line": "s05-24",
+   "source": "2026년 5월 · 머니투데이(뉴스1)",
+   "cards": [
+    {
+     "type": "big",
+     "text": "최고",
+     "color": "red",
+     "sub": "2021년 조류독감 대란 이후"
+    }
+   ]
+  },
+  {
+   "line": "s05-25",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "그런데도",
+     "items": [
+      {
+       "text": "계란 많음",
+       "mark": "✓"
+      },
+      {
+       "text": "사료 쌈",
+       "mark": "✓"
+      },
+      {
+       "text": "값 내려옴",
+       "mark": "✕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-26",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "값이 오른 이유",
+     "items": [
+      {
+       "text": "조류독감",
+       "mark": "✓"
+      },
+      {
+       "text": "그것만?",
+       "mark": "✕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-27",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "다음 이유는\n[닭장 안에]"
+    }
+   ]
+  },
+  {
+   "line": "s06-01",
+   "bg": "bg_cage_rows_dense",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘째",
+     "color": "red",
+     "sub": "넓어지는 닭장"
+    }
+   ]
+  },
+  {
+   "line": "s06-02",
+   "source": "2024년 11월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "뉴스",
+     "title": "살충제 계란 파문",
+     "date": "2017년 8월"
+    }
+   ]
+  },
+  {
+   "line": "s06-03",
+   "bg": "bg_lab_testing",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_lab_test",
+     "caption": "계란 검사",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "온 나라가\n놀랐다"
+    }
+   ]
+  },
+  {
+   "line": "s06-04",
+   "source": "2024년 11월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "닭장 기준이 바뀐 길",
+     "items": [
+      {
+       "when": "2017년 8월",
+       "text": "살충제 계란 사태"
+      },
+      {
+       "when": "2018년 9월",
+       "text": "최소 넓이 기준 변경"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-05",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mite_magnifier",
+     "tag": "닭진드기"
+    },
+    {
+     "type": "note",
+     "text": "병이 번지는 걸\n막자"
+    }
+   ]
+  },
+  {
+   "line": "s06-06",
+   "bg": "bg_layer_barn_wide",
+   "source": "2026년 5월 · 뉴시스",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "닭 한 마리 최소 넓이",
+     "left": {
+      "label": "지금",
+      "value": "0.05㎡",
+      "asset": "cage_old"
+     },
+     "right": {
+      "label": "바뀌면",
+      "value": "0.075㎡",
+      "mark": "↑",
+      "asset": "cage_wide"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s06-07",
+   "source": "2026년 6월 · 조선일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "a4_paper",
+     "tag": "A4 용지"
+    },
+    {
+     "type": "bars",
+     "title": "A4 용지로 치면",
+     "items": [
+      {
+       "label": "지금",
+       "value": 80,
+       "display": "80%"
+      },
+      {
+       "label": "바뀌면",
+       "value": 120,
+       "display": "120%",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-08",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_hens_free_walk",
+     "label": "넓힌 케이지",
+     "caption": "닭에겐\n숨통이 트임",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-09",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cage_wide",
+     "tag": "넓이 그대로면"
+    },
+    {
+     "type": "note",
+     "text": "닭장 그대로면\n닭이 줄어"
+    }
+   ]
+  },
+  {
+   "line": "s06-10",
+   "source": "2026년 8월 · 아이뉴스24",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "1,000㎡ 계사",
+     "value": "2만",
+     "unit": "마리",
+     "sub": "지금 기준"
+    }
+   ]
+  },
+  {
+   "line": "s06-11",
+   "source": "2026년 8월 · 아이뉴스24",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "1,000㎡ 계사",
+     "left": {
+      "label": "지금",
+      "value": "2만 마리"
+     },
+     "right": {
+      "label": "바뀌면",
+      "value": "약 1만 3,333마리",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s06-12",
+   "source": "2026년 8월 · 아이뉴스24",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 33.3,
+     "display": "셋 중 하나",
+     "label": "빠지는 닭",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-13",
+   "bg": "bg_construction_farm",
+   "source": "2026년 5월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "excavator",
+     "tag": "공사"
+    },
+    {
+     "type": "stat",
+     "label": "원래 시행 예정",
+     "value": "2025",
+     "unit": "년 9월",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-14",
+   "source": "2026년 5월 · 뉴시스",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "닭장 넓히기 시행",
+     "items": [
+      {
+       "when": "2025년 9월",
+       "text": "원래 예정"
+      },
+      {
+       "when": "2027년 9월",
+       "text": "수급 걱정에 미뤄짐"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-15",
+   "source": "2026년 8월 · 아이뉴스24",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cage_old",
+     "tag": "옛날 닭장"
+    },
+    {
+     "type": "stat",
+     "label": "옛날 닭장 농가",
+     "value": "655",
+     "unit": "곳",
+     "sub": ""
+    }
+   ],
+   "bg": "bg_cage_rows_dense"
+  },
+  {
+   "line": "s06-16",
+   "source": "2026년 8월 · 아이뉴스24",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "옛날 닭장 비중",
+     "items": [
+      {
+       "label": "농가 수",
+       "value": 39,
+       "display": "39%"
+      },
+      {
+       "label": "닭 수",
+       "value": 70,
+       "display": "약 70%",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-17",
+   "source": "2026년 8월 · 아이뉴스24",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 70,
+     "display": "열에 일곱",
+     "label": "옛날 닭장 속 산란계",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-18",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_construction_site",
+     "label": "계사 공사",
+     "caption": "실제 공사는\n몇 곳?",
+     "tag": ""
+    }
+   ],
+   "bg": "bg_farm_build_steel"
+  },
+  {
+   "line": "s06-19",
+   "source": "2026년 8월 · 아이뉴스24",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "plan_document",
+     "tag": "계획서"
+    },
+    {
+     "type": "stat",
+     "label": "계획서 낸 농가",
+     "value": "521",
+     "unit": "곳",
+     "sub": "655곳 가운데"
+    }
+   ]
+  },
+  {
+   "line": "s06-20",
+   "source": "2026년 8월 · 아이뉴스24",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "옛날 닭장 655곳 중",
+     "items": [
+      {
+       "label": "계획서",
+       "value": 521,
+       "display": "521곳"
+      },
+      {
+       "label": "공사 중",
+       "value": 32,
+       "display": "32곳",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-21",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "excavator",
+     "tag": "더딘 공사"
+    },
+    {
+     "type": "note",
+     "text": "발목 잡는 건\n땅"
+    }
+   ]
+  },
+  {
+   "line": "s06-22",
+   "bg": "bg_countryside_aerial",
+   "source": "2026년 8월 · 아이뉴스24",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 94.4,
+     "display": "94.4%",
+     "label": "사육 제한구역 안 농가",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-23",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_village_farm",
+     "caption": "옆으로 늘리기 어려워",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-24",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "report_kreri",
+     "tag": "한국농촌경제연구원"
+    },
+    {
+     "type": "note",
+     "text": "최악의\n시나리오"
+    }
+   ]
+  },
+  {
+   "line": "s06-25",
+   "source": "2026년 8월 · 아이뉴스24",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "나쁜 경우 계산",
+     "left": {
+      "label": "닭",
+      "value": "-33.3%",
+      "mark": "↓"
+     },
+     "right": {
+      "label": "농장 값",
+      "value": "+57%",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s06-26",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "calculator",
+     "tag": "가정"
+    },
+    {
+     "type": "note",
+     "text": "가장 나쁜\n경우 가정"
+    }
+   ]
+  },
+  {
+   "line": "s06-27",
+   "bg": "bg_layer_barn_wide",
+   "cards": [
+    {
+     "type": "big",
+     "text": "공정하게",
+     "color": "white",
+     "sub": "덧붙일 것"
+    }
+   ]
+  },
+  {
+   "line": "s06-28",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "닭장 기준, 지금은",
+     "items": [
+      {
+       "text": "옛날 농가 강제 적용",
+       "mark": "✕"
+      },
+      {
+       "text": "농가 스스로 바꾸기",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-29",
+   "source": "2026년 5월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cage_wide",
+     "tag": "스스로 바꾸기"
+    },
+    {
+     "type": "stat",
+     "label": "자율 전환 기간",
+     "value": "2027",
+     "unit": "년 9월까지",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-30",
+   "cards": [
+    {
+     "type": "note",
+     "text": "올해 값의\n주범은 아님"
+    }
+   ]
+  },
+  {
+   "line": "s06-31",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "stairs_up",
+     "tag": "또 한 칸"
+    },
+    {
+     "type": "note",
+     "text": "계단 위에\n한 칸 더"
+    }
+   ]
+  },
+  {
+   "line": "s06-32",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "셋째 이유가\n[가장 이상하다]"
+    }
+   ]
+  },
+  {
+   "line": "s07-01",
+   "bg": "bg_auction_hall",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋째",
+     "color": "red",
+     "sub": "협회가 부르는 값"
+    }
+   ]
+  },
+  {
+   "line": "s07-02",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_livestock_auction",
+     "label": "축산물 경매",
+     "caption": "돼지·소는\n경매로 값",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-03",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "값을 정하는 방식",
+     "left": {
+      "label": "돼지·소",
+      "value": "경매",
+      "mark": "✓",
+      "asset": "gavel"
+     },
+     "right": {
+      "label": "계란",
+      "value": "협회 고시",
+      "asset": "megaphone"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s07-04",
+   "source": "2026년 5월 · 머니투데이(뉴스1)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "megaphone",
+     "tag": "협회"
+    },
+    {
+     "type": "stat",
+     "label": "협회가 산지 가격을 알려 온 세월",
+     "value": "60여",
+     "unit": "년",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-05",
+   "source": "2026년 5월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "notice_paper",
+     "tag": "기준가격"
+    },
+    {
+     "type": "note",
+     "text": "계란값은\n이 정도다"
+    }
+   ]
+  },
+  {
+   "line": "s07-06",
+   "bg": "bg_egg_trays_warehouse",
+   "source": "2026년 5월 · 머니투데이(뉴스1)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gavel",
+     "tag": "공개 경매"
+    },
+    {
+     "type": "stat",
+     "label": "공개 경매 계란 공판장",
+     "value": "4",
+     "unit": "곳뿐",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-07",
+   "source": "2026년 5월 · 머니투데이(뉴스1)",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 3.6,
+     "display": "3.6%",
+     "label": "전체 거래액 중 경매",
+     "sub": "백에 넷도 안 됨"
+    }
+   ]
+  },
+  {
+   "line": "s07-08",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "magnifier",
+     "tag": "자세히 보기"
+    },
+    {
+     "type": "note",
+     "text": "기준가격\n어딘가 이상?"
+    }
+   ]
+  },
+  {
+   "line": "s07-09",
+   "source": "2026년 5월 · 머니투데이",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "2023년 협회 기준가격 (한 판)",
+     "value": "4,841",
+     "unit": "원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-10",
+   "source": "2026년 5월 · 머니투데이",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "협회 기준가격 (한 판)",
+     "left": {
+      "label": "2023년",
+      "value": "4,841원"
+     },
+     "right": {
+      "label": "2025년",
+      "value": "5,296원",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s07-11",
+   "source": "2026년 5월 · 머니투데이",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "같은 기간 (한 판)",
+     "items": [
+      {
+       "label": "기준가격 2023",
+       "value": 4841,
+       "display": "4,841원"
+      },
+      {
+       "label": "기준가격 2025",
+       "value": 5296,
+       "display": "5,296원"
+      },
+      {
+       "label": "생산비 2023",
+       "value": 4060,
+       "display": "4,060원"
+      },
+      {
+       "label": "생산비 2025",
+       "value": 3856,
+       "display": "3,856원",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-12",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "비용은 ↓\n[부르는 값은 ↑]"
+    }
+   ]
+  },
+  {
+   "line": "s07-13",
+   "bg": "bg_government_building",
+   "source": "2026년 5월 · 머니투데이",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "농림축산식품부",
+     "title": "거래값이 협회 고시값 따라가",
+     "date": "2026년 5월"
+    }
+   ]
+  },
+  {
+   "line": "s07-14",
+   "source": "2026년 5월 · 머니투데이",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "언제부터?",
+     "items": [
+      {
+       "when": "2021년",
+       "text": "조류독감 대란"
+      },
+      {
+       "when": "그 뒤",
+       "text": "거래값이 고시값을 따라감"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-15",
+   "source": "2026년 5월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "notice_paper",
+     "tag": "협회 통지"
+    },
+    {
+     "type": "note",
+     "text": "2023년 1월~\n올해 1월 통지"
+    }
+   ]
+  },
+  {
+   "line": "s07-16",
+   "source": "2026년 5월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "fine_notice",
+     "tag": "공정위 제재"
+    },
+    {
+     "type": "stat",
+     "label": "산란계협회 과징금",
+     "value": "5억 9,400만",
+     "unit": "원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-17",
+   "source": "2026년 5월 · 머니투데이",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "공정위 제재",
+     "items": [
+      {
+       "text": "과징금",
+       "mark": "✓"
+      },
+      {
+       "text": "시정명령",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-18",
+   "source": "2026년 5월 · 머니투데이",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "산란계협회",
+     "title": "기준가격 고시 멈췄다",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-19",
+   "source": "2026년 5월 · 머니투데이",
+   "cards": [
+    {
+     "type": "big",
+     "text": "✕",
+     "color": "red",
+     "sub": "이런 방식은 이제 허용 안 됨"
+    }
+   ]
+  },
+  {
+   "line": "s07-20",
+   "bg": "bg_egg_collection_belt",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "calculator",
+     "tag": "농장 수익"
+    },
+    {
+     "type": "note",
+     "text": "농장은\n얼마나 남을까?"
+    }
+   ]
+  },
+  {
+   "line": "s07-21",
+   "source": "2026년 2월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "hen_brown",
+     "tag": "산란계 농가"
+    },
+    {
+     "type": "stat",
+     "label": "2024년 산란계 수익률",
+     "value": "17.0",
+     "unit": "%",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-22",
+   "source": "2026년 2월 · 뉴시스",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "산란계 수익률",
+     "items": [
+      {
+       "label": "2021년",
+       "value": 37.9,
+       "display": "37.9%",
+       "highlight": true
+      },
+      {
+       "label": "2024년",
+       "value": 17.0,
+       "display": "17.0%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-23",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_egg_farm",
+     "caption": "농장도 남는다",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-24",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "reporter_notebook",
+     "tag": "기자 추정"
+    },
+    {
+     "type": "note",
+     "text": "한 기자의\n추정"
+    }
+   ]
+  },
+  {
+   "line": "s07-25",
+   "source": "2026년 5월 · 뉴시스",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "2년 동안 소비자가 더 낸 돈",
+     "value": "약 6,066억",
+     "unit": "원",
+     "sub": "기자 추정"
+    }
+   ]
+  },
+  {
+   "line": "s07-26",
+   "cards": [
+    {
+     "type": "big",
+     "text": "추정",
+     "color": "yellow",
+     "sub": "정식 조사 아님"
+    }
+   ]
+  },
+  {
+   "line": "s07-27",
+   "bg": "bg_delivery_truck_road",
+   "source": "2026년 11월 · 파이낸셜뉴스(뉴시스)",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "delivery_truck",
+     "tag": "농장 → 마트"
+    },
+    {
+     "type": "stat",
+     "label": "농장 → 마트 붙는 값",
+     "value": "약 46",
+     "unit": "%",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-28",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_egg_packing",
+     "label": "선별·포장",
+     "caption": "고르고 씻고\n포장하고",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-29",
+   "bg": "bg_stairs_concept",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "계단값을 만든 것",
+     "items": [
+      {
+       "text": "병으로 한 칸",
+       "mark": "✓"
+      },
+      {
+       "text": "닭장 걱정이 받침",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-30",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "계단값을 만든 것",
+     "items": [
+      {
+       "text": "병으로 한 칸",
+       "mark": "✓"
+      },
+      {
+       "text": "닭장 걱정이 받침",
+       "mark": "✓"
+      },
+      {
+       "text": "굳은 값 매기는 습관",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-31",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "이게 바로\n[계단값]"
+    }
+   ]
+  },
+  {
+   "line": "s08-01",
+   "bg": "bg_comment_wall",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "comment_bubbles",
+     "tag": "댓글 속 이야기"
+    }
+   ]
+  },
+  {
+   "line": "s08-02",
+   "cards": [
+    {
+     "type": "big",
+     "text": "넷",
+     "color": "white",
+     "sub": "자주 보이는 댓글"
+    }
+   ]
+  },
+  {
+   "line": "s08-03",
+   "cards": [
+    {
+     "type": "big",
+     "text": "하나",
+     "color": "yellow",
+     "sub": "협회가 짜고 올렸다?"
+    }
+   ]
+  },
+  {
+   "line": "s08-04",
+   "source": "2026년 5월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "fine_notice",
+     "tag": "공정위 제재"
+    },
+    {
+     "type": "note",
+     "text": "제재는\n사실"
+    }
+   ]
+  },
+  {
+   "line": "s08-05",
+   "source": "2026년 5월 · 머니투데이",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "산란계협회",
+     "title": "기준가격은 참고일 뿐",
+     "date": ""
+    }
+   ],
+   "bg": "bg_courthouse"
+  },
+  {
+   "line": "s08-06",
+   "source": "2026년 5월 · 머니투데이",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "협회의 반박",
+     "items": [
+      {
+       "text": "포장·세척 비용 상승",
+       "mark": "✓"
+      },
+      {
+       "text": "행정소송 예고",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s08-07",
+   "source": "2026년 6월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "mafra_briefing",
+     "tag": "농림축산식품부"
+    },
+    {
+     "type": "note",
+     "text": "제재 ≠\n올해 값 상승"
+    }
+   ],
+   "bg": "bg_government_building"
+  },
+  {
+   "line": "s08-08",
+   "source": "2026년 6월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 13.7,
+     "display": "13.7%",
+     "label": "살처분된 산란계",
+     "sub": "올해 값 상승의 큰 이유"
+    }
+   ]
+  },
+  {
+   "line": "s08-09",
+   "source": "2026년 5월 · 뉴시스",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "2년간 더 낸 돈?",
+     "value": "6,066억",
+     "unit": "원",
+     "sub": "정식 조사 아닌 추정"
+    }
+   ]
+  },
+  {
+   "line": "s08-10",
+   "bg": "bg_cargo_plane_airport",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘",
+     "color": "yellow",
+     "sub": "수입 계란은 불안?"
+    }
+   ]
+  },
+  {
+   "line": "s08-11",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_tray_import",
+     "tag": "수입 신선란"
+    },
+    {
+     "type": "stat",
+     "label": "9월 말까지 수입 신선란",
+     "value": "1억 3,324만",
+     "unit": "개",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s08-12",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "us_flag",
+     "tag": "미국산"
+    },
+    {
+     "type": "donut",
+     "value": 94.0,
+     "display": "94.0%",
+     "label": "미국산",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s08-13",
+   "source": "2026년 10월 · 매일신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "fried_egg",
+     "tag": "맛"
+    },
+    {
+     "type": "note",
+     "text": "국산 4번과\n맛 차이 없었다"
+    }
+   ]
+  },
+  {
+   "line": "s08-14",
+   "cards": [
+    {
+     "type": "note",
+     "text": "경험담일 뿐,\n선택은 여러분"
+    }
+   ]
+  },
+  {
+   "line": "s08-15",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋",
+     "color": "yellow",
+     "sub": "세금으로 비싼 계란?"
+    }
+   ],
+   "bg": "bg_egg_trays_warehouse"
+  },
+  {
+   "line": "s08-16",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_single",
+     "tag": "한 알"
+    },
+    {
+     "type": "stat",
+     "label": "수입란 평균 공급가격",
+     "value": "약 131",
+     "unit": "원",
+     "sub": "정부 설명자료, 한 알"
+    }
+   ]
+  },
+  {
+   "line": "s08-17",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_cargo_plane_loading",
+     "label": "수입 계란",
+     "caption": "진짜 문제는\n양",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s08-18",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "big",
+     "text": "< 사흘",
+     "color": "red",
+     "sub": "아홉 달 수입량 = 우리 며칠 치"
+    }
+   ]
+  },
+  {
+   "line": "s08-19",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "stairs_down_blocked",
+     "tag": "계단값"
+    },
+    {
+     "type": "note",
+     "text": "수입만으론\n계단 못 내려와"
+    }
+   ]
+  },
+  {
+   "line": "s08-20",
+   "bg": "bg_mart_egg_fridge",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "올해 1~8월 값 상승",
+     "value": "5.1",
+     "unit": "%",
+     "sub": "정부: 수입·할인 지원 덕"
+    }
+   ]
+  },
+  {
+   "line": "s08-21",
+   "source": "2026년 10월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "1~8월 한 판 값 상승률",
+     "items": [
+      {
+       "label": "2021년 대란",
+       "value": 39.4,
+       "display": "39.4%"
+      },
+      {
+       "label": "올해",
+       "value": 5.1,
+       "display": "5.1%",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s08-22",
+   "source": "2026년 6월 · 경향신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "할인"
+    },
+    {
+     "type": "stat",
+     "label": "정부 할인 지원",
+     "value": "1,500",
+     "unit": "원",
+     "sub": "한 판당"
+    }
+   ]
+  },
+  {
+   "line": "s08-23",
+   "bg": "bg_free_range_hens",
+   "cards": [
+    {
+     "type": "big",
+     "text": "넷",
+     "color": "yellow",
+     "sub": "동물복지 규제 탓?"
+    }
+   ]
+  },
+  {
+   "line": "s08-24",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cage_old",
+     "tag": "옛날 닭장"
+    },
+    {
+     "type": "note",
+     "text": "아직\n강제 안 됨"
+    }
+   ]
+  },
+  {
+   "line": "s08-25",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_free_range",
+     "caption": "놓아 기르는 닭",
+     "tag": "동물복지"
+    },
+    {
+     "type": "note",
+     "text": "일부러\n찾는 사람 ↑"
+    }
+   ]
+  },
+  {
+   "line": "s08-26",
+   "source": "2026년 12월 · SBS Biz",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "동물복지란 점유율",
+     "left": {
+      "label": "2022년 1월",
+      "value": "4.4%"
+     },
+     "right": {
+      "label": "작년 12월",
+      "value": "13.8%",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s08-27",
+   "source": "2026년 12월 · SBS Biz",
+   "cards": [
+    {
+     "type": "big",
+     "text": "×3",
+     "color": "cyan",
+     "sub": "4년 새 세 배"
+    }
+   ]
+  },
+  {
+   "line": "s08-28",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "누구 한 사람\n[잘못만은 아님]"
+    }
+   ]
+  },
+  {
+   "line": "s09-01",
+   "bg": "bg_winter_farm_snow",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘",
+     "color": "yellow",
+     "sub": "남은 걱정"
+    }
+   ]
+  },
+  {
+   "line": "s09-02",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_quarantine",
+     "caption": "이번 겨울",
+     "tag": "첫째"
+    }
+   ]
+  },
+  {
+   "line": "s09-03",
+   "cards": [
+    {
+     "type": "big",
+     "text": "또 한 번?",
+     "color": "red",
+     "sub": "지난겨울 같은 대란"
+    }
+   ]
+  },
+  {
+   "line": "s09-04",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "stairs_up",
+     "tag": "또 한 칸"
+    },
+    {
+     "type": "big",
+     "text": "↑",
+     "color": "red",
+     "sub": "계단 한 칸 더"
+    }
+   ]
+  },
+  {
+   "line": "s09-05",
+   "bg": "bg_construction_farm",
+   "source": "2026년 5월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cage_wide",
+     "tag": "둘째"
+    },
+    {
+     "type": "stat",
+     "label": "두 번째 고비",
+     "value": "2027",
+     "unit": "년 9월",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-06",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "닭장 넓히기",
+     "items": [
+      {
+       "when": "지금",
+       "text": "농가 자율"
+      },
+      {
+       "when": "2027년 9월",
+       "text": "유예 끝"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s09-07",
+   "source": "2026년 8월 · 아이뉴스24",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "excavator",
+     "tag": "공사 중"
+    },
+    {
+     "type": "stat",
+     "label": "공사 중인 농가",
+     "value": "32",
+     "unit": "곳뿐",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-08",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "hen_brown",
+     "tag": "산란계"
+    },
+    {
+     "type": "note",
+     "text": "닭 수가\n줄어들 수도"
+    }
+   ]
+  },
+  {
+   "line": "s09-09",
+   "bg": "bg_breakfast_table",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "fried_egg",
+     "tag": "우리 밥상"
+    },
+    {
+     "type": "note",
+     "text": "매일 먹는\n한 알"
+    }
+   ]
+  },
+  {
+   "line": "s09-10",
+   "source": "2026년 6월 · 조선일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "eggs_pile",
+     "tag": "하루 계란"
+    },
+    {
+     "type": "stat",
+     "label": "하루 우리 계란 소비",
+     "value": "5천만",
+     "unit": "개쯤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-11",
+   "source": "2026년 5월 · 머니투데이(뉴스1)",
+   "cards": [
+    {
+     "type": "big",
+     "text": "348개",
+     "color": "yellow",
+     "sub": "한 사람이 1년에 먹는 계란"
+    }
+   ]
+  },
+  {
+   "line": "s09-12",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "내려오는 길도\n[있긴 하다]"
+    }
+   ]
+  },
+  {
+   "line": "s09-13",
+   "bg": "bg_us_egg_farm",
+   "source": "2026년 1월 · Trading Economics",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "us_flag",
+     "tag": "미국"
+    },
+    {
+     "type": "stat",
+     "label": "미국 산란계 손실",
+     "value": "7천만",
+     "unit": "마리",
+     "sub": "조류독감"
+    }
+   ]
+  },
+  {
+   "line": "s09-14",
+   "source": "2026년 1월 · Trading Economics",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "hen_flock",
+     "tag": "다시 늘린 닭"
+    },
+    {
+     "type": "stat",
+     "label": "올해 1월 미국 산란계",
+     "value": "3억 9백만",
+     "unit": "마리",
+     "sub": "7천만 마리 잃은 뒤"
+    }
+   ]
+  },
+  {
+   "line": "s09-15",
+   "source": "2026년 1월 · Trading Economics",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "미국 계란 도매값 (한 다스)",
+     "value": "약 0.45",
+     "unit": "달러",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-16",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_us_egg_farm_hens",
+     "label": "미국 산란계 농장",
+     "caption": "닭이 늘면\n값도 내려온다",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-17",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "cage_old",
+     "tag": "우리 닭장"
+    },
+    {
+     "type": "note",
+     "text": "우리 닭장은\n빨리 늘까?"
+    }
+   ]
+  },
+  {
+   "line": "s10-01",
+   "bg": "bg_kitchen_fridge",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "이번 주 해 볼 세 가지",
+     "items": [
+      {
+       "text": "한 판으로 사기",
+       "mark": "✓"
+      },
+      {
+       "text": "껍데기 끝자리 보기",
+       "mark": "✓"
+      },
+      {
+       "text": "수입 계란 따져 보기",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s10-02",
+   "cards": [
+    {
+     "type": "big",
+     "text": "하나",
+     "color": "yellow",
+     "sub": "열 개들이 대신 한 판"
+    }
+   ]
+  },
+  {
+   "line": "s10-03",
+   "source": "2026년 7월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "열 개들이 vs 한 판",
+     "left": {
+      "label": "열 개들이",
+      "value": "한 알 ↑",
+      "asset": "egg_box_10"
+     },
+     "right": {
+      "label": "한 판",
+      "value": "한 알 ↓",
+      "mark": "✓",
+      "asset": "egg_tray_30"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s10-04",
+   "source": "2026년 3월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "열 개들이 한 알",
+     "value": "약 390",
+     "unit": "원",
+     "sub": "올봄 3월"
+    }
+   ],
+   "bg": "bg_supermarket_aisle"
+  },
+  {
+   "line": "s10-05",
+   "source": "2026년 3월 · 쿠키뉴스",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "한 알 값 (3월)",
+     "items": [
+      {
+       "label": "열 개들이",
+       "value": 390,
+       "display": "약 390원"
+      },
+      {
+       "label": "한 판",
+       "value": 235,
+       "display": "약 235원",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s10-06",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_tray_30",
+     "tag": "반 판씩"
+    },
+    {
+     "type": "note",
+     "text": "이웃·자녀와\n반 판씩"
+    }
+   ]
+  },
+  {
+   "line": "s10-07",
+   "source": "2026년 10월 · 매일신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "fridge_thermometer",
+     "tag": "냉장 보관"
+    },
+    {
+     "type": "stat",
+     "label": "바로 냉장고에",
+     "value": "4",
+     "unit": "℃ 이하",
+     "sub": ""
+    }
+   ],
+   "bg": "bg_kitchen_fridge"
+  },
+  {
+   "line": "s10-08",
+   "bg": "bg_egg_closeup",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘",
+     "color": "yellow",
+     "sub": "껍데기 끝자리 한 자리"
+    }
+   ]
+  },
+  {
+   "line": "s10-09",
+   "source": "2026년 10월 · 매일신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_shell_code",
+     "tag": "끝자리"
+    },
+    {
+     "type": "checklist",
+     "title": "껍데기 끝자리",
+     "items": [
+      {
+       "text": "1번 풀어 키운 닭",
+       "mark": "✓"
+      },
+      {
+       "text": "2번 바닥에서 키운 닭",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s10-10",
+   "source": "2026년 10월 · 매일신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_shell_code",
+     "tag": "끝자리"
+    },
+    {
+     "type": "checklist",
+     "title": "껍데기 끝자리",
+     "items": [
+      {
+       "text": "1번 풀어 키운 닭",
+       "mark": "✓"
+      },
+      {
+       "text": "2번 바닥에서 키운 닭",
+       "mark": "✓"
+      },
+      {
+       "text": "3번 넓힌 닭장",
+       "mark": "✓"
+      },
+      {
+       "text": "4번 옛날 닭장",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s10-11",
+   "source": "2025년 12월 · 이투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_single",
+     "tag": "영양"
+    },
+    {
+     "type": "note",
+     "text": "3·4번도\n영양 문제없다"
+    }
+   ]
+  },
+  {
+   "line": "s10-12",
+   "cards": [
+    {
+     "type": "big",
+     "text": "참고",
+     "color": "white",
+     "sub": "생산자 쪽 말"
+    }
+   ]
+  },
+  {
+   "line": "s10-13",
+   "source": "2026년 10월 · 매일신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "어떤 번호?",
+     "left": {
+      "label": "값 아끼기",
+      "value": "4번",
+      "asset": "cage_old"
+     },
+     "right": {
+      "label": "닭 형편까지",
+      "value": "1·2번",
+      "asset": "hen_brown"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s10-14",
+   "bg": "bg_mart_checkout",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋",
+     "color": "yellow",
+     "sub": "수입 계란도 따져 보기"
+    }
+   ]
+  },
+  {
+   "line": "s10-15",
+   "source": "2026년 7월 · 연합뉴스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_tray_import",
+     "tag": "수입 신선란"
+    },
+    {
+     "type": "stat",
+     "label": "이마트 수입 신선란 한 판",
+     "value": "4,980",
+     "unit": "원",
+     "sub": "올여름"
+    }
+   ]
+  },
+  {
+   "line": "s10-16",
+   "source": "2026년 7월 · 연합뉴스",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "한 판 값 비교",
+     "left": {
+      "label": "수입",
+      "value": "4,980원",
+      "asset": "egg_tray_import"
+     },
+     "right": {
+      "label": "국산",
+      "value": "직접 확인",
+      "mark": "?",
+      "asset": "egg_tray_30"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s10-17",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "fried_egg",
+     "tag": "맛보기"
+    },
+    {
+     "type": "note",
+     "text": "한 판만\n시험 삼아"
+    }
+   ]
+  },
+  {
+   "line": "s11-01",
+   "bg": "bg_malsoon_kitchen_now",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_malsoon_smile",
+     "name": "김말순 할머니 (가상)",
+     "tag": "다시, 말순 할머니"
+    }
+   ]
+  },
+  {
+   "line": "s11-02",
+   "bg": "bg_mart_egg_fridge",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_malsoon_thinking",
+     "name": "김말순 할머니 (가상)",
+     "tag": "마트 냉장고 앞"
+    }
+   ]
+  },
+  {
+   "line": "s11-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_tray_30",
+     "tag": "이번엔 한 판"
+    },
+    {
+     "type": "note",
+     "text": "열 개들이\n말고 한 판"
+    }
+   ]
+  },
+  {
+   "line": "s11-04",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_shell_code",
+     "tag": "끝자리 확인"
+    }
+   ]
+  },
+  {
+   "line": "s11-05",
+   "bg": "bg_apartment_hallway",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "scene_sharing_eggs"
+    }
+   ]
+  },
+  {
+   "line": "s11-06",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_malsoon_smile",
+     "name": "김말순 할머니 (가상)",
+     "tag": "웃으며"
+    }
+   ]
+  },
+  {
+   "line": "s11-07",
+   "bg": "bg_stairs_real",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "한 판 값이\n[안 내려오는 이유]"
+    }
+   ]
+  },
+  {
+   "line": "s11-08",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "계단값",
+     "items": [
+      {
+       "text": "병이 계단을 올림",
+       "mark": "✓"
+      },
+      {
+       "text": "닭장 공사가 받침",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-09",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "계단값",
+     "items": [
+      {
+       "text": "병이 계단을 올림",
+       "mark": "✓"
+      },
+      {
+       "text": "닭장 공사가 받침",
+       "mark": "✓"
+      },
+      {
+       "text": "굳은 값 매기는 습관",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-10",
+   "cards": [
+    {
+     "type": "term",
+     "term": "계단값",
+     "gloss": "한번 오른 계란값이 계단 위에 눌러앉은 상태",
+     "label": "오늘의 말"
+    }
+   ]
+  },
+  {
+   "line": "s11-11",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "clip_egg_tray_lift"
+    }
+   ]
+  },
+  {
+   "line": "s12-01",
+   "bg": "bg_cta_desk",
+   "cards": [
+    {
+     "type": "note",
+     "text": "마지막\n질문"
+    }
+   ]
+  },
+  {
+   "line": "s12-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_shell_code",
+     "tag": "껍데기 번호"
+    },
+    {
+     "type": "note",
+     "text": "값?\n닭 형편?"
+    }
+   ]
+  },
+  {
+   "line": "s12-03",
+   "source": "2026년 10월 · 매일신문",
+   "cards": [
+    {
+     "type": "question",
+     "q": "계란, 어떻게 고르세요?",
+     "a": "값 먼저: 4번·수입",
+     "b": "동물복지 1·2번"
+    }
+   ]
+  },
+  {
+   "line": "s12-04",
+   "source": "2026년 10월 · 매일신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "여러분의 선택",
+     "left": {
+      "label": "A",
+      "value": "4번·수입",
+      "asset": "egg_tray_import"
+     },
+     "right": {
+      "label": "B",
+      "value": "1·2번",
+      "asset": "hen_brown"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s12-05",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "comment_bubbles",
+     "tag": "댓글"
+    },
+    {
+     "type": "note",
+     "text": "댓글로\nA 또는 B"
+    }
+   ]
+  },
+  {
+   "line": "s12-06",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "subscribe_bell",
+     "tag": "구독·좋아요"
+    }
+   ]
+  },
+  {
+   "line": "s12-07",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_malsoon_smile",
+     "name": "김말순 할머니 (가상)",
+     "tag": "고맙습니다"
+    }
+   ]
+  },
+  {
+   "line": "s12-08",
+   "bg": "bg_sunset_apartments",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "egg_tray_30",
+     "tag": "다음 이야기에서"
+    }
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "id": "bg_mart_egg_fridge",
+   "kind": "background",
+   "source": "stock",
+   "query": "supermarket refrigerated egg shelf",
+   "brief": "tủ lạnh trưng bày trứng trong siêu thị, nhiều vỉ trứng xếp hàng dưới ánh đèn trắng; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_hens_cage_rows",
+   "kind": "background",
+   "source": "stock",
+   "query": "layer hens cages rows farm",
+   "brief": "dãy lồng gà đẻ trứng trong trại, gà trắng thò đầu ăn cám, ánh sáng vàng",
+   "plain": true
+  },
+  {
+   "id": "bg_market_shoppers",
+   "kind": "background",
+   "source": "stock",
+   "query": "grocery store shoppers aisle back view",
+   "brief": "người mua sắm đẩy xe trong siêu thị nhìn từ xa / từ phía sau, không thấy mặt; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_disinfection_workers",
+   "kind": "background",
+   "source": "draw",
+   "brief": "nhân viên mặc đồ bảo hộ trắng phun khử trùng ở trại gia cầm, nhìn từ xa",
+   "plain": true
+  },
+  {
+   "id": "bg_egg_grading_line",
+   "kind": "background",
+   "source": "stock",
+   "query": "egg grading conveyor factory",
+   "brief": "băng chuyền phân loại trứng trong nhà máy, hàng trăm quả trứng chạy trên băng",
+   "plain": true
+  },
+  {
+   "id": "bg_layer_barn_wide",
+   "kind": "background",
+   "source": "stock",
+   "query": "large poultry house interior laying hens",
+   "brief": "bên trong chuồng gà đẻ lớn, dãy lồng dài hút tầm mắt",
+   "plain": true
+  },
+  {
+   "id": "bg_farm_exterior",
+   "kind": "background",
+   "source": "stock",
+   "query": "poultry farm barns exterior countryside",
+   "brief": "trại gà đẻ nhìn từ bên ngoài: dãy nhà chuồng dài mái tôn giữa đồng ruộng",
+   "plain": true
+  },
+  {
+   "id": "bg_egg_trays_warehouse",
+   "kind": "background",
+   "source": "stock",
+   "query": "egg trays stacked warehouse",
+   "brief": "kho chất cao các vỉ trứng giấy chồng lên nhau, xe nâng ở xa; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_suwon_apartments",
+   "kind": "background",
+   "source": "stock",
+   "query": "korean apartment complex morning",
+   "brief": "khu chung cư Hàn Quốc buổi sáng, cây xanh, người đi bộ nhỏ ở xa",
+   "plain": true
+  },
+  {
+   "id": "bg_supermarket_aisle",
+   "kind": "background",
+   "source": "stock",
+   "query": "supermarket aisle bright",
+   "brief": "lối đi siêu thị sáng sủa, kệ hàng hai bên, mờ; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_egg_farm_aerial",
+   "kind": "background",
+   "source": "stock",
+   "query": "poultry farm aerial drone",
+   "brief": "trại gà đẻ nhìn từ trên cao (flycam), các dãy chuồng song song",
+   "plain": true
+  },
+  {
+   "id": "bg_mart_checkout",
+   "kind": "background",
+   "source": "stock",
+   "query": "supermarket checkout conveyor belt",
+   "brief": "quầy thu ngân siêu thị, băng chuyền hàng, người ở xa không thấy mặt; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_stairs_real",
+   "kind": "background",
+   "source": "stock",
+   "query": "empty concrete stairs going up",
+   "brief": "cầu thang bê tông/đá đi lên dài, ánh chiều, không người",
+   "plain": true
+  },
+  {
+   "id": "bg_quarantine_checkpoint",
+   "kind": "background",
+   "source": "draw",
+   "brief": "trạm kiểm dịch, xe phun thuốc khử trùng lối vào trại gia cầm",
+   "plain": true
+  },
+  {
+   "id": "bg_chicks_brooder",
+   "kind": "background",
+   "source": "stock",
+   "query": "baby chicks brooder heat lamp farm",
+   "brief": "chuồng úm gà con dưới đèn sưởi vàng, đàn gà con đông",
+   "plain": true
+  },
+  {
+   "id": "bg_research_office",
+   "kind": "background",
+   "source": "stock",
+   "query": "office desk documents charts",
+   "brief": "bàn làm việc với tài liệu, biểu đồ in giấy, laptop; không chữ số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_winter_farm_snow",
+   "kind": "background",
+   "source": "stock",
+   "query": "farm barn winter snow",
+   "brief": "trại gà phủ tuyết mùa đông, trời xám",
+   "plain": true
+  },
+  {
+   "id": "bg_cage_rows_dense",
+   "kind": "background",
+   "source": "stock",
+   "query": "battery cage hens stacked dense",
+   "brief": "lồng gà kiểu cũ xếp tầng chật chội, gà đứng sát nhau",
+   "plain": true
+  },
+  {
+   "id": "bg_lab_testing",
+   "kind": "background",
+   "source": "stock",
+   "query": "food safety laboratory testing samples",
+   "brief": "phòng thí nghiệm, ống nghiệm và máy phân tích, kỹ thuật viên đeo găng (chỉ thấy tay)",
+   "plain": true
+  },
+  {
+   "id": "bg_construction_farm",
+   "kind": "background",
+   "source": "stock",
+   "query": "farm building construction site steel frame",
+   "brief": "công trường xây nhà xưởng / chuồng trại nông thôn, khung thép, máy xúc",
+   "plain": true
+  },
+  {
+   "id": "bg_countryside_aerial",
+   "kind": "background",
+   "source": "stock",
+   "query": "rural farmland village aerial",
+   "brief": "vùng nông thôn nhìn từ trên cao: ruộng, làng nhỏ, đồi",
+   "plain": true
+  },
+  {
+   "id": "bg_free_range_hens",
+   "kind": "background",
+   "source": "stock",
+   "query": "free range hens grass farm",
+   "brief": "đàn gà mái nâu thả vườn trên cỏ xanh buổi sáng",
+   "plain": true
+  },
+  {
+   "id": "bg_auction_hall",
+   "kind": "background",
+   "source": "draw",
+   "brief": "sàn đấu giá chợ đầu mối, người mua đứng xa, bảng điện tử mờ; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_government_building",
+   "kind": "background",
+   "source": "stock",
+   "query": "government building exterior modern",
+   "brief": "tòa nhà cơ quan chính phủ hiện đại, cột cờ, trời xanh; không biển tên đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_egg_collection_belt",
+   "kind": "background",
+   "source": "stock",
+   "query": "egg collection belt hen house",
+   "brief": "băng chuyền thu trứng chạy dọc dãy lồng trong chuồng gà",
+   "plain": true
+  },
+  {
+   "id": "bg_delivery_truck_road",
+   "kind": "background",
+   "source": "stock",
+   "query": "refrigerated truck highway",
+   "brief": "xe tải lạnh chạy trên đường cao tốc, nhìn từ xa",
+   "plain": true
+  },
+  {
+   "id": "bg_cargo_plane_airport",
+   "kind": "background",
+   "source": "stock",
+   "query": "cargo airplane loading airport",
+   "brief": "máy bay chở hàng đậu ở sân bay, xe nâng chất pallet",
+   "plain": true
+  },
+  {
+   "id": "bg_breakfast_table",
+   "kind": "background",
+   "source": "stock",
+   "query": "breakfast table fried eggs morning",
+   "brief": "bàn ăn sáng gia đình với trứng ốp, bát cơm, ánh nắng sớm",
+   "plain": true
+  },
+  {
+   "id": "bg_us_egg_farm",
+   "kind": "background",
+   "source": "draw",
+   "brief": "trại gà đẻ công nghiệp quy mô lớn ở Mỹ, các dãy nhà chuồng dài",
+   "plain": true
+  },
+  {
+   "id": "bg_kitchen_fridge",
+   "kind": "background",
+   "source": "stock",
+   "query": "kitchen refrigerator open eggs",
+   "brief": "bếp gia đình, cửa tủ lạnh mở có khay trứng; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_egg_closeup",
+   "kind": "background",
+   "source": "stock",
+   "query": "brown eggs close up macro",
+   "brief": "cận cảnh nhiều quả trứng gà vỏ nâu, không có mã in đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_sunset_apartments",
+   "kind": "background",
+   "source": "stock",
+   "query": "apartment buildings sunset city",
+   "brief": "chung cư thành phố Hàn lúc hoàng hôn, cửa sổ sáng đèn",
+   "plain": true
+  },
+  {
+   "id": "bg_lunchbox_memory",
+   "kind": "background",
+   "source": "draw",
+   "brief": "ký ức Hàn thập niên 80: bàn gỗ thấp, hộp cơm nhôm (양은 도시락) mở nắp có trứng ốp trên cơm, ánh sáng sớm ấm, tông sepia"
+  },
+  {
+   "id": "bg_picnic_memory",
+   "kind": "background",
+   "source": "draw",
+   "brief": "buổi dã ngoại trường tiểu học Hàn thập niên 60-70: bãi cỏ, hàng cây, khăn trải, giỏ đồ ăn, trẻ em nhỏ ở xa, tông sepia"
+  },
+  {
+   "id": "bg_old_kitchen_draw",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bếp căn hộ Hàn thập niên 90: bếp ga, nồi cơm điện, khay trứng giấy trên kệ, cửa sổ sáng"
+  },
+  {
+   "id": "bg_malsoon_kitchen_now",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bếp nhỏ căn hộ một người ở Suwon ngày nay: tủ lạnh nhỏ, một bát một đũa trên bàn, giỏ đi chợ nhựa xanh lá treo tường"
+  },
+  {
+   "id": "bg_tv_evening_draw",
+   "kind": "background",
+   "source": "draw",
+   "brief": "phòng khách buổi tối của bà cụ Hàn: tivi sáng (màn hình không chữ), ghế đệm sàn, đèn vàng"
+  },
+  {
+   "id": "bg_stairs_concept",
+   "kind": "background",
+   "source": "draw",
+   "brief": "ý tưởng: cầu thang lớn màu cam đi lên trên nền kem, mỗi bậc là một vỉ trứng, mũi tên đi lên; không chữ số"
+  },
+  {
+   "id": "bg_comment_wall",
+   "kind": "background",
+   "source": "draw",
+   "brief": "ý tưởng: bức tường đầy bong bóng bình luận nhiều màu (chữ là gạch ngang, không đọc được) trên nền xanh đậm"
+  },
+  {
+   "id": "bg_apartment_hallway",
+   "kind": "background",
+   "source": "draw",
+   "brief": "hành lang chung cư Hàn: hai cánh cửa căn hộ đối diện, thảm chùi chân, ánh sáng ban ngày"
+  },
+  {
+   "id": "bg_cta_desk",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bàn bếp ấm cúng với vỉ trứng, cốc trà và cuốn sổ, tông kem-cam, không chữ"
+  },
+  {
+   "id": "clip_egg_tray_lift",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "video thật dưới 6 giây: bàn tay nhấc một vỉ trứng 30 quả khỏi tủ lạnh siêu thị; không giá, không nhãn",
+   "plain": true
+  },
+  {
+   "id": "clip_frying_egg",
+   "kind": "clip",
+   "source": "stock",
+   "query": "frying egg in pan close up",
+   "brief": "video thật dưới 6 giây: đập trứng vào chảo, lòng trắng xèo xèo",
+   "plain": true
+  },
+  {
+   "id": "clip_hens_cage_eating",
+   "kind": "clip",
+   "source": "stock",
+   "query": "hens in cages eating feed",
+   "brief": "video thật dưới 6 giây: dãy gà mái trong lồng thò đầu mổ cám trên máng",
+   "plain": true
+  },
+  {
+   "id": "clip_egg_crack_bowl",
+   "kind": "clip",
+   "source": "stock",
+   "query": "cracking egg into bowl kitchen",
+   "brief": "video thật dưới 6 giây: đập một quả trứng vào bát trong bếp gia đình",
+   "plain": true
+  },
+  {
+   "id": "clip_boiled_egg_peel",
+   "kind": "clip",
+   "source": "stock",
+   "query": "peeling hot boiled egg steam",
+   "brief": "video thật dưới 6 giây: bóc quả trứng luộc nóng, hơi nước bốc lên",
+   "plain": true
+  },
+  {
+   "id": "clip_chicks_brooder",
+   "kind": "clip",
+   "source": "stock",
+   "query": "baby chicks running under heat lamp",
+   "brief": "video thật dưới 6 giây: đàn gà con chạy dưới đèn sưởi trong chuồng úm",
+   "plain": true
+  },
+  {
+   "id": "clip_hens_free_walk",
+   "kind": "clip",
+   "source": "stock",
+   "query": "enriched colony cage laying hens",
+   "brief": "video thật dưới 6 giây: gà mái trong lồng cải tiến (enriched / furnished colony cage) rộng hơn, có chỗ đậu và ổ đẻ; vẫn là lồng, KHÔNG phải gà thả nền / cage-free; không chữ hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "clip_construction_site",
+   "kind": "clip",
+   "source": "stock",
+   "query": "excavator construction site farm building",
+   "brief": "video thật dưới 6 giây: máy xúc / công nhân dựng khung thép nhà xưởng nông thôn, người nhỏ ở xa",
+   "plain": true
+  },
+  {
+   "id": "clip_livestock_auction",
+   "kind": "clip",
+   "source": "stock",
+   "query": "cattle auction ring livestock market",
+   "brief": "video thật dưới 6 giây: phiên đấu giá gia súc (bò/heo) trong sàn đấu giá, người nhỏ ở xa, không mặt rõ",
+   "plain": true
+  },
+  {
+   "id": "clip_egg_packing",
+   "kind": "clip",
+   "source": "stock",
+   "query": "egg washing grading packing machine",
+   "brief": "video thật dưới 6 giây: máy rửa, soi và đóng trứng vào vỉ trong nhà máy; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "clip_cargo_plane_loading",
+   "kind": "clip",
+   "source": "stock",
+   "query": "cargo plane loading pallets",
+   "brief": "video thật dưới 6 giây: chất pallet hàng lên máy bay chở hàng",
+   "plain": true
+  },
+  {
+   "id": "clip_us_egg_farm_hens",
+   "kind": "clip",
+   "source": "stock",
+   "query": "thousands of white hens poultry house",
+   "brief": "video thật dưới 6 giây: hàng ngàn gà mái trắng trong chuồng lớn của trại công nghiệp",
+   "plain": true
+  },
+  {
+   "id": "egg_tray_30",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "một vỉ giấy 30 quả trứng gà vỏ nâu, nền trong suốt, không nhãn không giá",
+   "plain": true
+  },
+  {
+   "id": "egg_box_10",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hộp nhựa trong 10 quả trứng nâu, không nhãn không giá",
+   "plain": true
+  },
+  {
+   "id": "egg_single",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "single brown egg isolated",
+   "brief": "một quả trứng gà vỏ nâu, không in mã",
+   "plain": true
+  },
+  {
+   "id": "hen_white",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "white leghorn hen isolated",
+   "brief": "một con gà mái trắng (giống đẻ trứng) đứng nghiêng",
+   "plain": true
+  },
+  {
+   "id": "hen_brown",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "brown laying hen isolated",
+   "brief": "một con gà mái nâu đứng",
+   "plain": true
+  },
+  {
+   "id": "hen_flock",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "một nhóm gà mái trắng đứng sát nhau"
+  },
+  {
+   "id": "chick",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "yellow baby chick isolated",
+   "brief": "một chú gà con vàng",
+   "plain": true
+  },
+  {
+   "id": "eggs_pile",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "pile of brown eggs isolated",
+   "brief": "đống trứng gà nâu chất cao",
+   "plain": true
+  },
+  {
+   "id": "shopping_basket",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "green plastic shopping basket isolated",
+   "brief": "giỏ đi chợ nhựa đan màu xanh lá, trống",
+   "plain": true
+  },
+  {
+   "id": "magnifier",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "magnifying glass isolated",
+   "brief": "kính lúp tay cầm",
+   "plain": true
+  },
+  {
+   "id": "gavel",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "wooden auction gavel isolated",
+   "brief": "búa đấu giá gỗ",
+   "plain": true
+  },
+  {
+   "id": "desk_calendar",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "lịch để bàn giấy trắng, trang trống không số"
+  },
+  {
+   "id": "boiled_eggs_two",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "two boiled eggs one peeled isolated",
+   "brief": "hai quả trứng luộc, một quả bóc vỏ",
+   "plain": true
+  },
+  {
+   "id": "coarse_salt",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "coarse sea salt small bowl",
+   "brief": "chén nhỏ muối hột trắng",
+   "plain": true
+  },
+  {
+   "id": "egg_trays_stacked",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "stacked egg trays full of eggs",
+   "brief": "chồng nhiều vỉ trứng giấy đầy trứng; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "smartphone",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "smartphone in hand black screen",
+   "brief": "điện thoại thông minh màn hình tắt, cầm trên tay",
+   "plain": true
+  },
+  {
+   "id": "delivery_truck",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "xe tải lạnh nhỏ màu trắng, không logo",
+   "plain": true
+  },
+  {
+   "id": "a4_paper",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "blank white A4 paper sheet",
+   "brief": "một tờ giấy A4 trắng trơn",
+   "plain": true
+  },
+  {
+   "id": "excavator",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "yellow excavator isolated",
+   "brief": "máy xúc màu vàng",
+   "plain": true
+  },
+  {
+   "id": "calculator",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "calculator isolated",
+   "brief": "máy tính bỏ túi, màn hình trống",
+   "plain": true
+  },
+  {
+   "id": "megaphone",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "loa cầm tay (megaphone) màu trắng",
+   "plain": true
+  },
+  {
+   "id": "reporter_notebook",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "sổ tay phóng viên với bút, trang trống"
+  },
+  {
+   "id": "egg_tray_import",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "vỉ trứng gà vỏ trắng (kiểu trứng Mỹ nhập khẩu), không nhãn không giá",
+   "plain": true
+  },
+  {
+   "id": "us_flag",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "american flag isolated",
+   "brief": "lá cờ Mỹ nhỏ",
+   "plain": true
+  },
+  {
+   "id": "fried_egg",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "fried egg sunny side up isolated",
+   "brief": "một quả trứng ốp la lòng đỏ tròn",
+   "plain": true
+  },
+  {
+   "id": "fridge_thermometer",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "biểu tượng nhiệt kế tủ lạnh đơn giản: thân nhiệt kế xanh dương với vạch trơn KHÔNG số, bông tuyết nhỏ bên cạnh, viền trắng"
+  },
+  {
+   "id": "polaroid_cage_hens",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "battery cage hens close up",
+   "brief": "gà mái trong lồng kiểu cũ chật chội, cận cảnh",
+   "plain": true
+  },
+  {
+   "id": "polaroid_egg_farm",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "poultry farm barns",
+   "brief": "trại gà đẻ với dãy chuồng dài, nhìn từ cổng",
+   "plain": true
+  },
+  {
+   "id": "polaroid_quarantine",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "avian flu disinfection protective suit spraying",
+   "brief": "người mặc đồ bảo hộ trắng phun khử trùng ở cổng trại, nhìn từ xa",
+   "plain": true
+  },
+  {
+   "id": "polaroid_lab_test",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "lab technician eggs test gloves",
+   "brief": "tay đeo găng cầm quả trứng / ống nghiệm trong phòng thí nghiệm",
+   "plain": true
+  },
+  {
+   "id": "polaroid_village_farm",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "trại gà nằm sát làng và ruộng, không có chỗ trống mở rộng",
+   "plain": true
+  },
+  {
+   "id": "polaroid_free_range",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "free range brown hens grass",
+   "brief": "gà mái nâu thả vườn trên cỏ",
+   "plain": true
+  },
+  {
+   "id": "price_tag_won",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thẻ giá siêu thị Hàn màu vàng, chỉ có ký hiệu ₩ lớn, không số"
+  },
+  {
+   "id": "cage_old",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "sơ đồ lồng gà kiểu cũ: lồng dây kim loại chật, 3 con gà đứng sát nhau, màu xám"
+  },
+  {
+   "id": "cage_wide",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "lồng gà cải tiến rộng: cùng khung nhưng rộng hơn, 2 con gà thoải mái, viền xanh lá"
+  },
+  {
+   "id": "stairs_up",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "cầu thang màu cam đi lên với mũi tên đỏ chỉ lên, một quả trứng đứng trên bậc cao nhất"
+  },
+  {
+   "id": "stairs_down_blocked",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "cầu thang đi xuống bị chặn bởi thanh chắn sọc đỏ trắng, quả trứng đứng trên bậc trên nhìn xuống"
+  },
+  {
+   "id": "egg_shell_code",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "quả trứng nâu lớn có dòng mã in trên vỏ vẽ bằng chấm/gạch (không chữ số), ký tự cuối được khoanh tròn đỏ"
+  },
+  {
+   "id": "lunchbox_fried_egg",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hộp cơm nhôm Hàn (양은 도시락) mở nắp, cơm trắng với một quả trứng ốp lòng đỏ ở trên"
+  },
+  {
+   "id": "report_kreri",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bìa báo cáo nghiên cứu Hàn với dòng chữ '한국농촌경제연구원' và biểu đồ cột không số"
+  },
+  {
+   "id": "plan_document",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tập hồ sơ kế hoạch cải tạo chuồng có chữ '계획서', bản vẽ chuồng, con dấu đỏ; không chữ số"
+  },
+  {
+   "id": "mite_magnifier",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "kính lúp phóng to một con mạt gà đỏ (닭진드기) trên lông gà"
+  },
+  {
+   "id": "notice_paper",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tờ thông báo của hiệp hội gửi nông hộ, tiêu đề '기준가격 통지', dòng chữ gạch ngang; không chữ số"
+  },
+  {
+   "id": "fine_notice",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tờ quyết định xử phạt của Ủy ban Thương mại Công bằng Hàn, chữ '과징금' lớn, con dấu đỏ; không chữ số"
+  },
+  {
+   "id": "comment_bubbles",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "ba bong bóng bình luận chồng lên nhau màu trắng/vàng/xanh, nội dung là gạch ngang, có dấu ?"
+  },
+  {
+   "id": "subscribe_bell",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "nút đăng ký đỏ có chữ '구독', biểu tượng chuông và ngón tay cái like"
+  },
+  {
+   "id": "polaroid_picnic_memory",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "ảnh cũ sepia: bé gái Hàn (말순 hồi nhỏ, tóc ngắn) ngồi trên bãi cỏ dã ngoại cầm hai quả trứng luộc, mẹ bên cạnh"
+  },
+  {
+   "id": "scene_stairs_sitting",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "cảnh ý tưởng: quả trứng có mặt cười tự mãn ngồi ở bậc cao nhất của cầu thang cam, dưới chân là bậc trống, người mua nhỏ đứng dưới chân cầu thang ngước nhìn"
+  },
+  {
+   "id": "scene_sharing_eggs",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "hành lang chung cư: bà 김말순 (xem characters.look) đưa nửa vỉ trứng cho bà hàng xóm (tóc xoăn xám, áo hồng), cả hai cười"
+  },
+  {
+   "id": "char_malsoon_smile",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 김말순 72 tuổi (xem characters.look: tóc bạc ngắn uốn nhẹ, cardigan vàng mù tạt, áo trong kem, quần nâu, giỏ nhựa xanh lá), đứng thẳng, tay xách giỏ, cười hiền"
+  },
+  {
+   "id": "char_malsoon_worried",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 김말순 72 tuổi (xem characters.look: tóc bạc ngắn uốn nhẹ, cardigan vàng mù tạt, áo trong kem, quần nâu, giỏ nhựa xanh lá), tay cầm hộp trứng nhỏ, lông mày nhướng, miệng mím lo lắng"
+  },
+  {
+   "id": "char_malsoon_thinking",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 김말순 72 tuổi (xem characters.look: tóc bạc ngắn uốn nhẹ, cardigan vàng mù tạt, áo trong kem, quần nâu, giỏ nhựa xanh lá trống không), đứng nghiêng người trước tủ lạnh trứng, một tay chống cằm suy nghĩ, tay kia xách giỏ trống, ánh mắt cân nhắc; tay không cầm hộp trứng nào"
+  },
+  {
+   "id": "char_malsoon_surprised",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 김말순 72 tuổi (xem characters.look: tóc bạc ngắn uốn nhẹ, cardigan vàng mù tạt, áo trong kem, quần nâu, giỏ nhựa xanh lá), hai tay giơ lên ngạc nhiên, miệng chữ O"
+  },
+  {
+   "id": "char_malsoon_phone",
+   "kind": "character",
+   "source": "draw",
+   "brief": "bà 김말순 72 tuổi (xem characters.look: tóc bạc ngắn uốn nhẹ, cardigan vàng mù tạt, áo trong kem, quần nâu, giỏ nhựa xanh lá), ngồi, áp điện thoại vào tai, mặt băn khoăn"
+  },
+  {
+   "id": "thumb_egg_tray",
+   "kind": "thumb",
+   "source": "stock",
+   "query": "brown eggs paper tray 30 close up",
+   "brief": "Ảnh thật khổ ngang >= 1280 px: một vỉ giấy 30 quả trứng gà vỏ nâu chụp cận, to, sắc nét; không chữ, không bảng giá, không logo, không mặt người; phần trên khung thoáng để đặt chữ",
+   "size": "1280x720"
+  },
+  {
+   "id": "mafra_briefing",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bìa tài liệu giải trình của Bộ Nông nghiệp Hàn: dòng chữ '농림축산식품부 설명자료' trên đầu, logo chính phủ đơn giản (hình tròn xanh-đỏ), các dòng chữ còn lại là gạch ngang; không con số, tông trắng-xanh navy"
+  },
+  {
+   "id": "bg_courthouse",
+   "kind": "background",
+   "source": "stock",
+   "query": "courthouse exterior stone columns",
+   "brief": "mặt tiền tòa án bằng đá với hàng cột, bậc thềm rộng, trời xanh; không biển tên hay chữ đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_farm_build_steel",
+   "kind": "background",
+   "source": "draw",
+   "brief": "khung thép một nhà chuồng / nhà xưởng nông thôn đang dựng dở, cần cẩu ở xa, trời chiều; không biển hiệu hay chữ đọc được",
+   "plain": true
+  }
+ ]
+}

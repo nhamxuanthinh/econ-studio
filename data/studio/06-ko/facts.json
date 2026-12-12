@@ -1,0 +1,1135 @@
+{
+  "paradox": {
+    "statement": "닭은 평년보다 열에 하나 더 많고 농장 값은 작년보다 싼데, 마트 계란 한 판은 7천원 턱밑에서 안 내려옵니다",
+    "confirmed": true,
+    "evidence": [
+      "f01",
+      "f02",
+      "f03",
+      "f05",
+      "f06",
+      "f04",
+      "f07"
+    ],
+    "note": "Nghịch lý đứng vững (số chính phủ + 축산물품질평가원, 11-12/2026): số gà đẻ tháng 11 cao hơn bình quân 9,8%, sản lượng +2,3%, giá TẠI TRẠI thấp hơn năm trước 5-6,5%; nhưng giá BÁN LẺ đầu 11 là 7.354 won (+13,2% so với 11/2025), 2/12 vẫn 6.892 won = bằng tháng 12 năm ngoái. Không trộn giá trại (산지가) với giá lẻ (소비자가). Từ 2020 (5.145 won tháng 6) giá đã lên một 'nấc' mới sau 2021 và không quay lại."
+  },
+  "angle_note": "Kể từ 'một vỉ trứng 30 quả' trên kệ siêu thị: gà nhiều hơn năm thường, giá tại trại đã giảm, mà vỉ trứng vẫn gần 7.000 won - vì sao? Ba bánh răng: (1) cúm gia cầm + độ trễ sinh học (gà con 18-24 tuần mới đẻ, mỗi mùa đông lại tiêu hủy); (2) luật chuồng rộng 0,05->0,075 m2 (A4 80%->120%) treo trên đầu, 9/2027 tới hạn, 70% số gà ở lồng cũ mà chỉ 32 trại đang cải tạo; (3) cách định giá đặc biệt: hiệp hội 'công bố giá' 60 năm, chợ đấu giá chỉ 3,6%, bị phạt 594 triệu won. Người 60+ quan tâm vì họ mua trứng cả đời, nhớ thời 5.000 won một vỉ; khung 'người mua tỉnh táo': mua vỉ 30 thay hộp 10, đọc mã vỏ, mã 3-4 dinh dưỡng không kém, trứng nhập 4.980 won ăn không khác.",
+  "topic_fit": {
+    "scores": {
+      "T1": 1,
+      "T2": 2,
+      "T3": 1,
+      "T4": 1,
+      "T5": 1,
+      "T6": 1,
+      "T7": 1
+    },
+    "angle": "Một vật: vỉ trứng 30 quả (계란 한 판). Nghịch lý < 25 chữ: '닭은 늘었는데 한 판 값은 그대로'. Khung người mua tỉnh táo: biết giá trại đã giảm, biết mua vỉ 30, đọc mã vỏ, không hoảng khi tin AI. Tránh khung 'bị lừa/bị cartel lừa' làm chủ đề chính - cartel chỉ là bánh răng thứ ba, nói cân bằng (hiệp hội phản bác).",
+    "verdict_quote": "이제 10구짜리 안 사요",
+    "why": "Đủ 8/8. T1 vỉ trứng là vật chụp được; T2 người 60+ mua hằng tuần; T3 giá một vỉ 6.892-7.354 won; T4 'gà nhiều mà giá không giảm'; T5 người xem là người mua tỉnh táo; T6 kênh 60 ngày qua chưa làm trứng (05 là cá thu); T7 không phải TOP7."
+  },
+  "facts": [
+    {
+      "id": "f01",
+      "claim": "11월 산란계 사육 마릿수는 평년 7,654만 마리보다 9.8% 많을 전망이다",
+      "claim_vi": "Tháng 11 số gà đẻ dự kiến nhiều hơn mức bình quân năm thường (76,54 triệu con) 9,8%",
+      "value": "9.8",
+      "unit": "%",
+      "as_of": "2026-11",
+      "source": {
+        "outlet": "농림축산식품부",
+        "title": "최근 계란 생산량은 전년 동기보다 증가하였으며, 고병원성 AI 방역과 수급 관리에 만전을 기하겠습니다",
+        "url": "https://www.mafra.go.kr/bbs/home/793/582209/artclView.do",
+        "published": "2026-11-09",
+        "quote": "11월 사육 마릿수: (평년) 7,654만마리, (‘25) 8,073 → (’26p) 8,401 (평년비 9.8%↑, 전년비 4.1%↑)"
+      },
+      "confidence": "high",
+      "note": "Tổng số gà đẻ (mọi tuổi), dự báo KREI. 평년 = bình quân 5 năm."
+    },
+    {
+      "id": "f02",
+      "claim": "11월 하루 계란 생산량은 약 5,059만 개로 작년 같은 달보다 2.3% 늘 전망이다",
+      "claim_vi": "Sản lượng trứng/ngày tháng 11 khoảng 50,59 triệu quả, +2,3% so với cùng kỳ",
+      "value": "2.3",
+      "unit": "%",
+      "as_of": "2026-11",
+      "source": {
+        "outlet": "농림축산식품부",
+        "title": "최근 계란 생산량은 전년 동기보다 증가하였으며, 고병원성 AI 방역과 수급 관리에 만전을 기하겠습니다",
+        "url": "https://www.mafra.go.kr/bbs/home/793/582209/artclView.do",
+        "published": "2026-11-09",
+        "quote": "11월에도 약 5,059만 개로 전년 동월 대비 2.3% 증가할 것으로 전망됩니다"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f03",
+      "claim": "11월 하순 특란 10개 산지가격은 1652원으로 1년 전(1740원)보다 5.1% 낮았다",
+      "claim_vi": "Cuối tháng 11 giá tại trại 10 quả trứng loại to là 1.652 won, thấp hơn năm trước 5,1%",
+      "value": "5.1",
+      "unit": "%",
+      "as_of": "2026-11",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "계란 한 판 6000원대로 떨어졌는데…AI에 다시 오를라",
+        "url": "https://www.fnnews.com/news/202612050702463133",
+        "published": "2026-12-05",
+        "quote": "11월 하순 특란 10개당 평균 산지가격은 1652원으로 1년 전 같은 기간(1740원)보다 5.1% 낮았다"
+      },
+      "confidence": "high",
+      "note": "Giá TẠI TRẠI (산지가격), không phải giá bán lẻ."
+    },
+    {
+      "id": "f04",
+      "claim": "12월 2일 특란 한 판(30개) 평균 소비자가격은 6892원으로, 지난해 12월과 12원 차이에 불과하다",
+      "claim_vi": "Ngày 2/12 giá bán lẻ một vỉ 30 quả là 6.892 won, chỉ chênh 12 won so với tháng 12 năm ngoái",
+      "value": "6892",
+      "unit": "원",
+      "as_of": "2026-12-02",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "계란 한 판 6000원대로 떨어졌는데…AI에 다시 오를라",
+        "url": "https://www.fnnews.com/news/202612050702463133",
+        "published": "2026-12-05",
+        "quote": "5일 축산물품질평가원에 따르면 지난 2일 기준 전국 특란 30개 평균 소비자가격은 6892원으로 전날과 같았다. 11월 5일(7354원)보다 462원(6.3%) 내렸다. 지난달 13일 7243원, 20일 7068원에 이어 26일 6870원으로 내려간 뒤 6000원대를 유지하고 있다. 지난해 12월 일평균 가격과는 12원(0.2%) 차이에 불과하다."
+      },
+      "confidence": "high",
+      "note": "Giá BÁN LẺ (소비자가격), 축산물품질평가원."
+    },
+    {
+      "id": "f05",
+      "claim": "11월 6일 특란 30개 산지가격은 5039원으로 지난해 11월 평균보다 6.5% 낮았다",
+      "claim_vi": "Ngày 6/11 giá tại trại 30 quả là 5.039 won, thấp hơn trung bình tháng 11 năm ngoái 6,5%",
+      "value": "5039",
+      "unit": "원",
+      "as_of": "2026-11-06",
+      "source": {
+        "outlet": "파이낸셜뉴스(뉴시스)",
+        "title": "산란계 농장 AI, 작년보다 11일 빨랐다…계란값 하락 전망에 변수",
+        "url": "https://www.fnnews.com/news/202611091051376469",
+        "published": "2026-11-09",
+        "quote": "축산물품질평가원 축산유통정보에 따르면 지난 6일 전국 특란 30개 산지가격은 5039원으로 지난해 11월 평균보다 6.5% 낮았다."
+      },
+      "confidence": "high",
+      "note": "Giá tại trại."
+    },
+    {
+      "id": "f06",
+      "claim": "같은 때 소비자가격은 7354원으로 지난해 11월 평균 6499원보다 13.2% 높았다",
+      "claim_vi": "Cùng lúc giá bán lẻ là 7.354 won, cao hơn trung bình tháng 11 năm ngoái (6.499) 13,2%",
+      "value": "13.2",
+      "unit": "%",
+      "as_of": "2026-11",
+      "source": {
+        "outlet": "파이낸셜뉴스(뉴시스)",
+        "title": "산란계 농장 AI, 작년보다 11일 빨랐다…계란값 하락 전망에 변수",
+        "url": "https://www.fnnews.com/news/202611091051376469",
+        "published": "2026-11-09",
+        "quote": "반면, 소비자가격은 지난달 31일 6875원(특란 30개 기준)에서 이달 5일 7354원으로 479원(7.0%) 올랐다. 이 가격은 8일까지 유지됐으며, 지난해 11월 평균인 6499원보다 13.2% 높은 수준이다."
+      },
+      "confidence": "high",
+      "note": "Giá bán lẻ. Cặp nghịch lý với f05 (giá trại giảm, giá lẻ tăng)."
+    },
+    {
+      "source": {
+        "outlet": "파이낸셜뉴스(뉴시스)",
+        "title": "산란계 농장 AI, 작년보다 11일 빨랐다…계란값 하락 전망에 변수",
+        "url": "https://www.fnnews.com/news/202611091051376469",
+        "published": "2026-11-09"
+      },
+      "as_of": "2026-11-06",
+      "id": "f07",
+      "claim": "같은 날 농장 값과 마트 값의 차이는 한 판에 2315원이다",
+      "claim_vi": "Chênh lệch giữa giá trại và giá lẻ cùng thời điểm là 2.315 won/vỉ",
+      "value": "2315",
+      "unit": "원",
+      "derived": {
+        "from": [
+          "f05",
+          "f06"
+        ],
+        "calc": "7354-5039"
+      },
+      "confidence": "high",
+      "note": "5039 là ngày 6/11, 7354 là giá 5-8/11: cùng tuần, cùng 특란 30구."
+    },
+    {
+      "id": "f08",
+      "claim": "2020년 6월 5,145원이던 한 판 소비자가격은 이듬해 6월 7,535원으로 46.5% 뛰었다",
+      "claim_vi": "Tháng 6/2020 một vỉ 5.145 won, tháng 6/2021 lên 7.535 won (+46,5%) sau đợt cúm gia cầm",
+      "value": "46.5",
+      "unit": "%",
+      "as_of": "2020",
+      "source": {
+        "outlet": "농림축산식품부",
+        "title": "정부의 계란 2억개 추가 수입은 서민부담 완화를 위한 특단의 대책",
+        "url": "https://mafra.go.kr/bbs/home/793/578295/artclView.do",
+        "published": "2026-06-28",
+        "quote": "6월 소비자가격 (‘20년) 5,145원(30구) → (21년) 7,535원(46.5%↑)"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f09",
+      "claim": "2017년 1월 AI 때도 미국산 계란이 마트에서 한 판 8490원에 팔렸다",
+      "claim_vi": "Tháng 1/2017 (đợt AI lớn) trứng Mỹ lần đầu bày bán ở siêu thị giá 8.490 won/vỉ",
+      "value": "8490",
+      "unit": "원",
+      "as_of": "2017-01",
+      "source": {
+        "outlet": "더팩트",
+        "title": "미국산 달걀 롯데마트 판매 현장",
+        "url": "https://news.tf.co.kr/read/ogmeta/1674133.htm",
+        "published": "2017-01-24",
+        "quote": "롯데마트가 판매하는 달걀 가격은 당초 예상됐던 8990원에서 500원 내린 8490원이다."
+      },
+      "confidence": "high",
+      "note": "Lịch sử: đợt AI 2016-17."
+    },
+    {
+      "id": "f10",
+      "claim": "2024년 1인당 계란 소비량은 348개로 1970년 77개보다 4배 넘게 늘었다",
+      "claim_vi": "Năm 2024 mỗi người ăn 348 quả trứng, gấp hơn 4 lần năm 1970 (77 quả)",
+      "value": "348",
+      "unit": "개",
+      "as_of": "2024",
+      "source": {
+        "outlet": "머니투데이(뉴스1)",
+        "title": "생산량 늘고 사룟값 내려도 \"한판 7000원대\"...계란값 누가 정하나",
+        "url": "https://www.mt.co.kr/economy/2026/05/14/2026051412053140768",
+        "published": "2026-05-14",
+        "quote": "지난해 농림축산식품 주요통계에 따르면 2024년 1인당 연간 계란 소비량은 348개로 하루 평균 0.95개 꼴이다. 1970년(77개)보다 4배 넘게 늘었다."
+      },
+      "confidence": "high"
+    },
+    {
+      "source": {
+        "outlet": "머니투데이(뉴스1)",
+        "title": "생산량 늘고 사룟값 내려도 \"한판 7000원대\"...계란값 누가 정하나",
+        "url": "https://www.mt.co.kr/economy/2026/05/14/2026051412053140768",
+        "published": "2026-05-14"
+      },
+      "as_of": "2024",
+      "id": "f11",
+      "claim": "한 사람이 1년에 계란 11.6판을 먹는 셈이다",
+      "claim_vi": "Mỗi người một năm ăn khoảng 11,6 vỉ",
+      "value": "11.6",
+      "unit": "판",
+      "derived": {
+        "from": [
+          "f10",
+          "f04"
+        ],
+        "calc": "348/30"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f12",
+      "claim": "2017년 8월 살충제 계란 사태를 계기로 2018년 9월 산란계 사육밀도 기준이 바뀌었다",
+      "claim_vi": "Sau vụ trứng nhiễm thuốc trừ sâu 8/2017, tháng 9/2018 sửa tiêu chuẩn mật độ nuôi",
+      "value": "2018",
+      "unit": "년",
+      "as_of": "2018",
+      "source": {
+        "outlet": "농림축산식품부",
+        "title": "산란계 마리당 사육면적 확대, 수급 충격 최소화하면서 추진한다",
+        "url": "https://www.mafra.go.kr/bbs/home/792/572291/artclView.do",
+        "published": "2024-11-21",
+        "quote": "산란계 사육밀도 확대는 지난 2017년 8월 계란 살충제 성분 검출 사태를 계기로 산란계의 최소 활동 공간을 확보하여 동물복지를 향상하고, 닭진드기 감염 및 가축 질병 확산을 예방하기 위해 축산법 시행령을 개정(2018년 9월)하여 시행되었다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f13",
+      "claim": "지난겨울 AI로 살처분된 산란계는 1134만 마리로, 2020~2021년 겨울 1696만 마리 이후 가장 많다",
+      "claim_vi": "Mùa đông vừa rồi 11,34 triệu gà đẻ bị tiêu hủy, nhiều nhất kể từ 2020-21 (16,96 triệu)",
+      "value": "1134만",
+      "unit": "마리",
+      "as_of": "2026",
+      "source": {
+        "outlet": "머니투데이(뉴스1)",
+        "title": "생산량 늘고 사룟값 내려도 \"한판 7000원대\"...계란값 누가 정하나",
+        "url": "https://www.mt.co.kr/economy/2026/05/14/2026051412053140768",
+        "published": "2026-05-14",
+        "quote": "2025~2026년 동절기 고병원성 AI 발생에 따른 산란계 살처분 규모는 1134만 마리로 집계됐다. 2020~2021년 겨울 1696만 마리 이후 가장 큰 규모다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f14",
+      "claim": "살처분 규모는 전체 산란계의 13.7%였다",
+      "claim_vi": "Số bị tiêu hủy bằng 13,7% tổng đàn gà đẻ",
+      "value": "13.7",
+      "unit": "%",
+      "as_of": "2026",
+      "source": {
+        "outlet": "농림축산식품부",
+        "title": "정부의 계란 2억개 추가 수입은 서민부담 완화를 위한 특단의 대책",
+        "url": "https://mafra.go.kr/bbs/home/793/578295/artclView.do",
+        "published": "2026-06-28",
+        "quote": "’26년 계란가격 상승 원인은 고병원성 조류인플루엔자(HPAI)에 따른 산란계 살처분(전체 1,134만 마리, 13.7%)"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f15",
+      "claim": "병아리를 들인 뒤 첫 알은 18주령(4개월령), 안정적인 생산은 24주령(6개월령)부터다",
+      "claim_vi": "Gà con nhập chuồng đẻ quả đầu ở tuần 18 (4 tháng), đẻ ổn định từ tuần 24 (6 tháng)",
+      "value": "24",
+      "unit": "주령",
+      "as_of": "2026",
+      "source": {
+        "outlet": "농림축산식품부",
+        "title": "정부의 계란 2억개 추가 수입은 서민부담 완화를 위한 특단의 대책",
+        "url": "https://mafra.go.kr/bbs/home/793/578295/artclView.do",
+        "published": "2026-06-28",
+        "quote": "산란계 입식 이후 첫 산란 개시는 18주령(4개월령) 이며, 24주령(6개월령)부터 안정적으로 생산합니다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f16",
+      "claim": "농경연은 산란계 1,000만 마리를 살처분하면 생산량은 10.8% 줄고 산지가격은 16.5% 오른다고 예측했다",
+      "claim_vi": "KREI: tiêu hủy 10 triệu gà đẻ thì sản lượng -10,8%, giá tại trại +16,5%",
+      "value": "16.5",
+      "unit": "%",
+      "as_of": "2025-11",
+      "source": {
+        "outlet": "농림축산식품부",
+        "title": "산란계협회의 가격정보 제공행위에 대한 공정위 제재와 최근 계란가격 상승은 별개 사안임",
+        "url": "https://www.mafra.go.kr/bbs/home/793/578139/artclView.do",
+        "published": "2026-06-09",
+        "quote": "농촌경제연구원은 산란계 1,000만수 살처분시 생산량은 10.8% 감소하고 산지가격은 16.5% 증가할 것으로 예측(’25.11)"
+      },
+      "confidence": "medium",
+      "note": "Mô hình dự báo, không phải số đo thực tế."
+    },
+    {
+      "id": "f17",
+      "claim": "지난달 AI로 45만4000마리가 살처분됐고, 12~1월이 고비다",
+      "claim_vi": "Mùa đông này đến 27/11 đã có 11 ổ AI; riêng tháng 11 tiêu hủy 454 nghìn con",
+      "value": "45만4000",
+      "unit": "마리",
+      "as_of": "2026-11",
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "계란 한 판 6000원대로 떨어졌는데…AI에 다시 오를라",
+        "url": "https://www.fnnews.com/news/202612050702463133",
+        "published": "2026-12-05",
+        "quote": "지난달 고병원성 조류인플루엔자(AI)로 45만4000마리가 살처분된 가운데 AI 발생이 집중되는 12~1월에 추가 피해가 커지면 계란값이 다시 들썩일 수 있다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f18",
+      "claim": "올겨울 산란계 농장 첫 AI 확진은 작년보다 11일 빨랐다",
+      "claim_vi": "Ổ AI đầu tiên ở trại gà đẻ năm nay sớm hơn năm ngoái 11 ngày",
+      "value": "11",
+      "unit": "일",
+      "as_of": "2026-11",
+      "source": {
+        "outlet": "파이낸셜뉴스(뉴시스)",
+        "title": "산란계 농장 AI, 작년보다 11일 빨랐다…계란값 하락 전망에 변수",
+        "url": "https://www.fnnews.com/news/202611091051376469",
+        "published": "2026-11-09",
+        "quote": "올해 겨울 산란계 농장에서 고병원성 조류인플루엔자(AI)가 지난해보다 11일 일찍 발생하면서 계란값에 변수가 생겼다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f19",
+      "claim": "닭 한 마리 최소 사육면적을 0.05㎡에서 0.075㎡로 넓히는 정책이 2027년 9월까지 미뤄져 있다",
+      "claim_vi": "Diện tích nuôi tối thiểu/con tăng 0,05 -> 0,075 m2, đã hoãn đến 9/2027",
+      "value": "0.075",
+      "unit": "㎡",
+      "as_of": "2026-05",
+      "source": {
+        "outlet": "뉴시스",
+        "title": "산란계 밀도개선 유예 내년 종료…\"농가 10곳 중 4곳 아직 관행사육\"",
+        "url": "https://www.newsis.com/view/NISX20260514_0003628671",
+        "published": "2026-05-14",
+        "quote": "산란계 사육밀도 개선 정책은 기존 마리당 0.05㎡ 수준의 케이지 사육면적을 0.075㎡로 확대하는 내용이다. 당초 2025년 9월 시행 예정이었지만 계란 수급과 가격 불안 우려 등을 고려해 2027년 9월까지 민간 자율 방식으로 추진되고 있다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f20",
+      "claim": "A4 용지 80% 크기의 공간이 120% 크기로 넓어지는 셈이다",
+      "claim_vi": "Tương đương từ 80% lên 120% một tờ giấy A4 cho mỗi con gà",
+      "value": "120",
+      "unit": "%",
+      "as_of": "2026-06",
+      "source": {
+        "outlet": "조선일보(다음)",
+        "title": "[동서남북] 계란은 왜 날이 갈수록 비싸지는가",
+        "url": "https://v.daum.net/v/20260625234051034",
+        "published": "2026-06-25",
+        "quote": "이전까지는 A4 용지 80% 정도 되는 공간에서 닭 한 마리를 키워도 됐는데, 이제부터 최소 A4 용지 120% 정도 되는 좀 더 넓은 공간에서 키워야 한다는 규제다."
+      },
+      "confidence": "high",
+      "note": "Quy đổi đời thường do 조선일보 viết."
+    },
+    {
+      "id": "f21",
+      "claim": "계사를 넓히지 않으면 1000㎡에서 기를 수 있는 닭이 2만 마리에서 약 1만3333마리로 줄어든다",
+      "claim_vi": "Nếu không mở rộng chuồng, 1.000 m2 chỉ nuôi được ~13.333 con thay vì 20.000",
+      "value": "1만3333",
+      "unit": "마리",
+      "as_of": "2026-08",
+      "source": {
+        "outlet": "아이뉴스24",
+        "title": "닭장 넓히자는 정부…'금값' 계란, 내년 '다이아값' 되나",
+        "url": "https://www.inews24.com/view/1997593",
+        "published": "2026-08-24",
+        "quote": "계사를 확충하지 않으면 같은 공간에서 기를 수 있는 산란계는 기존의 3분의 2로 줄어든다. 1000㎡ 기준 사육 가능 마릿수가 2만 마리에서 약 1만3333마리로 감소하는 구조다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f22",
+      "claim": "기존 케이지(난각번호 4번) 농가는 655곳으로 전체 1685곳의 39%지만, 마릿수로는 약 70%다",
+      "claim_vi": "Trại lồng cũ (mã vỏ số 4) 655/1.685 trại (39%) nhưng chiếm ~70% số gà",
+      "value": "70",
+      "unit": "%",
+      "as_of": "2026-05",
+      "source": {
+        "outlet": "아이뉴스24",
+        "title": "닭장 넓히자는 정부…'금값' 계란, 내년 '다이아값' 되나",
+        "url": "https://www.inews24.com/view/1997593",
+        "published": "2026-08-24",
+        "quote": "농식품부에 따르면 지난 5월 기준 4번 농가는 655곳으로 전체 산란계 농가 1685곳의 39%를 차지한다. 대규모 농가가 많아 사육 마릿수 기준 비중은 약 70%에 달하는 것으로 정부는 파악하고 있다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f23",
+      "claim": "4번 농가 655곳 가운데 521곳이 계획서를 냈지만 실제 공사 중인 곳은 32곳뿐이다",
+      "claim_vi": "521/655 trại nộp kế hoạch, nhưng chỉ 32 trại thật sự đang cải tạo",
+      "value": "32",
+      "unit": "곳",
+      "as_of": "2026-05",
+      "source": {
+        "outlet": "아이뉴스24",
+        "title": "닭장 넓히자는 정부…'금값' 계란, 내년 '다이아값' 되나",
+        "url": "https://www.inews24.com/view/1997593",
+        "published": "2026-08-24",
+        "quote": "지난 5월 4번 농가 655곳 가운데 521곳이 사육밀도 개선 계획을 제출했지만 실제 시설 개선을 추진 중인 농가는 32곳이었다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f24",
+      "claim": "전국 산란계 농가의 94.4%가 가축사육 제한구역에 들어 있어 계사 증축이 어렵다",
+      "claim_vi": "94,4% trại gà đẻ nằm trong vùng hạn chế chăn nuôi, khó xây thêm chuồng",
+      "value": "94.4",
+      "unit": "%",
+      "as_of": "2026-08",
+      "source": {
+        "outlet": "아이뉴스24",
+        "title": "닭장 넓히자는 정부…'금값' 계란, 내년 '다이아값' 되나",
+        "url": "https://www.inews24.com/view/1997593",
+        "published": "2026-08-24",
+        "quote": "농식품부가 인용한 '지속가능한 축산업을 위한 가축사육 입지 연구'에 따르면 전국 산란계 농가의 94.4%가 가축사육 제한구역에 포함됐다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f25",
+      "claim": "농경연은 사육 마릿수가 33.3% 줄면 산지가격이 57% 오를 수 있다고 분석했다",
+      "claim_vi": "KREI: nếu số gà giảm 33,3%, giá tại trại có thể tăng 57%",
+      "value": "57",
+      "unit": "%",
+      "as_of": "2026-08",
+      "source": {
+        "outlet": "아이뉴스24",
+        "title": "닭장 넓히자는 정부…'금값' 계란, 내년 '다이아값' 되나",
+        "url": "https://www.inews24.com/view/1997593",
+        "published": "2026-08-24",
+        "quote": "한국농촌경제연구원도 사육 마릿수가 14%, 19.3%, 33.3% 감소하는 세 가지 상황을 가정해 계란 산지가격이 각각 24%, 33.1%, 57% 상승할 수 있다고 분석했다."
+      },
+      "confidence": "medium",
+      "note": "Kịch bản xấu nhất, không phải dự báo."
+    },
+    {
+      "id": "f26",
+      "claim": "다른 축산물과 달리 계란은 농가 협회가 60여 년간 산지가격을 직접 고시해왔다",
+      "claim_vi": "Khác thịt (đấu giá), giá trứng tại trại do hiệp hội nông dân công bố suốt hơn 60 năm",
+      "value": "60",
+      "unit": "년",
+      "as_of": "2026-05",
+      "source": {
+        "outlet": "머니투데이(뉴스1)",
+        "title": "생산량 늘고 사룟값 내려도 \"한판 7000원대\"...계란값 누가 정하나",
+        "url": "https://www.mt.co.kr/economy/2026/05/14/2026051412053140768",
+        "published": "2026-05-14",
+        "quote": "다른 축산물은 도매시장 경매를 통해 가격이 형성되지만 계란은 다르다. 농가를 대표하는 협회가 60여 년간 산지가격을 직접 고시해왔다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f27",
+      "claim": "산란계협회 기준가격은 2023년 4841원에서 2025년 5296원으로 9.4% 올랐지만, 생산비는 4060원에서 3856원으로 내렸다",
+      "claim_vi": "Giá chuẩn của hiệp hội tăng 9,4% (4.841 -> 5.296 won) trong khi chi phí sản xuất giảm (4.060 -> 3.856)",
+      "value": "9.4",
+      "unit": "%",
+      "as_of": "2025",
+      "source": {
+        "outlet": "머니투데이",
+        "title": "'에그플레이션' 이유는 담합?…공정위, 산란계협회에 과징금 6억",
+        "url": "https://www.mt.co.kr/economy/2026/05/15/2026051419564464653",
+        "published": "2026-05-15",
+        "quote": "실제 산란계협회 기준가격(특란 30개·수도권 기준)은 2023년 4841원에서 2025년 5296원으로 9.4% 인상된 반면, 같은 기간 원란 생산비는 4060원에서 3856원으로 오히려 하락했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f28",
+      "claim": "공정위는 산란계협회에 과징금 5억9400만원을 부과했다",
+      "claim_vi": "Ủy ban Thương mại Công bằng phạt hiệp hội 594 triệu won",
+      "value": "5억9400만",
+      "unit": "원",
+      "as_of": "2026-05",
+      "source": {
+        "outlet": "머니투데이",
+        "title": "'에그플레이션' 이유는 담합?…공정위, 산란계협회에 과징금 6억",
+        "url": "https://www.mt.co.kr/economy/2026/05/15/2026051419564464653",
+        "published": "2026-05-15",
+        "quote": "공정위는 산란계협회의 이같은 사업자단체 금지행위에 대해 시정명령과 함께 과징금 5억9400만원을 부과하기로 결정했다고 14일 밝혔다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f29",
+      "claim": "2025년 하루 계란 생산량은 4932만 개로 역대 최대였고 사료값은 kg당 529원으로 내렸는데도 산지가격은 2021년 이후 최고였다",
+      "claim_vi": "2025 sản lượng/ngày kỷ lục 49,32 triệu quả, thức ăn giảm còn 529 won/kg, vậy mà giá tại trại cao nhất từ 2021",
+      "value": "4932만",
+      "unit": "개",
+      "as_of": "2025",
+      "source": {
+        "outlet": "머니투데이(뉴스1)",
+        "title": "생산량 늘고 사룟값 내려도 \"한판 7000원대\"...계란값 누가 정하나",
+        "url": "https://www.mt.co.kr/economy/2026/05/14/2026051412053140768",
+        "published": "2026-05-14",
+        "quote": "농림축산식품부 통계를 보면 지난해 일일 계란 생산량은 4932만 개로 역대 최대를 기록했고, 사료가격도 kg당 529원으로 전년(549원)보다 낮아졌다. 그런데도 산지가격은 1구당 178.8원으로 조류인플루엔자(AI) 대란이 발생했던 2021년(180.0원) 이후 최고 수준을 기록했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f30",
+      "claim": "공개 경매인 계란 공판장은 4곳뿐이고 전체 거래액의 3.6%에 불과하다",
+      "claim_vi": "Chỉ có 4 chợ đấu giá trứng, chiếm 3,6% giá trị giao dịch",
+      "value": "3.6",
+      "unit": "%",
+      "as_of": "2026-05",
+      "source": {
+        "outlet": "머니투데이(뉴스1)",
+        "title": "생산량 늘고 사룟값 내려도 \"한판 7000원대\"...계란값 누가 정하나",
+        "url": "https://www.mt.co.kr/economy/2026/05/14/2026051412053140768",
+        "published": "2026-05-14",
+        "quote": "공개 거래 기반 마련을 위한 계란 공판장은 현재 4곳이 운영 중이지만 전체 계란 거래액의 3.6%(추정치)에 불과해 시장 가격 형성에 미치는 영향이 제한적이다."
+      },
+      "confidence": "medium",
+      "note": "Ước tính."
+    },
+    {
+      "id": "f31",
+      "claim": "2년 동안 소비자가 더 낸 돈은 약 6066억원으로 추산된다",
+      "claim_vi": "Nếu giữ biên lợi nhuận 2023, một vỉ chỉ ~6.165 won; người tiêu dùng trả thêm ~606,6 tỷ won trong 2 năm",
+      "value": "6066억",
+      "unit": "원",
+      "as_of": "2025",
+      "source": {
+        "outlet": "뉴시스",
+        "title": "담합 없었다면 계란값 얼마?…소비자피해 6천억 추정[세쓸통]",
+        "url": "https://www.newsis.com/view/NISX20260516_0003632234",
+        "published": "2026-05-17",
+        "quote": "이를 인구 5100만명 기준으로 환산하면 소비자 추가 부담 규모는 2024년 약 2355억원, 2025년 약 3710억원에 달합니다. 2년 합산 약 6066억원입니다."
+      },
+      "confidence": "low",
+      "note": "Ước tính đơn giản của phóng viên 뉴시스; script phải nói 추정."
+    },
+    {
+      "id": "f32",
+      "claim": "올해 9월 말까지 수입한 신선란은 13,324만 개, 이 중 미국산이 94.0%다",
+      "claim_vi": "Đến cuối 9/2026 nhập 133,24 triệu quả trứng tươi, 94% từ Mỹ",
+      "value": "13,324만",
+      "unit": "개",
+      "as_of": "2026-09",
+      "source": {
+        "outlet": "농림축산식품부",
+        "title": "10월 6일자 조선일보 브라질산 계란 기사에 대한 설명자료",
+        "url": "https://mafra.go.kr/bbs/home/793/579373/artclView.do",
+        "published": "2026-10-06",
+        "quote": "2026년 9월 말까지 신선란 13,324만개를 미국(94.0%), 태국(2.8%), 브라질(2.3%), 덴마크(0.9%) 등에서 수입하였습니다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f33",
+      "claim": "전 국민 하루 계란 소비량은 5000만개 정도다",
+      "claim_vi": "Cả nước ăn khoảng 50 triệu quả trứng mỗi ngày",
+      "value": "5000만",
+      "unit": "개",
+      "as_of": "2026-06",
+      "source": {
+        "outlet": "조선일보(다음)",
+        "title": "[동서남북] 계란은 왜 날이 갈수록 비싸지는가",
+        "url": "https://v.daum.net/v/20260625234051034",
+        "published": "2026-06-25",
+        "quote": "그래 봤자 올해 총 수입량이 3000만개 정도여서, 전 국민 하루 소비량(5000만개)에도 못 미친다."
+      },
+      "confidence": "high",
+      "note": "Lúc đó (6/2026) nhập mới ~30 triệu; đến 9/2026 đã 133 triệu (f32)."
+    },
+    {
+      "source": {
+        "outlet": "농림축산식품부",
+        "title": "10월 6일자 조선일보 브라질산 계란 기사에 대한 설명자료",
+        "url": "https://mafra.go.kr/bbs/home/793/579373/artclView.do",
+        "published": "2026-10-06"
+      },
+      "as_of": "2026-09",
+      "id": "f34",
+      "claim": "9개월 동안 수입한 계란은 하루 소비량으로 치면 사흘치에도 못 미친다 (약 2.66일치)",
+      "claim_vi": "Lượng nhập 9 tháng chỉ bằng ~2,66 ngày tiêu thụ cả nước",
+      "value": "2.66",
+      "unit": "일",
+      "derived": {
+        "from": [
+          "f32",
+          "f33"
+        ],
+        "calc": "13324/5000"
+      },
+      "confidence": "high",
+      "note": "Chia cho tiêu thụ/ngày (f33, 5.000만). Nếu chia cho sản lượng/ngày (f02, 5.059만) thì ~2,63 ngày; kết luận \"chưa tới 3 ngày\" không đổi."
+    },
+    {
+      "id": "f35",
+      "claim": "이마트 수입 신선란 30구는 5천890원에서 4천980원으로 내렸다",
+      "claim_vi": "Trứng nhập ở Emart giảm từ 5.890 xuống 4.980 won/30 quả",
+      "value": "4천980",
+      "unit": "원",
+      "as_of": "2026-07",
+      "source": {
+        "outlet": "연합뉴스(다음)",
+        "title": "이마트서 16일부터 수입 신선란 30구 5천890원→4천980원 인하(종합)",
+        "url": "https://v.daum.net/v/20260713184349220",
+        "published": "2026-07-13",
+        "quote": "오는 16일부터 전국 이마트에서 수입 신선란 30구 기준의 가격이 기존 5천890원에서 4천980원으로 내려간다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f36",
+      "claim": "정부는 수입란을 유통업체에 개당 약 131원(정부 설명자료 기준)에 공급했다",
+      "claim_vi": "Theo giải trình của Bộ, giá cấp trứng nhập cho nhà bán lẻ trung bình ~131 won (suy ra là mỗi quả)",
+      "value": "131",
+      "unit": "원",
+      "as_of": "2026-10",
+      "source": {
+        "outlet": "농림축산식품부",
+        "title": "10월 11일자 중앙일보 등 브라질산 계란 수입 관련 설명자료",
+        "url": "https://www.mafra.go.kr/bbs/home/793/579399/artclView.do",
+        "published": "2026-10-11",
+        "quote": "정부는 수입한 신선란을 수입국 구분 없이 동일한 가격으로 국내 유통업체에 공급하였으며, 전체기간 평균 공급가격은 약 131원입니다."
+      },
+      "confidence": "medium",
+      "note": "Nguồn chỉ ghi \"약 131원\", không ghi đơn vị; \"mỗi quả\" là suy luận từ ngữ cảnh. Trên màn hình ghi \"개당 약 131원 (정부 설명자료 기준)\"."
+    },
+    {
+      "id": "f37",
+      "claim": "2026년 1~8월 평균 소비자가격은 7,139원으로 전년보다 5.1% 올랐다 (AI 대란 때는 39.4%)",
+      "claim_vi": "Giá lẻ trung bình 1-8/2026 là 7.139 won, +5,1% (năm 2021: +39,4%)",
+      "value": "7,139",
+      "unit": "원",
+      "as_of": "2026",
+      "source": {
+        "outlet": "농림축산식품부",
+        "title": "10월 6일자 조선일보 브라질산 계란 기사에 대한 설명자료",
+        "url": "https://mafra.go.kr/bbs/home/793/579373/artclView.do",
+        "published": "2026-10-06",
+        "quote": "평균소비자가격(1～8월): (‘21/’20년) 7,318원/5,251(39.4%↑) → (‘26/’25년) 7,139원/6,792(5.1%↑)"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f38",
+      "claim": "2026년 1월 미국 계란 도매가는 한 다스에 약 0.45달러 수준까지 내려갔다 (도매가 기준)",
+      "claim_vi": "Tháng 1/2026 giá BÁN BUÔN trứng ở Mỹ xuống khoảng 0,45 USD/tá",
+      "value": "0.45",
+      "unit": "달러",
+      "as_of": "2026-01",
+      "source": {
+        "outlet": "Trading Economics",
+        "title": "US Egg Prices Hit Their Lowest Since 2019",
+        "url": "https://tradingeconomics.com/commodity/eggs-us/news/515638",
+        "published": "2026-01-13",
+        "quote": "US egg prices fell to around $0.45 per dozen, sliding to their lowest levels since 2019"
+      },
+      "confidence": "medium",
+      "note": "Giá BÁN BUÔN Mỹ tháng 1/2026, không phải đáy (có lúc ~0,33 USD quanh 13/1); giá lẻ Mỹ ~2,58 USD/tá (Bloomberg). Không gọi là \"đáy\", không so với giá lẻ Hàn. Trading Economics trả 403 khi fetch trực tiếp; nội dung xác nhận qua kết quả tìm kiếm."
+    },
+    {
+      "id": "f39",
+      "claim": "미국은 AI로 산란계 70 million 마리를 잃은 뒤 1월까지 309 million 마리로 늘렸다",
+      "claim_vi": "Mỹ mất 70 triệu gà rồi tăng đàn lên 309 triệu con",
+      "value": "309",
+      "unit": "million",
+      "as_of": "2026-01",
+      "source": {
+        "outlet": "Trading Economics",
+        "title": "US Egg Prices Hit Their Lowest Since 2019",
+        "url": "https://tradingeconomics.com/commodity/eggs-us/news/515638",
+        "published": "2026-01-13",
+        "quote": "Following avian flu outbreaks in 2024 and 2025 that decimated 70 million hens, producers overcompensated by expanding layer inventories to 309 million by January."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f40",
+      "claim": "산란계 수익률은 2021년 37.9%, 2024년 17.0%였다",
+      "claim_vi": "Tỷ suất lợi nhuận nuôi gà đẻ: 37,9% (2021), 17,0% (2024)",
+      "value": "17.0",
+      "unit": "%",
+      "as_of": "2024",
+      "source": {
+        "outlet": "뉴시스",
+        "title": "계란값 왜 올랐나…AI 여파에 공급 감소, 담합 논란까지",
+        "url": "https://www.newsis.com/view/NISX20260206_0003506121",
+        "published": "2026-02-07",
+        "quote": "연도별로는 2020년 8.3%, 2021년 37.9%, 2022년 15.5%, 2023년 10.6%, 2024년 17.0% 순이다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f41",
+      "claim": "동물복지란 점유율은 2022년 1월 4.4%에서 지난해 12월 13.8%로 세 배가 됐다",
+      "claim_vi": "Thị phần trứng phúc lợi động vật từ 4,4% (1/2022) lên 13,8% (12/2025)",
+      "value": "13.8",
+      "unit": "%",
+      "as_of": "2025-12",
+      "source": {
+        "outlet": "SBS Biz",
+        "title": "산란계 사육 2% 늘어…계란 가격 떨어질까",
+        "url": "https://biz.sbs.co.kr/amp/article/20000350558",
+        "published": "2026-12-03",
+        "quote": "한국농촌경제연구원에 따르면 산란계에서 동물복지란 점유율은 2022년 1월 4.4%에서 지난해 12월 13.8%까지 높아지면서 4년 새 세 배가 됐다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f42",
+      "claim": "난각번호 마지막 한 자리가 사육환경이다: 1번 방사, 2번 평사, 3번 개선 케이지, 4번 기존 케이지",
+      "claim_vi": "Mã 10 ký tự trên vỏ, số cuối = môi trường nuôi (1 thả tự do ... 4 lồng cũ)",
+      "value": "10",
+      "unit": "자리",
+      "as_of": "2026-10",
+      "source": {
+        "outlet": "매일신문",
+        "title": "계란 고를 때 원산지·난각번호 본다",
+        "url": "https://www.imaeil.com/page/view/2026100212144812547",
+        "published": "2026-10-04",
+        "quote": "앞 네 자리는 산란일자, 이어지는 다섯 자리는 생산자 고유번호, 마지막 한 자리는 닭의 사육환경을 나타낸다. 1번은 방사사육, 2번은 평사사육, 3번은 개선된 케이지, 4번은 기존 케이지 사육이다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f43",
+      "claim": "대한산란계협회 관계자는 난각번호 3~4번 달걀을 사도 영양 면에서는 문제가 없다고 말했다",
+      "claim_vi": "Một cán bộ Hiệp hội gà đẻ Hàn Quốc (phía nhà sản xuất) nói mua trứng mã 3-4 vẫn không thua về dinh dưỡng",
+      "value": "4",
+      "unit": "번",
+      "as_of": "2025-12",
+      "source": {
+        "outlet": "이투데이",
+        "title": "삶은 계란?...'닭의 삶' 따지는 소비자들 [에그리씽]",
+        "url": "https://www.etoday.co.kr/news/view/2536944",
+        "published": "2025-12-18",
+        "quote": "경제적인 부분을 더 고려한다면 상대적으로 저렴한 난각번호 3~4번 달걀을 사더라도 영양 등의 측면에서 문제는 없다"
+      },
+      "confidence": "medium",
+      "note": "Người nói là cán bộ giấu tên của 대한산란계협회 (hiệp hội nhà sản xuất, chính là đối tượng nghi cartel ở f26-f28), không phải cơ quan dinh dưỡng trung lập. Kịch bản phải nêu rõ người nói."
+    },
+    {
+      "id": "f44",
+      "claim": "수입란을 먹어본 소비자는 국산 4번 계란과 맛 차이가 없었다고 말했다",
+      "claim_vi": "Người đã ăn trứng nhập nói vị không khác trứng nội mã 4",
+      "value": "4",
+      "unit": "번",
+      "as_of": "2026-10",
+      "source": {
+        "outlet": "매일신문",
+        "title": "계란 고를 때 원산지·난각번호 본다",
+        "url": "https://www.imaeil.com/page/view/2026100212144812547",
+        "published": "2026-10-04",
+        "quote": "맛이 국산 사육환경번호 4번 계란과 차이가 없었다"
+      },
+      "confidence": "medium",
+      "note": "Một ý kiến người tiêu dùng."
+    },
+    {
+      "id": "f45",
+      "claim": "10구 상품은 30구보다 포장·물류비가 더 들어 개당 가격이 더 비싸다",
+      "claim_vi": "Hộp 10 quả đắt hơn/quả so với vỉ 30 vì bao bì, vận chuyển",
+      "value": "30",
+      "unit": "구",
+      "as_of": "2026-07",
+      "source": {
+        "outlet": "농림축산식품부",
+        "title": "7월 1일자 세계일보 계란 한판 1만원 기사에 대한 설명자료",
+        "url": "https://mafra.go.kr/bbs/home/793/578316/artclView.do",
+        "published": "2026-07-01",
+        "quote": "또한, 10구 상품은 30구 상품보다 포장재, 포장 작업, 물류 비용 등이 추가되어 통상적으로 개당 판매가격이 더 높게 형성됩니다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f46",
+      "claim": "달걀은 산 뒤 바로 4℃ 이하에서 냉장 보관하라고 농촌진흥청은 권고한다",
+      "claim_vi": "Mua về cất ngay ngăn mát dưới 4 độ C",
+      "value": "4",
+      "unit": "℃",
+      "as_of": "2026-10",
+      "source": {
+        "outlet": "매일신문",
+        "title": "계란 고를 때 원산지·난각번호 본다",
+        "url": "https://www.imaeil.com/page/view/2026100212144812547",
+        "published": "2026-10-04",
+        "quote": "농촌진흥청도 달걀을 구입한 뒤 즉시 4℃ 이하에서 냉장 보관할 것을 권고하고 있다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f47",
+      "claim": "계란 10개 평균 소비자가격은 3902원으로 1년 전보다 21.1% 올랐다",
+      "claim_vi": "Tháng 3 hộp 10 quả 3.902 won, +21,1% — tăng nhanh hơn vỉ 30",
+      "value": "21.1",
+      "unit": "%",
+      "as_of": "2026-03",
+      "source": {
+        "outlet": "쿠키뉴스",
+        "title": "계란값 한판 다시 7000원대…산란계 1000만마리 살처분 여파",
+        "url": "https://www.kukinews.com/article/view/kuk202603130097",
+        "published": "2026-03-13",
+        "quote": "전날 기준 계란 10개 평균 소비자가격은 3902원으로 1년 전(3222원)보다 21.1% 올랐다."
+      },
+      "confidence": "high",
+      "note": "kukinews trả 403 khi fetch; số 3.902원/3.222원/+21,1% (특란 10개) được YTN, wikitree, SBS Biz đưa tin cùng ngày 13/3/2026."
+    },
+    {
+      "id": "f48",
+      "claim": "정부 할인 지원으로 계란 한 판당 1500원이 할인됐다",
+      "claim_vi": "Chính phủ trợ giá giảm 1.500 won/vỉ",
+      "value": "1500",
+      "unit": "원",
+      "as_of": "2026-06",
+      "source": {
+        "outlet": "경향신문",
+        "title": "계란 브라질산까지 2000만개 추가 수입",
+        "url": "https://www.khan.co.kr/article/202606050600071",
+        "published": "2026-06-05",
+        "quote": "이에 정부는 계란 한 판당 1500원을 할인하는 지원 정책을 다음 달 1일까지 연장한다."
+      },
+      "confidence": "high"
+    },
+    {
+      "source": {
+        "outlet": "파이낸셜뉴스",
+        "title": "계란 한 판 6000원대로 떨어졌는데…AI에 다시 오를라",
+        "url": "https://www.fnnews.com/news/202612050702463133",
+        "published": "2026-12-05"
+      },
+      "as_of": "2026-12-02",
+      "id": "f49",
+      "claim": "12월 계란 한 판 값이면 한 알에 약 230원이다",
+      "claim_vi": "Một quả trứng ~230 won theo giá tháng 12",
+      "value": "229.7",
+      "unit": "원",
+      "derived": {
+        "from": [
+          "f04"
+        ],
+        "calc": "6892/30"
+      },
+      "confidence": "high"
+    },
+    {
+      "source": {
+        "outlet": "쿠키뉴스",
+        "title": "계란값 한판 다시 7000원대…산란계 1000만마리 살처분 여파",
+        "url": "https://www.kukinews.com/article/view/kuk202603130097",
+        "published": "2026-03-13"
+      },
+      "as_of": "2026-03",
+      "id": "f50",
+      "claim": "10개들이로 사면 한 알 약 390원, 한 판으로 사면 약 230원",
+      "claim_vi": "Mua hộp 10 thì ~390 won/quả",
+      "value": "390.2",
+      "unit": "원",
+      "derived": {
+        "from": [
+          "f47"
+        ],
+        "calc": "3902/10"
+      },
+      "confidence": "high"
+    },
+    {
+      "source": {
+        "outlet": "파이낸셜뉴스(뉴시스)",
+        "title": "산란계 농장 AI, 작년보다 11일 빨랐다…계란값 하락 전망에 변수",
+        "url": "https://www.fnnews.com/news/202611091051376469",
+        "published": "2026-11-09"
+      },
+      "as_of": "2026-11-06",
+      "id": "f51",
+      "claim": "농장에서 나온 계란 한 판이 마트에 오기까지 약 46%가 더 붙는다",
+      "claim_vi": "Từ trại tới siêu thị giá tăng thêm ~46%",
+      "value": "45.94",
+      "unit": "%",
+      "derived": {
+        "from": [
+          "f05",
+          "f06"
+        ],
+        "calc": "(7354-5039)/5039*100"
+      },
+      "confidence": "high"
+    },
+    {
+      "source": {
+        "outlet": "파이낸셜뉴스(뉴시스)",
+        "title": "산란계 농장 AI, 작년보다 11일 빨랐다…계란값 하락 전망에 변수",
+        "url": "https://www.fnnews.com/news/202611091051376469",
+        "published": "2026-11-09"
+      },
+      "as_of": "2026-11",
+      "id": "f52",
+      "claim": "지난해 11월보다 한 판에 855원 더 비싸다",
+      "claim_vi": "Đắt hơn tháng 11 năm ngoái 855 won/vỉ",
+      "value": "855",
+      "unit": "원",
+      "derived": {
+        "from": [
+          "f06"
+        ],
+        "calc": "7354-6499"
+      },
+      "confidence": "high"
+    },
+    {
+      "source": {
+        "outlet": "파이낸셜뉴스(뉴시스)",
+        "title": "산란계 농장 AI, 작년보다 11일 빨랐다…계란값 하락 전망에 변수",
+        "url": "https://www.fnnews.com/news/202611091051376469",
+        "published": "2026-11-09"
+      },
+      "as_of": "2026-11-06",
+      "id": "f53",
+      "claim": "농장에서 나온 계란 한 판이 마트에 오면 한 알에 약 77원이 더 붙는다",
+      "claim_vi": "Mỗi quả tăng ~77 won từ trại đến kệ",
+      "value": "77.17",
+      "unit": "원",
+      "derived": {
+        "from": [
+          "f05",
+          "f06"
+        ],
+        "calc": "(7354-5039)/30"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f54",
+      "claim": "공정위에 따르면 산란계협회는 2023년 1월부터 2026년 1월까지 지역별 특별위원회를 통해 수시로 기준가격을 정해 회원 농가에 통지했다",
+      "claim_vi": "Theo KFTC, từ 1/2023 đến 1/2026 hiệp hội qua các ủy ban vùng thỉnh thoảng định giá chuẩn và thông báo cho hội viên",
+      "value": "2023",
+      "unit": "년",
+      "as_of": "2026-05",
+      "source": {
+        "outlet": "머니투데이",
+        "title": "\"가격 왜 올라?\" 알 수 없는 '에그플레이션'...'7000원 공식' 낳은 비밀은",
+        "url": "https://www.mt.co.kr/economy/2026/05/15/2026051419564464653",
+        "published": "2026-05-15",
+        "quote": "공정위에 따르면 산란계협회는 2023년 1월부터 2026년 1월까지 지역별 특별위원회를 통해 수시로 각 지역의 계란 중량별(왕란, 특란, 대란, 중란, 소란) 기준가격을 결정해 구성사업자들에 통지했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f55",
+      "claim": "산란계협회는 기준가격은 참고가격일 뿐 강제성이 없고, 지난해 기준가격 고시 중단 이후에도 계란값이 올랐다며 반발했다",
+      "claim_vi": "Hiệp hội phản bác: giá chuẩn chỉ để tham khảo, không bắt buộc; năm ngoái đã ngừng công bố mà giá vẫn tăng",
+      "value": "",
+      "unit": "",
+      "as_of": "2026-05",
+      "source": {
+        "outlet": "머니투데이",
+        "title": "\"가격 왜 올라?\" 알 수 없는 '에그플레이션'...'7000원 공식' 낳은 비밀은",
+        "url": "https://www.mt.co.kr/economy/2026/05/15/2026051419564464653",
+        "published": "2026-05-15",
+        "quote": "산란계협회는 반발했다. 기준가격은 참고가격일 뿐 강제성이 없어 담합이 성립할 수 없단 주장이다. 무엇보다 지난해 기준가격 고시 중단 이후에도 계란값이 사상 최고 수준으로 치솟았다며 담합 판단의 증거가 부족하단 입장이다."
+      },
+      "confidence": "high",
+      "note": "Lập trường của hiệp hội (bên bị phạt), phải nói là '협회는 ~라고 반박'."
+    },
+    {
+      "id": "f56",
+      "claim": "산란계협회는 기준가격 인상이 선별·세척·살균·포장 비용 상승 때문이라며 공정위 제재에 불복해 행정소송에 나설 방침이다",
+      "claim_vi": "Hiệp hội nói giá tăng do chi phí phân loại, rửa, đóng gói; sẽ kiện hành chính",
+      "value": "",
+      "unit": "",
+      "as_of": "2026-05",
+      "source": {
+        "outlet": "머니투데이",
+        "title": "\"가격 왜 올라?\" 알 수 없는 '에그플레이션'...'7000원 공식' 낳은 비밀은",
+        "url": "https://www.mt.co.kr/economy/2026/05/15/2026051419564464653",
+        "published": "2026-05-15",
+        "quote": "산란계협회는 정부가 계란 시장의 특수성을 지나치게 단순화했다고 반박한다. 기준가격 인상은 생산비 외 선별, 세척, 살균, 포장 비용 상승 등에 따른 결과라는 입장이다. 이에 공정위 제재에 불복해 행정소송에 나설 방침이다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f57",
+      "claim": "협회가 희망가격을 정해 회원 농가에 통지하던 방식은 더 이상 허용되지 않는다",
+      "claim_vi": "Cách hiệp hội định 'giá mong muốn' rồi báo cho hội viên nay không còn được phép",
+      "value": "",
+      "unit": "",
+      "as_of": "2026-05",
+      "source": {
+        "outlet": "머니투데이",
+        "title": "\"가격 왜 올라?\" 알 수 없는 '에그플레이션'...'7000원 공식' 낳은 비밀은",
+        "url": "https://www.mt.co.kr/economy/2026/05/15/2026051419564464653",
+        "published": "2026-05-15",
+        "quote": "대한산란계협회가 지역별 난가위원장과 협의해 희망가격을 정해 회원 농가에 통지하던 방식은 더 이상 허용되지 않는다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f58",
+      "claim": "농식품부는 협회 고시가격이 미래 희망가격인데도 실제 거래가격이 이에 수렴하는 구조가 됐다고 지적했다 (2020~2021년 AI 이후)",
+      "claim_vi": "Bộ NN nói giá giao dịch thực tế hội tụ về giá hiệp hội công bố (sau cúm 2020-2021)",
+      "value": "2021",
+      "unit": "년",
+      "as_of": "2026-05",
+      "source": {
+        "outlet": "머니투데이",
+        "title": "\"가격 왜 올라?\" 알 수 없는 '에그플레이션'...'7000원 공식' 낳은 비밀은",
+        "url": "https://www.mt.co.kr/economy/2026/05/15/2026051419564464653",
+        "published": "2026-05-15",
+        "quote": "판도가 달라진 건 2020~2021년 고병원성 AI 사태 이후다. 대규모 살처분으로 물량 확보 경쟁이 치열해졌고, 실제 거래가격이 협회 고시가격과 유사하게 형성되기 시작했다. 농식품부는 \"협회 고시가격이 현재 시세가 아닌 미래 희망가격인데도 실제 거래가격이 이에 수렴하는 구조가 됐다\"고 지적했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f59",
+      "claim": "농식품부는 산란계협회 가격정보 제공행위에 대한 공정위 제재와 최근 계란가격 상승은 별개 사안이라고 설명했다",
+      "claim_vi": "Bộ NN: lệnh phạt và việc giá trứng tăng gần đây là hai chuyện riêng",
+      "value": "",
+      "unit": "",
+      "as_of": "2026-06-09",
+      "source": {
+        "outlet": "농림축산식품부",
+        "title": "산란계협회의 가격정보 제공행위에 대한 공정위 제재와 최근 계란가격 상승은 별개 사안임",
+        "url": "https://www.mafra.go.kr/bbs/home/793/578139/artclView.do",
+        "published": "2026-06-09",
+        "quote": "산란계협회의 가격정보 제공행위에 대한 공정위 제재와 최근 계란가격 상승은 별개 사안임"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f60",
+      "claim": "3월 12일 특란 한 판(30개) 평균 소비자가격은 7045원이었다",
+      "claim_vi": "Ngày 12/3 giá lẻ bình quân một vỉ 30 quả loại to là 7.045 won",
+      "value": "7045",
+      "unit": "원",
+      "as_of": "2026-03-12",
+      "source": {
+        "outlet": "쿠키뉴스",
+        "title": "계란값 한판 다시 7000원대…산란계 1000만마리 살처분 여파",
+        "url": "https://www.kukinews.com/article/view/kuk202603130097",
+        "published": "2026-03-13",
+        "quote": "13일 축산물품질평가원 축산유통정보에 따르면 전날 기준 계란 특란 한 판(30개) 평균 소비자가격은 7045원으로 집계됐다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f61",
+      "claim": "같은 날 한 판으로 사면 한 알에 약 235원이었다",
+      "claim_vi": "Cùng ngày mua vỉ 30 thì ~235 won/quả",
+      "value": "234.8",
+      "unit": "원",
+      "as_of": "2026-03-12",
+      "source": {
+        "outlet": "쿠키뉴스",
+        "title": "계란값 한판 다시 7000원대…산란계 1000만마리 살처분 여파",
+        "url": "https://www.kukinews.com/article/view/kuk202603130097",
+        "published": "2026-03-13",
+        "quote": "13일 축산물품질평가원 축산유통정보에 따르면 전날 기준 계란 특란 한 판(30개) 평균 소비자가격은 7045원으로 집계됐다."
+      },
+      "derived": {
+        "from": [
+          "f60"
+        ],
+        "calc": "7045/30"
+      },
+      "confidence": "high"
+    }
+  ],
+  "controversies": [
+    {
+      "topic": "유통 마진·담합 의혹",
+      "what_viewers_believe": "농장 값은 내렸는데 마트 값만 그대로다, 중간에서 다 떼먹는다 / 협회가 담합했다",
+      "fact_ids": [
+        "f05",
+        "f06",
+        "f07",
+        "f26",
+        "f27",
+        "f28",
+        "f31",
+        "f54",
+        "f55",
+        "f56",
+        "f57",
+        "f58",
+        "f59"
+      ],
+      "handle": "Nói ở đoạn nhân tố 3: công nhận chênh lệch 2.315 won/vỉ (giá trại vs giá lẻ cùng tuần), nêu phán quyết 공정위 + số phạt, nhưng FAIR: hiệp hội phản bác (đã ngừng công bố giá mà giá vẫn tăng), con số 6.066 tỷ là 추정."
+    },
+    {
+      "topic": "수입 계란 안전·신선도",
+      "what_viewers_believe": "비행기 타고 온 미국산·태국산은 불안하다, 냄새난다, 국산만 먹겠다",
+      "fact_ids": [
+        "f32",
+        "f35",
+        "f44"
+      ],
+      "handle": "1-2 câu: trứng nhập qua kiểm dịch, người đã ăn nói vị không khác trứng mã 4; người xem tự chọn."
+    },
+    {
+      "topic": "세금으로 수입란 값 메우기",
+      "what_viewers_believe": "정부가 혈세로 비싼 브라질 계란을 사다 싸게 판다 (조선일보 '한 판 3만9000원 수입' 보도)",
+      "fact_ids": [
+        "f36",
+        "f37",
+        "f34"
+      ],
+      "handle": "Nêu ngắn: chính phủ nói giá cấp bình quân ~131 won/quả, giá 2026 chỉ +5,1% so với +39,4% năm 2021; nhưng lượng nhập 9 tháng chỉ bằng chưa tới 3 ngày sản lượng -> nhập không thể kéo giá xuống."
+    },
+    {
+      "topic": "동물복지 규제 탓",
+      "what_viewers_believe": "닭장 넓히라는 규제 때문에 계란값이 오른다 / 동물복지는 사치",
+      "fact_ids": [
+        "f12",
+        "f19",
+        "f22",
+        "f23",
+        "f25"
+      ],
+      "handle": "Giải thích nguồn gốc luật (vụ trứng thuốc trừ sâu 2017 - người 60+ nhớ), luật chưa áp cho trại cũ (hoãn 9/2027) nên CHƯA phải nguyên nhân chính của giá 2026; rủi ro là năm 2027."
+    }
+  ],
+  "seasonal_hook": "Tháng 12-1 là cao điểm cúm gia cầm (đến 27/11 đã 11 ổ, sớm hơn năm ngoái 11 ngày) và mùa làm bánh/tết: tin 'trứng lại tăng' sắp lên báo; giá 2/12 đang ở 6.892 won - đúng lúc để giải thích vì sao không giảm hơn."
+}

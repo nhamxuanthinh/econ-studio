@@ -1,0 +1,1942 @@
+{
+ "format": "single",
+ "coined_term": "계단값",
+ "characters": [
+  {
+   "id": "malsoon",
+   "name": "김말순 할머니",
+   "fictional": true,
+   "age": 72,
+   "look": "đồ vẽ: bà cụ Hàn 72 tuổi ở Suwon, tóc bạc cắt ngắn uốn nhẹ, áo len cardigan màu vàng mù tạt, áo trong cổ tròn màu kem, quần vải nâu, tay xách giỏ đi chợ đan nhựa màu xanh lá"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s01",
+   "kind": "hook",
+   "chapter": "닭은 늘었는데 그대로인 한 판",
+   "lines": [
+    {
+     "id": "s01-01",
+     "text": "마트 냉장고 앞, 계란 한 판을 집으면 6,892원이 찍힙니다.",
+     "tts": "마트 냉장고 앞, 계란 한 판을 집으면 육천팔백구십이 원이 찍힙니다.",
+     "vi": "Trước tủ lạnh siêu thị, cầm một vỉ trứng lên là thấy giá 6.892 won.",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s01-02",
+     "text": "서른 알 담긴 종이 판이 손에 묵직하죠.",
+     "vi": "Vỉ giấy ba mươi quả nặng trĩu trên tay.",
+     "facts": []
+    },
+    {
+     "id": "s01-03",
+     "text": "여러분도 한 번쯤 들었다 놓으신 적 있으실 겁니다.",
+     "vi": "Hẳn quý vị cũng từng cầm lên rồi đặt xuống.",
+     "facts": []
+    },
+    {
+     "id": "s01-04",
+     "text": "그런데 요즘 알 낳는 닭은 평년보다 열에 하나쯤 더 많을 걸로 봅니다.",
+     "vi": "Thế mà gà đẻ dạo này được dự báo nhiều hơn năm thường khoảng một phần mười.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s01-05",
+     "text": "농장에서 받는 값은 작년보다 오히려 내렸고요.",
+     "vi": "Giá tại trại còn thấp hơn năm ngoái.",
+     "facts": [
+      "f03"
+     ]
+    },
+    {
+     "id": "s01-06",
+     "text": "그런데 마트 한 판 값은 작년 12월과 겨우 12원 차이입니다.",
+     "tts": "그런데 마트 한 판 값은 작년 십이 월과 겨우 십이 원 차이입니다.",
+     "vi": "Vậy mà giá một vỉ ở siêu thị chỉ chênh 12 won so với tháng 12 năm ngoái.",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s01-07",
+     "text": "닭은 늘었는데, 대체 왜 한 판 값은 안 내려오는 걸까요?",
+     "vi": "Gà nhiều lên, vậy rốt cuộc vì sao giá một vỉ không xuống?",
+     "facts": []
+    },
+    {
+     "id": "s01-08",
+     "text": "장바구니 든 어르신들이 이런 말씀을 하십니다.",
+     "vi": "Các cụ xách giỏ đi chợ hay nói thế này.",
+     "facts": []
+    },
+    {
+     "id": "s01-09",
+     "text": "\"닭이 그렇게 많다면서, 계란값은 왜 그대로예요?\"",
+     "vi": "\"Bảo gà nhiều lắm, sao giá trứng vẫn y nguyên?\"",
+     "facts": []
+    },
+    {
+     "id": "s01-10",
+     "text": "그럼 중간 상인이 다 떼먹어서일까요?",
+     "vi": "Vậy là do thương lái ăn hết phần chênh?",
+     "facts": []
+    },
+    {
+     "id": "s01-11",
+     "text": "그렇게만 보기는 어렵습니다.",
+     "vi": "Không thể chỉ nhìn như vậy.",
+     "facts": []
+    },
+    {
+     "id": "s01-12",
+     "text": "흔히들 조류독감 탓이라고 하시죠.",
+     "vi": "Người ta hay đổ cho cúm gia cầm.",
+     "facts": []
+    },
+    {
+     "id": "s01-13",
+     "text": "맞는 말이에요. 그런데 절반만 맞습니다.",
+     "vi": "Đúng. Nhưng chỉ đúng một nửa.",
+     "facts": []
+    },
+    {
+     "id": "s01-14",
+     "text": "남은 절반은 값이 정해지는 방식과 닭장 크기에 숨어 있어요.",
+     "vi": "Nửa còn lại nằm ở cách định giá và kích thước chuồng gà.",
+     "facts": []
+    },
+    {
+     "id": "s01-15",
+     "text": "계란값이 한번 오르면 왜 계단처럼 버티는지,",
+     "vi": "Vì sao giá trứng đã lên là trụ lại như bậc thang,",
+     "facts": []
+    },
+    {
+     "id": "s01-16",
+     "text": "내년 9월 닭장에 무슨 일이 생기는지,",
+     "tts": "내년 구 월 닭장에 무슨 일이 생기는지,",
+     "vi": "Tháng 9 năm sau chuồng gà sẽ xảy ra chuyện gì,",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s01-17",
+     "text": "그리고 60년 넘게 계란값을 누가 불러 왔는지까지 짚어보겠습니다.",
+     "tts": "그리고 육십 년 넘게 계란값을 누가 불러 왔는지까지 짚어보겠습니다.",
+     "vi": "Và ai đã 'hô' giá trứng suốt hơn 60 năm, hôm nay ta lần lượt xem.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s01-18",
+     "text": "끝에선 댁의 계란 껍데기, 숫자 딱 하나만 보고 고르는 법도 알려 드릴게요.",
+     "vi": "Cuối video, tôi chỉ cách chọn trứng chỉ bằng một con số trên vỏ trứng nhà quý vị.",
+     "facts": []
+    },
+    {
+     "id": "s01-19",
+     "text": "양은 도시락 밥 위에 계란 프라이 하나 얹어 주던 아침, 기억하시죠?",
+     "vi": "Những buổi sáng đặt một quả trứng ốp la lên cơm trong hộp cơm nhôm, quý vị còn nhớ chứ?",
+     "facts": []
+    },
+    {
+     "id": "s01-20",
+     "text": "그 계란이 지금 어디쯤 와 있는지, 같이 보시죠.",
+     "vi": "Quả trứng ấy giờ đang ở đâu, cùng xem nhé.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "context",
+   "chapter": "이상한 일 세 가지",
+   "lines": [
+    {
+     "id": "s02-01",
+     "text": "먼저 이상한 일 세 가지부터 보시죠.",
+     "vi": "Trước hết hãy xem ba chuyện lạ.",
+     "facts": []
+    },
+    {
+     "id": "s02-02",
+     "text": "첫 번째, 닭이 넘칩니다.",
+     "vi": "Thứ nhất: gà nhiều dư.",
+     "facts": []
+    },
+    {
+     "id": "s02-03",
+     "text": "11월 알 낳는 닭은 평년 7,654만 마리보다 많을 걸로 예상됩니다.",
+     "tts": "십일 월 알 낳는 닭은 평년 칠천육백오십사만 마리보다 많을 걸로 예상됩니다.",
+     "vi": "Tháng 11 số gà đẻ dự kiến nhiều hơn mức năm thường 76,54 triệu con.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s02-04",
+     "text": "평년보다 9.8%, 작년보다도 4.1% 많아요.",
+     "tts": "평년보다 구 점 팔 퍼센트, 작년보다도 사 점 일 퍼센트 많아요.",
+     "vi": "Nhiều hơn năm thường 9,8%, hơn cả năm ngoái 4,1%.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s02-05",
+     "text": "하루에 낳는 계란도 약 5,059만 개로 예상돼요.",
+     "tts": "하루에 낳는 계란도 약 오천오십구만 개로 예상돼요.",
+     "vi": "Trứng đẻ mỗi ngày dự kiến khoảng 50,59 triệu quả.",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s02-06",
+     "text": "작년 같은 달보다 2.3% 늘어난 양이에요.",
+     "tts": "작년 같은 달보다 이 점 삼 퍼센트 늘어난 양이에요.",
+     "vi": "Tăng 2,3% so với cùng tháng năm ngoái.",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s02-07",
+     "text": "두 번째, 농장 값은 내렸습니다.",
+     "vi": "Thứ hai: giá tại trại đã giảm.",
+     "facts": []
+    },
+    {
+     "id": "s02-08",
+     "text": "11월 하순, 농장에서 넘기는 특란 열 개 값은 1,652원이었어요.",
+     "tts": "십일 월 하순, 농장에서 넘기는 특란 열 개 값은 천육백오십이 원이었어요.",
+     "vi": "Cuối tháng 11, giá tại trại 10 quả trứng loại to là 1.652 won.",
+     "facts": [
+      "f03"
+     ]
+    },
+    {
+     "id": "s02-09",
+     "text": "1년 전 1,740원보다 5.1% 낮습니다.",
+     "tts": "일 년 전 천칠백사십 원보다 오 점 일 퍼센트 낮습니다.",
+     "vi": "Thấp hơn 5,1% so với 1.740 won một năm trước.",
+     "facts": [
+      "f03"
+     ]
+    },
+    {
+     "id": "s02-10",
+     "text": "세 번째, 그런데 마트 값은 버팁니다.",
+     "vi": "Thứ ba: thế mà giá siêu thị vẫn trụ.",
+     "facts": []
+    },
+    {
+     "id": "s02-11",
+     "text": "11월 5일, 마트 한 판 값은 7,354원까지 올랐어요.",
+     "tts": "십일 월 오 일, 마트 한 판 값은 칠천삼백오십사 원까지 올랐어요.",
+     "vi": "Ngày 5/11, giá một vỉ ở siêu thị lên tới 7.354 won.",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s02-12",
+     "text": "작년 11월 평균 6,499원보다 13.2% 비쌌죠.",
+     "tts": "작년 십일 월 평균 육천사백구십구 원보다 십삼 점 이 퍼센트 비쌌죠.",
+     "vi": "Đắt hơn 13,2% so với mức trung bình 6.499 won của tháng 11 năm ngoái.",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s02-13",
+     "text": "한 판에 855원을 더 낸 셈입니다.",
+     "tts": "한 판에 팔백오십오 원을 더 낸 셈입니다.",
+     "vi": "Tức là mỗi vỉ trả thêm 855 won.",
+     "facts": [
+      "f52"
+     ]
+    },
+    {
+     "id": "s02-14",
+     "text": "지금은 조금 내려 6,892원이지만, 작년 이맘때와 거의 같아요.",
+     "tts": "지금은 조금 내려 육천팔백구십이 원이지만, 작년 이맘때와 거의 같아요.",
+     "vi": "Giờ đã giảm chút còn 6.892 won, nhưng gần như bằng giờ này năm ngoái.",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s02-15",
+     "text": "닭은 늘고, 농장 값은 내렸는데, 마트 값만 제자리입니다.",
+     "vi": "Gà tăng, giá trại giảm, chỉ giá siêu thị đứng yên.",
+     "facts": []
+    },
+    {
+     "id": "s02-16",
+     "text": "시간을 조금 더 거슬러 볼까요.",
+     "vi": "Thử lùi thời gian thêm một chút.",
+     "facts": []
+    },
+    {
+     "id": "s02-17",
+     "text": "2020년 6월, 계란 한 판은 5,145원이었습니다.",
+     "tts": "이천이십 년 유월, 계란 한 판은 오천백사십오 원이었습니다.",
+     "vi": "Tháng 6/2020, một vỉ trứng là 5.145 won.",
+     "facts": [
+      "f08"
+     ]
+    },
+    {
+     "id": "s02-18",
+     "text": "1년 뒤엔 7,535원, 46.5%가 뛰었죠.",
+     "tts": "일 년 뒤엔 칠천오백삼십오 원, 사십육 점 오 퍼센트가 뛰었죠.",
+     "vi": "Một năm sau là 7.535 won, tăng vọt 46,5%.",
+     "facts": [
+      "f08"
+     ]
+    },
+    {
+     "id": "s02-19",
+     "text": "그리고 올해 1월부터 8월까지 평균은 7,139원이었어요.",
+     "tts": "그리고 올해 일 월부터 팔 월까지 평균은 칠천백삼십구 원이었어요.",
+     "vi": "Và trung bình từ tháng 1 đến tháng 8 năm nay là 7.139 won.",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s02-20",
+     "text": "작년 같은 기간 6,792원보다도 높습니다.",
+     "tts": "작년 같은 기간 육천칠백구십이 원보다도 높습니다.",
+     "vi": "Còn cao hơn 6.792 won cùng kỳ năm ngoái.",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s02-21",
+     "text": "한번 올라선 값이, 좀처럼 예전으로 돌아가지 않는 거죠.",
+     "vi": "Giá đã lên một nấc thì khó quay về như cũ.",
+     "facts": []
+    },
+    {
+     "id": "s02-22",
+     "text": "하루에 거의 한 알씩 먹는 계란이라, 몇백 원만 올라도 장바구니가 금방 무거워지죠.",
+     "vi": "Trứng gần như ngày nào cũng ăn một quả, nên chỉ tăng vài trăm won là giỏ đi chợ nặng ngay.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "character",
+   "chapter": "말순 할머니의 열 개들이",
+   "lines": [
+    {
+     "id": "s03-01",
+     "text": "이쯤에서 한 분을 소개해 드릴게요.",
+     "vi": "Đến đây xin giới thiệu một người.",
+     "facts": []
+    },
+    {
+     "id": "s03-02",
+     "text": "경기도 수원에 사는 일흔두 살 김말순 할머니입니다.",
+     "vi": "Bà Kim Mal-soon, 72 tuổi, sống ở Suwon, Gyeonggi.",
+     "facts": []
+    },
+    {
+     "id": "s03-03",
+     "text": "여러 사례를 모아 만든 가상의 인물입니다.",
+     "vi": "Đây là nhân vật hư cấu, ghép từ nhiều trường hợp.",
+     "facts": []
+    },
+    {
+     "id": "s03-04",
+     "text": "말순 할머니는 계란이 귀하던 시절을 기억합니다.",
+     "vi": "Bà Mal-soon nhớ thời trứng còn quý.",
+     "facts": []
+    },
+    {
+     "id": "s03-05",
+     "text": "소풍날이면 어머니가 삶은 계란 두 알을 싸 주셨대요.",
+     "vi": "Ngày đi dã ngoại, mẹ bà gói cho hai quả trứng luộc.",
+     "facts": []
+    },
+    {
+     "id": "s03-06",
+     "text": "껍데기를 톡 깨면 하얀 김이 확 올라왔죠.",
+     "vi": "Gõ nhẹ vỏ là hơi nóng trắng bốc lên.",
+     "facts": []
+    },
+    {
+     "id": "s03-07",
+     "text": "굵은 소금에 콕 찍어 먹던 그 맛, 지금도 생생하답니다.",
+     "vi": "Vị chấm muối hột ấy đến giờ bà vẫn nhớ rõ.",
+     "facts": []
+    },
+    {
+     "id": "s03-08",
+     "text": "자식 셋을 키울 땐 계란을 판으로 들여놓았어요.",
+     "vi": "Hồi nuôi ba đứa con, bà mua trứng theo vỉ.",
+     "facts": []
+    },
+    {
+     "id": "s03-09",
+     "text": "아침마다 도시락 밥 위에 계란 프라이를 얹었으니까요.",
+     "vi": "Vì sáng nào cũng đặt trứng ốp la lên hộp cơm.",
+     "facts": []
+    },
+    {
+     "id": "s03-10",
+     "text": "한 판이 사흘이면 바닥났대요.",
+     "vi": "Một vỉ chừng ba hôm là hết.",
+     "facts": []
+    },
+    {
+     "id": "s03-11",
+     "text": "지금은 혼자 사십니다.",
+     "vi": "Giờ bà sống một mình.",
+     "facts": []
+    },
+    {
+     "id": "s03-12",
+     "text": "한 판을 사면 다 먹기 전에 상할까 걱정이죠.",
+     "vi": "Mua một vỉ thì sợ chưa ăn hết đã hỏng.",
+     "facts": []
+    },
+    {
+     "id": "s03-13",
+     "text": "그래서 몇 해 전부터는 열 개들이 한 상자를 집었습니다.",
+     "vi": "Nên mấy năm nay bà chọn hộp mười quả.",
+     "facts": []
+    },
+    {
+     "id": "s03-14",
+     "text": "그런데 올봄, 그 상자 값을 보고 깜짝 놀라셨대요.",
+     "vi": "Nhưng mùa xuân này, nhìn giá hộp ấy bà giật mình.",
+     "facts": []
+    },
+    {
+     "id": "s03-15",
+     "text": "3월 기준 계란 열 개 평균 값은 3,902원이었습니다.",
+     "tts": "삼 월 기준 계란 열 개 평균 값은 삼천구백이 원이었습니다.",
+     "vi": "Tháng 3, giá trung bình 10 quả trứng là 3.902 won.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s03-16",
+     "text": "1년 전 3,222원보다 21.1%나 올랐어요.",
+     "tts": "일 년 전 삼천이백이십이 원보다 이십일 점 일 퍼센트나 올랐어요.",
+     "vi": "Tăng tới 21,1% so với 3.222 won một năm trước.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s03-17",
+     "text": "한 알로 치면 약 390원입니다.",
+     "tts": "한 알로 치면 약 삼백구십 원입니다.",
+     "vi": "Tính ra mỗi quả khoảng 390 won.",
+     "facts": [
+      "f50"
+     ]
+    },
+    {
+     "id": "s03-18",
+     "text": "할머니는 그날 저녁 뉴스를 보다가 고개를 갸웃했습니다.",
+     "vi": "Tối hôm ấy xem thời sự, bà nghiêng đầu khó hiểu.",
+     "facts": []
+    },
+    {
+     "id": "s03-19",
+     "text": "닭이 늘어서 계란이 넉넉하다는 소식이었거든요.",
+     "vi": "Vì tin bảo gà nhiều lên, trứng dồi dào.",
+     "facts": []
+    },
+    {
+     "id": "s03-20",
+     "text": "할머니가 전화로 손녀에게 물었대요.",
+     "vi": "Bà gọi điện hỏi cháu gái.",
+     "facts": []
+    },
+    {
+     "id": "s03-21",
+     "text": "\"닭이 늘었다는데, 계란은 왜 이렇게 비싸니?\"",
+     "vi": "\"Gà nhiều lên mà sao trứng đắt thế này?\"",
+     "facts": []
+    },
+    {
+     "id": "s03-22",
+     "text": "대학 다니는 손녀도 선뜻 대답을 못 했답니다.",
+     "vi": "Cháu gái học đại học cũng không trả lời ngay được.",
+     "facts": []
+    },
+    {
+     "id": "s03-23",
+     "text": "오늘은 말순 할머니의 이 질문에 차근차근 답해 보겠습니다.",
+     "vi": "Hôm nay ta sẽ trả lời từng bước câu hỏi của bà Mal-soon.",
+     "facts": []
+    },
+    {
+     "id": "s03-24",
+     "text": "할머니가 마지막에 어떤 계란을 고르셨는지는, 끝에서 말씀드릴게요.",
+     "vi": "Cuối cùng bà chọn trứng gì, tôi sẽ kể ở cuối video.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "term",
+   "chapter": "계단값",
+   "lines": [
+    {
+     "id": "s04-01",
+     "text": "여기서 꼭 짚을 게 하나 있습니다.",
+     "vi": "Ở đây có một điều phải nói rõ.",
+     "facts": []
+    },
+    {
+     "id": "s04-02",
+     "text": "계란값에는 두 가지가 있어요.",
+     "vi": "Giá trứng có hai loại.",
+     "facts": []
+    },
+    {
+     "id": "s04-03",
+     "text": "농장에서 넘기는 산지 가격, 그리고 우리가 마트에서 내는 소비자 가격입니다.",
+     "vi": "Giá tại trại (산지 가격) và giá chúng ta trả ở siêu thị (소비자 가격).",
+     "facts": []
+    },
+    {
+     "id": "s04-04",
+     "text": "11월 6일, 특란 한 판의 산지 가격은 5,039원이었어요.",
+     "tts": "십일 월 육 일, 특란 한 판의 산지 가격은 오천삼십구 원이었어요.",
+     "vi": "Ngày 6/11, giá tại trại một vỉ trứng loại to là 5.039 won.",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s04-05",
+     "text": "작년 11월 평균보다 6.5% 낮은 값이죠.",
+     "tts": "작년 십일 월 평균보다 육 점 오 퍼센트 낮은 값이죠.",
+     "vi": "Thấp hơn 6,5% so với trung bình tháng 11 năm ngoái.",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s04-06",
+     "text": "같은 때 마트 값은 7,354원이었습니다.",
+     "tts": "같은 때 마트 값은 칠천삼백오십사 원이었습니다.",
+     "vi": "Cùng lúc, giá siêu thị là 7.354 won.",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s04-07",
+     "text": "농장 문을 나와 마트 냉장고에 닿기까지, 한 판에 2,315원이 붙은 셈이에요.",
+     "tts": "농장 문을 나와 마트 냉장고에 닿기까지, 한 판에 이천삼백십오 원이 붙은 셈이에요.",
+     "vi": "Từ cổng trại tới tủ lạnh siêu thị, mỗi vỉ được cộng thêm 2.315 won.",
+     "facts": [
+      "f07"
+     ]
+    },
+    {
+     "id": "s04-08",
+     "text": "한 알로 치면 약 77원입니다.",
+     "tts": "한 알로 치면 약 칠십칠 원입니다.",
+     "vi": "Tính ra mỗi quả khoảng 77 won.",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s04-09",
+     "text": "그리고 계란값에는 묘한 버릇이 하나 있어요.",
+     "vi": "Và giá trứng có một thói quen lạ.",
+     "facts": []
+    },
+    {
+     "id": "s04-10",
+     "text": "오를 땐 한 칸씩 성큼 올라가고,",
+     "vi": "Lúc lên thì sải từng bậc một,",
+     "facts": []
+    },
+    {
+     "id": "s04-11",
+     "text": "내릴 땐 좀처럼 내려오지 않습니다.",
+     "vi": "Lúc xuống thì mãi không chịu xuống.",
+     "facts": []
+    },
+    {
+     "id": "s04-12",
+     "text": "계단을 올라간 사람이 그 자리에 앉아 버린 것처럼요.",
+     "vi": "Như người leo cầu thang rồi ngồi luôn tại chỗ.",
+     "facts": []
+    },
+    {
+     "id": "s04-13",
+     "text": "오늘은 이걸 '계단값'이라고 부르겠습니다.",
+     "vi": "Hôm nay ta gọi nó là 'giá bậc thang' (계단값).",
+     "facts": []
+    },
+    {
+     "id": "s04-14",
+     "text": "한번 오른 계란값이 계단 위에 눌러앉은 상태요.",
+     "vi": "Trạng thái giá trứng đã lên rồi ngồi lì trên bậc thang.",
+     "facts": []
+    },
+    {
+     "id": "s04-15",
+     "text": "누구 한 사람이 일부러 만든 건 아닙니다.",
+     "vi": "Không phải do một người nào cố tình tạo ra.",
+     "facts": []
+    },
+    {
+     "id": "s04-16",
+     "text": "그럼 이 계단값은 어떻게 생겼을까요?",
+     "vi": "Vậy giá bậc thang này hình thành ra sao?",
+     "facts": []
+    },
+    {
+     "id": "s04-17",
+     "text": "이유를 세 가지로 나눠 보겠습니다.",
+     "vi": "Ta chia lý do thành ba phần.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "point",
+   "chapter": "첫째, 조류독감과 여섯 달",
+   "lines": [
+    {
+     "id": "s05-01",
+     "text": "첫째, 조류독감이 계단을 한 칸 올려놓았습니다.",
+     "vi": "Thứ nhất, cúm gia cầm đẩy giá lên một bậc.",
+     "facts": []
+    },
+    {
+     "id": "s05-02",
+     "text": "지난겨울 조류독감으로 살처분된 산란계는 1,134만 마리였어요.",
+     "tts": "지난겨울 조류독감으로 살처분된 산란계는 천백삼십사만 마리였어요.",
+     "vi": "Mùa đông vừa rồi, 11,34 triệu gà đẻ bị tiêu hủy vì cúm gia cầm.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s05-03",
+     "text": "전체 산란계의 13.7%였죠.",
+     "tts": "전체 산란계의 십삼 점 칠 퍼센트였죠.",
+     "vi": "Bằng 13,7% tổng đàn gà đẻ.",
+     "facts": [
+      "f14"
+     ]
+    },
+    {
+     "id": "s05-04",
+     "text": "일곱 마리 중 한 마리꼴입니다.",
+     "vi": "Cứ bảy con thì một con.",
+     "facts": []
+    },
+    {
+     "id": "s05-05",
+     "text": "2020년에서 2021년 겨울, 1,696만 마리 이후 가장 많았어요.",
+     "tts": "이천이십 년에서 이천이십일 년 겨울, 천육백구십육만 마리 이후 가장 많았어요.",
+     "vi": "Nhiều nhất kể từ mùa đông 2020-2021 (16,96 triệu con).",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s05-06",
+     "text": "그런데 닭은 공장 기계가 아닙니다.",
+     "vi": "Nhưng gà không phải máy móc trong nhà máy.",
+     "facts": []
+    },
+    {
+     "id": "s05-07",
+     "text": "빈 닭장에 병아리를 새로 들여도, 바로 알을 낳지 않아요.",
+     "vi": "Thả gà con mới vào chuồng trống, chúng chưa đẻ ngay.",
+     "facts": []
+    },
+    {
+     "id": "s05-08",
+     "text": "첫 알은 18주, 넉 달은 지나야 나옵니다.",
+     "tts": "첫 알은 십팔 주, 넉 달은 지나야 나옵니다.",
+     "vi": "Quả trứng đầu tiên phải sau 18 tuần, tức 4 tháng.",
+     "facts": [
+      "f15"
+     ]
+    },
+    {
+     "id": "s05-09",
+     "text": "제대로 낳기 시작하는 건 24주, 여섯 달 뒤부터고요.",
+     "tts": "제대로 낳기 시작하는 건 이십사 주, 여섯 달 뒤부터고요.",
+     "vi": "Đẻ ổn định từ tuần 24, tức sau 6 tháng.",
+     "facts": [
+      "f15"
+     ]
+    },
+    {
+     "id": "s05-10",
+     "text": "겨울에 비운 닭장을 봄에 채워도, 가을은 돼야 제 몫을 하는 셈이죠.",
+     "vi": "Chuồng trống mùa đông, mùa xuân thả lại, phải tới mùa thu mới đẻ đủ.",
+     "facts": []
+    },
+    {
+     "id": "s05-11",
+     "text": "그동안 모자란 만큼 값은 쭉 높게 버팁니다.",
+     "vi": "Trong thời gian đó, thiếu bao nhiêu thì giá trụ cao bấy nhiêu.",
+     "facts": []
+    },
+    {
+     "id": "s05-12",
+     "text": "한국농촌경제연구원은 이렇게 계산했어요.",
+     "vi": "Viện Kinh tế Nông thôn Hàn Quốc đã tính thế này.",
+     "facts": []
+    },
+    {
+     "id": "s05-13",
+     "text": "산란계 1,000만 마리를 살처분하면, 생산은 10.8% 줄고,",
+     "tts": "산란계 천만 마리를 살처분하면, 생산은 십 점 팔 퍼센트 줄고,",
+     "vi": "Nếu tiêu hủy 10 triệu gà đẻ, sản lượng giảm 10,8%,",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s05-14",
+     "text": "농장 값은 16.5% 오른다는 예측입니다.",
+     "tts": "농장 값은 십육 점 오 퍼센트 오른다는 예측입니다.",
+     "vi": "và giá tại trại tăng 16,5%, theo dự báo.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s05-15",
+     "text": "계란이 조금만 모자라도 값은 그보다 더 크게 뛴다는 뜻이죠.",
+     "vi": "Nghĩa là trứng thiếu một chút thôi thì giá nhảy mạnh hơn thế.",
+     "facts": []
+    },
+    {
+     "id": "s05-16",
+     "text": "문제는 이 일이 겨울마다 되풀이된다는 겁니다.",
+     "vi": "Vấn đề là chuyện này lặp lại mỗi mùa đông.",
+     "facts": []
+    },
+    {
+     "id": "s05-17",
+     "text": "올겨울엔 산란계 농장 첫 감염이 작년보다 11일 빨랐어요.",
+     "tts": "올겨울엔 산란계 농장 첫 감염이 작년보다 십일 일 빨랐어요.",
+     "vi": "Mùa đông này ổ dịch đầu tiên ở trại gà đẻ sớm hơn năm ngoái 11 ngày.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s05-18",
+     "text": "지난달에만 45만 4천 마리가 살처분됐고요.",
+     "tts": "지난달에만 사십오만 사천 마리가 살처분됐고요.",
+     "vi": "Riêng tháng trước đã tiêu hủy 454 nghìn con.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s05-19",
+     "text": "감염이 몰리는 12월과 1월이 고비라고 합니다.",
+     "tts": "감염이 몰리는 십이 월과 일 월이 고비라고 합니다.",
+     "vi": "Tháng 12 và tháng 1, lúc dịch dồn lại, là giai đoạn gay go.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s05-20",
+     "text": "그런데 이상한 게 하나 더 있어요.",
+     "vi": "Nhưng còn một chuyện lạ nữa.",
+     "facts": []
+    },
+    {
+     "id": "s05-21",
+     "text": "작년엔 하루 계란 생산이 4,932만 개로 역대 최대였습니다.",
+     "tts": "작년엔 하루 계란 생산이 사천구백삼십이만 개로 역대 최대였습니다.",
+     "vi": "Năm ngoái sản lượng trứng mỗi ngày là 49,32 triệu quả, cao kỷ lục.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s05-22",
+     "text": "사료값도 1kg에 549원에서 529원으로 내렸고요.",
+     "tts": "사료값도 일 킬로그램에 오백사십구 원에서 오백이십구 원으로 내렸고요.",
+     "vi": "Giá thức ăn cũng giảm từ 549 xuống 529 won mỗi kg.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s05-23",
+     "text": "그런데 농장 값은 한 알 178.8원,",
+     "tts": "그런데 농장 값은 한 알 백칠십팔 점 팔 원,",
+     "vi": "Thế mà giá tại trại mỗi quả 178,8 won,",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s05-24",
+     "text": "조류독감 대란이 났던 2021년 이후 가장 높았어요.",
+     "tts": "조류독감 대란이 났던 이천이십일 년 이후 가장 높았어요.",
+     "vi": "cao nhất kể từ năm 2021, năm cúm gia cầm hoành hành.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s05-25",
+     "text": "계란이 많아도, 사료가 싸도, 값은 계단에서 안 내려온 겁니다.",
+     "vi": "Trứng nhiều, thức ăn rẻ, giá vẫn không bước xuống bậc.",
+     "facts": []
+    },
+    {
+     "id": "s05-26",
+     "text": "조류독감만으로는 다 설명이 안 된다는 뜻이죠.",
+     "vi": "Nghĩa là chỉ cúm gia cầm thì không giải thích hết.",
+     "facts": []
+    },
+    {
+     "id": "s05-27",
+     "text": "그런데… 다음 이유는 닭장 안에 숨어 있습니다.",
+     "vi": "Thế nhưng... lý do tiếp theo nằm ngay trong chuồng gà.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "point",
+   "chapter": "둘째, 넓어지는 닭장",
+   "lines": [
+    {
+     "id": "s06-01",
+     "text": "둘째, 닭장을 넓히라는 숙제가 머리 위에 걸려 있습니다.",
+     "vi": "Thứ hai, bài tập 'mở rộng chuồng' đang treo trên đầu.",
+     "facts": []
+    },
+    {
+     "id": "s06-02",
+     "text": "2017년 여름, 살충제 계란 사태 기억하시죠?",
+     "tts": "이천십칠 년 여름, 살충제 계란 사태 기억하시죠?",
+     "vi": "Mùa hè 2017, quý vị còn nhớ vụ trứng nhiễm thuốc trừ sâu?",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s06-03",
+     "text": "계란에서 살충제 성분이 나와 온 나라가 놀랐습니다.",
+     "vi": "Phát hiện thành phần thuốc trừ sâu trong trứng, cả nước bàng hoàng.",
+     "facts": []
+    },
+    {
+     "id": "s06-04",
+     "text": "그 일을 계기로 2018년 9월, 닭 한 마리가 지낼 최소 넓이 기준이 바뀌었어요.",
+     "tts": "그 일을 계기로 이천십팔 년 구 월, 닭 한 마리가 지낼 최소 넓이 기준이 바뀌었어요.",
+     "vi": "Từ đó, tháng 9/2018, chuẩn diện tích tối thiểu cho mỗi con gà được sửa.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s06-05",
+     "text": "닭진드기와 가축 질병이 번지는 걸 막자는 뜻도 있었죠.",
+     "vi": "Cũng để ngăn ve gà và dịch bệnh lây lan.",
+     "facts": []
+    },
+    {
+     "id": "s06-06",
+     "text": "한 마리당 0.05㎡에서 0.075㎡로 넓히는 겁니다.",
+     "tts": "한 마리당 영 점 영오 제곱미터에서 영 점 영칠오 제곱미터로 넓히는 겁니다.",
+     "vi": "Mỗi con từ 0,05 m² lên 0,075 m².",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s06-07",
+     "text": "쉽게 말하면 A4 용지 80% 크기에서 120% 크기로요.",
+     "tts": "쉽게 말하면 에이포 용지 팔십 퍼센트 크기에서 백이십 퍼센트 크기로요.",
+     "vi": "Nói dễ hiểu: từ 80% lên 120% một tờ giấy A4.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s06-08",
+     "text": "닭에게는 반가운 일이지요.",
+     "vi": "Với con gà thì là tin vui.",
+     "facts": []
+    },
+    {
+     "id": "s06-09",
+     "text": "그런데 닭장 넓이가 그대로라면, 키울 수 있는 닭이 줄어듭니다.",
+     "vi": "Nhưng nếu chuồng giữ nguyên diện tích, số gà nuôi được sẽ giảm.",
+     "facts": []
+    },
+    {
+     "id": "s06-10",
+     "text": "1,000㎡ 계사에서 2만 마리를 키웠다면,",
+     "tts": "천 제곱미터 계사에서 이만 마리를 키웠다면,",
+     "vi": "Nếu chuồng 1.000 m² từng nuôi 20 nghìn con,",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s06-11",
+     "text": "이제는 약 1만 3,333마리만 키울 수 있어요.",
+     "tts": "이제는 약 만 삼천삼백삼십삼 마리만 키울 수 있어요.",
+     "vi": "thì giờ chỉ nuôi được khoảng 13.333 con.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s06-12",
+     "text": "셋 중 한 마리가 빠지는 셈이죠.",
+     "vi": "Tức là cứ ba con thì bớt một.",
+     "facts": []
+    },
+    {
+     "id": "s06-13",
+     "text": "원래는 2025년 9월에 시행할 예정이었습니다.",
+     "tts": "원래는 이천이십오 년 구 월에 시행할 예정이었습니다.",
+     "vi": "Ban đầu dự định áp dụng từ tháng 9/2025.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s06-14",
+     "text": "그런데 계란 수급이 걱정돼 2027년 9월까지 미뤄졌어요.",
+     "tts": "그런데 계란 수급이 걱정돼 이천이십칠 년 구 월까지 미뤄졌어요.",
+     "vi": "Nhưng vì lo nguồn cung trứng, đã hoãn đến tháng 9/2027.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s06-15",
+     "text": "지금 옛날 닭장을 쓰는 농가는 655곳입니다.",
+     "tts": "지금 옛날 닭장을 쓰는 농가는 육백오십오 곳입니다.",
+     "vi": "Hiện có 655 trại vẫn dùng lồng kiểu cũ.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s06-16",
+     "text": "전체 1,685곳의 39%지만, 닭 수로 치면 약 70%예요.",
+     "tts": "전체 천육백팔십오 곳의 삼십구 퍼센트지만, 닭 수로 치면 약 칠십 퍼센트예요.",
+     "vi": "Chiếm 39% trong 1.685 trại, nhưng tính theo số gà thì khoảng 70%.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s06-17",
+     "text": "큰 농가가 많아서, 알 낳는 닭 열 마리 중 일곱 마리가 옛날 닭장에 있는 셈이죠.",
+     "vi": "Vì nhiều trại lớn, cứ mười con gà đẻ thì bảy con ở lồng cũ.",
+     "facts": []
+    },
+    {
+     "id": "s06-18",
+     "text": "그럼 실제로 공사를 하는 곳은 몇 곳일까요?",
+     "vi": "Vậy thực sự có bao nhiêu trại đang cải tạo?",
+     "facts": []
+    },
+    {
+     "id": "s06-19",
+     "text": "655곳 가운데 521곳이 계획서는 냈습니다.",
+     "tts": "육백오십오 곳 가운데 오백이십일 곳이 계획서는 냈습니다.",
+     "vi": "Trong 655 trại, 521 trại đã nộp kế hoạch.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s06-20",
+     "text": "그런데 실제 공사 중인 곳은 32곳뿐이었어요.",
+     "tts": "그런데 실제 공사 중인 곳은 삼십이 곳뿐이었어요.",
+     "vi": "Nhưng chỉ 32 trại thực sự đang thi công.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s06-21",
+     "text": "왜 이렇게 더딜까요?",
+     "vi": "Sao lại chậm như vậy?",
+     "facts": []
+    },
+    {
+     "id": "s06-22",
+     "text": "전국 산란계 농가의 94.4%가 가축 사육 제한구역 안에 있습니다.",
+     "tts": "전국 산란계 농가의 구십사 점 사 퍼센트가 가축 사육 제한구역 안에 있습니다.",
+     "vi": "94,4% trại gà đẻ cả nước nằm trong vùng hạn chế chăn nuôi.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s06-23",
+     "text": "닭장을 옆으로 늘려 짓기가 쉽지 않다는 뜻이죠.",
+     "vi": "Nghĩa là không dễ xây nới thêm chuồng.",
+     "facts": []
+    },
+    {
+     "id": "s06-24",
+     "text": "한국농촌경제연구원은 나쁜 경우도 따져 봤어요.",
+     "vi": "Viện Kinh tế Nông thôn còn tính cả kịch bản xấu.",
+     "facts": []
+    },
+    {
+     "id": "s06-25",
+     "text": "닭이 33.3% 줄면, 농장 값이 57%까지 오를 수 있다고요.",
+     "tts": "닭이 삼십삼 점 삼 퍼센트 줄면, 농장 값이 오십칠 퍼센트까지 오를 수 있다고요.",
+     "vi": "Nếu số gà giảm 33,3%, giá tại trại có thể tăng tới 57%.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s06-26",
+     "text": "물론 가장 나쁜 경우를 가정한 계산입니다.",
+     "vi": "Tất nhiên đây là phép tính giả định trường hợp xấu nhất.",
+     "facts": []
+    },
+    {
+     "id": "s06-27",
+     "text": "여기서 공정하게 덧붙일 게 있어요.",
+     "vi": "Ở đây cần nói thêm cho công bằng.",
+     "facts": []
+    },
+    {
+     "id": "s06-28",
+     "text": "이 기준은 아직 옛날 농가에 강제로 적용되지 않았습니다.",
+     "vi": "Chuẩn này chưa bị áp bắt buộc cho các trại cũ.",
+     "facts": []
+    },
+    {
+     "id": "s06-29",
+     "text": "2027년 9월까지는 농가가 스스로 바꾸는 방식이거든요.",
+     "tts": "이천이십칠 년 구 월까지는 농가가 스스로 바꾸는 방식이거든요.",
+     "vi": "Đến tháng 9/2027 vẫn là để trại tự nguyện chuyển đổi.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s06-30",
+     "text": "그러니 올해 값을 올린 주범이라고 보긴 어렵습니다.",
+     "vi": "Nên khó coi nó là thủ phạm chính làm giá năm nay tăng.",
+     "facts": []
+    },
+    {
+     "id": "s06-31",
+     "text": "다만 계단 위에 또 한 칸이 그려져 있는 셈이죠.",
+     "vi": "Chỉ là trên cầu thang đã vẽ sẵn thêm một bậc nữa.",
+     "facts": []
+    },
+    {
+     "id": "s06-32",
+     "text": "그런데… 셋째 이유가 가장 고개를 갸웃하게 만듭니다.",
+     "vi": "Thế nhưng... lý do thứ ba mới khiến người ta nghiêng đầu nhất.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "point",
+   "chapter": "셋째, 60년 동안 불러 온 값",
+   "lines": [
+    {
+     "id": "s07-01",
+     "text": "셋째, 계란값은 오랫동안 경매가 아니라 협회가 부르는 값으로 정해져 왔습니다.",
+     "vi": "Thứ ba, giá trứng từ lâu không do đấu giá mà theo mức giá hiệp hội đưa ra.",
+     "facts": []
+    },
+    {
+     "id": "s07-02",
+     "text": "돼지고기나 소고기 같은 다른 축산물은 도매시장 경매로 값이 매겨져요.",
+     "vi": "Thịt lợn, thịt bò và các sản phẩm chăn nuôi khác được định giá qua đấu giá ở chợ đầu mối.",
+     "facts": []
+    },
+    {
+     "id": "s07-03",
+     "text": "그런데 계란은 달랐습니다.",
+     "vi": "Nhưng trứng thì khác.",
+     "facts": []
+    },
+    {
+     "id": "s07-04",
+     "text": "농가를 대표하는 협회가 60여 년 동안 산지 가격을 직접 알려 왔어요.",
+     "tts": "농가를 대표하는 협회가 육십여 년 동안 산지 가격을 직접 알려 왔어요.",
+     "vi": "Hiệp hội đại diện nông dân đã tự công bố giá tại trại suốt hơn 60 năm.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s07-05",
+     "text": "계란값은 이 정도다, 하고 기준을 수시로 내놓는 식이었죠.",
+     "vi": "Kiểu như thỉnh thoảng đưa ra mức chuẩn: giá trứng khoảng chừng này.",
+     "facts": [
+      "f54"
+     ]
+    },
+    {
+     "id": "s07-06",
+     "text": "공개 경매를 하는 계란 공판장은 4곳뿐입니다.",
+     "tts": "공개 경매를 하는 계란 공판장은 네 곳뿐입니다.",
+     "vi": "Chỉ có 4 chợ đấu giá trứng công khai.",
+     "facts": [
+      "f30"
+     ]
+    },
+    {
+     "id": "s07-07",
+     "text": "전체 거래액의 3.6%, 추정치로 백에 넷도 안 돼요.",
+     "tts": "전체 거래액의 삼 점 육 퍼센트, 추정치로 백에 넷도 안 돼요.",
+     "vi": "Chiếm 3,6% tổng giao dịch theo ước tính, chưa tới bốn phần trăm.",
+     "facts": [
+      "f30"
+     ]
+    },
+    {
+     "id": "s07-08",
+     "text": "그런데 이 기준가격을 들여다보면 고개를 갸웃하게 됩니다.",
+     "vi": "Nhưng nhìn kỹ giá chuẩn này thì thấy khó hiểu.",
+     "facts": []
+    },
+    {
+     "id": "s07-09",
+     "text": "2023년 한 판 4,841원이던 협회 기준가격이,",
+     "tts": "이천이십삼 년 한 판 사천팔백사십일 원이던 협회 기준가격이,",
+     "vi": "Giá chuẩn của hiệp hội năm 2023 là 4.841 won một vỉ,",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s07-10",
+     "text": "2025년엔 5,296원으로 9.4% 올랐어요.",
+     "tts": "이천이십오 년엔 오천이백구십육 원으로 구 점 사 퍼센트 올랐어요.",
+     "vi": "năm 2025 lên 5.296 won, tăng 9,4%.",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s07-11",
+     "text": "같은 기간 계란 만드는 비용은 4,060원에서 3,856원으로 내렸는데요.",
+     "tts": "같은 기간 계란 만드는 비용은 사천육십 원에서 삼천팔백오십육 원으로 내렸는데요.",
+     "vi": "Cùng thời gian đó, chi phí sản xuất giảm từ 4.060 xuống 3.856 won.",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s07-12",
+     "text": "비용은 내렸는데, 부르는 값은 오른 겁니다.",
+     "vi": "Chi phí giảm mà giá hô ra lại tăng.",
+     "facts": []
+    },
+    {
+     "id": "s07-13",
+     "text": "정부는 협회가 부른 값에 실제 거래값이 따라가는 구조가 됐다고 지적했어요.",
+     "vi": "Chính phủ chỉ ra rằng giá giao dịch thực tế đã đi theo mức hiệp hội đưa ra.",
+     "facts": [
+      "f58"
+     ]
+    },
+    {
+     "id": "s07-14",
+     "text": "2021년 조류독감 대란 이후 생긴 일이라고 합니다.",
+     "tts": "이천이십일 년 조류독감 대란 이후 생긴 일이라고 합니다.",
+     "vi": "Chuyện này hình thành sau đợt cúm gia cầm lớn năm 2021.",
+     "facts": [
+      "f58"
+     ]
+    },
+    {
+     "id": "s07-15",
+     "text": "공정위는 2023년 1월부터 올해 1월까지의 이런 통지를 문제 삼았습니다.",
+     "vi": "Ủy ban Thương mại Công bằng đã xử lý việc định giá rồi báo cho hội viên từ 1/2023 đến 1/2026.",
+     "facts": [
+      "f54"
+     ],
+     "tts": "공정위는 이천이십삼 년 일 월부터 올해 일 월까지의 이런 통지를 문제 삼았습니다."
+    },
+    {
+     "id": "s07-16",
+     "text": "올해 5월, 산란계협회에 과징금 5억 9,400만 원을 매겼어요.",
+     "tts": "올해 오 월, 산란계협회에 과징금 오억 구천사백만 원을 매겼어요.",
+     "vi": "Tháng 5 năm nay, phạt hiệp hội gà đẻ 594 triệu won.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s07-17",
+     "text": "시정명령도 함께 내렸고요.",
+     "vi": "Kèm theo cả lệnh khắc phục.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s07-18",
+     "text": "협회는 작년부터 기준가격 고시를 멈췄다고 밝혔고,",
+     "vi": "Hiệp hội cho biết đã ngừng công bố giá chuẩn từ năm ngoái,",
+     "facts": [
+      "f55"
+     ]
+    },
+    {
+     "id": "s07-19",
+     "text": "이번 제재로 이런 방식은 이제 허용되지 않습니다.",
+     "vi": "và sau lệnh phạt này, cách làm đó không còn được phép.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s07-20",
+     "text": "농장 쪽 수익도 한번 볼까요.",
+     "vi": "Thử xem lợi nhuận phía trại.",
+     "facts": []
+    },
+    {
+     "id": "s07-21",
+     "text": "2024년 산란계 수익률은 17.0%였습니다.",
+     "tts": "이천이십사 년 산란계 수익률은 십칠 퍼센트였습니다.",
+     "vi": "Năm 2024 tỷ suất lợi nhuận nuôi gà đẻ là 17,0%.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s07-22",
+     "text": "조류독감이 휩쓴 2021년엔 37.9%까지 갔었고요.",
+     "tts": "조류독감이 휩쓴 이천이십일 년엔 삼십칠 점 구 퍼센트까지 갔었고요.",
+     "vi": "Năm 2021, khi cúm gia cầm càn quét, lên tới 37,9%.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s07-23",
+     "text": "값이 오를 때 모두가 손해만 보는 건 아니라는 뜻이죠.",
+     "vi": "Nghĩa là khi giá lên, không phải ai cũng chỉ chịu thiệt.",
+     "facts": []
+    },
+    {
+     "id": "s07-24",
+     "text": "한 언론사 기자는 이런 추정도 내놨어요.",
+     "vi": "Một phóng viên báo còn đưa ra ước tính thế này.",
+     "facts": []
+    },
+    {
+     "id": "s07-25",
+     "text": "그 사이 소비자가 2년 동안 더 낸 돈이 약 6,066억 원이라고요.",
+     "tts": "그 사이 소비자가 이 년 동안 더 낸 돈이 약 육천육십육억 원이라고요.",
+     "vi": "Người tiêu dùng đã trả thêm khoảng 606,6 tỷ won trong 2 năm.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s07-26",
+     "text": "어디까지나 기자 한 사람의 단순 추정입니다.",
+     "vi": "Đó chỉ là ước tính đơn giản của một phóng viên.",
+     "facts": []
+    },
+    {
+     "id": "s07-27",
+     "text": "여기에 농장에서 마트까지 붙는 값이 약 46%예요.",
+     "tts": "여기에 농장에서 마트까지 붙는 값이 약 사십육 퍼센트예요.",
+     "vi": "Cộng thêm phần giá từ trại tới siêu thị, khoảng 46%.",
+     "facts": [
+      "f51"
+     ]
+    },
+    {
+     "id": "s07-28",
+     "text": "고르고, 씻고, 포장하고, 실어 나르고, 냉장고에 진열하는 값이죠.",
+     "vi": "Đó là tiền phân loại, rửa, đóng gói, vận chuyển, bày tủ lạnh.",
+     "facts": []
+    },
+    {
+     "id": "s07-29",
+     "text": "병으로 한 칸 오르고, 닭장 걱정이 받치고,",
+     "vi": "Bệnh dịch đẩy lên một bậc, nỗi lo chuồng gà đỡ lấy,",
+     "facts": []
+    },
+    {
+     "id": "s07-30",
+     "text": "오래 굳은 값 매기는 습관이 그 계단을 쉽게 못 내려오게 했습니다.",
+     "vi": "Thói quen định giá lâu năm khiến giá khó bước xuống.",
+     "facts": []
+    },
+    {
+     "id": "s07-31",
+     "text": "이게 바로 '계단값'의 정체예요.",
+     "vi": "Đó chính là bản chất của 'giá bậc thang'.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "fair",
+   "chapter": "공정하게 짚을 것들",
+   "lines": [
+    {
+     "id": "s08-01",
+     "text": "공정하게 짚을 게 있습니다.",
+     "vi": "Có vài điều cần nói cho công bằng.",
+     "facts": []
+    },
+    {
+     "id": "s08-02",
+     "text": "댓글에서 자주 보이는 이야기 네 가지를 차례로 보죠.",
+     "vi": "Ta lần lượt xem bốn ý hay gặp trong bình luận.",
+     "facts": []
+    },
+    {
+     "id": "s08-03",
+     "text": "하나, 협회가 짜고 값을 올렸다는 말씀.",
+     "vi": "Một: hiệp hội thông đồng đẩy giá.",
+     "facts": []
+    },
+    {
+     "id": "s08-04",
+     "text": "공정위 제재는 사실입니다.",
+     "vi": "Việc bị Ủy ban Thương mại Công bằng xử phạt là sự thật.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s08-05",
+     "text": "협회는 기준가격은 참고일 뿐이고, 발표를 멈춘 뒤에도 값이 올랐다며 반박합니다.",
+     "vi": "Hiệp hội phản bác: giá chuẩn chỉ để tham khảo, và sau khi ngừng công bố giá vẫn tăng.",
+     "facts": [
+      "f55"
+     ]
+    },
+    {
+     "id": "s08-06",
+     "text": "포장과 세척 비용도 올랐다며, 제재에 불복해 행정소송도 예고했고요.",
+     "vi": "Họ nói chi phí đóng gói, rửa trứng cũng tăng, và báo trước sẽ kiện hành chính.",
+     "facts": [
+      "f56"
+     ]
+    },
+    {
+     "id": "s08-07",
+     "text": "하지만 농림축산식품부는 이 제재와 올해 값 상승은 별개라고 설명했어요.",
+     "vi": "Nhưng Bộ Nông nghiệp giải thích lệnh phạt và việc giá tăng năm nay là hai chuyện riêng.",
+     "facts": [
+      "f59"
+     ]
+    },
+    {
+     "id": "s08-08",
+     "text": "올해 값이 오른 건 산란계 13.7%가 살처분된 탓이 크다는 거죠.",
+     "tts": "올해 값이 오른 건 산란계 십삼 점 칠 퍼센트가 살처분된 탓이 크다는 거죠.",
+     "vi": "Giá năm nay tăng chủ yếu vì 13,7% gà đẻ bị tiêu hủy.",
+     "facts": [
+      "f14"
+     ]
+    },
+    {
+     "id": "s08-09",
+     "text": "6,066억 원이라는 숫자도 정식 조사가 아닌 추정치고요.",
+     "tts": "육천육십육억 원이라는 숫자도 정식 조사가 아닌 추정치고요.",
+     "vi": "Con số 606,6 tỷ won cũng chỉ là ước tính, không phải điều tra chính thức.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s08-10",
+     "text": "둘, 비행기 타고 온 수입 계란은 불안하다는 말씀.",
+     "vi": "Hai: trứng nhập bằng máy bay thì không yên tâm.",
+     "facts": []
+    },
+    {
+     "id": "s08-11",
+     "text": "올해 9월 말까지 들어온 신선란은 1억 3,324만 개입니다.",
+     "tts": "올해 구 월 말까지 들어온 신선란은 일억 삼천삼백이십사만 개입니다.",
+     "vi": "Đến cuối tháng 9 năm nay đã nhập 133,24 triệu quả trứng tươi.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s08-12",
+     "text": "그중 94.0%가 미국산이었어요.",
+     "tts": "그중 구십사 퍼센트가 미국산이었어요.",
+     "vi": "Trong đó 94,0% là trứng Mỹ.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s08-13",
+     "text": "먹어 본 분들은 국산 4번 계란과 맛 차이가 없었다고 하더군요.",
+     "tts": "먹어 본 분들은 국산 사 번 계란과 맛 차이가 없었다고 하더군요.",
+     "vi": "Người đã ăn nói vị không khác trứng nội mã số 4.",
+     "facts": [
+      "f44"
+     ]
+    },
+    {
+     "id": "s08-14",
+     "text": "물론 한 사람의 경험담이니, 고르시는 건 여러분 몫입니다.",
+     "vi": "Tất nhiên đó là trải nghiệm của một người, chọn hay không là ở quý vị.",
+     "facts": []
+    },
+    {
+     "id": "s08-15",
+     "text": "셋, 세금으로 비싼 수입 계란을 사 온다는 말씀.",
+     "vi": "Ba: lấy tiền thuế mua trứng nhập đắt đỏ.",
+     "facts": []
+    },
+    {
+     "id": "s08-16",
+     "text": "정부 설명자료로는 수입란 평균 공급가격이 약 131원이었답니다.",
+     "tts": "정부 설명자료로는 수입란 평균 공급가격이 약 백삼십일 원이었답니다.",
+     "vi": "Theo giải trình của chính phủ, giá cấp trứng nhập bình quân khoảng 131 won.",
+     "facts": [
+      "f36"
+     ]
+    },
+    {
+     "id": "s08-17",
+     "text": "그런데 진짜 문제는 수입량이 너무 적다는 거예요.",
+     "vi": "Nhưng vấn đề thật là lượng nhập quá ít.",
+     "facts": []
+    },
+    {
+     "id": "s08-18",
+     "text": "아홉 달 동안 들여온 계란이, 우리가 사흘 먹을 양에도 못 미칩니다.",
+     "vi": "Trứng nhập trong chín tháng chưa bằng lượng ta ăn trong ba ngày.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s08-19",
+     "text": "수입만으로는 계단값을 끌어내리기 어려운 이유죠.",
+     "vi": "Đó là lý do chỉ nhập khẩu thì khó kéo giá bậc thang xuống.",
+     "facts": []
+    },
+    {
+     "id": "s08-20",
+     "text": "정부는 수입과 할인 지원 덕에 1~8월 값이 5.1%만 올랐다고 설명합니다.",
+     "vi": "Chính phủ giải thích nhờ nhập khẩu và hỗ trợ giảm giá, giá từ tháng 1 đến 8 năm nay chỉ tăng 5,1%.",
+     "facts": [
+      "f37"
+     ],
+     "tts": "정부는 수입과 할인 지원 덕에 일 월부터 팔 월까지 값이 오 점 일 퍼센트만 올랐다고 설명합니다."
+    },
+    {
+     "id": "s08-21",
+     "text": "조류독감 대란이던 2021년엔 39.4%가 뛰었으니까요.",
+     "tts": "조류독감 대란이던 이천이십일 년엔 삼십구 점 사 퍼센트가 뛰었으니까요.",
+     "vi": "Năm 2021, lúc đại dịch cúm gia cầm, giá tăng vọt 39,4%.",
+     "facts": [
+      "f37",
+      "f29"
+     ]
+    },
+    {
+     "id": "s08-22",
+     "text": "한때는 정부가 한 판에 1,500원씩 할인도 지원했고요.",
+     "tts": "한때는 정부가 한 판에 천오백 원씩 할인도 지원했고요.",
+     "vi": "Có lúc chính phủ còn hỗ trợ giảm 1.500 won mỗi vỉ.",
+     "facts": [
+      "f48"
+     ]
+    },
+    {
+     "id": "s08-23",
+     "text": "넷, 동물복지 규제 탓에 비싸졌다는 말씀.",
+     "vi": "Bốn: giá đắt vì quy định phúc lợi động vật.",
+     "facts": []
+    },
+    {
+     "id": "s08-24",
+     "text": "앞서 보셨듯, 그 기준은 아직 옛날 농가에 강제되지 않았습니다.",
+     "vi": "Như đã thấy, chuẩn ấy chưa bị bắt buộc với các trại cũ.",
+     "facts": []
+    },
+    {
+     "id": "s08-25",
+     "text": "오히려 동물복지 계란을 일부러 찾는 분들이 늘었어요.",
+     "vi": "Ngược lại, người cố ý tìm mua trứng phúc lợi động vật còn tăng lên.",
+     "facts": []
+    },
+    {
+     "id": "s08-26",
+     "text": "2022년 1월 4.4%이던 점유율이, 작년 12월엔 13.8%가 됐습니다.",
+     "tts": "이천이십이 년 일 월 사 점 사 퍼센트이던 점유율이, 작년 십이 월엔 십삼 점 팔 퍼센트가 됐습니다.",
+     "vi": "Thị phần từ 4,4% (1/2022) lên 13,8% (12 năm ngoái).",
+     "facts": [
+      "f41"
+     ]
+    },
+    {
+     "id": "s08-27",
+     "text": "4년 새 세 배가 된 거죠.",
+     "tts": "사 년 새 세 배가 된 거죠.",
+     "vi": "Trong 4 năm tăng gấp ba.",
+     "facts": [
+      "f41"
+     ]
+    },
+    {
+     "id": "s08-28",
+     "text": "병과 규칙과 오래된 관행이 겹친 일이지, 누구 한 사람 잘못만은 아닙니다.",
+     "vi": "Là bệnh dịch, quy định và tập quán cũ chồng lên nhau, không phải lỗi riêng của ai.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "worry",
+   "chapter": "남은 걱정",
+   "lines": [
+    {
+     "id": "s09-01",
+     "text": "그래도 걱정이 두 가지 남습니다.",
+     "vi": "Dù vậy vẫn còn hai nỗi lo.",
+     "facts": []
+    },
+    {
+     "id": "s09-02",
+     "text": "첫 번째는 바로 이번 겨울이에요.",
+     "vi": "Thứ nhất là chính mùa đông này.",
+     "facts": []
+    },
+    {
+     "id": "s09-03",
+     "text": "지난겨울처럼 천만 마리 넘게 살처분되면,",
+     "vi": "Nếu như mùa đông trước, hơn chục triệu con bị tiêu hủy,",
+     "facts": []
+    },
+    {
+     "id": "s09-04",
+     "text": "계단이 또 한 칸 올라갈 수 있습니다.",
+     "vi": "giá có thể lên thêm một bậc nữa.",
+     "facts": []
+    },
+    {
+     "id": "s09-05",
+     "text": "두 번째는 2027년 9월입니다.",
+     "tts": "두 번째는 이천이십칠 년 구 월입니다.",
+     "vi": "Thứ hai là tháng 9/2027.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s09-06",
+     "text": "닭장 넓히기 유예가 끝나는 때죠.",
+     "vi": "Lúc hết thời gian hoãn mở rộng chuồng.",
+     "facts": []
+    },
+    {
+     "id": "s09-07",
+     "text": "공사 중인 농가가 32곳뿐인 지금 속도라면,",
+     "tts": "공사 중인 농가가 삼십이 곳뿐인 지금 속도라면,",
+     "vi": "Với tốc độ hiện nay, chỉ 32 trại đang thi công,",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s09-08",
+     "text": "닭 수가 줄어들 수 있다는 걱정이 나옵니다.",
+     "vi": "nên có lo ngại số gà sẽ giảm.",
+     "facts": []
+    },
+    {
+     "id": "s09-09",
+     "text": "이게 왜 우리 일이냐면요.",
+     "vi": "Vì sao đây là chuyện của chúng ta?",
+     "facts": []
+    },
+    {
+     "id": "s09-10",
+     "text": "우리 국민이 하루에 먹는 계란이 5천만 개쯤 되거든요.",
+     "tts": "우리 국민이 하루에 먹는 계란이 오천만 개쯤 되거든요.",
+     "vi": "Vì cả nước mỗi ngày ăn khoảng 50 triệu quả trứng.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s09-11",
+     "text": "한 사람이 1년에 348개를 먹으니, 한 알에 몇십 원만 올라도 묵직해집니다.",
+     "vi": "Mỗi người ăn 348 quả một năm, nên mỗi quả chỉ tăng vài chục won là thấy nặng.",
+     "facts": [
+      "f10"
+     ],
+     "tts": "한 사람이 일 년에 삼백사십팔 개를 먹으니, 한 알에 몇십 원만 올라도 묵직해집니다."
+    },
+    {
+     "id": "s09-12",
+     "text": "그렇다고 계단에서 내려오는 길이 아예 없는 건 아니에요.",
+     "vi": "Nhưng cũng không phải hoàn toàn không có lối bước xuống.",
+     "facts": []
+    },
+    {
+     "id": "s09-13",
+     "text": "미국은 조류독감으로 산란계 칠천만 마리를 잃었습니다.",
+     "vi": "Mỹ đã mất 70 triệu gà đẻ vì cúm gia cầm.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s09-14",
+     "text": "그러자 농가들이 닭을 크게 늘려, 올해 1월엔 삼억 구백만 마리가 됐어요.",
+     "tts": "그러자 농가들이 닭을 크게 늘려, 올해 일 월엔 삼억 구백만 마리가 됐어요.",
+     "vi": "Sau đó nông dân tăng đàn mạnh, tháng 1 năm nay lên 309 triệu con.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s09-15",
+     "text": "그 뒤 미국 계란 도매값은 한 다스에 약 0.45달러까지 내려갔죠.",
+     "tts": "그 뒤 미국 계란 도매값은 한 다스에 약 영 점 사오 달러까지 내려갔죠.",
+     "vi": "Sau đó giá bán buôn trứng ở Mỹ xuống khoảng 0,45 USD một tá.",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s09-16",
+     "text": "닭이 충분히 늘면 값도 내려올 수 있다는 걸 보여 줍니다.",
+     "vi": "Cho thấy khi gà tăng đủ, giá cũng có thể xuống.",
+     "facts": []
+    },
+    {
+     "id": "s09-17",
+     "text": "문제는 우리 닭장이 그만큼 빨리 늘 수 있느냐죠.",
+     "vi": "Vấn đề là chuồng gà của ta có tăng nhanh được như thế không.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "tips",
+   "chapter": "이번 주 계란 고르는 법",
+   "lines": [
+    {
+     "id": "s10-01",
+     "text": "그럼 이번 주 장 보실 때 해 볼 수 있는 세 가지입니다.",
+     "vi": "Vậy đây là ba điều có thể làm khi đi chợ tuần này.",
+     "facts": []
+    },
+    {
+     "id": "s10-02",
+     "text": "하나, 될 수 있으면 열 개들이 대신 한 판으로 사세요.",
+     "vi": "Một: nếu được, mua vỉ ba mươi thay vì hộp mười.",
+     "facts": []
+    },
+    {
+     "id": "s10-03",
+     "text": "열 개들이는 포장과 운반에 돈이 더 들어 한 알 값이 비쌉니다.",
+     "vi": "Hộp mười quả tốn thêm tiền bao bì và vận chuyển nên mỗi quả đắt hơn.",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s10-04",
+     "text": "올봄 3월, 열 개들이는 한 알에 약 390원이었어요.",
+     "vi": "Tháng 3 mùa xuân này, hộp 10 quả khoảng 390 won một quả.",
+     "facts": [
+      "f50"
+     ],
+     "tts": "올봄 삼 월, 열 개들이는 한 알에 약 삼백구십 원이었어요."
+    },
+    {
+     "id": "s10-05",
+     "text": "같은 날 한 판으로 사면 한 알에 약 235원이었고요.",
+     "vi": "Cùng ngày đó mua cả vỉ thì khoảng 235 won một quả.",
+     "facts": [
+      "f61"
+     ],
+     "tts": "같은 날 한 판으로 사면 한 알에 약 이백삼십오 원이었고요."
+    },
+    {
+     "id": "s10-06",
+     "text": "혼자 다 못 드시면, 이웃이나 자녀와 반 판씩 나누셔도 좋아요.",
+     "vi": "Ăn một mình không hết thì chia nửa vỉ với hàng xóm hay con cái.",
+     "facts": []
+    },
+    {
+     "id": "s10-07",
+     "text": "사 오시면 바로 냉장고에, 4도 이하로 두시고요.",
+     "tts": "사 오시면 바로 냉장고에, 사 도 이하로 두시고요.",
+     "vi": "Mua về cho ngay vào tủ lạnh, dưới 4 độ.",
+     "facts": [
+      "f46"
+     ]
+    },
+    {
+     "id": "s10-08",
+     "text": "둘, 계란 껍데기에 찍힌 숫자 맨 끝 한 자리를 보세요.",
+     "vi": "Hai: nhìn chữ số cuối cùng in trên vỏ trứng.",
+     "facts": []
+    },
+    {
+     "id": "s10-09",
+     "text": "1번은 풀어 키운 닭, 2번은 바닥에서 키운 닭,",
+     "tts": "일 번은 풀어 키운 닭, 이 번은 바닥에서 키운 닭,",
+     "vi": "Số 1 là gà thả, số 2 là gà nuôi nền,",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s10-10",
+     "text": "3번은 넓힌 닭장, 4번은 옛날 닭장입니다.",
+     "tts": "삼 번은 넓힌 닭장, 사 번은 옛날 닭장입니다.",
+     "vi": "số 3 là lồng cải tiến, số 4 là lồng kiểu cũ.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s10-11",
+     "text": "산란계협회 관계자는 3번, 4번도 영양 면에선 문제없다고 말합니다.",
+     "tts": "산란계협회 관계자는 삼 번, 사 번도 영양 면에선 문제없다고 말합니다.",
+     "vi": "Một cán bộ Hiệp hội gà đẻ nói số 3, số 4 về dinh dưỡng cũng không vấn đề.",
+     "facts": [
+      "f43"
+     ]
+    },
+    {
+     "id": "s10-12",
+     "text": "생산자 쪽 말이라는 점은 감안하시고요.",
+     "vi": "Xin lưu ý đó là lời phía nhà sản xuất.",
+     "facts": []
+    },
+    {
+     "id": "s10-13",
+     "text": "값을 아끼려면 4번, 닭 형편까지 생각하시면 1번이나 2번이죠.",
+     "tts": "값을 아끼려면 사 번, 닭 형편까지 생각하시면 일 번이나 이 번이죠.",
+     "vi": "Muốn tiết kiệm thì số 4, nghĩ cả cho con gà thì số 1 hoặc 2.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s10-14",
+     "text": "셋, 수입 계란도 한 번쯤 따져 보세요.",
+     "vi": "Ba: cũng thử cân nhắc trứng nhập một lần.",
+     "facts": []
+    },
+    {
+     "id": "s10-15",
+     "text": "올여름 이마트에선 수입 신선란 한 판을 4,980원에 팔았어요.",
+     "tts": "올여름 이마트에선 수입 신선란 한 판을 사천구백팔십 원에 팔았어요.",
+     "vi": "Hè này Emart bán một vỉ trứng tươi nhập giá 4.980 won.",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s10-16",
+     "text": "지금 국산 한 판 값과 나란히 놓고 비교해 보세요.",
+     "vi": "Hãy đặt cạnh giá một vỉ trứng nội hiện nay mà so.",
+     "facts": []
+    },
+    {
+     "id": "s10-17",
+     "text": "맛이 궁금하시면, 한 판만 시험 삼아 드셔 보셔도 되고요.",
+     "vi": "Tò mò về vị thì cứ thử ăn một vỉ.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "ending",
+   "chapter": "다시, 말순 할머니의 계란",
+   "lines": [
+    {
+     "id": "s11-01",
+     "text": "다시 말순 할머니 이야기로 돌아가 볼까요.",
+     "vi": "Quay lại câu chuyện bà Mal-soon.",
+     "facts": []
+    },
+    {
+     "id": "s11-02",
+     "text": "며칠 뒤 할머니는 다시 마트 냉장고 앞에 섰습니다.",
+     "vi": "Mấy hôm sau bà lại đứng trước tủ lạnh siêu thị.",
+     "facts": []
+    },
+    {
+     "id": "s11-03",
+     "text": "이번엔 열 개들이 대신 한 판을 집었어요.",
+     "vi": "Lần này bà cầm một vỉ ba mươi thay vì hộp mười.",
+     "facts": []
+    },
+    {
+     "id": "s11-04",
+     "text": "껍데기 끝자리 숫자도 확인했죠.",
+     "vi": "Bà còn xem cả chữ số cuối trên vỏ.",
+     "facts": []
+    },
+    {
+     "id": "s11-05",
+     "text": "반 판은 옆집 할머니와 나누기로 했답니다.",
+     "vi": "Nửa vỉ bà chia với bà cụ nhà bên.",
+     "facts": []
+    },
+    {
+     "id": "s11-06",
+     "text": "할머니가 웃으며 그러셨대요. \"이제 열 개짜리 안 사요.\"",
+     "vi": "Bà cười bảo: \"Giờ tôi không mua hộp mười quả nữa.\"",
+     "facts": []
+    },
+    {
+     "id": "s11-07",
+     "text": "닭이 늘어도 한 판 값이 바로 안 내려오는 이유, 이제 보이시죠?",
+     "vi": "Lý do gà tăng mà giá một vỉ không xuống ngay, giờ quý vị đã thấy chứ?",
+     "facts": []
+    },
+    {
+     "id": "s11-08",
+     "text": "병이 계단을 올리고, 늦어지는 닭장 공사가 그 계단을 받치고,",
+     "vi": "Bệnh dịch đẩy bậc lên, việc cải tạo chuồng chậm đỡ lấy bậc ấy,",
+     "facts": []
+    },
+    {
+     "id": "s11-09",
+     "text": "오래 굳은 값 매기는 습관이 그 계단을 쉽게 못 내려오게 했죠.",
+     "vi": "Và thói quen định giá lâu năm khiến giá khó bước xuống.",
+     "facts": []
+    },
+    {
+     "id": "s11-10",
+     "text": "이것이 오늘 말씀드린 '계단값'입니다.",
+     "vi": "Đó là 'giá bậc thang' hôm nay tôi kể.",
+     "facts": []
+    },
+    {
+     "id": "s11-11",
+     "text": "계단값을 알고 나면, 냉장고 앞에서 덜 흔들리실 거예요.",
+     "vi": "Hiểu giá bậc thang rồi, đứng trước tủ lạnh quý vị sẽ bớt dao động.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "kind": "cta",
+   "chapter": "여러분의 선택은",
+   "lines": [
+    {
+     "id": "s12-01",
+     "text": "마지막으로 여러분께 여쭤보겠습니다.",
+     "vi": "Cuối cùng xin hỏi quý vị.",
+     "facts": []
+    },
+    {
+     "id": "s12-02",
+     "text": "계란, 여러분은 어떻게 고르세요?",
+     "vi": "Trứng, quý vị chọn thế nào?",
+     "facts": []
+    },
+    {
+     "id": "s12-03",
+     "text": "A, 값이 먼저다, 4번 계란이나 수입 계란.",
+     "tts": "에이, 값이 먼저다, 사 번 계란이나 수입 계란.",
+     "vi": "A: giá là trên hết, trứng số 4 hoặc trứng nhập.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s12-04",
+     "text": "B, 조금 비싸도 1번, 2번 동물복지 계란.",
+     "tts": "비, 조금 비싸도 일 번, 이 번 동물복지 계란.",
+     "vi": "B: đắt hơn chút cũng được, trứng phúc lợi số 1, số 2.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s12-05",
+     "text": "댓글로 A 또는 B를 남겨 주세요.",
+     "vi": "Hãy để lại A hoặc B ở phần bình luận.",
+     "facts": []
+    },
+    {
+     "id": "s12-06",
+     "text": "오늘 이야기가 도움이 되셨다면 구독과 좋아요 부탁드립니다.",
+     "vi": "Nếu câu chuyện hôm nay hữu ích, xin hãy đăng ký và bấm thích.",
+     "facts": []
+    },
+    {
+     "id": "s12-07",
+     "text": "오늘도 끝까지 함께해 주셔서 고맙습니다.",
+     "vi": "Cảm ơn quý vị đã đồng hành đến cuối.",
+     "facts": []
+    },
+    {
+     "id": "s12-08",
+     "text": "다음 이야기에서 또 뵙겠습니다.",
+     "vi": "Hẹn gặp lại ở câu chuyện sau.",
+     "facts": []
+    }
+   ]
+  }
+ ],
+ "ab_question": {
+  "q": "계란, 여러분은 어떻게 고르세요?",
+  "a": "값이 먼저, 4번 계란이나 수입 계란",
+  "b": "조금 비싸도 1번·2번 동물복지 계란"
+ }
+}
