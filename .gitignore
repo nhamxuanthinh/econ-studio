@@ -38,3 +38,6 @@ data/studio/*/*
 !data/studio/*/review.json
 !data/studio/*/beats.json
 !data/studio/*/package.json
+
+# CapCut MCP (VectCutAPI) do tools/setup.py tải về
+vendor/

@@ -89,3 +89,21 @@ ngôn ngữ: `references/lang-ko.md`, `lang-ja.md`. Thêm thị trường mới 
    xoay vòng theo video, nối các bài bằng crossfade.
 4. Khi dựng: nhạc thấp hơn giọng ~24 dB, tự hạ thêm lúc có tiếng nói, fade-in đầu, fade-out cuối.
    `package.json` `"music": "none"` để tắt cho một video, hoặc `"music": "<tên file>"` để chọn tay.
+
+## Cài trên máy mới (một lệnh)
+
+```powershell
+git clone https://github.com/nhamxuanthinh/econ-studio.git
+cd econ-studio
+powershell -ExecutionPolicy Bypass -File setup.ps1        # Windows (macOS/Linux: ./setup.sh)
+```
+
+`tools/setup.py` kiểm tra từng thứ, thiếu thì tự cài (chạy lại bao nhiêu lần cũng được):
+Python 3.11+, Git, ffmpeg/ffprobe, Node.js (winget / brew), `.venv` + thư viện, trình duyệt Playwright,
+`.env` (tạo từ mẫu, báo khoá nào chưa điền), git hook chặn lộ khoá, nhạc nền, CapCut desktop,
+**CapCut MCP** (VectCutAPI, ghim bản đã kiểm tra mã, tải vào `vendor/`, chỉ lưu nháp trên máy) và đăng ký vào
+Claude Code với tên `capcut`, cuối cùng chạy `studio doctor`.
+
+- `--check`: chỉ kiểm tra, không cài gì. `--no-capcut`: bỏ qua phần CapCut.
+- Khoá API trong `.env` không tự có được: chép `.env` từ máy cũ (không bao giờ đưa lên git).
+- Cài CapCut MCP xong: khởi động lại Claude Code để thấy các công cụ `capcut`.
