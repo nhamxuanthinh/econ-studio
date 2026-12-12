@@ -60,7 +60,7 @@ window.renderThumb = async function (d) {
   l1.className = "l" + (d.gold ? " gold" : "");
   l2.className = "l" + (photo && !String(d.line2 || "").includes("[") ? " solid" : "");
   const cv = document.getElementById("curve");
-  if (photo && Array.isArray(d.arrow_at)) {           // [x, y] 0-1: đầu mũi tên chỉ vào vật chính
+  if (Array.isArray(d.arrow_at)) {           // [x, y] 0-1: đầu mũi tên chỉ vào vật chính
     const [ax, ay] = d.arrow_at, flip = ax < 0.5;      // vật ở nửa trái -> mũi tên đến từ bên phải
     cv.style.display = "block";
     cv.style.left = (ax * 1280 - (flip ? 8 : 292)) + "px"; cv.style.top = (ay * 720 - 230) + "px";
