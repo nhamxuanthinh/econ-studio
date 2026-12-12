@@ -63,7 +63,7 @@ def features(path: Path) -> dict:
     sec = SR
     secs = x[: len(x) // sec * sec].reshape(-1, sec)
     sdb = 20 * np.log10(np.sqrt((secs ** 2).mean(1)) + 1e-9)
-    sdb = sdb[sdb > sdb.max() - 35]
+    sdb = sdb[sdb > sdb.max() - 35] if len(sdb) else sdb
     return {"dur": round(dur, 2), "rms": round(_rms_db(x), 2), "onsets": round(onsets, 3),
             "centroid": round(centroid, 1), "var": round(float(sdb.std()) if len(sdb) else 0.0, 2)}
 
@@ -86,7 +86,11 @@ def tracks() -> list[dict]:
         st = p.stat()
         key = f"{p.name}|{st.st_size}|{int(st.st_mtime)}"
         if key not in cache:
-            cache[key] = features(p)
+            try:
+                cache[key] = features(p)
+            except Exception as e:                # file hỏng / định dạng lạ: bỏ qua bài này, không dừng dựng
+                print(f"nhạc nền: bỏ qua {p.name} ({type(e).__name__})")
+                cache[key] = {"dur": 0.0, "rms": -90.0, "onsets": 0.0, "centroid": 0.0, "var": 0.0}
             changed = True
         f = dict(cache[key])
         credit = p.with_suffix(".txt")

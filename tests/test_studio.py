@@ -498,3 +498,30 @@ def test_music_calm_ranking_and_mix(tmp_path, monkeypatch):
     assert -32 < music_db < -16                          # nhạc nghe thấy nhưng nằm sâu dưới giọng
     talk_db = 20 * np.log10(rms(mixed[talk]) / voice_rms)
     assert abs(talk_db) < 1.5                            # lúc nói: vẫn là giọng, nhạc không lấn
+
+
+def test_music_bad_file_is_skipped(tmp_path, monkeypatch):
+    from studio import music
+    lib = tmp_path / "music"
+    lib.mkdir()
+    (lib / "broken.mp3").write_bytes(b"not audio at all")
+    _tone(lib / "tiny.wav", "0.2*sin(2*PI*220*t)", 0.6)
+    _tone(lib / "ok.wav", "0.2*sin(2*PI*220*t)", 40)
+    monkeypatch.setattr(music, "MUSIC_DIR", lib)
+    names = [t["name"] for t in music.tracks() if t["dur"] >= 30]
+    assert names == ["ok.wav"]
+
+
+def test_transition_override_bad_seconds_does_not_crash(tmp_path, monkeypatch):
+    from studio import render, project
+    pdir = tmp_path / "v"
+    (pdir / "assets").mkdir(parents=True)
+    monkeypatch.setattr(project, "pdir", lambda slug: pdir)
+    project.save("v", "script.json", {"sections": [{"id": "s1", "kind": "point", "chapter": "A",
+                                                    "lines": [{"id": "l1"}, {"id": "l2"}, {"id": "l3"}]}]})
+    specs = [{"line": l, "bg": b, "clip": "", "dur": 3.0, "beat": {}} for l, b in (("l1", "a"), ("l2", "b"), ("l3", "c"))]
+    specs[1]["beat"]["transition"] = "fadeblack:0.5s"
+    specs[2]["beat"]["transition"] = "dissolve:abc"
+    runs = [r for r in render._runs(specs) if r["nf"] > 0]
+    plan = render.transition_plan("v", specs, runs)
+    assert plan[1][:2] == ("fadeblack", 15) and plan[2][0] == "dissolve"

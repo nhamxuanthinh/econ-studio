@@ -4,6 +4,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import threading
 import subprocess
 import uuid
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
@@ -44,6 +45,24 @@ def venc(crf: int = 20, gpu: bool = True) -> list[str]:
 
 
 ENC = "__ENC__"   # chỗ chèn tham số mã hoá trong lệnh ffmpeg (mỗi file ra một chỗ)
+NVENC_SESSIONS = int(os.environ.get("STUDIO_NVENC_SESSIONS", "4"))   # GPU GeForce cho ~8 phiên cùng lúc, chừa chỗ
+_nv_lock = threading.Condition()
+_nv_used = 0
+
+
+def _nv_take(n: int) -> None:
+    global _nv_used
+    n = min(n, NVENC_SESSIONS)
+    with _nv_lock:
+        _nv_lock.wait_for(lambda: _nv_used + n <= NVENC_SESSIONS)
+        _nv_used += n
+
+
+def _nv_give(n: int) -> None:
+    global _nv_used
+    with _nv_lock:
+        _nv_used -= min(n, NVENC_SESSIONS)
+        _nv_lock.notify_all()
 
 
 def _ffmpeg(args: list[str], gpu: bool = True) -> str:
@@ -55,9 +74,15 @@ def _ffmpeg(args: list[str], gpu: bool = True) -> str:
         return [*cmd, *[x for a in args for x in (venc(gpu=g) if a == ENC else [a])]]
 
     if gpu and _nvenc_ok():
-        r = subprocess.run(build(True), capture_output=True, text=True, errors="replace")
-        if r.returncode == 0:
-            return "nvenc"
+        n = args.count(ENC)                       # mỗi file ra là một phiên NVENC
+        for _ in range(2):                        # lỗi thoáng qua: thử lại một lần trước khi về CPU
+            _nv_take(n)
+            try:
+                r = subprocess.run(build(True), capture_output=True, text=True, errors="replace")
+            finally:
+                _nv_give(n)
+            if r.returncode == 0:
+                return "nvenc"
     subprocess.run(build(False), check=True)
     return "x264"
 
@@ -459,7 +484,11 @@ def transition_plan(slug: str, specs: list[dict], runs: list[dict]) -> dict[int,
             else:
                 e, _, d = o.partition(":")
                 if e in XFADE_OK:
-                    eff, sec, why = e, float(d) if d else (sec or 0.5), "beats"
+                    try:
+                        sec = float(d.strip().rstrip("s").replace(",", ".")) if d.strip() else (sec or 0.5)
+                    except ValueError:
+                        sec = sec or 0.5                  # "fade:abc": giữ độ dài mặc định
+                    eff, why = e, "beats"
         nf = round(sec * FPS) if eff else 0
         if eff and nf >= 6 and b["nf"] > nf + 2:  # cảnh quá ngắn thì cắt thẳng
             plan[n] = (eff, nf, why)
@@ -471,7 +500,7 @@ def _transition(slug: str, prev_last: Path, head_bg: Path, ov: list[tuple[str, i
     """Đoạn chuyển nf khung: NỀN cảnh trước (khung cuối, đứng yên) hoà vào NỀN cảnh sau bằng xfade, rồi đè thẻ của
     câu mới lên trên - chữ không bị hoà lẫn hai câu. Không đổi độ dài video."""
     sdir = project.pdir(slug) / "frames" / "bg"
-    key = f"tr2|{prev_last.name}|{head_bg.name}|{effect}|{nf}|{[(Path(a).name, n) for a, n in ov]}"
+    key = f"tr3|{prev_last.name}|{head_bg.name}|{effect}|{nf}|{[(Path(a).name, n) for a, n in ov]}"
     want = "nvenc" if gpu and _nvenc_ok() else "x264"
 
     def name(enc: str) -> Path:
@@ -481,7 +510,7 @@ def _transition(slug: str, prev_last: Path, head_bg: Path, ov: list[tuple[str, i
     if name(want).is_file():
         return name(want), want
     tag = uuid.uuid4().hex
-    d = nf / FPS
+    d = (nf - 1) / FPS                            # khung cuối đã hoàn toàn là nền mới: nối vào thân cảnh không giật
     fr = f"option framerate {FPS}\n"
     lst = sdir / f"_ov_{tag}.txt"
     body = "".join(f"file '{Path(a).as_posix()}'\n{fr}duration {n / FPS:.6f}\n" for a, n in ov if n > 0)
