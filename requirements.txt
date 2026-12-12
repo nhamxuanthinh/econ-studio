@@ -1,8 +1,9 @@
-# Dây chuyền làm video econ-studio (skill econ-video).
+# econ-studio video pipeline (econ-video skill). Keep this file ASCII: pip on Windows reads it as cp1252.
 playwright>=1.66
 httpx>=0.29
 pillow>=13.0
 pytest>=9.0
-rembg[cpu]>=2.0   # tách nền sticker từ ảnh stock
-yt-dlp[default]>=2025.11.12   # nguồn YouTube Creative Commons (cần Node.js cho JS của YouTube)
+rembg[cpu]>=2.0               # cut out stickers from stock photos
+yt-dlp[default]>=2025.11.12   # YouTube Creative Commons clips + reference analysis (needs Node.js)
 numpy>=1.26
+markdown>=3.6                 # tools/build_report.py

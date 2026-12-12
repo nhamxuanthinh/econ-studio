@@ -40,6 +40,9 @@ def cmd_doctor(a):
         print(f"chrome/playwright: LỖI {e}")
         ok = False
     print(f"AI33_API_KEY: {'có' if S.ai33_api_key else 'THIẾU (đặt trong econ-studio/.env)'}")
+    gpu = render._nvenc_ok()
+    print(f"mã hoá video: {'GPU NVIDIA (NVENC)' if gpu else 'CPU (libx264) - không thấy GPU NVIDIA, hoặc STUDIO_VENC=x264'}"
+          f" | {render.WORKERS} luồng song song")
     need = {it.get("lang", "ko") for it in project.queue() if it["status"] != "done"} or {"ko"}
     for code, lg in langs.LANGS.items():
         mark = "" if code in need else " (chưa dùng trong hàng đợi)"
