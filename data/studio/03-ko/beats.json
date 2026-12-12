@@ -2,7 +2,7 @@
  "beats": [
   {
    "line": "s01-01",
-   "bg": "bg_mart_rice_aisle_ko",
+   "bg": "bg_rice_grains_pour",
    "source": "2026년 11월 · 뉴스1",
    "cards": [
     {
@@ -156,7 +156,7 @@
    "cards": [
     {
      "type": "polaroid",
-     "asset": "mart_rice_shelf",
+     "asset": "mart_rice_shelf_photo",
      "caption": "마트 쌀 매대",
      "tag": ""
     }
@@ -227,13 +227,8 @@
    "source": "2026년 11월 · 뉴시스 (뉴스통)",
    "cards": [
     {
-     "type": "big",
-     "text": "½",
-     "color": "cyan"
-    },
-    {
-     "type": "note",
-     "text": "그래도 남는다 → ?"
+     "type": "focus",
+     "text": "[절반만] 맞습니다"
     }
    ]
   },
@@ -463,7 +458,7 @@
     },
     {
      "type": "polaroid",
-     "asset": "rice_warehouse_inside",
+     "asset": "rice_warehouse_inside_photo",
      "caption": "정부 창고",
      "tag": ""
     }
@@ -531,7 +526,7 @@
   },
   {
    "line": "s02-14",
-   "bg": "bg_rice_warehouse_aisle",
+   "bg": "bg_grain_warehouse_sacks",
    "source": "2025년 9월 · 매일경제 (다음뉴스)",
    "cards": [
     {
@@ -590,13 +585,8 @@
    "source": "2025년 10월 · SBS Biz",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "price_up_arrow",
-     "tag": "이듬해 쌀값"
-    },
-    {
-     "type": "note",
-     "text": "거둬들였는데\n값이 치솟았다"
+     "type": "focus",
+     "text": "거둬들였는데\n[값이 치솟았다]"
     }
    ]
   },
@@ -779,7 +769,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "onggi_rice_jar",
+     "asset": "onggi_jar_photo",
      "tag": "쌀독"
     },
     {
@@ -867,7 +857,7 @@
     },
     {
      "type": "sticker",
-     "asset": "two_rice_bowls",
+     "asset": "two_rice_bowls_photo",
      "tag": "둘이 먹는 밥"
     }
    ]
@@ -1053,10 +1043,8 @@
    "line": "s03-25",
    "cards": [
     {
-     "type": "big",
-     "text": "누구 말?",
-     "color": "yellow",
-     "sub": "끝에서 다시 만나요"
+     "type": "focus",
+     "text": "비싸다 vs 제값,\n[누구 말이 맞나]"
     }
    ]
   },
@@ -1201,7 +1189,7 @@
     },
     {
      "type": "sticker",
-     "asset": "shopping_basket",
+     "asset": "shopping_basket_photo",
      "tag": "우리 장바구니"
     }
    ]
@@ -1210,14 +1198,8 @@
    "line": "s04-11",
    "cards": [
     {
-     "type": "big",
-     "text": "조금씩 ↑",
-     "color": "yellow",
-     "sub": "높아진 받침대"
-    },
-    {
-     "type": "note",
-     "text": "아무도\n잘못하지 않았는데"
+     "type": "focus",
+     "text": "아무도 잘못 안 했는데\n받침대는 [조금씩 위로]"
     }
    ]
   },
@@ -1408,7 +1390,7 @@
   },
   {
    "line": "s05-11",
-   "bg": "bg_harvested_paddy",
+   "bg": "bg_harvested_field_bales",
    "source": "2025년 9월 · 매일경제 (다음뉴스)",
    "cards": [
     {
@@ -1552,7 +1534,7 @@
   },
   {
    "line": "s05-20",
-   "bg": "bg_rice_mill_factory",
+   "bg": "bg_rice_mill_interior",
    "cards": [
     {
      "type": "big",
@@ -1665,20 +1647,8 @@
    "source": "2025년 10월 · SBS Biz",
    "cards": [
     {
-     "type": "vs",
-     "title": "그 사이",
-     "left": {
-      "label": "정부 창고",
-      "value": "쌀이 묶임",
-      "mark": "✓",
-      "asset": "rice_sack_pile_ko"
-     },
-     "right": {
-      "label": "시장",
-      "value": "쌀이 모자람",
-      "mark": "✕",
-      "asset": "rice_sack_empty"
-     }
+     "type": "focus",
+     "text": "창고엔 쌓이고\n[시장엔 모자랐다]"
     }
    ]
   },
@@ -2143,13 +2113,8 @@
    "line": "s06-24",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "rice_prop_stand",
-     "tag": "한 칸 더 ↑"
-    },
-    {
-     "type": "note",
-     "text": "받침대\n한 칸 더"
+     "type": "focus",
+     "text": "받침대가\n[한 칸 더] 위로"
     }
    ]
   },
@@ -2332,7 +2297,7 @@
   },
   {
    "line": "s07-10",
-   "bg": "bg_plenary_hall_ko",
+   "bg": "bg_parliament_chamber",
    "source": "2025년 8월 · 뉴시스",
    "cards": [
     {
@@ -2573,13 +2538,8 @@
    "line": "s07-24",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "law_book_yanggok",
-     "tag": "법에 적힌 받침대"
-    },
-    {
-     "type": "note",
-     "text": "바닥이\n더 단단해졌다"
+     "type": "focus",
+     "text": "쌀값의 바닥이\n[단단해졌다]"
     }
    ]
   },
@@ -2812,14 +2772,8 @@
    "source": "2026년 3월 · 뉴시스",
    "cards": [
     {
-     "type": "polaroid",
-     "asset": "farmer_paddy_back",
-     "caption": "농민 손에",
-     "tag": ""
-    },
-    {
-     "type": "note",
-     "text": "생각만큼\n크지 않은 몫"
+     "type": "focus",
+     "text": "농민 몫은\n[생각만큼 크지 않다]"
     }
    ]
   },
@@ -3043,7 +2997,7 @@
   },
   {
    "line": "s09-14",
-   "bg": "bg_rice_warehouse_aisle",
+   "bg": "bg_rice_warehouse",
    "cards": [
     {
      "type": "polaroid",
@@ -3483,15 +3437,8 @@
    "line": "s09-40",
    "cards": [
     {
-     "type": "character",
-     "asset": "char_sunrye_worried",
-     "name": "오순례 할머니 (가상)",
-     "tag": "사는 쪽"
-    },
-    {
-     "type": "sticker",
-     "asset": "brother_farmer",
-     "tag": "짓는 쪽"
+     "type": "focus",
+     "text": "사는 쪽도 짓는 쪽도\n[억울하다]"
     }
    ]
   },
@@ -3572,7 +3519,7 @@
   },
   {
    "line": "s10-06",
-   "bg": "bg_mart_rice_aisle_ko",
+   "bg": "bg_rice_grain_piles",
    "cards": [
     {
      "type": "sticker",
@@ -3650,13 +3597,8 @@
    "source": "2026년 8월 · SBS Biz",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "law_book_yanggok",
-     "tag": "법에 적힌 받침대"
-    },
-    {
-     "type": "note",
-     "text": "예전처럼 크게\n내려가긴 어렵다"
+     "type": "focus",
+     "text": "예전처럼 크게\n[내려가긴 어렵다]"
     }
    ]
   },
@@ -3780,7 +3722,7 @@
   },
   {
    "line": "s10-20",
-   "bg": "bg_food_bank",
+   "bg": "bg_food_bank_real",
    "source": "2026년 4월 · 농림축산식품부",
    "cards": [
     {
@@ -4020,7 +3962,7 @@
   },
   {
    "line": "s11-12",
-   "bg": "bg_apartment_kitchen_ko",
+   "bg": "bg_home_kitchen_rice",
    "cards": [
     {
      "type": "big",
@@ -4131,7 +4073,7 @@
    "cards": [
     {
      "type": "polaroid",
-     "asset": "mart_rice_shelf",
+     "asset": "mart_rice_shelf_photo",
      "caption": "갓 찧은 작은 포대",
      "tag": ""
     },
@@ -4322,10 +4264,8 @@
    "bg": "bg_sunset_paddy",
    "cards": [
     {
-     "type": "big",
-     "text": "알고 삽니다",
-     "color": "cyan",
-     "sub": "이제는"
+     "type": "focus",
+     "text": "이제는,\n[알고 삽니다]"
     }
    ]
   },
@@ -4524,18 +4464,6 @@
    "plain": true
   },
   {
-   "id": "bg_rice_warehouse_aisle",
-   "kind": "background",
-   "source": "draw",
-   "brief": "lối đi giữa các chồng bao gạo cao trong kho lương thực lớn, ánh đèn kho"
-  },
-  {
-   "id": "bg_forklift_warehouse",
-   "kind": "background",
-   "source": "draw",
-   "brief": "xe nâng chở pallet bao gạo/bao tải vào kho, người lái nhỏ, nhìn xa"
-  },
-  {
    "id": "bg_price_up_idea",
    "kind": "background",
    "source": "draw",
@@ -4554,12 +4482,6 @@
    "query": "rural village rice fields mountains",
    "brief": "làng quê đồng bằng rộng: ruộng lúa phẳng, vài mái nhà thấp và núi thấp phía xa (như vùng Honam Hàn Quốc)",
    "plain": true
-  },
-  {
-   "id": "bg_rice_mill_factory",
-   "kind": "background",
-   "source": "draw",
-   "brief": "nhà máy xay xát gạo: máy xát, gạo trắng chảy qua máng, bao gạo, người chỉ thấy tay/xa"
   },
   {
    "id": "bg_old_kitchen_ssaldok",
@@ -4603,15 +4525,8 @@
   {
    "id": "bg_grain_warehouse_sacks",
    "kind": "background",
-   "source": "stock",
-   "query": "grain storage warehouse sacks",
-   "brief": "kho dự trữ lương thực khổng lồ, bao tải chất thành núi, góc rộng"
-  },
-  {
-   "id": "bg_harvested_paddy",
-   "kind": "background",
    "source": "draw",
-   "brief": "ruộng lúa đã gặt, gốc rạ và cuộn rơm trắng, trời thu"
+   "brief": "kho dự trữ lương thực khổng lồ, bao tải chất thành núi, góc rộng"
   },
   {
    "id": "bg_rain_paddy",
@@ -4666,12 +4581,6 @@
    "kind": "background",
    "source": "draw",
    "brief": "bàn gỗ với quyển luật dày bìa xanh đậm ghi '양곡관리법', búa thẩm phán, ánh đèn bàn ấm; không chữ số"
-  },
-  {
-   "id": "bg_plenary_hall_ko",
-   "kind": "background",
-   "source": "draw",
-   "brief": "phòng họp toàn thể Quốc hội Hàn Quốc: các hàng ghế hình bán nguyệt, bục chủ tọa, bảng điện tử biểu quyết (chỉ ô màu, không số), người nhỏ không rõ mặt"
   },
   {
    "id": "bg_summer_paddy_green",
@@ -4754,8 +4663,7 @@
   {
    "id": "bg_food_factory_line",
    "kind": "background",
-   "source": "stock",
-   "query": "food factory production line",
+   "source": "draw",
    "brief": "dây chuyền nhà máy thực phẩm, băng chuyền sản phẩm, công nhân đội mũ chỉ thấy tay",
    "plain": true
   },
@@ -4766,12 +4674,6 @@
    "query": "rice cake making machine",
    "brief": "làm bánh gạo (tteok/rice cake): máy ép đẩy ra thanh bánh gạo trắng dài",
    "plain": true
-  },
-  {
-   "id": "bg_food_bank",
-   "kind": "background",
-   "source": "draw",
-   "brief": "kho từ thiện: thùng/túi lương thực xếp sẵn, tình nguyện viên chỉ thấy tay"
   },
   {
    "id": "bg_mart_small_bags_ko",
@@ -4785,12 +4687,6 @@
    "source": "stock",
    "query": "open refrigerator food containers",
    "brief": "tủ lạnh mở cửa, ánh đèn bên trong, hộp đựng thực phẩm ngăn nắp"
-  },
-  {
-   "id": "bg_rice_pouring_jar",
-   "kind": "background",
-   "source": "draw",
-   "brief": "rót gạo trắng vào hũ thủy tinh/hộp kín, chỉ thấy tay"
   },
   {
    "id": "bg_mart_discount_ko",
@@ -4877,12 +4773,6 @@
    "brief": "minh họa: tòa nhà chính phủ Hàn Quốc kiểu đơn giản (biển '정부'), đôi tay lớn bê các bao gạo '쌀' từ chợ vào nhà kho; nền trời xanh nhạt, không chữ số"
   },
   {
-   "id": "mart_rice_shelf",
-   "kind": "polaroid",
-   "source": "draw",
-   "brief": "kệ siêu thị bày nhiều bao gạo, không bảng giá đọc được"
-  },
-  {
    "id": "empty_wallet",
    "kind": "sticker",
    "source": "stock",
@@ -4929,12 +4819,6 @@
    "kind": "sticker",
    "source": "draw",
    "brief": "bát cơm inox có nắp kiểu quán ăn Hàn (공깃밥), nắp hé mở thấy cơm trắng"
-  },
-  {
-   "id": "rice_warehouse_inside",
-   "kind": "polaroid",
-   "source": "draw",
-   "brief": "bên trong kho lương thực lớn, bao gạo chất thành khối"
   },
   {
    "id": "rice_sack_pile_ko",
@@ -4995,12 +4879,6 @@
    "brief": "sân nhà nông thôn Hàn Quốc thập niên 60, mái ngói/rơm, các bao rơm 볏가마니 chất đống sau vụ gặt, trẻ con chạy xa"
   },
   {
-   "id": "onggi_rice_jar",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "chum gốm onggi nâu đen Hàn Quốc có nắp"
-  },
-  {
    "id": "scene_mother_scooping_rice",
    "kind": "scene",
    "source": "draw",
@@ -5036,10 +4914,8 @@
   {
    "id": "rice_bowl_small",
    "kind": "sticker",
-   "source": "stock",
-   "query": "small bowl half rice",
-   "brief": "bát nhỏ chỉ có nửa bát cơm",
-   "plain": true
+   "source": "draw",
+   "brief": "bát nhỏ chỉ có nửa bát cơm"
   },
   {
    "id": "polaroid_brother_paddy",
@@ -5098,12 +4974,6 @@
    "kind": "sticker",
    "source": "draw",
    "brief": "bệ đỡ (받침대) bằng gỗ như con đội, trên đặt bao gạo '쌀'; biểu tượng 'bệ đỡ giá gạo'"
-  },
-  {
-   "id": "shopping_basket",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "giỏ mua hàng siêu thị bằng nhựa đỏ"
   },
   {
    "id": "gears_three",
@@ -5252,13 +5122,6 @@
    "brief": "sổ sách kế toán bìa cứng mở ra"
   },
   {
-   "id": "balance_scale",
-   "kind": "sticker",
-   "source": "stock",
-   "query": "brass balance scale isolated",
-   "brief": "cân đĩa hai bên bằng đồng kiểu cổ"
-  },
-  {
    "id": "ballot_box_ko",
    "kind": "sticker",
    "source": "draw",
@@ -5389,13 +5252,6 @@
    "brief": "nút đỏ chữ '구독' và chuông thông báo vàng"
   },
   {
-   "id": "thumb_rice_sack",
-   "kind": "thumb",
-   "source": "draw",
-   "brief": "Một cảnh liền duy nhất, ánh nắng ấm buổi chiều trong một siêu thị Hàn Quốc sáng sủa: nhân vật chính là MỘT bao gạo 20kg (쌀 포대) bằng giấy kraft trắng ngà, in hình bông lúa vàng và ruộng xanh, đứng thẳng, to chiếm hơn 1/3 khung hình, đặt giữa-phải trên kệ gỗ. Cắm trên bao là một thẻ giá đỏ rất to (không có chữ số). Bên trái, bàn tay một bà cụ (tay áo cardigan nâu đất) vừa chạm vào miệng bao, như đang cân nhắc; chỉ thấy tay, không thấy mặt buồn. Nền mờ phía sau: cửa kính nhìn ra cánh đồng lúa vàng và một dãy nhà kho lớn chất đầy bao gạo. Không chia đôi trước/sau, không ảnh ghép, không mũi tên. Màu bão hòa, tương phản mạnh, dễ nhận ra ở cỡ 160px, không có chữ.",
-   "size": "1280x450"
-  },
-  {
    "id": "bg_rice_sacks_storage",
    "kind": "background",
    "source": "stock",
@@ -5448,6 +5304,102 @@
    "source": "stock",
    "query": "rice sacks conveyor truck loading",
    "brief": "bao gạo đi lên băng chuyền ra xe tải ở nhà máy xay"
+  },
+  {
+   "id": "bg_rice_grains_pour",
+   "kind": "background",
+   "source": "stock",
+   "query": "white rice grains pouring close up slow motion",
+   "brief": "gạo trắng mới xát chảy thành dòng, cận cảnh, ánh sáng ấm; không bao bì, không bảng giá, không chữ",
+   "plain": true
+  },
+  {
+   "id": "bg_harvested_field_bales",
+   "kind": "background",
+   "source": "stock",
+   "query": "harvested rice field straw bales autumn",
+   "brief": "ruộng lúa vừa gặt xong mùa thu: gốc rạ, cuộn rơm bọc trắng nằm rải rác, trời thu trong",
+   "plain": true
+  },
+  {
+   "id": "bg_rice_mill_interior",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bên trong nhà máy xay xát gạo: máy xát, ống dẫn, gạo trắng chảy qua máng, bao gạo xếp; người nhỏ/không thấy mặt, không bảng giá"
+  },
+  {
+   "id": "bg_parliament_chamber",
+   "kind": "background",
+   "source": "stock",
+   "query": "parliament chamber seats wide interior",
+   "brief": "phòng họp toàn thể của quốc hội (nước nào cũng được): các hàng ghế bán nguyệt, nhìn rộng từ trên cao, người rất nhỏ, không khuôn mặt nhận ra được",
+   "plain": true
+  },
+  {
+   "id": "bg_rice_grain_piles",
+   "kind": "background",
+   "source": "draw",
+   "brief": "đống thóc/gạo lớn chất cao sau thu hoạch (sân phơi hoặc kho), gợi cảnh gạo dư; không nhãn, không số"
+  },
+  {
+   "id": "bg_food_bank_real",
+   "kind": "background",
+   "source": "stock",
+   "query": "food bank donation boxes shelves volunteers",
+   "brief": "kho thực phẩm từ thiện: kệ đầy thùng/túi lương thực, tình nguyện viên nhỏ, quay lưng hoặc chỉ thấy tay"
+  },
+  {
+   "id": "bg_home_kitchen_rice",
+   "kind": "background",
+   "source": "stock",
+   "query": "home kitchen counter rice bag container daylight",
+   "brief": "góc bếp gia đình ban ngày: túi gạo/hộp đựng gạo trên mặt bếp, nồi cơm điện; không người, không chữ đọc được",
+   "plain": true
+  },
+  {
+   "id": "mart_rice_shelf_photo",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "kệ siêu thị bày nhiều túi/bao gạo, nhìn chéo; không bảng giá đọc được, không logo lớn"
+  },
+  {
+   "id": "rice_warehouse_inside_photo",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "grain warehouse interior stacked sacks",
+   "brief": "bên trong kho lương thực lớn, bao tải chất thành khối cao, ánh sáng từ cửa kho; không chữ",
+   "plain": true
+  },
+  {
+   "id": "two_rice_bowls_photo",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hai bát cơm trắng nhỏ đặt cạnh nhau, nền trắng/tách nền"
+  },
+  {
+   "id": "onggi_jar_photo",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "korean onggi earthenware jar isolated",
+   "brief": "chum gốm onggi nâu đen Hàn Quốc có nắp, tách nền",
+   "plain": true
+  },
+  {
+   "id": "shopping_basket_photo",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "red plastic shopping basket isolated",
+   "brief": "giỏ mua hàng siêu thị bằng nhựa đỏ, rỗng, tách nền, không logo",
+   "plain": true
+  },
+  {
+   "id": "thumb_rice_sack_photo",
+   "kind": "thumb",
+   "source": "stock",
+   "size": "1280x720",
+   "query": "burlap sack full of white rice landscape",
+   "brief": "Ảnh thật ngang: MỘT bao tải gạo đầy gạo trắng, miệng bao mở, gạo tràn ra, có muỗng xúc gạo; bao to, sắc nét, đặt ở nửa dưới hoặc lệch phải để chữ phía trên không che; ánh nắng ấm, màu bão hòa; không chữ, không logo, không mặt người; dễ nhận ra ở cỡ 160px",
+   "plain": true
   }
  ]
 }

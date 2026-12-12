@@ -6,19 +6,21 @@
  ],
  "title": "\"쌀 한 포대 사기 겁나요\" 남아도는 쌀이 6만 원 넘는 진짜 이유",
  "thumbnail": {
+  "style": "photo",
   "images": [
-   "thumb_rice_sack"
+   "thumb_rice_sack_photo"
   ],
-  "arrow": false,
-  "line1": "\"창고엔 남는다던데\"",
-  "line2": "덜 먹는데 비싼 쌀",
+  "line1": "\"창고엔 [남는다던데]\"",
+  "line2": "덜 먹는데 [비싼 쌀]",
   "tag": "한 포대 6만 3천 원대?!",
   "image_briefs": [
    {
-    "id": "thumb_rice_sack",
+    "id": "thumb_rice_sack_photo",
     "kind": "thumb",
-    "size": "1280x450",
-    "brief": "Một cảnh liền duy nhất, ánh nắng ấm buổi chiều trong một siêu thị Hàn Quốc sáng sủa: nhân vật chính là MỘT bao gạo 20kg (쌀 포대) bằng giấy kraft trắng ngà, in hình bông lúa vàng và ruộng xanh, đứng thẳng, to chiếm hơn 1/3 khung hình, đặt giữa-phải trên kệ gỗ. Cắm trên bao là một thẻ giá đỏ rất to (không có chữ số). Bên trái, bàn tay một bà cụ (tay áo cardigan nâu đất) vừa chạm vào miệng bao, như đang cân nhắc; chỉ thấy tay, không thấy mặt buồn. Nền mờ phía sau: cửa kính nhìn ra cánh đồng lúa vàng và một dãy nhà kho lớn chất đầy bao gạo. Không chia đôi trước/sau, không ảnh ghép, không mũi tên. Màu bão hòa, tương phản mạnh, dễ nhận ra ở cỡ 160px, không có chữ."
+    "source": "stock",
+    "size": "1280x720",
+    "query": "burlap sack full of white rice landscape",
+    "brief": "Ảnh thật ngang: MỘT bao tải gạo đầy gạo trắng, miệng bao mở, gạo tràn ra, có muỗng xúc gạo; bao to, sắc nét, đặt ở nửa dưới hoặc lệch phải để chữ phía trên không che; ánh nắng ấm, màu bão hòa; không chữ, không logo, không mặt người; dễ nhận ra ở cỡ 160px"
    }
   ]
  },
