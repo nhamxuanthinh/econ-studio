@@ -180,11 +180,7 @@ def script_starts(cues: list, texts: list[str], min_ratio: float = 0.6) -> tuple
         for k, ch in enumerate(s):
             heard.append(ch)
             htime.append(a + (b - a) * k / max(len(s), 1))
-    script, owner = [], []
-    for i, t in enumerate(texts):
-        s = _DROP.sub("", t)
-        script += list(s)
-        owner += [i] * len(s)
+    script = [ch for t in texts for ch in _DROP.sub("", t)]
     if not heard or not script:
         return None, []
     sm = SequenceMatcher(None, heard, script, autojunk=False)

@@ -123,12 +123,12 @@ def test_slug_sequential():
     assert slugify({"01-ko", "02-ko"}, "ja") == "03-ja"
 
 
-def test_bg_runs_frame_exact():
+def test_runs_frame_exact():
     from studio import render
     specs = [{"bg": "a", "dur": 1.01}, {"bg": "a", "dur": 2.02}, {"bg": "b", "dur": 0.5}, {"bg": "a", "dur": 1.0}]
-    runs = render._bg_runs(specs)
-    assert [r[0] for r in runs] == ["a", "b", "a"]
-    assert sum(r[1] for r in runs) == round(sum(s["dur"] for s in specs) * render.FPS)
+    runs = render._runs(specs)
+    assert [r["bg"] for r in runs] == ["a", "b", "a"]
+    assert sum(r["nf"] for r in runs) == round(sum(s["dur"] for s in specs) * render.FPS)
 
 
 def test_stock_license_gate(data, monkeypatch):
@@ -363,14 +363,14 @@ def test_runs_and_groups_cover_timeline():
     specs = [{"bg": random.choice("abc"), "clip": random.choice(["", "", "x"]), "dur": random.uniform(0.4, 7)}
              for _ in range(200)]
     runs = render._runs(specs)
-    assert [(r["bg"], r["nf"], r["clip"]) for r in runs] == render._bg_runs(specs)
+    assert all((a["bg"], a["clip"]) != (b["bg"], b["clip"]) for a, b in zip(runs, runs[1:]))   # gộp hết câu liền nhau cùng nền
+    assert sum(r["nf"] for r in runs) == round(sum(s["dur"] for s in specs) * render.FPS)       # không trôi khung
     assert sum(sum(r["lf"]) for r in runs) == sum(r["nf"] for r in runs)
     assert [i for r in runs for i in r["lines"]] == list(range(len(specs)))
 
 
 def _scene_inputs(tmp_path, monkeypatch, bg_kind):
     """Dựng một cảnh thật bằng ffmpeg (x264) và trả số khung đầu ra + khung bắt đầu của từng câu."""
-    import json as _j
     import subprocess as sp
     from PIL import Image
     from studio import render, project

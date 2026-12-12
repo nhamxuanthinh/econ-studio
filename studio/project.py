@@ -19,13 +19,10 @@ from __future__ import annotations
 
 import json
 import re
-import unicodedata
 import zipfile
 from pathlib import Path
 
 from .config import S
-
-STAGES = ("research", "script", "review", "visuals", "illustrate", "tts", "render", "package", "done")
 
 
 def pdir(slug: str) -> Path:

@@ -86,7 +86,7 @@ def sys_install(name: str, winget_id: str, brew: str, apt: str, check: bool) -> 
     return False
 
 
-def need_tool(name, exe, winget_id, brew, apt, check, test=None) -> bool:
+def need_tool(name, exe, winget_id, brew, apt, check) -> bool:
     if shutil.which(exe):
         ok(name, shutil.which(exe)); return True
     if sys_install(name, winget_id, brew, apt, check) and shutil.which(exe):

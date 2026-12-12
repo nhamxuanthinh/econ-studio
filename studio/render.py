@@ -299,18 +299,14 @@ def compose(spec: dict, size: tuple[int, int] = (1920, 1080)):
     return base.convert("RGB").resize(size) if size != (1920, 1080) else base.convert("RGB")
 
 
-def _bg_runs(specs: list[dict]) -> list[tuple[str, int, str]]:
-    """Gộp các câu liền nhau cùng nền (và cùng clip) -> [(bg, số khung, clip)] theo khung 30fps, không trôi."""
-    runs, t = [], 0.0
-    for s in specs:
-        f0, t = round(t * FPS), t + s["dur"]
-        nf = round(t * FPS) - f0
-        clip = s.get("clip", "")
-        if runs and runs[-1][0] == s["bg"] and runs[-1][2] == clip:
-            runs[-1] = (s["bg"], runs[-1][1] + nf, clip)
-        else:
-            runs.append((s["bg"], nf, clip))
-    return runs
+def _ov_list(sdir: Path, ov: list[tuple[str, int]]) -> Path:
+    """Danh sách concat cho lớp thẻ: mỗi PNG giữ đúng số khung của câu (file tạm, người gọi tự xoá)."""
+    fr = f"option framerate {FPS}\n"              # ảnh PNG mặc định 25 fps: làm tròn mốc câu lệch 1 khung
+    ov = [(a, n) for a, n in ov if n > 0]
+    lst = sdir / f"_ov_{uuid.uuid4().hex}.txt"
+    lst.write_text("".join(f"file '{Path(a).as_posix()}'\n{fr}duration {n / FPS:.6f}\n" for a, n in ov)
+                   + f"file '{Path(ov[-1][0]).as_posix()}'\n{fr}", encoding="utf-8")
+    return lst
 
 
 def _bg_segment(slug: str, bg: str, plate: str, nframes: int, k: int, clip: str = "",
@@ -377,10 +373,7 @@ def _bg_segment(slug: str, bg: str, plate: str, nframes: int, k: int, clip: str 
         src_of = {u: pre for u in uses}
     cur = src_of.get("ov", pre)
     if ov:                                       # lớp thẻ: mỗi ảnh đổi sang yuva420p MỘT lần rồi mới nhân khung
-        lst = sdir / f"_ov_{uuid.uuid4().hex}.txt"
-        fr = f"option framerate {FPS}\n"          # ảnh PNG mặc định 25 fps: làm tròn mốc câu lệch 1 khung
-        body = "".join(f"file '{Path(a).as_posix()}'\n{fr}duration {n / FPS:.6f}\n" for a, n in ov if n > 0)
-        lst.write_text(body + f"file '{Path([a for a, n in ov if n > 0][-1]).as_posix()}'\n{fr}", encoding="utf-8")
+        lst = _ov_list(sdir, ov)
         n = inputs.count("-i")
         inputs += ["-f", "concat", "-safe", "0", "-i", str(lst)]
         chains.append(f"[{n}:v]format=yuva420p,fps={FPS}[o]")
@@ -511,10 +504,7 @@ def _transition(slug: str, prev_last: Path, head_bg: Path, ov: list[tuple[str, i
         return name(want), want
     tag = uuid.uuid4().hex
     d = (nf - 1) / FPS                            # khung cuối đã hoàn toàn là nền mới: nối vào thân cảnh không giật
-    fr = f"option framerate {FPS}\n"
-    lst = sdir / f"_ov_{tag}.txt"
-    body = "".join(f"file '{Path(a).as_posix()}'\n{fr}duration {n / FPS:.6f}\n" for a, n in ov if n > 0)
-    lst.write_text(body + f"file '{Path([a for a, n in ov if n > 0][-1]).as_posix()}'\n{fr}", encoding="utf-8")
+    lst = _ov_list(sdir, ov)
     tmp = sdir / f"_tmp_{tag}.mp4"
     args = ["-loop", "1", "-framerate", str(FPS), "-i", str(prev_last), "-i", str(head_bg),
             "-f", "concat", "-safe", "0", "-i", str(lst), "-filter_complex",
