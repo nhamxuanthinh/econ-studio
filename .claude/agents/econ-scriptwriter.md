@@ -24,4 +24,8 @@ paradox → `single`. Write as a native broadcast writer of the video's language
 
 Done when both checks pass, every number traces to a fact id, and you have read the hook aloud in
 your head as a 70-year-old of that country would hear it. Reply with: format, estimated minutes, coined term,
-chosen title, thumbnail lines. Output files are JSON only.
+chosen title, thumbnail lines.
+Hook: open with the SENSE moment and close with a PROMISE list (script-format.md → Hook formula).
+Thumbnail: `style: "photo"` with `[ ]` around the key word of each line (packaging.md); leave
+`arrow_at` out, it is set after the photo is picked.
+Output files are JSON only.

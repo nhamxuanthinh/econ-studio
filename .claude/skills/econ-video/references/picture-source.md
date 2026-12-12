@@ -66,7 +66,7 @@ Every asset in `beats.json` → `assets` carries `source`:
 | sticker | **real cutout** | any physical object a photo can show (milk bottle, carton, cow, coins, cheese, fridge, truck, phone, scale) | text in the video's language is the point (a price tag, a sign, a contract), a specific local brand, an icon or idea (gears for a mechanism, a one-way sign as metaphor, comment bubbles) |
 | character | draw, always | never | always |
 | polaroid | **real** | a real place, thing or scene shown sharply (backgrounds are blurred): a farm, a port, a shelf, an old-style kitchen | it shows a character |
-| thumb | draw | a real photo of the hero object exists and reads at small size | otherwise |
+| thumb | **real** (`photo` style, packaging.md) | a real landscape photo of the hero object reads at 160 px | no such photo: draw it and use `band` style |
 
 ## 5. Legal limits (never waived)
 

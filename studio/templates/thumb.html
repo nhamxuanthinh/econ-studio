@@ -19,6 +19,17 @@ html, body { width: 1280px; height: 720px; overflow: hidden; background: #000; }
 #l1 { color: #fff; font-size: 112px; }
 #l1.gold { color: #ffd43b; }
 #l2 { color: #33e0ff; font-size: 116px; }
+/* kiểu "photo" (học từ 숨은 설계): ảnh thật tràn khung, chữ to viền đen đè lên ảnh, [từ khóa] vàng, mũi tên cong đỏ */
+body.photo #pics { height: 720px; }
+body.photo #band { top: 0; bottom: auto; height: 330px; background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.25) 70%, rgba(0,0,0,0));
+  justify-content: flex-start; padding-top: 22px; gap: 0; }
+body.photo .l { -webkit-text-stroke: 16px #000; paint-order: stroke fill; text-shadow: 0 6px 10px rgba(0,0,0,.5); }
+body.photo #l1 { color: #fff; font-size: 112px; }
+body.photo #l2 { color: #fff; font-size: 112px; }
+body.photo #l2.solid { color: #ffe600; }
+.l em { font-style: normal; color: #ffe600; }
+body.photo #tag { top: auto; bottom: 34px; font-size: 54px; }
+#curve { position: absolute; width: 300px; height: 300px; display: none; }
 #tag { position: absolute; right: 26px; top: 356px; font-family: var(--display); font-size: 46px; color: #b6ff3b;
   -webkit-text-stroke: 7px #0b3d10; paint-order: stroke fill; transform: rotate(-6deg); transform-origin: right center; white-space: nowrap; }
 </style>
@@ -27,6 +38,9 @@ html, body { width: 1280px; height: 720px; overflow: hidden; background: #000; }
 <div id="t">
   <div id="pics"></div>
   <svg id="arrow" viewBox="0 0 140 100"><path d="M5 38 H85 V10 L135 50 L85 90 V62 H5 Z" fill="#e8312c" stroke="#fff" stroke-width="6"/></svg>
+  <svg id="curve" viewBox="0 0 300 300"><path d="M40 20 C 10 150, 90 230, 205 228" fill="none" stroke="#000" stroke-width="58" stroke-linecap="round"/>
+    <path d="M40 20 C 10 150, 90 230, 205 228" fill="none" stroke="#ff2a1a" stroke-width="40" stroke-linecap="round"/>
+    <path d="M182 160 L 292 230 L 182 296 Z" fill="#ff2a1a" stroke="#000" stroke-width="9" stroke-linejoin="round"/></svg>
   <div id="band"><div id="l1" class="l"></div><div id="l2" class="l"></div></div>
   <div id="tag"></div>
 </div>
@@ -37,8 +51,21 @@ window.renderThumb = async function (d) {
   const pics = document.getElementById("pics");
   pics.innerHTML = (d.images || []).map(u => `<img src="${u}">`).join("");
   document.getElementById("arrow").style.display = (d.images || []).length === 2 && d.arrow ? "block" : "none";
+  const photo = d.style === "photo";
+  document.body.className = photo ? "photo" : "";
   const l1 = document.getElementById("l1"), l2 = document.getElementById("l2");
-  l1.textContent = d.line1 || ""; l2.textContent = d.line2 || ""; l1.className = "l" + (d.gold ? " gold" : "");
+  const esc = s => String(s ?? "").replace(/[&<>"]/g, ch => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"})[ch]);
+  const hl = s => esc(s).replace(/\[([^\]]+)\]/g, "<em>$1</em>");
+  l1.innerHTML = hl(d.line1); l2.innerHTML = hl(d.line2);
+  l1.className = "l" + (d.gold ? " gold" : "");
+  l2.className = "l" + (photo && !String(d.line2 || "").includes("[") ? " solid" : "");
+  const cv = document.getElementById("curve");
+  if (photo && Array.isArray(d.arrow_at)) {           // [x, y] 0-1: đầu mũi tên chỉ vào vật chính
+    const [ax, ay] = d.arrow_at, flip = ax < 0.5;      // vật ở nửa trái -> mũi tên đến từ bên phải
+    cv.style.display = "block";
+    cv.style.left = (ax * 1280 - (flip ? 8 : 292)) + "px"; cv.style.top = (ay * 720 - 230) + "px";
+    cv.style.transform = flip ? "scaleX(-1)" : "";
+  } else cv.style.display = "none";
   document.getElementById("tag").textContent = d.tag || "";
   await document.fonts.ready;
   await Promise.all([...document.images].map(im => im.decode()));

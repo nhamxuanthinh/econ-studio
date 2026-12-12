@@ -48,11 +48,21 @@ Scored against H1-H5 in `topic-fit.md`: object + money figure in the first sente
 paradox before 0:30 (~160 spoken characters), a home memory of the object near 1:00, a promise of
 a check on the viewer's own item before 1:15.
 
-1. Paradox with two numbers, then and now.
-2. A concrete scene: price on the shelf, the bag on the balcony.
-3. A first-person quote from a viewer-like person.
-4. The common explanation, then HALF-RIGHT (single) / the reveal of rank 1's theme (top7).
-5. PROMISE.
+Open with a **sensory moment** (owner's choice 2026-12-12, learned from 숨은 설계, whose hook runs
+"고속도로를 달리다 보면 … 바퀴 밑에서 덜컹, 덜컹 … 여러분도 한 번쯤 느껴 보셨을 겁니다"): the viewer
+should feel they are standing there before any explanation starts.
+
+1. SENSE: a present-tense everyday moment with the object, told through one or two senses (what
+   you see on the shelf, the sound, the smell of roasting, the weight in the hand), and the
+   object's price or quantity in that same first sentence (keeps H1). "마트 냉장고 앞, 국산 흰 우유
+   1리터를 집으면 3천 원이 찍힙니다."
+2. SHARED: one short line that makes it the viewer's own memory ("여러분도 한 번쯤 느껴 보셨을 겁니다").
+3. Paradox as a question with two numbers, then and now ("그런데 왜 …일까요?").
+4. A first-person quote from a viewer-like person.
+5. EASY-ANSWER → dismissal: name the answer everyone assumes and knock it down in two beats
+   ("그냥 수입이 많아서일까요? 아닙니다."), then HALF-RIGHT (single) / the reveal of rank 1's theme (top7).
+6. PROMISE as a list of 2-3 concrete surprises the video will open ("… 이유, … 라는 사실, 그리고 …까지"),
+   ending with the check the viewer can do on their own item (H5).
 
 Limit the "not A but B" construction to 5 per script; the reference scripts overused it (17-21).
 

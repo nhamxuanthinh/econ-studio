@@ -285,6 +285,7 @@ def thumbnail(slug: str) -> Path:
     th = project.load(slug, "package.json")["thumbnail"]
     data = {"images": [_url(slug, a) for a in th.get("images", [])], "arrow": th.get("arrow", False),
             "line1": th["line1"], "line2": th["line2"], "tag": th.get("tag", ""), "gold": th.get("gold", False),
+            "style": th.get("style", "band"), "arrow_at": th.get("arrow_at"),
             "lang": langs.of(slug).code}
     out = project.pdir(slug) / "upload" / "thumbnail.jpg"
     out.parent.mkdir(parents=True, exist_ok=True)

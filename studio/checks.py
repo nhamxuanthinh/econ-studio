@@ -188,7 +188,24 @@ def package(slug: str, need_assets: bool = True) -> list[Issue]:
     if th.get("line1") and not re.match(rf"^\s*[{q}]", th["line1"]):
         iss.append(("error", "thumbnail", "line1 phải là câu trích trong ngoặc kép"))
     q_title = re.findall(r'["“「『](.+?)["”」』]', title)
-    q_thumb = re.findall(r'["“「『](.+?)["”」』]', th.get("line1", ""))
+    q_thumb = re.findall(r'["“「『](.+?)["”」』]', re.sub(r"[\[\]]", "", th.get("line1", "")))
+    for k in ("line1", "line2"):
+        if str(th.get(k, "")).count("[") != str(th.get(k, "")).count("]"):
+            iss.append(("error", "thumbnail", f"{k}: ngoặc [ ] tô vàng phải đóng mở đủ"))
+    if th.get("style", "band") not in ("band", "photo"):
+        iss.append(("error", "thumbnail", "style phải là photo hoặc band"))
+    if th.get("style") == "photo":
+        if len(th.get("images", [])) != 1:
+            iss.append(("error", "thumbnail", "style photo dùng đúng 1 ảnh thật tràn khung"))
+        at = th.get("arrow_at")
+        if at is not None and not (isinstance(at, list) and len(at) == 2 and all(0 <= v <= 1 for v in at)):
+            iss.append(("error", "thumbnail", "arrow_at phải là [x, y] trong khoảng 0-1"))
+        for a in th.get("images", []):
+            ap = render.asset_path(slug, a) if need_assets else None
+            if ap and ap.suffix == ".svg":
+                iss.append(("warn", "thumbnail", f"style photo nhưng '{a}' là hình vẽ: tìm ảnh thật, hoặc đổi style band"))
+    elif th.get("images") is not None:
+        iss.append(("warn", "thumbnail", "thumbnail kiểu band (hình vẽ): nên dùng style photo với ảnh thật nếu có"))
     if q_title and q_thumb and q_title[0].strip() == q_thumb[0].strip():
         iss.append(("warn", "thumbnail", "câu trích thumbnail nên KHÁC câu trích tiêu đề"))
     if not 1 <= len(th.get("images", [])) <= 2:

@@ -45,7 +45,8 @@ Re-angling keeps the object and moves the frame: "국산이라 믿었는데 깨�
 
 ## Hook (0-60 s) — scored by the reviewer (pass: >= 4 of 5)
 
-- **H1** First sentence (<= 5 s) names the object with a money or quantity figure. Never open by
+- **H1** First sentence (<= 5 s) names the object with a money or quantity figure, told as a
+  sensory moment the viewer has lived (see script-format.md → Hook formula). Never open by
   reading comments or like counts.
 - **H2** The object's paradox lands before 0:30 (about the first 160 spoken characters).
 - **H3** A "대체 왜 ~걸까요?" question before 1:00; at most 2 macro statistics before it.

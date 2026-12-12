@@ -16,7 +16,9 @@ folder `data/studio/<slug>/`.
 4. Write `beats.json`: one beat for every line, and the `assets` list with a precise brief for each
    new id (subject, pose, emotion, setting, key colors), its `source` (stock/draw) and, for stock,
    an English `query`. Include the thumbnail `image_briefs` from
-   package.json in `assets` too.
+   package.json in `assets` too: with `thumbnail.style: "photo"` (the default, packaging.md) its
+   image is `kind: "thumb"`, `source: "stock"`, size 1280x720, with an English `query` for a
+   landscape photo of the hero object.
 5. Run `studio check <slug> beats --draft` and fix until `beats: OK`.
 
 Lean on real pictures (target 70–85% of background time, 8–14 `clip` cards, real polaroids and

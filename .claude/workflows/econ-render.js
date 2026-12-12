@@ -42,6 +42,8 @@ for (let round = 1; round <= 3; round++) {
     + '(e.g. a clip showing the wrong food), a picture with numbers on a number line, the same frame repeated, a broken layout. '
     + `Fix what you can in data/studio/${slug}/beats.json (swap a card, use another asset already in the project, shorten text) and run `
     + `\`${S} check ${slug} beats package\` until OK. Report fixes by line id. Put an asset in "redraw" only when its own SVG is wrong and must be redrawn. `
+    + 'Photo-style thumbnail (package.json thumbnail.style "photo"): the red arrow must point at the hero object without covering it or the text; '
+    + 'set or adjust thumbnail.arrow_at [x, y] (fractions of the frame, the arrow tip) in package.json, or remove it when the hero needs no pointer. '
     + 'clean = you found nothing to fix. Do not render yourself.',
     { label: `QA ${round}`, phase: 'QA', schema: QA })
   if (qa.redraw.length) {
