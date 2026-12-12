@@ -173,7 +173,7 @@ def cmd_voice_all(a):
 
 
 def cmd_produce(a):
-    """Từ beats + assets + package -> upload/ hoàn chỉnh."""
+    """Từ beats + assets + package -> data/upload/<slug>/ hoàn chỉnh."""
     for w in ("script", "beats", "package"):
         if not _print_issues(w, checks.run(a.slug, w)):
             return 1
@@ -195,7 +195,7 @@ def cmd_produce(a):
 
 
 def cmd_verify(a):
-    up = project.pdir(a.slug) / "upload"
+    up = project.upload_dir(a.slug)
     ok = True
     for f in (project.video_name(a.slug), project.thumb_name(a.slug), "title.txt", "description.txt", "tags.txt", "pinned_comment.txt", "upload.json", "media.html"):
         p = up / f
@@ -257,7 +257,7 @@ def main(argv=None):
     p = sp.add_parser("frames"); p.add_argument("slug"); p.add_argument("--only", nargs="*"); p.set_defaults(fn=lambda a: print(len(render.frames(a.slug, a.only)), "khung"))
     p = sp.add_parser("sheet"); p.add_argument("slug"); p.set_defaults(fn=lambda a: print("\n".join(map(str, render.sheet(a.slug)))))
     p = sp.add_parser("thumb"); p.add_argument("slug"); p.set_defaults(fn=lambda a: print(render.thumbnail(a.slug)))
-    p = sp.add_parser("media-list", help="upload/media.html: ảnh/clip thật hiện trong khung (không tính nền)"); p.add_argument("slugs", nargs="+"); p.set_defaults(fn=lambda a: [print(media_list.build(s_)) for s_ in a.slugs] and None)
+    p = sp.add_parser("media-list", help="data/upload/<slug>/media.html: ảnh/clip thật hiện trong khung (không tính nền)"); p.add_argument("slugs", nargs="+"); p.set_defaults(fn=lambda a: [print(media_list.build(s_)) for s_ in a.slugs] and None)
     p = sp.add_parser("voice-all"); p.add_argument("slugs", nargs="*"); p.add_argument("--no-render", action="store_true"); p.set_defaults(fn=cmd_voice_all)
     p = sp.add_parser("produce"); p.add_argument("slug"); p.add_argument("--dry", action="store_true"); p.add_argument("--retts", action="store_true"); p.set_defaults(fn=cmd_produce)
     p = sp.add_parser("verify"); p.add_argument("slug"); p.set_defaults(fn=cmd_verify)

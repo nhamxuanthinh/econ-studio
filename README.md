@@ -117,7 +117,7 @@ chạy trong test và trong hook trước commit. Sau khi clone, bật hook mộ
 2. File danh sách: mỗi dòng một đề tài (.txt/.md/.docx). Dòng thụt vào hoặc `ghi chú:` ngay dưới =
    ghi chú cho đề tài đó; `[x]` = bỏ qua. Ngôn ngữ: dòng `lang: ja` áp cho các đề tài bên dưới,
    hoặc `[ja] đề tài` cho riêng một dòng; mặc định `ko` (đổi bằng `studio add file --lang ja`).
-3. Đầu ra mỗi video: `data/studio/<slug>/upload/` gồm `<slug>.mp4`, `<slug>.jpg` (thumbnail), `title.txt`,
+3. Đầu ra mỗi video: `data/upload/<slug>/` gồm `<slug>.mp4`, `<slug>.jpg` (thumbnail), `title.txt`,
    `description.txt`, `tags.txt`, `pinned_comment.txt`, `upload.json`. Thư mục đánh số `01-ko`, `02-ko`, `09-ja`…
 
 ### Cài trên máy mới

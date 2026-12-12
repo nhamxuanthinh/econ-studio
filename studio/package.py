@@ -3,6 +3,8 @@ Mô tả theo đúng khuôn kênh mẫu: hashtag -> tóm tắt -> 📌 số li�
 ✅ chapter (tính từ timeline thật) -> ▶참고자료 -> ▶면책 -> hashtag cuối."""
 from __future__ import annotations
 
+import json
+
 from . import langs, project
 from .checks import claim
 
@@ -47,7 +49,7 @@ def build(slug: str) -> dict:
     lang = langs.of(slug)
     ui = lang.ui
     dot = "・" if lang.code == "ja" else "·"
-    up = project.pdir(slug) / "upload"
+    up = project.upload_dir(slug)
     up.mkdir(parents=True, exist_ok=True)
 
     tags = [t.lstrip("#") for t in p.get("tags", [])]
@@ -121,5 +123,5 @@ def build(slug: str) -> dict:
             "containsSyntheticMedia": True, "madeForKids": False,
             "files": {"video": project.video_name(slug), "thumbnail": project.thumb_name(slug)},
             "alt_titles": p.get("titles", [])}
-    project.save(slug, "upload/upload.json", meta)
+    (up / "upload.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     return meta

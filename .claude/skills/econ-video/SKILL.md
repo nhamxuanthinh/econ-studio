@@ -13,7 +13,7 @@ CLI, enforce the gates and keep the queue honest. Every command runs from the re
 folder holding `.claude/`, normally your working directory) as `.venv\Scripts\python -m studio …`
 on Windows or `.venv/bin/python -m studio …` on macOS/Linux (written `studio …` below). No `.venv`
 yet → set it up first (README → Studio → "Cài trên máy mới").
-A video's files live in `data/studio/<slug>/`; its deliverable is `data/studio/<slug>/upload/`.
+A video's files live in `data/studio/<slug>/`; its deliverable is `data/upload/<slug>/` (all videos' upload folders side by side, so the owner uploads `data/upload/` in one go).
 
 ## 0. Start
 
@@ -96,7 +96,7 @@ Each stage ends on its gate. Pass the slug in every agent prompt; agents know th
    and `studio check <slug> beats package` OK.
 6. **tts** — `studio tts <slug>` (ai33, a few minutes; reruns reuse finished tasks, never pay twice).
 7. **render** — `studio produce <slug>`. It renders frames, video, thumbnail, upload texts,
-   `upload/media.html` (every licensed real photo/clip shown in a card, not backgrounds, with
+   `data/upload/<slug>/media.html` (every licensed real photo/clip shown in a card, not backgrounds, with
    timestamps, lines and credits; `studio media-list <slug>` rebuilds it alone) and prints QA sheet paths. Look at every sheet and at the thumbnail `upload/<slug>.jpg` (Read the images).
    Fix what you see: overflowing or overlapping text, an empty or wrong card, a picture that does
    not match its line, the same frame repeated, and any real picture that breaks

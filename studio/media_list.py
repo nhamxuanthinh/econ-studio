@@ -1,4 +1,4 @@
-"""upload/media.html: danh sách ảnh thật / clip thật (footage có giấy phép) xuất hiện TRONG khung của video.
+"""data/upload/<slug>/media.html: danh sách ảnh thật / clip thật (footage có giấy phép) xuất hiện TRONG khung của video.
 Không tính ảnh/video làm nền (bg) và hình tự vẽ. Mỗi mục: xem trước, mốc thời gian từng lần xuất hiện
 (bấm để tua video), câu thoại lúc đó, nguồn + tác giả + giấy phép."""
 from __future__ import annotations
@@ -89,7 +89,7 @@ const f=p.dataset.f;document.querySelectorAll('.item').forEach(it=>it.hidden=!(f
 
 def build(slug: str) -> Path:
     pd = project.pdir(slug)
-    up = pd / "upload"
+    up = project.upload_dir(slug)
     up.mkdir(parents=True, exist_ok=True)
     items = collect(slug)
     title = ""

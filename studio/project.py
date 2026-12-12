@@ -12,7 +12,7 @@ data/studio/
     assets/*.svg                 econ-illustrator
     audio/                       TTS ai33 từng đoạn + narration.wav + timeline.json
     frames/                      PNG từng beat
-    upload/                      ĐẦU RA CUỐI: <slug>.mp4, <slug>.jpg (thumbnail), title.txt, description.txt,
+    (data/upload/<slug>/)        ĐẦU RA CUỐI: <slug>.mp4, <slug>.jpg (thumbnail), title.txt, description.txt,
                                  tags.txt, pinned_comment.txt, upload.json
 """
 from __future__ import annotations
@@ -32,13 +32,18 @@ def pdir(slug: str) -> Path:
     return S.data_dir / slug
 
 
+def upload_dir(slug: str) -> Path:
+    """Đầu ra để đăng, gom chung một chỗ: data/upload/<slug>/ (tải cả thư mục upload lên một lần)."""
+    return S.data_dir.parent / "upload" / slug
+
+
 def video_name(slug: str) -> str:
     """Tên file video đầu ra theo số thứ tự video (01-ko.mp4...), chia sẻ khỏi phải đổi tên."""
     return f"{slug}.mp4"
 
 
 def video_path(slug: str) -> Path:
-    return pdir(slug) / "upload" / video_name(slug)
+    return upload_dir(slug) / video_name(slug)
 
 
 def thumb_name(slug: str) -> str:
@@ -46,7 +51,7 @@ def thumb_name(slug: str) -> str:
 
 
 def thumb_path(slug: str) -> Path:
-    return pdir(slug) / "upload" / thumb_name(slug)
+    return upload_dir(slug) / thumb_name(slug)
 
 
 def load(slug: str, name: str, default=None):
