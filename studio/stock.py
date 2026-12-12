@@ -165,12 +165,19 @@ def yt_license(video_id: str) -> dict:
             "channel_url": info.get("channel_url") or "", "height": info.get("height")}
 
 
+def _yt_fmt(height: int) -> str:
+    """Ưu tiên luồng tải https trực tiếp: với luồng HLS (m3u8) ffmpeg không tua tới đoạn giữa được,
+    tải theo đoạn ra file rỗng (vd video bKaS-fQUc6w chỉ có 360p, yt-dlp chọn itag 605 HLS)."""
+    h = f"[height<={height}]"
+    return (f"bv*{h}[ext=mp4][protocol=https]/bv*{h}[protocol=https]/b{h}[protocol=https]/"
+            f"bv*{h}[ext=mp4]/bv*{h}/b{h}/b")
+
+
 def _yt_download(video_id: str, out: Path, section: tuple[float, float] | None, height: int) -> Path:
     import yt_dlp
     from yt_dlp.utils import download_range_func
 
-    o = _yt_opts(format=f"bv*[height<={height}][ext=mp4]/bv*[height<={height}]/b[height<={height}]/b",
-                 outtmpl=str(out.with_suffix("")) + ".%(ext)s")
+    o = _yt_opts(format=_yt_fmt(height), outtmpl=str(out.with_suffix("")) + ".%(ext)s")
     if section:
         o.update(download_ranges=download_range_func(None, [section]), force_keyframes_at_cuts=True)
     with yt_dlp.YoutubeDL(o) as y:
@@ -178,8 +185,28 @@ def _yt_download(video_id: str, out: Path, section: tuple[float, float] | None, 
     got = Path(info["requested_downloads"][0]["filepath"])
     if not got.is_file() or got.stat().st_size < 10_000:
         got.unlink(missing_ok=True)
-        raise RuntimeError(f"YouTube trả về file rỗng cho {video_id} (đoạn này không tải được): chọn mốc --start khác hoặc ứng viên khác")
+        if section:   # tải theo đoạn hỏng -> tải cả video rồi tự cắt đoạn trên máy
+            return _yt_cut_local(video_id, out, section, height)
+        raise RuntimeError(f"YouTube trả về file rỗng cho {video_id}: chọn ứng viên khác")
     return got
+
+
+def _yt_cut_local(video_id: str, out: Path, section: tuple[float, float], height: int) -> Path:
+    full = _yt_full(video_id) if height <= 360 else None
+    if full is None:
+        full = RAW / f"youtube_{video_id}_{height}_full.mp4"
+        if not full.is_file():
+            got = _yt_download(video_id, full, None, height)
+            if got != full:
+                got.replace(full)
+    dst = out.with_suffix(".mp4")
+    a, b = section
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{a:.3f}", "-i", str(full), "-t", f"{b - a:.3f}",
+                    "-an", "-c:v", "libx264", "-preset", "fast", "-crf", "18", "-pix_fmt", "yuv420p", str(dst)], check=True)
+    if not dst.is_file() or dst.stat().st_size < 10_000:
+        dst.unlink(missing_ok=True)
+        raise RuntimeError(f"Không cắt được đoạn {a:g}-{b:g}s của {video_id}: chọn mốc --start khác hoặc ứng viên khác")
+    return dst
 
 
 def _yt_full(video_id: str) -> Path:
