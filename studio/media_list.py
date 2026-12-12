@@ -29,8 +29,8 @@ def collect(slug: str) -> list[dict]:
 
     def use(aid: str, where: dict) -> None:
         lic_p = pd / "licenses" / f"{aid}.json"
-        if not lic_p.is_file() or kinds.get(aid, {}).get("kind") == "background":
-            return   # tự vẽ / làm nền -> bỏ
+        if not lic_p.is_file():
+            return   # tự vẽ -> bỏ; chỉ đếm lần hiện TRONG thẻ, nền của beat (bt.bg) không đi qua đây
         ap = render.asset_path(slug, aid)
         if not ap or ap.suffix == ".svg":
             return
