@@ -42,8 +42,23 @@ Rendered by `templates/thumb.html` (1280×720) in one of two styles (`thumbnail.
 
 ## Tags and hashtags
 
-15-20 tags in the video's language (vocabulary in the lang file). `hashtags`: 3 shown above the
-title, the first is the object.
+15-20 tags in the video's language (vocabulary in the lang file). `hashtags`: exactly 5, the first
+is the object (`#김`, `#김값`, `#김수출`, `#물가`, `#노후생활`). YouTube shows the first 3 above the title.
+
+## Description (`story`)
+
+`description.txt` opens with `story`, then the 5 hashtags one per line (vertical), then key numbers,
+chapters, sources and disclaimers (built by `package.py`). `story` is 250-700 characters, a story,
+not a summary: the SENSE moment of the hook ("마트 냉장고 앞에서 … 들었다 놓으신 적 있으신가요?"), the
+paradox with 2-3 real numbers, the question, the coined term and the character's name, the fair
+counterpoint, and the practical promise. Every number comes from facts.json.
+
+**Language rule**: title, thumbnail text, `story`, tags and hashtags are all in the video's language
+(`brief.json` lang): a Korean video gets Korean, a Japanese video gets Japanese. Never mix scripts.
+`check package` errors on a wrong language.
+
+**Writing rule** (title, thumbnail and story): full punctuation (. , ! ?), numbers in Arabic digits
+(3,000원, 10알 중 9알, 4.7배), light clickbait that the video actually delivers.
 
 ## package.json
 
@@ -55,11 +70,12 @@ title, the first is the object.
                "line1": "\"마트 가서 [깜짝] 놀랐다\"", "line2": "국산 [우유]의 몰락", "tag": "1리터 3천 원 그대로?!",
                "image_briefs": [{"id": "thumb_milk_shelf", "kind": "thumb", "source": "stock", "size": "1280x720",
                                  "query": "milk cartons supermarket fridge", "brief": "..."}]},
- "summary": "3-4 câu (ngôn ngữ của video) kể chuyện cho phần mô tả, có nghịch lý và lời hứa",
+ "summary": "3-4 câu (ngôn ngữ của video) tóm tắt",
+ "story": "đoạn mô tả kể chuyện 250-700 ký tự (ngôn ngữ của video), mở đầu description",
  "key_facts": ["f01", "f02", "f07"],
  "insight_note": "1 câu: thuật ngữ nghĩa là gì",
  "tags": ["우유값", "..."],
- "hashtags": ["#우유", "#물가", "#노후생활"],
+ "hashtags": ["#우유", "#우윳값", "#원유가격", "#물가", "#노후생활"],
  "disclaimer_extra": ""
 }
 ```

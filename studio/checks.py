@@ -169,6 +169,17 @@ def review(slug: str) -> list[Issue]:
     return iss
 
 
+_SCRIPT = {"ko": r"[가-힣]", "ja": r"[\u3040-\u30ff]"}       # chữ đặc trưng của từng ngôn ngữ
+_FOREIGN = {"ko": r"[\u3040-\u30ff]", "ja": r"[가-힣]"}
+
+
+def in_lang(text: str, code: str) -> bool:
+    """Chữ có thuộc ngôn ngữ của video không: có chữ đặc trưng của nó, không lẫn chữ của ngôn ngữ kia."""
+    if code not in _SCRIPT:
+        return True
+    return bool(re.search(_SCRIPT[code], text)) and not re.search(_FOREIGN[code], text)
+
+
 def package(slug: str, need_assets: bool = True) -> list[Issue]:
     iss: list[Issue] = []
     p = project.load(slug, "package.json")
@@ -217,6 +228,20 @@ def package(slug: str, need_assets: bool = True) -> list[Issue]:
     for a in th.get("images", []):
         if need_assets and not render.asset_path(slug, a):
             iss.append(("error", "thumbnail", f"thiếu asset {a}"))
+    story = p.get("story", "")
+    if not story:
+        iss.append(("error", "story", "thiếu story: đoạn mô tả kể chuyện (ngôn ngữ của video) mở đầu description"))
+    elif not 200 <= len(story) <= 900:
+        iss.append(("warn", "story", f"story {len(story)} ký tự (nên 250-700)"))
+    hs = p.get("hashtags", [])
+    if len(hs) != 5:
+        iss.append(("error", "hashtags", f"cần đúng 5 hashtag (đang có {len(hs)})"))
+    for h in hs:
+        if not re.fullmatch(r"#\S+", h):
+            iss.append(("error", "hashtags", f"'{h}': hashtag phải bắt đầu bằng # và không có dấu cách"))
+    for k, v in (("title", title), ("story", story), ("hashtags", " ".join(hs)), ("thumbnail", th.get("line2", ""))):
+        if v and not in_lang(v, lang.code):
+            iss.append(("error", k, f"phải viết bằng ngôn ngữ của video ({lang.code})"))
     tags = p.get("tags", [])
     if not 12 <= len(tags) <= 25:
         iss.append(("warn", "tags", f"{len(tags)} tag (nên 15-20)"))

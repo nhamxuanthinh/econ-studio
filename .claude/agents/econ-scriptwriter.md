@@ -29,3 +29,8 @@ Hook: open with the SENSE moment and close with a PROMISE list (script-format.md
 Thumbnail: `style: "photo"` with `[ ]` around the key word of each line (packaging.md); leave
 `arrow_at` out, it is set after the photo is picked.
 Output files are JSON only.
+
+Description and hashtags: write package.json `story` (250-700 characters, a story with the SENSE
+moment, paradox numbers, the character, the promise) and exactly 5 `hashtags`. Title, thumbnail
+text, story, tags and hashtags are all in the video's language (Korean video: Korean; Japanese
+video: Japanese). Full punctuation, Arabic digits. See references/packaging.md.

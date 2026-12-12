@@ -53,7 +53,7 @@ def build(slug: str) -> dict:
     up.mkdir(parents=True, exist_ok=True)
 
     tags = [t.lstrip("#") for t in p.get("tags", [])]
-    hashtags = p.get("hashtags") or [f"#{t.replace(' ', '')}" for t in tags[:3]]
+    hashtags = p.get("hashtags") or [f"#{t.replace(' ', '')}" for t in tags[:5]]
     used = []
     for sec in sc["sections"]:
         for ln in sec["lines"]:
@@ -62,7 +62,9 @@ def build(slug: str) -> dict:
                     used.append(fid)
     key = [fx[f] for f in p.get("key_facts", []) if f in fx][:6]
 
-    d = [" ".join(hashtags[:3]), "", (p.get("summary") or p.get("summary_ko", "")).strip(), ""]
+    # đầu mô tả: đoạn kể chuyện (ngôn ngữ của video) rồi 5 hashtag xếp dọc, mỗi cái một dòng
+    story = (p.get("story") or p.get("summary") or p.get("summary_ko", "")).strip()
+    d = [story, ""] + hashtags[:5] + [""]
     if key:
         d.append(ui["key"])
         for x in key:
@@ -105,8 +107,6 @@ def build(slug: str) -> dict:
     d.append(ui["nums"])
     if p.get("disclaimer_extra"):
         d.append(f"{dot} {p['disclaimer_extra']}")
-    d.append("")
-    d.append(" ".join(hashtags))
     desc = "\n".join(d).strip() + "\n"
     if len(desc) > 4900:
         desc = desc[:4900]
