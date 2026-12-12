@@ -25,7 +25,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "milk_glass_half",
+     "asset": "glass_of_milk_photo",
      "tag": "점점 덜"
     }
    ]
@@ -177,13 +177,11 @@
    "bg": "bg_feed_mixing",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "feed_sack",
-     "tag": "사룟값"
-    },
-    {
-     "type": "note",
-     "text": "사룟값이\n올라서?"
+     "type": "clip",
+     "asset": "clip_cows_eating_feed",
+     "label": "사료",
+     "caption": "흔히들 사룟값이 올라서라고 한다",
+     "tag": "실제 영상"
     }
    ]
   },
@@ -191,10 +189,8 @@
    "line": "s01-13",
    "cards": [
     {
-     "type": "big",
-     "text": "½",
-     "color": "cyan",
-     "sub": "절반만 맞는 말"
+     "type": "focus",
+     "text": "그런데\n[절반만] 맞다"
     }
    ]
   },
@@ -258,7 +254,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "home_fridge",
+     "asset": "fridge_photo",
      "tag": "댁의 냉장고"
     },
     {
@@ -269,7 +265,7 @@
   },
   {
    "line": "s02-01",
-   "bg": "bg_ledger_desk",
+   "bg": "bg_paperwork_desk",
    "cards": [
     {
      "type": "big",
@@ -441,7 +437,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "milk_glass_half",
+     "asset": "glass_of_milk_photo",
      "tag": "소비는 줄던 때"
     },
     {
@@ -452,11 +448,11 @@
   },
   {
    "line": "s02-13",
-   "bg": "bg_powder_warehouse",
+   "bg": "bg_warehouse_sacks",
    "cards": [
     {
      "type": "sticker",
-     "asset": "milk_powder_bag",
+     "asset": "milk_powder_photo",
      "tag": "하얀 가루"
     },
     {
@@ -470,10 +466,11 @@
    "source": "2026년 7월 · 머니투데이(다음)",
    "cards": [
     {
-     "type": "polaroid",
-     "asset": "polaroid_warehouse_pallets",
-     "caption": "쌓이는 분유",
-     "tag": "창고"
+     "type": "clip",
+     "asset": "clip_forklift_sacks",
+     "label": "분유 창고",
+     "caption": "남는 원유는 분유가 되어 창고에 쌓인다",
+     "tag": "실제 영상"
     }
    ]
   },
@@ -544,20 +541,8 @@
    "line": "s02-19",
    "cards": [
     {
-     "type": "vs",
-     "title": "이상한 짝",
-     "left": {
-      "label": "양",
-      "value": "남아돈다",
-      "mark": "↑",
-      "asset": "milk_powder_bag"
-     },
-     "right": {
-      "label": "값",
-      "value": "그대로",
-      "mark": "✕",
-      "asset": "store_price_tag"
-     }
+     "type": "focus",
+     "text": "남아도는데\n[싸지지 않는다]"
     }
    ]
   },
@@ -622,11 +607,11 @@
   },
   {
    "line": "s03-05",
-   "bg": "bg_glass_milk_bottles",
+   "bg": "bg_milk_bottles_doorstep",
    "cards": [
     {
      "type": "scene",
-     "asset": "clip_glass_bottles"
+     "asset": "clip_milk_bottles_clink"
     }
    ]
   },
@@ -656,13 +641,8 @@
    "line": "s03-08",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "milk_bottle_cap",
-     "tag": "병뚜껑"
-    },
-    {
-     "type": "note",
-     "text": "기억하시죠?"
+     "type": "scene",
+     "asset": "clip_glass_bottles"
     }
    ]
   },
@@ -890,18 +870,8 @@
    "line": "s03-24",
    "cards": [
     {
-     "type": "checklist",
-     "title": "할머니의 물음",
-     "items": [
-      {
-       "text": "국산은 왜 안 싸질까",
-       "mark": "?"
-      },
-      {
-       "text": "저건 어떻게 저리 쌀까",
-       "mark": "?"
-      }
-     ]
+     "type": "focus",
+     "text": "국산은 왜\n[안 싸질까]"
     }
    ]
   },
@@ -1135,7 +1105,7 @@
   },
   {
    "line": "s05-06",
-   "bg": "bg_ledger_desk",
+   "bg": "bg_contract_signing",
    "source": "2026년 7월 · 머니투데이(다음)",
    "cards": [
     {
@@ -1160,7 +1130,7 @@
    "cards": [
     {
      "type": "polaroid",
-     "asset": "polaroid_dairy_plant",
+     "asset": "polaroid_dairy_plant_photo",
      "caption": "유업체",
      "tag": "쿼터만큼"
     }
@@ -1312,7 +1282,7 @@
      "sub": "생산비가 이만큼 움직여야 협상"
     }
    ],
-   "bg": "bg_ledger_desk"
+   "bg": "bg_office_desk_notes"
   },
   {
    "line": "s05-18",
@@ -1502,7 +1472,7 @@
   },
   {
    "line": "s05-30",
-   "bg": "bg_meeting_room",
+   "bg": "bg_conference_table",
    "source": "2026년 10월 · 머니투데이",
    "cards": [
     {
@@ -1601,9 +1571,8 @@
    "line": "s05-36",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "stairs_down_one",
-     "tag": "내려오는 계단 한 칸"
+     "type": "focus",
+     "text": "내려오는 계단은\n[겨우 한 칸]"
     }
    ]
   },
@@ -1755,10 +1724,11 @@
    "bg": "bg_small_dairy_farm",
    "cards": [
     {
-     "type": "polaroid",
-     "asset": "polaroid_small_farm",
-     "caption": "작은 목장",
-     "tag": "규모"
+     "type": "clip",
+     "asset": "clip_small_dairy_barn",
+     "label": "작은 목장",
+     "caption": "목장 규모도 작다",
+     "tag": "실제 영상"
     }
    ]
   },
@@ -1849,7 +1819,7 @@
     },
     {
      "type": "sticker",
-     "asset": "barn_small",
+     "asset": "barn_photo",
      "tag": "축사 값"
     }
    ]
@@ -1868,7 +1838,7 @@
   },
   {
    "line": "s06-16",
-   "bg": "bg_farm_gate_price",
+   "bg": "bg_farm_milk_tank",
    "cards": [
     {
      "type": "sticker",
@@ -1952,7 +1922,7 @@
   },
   {
    "line": "s06-21",
-   "bg": "bg_empty_barn",
+   "bg": "bg_empty_cowshed",
    "cards": [
     {
      "type": "character",
@@ -2067,16 +2037,14 @@
    "line": "s06-28",
    "cards": [
     {
-     "type": "big",
-     "text": "어디로?",
-     "color": "yellow",
-     "sub": "가게 값이 오른 몫"
+     "type": "focus",
+     "text": "오른 몫은\n[어디로] 갔을까"
     }
    ]
   },
   {
    "line": "s07-01",
-   "bg": "bg_packaging_line",
+   "bg": "bg_milk_carton_line",
    "cards": [
     {
      "type": "big",
@@ -2091,7 +2059,7 @@
    "cards": [
     {
      "type": "scene",
-     "asset": "clip_milk_bottling"
+     "asset": "clip_milk_carton_filling"
     }
    ]
   },
@@ -2100,7 +2068,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "refrigerated_truck",
+     "asset": "refrigerated_truck_photo",
      "tag": "차에 실려"
     },
     {
@@ -2122,7 +2090,7 @@
   },
   {
    "line": "s07-05",
-   "bg": "bg_analysis_board",
+   "bg": "bg_report_charts",
    "source": "2026년 6월 · 이코노미스트",
    "cards": [
     {
@@ -2270,10 +2238,8 @@
    "source": "2026년 6월 · 이코노미스트",
    "cards": [
     {
-     "type": "big",
-     "text": "두껍다",
-     "color": "white",
-     "sub": "중간에서 붙는 몫"
+     "type": "focus",
+     "text": "중간에서 붙는 몫\n[두껍다]"
     }
    ]
   },
@@ -2330,10 +2296,8 @@
    "bg": "bg_shopping_cart",
    "cards": [
     {
-     "type": "polaroid",
-     "asset": "polaroid_dairy_shelf",
-     "caption": "진열대",
-     "tag": "그 결과"
+     "type": "scene",
+     "asset": "clip_dairy_fridge_shopping"
     }
    ]
   },
@@ -2469,10 +2433,8 @@
    "bg": "bg_container_port",
    "cards": [
     {
-     "type": "big",
-     "text": "반전",
-     "color": "red",
-     "sub": "이야기가 뒤집힌다"
+     "type": "focus",
+     "text": "이야기가\n[뒤집힌다]"
     }
    ]
   },
@@ -2612,7 +2574,7 @@
   },
   {
    "line": "s08-10",
-   "bg": "bg_poland_map",
+   "bg": "bg_container_yard",
    "source": "2026년 7월 · 머니투데이",
    "cards": [
     {
@@ -2742,13 +2704,11 @@
    "source": "2026년 12월 · 이코노미스트",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "yogurt_icecream",
-     "tag": "요구르트·아이스크림"
-    },
-    {
-     "type": "note",
-     "text": "빙그레도\n이달 인상"
+     "type": "clip",
+     "asset": "clip_icecream_line",
+     "label": "요구르트·아이스크림",
+     "caption": "빙그레도 이달 제품 값을 올린다",
+     "tag": "실제 영상"
     }
    ]
   },
@@ -2863,9 +2823,8 @@
    "line": "s08-27",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "cycle_arrows",
-     "tag": "또 덜 팔리는 길"
+     "type": "focus",
+     "text": "덜 팔리니\n[또 덜 팔린다]"
     }
    ]
   },
@@ -3063,7 +3022,7 @@
   },
   {
    "line": "s09-12",
-   "bg": "bg_meeting_room",
+   "bg": "bg_office_meeting_talk",
    "topic": "둘, 누구 탓이냐",
    "cards": [
     {
@@ -3155,18 +3114,8 @@
    "topic": "둘, 누구 탓이냐",
    "cards": [
     {
-     "type": "vs",
-     "title": "누구 탓?",
-     "left": {
-      "label": "농가",
-      "value": "일부",
-      "asset": "dairy_cow"
-     },
-     "right": {
-      "label": "가공·유통",
-      "value": "일부",
-      "asset": "factory_icon"
-     }
+     "type": "focus",
+     "text": "[한쪽만의]\n잘못은 아니다"
     }
    ]
   },
@@ -3463,7 +3412,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "container_ship",
+     "asset": "container_ship_photo",
      "tag": "바다 건너"
     },
     {
@@ -3541,15 +3490,8 @@
    "bg": "bg_farm_sunset",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "farm_closed_sign",
-     "tag": "목장이 사라지면"
-    },
-    {
-     "type": "big",
-     "text": "사흘 우유도",
-     "color": "red",
-     "sub": "함께 사라진다"
+     "type": "focus",
+     "text": "목장이 사라지면\n[사흘 우유]도"
     }
    ]
   },
@@ -3687,13 +3629,11 @@
    "topic": "하나, 자체 상표 우유",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "raw_milk_can",
-     "tag": "품질은?"
-    },
-    {
-     "type": "note",
-     "text": "걱정\n덜어도"
+     "type": "clip",
+     "asset": "clip_milk_lab_test",
+     "label": "품질",
+     "caption": "품질 걱정은 크게 안 해도 된다",
+     "tag": "실제 영상"
     }
    ]
   },
@@ -3924,8 +3864,8 @@
    "line": "s12-04",
    "cards": [
     {
-     "type": "note",
-     "text": "누구 하나의\n욕심만은 아니다"
+     "type": "focus",
+     "text": "누구 하나의\n[욕심만은 아니다]"
     }
    ]
   },
@@ -4146,18 +4086,6 @@
    "brief": "ngõ dân cư Hàn Quốc thập niên 80 lúc rạng sáng: cổng sắt xanh lá của nhà mái ngói, hộp gỗ đựng sữa treo cạnh cổng, tường gạch đỏ, đèn đường vàng, trời tím hồng"
   },
   {
-   "id": "bg_ledger_desk",
-   "kind": "background",
-   "source": "draw",
-   "brief": "bàn làm việc văn phòng hãng sữa Hàn Quốc nhìn từ trên: cuốn sổ cái mở to, cột bảng kẻ ô trống không số, bút, kính, cốc sữa; tông kem, nâu gỗ, xanh dương"
-  },
-  {
-   "id": "bg_powder_warehouse",
-   "kind": "background",
-   "source": "draw",
-   "brief": "kho lớn trong nhà máy sữa Hàn Quốc: pallet chất cao bao giấy kraft trắng-be in chữ '탈지분유', xe nâng vàng, đèn trần trắng lạnh, bụi trắng nhẹ"
-  },
-  {
    "id": "bg_okja_living_room",
    "kind": "background",
    "source": "draw",
@@ -4170,12 +4098,6 @@
    "brief": "ý tưởng: một cầu thang gỗ sáng màu chỉ có bậc đi lên, leo vào khoảng trời xanh nhạt; mỗi bậc có một hộp sữa trắng nhỏ, không có lối xuống; nền kem, bậc vàng cam"
   },
   {
-   "id": "bg_meeting_room",
-   "kind": "background",
-   "source": "draw",
-   "brief": "phòng họp đàm phán giá sữa ở Hàn Quốc: bàn dài gỗ, ghế, micro, bảng trắng có biểu đồ không số, cờ nhỏ, cửa kính; tông xanh dương xám"
-  },
-  {
    "id": "bg_small_dairy_farm",
    "kind": "background",
    "source": "stock",
@@ -4184,28 +4106,10 @@
    "plain": true
   },
   {
-   "id": "bg_empty_barn",
-   "kind": "background",
-   "source": "draw",
-   "brief": "chuồng bò Hàn Quốc bỏ trống: máng ăn rỗng, ô chuồng không bò, cửa khép hờ, ánh chiều xiên, rơm vương; tông xám nâu buồn"
-  },
-  {
-   "id": "bg_analysis_board",
-   "kind": "background",
-   "source": "draw",
-   "brief": "bảng phân tích lớn trên tường: các khối cột chồng màu (trang trại xanh lá, nhà máy cam, cửa hàng đỏ) không chữ số, mũi tên đi từ chuồng bò tới tủ lạnh siêu thị Hàn Quốc"
-  },
-  {
    "id": "bg_world_map",
    "kind": "background",
    "source": "draw",
    "brief": "bản đồ thế giới phẳng tông kem, các nước nổi bật Hàn Quốc, Nhật, Mỹ, Ba Lan, Úc có hộp sữa nhỏ cắm như ghim; không chữ số"
-  },
-  {
-   "id": "bg_poland_map",
-   "kind": "background",
-   "source": "draw",
-   "brief": "bản đồ châu Âu và Hàn Quốc nối bằng đường tàu biển chấm chấm; Ba Lan tô đỏ trắng nổi bật, chồng hộp sữa tiệt trùng dạng hộp vuông dẹt đi theo tuyến; không chữ số"
   },
   {
    "id": "bg_comment_wall",
@@ -4228,12 +4132,6 @@
    "query": "cattle feed corn silage feeding",
    "brief": "video/ảnh: thức ăn chăn nuôi bò sữa, ngô ủ chua, máy trộn đổ vào máng; không bao bì có chữ",
    "plain": true
-  },
-  {
-   "id": "bg_glass_milk_bottles",
-   "kind": "background",
-   "source": "draw",
-   "brief": "video: những chai sữa thủy tinh kiểu cũ xếp hàng, ánh sáng ấm, không nhãn"
   },
   {
    "id": "bg_milk_tanker",
@@ -4262,8 +4160,7 @@
   {
    "id": "bg_supermarket_aisle",
    "kind": "background",
-   "source": "stock",
-   "query": "supermarket aisle shoppers walking",
+   "source": "draw",
    "brief": "video: lối đi siêu thị, người mua sắm mờ đi lại, kệ hàng; không thẻ giá đọc được",
    "plain": true
   },
@@ -4308,25 +4205,12 @@
    "plain": true
   },
   {
-   "id": "bg_milk_factory",
-   "kind": "background",
-   "source": "stock",
-   "query": "milk bottling factory line",
-   "brief": "ảnh: dây chuyền nhà máy sữa, bồn thép, hộp sữa chạy trên băng chuyền"
-  },
-  {
    "id": "bg_grain_port",
    "kind": "background",
    "source": "stock",
    "query": "grain ship unloading port",
    "brief": "video: tàu hàng rời dỡ ngũ cốc ở cảng, silo, băng chuyền",
    "plain": true
-  },
-  {
-   "id": "bg_packaging_line",
-   "kind": "background",
-   "source": "draw",
-   "brief": "video: máy đóng gói hộp giấy trong nhà máy, hộp chạy nhanh, không nhãn đọc được"
   },
   {
    "id": "bg_logistics_warehouse",
@@ -4415,12 +4299,6 @@
    "brief": "ảnh/video: mở cửa tủ lạnh trong bếp, đèn tủ sáng, có chai sữa, không nhãn đọc được"
   },
   {
-   "id": "clip_glass_bottles",
-   "kind": "scene",
-   "source": "draw",
-   "brief": "video <6 s: chai sữa thủy tinh va nhau / được đặt xuống, cận cảnh, không nhãn"
-  },
-  {
    "id": "clip_milking_parlor",
    "kind": "clip",
    "source": "stock",
@@ -4435,12 +4313,6 @@
    "query": "grain unloading ship port conveyor",
    "brief": "video <6 s: ngũ cốc đổ từ tàu xuống băng chuyền/silo ở cảng",
    "plain": true
-  },
-  {
-   "id": "clip_milk_bottling",
-   "kind": "scene",
-   "source": "draw",
-   "brief": "video <6 s: máy chiết rót và đóng hộp sữa giấy chạy nhanh"
   },
   {
    "id": "clip_container_ship",
@@ -4597,12 +4469,6 @@
    "brief": "cầu thang ba bậc màu vàng cam, mũi tên đỏ chỉ lên, hộp sữa trắng đứng ở bậc trên cùng"
   },
   {
-   "id": "stairs_down_one",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "cầu thang cao có duy nhất một bậc nhỏ màu xanh lá đi xuống mới lắp, mũi tên xanh chỉ xuống"
-  },
-  {
    "id": "pillars_three",
    "kind": "sticker",
    "source": "draw",
@@ -4657,12 +4523,6 @@
    "brief": "biểu tượng trang trại nhỏ Hàn Quốc: một chuồng mái xanh lá, hai con bò"
   },
   {
-   "id": "barn_small",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "chuồng bò nhỏ mái tôn xanh lá, cột thép, cửa mở"
-  },
-  {
    "id": "farm_closed_sign",
    "kind": "sticker",
    "source": "draw",
@@ -4697,12 +4557,6 @@
    "kind": "sticker",
    "source": "draw",
    "brief": "chai sữa vị chuối Hàn Quốc dáng hũ tròn bụng phình, vàng nhạt, nắp giấy, không logo nhãn hiệu"
-  },
-  {
-   "id": "cycle_arrows",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "vòng tròn hai mũi tên đuổi nhau: hộp sữa với nhãn '덜 팔림' và thẻ giá nhãn '못 내림'"
   },
   {
    "id": "milk_can_water",
@@ -4757,19 +4611,6 @@
    "kind": "sticker",
    "source": "draw",
    "brief": "nút đăng ký đỏ với biểu tượng chuông vàng và ngón tay cái"
-  },
-  {
-   "id": "home_fridge",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "tủ lạnh gia đình hai cánh trắng hé mở, bên trong có hộp sữa 1L trắng-xanh dương, tem dán dấu hỏi"
-  },
-  {
-   "id": "milk_glass_half",
-   "kind": "sticker",
-   "source": "draw",
-   "plain": true,
-   "brief": "cốc thủy tinh sữa trắng còn một nửa, nền tách được"
   },
   {
    "id": "glass_milk_bottle",
@@ -4857,12 +4698,6 @@
    "brief": "máy kéo nông trại nhỏ, không logo"
   },
   {
-   "id": "refrigerated_truck",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "xe tải lạnh thùng trắng trơn, không chữ"
-  },
-  {
    "id": "scale_balance",
    "kind": "sticker",
    "source": "stock",
@@ -4893,12 +4728,6 @@
    "brief": "quả địa cầu để bàn"
   },
   {
-   "id": "container_ship",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "tàu container đầy hàng, không tên tàu đọc được"
-  },
-  {
    "id": "polaroid_milk_delivery_1980s",
    "kind": "polaroid",
    "source": "draw",
@@ -4923,31 +4752,12 @@
    "brief": "bà Ok-ja (áo len tím than, khăn mù tạt, kính vàng) rót sữa tươi vào cốc cho cháu nhỏ ngồi bàn bếp cuối tuần, cả hai cười"
   },
   {
-   "id": "polaroid_warehouse_pallets",
-   "kind": "polaroid",
-   "source": "draw",
-   "brief": "kho hàng chất pallet bao trắng cao, xe nâng; không chữ đọc được"
-  },
-  {
    "id": "polaroid_small_farm",
    "kind": "polaroid",
    "source": "stock",
    "query": "small family dairy barn cows",
    "brief": "trang trại bò sữa gia đình nhỏ: một chuồng, vài con bò",
    "plain": true
-  },
-  {
-   "id": "polaroid_dairy_plant",
-   "kind": "polaroid",
-   "source": "draw",
-   "brief": "nhà máy chế biến sữa nhìn từ ngoài, bồn thép, không logo"
-  },
-  {
-   "id": "polaroid_dairy_shelf",
-   "kind": "polaroid",
-   "source": "stock",
-   "query": "supermarket milk shelf refrigerator",
-   "brief": "tủ mát quầy sữa siêu thị đầy hộp sữa, nhìn chéo"
   },
   {
    "id": "scene_stairs_up",
@@ -4974,13 +4784,6 @@
    "brief": "cầu thang có cả bậc lên và bậc xuống màu xanh lá mới làm, cạnh đó trang trại bò sữa Hàn Quốc nhỏ với chuồng mái xanh, bình minh hy vọng"
   },
   {
-   "id": "thumb_milk_carton_stairs",
-   "kind": "thumb",
-   "source": "draw",
-   "size": "1280x450",
-   "brief": "Một cảnh liền duy nhất, ánh nắng ấm buổi sáng trong quầy sữa siêu thị Hàn Quốc. Nhân vật chính: MỘT hộp sữa tươi trắng 1 lít kiểu Hàn (hộp giấy mái nhà, trắng-xanh dương, không chữ) rất to, chiếm hơn 1/3 khung hình, đứng trên bậc cao nhất của một cầu thang nhỏ bằng gỗ sáng màu chỉ có bậc đi lên (gợi 'cầu thang chỉ lên'), đeo một thẻ giá đỏ to (không có chữ số). Một bàn tay bà cụ (tay áo len tím than) đang với lấy hộp sữa, chỉ thấy bàn tay, không thấy mặt. Nền mờ: kệ tủ lạnh đầy các hộp sữa cùng loại xếp dư thừa; góc trái xa mờ một chồng nhỏ hộp sữa tiệt trùng nhập khẩu màu khác. Không chia đôi trước/sau, không ảnh ghép, không mũi tên. Màu bão hòa, tương phản mạnh, nhận ra được ở cỡ 160px, không có chữ."
-  },
-  {
    "id": "polaroid_empty_barn",
    "kind": "polaroid",
    "source": "stock",
@@ -5001,10 +4804,210 @@
    "brief": "bình sữa nhựa 1 gallon kiểu Mỹ, thân trắng đục có quai, nắp đỏ, nhãn trống chỉ chữ 'MILK', không giá, không logo"
   },
   {
-   "id": "bg_farm_gate_price",
+   "id": "clip_cows_eating_feed",
+   "kind": "clip",
+   "source": "stock",
+   "query": "dairy cows eating feed trough barn",
+   "brief": "video <6 s: bò sữa Holstein cúi ăn thức ăn hỗn hợp trong máng chuồng, cận cảnh, không người, không chữ",
+   "plain": true
+  },
+  {
+   "id": "clip_forklift_sacks",
+   "kind": "clip",
+   "source": "stock",
+   "query": "forklift moving pallets of sacks warehouse",
+   "brief": "video <6 s: xe nâng chở pallet bao bột trắng trong nhà kho lớn, bao không chữ đọc được, người lái nhỏ/nhìn từ sau",
+   "plain": true
+  },
+  {
+   "id": "clip_milk_bottles_clink",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "video <6 s: chai sữa thủy tinh trong két va nhau / được đặt xuống bậc cửa, cận cảnh, không nhãn, chỉ thấy tay"
+  },
+  {
+   "id": "clip_small_dairy_barn",
+   "kind": "clip",
+   "source": "stock",
+   "query": "small dairy barn cows stalls",
+   "brief": "video <6 s: chuồng bò sữa gia đình nhỏ, vài con bò Holstein đứng trong ô chuồng, ánh sáng ban ngày",
+   "plain": true
+  },
+  {
+   "id": "clip_milk_carton_filling",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "video <6 s: dây chuyền chiết rót và đóng hộp sữa giấy trắng chạy nhanh trong nhà máy, không logo đọc được"
+  },
+  {
+   "id": "clip_dairy_fridge_shopping",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "video <6 s: bàn tay lấy hộp sữa từ tủ mát siêu thị, cận cảnh, không thấy mặt, không thẻ giá/nhãn đọc được"
+  },
+  {
+   "id": "clip_icecream_line",
+   "kind": "clip",
+   "source": "stock",
+   "query": "ice cream production line factory",
+   "brief": "video <6 s: dây chuyền nhà máy kem/sữa chua chạy, cốc kem trôi trên băng chuyền, không logo",
+   "plain": true
+  },
+  {
+   "id": "clip_milk_lab_test",
+   "kind": "clip",
+   "source": "stock",
+   "query": "milk sample laboratory test tubes",
+   "brief": "video <6 s: phòng thí nghiệm kiểm tra mẫu sữa, ống nghiệm sữa trắng, tay đeo găng, không mặt, không chữ số"
+  },
+  {
+   "id": "bg_paperwork_desk",
+   "kind": "background",
+   "source": "stock",
+   "query": "hands flipping ledger paperwork desk",
+   "brief": "video/ảnh: bàn làm việc, bàn tay lật sổ sách giấy tờ, ánh đèn bàn ấm; không chữ số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_contract_signing",
+   "kind": "background",
+   "source": "stock",
+   "query": "hands signing contract documents desk",
+   "brief": "video: bàn tay ký hợp đồng giấy trên bàn họp, cận cảnh, không mặt, không chữ đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_office_desk_notes",
+   "kind": "background",
+   "source": "stock",
+   "query": "hands writing notes office desk",
+   "brief": "video: bàn tay ghi chép trong sổ trên bàn văn phòng, nhìn nghiêng, không chữ số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_warehouse_sacks",
+   "kind": "background",
+   "source": "stock",
+   "query": "warehouse pallets of white sacks",
+   "brief": "ảnh/video: nhà kho lớn, pallet bao bột màu trắng xếp chồng cao, ánh sáng công nghiệp, bao không chữ đọc được"
+  },
+  {
+   "id": "bg_milk_bottles_doorstep",
    "kind": "background",
    "source": "draw",
-   "brief": "cổng trang trại bò sữa Hàn Quốc: cổng gỗ/sắt xanh lá, can sữa nhôm lớn đặt cạnh cổng, biển treo có ký hiệu '₩' to, không chữ số; chuồng bò và đồi cỏ phía sau; tông xanh lá, kem, đỏ nhạt"
+   "brief": "ảnh/video: vài chai sữa thủy tinh đặt trước cửa nhà lúc rạng sáng, ánh sáng xanh nhạt, không nhãn"
+  },
+  {
+   "id": "bg_farm_milk_tank",
+   "kind": "background",
+   "source": "draw",
+   "brief": "video: xe bồn thu gom sữa đậu ở trang trại bò sữa, ống hút sữa từ bồn lạnh; không chữ số đọc được"
+  },
+  {
+   "id": "bg_empty_cowshed",
+   "kind": "background",
+   "source": "stock",
+   "query": "empty cow barn stalls",
+   "brief": "ảnh/video: chuồng bò trống, dãy ô chuồng không có bò, ánh sáng xiên buồn",
+   "plain": true
+  },
+  {
+   "id": "bg_milk_carton_line",
+   "kind": "background",
+   "source": "draw",
+   "brief": "video: nhà máy sữa, máy đóng hộp sữa giấy chạy, thép không gỉ, ánh trắng; không logo"
+  },
+  {
+   "id": "bg_container_yard",
+   "kind": "background",
+   "source": "stock",
+   "query": "stacked shipping containers terminal aerial",
+   "brief": "video/ảnh: bãi container ở cảng nhìn từ trên cao, container nhiều màu xếp chồng",
+   "plain": true
+  },
+  {
+   "id": "bg_conference_table",
+   "kind": "background",
+   "source": "stock",
+   "query": "business meeting conference table documents",
+   "brief": "video: bàn họp dài, giấy tờ, bàn tay người dự họp, người nhỏ/nhìn từ sau, không mặt rõ",
+   "plain": true
+  },
+  {
+   "id": "bg_office_meeting_talk",
+   "kind": "background",
+   "source": "stock",
+   "query": "people discussing office meeting from behind",
+   "brief": "video: một cuộc thảo luận trong phòng họp, quay từ phía sau, người nhỏ, không mặt rõ",
+   "plain": true
+  },
+  {
+   "id": "bg_report_charts",
+   "kind": "background",
+   "source": "stock",
+   "query": "printed charts report desk analysis",
+   "brief": "ảnh: tờ báo cáo in biểu đồ cột trên bàn, bàn tay cầm bút chỉ vào; không chữ số đọc được (mờ)"
+  },
+  {
+   "id": "glass_of_milk_photo",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "glass of milk isolated white background",
+   "brief": "ảnh cắt nền: một ly thủy tinh sữa trắng đầy một nửa, nền trong suốt",
+   "plain": true
+  },
+  {
+   "id": "fridge_photo",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "refrigerator isolated white background",
+   "brief": "ảnh cắt nền: tủ lạnh gia đình hai cửa màu trắng/bạc, không logo",
+   "plain": true
+  },
+  {
+   "id": "polaroid_dairy_plant_photo",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "dairy processing plant stainless steel tanks",
+   "brief": "ảnh thật: bên trong nhà máy chế biến sữa, bồn thép không gỉ, đường ống, không chữ",
+   "plain": true
+  },
+  {
+   "id": "barn_photo",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "small barn isolated",
+   "brief": "ảnh cắt nền: một chuồng trại nhỏ (mái tôn hoặc gỗ), nền trong suốt",
+   "plain": true
+  },
+  {
+   "id": "refrigerated_truck_photo",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "ảnh cắt nền: xe tải đông lạnh trắng giao hàng, không logo, không chữ"
+  },
+  {
+   "id": "container_ship_photo",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "container ship at sea isolated",
+   "brief": "ảnh cắt nền: tàu container chở đầy container nhiều màu, nhìn ngang",
+   "plain": true
+  },
+  {
+   "id": "milk_powder_photo",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "milk powder bowl scoop",
+   "brief": "ảnh cắt nền: bát bột sữa trắng với muỗng, không nhãn, không chữ",
+   "plain": true
+  },
+  {
+   "id": "thumb_milk_carton_photo",
+   "kind": "thumb",
+   "source": "draw",
+   "size": "1280x450",
+   "brief": "Ảnh thật ngang 1280x720: MỘT hộp sữa tươi giấy trắng (mái nhà) to, sắc nét, đặt ở nửa dưới bên phải khung, trong tủ lạnh hoặc trên kệ tủ mát, ánh sáng ấm; nửa trên khung thoáng để đặt chữ. Không chữ, không logo, không thẻ giá, không mặt người."
   }
  ]
 }

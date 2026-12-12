@@ -6,19 +6,20 @@
  ],
  "title": "\"흰 우유 누가 사나요\" 4년 새 덜 마셔도 우윳값만 그대로인 진짜 이유",
  "thumbnail": {
+  "style": "band",
   "images": [
-   "thumb_milk_carton_stairs"
+   "thumb_milk_carton_photo"
   ],
-  "arrow": false,
-  "line1": "\"우유 한 통이 일주일 가요\"",
-  "line2": "국산 흰 우유의 몰락",
+  "line1": "\"우유 한 통이 [일주일] 가요\"",
+  "line2": "국산 [흰 우유]의 몰락",
   "tag": "1리터 3천 원 그대로?!",
   "image_briefs": [
    {
-    "id": "thumb_milk_carton_stairs",
+    "id": "thumb_milk_carton_photo",
     "kind": "thumb",
+    "source": "draw",
     "size": "1280x450",
-    "brief": "Một cảnh liền duy nhất, ánh nắng ấm buổi sáng trong quầy sữa siêu thị Hàn Quốc. Nhân vật chính: MỘT hộp sữa tươi trắng 1 lít kiểu Hàn (hộp giấy mái nhà, trắng-xanh dương, không chữ) rất to, chiếm hơn 1/3 khung hình, đứng trên bậc cao nhất của một cầu thang nhỏ bằng gỗ sáng màu chỉ có bậc đi lên (gợi 'cầu thang chỉ lên'), đeo một thẻ giá đỏ to (không có chữ số). Một bàn tay bà cụ (tay áo len tím than) đang với lấy hộp sữa, chỉ thấy bàn tay, không thấy mặt. Nền mờ: kệ tủ lạnh đầy các hộp sữa cùng loại xếp dư thừa; góc trái xa mờ một chồng nhỏ hộp sữa tiệt trùng nhập khẩu màu khác. Không chia đôi trước/sau, không ảnh ghép, không mũi tên. Màu bão hòa, tương phản mạnh, nhận ra được ở cỡ 160px, không có chữ."
+    "brief": "Ảnh thật ngang 1280x720: MỘT hộp sữa tươi giấy trắng (mái nhà) to, sắc nét, đặt ở nửa dưới bên phải khung, trong tủ lạnh hoặc trên kệ tủ mát, ánh sáng ấm; nửa trên khung thoáng để đặt chữ. Không chữ, không logo, không thẻ giá, không mặt người."
    }
   ]
  },
