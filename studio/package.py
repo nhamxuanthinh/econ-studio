@@ -104,6 +104,9 @@ def build(slug: str) -> dict:
         d.append(ui["stock"].format(providers=", ".join(provs)))
         for attr in sorted({x["attribution"] for x in used.values() if x.get("attribution")}):
             d.append(f"  {dot} {attr}")         # CC BY: bắt buộc ghi công
+    from . import music
+    for c in music.credits(slug):              # nhạc nền cần ghi nguồn (file .txt cạnh bài nhạc)
+        d.append(f"{dot} {c}")
     d.append(ui["nums"])
     if p.get("disclaimer_extra"):
         d.append(f"{dot} {p['disclaimer_extra']}")

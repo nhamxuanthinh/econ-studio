@@ -22,6 +22,20 @@ def _print_issues(what: str, iss) -> bool:
     return not errs
 
 
+def cmd_music(a):
+    from . import music
+    ts = music.tracks()
+    if not ts:
+        print(f"chưa có nhạc trong {music.MUSIC_DIR}")
+        return 0
+    print(f"{'êm':>6} {'giây':>6} {'nhịp/s':>6} {'sáng Hz':>8} {'biến dB':>7}  bài")
+    for t in ts:
+        print(f"{t['calm']:6.2f} {t['dur']:6.0f} {t['onsets']:6.2f} {t['centroid']:8.0f} {t['var']:7.1f}  {t['name']}"
+              + (f"   [ghi nguồn: {t['credit']}]" if t["credit"] else ""))
+    print("êm: càng thấp càng nhẹ nhàng; mỗi video dùng nửa êm nhất của kho, xoay vòng.")
+    return 0
+
+
 def cmd_doctor(a):
     ok = True
     for tool in ("ffmpeg", "ffprobe"):
@@ -43,6 +57,10 @@ def cmd_doctor(a):
     gpu = render._nvenc_ok()
     print(f"mã hoá video: {'GPU NVIDIA (NVENC)' if gpu else 'CPU (libx264) - không thấy GPU NVIDIA, hoặc STUDIO_VENC=x264'}"
           f" | {render.WORKERS} luồng song song")
+    from . import music
+    n = len(music.tracks())
+    print(f"nhạc nền: {n} bài trong {music.MUSIC_DIR}" if n else
+          f"nhạc nền: chưa có bài nào - tải nhạc từ YouTube Studio > Thư viện âm thanh vào {music.MUSIC_DIR} (không có thì video chỉ có giọng)")
     need = {it.get("lang", "ko") for it in project.queue() if it["status"] != "done"} or {"ko"}
     for code, lg in langs.LANGS.items():
         mark = "" if code in need else " (chưa dùng trong hàng đợi)"
@@ -226,6 +244,7 @@ def main(argv=None):
     p = sp.add_parser("voices"); p.add_argument("--lang", default="ko", choices=list(langs.LANGS)); p.add_argument("--provider", default="elevenlabs"); p.add_argument("--gender", default=""); p.set_defaults(fn=cmd_voices)
     p = sp.add_parser("add"); p.add_argument("file"); p.add_argument("--lang", default="ko", choices=list(langs.LANGS), help="ngôn ngữ mặc định nếu file không ghi 'lang:'"); p.set_defaults(fn=cmd_add)
     sp.add_parser("queue").set_defaults(fn=cmd_queue)
+    sp.add_parser("music", help="nghe và xếp hạng kho nhạc nền (êm nhất trước)").set_defaults(fn=cmd_music)
     sp.add_parser("next").set_defaults(fn=cmd_next)
     p = sp.add_parser("status"); p.add_argument("slug"); p.add_argument("--status"); p.add_argument("--stage"); p.add_argument("--error"); p.set_defaults(fn=cmd_status)
     p = sp.add_parser("check"); p.add_argument("slug"); p.add_argument("what", nargs="+", choices=list(checks.ALL)); p.add_argument("--draft", action="store_true", help="chưa có ảnh: bỏ qua kiểm tra file asset"); p.set_defaults(fn=cmd_check)

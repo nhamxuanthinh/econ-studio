@@ -79,3 +79,13 @@ Các khâu: `econ-researcher` (số liệu có nguồn) → `econ-scriptwriter` 
 cứng `python -m studio check`. Luật chung: `.claude/skills/econ-video/references/`; luật riêng từng
 ngôn ngữ: `references/lang-ko.md`, `lang-ja.md`. Thêm thị trường mới = thêm một mục trong
 `studio/langs.py` + `lang-<mã>.md` + bộ font trong `studio/templates/cards.css`.
+
+## Nhạc nền (nhẹ, chỉ đi kèm giọng đọc)
+
+1. Mở YouTube Studio > **Thư viện âm thanh**, lọc *Tâm trạng: Bình tĩnh / Vui vẻ nhẹ*, *Thể loại: Ambient, Classical, Piano*;
+   nên chọn bài **không cần ghi nguồn**. Tải 6-10 bài, thả vào `data/music/`.
+2. Bài nào trang ghi "cần ghi nguồn": tạo `data/music/<tên bài>.txt`, dòng đầu là câu ghi nguồn, nó tự vào mô tả video.
+3. `studio music` xem máy chấm điểm "êm" (ít nhịp dồn, âm trầm, âm lượng đều). Mỗi video dùng nửa êm nhất của kho,
+   xoay vòng theo video, nối các bài bằng crossfade.
+4. Khi dựng: nhạc thấp hơn giọng ~24 dB, tự hạ thêm lúc có tiếng nói, fade-in đầu, fade-out cuối.
+   `package.json` `"music": "none"` để tắt cho một video, hoặc `"music": "<tên file>"` để chọn tay.

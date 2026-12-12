@@ -450,3 +450,51 @@ def test_transition_plan_rules(tmp_path, monkeypatch):
     assert why["l5"] == "evidence"                      # thẻ clip hiện ra
     assert "l6" not in why                              # ghi đè none
     assert why["l7"] == "twist"
+
+
+def _tone(path, expr, sec=40):
+    import subprocess as sp
+    sp.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"aevalsrc='{expr}':s=22050:d={sec}", str(path)], check=True)
+
+
+def test_music_calm_ranking_and_mix(tmp_path, monkeypatch):
+    import subprocess as sp
+    import numpy as np
+    from studio import music, project
+    lib = tmp_path / "music"
+    lib.mkdir()
+    # êm: hợp âm trầm đều; ồn: tiếng gõ dồn dập, sáng
+    _tone(lib / "calm.wav", "0.2*sin(2*PI*220*t)+0.15*sin(2*PI*277*t)+0.1*sin(2*PI*330*t)")
+    _tone(lib / "busy.wav", "0.6*sin(2*PI*3000*t)*lt(mod(t,0.125),0.02)+0.3*sin(2*PI*1800*t)*lt(mod(t,0.25),0.03)")
+    (lib / "calm.txt").write_text("Music: Calm Pad (test)\n", encoding="utf-8")
+    monkeypatch.setattr(music, "MUSIC_DIR", lib)
+    ranked = music.tracks()
+    assert [t["name"] for t in ranked] == ["calm.wav", "busy.wav"]
+    assert ranked[0]["credit"] == "Music: Calm Pad (test)"
+    pdir = tmp_path / "v"
+    pdir.mkdir()
+    monkeypatch.setattr(project, "pdir", lambda slug: pdir)
+    seq = music.plan("v", 70)                          # 70 s > một bài 40 s: nối bài, đủ dài
+    assert sum(t["dur"] for t in seq) - music.XFADE * (len(seq) - 1) >= 70
+    project.save("v", "package.json", {"music": "none"})
+    assert music.plan("v", 70) == []
+    project.save("v", "package.json", {})
+    voice = tmp_path / "voice.wav"
+    _tone(voice, "0.3*sin(2*PI*180*t)*lt(mod(t,4),2.5)", 20)   # nói 2.5 s, nghỉ 1.5 s
+    inputs, fc, _ = music.mix_args("v", voice, 20, 2)    # như lệnh ghép thật: 0 = hình, 1 = giọng, 2.. = nhạc
+    out = tmp_path / "mix.wav"
+    sp.run(["ffmpeg", "-y", "-v", "error", "-i", str(voice), "-i", str(voice), *inputs, "-filter_complex",
+            fc, "-map", "[a]", "-ar", "11025", "-ac", "1", str(out)], check=True)
+    mixed = music._pcm(out)
+    sr = music.SR
+    tt = np.arange(len(mixed)) / sr
+    gap = (tt % 4 > 2.8) & (tt % 4 < 3.9) & (tt > 4) & (tt < 16)     # lúc nghỉ: chỉ có nhạc
+    talk = (tt % 4 > 0.3) & (tt % 4 < 2.2) & (tt > 4) & (tt < 16)    # lúc nói
+    rms = lambda x: np.sqrt((x ** 2).mean())
+    v = music._pcm(voice)
+    vt = np.arange(len(v)) / sr
+    voice_rms = rms(v[(vt % 4 > 0.3) & (vt % 4 < 2.2)])
+    music_db = 20 * np.log10(rms(mixed[gap]) / voice_rms)
+    assert -32 < music_db < -16                          # nhạc nghe thấy nhưng nằm sâu dưới giọng
+    talk_db = 20 * np.log10(rms(mixed[talk]) / voice_rms)
+    assert abs(talk_db) < 1.5                            # lúc nói: vẫn là giọng, nhạc không lấn

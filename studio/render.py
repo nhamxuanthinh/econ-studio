@@ -555,8 +555,19 @@ def video(slug: str) -> Path:
                   for i, (e, n, w) in sorted(plan.items())])
     out = project.video_path(slug)
     out.parent.mkdir(parents=True, exist_ok=True)
+    from . import music
+    narr = project.pdir(slug) / "audio" / "narration.wav"
+    total = sum(r["nf"] for r in runs) / FPS
+    mx = music.mix_args(slug, narr, total, 2)       # nhạc nền nhẹ dưới giọng (data/music/); không có thì chỉ giọng
+    audio = ["-map", "1:a"]
+    extra = []
+    if mx:
+        extra, fc, seq = mx
+        audio = ["-filter_complex", fc, "-map", "[a]"]
+    project.save(slug, "frames/music.json", {"tracks": [{k: t[k] for k in ("name", "calm", "credit")} for t in seq]}
+                 if mx else {"tracks": []})
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
-                    "-i", str(project.pdir(slug) / "audio" / "narration.wav"), "-map", "0:v", "-map", "1:a",
+                    "-i", str(narr), *extra, "-map", "0:v", *audio,
                     "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(out)],
                    check=True)
     return out
