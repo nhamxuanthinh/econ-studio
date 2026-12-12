@@ -276,7 +276,7 @@ def build() -> Path:
 <section id="thumbnail"><h2>Thumbnail</h2><div class="gallery">{gallery}</div></section>
 <section id="tung-video" style="background:none;border:0;padding:0"><h2>Từng video</h2>{''.join(card(v) for v in vs)}</section>
 <section id="phuong-phap"><h2>Phương pháp & giới hạn</h2><div class="md">{md(METHOD)}</div></section>
-</main><footer>Tạo bởi ytweb · tools/build_report.py · {dt.datetime.now():%d/%m/%Y %H:%M}</footer></body></html>"""
+</main><footer>Tạo bởi econ-studio · tools/build_report.py · {dt.datetime.now():%d/%m/%Y %H:%M}</footer></body></html>"""
     out = A / "report.html"
     out.write_text(page, encoding="utf-8")
     return out

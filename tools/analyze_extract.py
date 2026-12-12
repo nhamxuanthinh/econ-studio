@@ -1,6 +1,7 @@
-"""Trích dữ liệu phân tích cho các video đã tải (data/jobs.json) -> data/analysis/<yid>/.
+"""Phân tích video mẫu từ link YouTube -> data/analysis/<yid>/.
 
-Chạy:  .venv\\Scripts\\python tools\\analyze_extract.py [--only yid ...] [--jobs 3]
+Chạy:  .venv\\Scripts\\python tools\\analyze_extract.py <link hoặc id> [...] [--jobs 3]
+Video được tải bản 480p vào data/ref/<yid>.mp4 (chỉ để cắt khung hình phân tích).
 Mỗi video:
   meta.json        metadata YouTube (mô tả, tag, lượt xem/thích/bình luận, chapter, heatmap "most replayed", kênh)
   comments.json    top bình luận (sắp theo nổi bật)
@@ -213,12 +214,41 @@ def audio(video: Path, d: Path) -> dict:
     return res
 
 
+# ------------------------------------------------------------------ link -> bản 480p
+def yid_of(link: str) -> str:
+    m = re.search(r"(?:v=|youtu\.be/|shorts/|live/)([\w-]{11})", link)
+    if m:
+        return m.group(1)
+    if re.fullmatch(r"[\w-]{11}", link):
+        return link
+    raise SystemExit(f"không nhận ra link YouTube: {link}")
+
+
+def fetch_ref(link: str) -> dict:
+    """Tải bản 480p (đủ để cắt khung hình) vào data/ref/<yid>.mp4 nếu chưa có."""
+    import yt_dlp
+    yid = yid_of(link)
+    ref = DATA / "ref"
+    ref.mkdir(parents=True, exist_ok=True)
+    out = ref / f"{yid}.mp4"
+    title = yid
+    if not out.exists():
+        opts = {"format": "bv*[height<=480][ext=mp4]+ba[ext=m4a]/b[height<=480]/b", "merge_output_format": "mp4",
+                "outtmpl": str(ref / f"{yid}.%(ext)s"), "quiet": True, "no_warnings": True, "noprogress": True}
+        with yt_dlp.YoutubeDL(opts) as y:
+            info = y.extract_info(f"https://www.youtube.com/watch?v={yid}", download=True)
+            title = info.get("title") or yid
+        print(f"tải {yid}: {title}", flush=True)
+    return {"yid": yid, "id": yid, "title": title, "status": "done"}
+
+
 # ------------------------------------------------------------------ một video
 def one(job: dict) -> str:
     yid = job["yid"]
     d = OUT / yid
     d.mkdir(parents=True, exist_ok=True)
-    video = next(iter(sorted((DATA / "downloads").glob(f"{job['id']}.*"))), None)
+    video = next(iter(sorted((DATA / "ref").glob(f"{yid}.*"))), None) or \
+        next(iter(sorted((DATA / "downloads").glob(f"{job['id']}.*"))), None)
     if video is None:
         return f"{yid}: KHÔNG thấy file"
     meta = json.loads((d / "meta.json").read_text(encoding="utf-8"))  # đã lấy ở bước tuần tự (main)
@@ -251,10 +281,17 @@ def one(job: dict) -> str:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--only", nargs="*")
+    ap.add_argument("links", nargs="*", help="link YouTube hoặc id video")
+    ap.add_argument("--only", nargs="*", help="chỉ phân tích lại các id đã có")
     ap.add_argument("--jobs", type=int, default=3)
     a = ap.parse_args()
-    jobs = [j for j in json.loads((DATA / "jobs.json").read_text(encoding="utf-8")) if j["status"] == "done"]
+    jobs = [fetch_ref(x) for x in a.links]
+    if not a.links:   # không có link: phân tích lại các video đã tải trong data/ref (và data/jobs.json cũ nếu có)
+        old = DATA / "jobs.json"
+        jobs = [j for j in json.loads(old.read_text(encoding="utf-8")) if j["status"] == "done"] if old.exists() else []
+        known = {j["yid"] for j in jobs}
+        jobs += [{"yid": v.stem, "id": v.stem, "title": v.stem} for v in sorted((DATA / "ref").glob("*.mp4"))
+                 if v.stem not in known]
     if a.only:
         jobs = [j for j in jobs if j["yid"] in a.only]
     OUT.mkdir(parents=True, exist_ok=True)

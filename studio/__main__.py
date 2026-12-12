@@ -1,4 +1,4 @@
-"""CLI: .venv\\Scripts\\python -m studio <lệnh> ...   (chạy từ thư mục v-claude)"""
+"""CLI: .venv\\Scripts\\python -m studio <lệnh> ...   (chạy từ thư mục econ-studio)"""
 from __future__ import annotations
 
 import argparse
@@ -39,7 +39,7 @@ def cmd_doctor(a):
     except Exception as e:  # noqa: BLE001
         print(f"chrome/playwright: LỖI {e}")
         ok = False
-    print(f"AI33_API_KEY: {'có' if S.ai33_api_key else 'THIẾU (đặt trong v-claude/.env)'}")
+    print(f"AI33_API_KEY: {'có' if S.ai33_api_key else 'THIẾU (đặt trong econ-studio/.env)'}")
     need = {it.get("lang", "ko") for it in project.queue() if it["status"] != "done"} or {"ko"}
     for code, lg in langs.LANGS.items():
         mark = "" if code in need else " (chưa dùng trong hàng đợi)"

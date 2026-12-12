@@ -5,8 +5,8 @@ import os
 from dataclasses import dataclass
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent          # v-claude/
-STUDIO = Path(__file__).resolve().parent               # v-claude/studio/
+ROOT = Path(__file__).resolve().parent.parent          # econ-studio/
+STUDIO = Path(__file__).resolve().parent               # econ-studio/studio/
 TEMPLATES = STUDIO / "templates"
 FONTS = STUDIO / "fonts"
 LIBRARY = STUDIO / "library"                           # SVG dùng lại giữa các video

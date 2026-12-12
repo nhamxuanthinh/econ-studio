@@ -29,7 +29,7 @@ PREFIXES = ("elevenlabs_", "minimax_", "clone_", "edge_", "kokoro_", "vbee_", "f
 
 def _headers() -> dict:
     if not S.ai33_api_key:
-        raise RuntimeError("Thiếu AI33_API_KEY trong v-claude/.env")
+        raise RuntimeError("Thiếu AI33_API_KEY trong econ-studio/.env")
     return {S.ai33_auth_header: S.ai33_api_key}
 
 
