@@ -38,9 +38,12 @@ const CARDS = {
       <circle cx="260" cy="270" r="18" fill="#2b2622"/></svg>
       <div class="ends"><span>${esc(c.left)}</span><span>${esc(c.right)}</span></div></div>`; },
 
-  bars: (c, i) => { const items = c.items || [], max = Math.max(...items.map(x => +x.value || 0), 1);
+  // display đã có sẵn đơn vị: không thêm unit lần nữa; số dài thì thu cỡ chữ, không bao giờ xuống dòng giữa số
+  bars: (c, i) => { const numTag = t => { t = String(t); const n = [...t].length;
+      return `<div class="num" style="font-size:${n > 5 ? Math.max(26, Math.round(46 * 5 / n)) : 46}px">${esc(t)}</div>`; };
+    const items = c.items || [], max = Math.max(...items.map(x => +x.value || 0), 1);
     return `<div class="card bars ${tilt(i)}">${label(c.title)}<div class="plot">${items.map(x => `<div class="col">
-      <div class="num">${esc(x.display ?? x.value)}${esc(c.unit || "")}</div>
+      ${numTag(x.display ?? `${x.value}${c.unit || ""}`)}
       <div class="bar ${x.highlight ? "hi" : ""}" style="height:${Math.max(4, 330 * (+x.value || 0) / max)}px"></div></div>`).join("")}</div>
       <div class="labs">${items.map(x => `<div>${esc(x.label)}</div>`).join("")}</div></div>`; },
 

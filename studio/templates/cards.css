@@ -96,7 +96,7 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: #111; 
 .bars .col { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 10px; width: 170px; height: 100%; }
 .bars .bar { width: 120px; background: #b9ab92; border-radius: 10px 10px 0 0; }
 .bars .bar.hi { background: var(--orange); }
-.bars .num { font: 46px var(--display); }
+.bars .num { font: 46px var(--display); white-space: nowrap; }
 .bars .lab { font: 34px var(--body); text-align: center; margin-top: 12px; }
 .bars .labs { display: flex; gap: 46px; padding: 0 20px; }
 .bars .labs div { width: 170px; text-align: center; font: 32px var(--body); padding-top: 12px; line-height: 1.15; }

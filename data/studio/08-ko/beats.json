@@ -1,0 +1,4646 @@
+{
+ "beats": [
+  {
+   "line": "s01-01",
+   "bg": "bg_fruit_stall_apples",
+   "source": "2025년 6월 · 서울신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "사과 10알 소매값",
+     "value": "3만 4,602",
+     "unit": "원",
+     "sub": "금사과 꼭대기 때"
+    }
+   ]
+  },
+  {
+   "line": "s01-02",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "clip_hand_apple"
+    }
+   ]
+  },
+  {
+   "line": "s01-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "가격표"
+    },
+    {
+     "type": "note",
+     "text": "슬그머니\n내려놓기"
+    }
+   ]
+  },
+  {
+   "line": "s01-06",
+   "bg": "bg_apple_orchard_harvest",
+   "source": "2025년 12월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "작년 사과 수확",
+     "value": "44만 8천",
+     "unit": "톤",
+     "sub": ""
+    },
+    {
+     "type": "note",
+     "text": "평년과\n거의 같게"
+    }
+   ]
+  },
+  {
+   "line": "s01-07",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "후지 10kg 도매값",
+     "value": "8만 6,687",
+     "unit": "원",
+     "sub": "작년 평균"
+    }
+   ]
+  },
+  {
+   "line": "s01-08",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "후지 10kg 도매값",
+     "left": {
+      "label": "2022년",
+      "value": "4만 6,539원"
+     },
+     "right": {
+      "label": "작년",
+      "value": "8만 6,687원",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s01-09",
+   "bg": "bg_ancestral_table",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "사과는 왔는데\n[값은 안 왔다]"
+    }
+   ]
+  },
+  {
+   "line": "s01-10",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "speech_bubbles_ko",
+     "tag": "주변에서 듣는 말"
+    }
+   ]
+  },
+  {
+   "line": "s01-11",
+   "cards": [
+    {
+     "type": "note",
+     "text": "제사상에만\n올려요"
+    },
+    {
+     "type": "sticker",
+     "asset": "ancestral_table_apples",
+     "tag": "제사상 사과"
+    }
+   ]
+  },
+  {
+   "line": "s01-12",
+   "bg": "bg_apple_blossom_frost",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "big",
+     "text": "흉년",
+     "color": "red",
+     "sub": "2023년 탓?"
+    }
+   ]
+  },
+  {
+   "line": "s01-13",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "절반만 맞는 말",
+     "left": {
+      "label": "절반",
+      "value": "흉년",
+      "mark": "✓"
+     },
+     "right": {
+      "label": "나머지 절반",
+      "value": "?",
+      "mark": "✕"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s01-14",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_shiny_red",
+     "tag": "때깔"
+    },
+    {
+     "type": "note",
+     "text": "나머지 절반은\n'때깔'"
+    }
+   ]
+  },
+  {
+   "line": "s01-15",
+   "bg": "bg_wooden_crate_husk",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_wooden_crate",
+     "caption": "명절 사과 궤짝",
+     "tag": "기억나시죠?"
+    }
+   ]
+  },
+  {
+   "line": "s01-16",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "오늘의 질문 하나",
+     "left": {
+      "label": "크고 빨간 사과",
+      "value": "비싸다",
+      "mark": "↑",
+      "asset": "apple_big_red"
+     },
+     "right": {
+      "label": "작은 사과",
+      "value": "덜 비싸다",
+      "mark": "↓",
+      "asset": "apple_small"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s01-17",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_usa",
+     "tag": "미국 사과"
+    },
+    {
+     "type": "timeline",
+     "title": "미국 사과 수입 신청",
+     "items": [
+      {
+       "when": "1993년",
+       "text": "신청"
+      },
+      {
+       "when": "지금",
+       "text": "아직 못 들어옴"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s01-18",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "receipt_ko",
+     "tag": "우리 집 영수증"
+    },
+    {
+     "type": "note",
+     "text": "웃돈\n가늠하는 법"
+    }
+   ]
+  },
+  {
+   "line": "s02-01",
+   "bg": "bg_apple_pile_market",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "이상한 일 세 가지",
+     "items": [
+      {
+       "text": "하나",
+       "mark": "?"
+      },
+      {
+       "text": "둘",
+       "mark": "?"
+      },
+      {
+       "text": "셋",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-02",
+   "cards": [
+    {
+     "type": "big",
+     "text": "하나",
+     "color": "yellow",
+     "sub": "더 났는데 더 비쌌다"
+    }
+   ]
+  },
+  {
+   "line": "s02-03",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "2020년 사과 수확",
+     "value": "42만 2천",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-04",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "사과 수확 (톤)",
+     "left": {
+      "label": "2020년",
+      "value": "42만 2천 톤"
+     },
+     "right": {
+      "label": "2024년",
+      "value": "46만 톤",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s02-05",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "도매값은 오히려",
+     "value": "1.7",
+     "unit": "배",
+     "sub": "2020년보다"
+    }
+   ]
+  },
+  {
+   "line": "s02-06",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "많이 나면 싸진다?\n[통하지 않았다]"
+    }
+   ]
+  },
+  {
+   "line": "s02-07",
+   "bg": "bg_seollal_market",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘",
+     "color": "yellow",
+     "sub": "설이 지나도 그대로"
+    }
+   ]
+  },
+  {
+   "line": "s02-08",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "seollal_calendar",
+     "tag": "설"
+    },
+    {
+     "type": "note",
+     "text": "설 지나면\n내려가곤 했죠"
+    }
+   ]
+  },
+  {
+   "line": "s02-09",
+   "source": "2026년 2월 · 뉴시스",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "설 지난 뒤 과일값",
+     "items": [
+      {
+       "when": "예전",
+       "text": "내려감"
+      },
+      {
+       "when": "2024년",
+       "text": "오히려 오름"
+      },
+      {
+       "when": "2025년",
+       "text": "오히려 오름"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-10",
+   "source": "2026년 2월 · 뉴시스",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "국책연구원 보고서",
+     "title": "설 지나도 과일값 안 내려",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-11",
+   "bg": "bg_daegu_orchard_old",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋",
+     "color": "yellow",
+     "sub": "사과밭이 북쪽으로"
+    }
+   ]
+  },
+  {
+   "line": "s02-12",
+   "source": "2018년 10월 · 매일신문",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "map_korea_daegu",
+     "tag": "대구"
+    },
+    {
+     "type": "donut",
+     "value": 83,
+     "display": "83%",
+     "label": "1960년대 초 대구 사과밭 비중",
+     "sub": "전국 대비"
+    }
+   ]
+  },
+  {
+   "line": "s02-13",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_old_orchard",
+     "caption": "그 시절 대구 사과밭",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "열에 여덟\n대구 사과"
+    }
+   ]
+  },
+  {
+   "line": "s02-14",
+   "source": "2023년 9월 · 뉴스토마토",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "1993년 대구·경북 사과밭",
+     "value": "3만 6,021",
+     "unit": "헥타르",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-15",
+   "source": "2023년 9월 · 뉴스토마토",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "대구·경북 사과밭 44% ↓",
+     "left": {
+      "label": "1993년",
+      "value": "3만 6,021ha"
+     },
+     "right": {
+      "label": "2023년",
+      "value": "2만 151ha",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s02-16",
+   "bg": "bg_mountain_orchard",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "map_korea_gangwon",
+     "tag": "강원"
+    },
+    {
+     "type": "stat",
+     "label": "2015년 강원 사과밭",
+     "value": "721",
+     "unit": "헥타르",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-17",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "강원 사과밭",
+     "unit": "",
+     "items": [
+      {
+       "label": "2015년",
+       "value": 721,
+       "display": "721ha"
+      },
+      {
+       "label": "2025년",
+       "value": 1953,
+       "display": "1,953ha",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-18",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "big",
+     "text": "2.7배",
+     "color": "cyan",
+     "sub": "10년 만에"
+    }
+   ]
+  },
+  {
+   "line": "s02-19",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_moving_north",
+     "tag": "더위 피해 이사"
+    },
+    {
+     "type": "note",
+     "text": "사과가\n북쪽으로"
+    }
+   ]
+  },
+  {
+   "line": "s02-20",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "오늘의 실마리",
+     "items": [
+      {
+       "text": "더 났는데 더 비쌌다",
+       "mark": "✓"
+      },
+      {
+       "text": "설 지나도 안 내렸다",
+       "mark": "✓"
+      },
+      {
+       "text": "사과밭이 북으로",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s03-01",
+   "bg": "bg_daegu_alley_home",
+   "cards": [
+    {
+     "type": "note",
+     "text": "한 분을\n소개합니다"
+    }
+   ]
+  },
+  {
+   "line": "s03-02",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_okja_smile",
+     "name": "이옥자 할머니 (가상)",
+     "tag": "일흔두 살 · 대구"
+    }
+   ]
+  },
+  {
+   "line": "s03-03",
+   "cards": [
+    {
+     "type": "big",
+     "text": "가상",
+     "color": "white",
+     "sub": "여러 사례를 모아 만든 인물"
+    },
+    {
+     "type": "note",
+     "text": "실존 인물\n아님"
+    }
+   ]
+  },
+  {
+   "line": "s03-04",
+   "bg": "bg_orchard_autumn",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_orchard_village",
+     "caption": "동촌 사과밭",
+     "tag": "어린 시절"
+    }
+   ]
+  },
+  {
+   "line": "s03-05",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_red",
+     "tag": "가을 사과"
+    },
+    {
+     "type": "note",
+     "text": "온 동네에\n새콤달콤한 냄새"
+    }
+   ]
+  },
+  {
+   "line": "s03-06",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "wooden_crate_husk",
+     "tag": "왕겨 궤짝"
+    },
+    {
+     "type": "note",
+     "text": "겨울엔\n왕겨 속에"
+    }
+   ]
+  },
+  {
+   "line": "s03-07",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_rice_husk_hand",
+     "caption": "왕겨가 사르르",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s03-08",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "clip_bite_apple"
+    }
+   ]
+  },
+  {
+   "line": "s03-09",
+   "bg": "bg_korean_family_holiday",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_okja_smile",
+     "name": "이옥자 할머니 (가상)",
+     "tag": "대구 사과 자랑"
+    },
+    {
+     "type": "sticker",
+     "asset": "daegu_apple_badge",
+     "tag": "대구 사과"
+    }
+   ]
+  },
+  {
+   "line": "s03-10",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_box_gift",
+     "tag": "명절 사과 한 상자"
+    },
+    {
+     "type": "note",
+     "text": "명절마다\n꼭 한 상자"
+    }
+   ]
+  },
+  {
+   "line": "s03-11",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "사과 한 상자의 쓰임",
+     "items": [
+      {
+       "text": "제사상",
+       "mark": "✓"
+      },
+      {
+       "text": "손주 간식",
+       "mark": "✓"
+      },
+      {
+       "text": "이웃 나눔",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s03-12",
+   "bg": "bg_traditional_market",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "명절 사과 한 상자,\n[사정이 바뀌다]"
+    }
+   ]
+  },
+  {
+   "line": "s03-13",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_okja_worried",
+     "name": "이옥자 할머니 (가상)",
+     "tag": "설 앞 시장"
+    },
+    {
+     "type": "sticker",
+     "asset": "price_tag_won",
+     "tag": "사과값",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s03-14",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ancestral_table_apples",
+     "tag": "제사상 몫만"
+    },
+    {
+     "type": "note",
+     "text": "제사상에\n올릴 것만"
+    }
+   ]
+  },
+  {
+   "line": "s03-15",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "손주들 간식",
+     "left": {
+      "label": "예전",
+      "value": "사과",
+      "mark": "✕",
+      "asset": "apple_red"
+     },
+     "right": {
+      "label": "지금",
+      "value": "귤",
+      "mark": "✓",
+      "asset": "mandarin"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s03-16",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_okja_worried",
+     "name": "이옥자 할머니 (가상)",
+     "tag": "입버릇이 된 말"
+    }
+   ]
+  },
+  {
+   "line": "s03-17",
+   "bg": "bg_okja_kitchen",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_apple_harvest_crates",
+     "caption": "작년 가을 수확",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "사과는 났는데\n값은 그대로"
+    }
+   ]
+  },
+  {
+   "line": "s03-18",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_okja_puzzled",
+     "name": "이옥자 할머니 (가상)",
+     "tag": "갸웃"
+    },
+    {
+     "type": "big",
+     "text": "???",
+     "color": "white",
+     "sub": "사과가 났다는데"
+    }
+   ]
+  },
+  {
+   "line": "s03-19",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "seollal_calendar",
+     "tag": "다가오는 설"
+    }
+   ]
+  },
+  {
+   "line": "s03-20",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "family_visit_icon",
+     "tag": "아들네 식구"
+    },
+    {
+     "type": "note",
+     "text": "서울에서\n다 내려온대요"
+    }
+   ]
+  },
+  {
+   "line": "s03-21",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "뉴스",
+     "title": "올해 사과값 내린다",
+     "date": "올겨울"
+    },
+    {
+     "type": "character",
+     "asset": "char_okja_puzzled",
+     "name": "이옥자 할머니 (가상)",
+     "tag": "정말일까?"
+    }
+   ]
+  },
+  {
+   "line": "s03-22",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "할머니의 고민",
+     "items": [
+      {
+       "text": "언제 살까?",
+       "mark": "?"
+      },
+      {
+       "text": "어떤 사과를 살까?",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s03-23",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_okja_thinking",
+     "name": "이옥자 할머니 (가상)",
+     "tag": "결말은 끝에서"
+    }
+   ]
+  },
+  {
+   "line": "s04-01",
+   "bg": "bg_auction_hall",
+   "cards": [
+    {
+     "type": "big",
+     "text": "잠깐!",
+     "color": "yellow",
+     "sub": "꼭 짚을 것"
+    }
+   ]
+  },
+  {
+   "line": "s04-02",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "뉴스 속 도매값",
+     "title": "사과 도매값 또 올라",
+     "date": ""
+    },
+    {
+     "type": "note",
+     "text": "아무 사과 값이\n아니다"
+    }
+   ]
+  },
+  {
+   "line": "s04-03",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "grade_stamp_sang",
+     "tag": "'상품' 등급"
+    },
+    {
+     "type": "note",
+     "text": "좋은 등급\n사과 값"
+    }
+   ]
+  },
+  {
+   "line": "s04-04",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_box_gift",
+     "tag": "선물용"
+    },
+    {
+     "type": "sticker",
+     "asset": "ancestral_table_apples",
+     "tag": "제사상"
+    }
+   ]
+  },
+  {
+   "line": "s04-05",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_apple_grading",
+     "caption": "크기별로 나눔",
+     "tag": "등급"
+    }
+   ]
+  },
+  {
+   "line": "s04-06",
+   "bg": "bg_apple_boxes_stack",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_fruit_auction",
+     "label": "경매장",
+     "caption": "도매시장\n경매장",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s04-07",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "최고 낙찰가",
+     "value": "51만",
+     "unit": "원",
+     "sub": "20kg 한 상자"
+    }
+   ]
+  },
+  {
+   "line": "s04-08",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "한 알에",
+     "value": "1만",
+     "unit": "원 넘음",
+     "sub": "약 50알 한 상자"
+    }
+   ]
+  },
+  {
+   "line": "s04-09",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "같은 경매장 한 상자",
+     "unit": "",
+     "items": [
+      {
+       "label": "최고가",
+       "value": 51,
+       "display": "51만 원"
+      },
+      {
+       "label": "'상' 등급",
+       "value": 8,
+       "display": "8만 원대",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s04-10",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "등급별 한 상자",
+     "unit": "",
+     "items": [
+      {
+       "label": "'상'",
+       "value": 8,
+       "display": "8만 원대"
+      },
+      {
+       "label": "'보'",
+       "value": 3,
+       "display": "3만 원대",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s04-11",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "clip_apple_sorting_line"
+    }
+   ]
+  },
+  {
+   "line": "s04-12",
+   "bg": "bg_shiny_red_apples",
+   "cards": [
+    {
+     "type": "term",
+     "term": "때깔값",
+     "gloss": "크고 빨갛고 반질반질한 사과에 붙는 웃돈",
+     "label": "오늘의 말"
+    }
+   ]
+  },
+  {
+   "line": "s04-13",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_shiny_red",
+     "tag": "때깔 좋은 사과"
+    },
+    {
+     "type": "checklist",
+     "title": "때깔",
+     "items": [
+      {
+       "text": "크고",
+       "mark": "✓"
+      },
+      {
+       "text": "빨갛고",
+       "mark": "✓"
+      },
+      {
+       "text": "반질반질",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s04-14",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "금사과 =\n[때깔값] 치솟은 사과"
+    }
+   ]
+  },
+  {
+   "line": "s04-15",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_gift_tray",
+     "tag": "여전히 귀함"
+    },
+    {
+     "type": "note",
+     "text": "다시 많이 나도\n귀했다"
+    }
+   ]
+  },
+  {
+   "line": "s04-16",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "hand_holding_price",
+     "tag": "버티는 값"
+    },
+    {
+     "type": "note",
+     "text": "왜 버텼을까?"
+    }
+   ]
+  },
+  {
+   "line": "s04-17",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋",
+     "color": "white",
+     "sub": "이유 세 가지"
+    }
+   ]
+  },
+  {
+   "line": "s05-01",
+   "bg": "bg_summer_heat_orchard",
+   "cards": [
+    {
+     "type": "big",
+     "text": "첫째",
+     "color": "yellow",
+     "sub": "빨개지지 않는 사과"
+    }
+   ]
+  },
+  {
+   "line": "s05-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "thermometer",
+     "tag": "서늘한 곳이 좋아"
+    }
+   ]
+  },
+  {
+   "line": "s05-03",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_hot_sun_orchard",
+     "label": "여름 더위",
+     "caption": "더우면\n안 물든다",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-04",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_fuji",
+     "tag": "부사(후지)"
+    },
+    {
+     "type": "note",
+     "text": "밀려나는\n후지"
+    }
+   ]
+  },
+  {
+   "line": "s05-05",
+   "bg": "bg_fuji_on_tree",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 64.8,
+     "display": "64.8%",
+     "label": "사과밭 중 후지",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-06",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋 중 둘",
+     "color": "yellow",
+     "sub": "사과밭의 후지"
+    }
+   ]
+  },
+  {
+   "line": "s05-07",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "올해 후지밭",
+     "value": "4.6",
+     "unit": "% ↓",
+     "sub": "전망"
+    }
+   ]
+  },
+  {
+   "line": "s05-08",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "big",
+     "text": "+7.9%",
+     "color": "cyan",
+     "sub": "감홍밭 전망"
+    }
+   ]
+  },
+  {
+   "line": "s05-09",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "올해 품종별 밭 전망",
+     "left": {
+      "label": "후지",
+      "value": "4.6%",
+      "mark": "↓",
+      "asset": "apple_fuji"
+     },
+     "right": {
+      "label": "노란 사과 등",
+      "value": "21.5%",
+      "mark": "↑",
+      "asset": "apple_yellow"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-10",
+   "bg": "bg_red_apple_display",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_red_apples_eye",
+     "caption": "눈은 빨간 사과에",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-11",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 83.4,
+     "display": "83.4%",
+     "label": "추석 선물용 사과 중 빨간색",
+     "sub": "작년 추석"
+    }
+   ]
+  },
+  {
+   "line": "s05-12",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "gauge",
+     "value": 55.5,
+     "label": "비싸도 색 좋은 사과",
+     "left": "안 산다",
+     "right": "산다"
+    }
+   ]
+  },
+  {
+   "line": "s05-13",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "big",
+     "text": "½ 넘게",
+     "color": "red",
+     "sub": "비싸도 색 좋은 걸"
+    }
+   ]
+  },
+  {
+   "line": "s05-14",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "빨간 사과",
+     "left": {
+      "label": "찾는 사람",
+      "value": "많다",
+      "mark": "↑"
+     },
+     "right": {
+      "label": "빨간 사과",
+      "value": "귀하다",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-15",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "그러니\n[때깔값]이 오른다"
+    }
+   ]
+  },
+  {
+   "line": "s05-16",
+   "bg": "bg_young_apple_trees",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_orchard_rows",
+     "caption": "사과밭 속사정",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-17",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "orchard_field_icon",
+     "tag": "사과밭 넓이"
+    },
+    {
+     "type": "note",
+     "text": "2021년부터\n거의 그대로"
+    }
+   ]
+  },
+  {
+   "line": "s05-18",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "2021년부터 사과밭 넓이",
+     "value": "3만 3천~",
+     "unit": "3만 4천 헥타르",
+     "sub": "그 사이를 오간다"
+    }
+   ]
+  },
+  {
+   "line": "s05-19",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "열매 맺는 다 큰 나무 밭",
+     "value": "3.7",
+     "unit": "% ↓",
+     "sub": "작년"
+    }
+   ]
+  },
+  {
+   "line": "s05-20",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "작년 사과밭",
+     "left": {
+      "label": "다 큰 나무",
+      "value": "3.7%",
+      "mark": "↓",
+      "asset": "icon_tree_mature"
+     },
+     "right": {
+      "label": "어린 나무",
+      "value": "8.5%",
+      "mark": "↑",
+      "asset": "icon_tree_young"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-21",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_planting_sapling",
+     "label": "새 나무",
+     "caption": "새 나무로\n바꿔 심는 중",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-22",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_sapling",
+     "tag": "어린 나무"
+    },
+    {
+     "type": "note",
+     "text": "제대로 열리기까지\n몇 해"
+    }
+   ]
+  },
+  {
+   "line": "s05-23",
+   "bg": "bg_elderly_farmer_orchard",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_farmer_back",
+     "caption": "나이 든 농부",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-24",
+   "source": "2026년 4월 · 경향신문",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 64.2,
+     "display": "64.2%",
+     "label": "65세 이상 과수 농가",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-25",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "map_korea_yeongnam",
+     "tag": "영남"
+    },
+    {
+     "type": "donut",
+     "value": 70,
+     "display": "70%",
+     "label": "영남에 있는 사과밭",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-26",
+   "cards": [
+    {
+     "type": "note",
+     "text": "하루아침에\n못 옮긴다"
+    },
+    {
+     "type": "sticker",
+     "asset": "apple_moving_north",
+     "tag": "북쪽으로?"
+    }
+   ]
+  },
+  {
+   "line": "s05-27",
+   "bg": "bg_storm_orchard",
+   "source": "2026년 4월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "최근 5년 최대 수확",
+     "value": "56만 6천",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-28",
+   "source": "2026년 4월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "최근 5년 사과 수확",
+     "left": {
+      "label": "최대",
+      "value": "56만 6천 톤"
+     },
+     "right": {
+      "label": "최소",
+      "value": "39만 4천 톤",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-29",
+   "cards": [
+    {
+     "type": "gauge",
+     "value": 70,
+     "label": "날씨 한 번에 흔들림",
+     "left": "안정",
+     "right": "출렁"
+    }
+   ]
+  },
+  {
+   "line": "s05-30",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "barrier_gate",
+     "tag": "막힌 길"
+    },
+    {
+     "type": "note",
+     "text": "빈자리를\n채울 길은?"
+    }
+   ]
+  },
+  {
+   "line": "s06-01",
+   "bg": "bg_supermarket_produce",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘째",
+     "color": "yellow",
+     "sub": "들어올 수 없는 사과"
+    }
+   ]
+  },
+  {
+   "line": "s06-02",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_produce_shelf",
+     "caption": "외국산 생사과?",
+     "tag": "마트에서"
+    }
+   ]
+  },
+  {
+   "line": "s06-03",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "big",
+     "text": "0곳",
+     "color": "red",
+     "sub": "생사과 들여올 수 있는 나라"
+    }
+   ]
+  },
+  {
+   "line": "s06-04",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "clip_quarantine_inspection"
+    }
+   ]
+  },
+  {
+   "line": "s06-05",
+   "bg": "bg_container_port",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "수입을 요청한 나라",
+     "value": "11",
+     "unit": "개국",
+     "sub": "미국·독일·뉴질랜드 등"
+    }
+   ]
+  },
+  {
+   "line": "s06-06",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_usa",
+     "tag": "미국"
+    },
+    {
+     "type": "stat",
+     "label": "미국 사과 수입 신청",
+     "value": "1993",
+     "unit": "년",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-07",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "미국 사과 검역 절차",
+     "items": [
+      {
+       "when": "1993년",
+       "text": "신청"
+      },
+      {
+       "when": "2026년 1월",
+       "text": "아직 2단계"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-08",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "steps_ladder",
+     "tag": "8단계"
+    },
+    {
+     "type": "big",
+     "text": "2 / 8",
+     "color": "red",
+     "sub": "모두 8단계"
+    }
+   ]
+  },
+  {
+   "line": "s06-09",
+   "source": "2024년 3월 · 데일리안",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_japan",
+     "tag": "일본"
+    },
+    {
+     "type": "timeline",
+     "title": "일본 사과",
+     "items": [
+      {
+       "when": "1992년",
+       "text": "요청"
+      },
+      {
+       "when": "2024년",
+       "text": "5단계"
+      }
+     ]
+    }
+   ],
+   "bg": "bg_airport_cargo"
+  },
+  {
+   "line": "s06-10",
+   "source": "2024년 3월 · 데일리안",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "이미 흐른 시간",
+     "value": "32",
+     "unit": "년",
+     "sub": "2024년 기준"
+    }
+   ]
+  },
+  {
+   "line": "s06-11",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "8단계 절차 평균",
+     "value": "8.1",
+     "unit": "년",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-12",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "seollal_calendar",
+     "tag": "올 설"
+    },
+    {
+     "type": "note",
+     "text": "오늘 열어도\n설엔 못 온다"
+    }
+   ]
+  },
+  {
+   "line": "s06-13",
+   "bg": "bg_orchard_spraying",
+   "cards": [
+    {
+     "type": "big",
+     "text": "왜?",
+     "color": "yellow",
+     "sub": "이렇게 까다로울까"
+    }
+   ]
+  },
+  {
+   "line": "s06-14",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_orchard_spraying",
+     "label": "방제",
+     "caption": "나무를 말려 죽이는\n병해충",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-15",
+   "source": "2024년 3월 · 데일리안",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "fire_blight_branch",
+     "tag": "과수화상병"
+    },
+    {
+     "type": "note",
+     "text": "이미\n퍼져 있다"
+    }
+   ]
+  },
+  {
+   "line": "s06-16",
+   "source": "2024년 3월 · 데일리안",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "과수화상병 손실보상금",
+     "value": "247억",
+     "unit": "원",
+     "sub": "한 해 평균, 2015년부터"
+    }
+   ]
+  },
+  {
+   "line": "s06-17",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "coins_won",
+     "tag": "방제 비용"
+    },
+    {
+     "type": "note",
+     "text": "막는 돈은\n또 따로"
+    }
+   ]
+  },
+  {
+   "line": "s06-18",
+   "source": "2024년 3월 · 데일리안",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_bare_orchard",
+     "caption": "통째로 피해",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "새 병해충이\n들어오면"
+    }
+   ]
+  },
+  {
+   "line": "s06-19",
+   "bg": "bg_quarantine_gate",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "사과 수입이 막힌 곳",
+     "left": {
+      "label": "세금",
+      "value": "아님",
+      "mark": "✕"
+     },
+     "right": {
+      "label": "검역",
+      "value": "여기",
+      "mark": "✓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s06-20",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_usa",
+     "tag": "미국 사과"
+    },
+    {
+     "type": "checklist",
+     "title": "미국 사과 관세",
+     "items": [
+      {
+       "text": "후지 빼고: 관세 없음",
+       "mark": "✓"
+      },
+      {
+       "text": "후지: 아직 관세",
+       "mark": "✕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-21",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "후지 관세",
+     "items": [
+      {
+       "when": "지금",
+       "text": "남아 있음"
+      },
+      {
+       "when": "2031년",
+       "text": "사라짐"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-22",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "빈자리는\n[국산끼리] 나눈다"
+    }
+   ]
+  },
+  {
+   "line": "s06-23",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_shiny_red",
+     "tag": "더 귀해짐"
+    },
+    {
+     "type": "big",
+     "text": "↑↑",
+     "color": "red",
+     "sub": "때깔값이 쉽게 뛴다"
+    }
+   ]
+  },
+  {
+   "line": "s06-24",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "hand_holding_price",
+     "tag": "하나 더"
+    },
+    {
+     "type": "note",
+     "text": "값을 붙드는\n손 하나 더"
+    }
+   ]
+  },
+  {
+   "line": "s07-01",
+   "bg": "bg_cold_storage",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋째",
+     "color": "yellow",
+     "sub": "설을 기다리는 사과"
+    }
+   ]
+  },
+  {
+   "line": "s07-02",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "clip_cold_storage"
+    }
+   ]
+  },
+  {
+   "line": "s07-03",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "올해 팔린 사과",
+     "items": [
+      {
+       "when": "작년 가을",
+       "text": "따서 저장고에"
+      },
+      {
+       "when": "올해 1~10월",
+       "text": "나눠 팔림"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-04",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "1~10월 후지 10kg 도매값",
+     "value": "9만 1,879",
+     "unit": "원",
+     "sub": "올해"
+    }
+   ]
+  },
+  {
+   "line": "s07-05",
+   "bg": "bg_calendar_seollal",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "abacus",
+     "tag": "농가의 셈법"
+    }
+   ]
+  },
+  {
+   "line": "s07-06",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "농가의 출하 셈법",
+     "items": [
+      {
+       "when": "12월 초중순",
+       "text": "값이 별로"
+      },
+      {
+       "when": "설 앞",
+       "text": "값이 좋다"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-07",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_box_wood",
+     "tag": "안 내놓음"
+    },
+    {
+     "type": "note",
+     "text": "급한 돈 아니면\n기다린다"
+    }
+   ]
+  },
+  {
+   "line": "s07-08",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "seollal_calendar",
+     "tag": "설 앞 출하"
+    },
+    {
+     "type": "big",
+     "text": "설 앞",
+     "color": "yellow",
+     "sub": "경험상 더 좋은 값"
+    }
+   ]
+  },
+  {
+   "line": "s07-09",
+   "cards": [
+    {
+     "type": "note",
+     "text": "농가 탓은\n아니다"
+    },
+    {
+     "type": "polaroid",
+     "asset": "polaroid_farmer_back",
+     "caption": "한 해 농사",
+     "tag": "제값 받으려는 것"
+    }
+   ]
+  },
+  {
+   "line": "s07-10",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_crowded_market",
+     "caption": "사과도 값도 몰린다",
+     "tag": "설 앞"
+    }
+   ]
+  },
+  {
+   "line": "s07-11",
+   "bg": "bg_truck_highway",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_country_road_truck",
+     "caption": "긴 길",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-12",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "clip_truck_loading_crates"
+    }
+   ]
+  },
+  {
+   "line": "s07-13",
+   "source": "2024년 5월 · 뉴스토마토",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "농가에서 1kg",
+     "value": "2,200",
+     "unit": "원",
+     "sub": "2022년 조사"
+    }
+   ]
+  },
+  {
+   "line": "s07-14",
+   "source": "2024년 5월 · 뉴스토마토",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "사과 1kg",
+     "left": {
+      "label": "농가",
+      "value": "2,200원"
+     },
+     "right": {
+      "label": "우리 손",
+      "value": "6,000원",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s07-15",
+   "source": "2024년 5월 · 뉴스토마토",
+   "cards": [
+    {
+     "type": "big",
+     "text": "2.7배",
+     "color": "red",
+     "sub": "농가 → 장바구니"
+    }
+   ]
+  },
+  {
+   "line": "s07-16",
+   "bg": "bg_wholesale_market",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 52.3,
+     "display": "52.3%",
+     "label": "사과값 중 유통비용",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-17",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "유통비용 비율",
+     "unit": "",
+     "items": [
+      {
+       "label": "사과",
+       "value": 52.3,
+       "display": "52.3%",
+       "highlight": true
+      },
+      {
+       "label": "농산물 평균",
+       "value": 49.2,
+       "display": "49.2%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-18",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "단계별 유통비용",
+     "unit": "",
+     "items": [
+      {
+       "label": "출하",
+       "value": 11.3,
+       "display": "11.3%"
+      },
+      {
+       "label": "도매",
+       "value": 26.7,
+       "display": "26.7%",
+       "highlight": true
+      },
+      {
+       "label": "소매",
+       "value": 14.3,
+       "display": "14.3%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s07-19",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "농민이 내는 이용료",
+     "value": "8",
+     "unit": "%가량",
+     "sub": "낙찰가 대비"
+    }
+   ]
+  },
+  {
+   "line": "s07-20",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "speech_bubbles_ko",
+     "tag": "흔한 생각"
+    },
+    {
+     "type": "note",
+     "text": "중간에서\n다 떼어 간다?"
+    }
+   ]
+  },
+  {
+   "line": "s07-21",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "유통비용 속",
+     "items": [
+      {
+       "text": "포장",
+       "mark": "✓"
+      },
+      {
+       "text": "운반",
+       "mark": "✓"
+      },
+      {
+       "text": "임대료",
+       "mark": "✓"
+      },
+      {
+       "text": "절반쯤은 상인 이윤",
+       "mark": "✓"
+      }
+     ]
+    }
+   ],
+   "bg": "bg_packing_line"
+  },
+  {
+   "line": "s07-22",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "유통이 범인?\n[단정은 어렵다]"
+    }
+   ]
+  },
+  {
+   "line": "s07-23",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_crowded_market",
+     "caption": "설 앞 쏠림",
+     "tag": ""
+    },
+    {
+     "type": "note",
+     "text": "길고, 설 앞에\n몰리는 구조"
+    }
+   ]
+  },
+  {
+   "line": "s08-01",
+   "bg": "bg_apple_harvest_sunny",
+   "cards": [
+    {
+     "type": "big",
+     "text": "반전",
+     "color": "cyan",
+     "sub": "이야기가 뒤집힌다"
+    }
+   ]
+  },
+  {
+   "line": "s08-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_red",
+     "tag": "올해 사과값"
+    },
+    {
+     "type": "note",
+     "text": "드디어\n내려온다"
+    }
+   ]
+  },
+  {
+   "line": "s08-03",
+   "source": "2026년 11월 · SBS Biz",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "11월 3일 후지 10알",
+     "value": "2만 1,571",
+     "unit": "원",
+     "sub": "평균 소비자값"
+    },
+    {
+     "type": "sticker",
+     "asset": "apple_fuji",
+     "tag": "후지",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s08-04",
+   "source": "2026년 11월 · SBS Biz",
+   "cards": [
+    {
+     "type": "big",
+     "text": "-21%",
+     "color": "cyan",
+     "sub": "1년 전보다"
+    }
+   ]
+  },
+  {
+   "line": "s08-05",
+   "source": "2026년 11월 · SBS Biz",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "한 알에 약",
+     "value": "2,157",
+     "unit": "원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s08-06",
+   "bg": "bg_apple_bins_market",
+   "source": "2025년 6월 · 서울신문",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "사과 한 알",
+     "left": {
+      "label": "금사과 꼭대기",
+      "value": "3,460원",
+      "mark": "↑"
+     },
+     "right": {
+      "label": "올해 11월",
+      "value": "2,157원",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s08-07",
+   "source": "2026년 9월 · 뉴시스",
+   "cards": [
+    {
+     "type": "big",
+     "text": "-18.6%",
+     "color": "cyan",
+     "sub": "추석 앞 홍로 · 평년보다"
+    }
+   ]
+  },
+  {
+   "line": "s08-08",
+   "source": "2026년 12월 · 연합뉴스",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "이달 후지 10kg 도매값",
+     "value": "5만 5천",
+     "unit": "원",
+     "sub": "예상"
+    },
+    {
+     "type": "sticker",
+     "asset": "apple_red",
+     "tag": "후지 도매",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s08-09",
+   "source": "2026년 12월 · 연합뉴스",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "후지 10kg 도매값 약 34% ↓",
+     "left": {
+      "label": "작년 12월",
+      "value": "8만 3,300원"
+     },
+     "right": {
+      "label": "이달 예상",
+      "value": "5만 5천 원",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s08-10",
+   "cards": [
+    {
+     "type": "big",
+     "text": "왜?",
+     "color": "yellow",
+     "sub": "답은 간단"
+    }
+   ]
+  },
+  {
+   "line": "s08-11",
+   "bg": "bg_orchard_full_trees",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "clip_apple_picking"
+    }
+   ]
+  },
+  {
+   "line": "s08-12",
+   "source": "2026년 12월 · 연합뉴스",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "올해 사과 수확 추산",
+     "value": "50만 2천",
+     "unit": "톤",
+     "sub": "작년보다 12.1% ↑"
+    }
+   ]
+  },
+  {
+   "line": "s08-13",
+   "source": "2026년 9월 · 뉴시스",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "올해 풍년 이유",
+     "items": [
+      {
+       "text": "사과밭 4.9% ↑",
+       "mark": "✓"
+      },
+      {
+       "text": "병도 덜 돌았다",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s08-14",
+   "bg": "bg_clear_sky_orchard",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sun_cloud_icon",
+     "tag": "하늘이 도움"
+    },
+    {
+     "type": "note",
+     "text": "하늘이\n도운 덕분"
+    }
+   ]
+  },
+  {
+   "line": "s08-15",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "구조는\n[그대로]"
+    }
+   ]
+  },
+  {
+   "line": "s08-16",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "그대로인 구조",
+     "items": [
+      {
+       "text": "더위",
+       "mark": "✓"
+      },
+      {
+       "text": "막힌 수입",
+       "mark": "✓"
+      },
+      {
+       "text": "설 앞 쏠림",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s08-17",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_gold",
+     "tag": "금사과"
+    },
+    {
+     "type": "note",
+     "text": "날씨 한 번에\n언제든 다시"
+    }
+   ],
+   "bg": "bg_storm_clouds"
+  },
+  {
+   "line": "s09-01",
+   "bg": "bg_balance_idea",
+   "cards": [
+    {
+     "type": "note",
+     "text": "공정하게\n짚어 보기"
+    }
+   ]
+  },
+  {
+   "line": "s09-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "speech_bubbles_ko",
+     "tag": "흔한 말 하나"
+    },
+    {
+     "type": "note",
+     "text": "농가 보호하려\n수입 막는다?"
+    }
+   ]
+  },
+  {
+   "line": "s09-03",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "사실 확인",
+     "items": [
+      {
+       "text": "생사과 안 들어옴",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s09-04",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "막힌 곳",
+     "left": {
+      "label": "관세",
+      "value": "아님",
+      "mark": "✕"
+     },
+     "right": {
+      "label": "검역 절차",
+      "value": "여기",
+      "mark": "✓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s09-05",
+   "cards": [
+    {
+     "type": "gauge",
+     "value": 50,
+     "label": "따져 볼 일",
+     "left": "병해충 위험",
+     "right": "사과값"
+    }
+   ]
+  },
+  {
+   "line": "s09-06",
+   "bg": "bg_warehouse_forklift",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "speech_bubbles_ko",
+     "tag": "흔한 말 둘"
+    },
+    {
+     "type": "note",
+     "text": "중간 상인이\n사재기한다?"
+    }
+   ]
+  },
+  {
+   "line": "s09-07",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_cold_storage_crates",
+     "caption": "값을 기다리는 저장고",
+     "tag": ""
+    },
+    {
+     "type": "checklist",
+     "title": "사실",
+     "items": [
+      {
+       "text": "저장고에서 기다림",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s09-08",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "도매 단계 유통비용",
+     "value": "26.7",
+     "unit": "%",
+     "sub": "단계 중 가장 큼"
+    }
+   ]
+  },
+  {
+   "line": "s09-09",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "big",
+     "text": "30%↓",
+     "color": "red",
+     "sub": "2023년 사과 수확 · 출발점"
+    }
+   ]
+  },
+  {
+   "line": "s09-10",
+   "bg": "bg_us_grocery",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "phone_photo",
+     "tag": "그 사진"
+    },
+    {
+     "type": "note",
+     "text": "미국에선\n더 싸다?"
+    }
+   ]
+  },
+  {
+   "line": "s09-11",
+   "source": "2024년 5월 · Korea JoongAng Daily",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flag_usa",
+     "tag": "미국 마트"
+    },
+    {
+     "type": "stat",
+     "label": "미국에서 충주 사과 한 알",
+     "value": "1.29",
+     "unit": "달러",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-12",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "phone_photo",
+     "tag": "그 사진"
+    },
+    {
+     "type": "note",
+     "text": "속상하셨죠"
+    }
+   ]
+  },
+  {
+   "line": "s09-13",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "contract_doc",
+     "tag": "수출 계약"
+    },
+    {
+     "type": "note",
+     "text": "값 뛰기 전\n맺은 계약"
+    }
+   ]
+  },
+  {
+   "line": "s09-14",
+   "source": "2024년 5월 · Korea JoongAng Daily",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "충주시 설명",
+     "items": [
+      {
+       "text": "한 해 몇 톤뿐",
+       "mark": "✓"
+      },
+      {
+       "text": "미국 현지 값에 맞춤",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s09-15",
+   "source": "2024년 3월 · 파이낸셜뉴스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "laptop_site",
+     "tag": "넘베오"
+    }
+   ],
+   "bg": "bg_price_compare_idea"
+  },
+  {
+   "line": "s09-16",
+   "source": "2024년 3월 · 파이낸셜뉴스",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "한국 사과 1kg",
+     "value": "6.82",
+     "unit": "달러",
+     "sub": "조사 국가 중 가장 비쌈"
+    }
+   ]
+  },
+  {
+   "line": "s09-17",
+   "cards": [
+    {
+     "type": "note",
+     "text": "사람들이 올린 값\n참고만"
+    }
+   ]
+  },
+  {
+   "line": "s09-18",
+   "bg": "bg_frost_fan_orchard",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "speech_bubbles_ko",
+     "tag": "흔한 말 셋"
+    },
+    {
+     "type": "note",
+     "text": "농민이\n떼돈 번다?"
+    }
+   ]
+  },
+  {
+   "line": "s09-19",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_box_gift",
+     "tag": "아주 드문 선물용"
+    },
+    {
+     "type": "stat",
+     "label": "최고가 상자",
+     "value": "51만",
+     "unit": "원",
+     "sub": "아주 드문 경우"
+    }
+   ]
+  },
+  {
+   "line": "s09-20",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "clip_frost_fan"
+    }
+   ]
+  },
+  {
+   "line": "s09-21",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "서리 막는 기계 한 대",
+     "value": "750만",
+     "unit": "원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-22",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "서리 막는 기계값",
+     "left": {
+      "label": "한 대",
+      "value": "750만 원"
+     },
+     "right": {
+      "label": "8대 · 한 과수원",
+      "value": "6천만 원",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s09-23",
+   "source": "2026년 4월 · 세계일보",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "올해 기름값 부담",
+     "value": "30",
+     "unit": "% 넘게 ↑",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-24",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "speech_bubble_farmer",
+     "tag": "생산자 단체 관계자"
+    }
+   ],
+   "bg": "bg_farmer_packing_boxes"
+  },
+  {
+   "line": "s09-25",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "4~5년 전 '상' 한 상자",
+     "value": "3만~4만",
+     "unit": "원",
+     "sub": "받을 때도 있었다"
+    }
+   ]
+  },
+  {
+   "line": "s09-26",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "big",
+     "text": "인건비",
+     "color": "white",
+     "sub": "겨우 건지는 수준"
+    }
+   ]
+  },
+  {
+   "line": "s09-27",
+   "bg": "bg_holiday_market_draw",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "coupon_ko",
+     "tag": "명절 할인 쿠폰"
+    },
+    {
+     "type": "note",
+     "text": "쿠폰 뿌려도\n그대로?"
+    }
+   ]
+  },
+  {
+   "line": "s09-28",
+   "source": "2026년 2월 · 뉴시스",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "국책연구원",
+     "title": "잠깐 하는 할인엔 한계",
+     "date": "2026년 2월"
+    }
+   ]
+  },
+  {
+   "line": "s09-29",
+   "source": "2026년 2월 · 뉴시스",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "과일 물가 연평균 상승",
+     "value": "8.3",
+     "unit": "%",
+     "sub": "2020~2025년"
+    }
+   ]
+  },
+  {
+   "line": "s09-30",
+   "source": "2026년 4월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "contract_doc",
+     "tag": "계약재배"
+    },
+    {
+     "type": "stat",
+     "label": "작년 계약재배",
+     "value": "3만 8천",
+     "unit": "톤",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s09-31",
+   "source": "2026년 4월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "계약재배 물량 (톤)",
+     "unit": "",
+     "items": [
+      {
+       "label": "작년",
+       "value": 38,
+       "display": "3만 8천"
+      },
+      {
+       "label": "올해",
+       "value": 43,
+       "display": "4만 3천",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s09-32",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "누구 탓보다\n[겹친 사정]"
+    }
+   ]
+  },
+  {
+   "line": "s10-01",
+   "bg": "bg_rain_window",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_rain_orchard",
+     "caption": "남은 걱정",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s10-02",
+   "cards": [
+    {
+     "type": "big",
+     "text": "하나",
+     "color": "yellow",
+     "sub": "날씨"
+    }
+   ]
+  },
+  {
+   "line": "s10-03",
+   "source": "2026년 12월 · 연합뉴스",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_rain_orchard",
+     "label": "겨울비",
+     "caption": "비가 잦으면\n볕이 모자라",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s10-04",
+   "source": "2026년 12월 · 연합뉴스",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "연합뉴스",
+     "title": "잦은 비, 봄 농산물값 변수",
+     "date": "2026년 12월"
+    }
+   ]
+  },
+  {
+   "line": "s10-05",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "꽃 필 무렵이 고비",
+     "items": [
+      {
+       "when": "2023년 봄",
+       "text": "꽃 필 때 냉해"
+      },
+      {
+       "when": "내년 봄",
+       "text": "다시 고비"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s10-06",
+   "bg": "bg_heat_wave_field",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘",
+     "color": "yellow",
+     "sub": "먼 앞날"
+    }
+   ]
+  },
+  {
+   "line": "s10-07",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "orchard_field_icon",
+     "tag": "사과밭"
+    },
+    {
+     "type": "stat",
+     "label": "2035년 사과밭",
+     "value": "3만 1,700",
+     "unit": "헥타르",
+     "sub": "전망"
+    }
+   ]
+  },
+  {
+   "line": "s10-08",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "2035년 사과 수확",
+     "value": "41만 4천",
+     "unit": "톤 안팎",
+     "sub": "전망"
+    }
+   ]
+  },
+  {
+   "line": "s10-09",
+   "source": "2025년 8월 · 이투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "map_korea_shrink",
+     "tag": "재배 적지"
+    },
+    {
+     "type": "timeline",
+     "title": "사과 재배 적지",
+     "items": [
+      {
+       "when": "2020년",
+       "text": "기준"
+      },
+      {
+       "when": "2050년",
+       "text": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s10-10",
+   "source": "2025년 8월 · 이투데이",
+   "cards": [
+    {
+     "type": "big",
+     "text": "¼ 남짓",
+     "color": "red",
+     "sub": "2050년 재배 적지"
+    }
+   ]
+  },
+  {
+   "line": "s10-11",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ancestral_table_apples",
+     "tag": "제사상 사과"
+    },
+    {
+     "type": "note",
+     "text": "우리 일인 이유"
+    }
+   ]
+  },
+  {
+   "line": "s10-12",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "제사상 사과가\n[날씨 운]에"
+    }
+   ]
+  },
+  {
+   "line": "s11-01",
+   "bg": "bg_korean_kitchen_fridge",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "이번 설 사과 사는 법",
+     "items": [
+      {
+       "text": "12월에 미리",
+       "mark": "1"
+      },
+      {
+       "text": "크기 한 단계 낮춰",
+       "mark": "2"
+      },
+      {
+       "text": "노란 사과도",
+       "mark": "3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-02",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "big",
+     "text": "하나",
+     "color": "yellow",
+     "sub": "12월에 미리"
+    }
+   ]
+  },
+  {
+   "line": "s11-03",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "농가 말로는",
+     "items": [
+      {
+       "when": "12월 초중순",
+       "text": "값이 덜 좋다"
+      },
+      {
+       "when": "설 앞",
+       "text": "값이 오른다"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-04",
+   "source": "2026년 12월 · 연합뉴스",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "이달 후지 10kg 도매값",
+     "value": "5만 5천",
+     "unit": "원",
+     "sub": "작년보다 한참 낮을 전망"
+    }
+   ]
+  },
+  {
+   "line": "s11-05",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "kimchi_fridge",
+     "tag": "김치냉장고"
+    },
+    {
+     "type": "note",
+     "text": "봉지에 싸서\n김치냉장고"
+    }
+   ]
+  },
+  {
+   "line": "s11-06",
+   "bg": "bg_apple_sizes",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘",
+     "color": "yellow",
+     "sub": "크기 한 단계 낮추기"
+    }
+   ]
+  },
+  {
+   "line": "s11-07",
+   "source": "2026년 1월 · 시사IN",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "같은 날 같은 경매장 한 상자",
+     "left": {
+      "label": "'상'",
+      "value": "8만 원대",
+      "asset": "apple_big_red"
+     },
+     "right": {
+      "label": "'보'",
+      "value": "3만 원대",
+      "mark": "↓",
+      "asset": "apple_small"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s11-08",
+   "cards": [
+    {
+     "type": "note",
+     "text": "때깔값이\n빠진 값"
+    },
+    {
+     "type": "polaroid",
+     "asset": "polaroid_small_apples",
+     "caption": "조금 작은 사과",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s11-09",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "나눠 사기",
+     "left": {
+      "label": "제사상",
+      "value": "좋은 것 몇 알",
+      "asset": "apple_shiny_red"
+     },
+     "right": {
+      "label": "집에서",
+      "value": "작은 걸로",
+      "asset": "apple_small"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s11-10",
+   "bg": "bg_yellow_apples",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋",
+     "color": "yellow",
+     "sub": "노란 사과에도 눈길"
+    }
+   ]
+  },
+  {
+   "line": "s11-11",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_red",
+     "tag": "모두 빨간 사과만"
+    },
+    {
+     "type": "note",
+     "text": "모두 빨간 것만\n찾을수록 ↑"
+    }
+   ]
+  },
+  {
+   "line": "s11-12",
+   "source": "2026년 10월 · 식량과기후",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_yellow",
+     "tag": "노란 사과"
+    },
+    {
+     "type": "checklist",
+     "title": "조사 결과 노란 사과",
+     "items": [
+      {
+       "text": "맛 만족도 높음",
+       "mark": "✓"
+      },
+      {
+       "text": "값 만족도 높음",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-13",
+   "bg": "bg_receipt_table",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "receipt_ko",
+     "tag": "영수증 셈법"
+    }
+   ]
+  },
+  {
+   "line": "s11-14",
+   "source": "2026년 11월 · SBS Biz",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "11월 초 후지 10알 평균",
+     "value": "2만 1,571",
+     "unit": "원",
+     "sub": ""
+    }
+   ]
+  },
+  {
+   "line": "s11-15",
+   "source": "2026년 11월 · SBS Biz",
+   "cards": [
+    {
+     "type": "big",
+     "text": "2,157원",
+     "color": "yellow",
+     "sub": "한 알 기준값"
+    }
+   ]
+  },
+  {
+   "line": "s11-16",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "calculator",
+     "tag": "나눠 보세요"
+    },
+    {
+     "type": "note",
+     "text": "영수증 값 ÷\n알 수"
+    }
+   ]
+  },
+  {
+   "line": "s11-17",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "훨씬 비싸면\n그만큼 [때깔값]"
+    }
+   ]
+  },
+  {
+   "line": "s12-01",
+   "bg": "bg_market_morning",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_okja_smile",
+     "name": "이옥자 할머니 (가상)",
+     "tag": "다시, 할머니"
+    }
+   ]
+  },
+  {
+   "line": "s12-02",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_okja_shopping",
+     "name": "이옥자 할머니 (가상)",
+     "tag": "설 한참 전"
+    },
+    {
+     "type": "note",
+     "text": "일찍\n시장으로"
+    }
+   ]
+  },
+  {
+   "line": "s12-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_big_red",
+     "tag": "제사상용"
+    },
+    {
+     "type": "big",
+     "text": "다섯 알",
+     "color": "red",
+     "sub": "크고 빨간 사과"
+    }
+   ]
+  },
+  {
+   "line": "s12-04",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_bag_net",
+     "tag": "작은 사과 한 봉지"
+    },
+    {
+     "type": "sticker",
+     "asset": "apple_yellow",
+     "tag": "노란 사과 몇 알"
+    }
+   ]
+  },
+  {
+   "line": "s12-05",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "receipt_ko",
+     "tag": "영수증"
+    },
+    {
+     "type": "note",
+     "text": "생각보다\n가벼웠다"
+    }
+   ]
+  },
+  {
+   "line": "s12-06",
+   "bg": "bg_okja_kitchen",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "clip_wrap_apples_paper"
+    }
+   ]
+  },
+  {
+   "line": "s12-07",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_okja_smile",
+     "name": "이옥자 할머니 (가상)",
+     "tag": "웃으며"
+    }
+   ]
+  },
+  {
+   "line": "s12-08",
+   "cards": [
+    {
+     "type": "note",
+     "text": "이번엔\n손주 몫도"
+    },
+    {
+     "type": "character",
+     "asset": "char_okja_shopping",
+     "name": "이옥자 할머니 (가상)",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s12-09",
+   "bg": "bg_orchard_sunset",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_red",
+     "tag": "돌아온 사과"
+    },
+    {
+     "type": "note",
+     "text": "값도 조금\n내려왔다"
+    }
+   ]
+  },
+  {
+   "line": "s12-10",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sun_cloud_icon",
+     "tag": "하늘 덕분"
+    },
+    {
+     "type": "note",
+     "text": "운이\n좋았던 해"
+    }
+   ]
+  },
+  {
+   "line": "s12-11",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "그대로인 것",
+     "items": [
+      {
+       "text": "더위",
+       "mark": "✓"
+      },
+      {
+       "text": "막힌 수입",
+       "mark": "✓"
+      },
+      {
+       "text": "설 앞 쏠림",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s12-12",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "고르는 눈을\n[조금 바꾸기]"
+    }
+   ]
+  },
+  {
+   "line": "s13-01",
+   "bg": "bg_red_yellow_apples",
+   "cards": [
+    {
+     "type": "big",
+     "text": "질문",
+     "color": "cyan",
+     "sub": "마지막으로"
+    }
+   ]
+  },
+  {
+   "line": "s13-02",
+   "cards": [
+    {
+     "type": "question",
+     "q": "사과, 여러분은 어떻게 고르세요?",
+     "a": "비싸도 크고 빨간 사과",
+     "b": "작거나 노란 사과로 알뜰하게"
+    }
+   ]
+  },
+  {
+   "line": "s13-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_big_red",
+     "tag": "A"
+    },
+    {
+     "type": "note",
+     "text": "A\n크고 빨간 사과"
+    }
+   ]
+  },
+  {
+   "line": "s13-04",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apple_yellow",
+     "tag": "B"
+    },
+    {
+     "type": "note",
+     "text": "B\n작거나 노란 사과"
+    }
+   ]
+  },
+  {
+   "line": "s13-05",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "speech_bubbles_ko",
+     "tag": "댓글로"
+    },
+    {
+     "type": "big",
+     "text": "A or B",
+     "color": "yellow",
+     "sub": "댓글로 남겨 주세요"
+    }
+   ]
+  },
+  {
+   "line": "s13-06",
+   "cards": [
+    {
+     "type": "note",
+     "text": "구독과\n좋아요"
+    }
+   ]
+  },
+  {
+   "line": "s13-07",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_okja_smile",
+     "name": "이옥자 할머니 (가상)",
+     "tag": "고맙습니다"
+    }
+   ]
+  },
+  {
+   "line": "s13-08",
+   "cards": [
+    {
+     "type": "big",
+     "text": "다음에",
+     "color": "white",
+     "sub": "또 뵙겠습니다"
+    }
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "id": "bg_fruit_stall_apples",
+   "kind": "background",
+   "source": "stock",
+   "query": "fruit stall red apples market",
+   "brief": "sạp trái cây chất đầy táo đỏ, nhìn chéo, người mua nhỏ ở xa từ phía sau; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_apple_orchard_harvest",
+   "kind": "background",
+   "source": "stock",
+   "query": "apple orchard harvest autumn",
+   "brief": "vườn táo mùa thu hoạch, hàng cây trĩu quả đỏ, giỏ táo dưới gốc (video, cây lay gió); không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_ancestral_table",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bàn cúng tổ tiên Hàn Quốc (제사상) ngày lễ, mâm táo đỏ xếp tháp ở giữa, đèn nến, bình phong; tông ấm, không chữ số"
+  },
+  {
+   "id": "bg_apple_blossom_frost",
+   "kind": "background",
+   "source": "stock",
+   "query": "frost on apple blossoms spring",
+   "brief": "hoa táo trắng phủ sương giá buổi sớm, cánh hoa héo lạnh; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_wooden_crate_husk",
+   "kind": "background",
+   "source": "draw",
+   "brief": "ký ức thập niên 70-80 ở Hàn: thùng gỗ (궤짝) đựng táo vùi trong trấu (왕겨) đặt ở góc hiên nhà ngói, ánh chiều mùa đông, tông sepia ấm"
+  },
+  {
+   "id": "bg_apple_pile_market",
+   "kind": "background",
+   "source": "stock",
+   "query": "pile of red apples market close up",
+   "brief": "đống táo đỏ chất cao ở chợ, cận cảnh mặt quả bóng; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_seollal_market",
+   "kind": "background",
+   "source": "draw",
+   "brief": "chợ truyền thống Hàn Quốc dịp Tết Seollal: mái che sạp, đèn lồng, sạp táo và lê, người mua đông nhỏ ở xa; bảng hiệu chỉ có chữ Hàn không số"
+  },
+  {
+   "id": "bg_daegu_orchard_old",
+   "kind": "background",
+   "source": "draw",
+   "brief": "vườn táo Daegu thập niên 1960: đồi thấp, hàng cây táo, nhà mái tranh/ngói, người làm vườn đội nón vải từ xa; tông sepia nhạt"
+  },
+  {
+   "id": "bg_mountain_orchard",
+   "kind": "background",
+   "source": "stock",
+   "query": "apple orchard mountain hillside",
+   "brief": "vườn táo trên sườn núi cao, núi xanh phía sau (như vùng Gangwon); không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_daegu_alley_home",
+   "kind": "background",
+   "source": "draw",
+   "brief": "con hẻm khu dân cư cũ ở Daegu Hàn Quốc: nhà mái ngói/nhà hai tầng gạch đỏ, cổng sắt, chậu cây, buổi chiều ấm"
+  },
+  {
+   "id": "bg_orchard_autumn",
+   "kind": "background",
+   "source": "stock",
+   "query": "apple trees red apples autumn sunlight",
+   "brief": "vườn táo mùa thu, cây trĩu quả đỏ, nắng xiên chiều (video gió lay); không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_korean_family_holiday",
+   "kind": "background",
+   "source": "draw",
+   "brief": "phòng khách nhà Hàn ngày lễ: gia đình ngồi bệt quanh bàn thấp, đĩa táo gọt, hộp quà táo góc phòng; người nhỏ, ấm cúng"
+  },
+  {
+   "id": "bg_traditional_market",
+   "kind": "background",
+   "source": "stock",
+   "query": "traditional market aisle fruit stalls",
+   "brief": "lối đi chợ truyền thống có mái che, sạp rau quả hai bên, người mua nhỏ từ phía sau; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_okja_kitchen",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bếp nhà bà 이옥자 ở Daegu: tủ lạnh kimchi (김치냉장고), bàn gỗ, rổ táo, cửa sổ ánh sáng mùa đông; không chữ số"
+  },
+  {
+   "id": "bg_auction_hall",
+   "kind": "background",
+   "source": "draw",
+   "brief": "sàn đấu giá chợ đầu mối nông sản: dãy thùng hàng dài, người mặc áo khoác từ xa; không bảng giá, không nhãn hay con số đọc được"
+  },
+  {
+   "id": "bg_apple_boxes_stack",
+   "kind": "background",
+   "source": "stock",
+   "query": "stacked apple boxes warehouse",
+   "brief": "chồng thùng táo xếp cao trong kho chợ đầu mối; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_shiny_red_apples",
+   "kind": "background",
+   "source": "stock",
+   "query": "shiny red apples close up",
+   "brief": "cận cảnh táo đỏ to bóng loáng, ánh sáng đẹp (dùng video xoay chậm nếu có); không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_summer_heat_orchard",
+   "kind": "background",
+   "source": "stock",
+   "query": "orchard hot summer sun",
+   "brief": "vườn táo dưới nắng hè gay gắt, mặt trời chói, quả còn xanh; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_fuji_on_tree",
+   "kind": "background",
+   "source": "stock",
+   "query": "fuji apples on tree branch",
+   "brief": "táo Fuji đỏ sọc trên cành, cận cảnh; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_red_apple_display",
+   "kind": "background",
+   "source": "stock",
+   "query": "red apples display store",
+   "brief": "quầy bày táo đỏ xếp hàng đều trong cửa hàng, mờ; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_young_apple_trees",
+   "kind": "background",
+   "source": "draw",
+   "brief": "hàng cây táo non mới trồng, cọc đỡ, đất mới; không bảng giá, không nhãn hay con số đọc được"
+  },
+  {
+   "id": "bg_elderly_farmer_orchard",
+   "kind": "background",
+   "source": "draw",
+   "brief": "nông dân lớn tuổi đi giữa vườn táo, nhìn từ phía sau, xa; không bảng giá, không nhãn hay con số đọc được"
+  },
+  {
+   "id": "bg_storm_orchard",
+   "kind": "background",
+   "source": "draw",
+   "brief": "vườn cây ăn quả dưới mưa bão, cành lay mạnh, trời tối; không bảng giá, không nhãn hay con số đọc được"
+  },
+  {
+   "id": "bg_supermarket_produce",
+   "kind": "background",
+   "source": "stock",
+   "query": "supermarket produce section fruit",
+   "brief": "khu rau quả siêu thị, kệ trái cây mờ; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_container_port",
+   "kind": "background",
+   "source": "stock",
+   "query": "container port cranes aerial",
+   "brief": "cảng container, cần cẩu bốc dỡ, nhìn từ trên cao; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_orchard_spraying",
+   "kind": "background",
+   "source": "stock",
+   "query": "orchard sprayer tractor spraying trees",
+   "brief": "máy phun thuốc bảo vệ thực vật chạy giữa hàng cây táo, sương thuốc mịn; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_quarantine_gate",
+   "kind": "background",
+   "source": "draw",
+   "brief": "nền ý tưởng: cổng kiểm dịch đóng chặn trên con đường, phía bên kia là thùng táo nước ngoài chờ, biểu tượng kính lúp và con sâu; chữ Hàn '검역' trên cổng, không số"
+  },
+  {
+   "id": "bg_cold_storage",
+   "kind": "background",
+   "source": "draw",
+   "brief": "kho lạnh chứa thùng/sọt táo xếp cao, ánh đèn trắng lạnh; không bảng giá, không nhãn hay con số đọc được"
+  },
+  {
+   "id": "bg_calendar_seollal",
+   "kind": "background",
+   "source": "draw",
+   "brief": "nền ý tưởng: tờ lịch treo tường kiểu Hàn với hình Tết (복주머니, đèn lồng) ở cuối, các thùng táo xếp đợi trước lịch; không có chữ số trên lịch"
+  },
+  {
+   "id": "bg_truck_highway",
+   "kind": "background",
+   "source": "stock",
+   "query": "truck driving highway countryside",
+   "brief": "xe tải chạy trên đường cao tốc qua vùng quê; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_wholesale_market",
+   "kind": "background",
+   "source": "draw",
+   "brief": "chợ đầu mối nông sản ban đêm, xe nâng chở thùng hàng; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_apple_harvest_sunny",
+   "kind": "background",
+   "source": "stock",
+   "query": "apple harvest basket sunny",
+   "brief": "giỏ táo vừa hái dưới nắng thu rực rỡ; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_apple_bins_market",
+   "kind": "background",
+   "source": "stock",
+   "query": "apple bins farmers market",
+   "brief": "thùng gỗ lớn đầy táo ở chợ nông sản; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_orchard_full_trees",
+   "kind": "background",
+   "source": "stock",
+   "query": "apple trees heavy with fruit",
+   "brief": "vườn táo trĩu quả, cây sai oằn cành; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_storm_clouds",
+   "kind": "background",
+   "source": "stock",
+   "query": "storm clouds timelapse over field",
+   "brief": "mây giông kéo đến trên cánh đồng (video timelapse); không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_balance_idea",
+   "kind": "background",
+   "source": "draw",
+   "brief": "nền ý tưởng: cán cân lớn ở giữa, một đĩa có thùng táo, một đĩa có kính lúp và chú sâu; nền kem ấm, không chữ số"
+  },
+  {
+   "id": "bg_warehouse_forklift",
+   "kind": "background",
+   "source": "stock",
+   "query": "warehouse forklift pallets",
+   "brief": "kho hàng có xe nâng chở pallet thùng hàng; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_us_grocery",
+   "kind": "background",
+   "source": "stock",
+   "query": "apples in wooden bins close up",
+   "brief": "táo đỏ chất trong thùng gỗ, cận cảnh, mờ; không kệ hàng; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_frost_fan_orchard",
+   "kind": "background",
+   "source": "draw",
+   "brief": "quạt chống sương giá (wind machine) cao giữa vườn cây ăn quả; không bảng giá, không nhãn hay con số đọc được"
+  },
+  {
+   "id": "bg_holiday_market_draw",
+   "kind": "background",
+   "source": "draw",
+   "brief": "chợ/siêu thị Hàn dịp lễ: băng rôn chữ Hàn '명절 할인' (không số), giỏ hàng, sạp táo; người nhỏ từ xa"
+  },
+  {
+   "id": "bg_rain_window",
+   "kind": "background",
+   "source": "stock",
+   "query": "rain on window glass",
+   "brief": "mưa rơi trên cửa kính, phía sau mờ cảnh vườn; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_heat_wave_field",
+   "kind": "background",
+   "source": "stock",
+   "query": "heat wave sun over field",
+   "brief": "đồng ruộng dưới nắng nóng, hơi nóng bốc lên, mặt trời chói; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_korean_kitchen_fridge",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bếp nhà Hàn Quốc hiện đại: tủ lạnh kimchi hai ngăn, rổ táo trên bàn, túi giấy; không chữ số, không logo"
+  },
+  {
+   "id": "bg_apple_sizes",
+   "kind": "background",
+   "source": "draw",
+   "brief": "nhiều quả táo xếp theo cỡ từ lớn đến nhỏ trên bàn gỗ; không bảng giá, không nhãn hay con số đọc được"
+  },
+  {
+   "id": "bg_yellow_apples",
+   "kind": "background",
+   "source": "stock",
+   "query": "yellow apples crate",
+   "brief": "táo vàng (giống như Golden/Shinano Gold) chất trong thùng; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_receipt_table",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bàn bếp: tờ hóa đơn siêu thị Hàn (dòng chữ mờ, không số), túi táo, máy tính bỏ túi; góc nhìn trên xuống"
+  },
+  {
+   "id": "bg_market_morning",
+   "kind": "background",
+   "source": "stock",
+   "query": "morning market fruit stall",
+   "brief": "chợ buổi sáng, sạp trái cây vừa mở, nắng sớm; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_orchard_sunset",
+   "kind": "background",
+   "source": "stock",
+   "query": "apple orchard sunset",
+   "brief": "vườn táo lúc hoàng hôn, nắng vàng xuyên tán lá; không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "bg_red_yellow_apples",
+   "kind": "background",
+   "source": "draw",
+   "brief": "táo đỏ và táo vàng đặt cạnh nhau trên bàn gỗ; không bảng giá, không nhãn hay con số đọc được"
+  },
+  {
+   "id": "clip_hand_apple",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "video <6 s: bàn tay cầm một quả táo đỏ to, xoay nhẹ, cận cảnh; không mặt người"
+  },
+  {
+   "id": "clip_bite_apple",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "video <6 s: bàn tay lau quả táo vào áo len, chỉ thấy tay và áo, KHÔNG có miệng hay mặt trong khung"
+  },
+  {
+   "id": "clip_fruit_auction",
+   "kind": "clip",
+   "source": "stock",
+   "query": "wholesale produce market auction",
+   "brief": "video <6 s: sàn đấu giá chợ đầu mối nông sản, người từ xa/từ phía sau, thùng hàng"
+  },
+  {
+   "id": "clip_apple_sorting_line",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "video <6 s: dây chuyền phân loại táo theo cỡ, táo lăn trên băng chuyền"
+  },
+  {
+   "id": "clip_hot_sun_orchard",
+   "kind": "clip",
+   "source": "stock",
+   "query": "hot sun through orchard trees",
+   "brief": "video <6 s: mặt trời chói chang qua tán cây ăn quả, hơi nóng",
+   "plain": true
+  },
+  {
+   "id": "clip_planting_sapling",
+   "kind": "clip",
+   "source": "stock",
+   "query": "planting young tree sapling hands",
+   "brief": "video <6 s: bàn tay trồng cây non xuống đất, lấp đất",
+   "plain": true
+  },
+  {
+   "id": "clip_orchard_spraying",
+   "kind": "clip",
+   "source": "stock",
+   "query": "orchard sprayer spraying fruit trees",
+   "brief": "video <6 s: máy kéo phun thuốc giữa hàng cây ăn quả",
+   "plain": true
+  },
+  {
+   "id": "clip_cold_storage",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "video <6 s: xe nâng chở sọt táo vào kho lạnh"
+  },
+  {
+   "id": "clip_truck_loading_crates",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "video <6 s: bốc thùng trái cây lên xe tải"
+  },
+  {
+   "id": "clip_apple_picking",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "video <6 s: tay hái táo đỏ trên cây bỏ vào giỏ"
+  },
+  {
+   "id": "clip_frost_fan",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "video <6 s: máy sưởi/thổi khí nóng chống sương giá trong vườn cây ăn quả; nếu không có thì quạt chống sương (wind machine), caption giữ chung '서리 막는 기계'"
+  },
+  {
+   "id": "clip_rain_orchard",
+   "kind": "clip",
+   "source": "stock",
+   "query": "rain falling on orchard trees",
+   "brief": "video <6 s: mưa rơi trên lá và cành cây ăn quả",
+   "plain": true
+  },
+  {
+   "id": "clip_wrap_apples_paper",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "video <6 s: tay gói táo trong giấy báo/giấy gói"
+  },
+  {
+   "id": "char_okja_smile",
+   "kind": "character",
+   "source": "draw",
+   "brief": "이옥자 할머니 (xem characters.look): đứng thẳng, mỉm cười hiền, tay xách túi lưới táo đỏ"
+  },
+  {
+   "id": "char_okja_worried",
+   "kind": "character",
+   "source": "draw",
+   "brief": "이옥자 할머니 (xem characters.look): đứng ở chợ, tay khựng lại trước túi táo, lông mày nhướng, miệng mím lo lắng"
+  },
+  {
+   "id": "char_okja_puzzled",
+   "kind": "character",
+   "source": "draw",
+   "brief": "이옥자 할머니 (xem characters.look): nghiêng đầu khó hiểu, một tay gãi đầu, mắt tròn"
+  },
+  {
+   "id": "char_okja_shopping",
+   "kind": "character",
+   "source": "draw",
+   "brief": "이옥자 할머니 (xem characters.look): đi chợ, túi lưới có vài táo đỏ to và vài táo vàng, cười tươi"
+  },
+  {
+   "id": "apple_bag_net",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "apples in mesh bag close up",
+   "brief": "cận cảnh táo đỏ trong túi lưới, khung cắt sát để không đếm được số quả, không nhãn, không giá"
+  },
+  {
+   "id": "price_tag_won",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thẻ giá giấy kiểu siêu thị Hàn, chỉ có ký hiệu '₩' lớn và chữ '사과', không số"
+  },
+  {
+   "id": "apple_red",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "red apple isolated white background",
+   "brief": "một quả táo đỏ trơn, nền tách",
+   "plain": true
+  },
+  {
+   "id": "speech_bubbles_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "cụm 3 bong bóng thoại chồng nhau, chữ Hàn ngắn mờ ('사과값…', '비싸요'), không số"
+  },
+  {
+   "id": "ancestral_table_apples",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "đĩa cúng chân cao (제기) với táo đỏ xếp tháp, kiểu bàn cúng Hàn"
+  },
+  {
+   "id": "apple_shiny_red",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "shiny red apple with leaf isolated",
+   "brief": "một quả táo đỏ thẫm rất to, bóng loáng, có lá",
+   "plain": true
+  },
+  {
+   "id": "polaroid_wooden_crate",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "ký ức: thùng gỗ cũ đựng táo vùi trong trấu, bàn tay trẻ con thò vào lấy táo; tông sepia"
+  },
+  {
+   "id": "apple_big_red",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "large red apple isolated",
+   "brief": "táo đỏ cỡ lớn, nhìn rõ to tròn; một quả đơn lẻ, nền tách, không nhãn, không giá",
+   "plain": true
+  },
+  {
+   "id": "apple_small",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "small apple isolated",
+   "brief": "táo nhỏ, màu đỏ nhạt pha vàng, hơi kém bóng; một quả đơn lẻ, nền tách, không nhãn, không giá",
+   "plain": true
+  },
+  {
+   "id": "flag_usa",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "lá cờ Mỹ nhỏ cắm trên quả táo đỏ, phẳng"
+  },
+  {
+   "id": "receipt_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tờ hóa đơn siêu thị Hàn cuộn nhẹ, dòng chữ Hàn '사과' và các dòng mờ, KHÔNG có chữ số"
+  },
+  {
+   "id": "seollal_calendar",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tờ lịch bóc kiểu Hàn ghi chữ '설' lớn, trang trí 복주머니, không có số"
+  },
+  {
+   "id": "map_korea_daegu",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bản đồ Hàn Quốc đơn giản, vùng Daegu tô đỏ có quả táo, chữ '대구'"
+  },
+  {
+   "id": "polaroid_old_orchard",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "ảnh kiểu cũ: vườn táo Daegu thập niên 60, người hái táo đội nón từ xa, tông sepia"
+  },
+  {
+   "id": "map_korea_gangwon",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bản đồ Hàn Quốc đơn giản, vùng Gangwon tô xanh có quả táo, chữ '강원'"
+  },
+  {
+   "id": "apple_moving_north",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "quả táo đỏ có chân đeo ba lô, đi lên theo mũi tên hướng Bắc, mồ hôi nhễ nhại (ý tưởng)"
+  },
+  {
+   "id": "polaroid_orchard_village",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "ảnh sepia kiểu cũ: vườn táo Dongchon Daegu thập niên 60, nhà ngói thấp, trẻ con nhỏ từ xa"
+  },
+  {
+   "id": "wooden_crate_husk",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thùng gỗ cũ (궤짝) đầy trấu vàng, vài quả táo đỏ nhô lên"
+  },
+  {
+   "id": "polaroid_rice_husk_hand",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "bàn tay cầm nắm trấu/vỏ trấu vàng, cận cảnh"
+  },
+  {
+   "id": "daegu_apple_badge",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "huy hiệu tròn hình quả táo đỏ với chữ '대구 사과', không số"
+  },
+  {
+   "id": "apple_box_gift",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hộp quà táo Hàn Quốc dịp lễ có quai, chữ '사과' và họa tiết truyền thống, không số"
+  },
+  {
+   "id": "mandarin",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "mandarin orange with leaf isolated",
+   "brief": "quả quýt cam có lá",
+   "plain": true
+  },
+  {
+   "id": "polaroid_apple_harvest_crates",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "apple harvest crates orchard",
+   "brief": "sọt táo vừa thu hoạch xếp dưới gốc cây",
+   "plain": true
+  },
+  {
+   "id": "family_visit_icon",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "gia đình con trai (vợ chồng + 2 cháu) xách quà đi xe về quê, kiểu sticker phẳng"
+  },
+  {
+   "id": "grade_stamp_sang",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "con dấu đỏ tròn có chữ Hàn '상품', không số"
+  },
+  {
+   "id": "polaroid_apple_grading",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "apples sorted by size trays",
+   "brief": "táo được xếp phân theo cỡ trong khay",
+   "plain": true
+  },
+  {
+   "id": "apple_box_wood",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "apple box isolated",
+   "brief": "thùng táo gỗ/các-tông trơn đầy táo, không chữ số"
+  },
+  {
+   "id": "thermometer",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "thermometer isolated",
+   "brief": "nhiệt kế ngoài trời"
+  },
+  {
+   "id": "apple_fuji",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "fuji apple isolated",
+   "brief": "táo Fuji đỏ sọc vàng; một quả đơn lẻ, nền tách, không nhãn, không giá",
+   "plain": true
+  },
+  {
+   "id": "apple_yellow",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "yellow apple isolated",
+   "brief": "táo vàng trơn; một quả đơn lẻ, nền tách, không nhãn, không giá",
+   "plain": true
+  },
+  {
+   "id": "polaroid_red_apples_eye",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "red apples stacked display",
+   "brief": "quầy táo đỏ rực xếp đều",
+   "plain": true
+  },
+  {
+   "id": "polaroid_orchard_rows",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "apple orchard rows",
+   "brief": "hàng cây táo trong vườn nhìn dọc lối",
+   "plain": true
+  },
+  {
+   "id": "orchard_field_icon",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "mảnh ruộng vuông có hàng cây táo, kiểu biểu tượng phẳng"
+  },
+  {
+   "id": "apple_sapling",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "cây táo non trong bầu đất"
+  },
+  {
+   "id": "polaroid_farmer_back",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "nông dân lớn tuổi làm việc trong vườn cây, từ phía sau",
+   "plain": true
+  },
+  {
+   "id": "map_korea_yeongnam",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bản đồ Hàn Quốc đơn giản, vùng Yeongnam (Gyeongsang) tô đỏ, chữ '영남'"
+  },
+  {
+   "id": "barrier_gate",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thanh chắn barie đỏ trắng hạ xuống (ý tưởng: đường bị chặn)"
+  },
+  {
+   "id": "polaroid_produce_shelf",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "supermarket fruit shelf",
+   "brief": "kệ trái cây trong siêu thị, nhìn chéo",
+   "plain": true
+  },
+  {
+   "id": "steps_ladder",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "cầu thang 8 bậc kiểu biểu tượng, một hình người nhỏ ở bậc thứ hai (không vẽ chữ số)"
+  },
+  {
+   "id": "flag_japan",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "lá cờ Nhật nhỏ cắm trên quả táo đỏ"
+  },
+  {
+   "id": "fire_blight_branch",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "cành táo bị bệnh cháy lá vi khuẩn (fire blight), đầu cành cong như móc câu, lá nâu đen; ảnh thật (Openverse)",
+   "query": "fire blight apple branch",
+   "plain": true
+  },
+  {
+   "id": "coins_won",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "chồng đồng xu kim loại, nền tách, không số đọc được",
+   "query": "stack of coins isolated",
+   "plain": true
+  },
+  {
+   "id": "polaroid_bare_orchard",
+   "kind": "polaroid",
+   "source": "draw",
+   "brief": "vườn cây ăn quả bị chặt bỏ/cây khô trụi"
+  },
+  {
+   "id": "hand_holding_price",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bàn tay to giữ chặt một thẻ giá '₩' (không số), ý tưởng giữ giá"
+  },
+  {
+   "id": "abacus",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "wooden abacus isolated",
+   "brief": "bàn tính gỗ",
+   "plain": true
+  },
+  {
+   "id": "polaroid_country_road_truck",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "truck country road",
+   "brief": "xe tải chở hàng trên đường quê",
+   "plain": true
+  },
+  {
+   "id": "sun_cloud_icon",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "mặt trời cười ló sau mây, kiểu sticker"
+  },
+  {
+   "id": "apple_gold",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "quả táo màu vàng kim lấp lánh (금사과), sticker"
+  },
+  {
+   "id": "balance_scale",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "balance scale isolated",
+   "brief": "cân đĩa bằng đồng"
+  },
+  {
+   "id": "polaroid_cold_storage_crates",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "apple bins in cold storage",
+   "brief": "sọt táo trong kho lạnh",
+   "plain": true
+  },
+  {
+   "id": "phone_photo",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "điện thoại hiển thị ảnh một quầy táo, không chữ số"
+  },
+  {
+   "id": "contract_doc",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tờ hợp đồng có chữ Hàn '계약서' và chữ ký, không số"
+  },
+  {
+   "id": "laptop_site",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "laptop mở trang web so sánh giá (biểu đồ cột mờ, không số)"
+  },
+  {
+   "id": "speech_bubble_farmer",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bong bóng thoại lớn có biểu tượng quả táo và chiếc nón nông dân"
+  },
+  {
+   "id": "coupon_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "phiếu giảm giá chữ Hàn '할인 쿠폰', đường cắt răng cưa, không số"
+  },
+  {
+   "id": "map_korea_shrink",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bản đồ Hàn Quốc với vùng xanh (đất hợp trồng táo) thu nhỏ dần về phía bắc, mũi tên"
+  },
+  {
+   "id": "kimchi_fridge",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tủ lạnh kimchi kiểu Hàn (nắp mở trên), không logo"
+  },
+  {
+   "id": "calculator",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "máy tính bỏ túi, màn hình trống"
+  },
+  {
+   "id": "thumb_red_apples",
+   "kind": "thumb",
+   "source": "stock",
+   "query": "red fuji apples wooden crate market",
+   "brief": "Ảnh thật khổ ngang >= 1280 px: thùng gỗ đầy táo Fuji đỏ bóng, to, chụp cận; không chữ, không logo, phần trên thoáng để đặt chữ",
+   "size": "1280x720",
+   "plain": true
+  },
+  {
+   "id": "bg_clear_sky_orchard",
+   "kind": "background",
+   "source": "stock",
+   "query": "blue sky over apple orchard sunny",
+   "brief": "vườn táo dưới trời xanh trong, nắng đẹp, mây trắng nhẹ (video nếu có); không bảng giá, không nhãn hay con số đọc được",
+   "plain": true
+  },
+  {
+   "id": "polaroid_crowded_market",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "crowded market shoppers from behind",
+   "brief": "chợ đông người mua dịp lễ, người nhỏ nhìn từ phía sau, không bảng giá hay chữ số đọc được",
+   "plain": true
+  },
+  {
+   "id": "polaroid_rain_orchard",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "rain on apple orchard",
+   "brief": "vườn táo dưới mưa, trời xám, cành ướt; không chữ số",
+   "plain": true
+  },
+  {
+   "id": "polaroid_small_apples",
+   "kind": "polaroid",
+   "source": "stock",
+   "query": "small apples basket",
+   "brief": "rổ táo cỡ nhỏ, màu không đều, không nhãn hay giá",
+   "plain": true
+  },
+  {
+   "id": "char_okja_thinking",
+   "kind": "character",
+   "source": "draw",
+   "brief": "이옥자 할머니 (xem characters.look): đứng, tay chống cằm suy nghĩ, tay kia xách túi lưới rỗng, mắt nhìn lên"
+  },
+  {
+   "id": "icon_tree_mature",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "biểu tượng phẳng: cây táo trưởng thành tán rộng, sai quả đỏ (cùng nét vẽ với icon_tree_young để so sánh), không chữ số"
+  },
+  {
+   "id": "icon_tree_young",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "biểu tượng phẳng: cây táo non mảnh, vài lá, cọc đỡ, chưa có quả (cùng nét vẽ với icon_tree_mature), không chữ số"
+  },
+  {
+   "id": "bg_price_compare_idea",
+   "kind": "background",
+   "source": "draw",
+   "brief": "nền ý tưởng: quả địa cầu ở giữa, quanh đó các biểu tượng quả táo nhỏ cạnh các cột biểu đồ mờ cao thấp khác nhau; nền kem ấm, không chữ, không chữ số"
+  },
+  {
+   "id": "bg_farmer_packing_boxes",
+   "kind": "background",
+   "source": "draw",
+   "plain": true,
+   "brief": "tay người nông dân xếp táo vào thùng, chỉ thấy tay, không mặt; không bảng giá, không nhãn hay con số đọc được"
+  },
+  {
+   "id": "bg_packing_line",
+   "kind": "background",
+   "source": "stock",
+   "query": "apples packing boxes conveyor",
+   "plain": true,
+   "brief": "dây chuyền đóng gói táo vào thùng, băng chuyền chạy; không bảng giá, không nhãn hay con số đọc được"
+  },
+  {
+   "id": "bg_airport_cargo",
+   "kind": "background",
+   "source": "stock",
+   "query": "air cargo pallets airport loading",
+   "plain": true,
+   "brief": "pallet hàng hóa được bốc lên máy bay chở hàng ở sân bay; không bảng giá, không nhãn hay con số đọc được"
+  },
+  {
+   "id": "apple_gift_tray",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "khay táo cao cấp, mỗi quả bọc lưới xốp trắng trong hộp quà; không chữ, không nhãn, không giá"
+  },
+  {
+   "id": "clip_quarantine_inspection",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "video <6 s: tay kiểm dịch viên đeo găng lật xem trái cây trong thùng, chỉ thấy tay"
+  }
+ ]
+}

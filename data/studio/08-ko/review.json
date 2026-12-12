@@ -1,0 +1,197 @@
+{
+ "round": 2,
+ "scores": {
+  "hook": 9,
+  "structure": 9,
+  "accuracy": 8,
+  "fairness": 9,
+  "language": 8,
+  "packaging": 8,
+  "policy": 9
+ },
+ "verdict": "pass",
+ "checked_sources": [
+  "f01",
+  "f02",
+  "f03",
+  "f04",
+  "f05",
+  "f07",
+  "f09",
+  "f10",
+  "f11",
+  "f12",
+  "f13",
+  "f14",
+  "f15",
+  "f16",
+  "f17",
+  "f18",
+  "f19",
+  "f20",
+  "f21",
+  "f22",
+  "f23",
+  "f24",
+  "f25",
+  "f26",
+  "f27",
+  "f28",
+  "f29",
+  "f30",
+  "f31",
+  "f32",
+  "f33",
+  "f34",
+  "f35",
+  "f36",
+  "f37",
+  "f38",
+  "f39",
+  "f40",
+  "f45",
+  "f46",
+  "f48",
+  "f49",
+  "f50",
+  "f51",
+  "f52",
+  "f53",
+  "f54",
+  "f55",
+  "f56",
+  "f58",
+  "f60",
+  "f61"
+ ],
+ "rules": {
+  "Ti1": 1,
+  "Ti2": 1,
+  "Ti3": 1,
+  "Ti4": 1,
+  "Ti5": 1,
+  "Th1": 1,
+  "Th2": 1,
+  "Th3": 1,
+  "Th4": 1,
+  "Th5": 1,
+  "H1": 1,
+  "H2": 1,
+  "H3": 1,
+  "H4": 1,
+  "H5": 1
+ },
+ "evidence": {
+  "hook": "tts no-space counts at 325 chars/min: H1 s01-01 사과 10알 3만 4,602원 sensory (~6 s); H2 paradox (44만 8천 톤 평년 수준 → 8만 6,687원, 2022년의 두 배 가까이) ends s01-08 at 161 chars (~30 s); H3 s01-09 '대체 왜 … 걸까요?' at ~34 s after 2 macro stats; H4 s01-15 왕겨 궤짝 at ~53-58 s; H5 s01-18 웃돈 가늠하는 법 ends ~73 s. Flow SENSE→SHARED→paradox question→quote→easy answer (2023 흉년)→HALF-RIGHT→PROMISE list. 5/5.",
+  "structure": "hook-context-character-term-point x3-twist-fair-worry-tips-ending-cta in order; points end with bridges (s05-30, s06-24, s07-23 into TWIST); ending returns to 옥자 할머니 and closes the hook quote ('제사상에만 올리진 않겠네'); 때깔값 recurs >10 times. 5,414 spoken chars ≈ 16.7 min. studio check script: OK.",
+  "accuracy": "Round-1 error s04-09 fixed (작년 12월, f40 2025-12-10). Re-checked saved source text: 시사IN (52.3% = 직접비 18.6 + 간접비 6.3 + 이윤 27.4 → s07-21; 51만 원 box vs '백화점 선물용 특2·특3' → s09-19; 상 8만/보 3만 '이날' → s11-07), JoongAng Daily (4-6 tons/yr, city official on US $1 apples → s09-14), KIFC (노란 사과 맛·가격 만족도 → s11-12). Year words fit Dec 2026 (작년=2025, 올해=2026). No unsupported causal claim found.",
+  "fairness": "FAIR covers 수입 막기, 사재기, 미국에서 더 싼 사과, 농가 떼돈, 할인 쿠폰; distribution rebuttal now states profit is about half of the 52.3%; no group blamed (s07-09, s09-32); Numbeo hedged (s09-15/17); 2026 output hedged as 추산.",
+  "language": "해요체/합니다체 for 60+, lines under 48 chars, everyday quantities (셋 중 둘, 열에 여덟, 넷에 하나 남짓); 'A가 아니라 B' ≈ 3; tts readings correct (삼만 사천육백이 원, 열한 개 나라, 여덟 대, 사오 년, 육 점 팔이 달러). Remaining: 그런데 overused in the body (warn).",
+  "packaging": "Title 38 chars: buyer verdict quote 12 chars, 사과 in first 15 chars, one number, ends '안 내려온 진짜 이유' (Ti 5/5); body delivers both the 2-year stall and the reason. Thumbnail photo: one crate of red Fuji in daylight, tag '한 알 3천 원 넘던 사과?!' true (f09), line1 quote differs from title (Th 5/5). Story 530 chars with sense moment, paradox numbers, term, character, fair point, promise. studio check package --draft: OK.",
+  "policy": "Character disclosed as 가상 (s03-03); 생산자 단체 관계자 left unnamed; auction house unnamed; no financial/medical advice beyond buying and storage common sense."
+ },
+ "issues": [
+  {
+   "severity": "error",
+   "line": "s04-09",
+   "problem": "'그런데 같은 날 상 등급 한 상자는 8만 원대' is false: 시사IN dates the 51만 원 record to autumn 2025 (사상 최고가) and the 상 8만원대 / 보 3만원대 averages to 2025-12-10 ('이날'). They are not the same day. s04-11 also calls them '같은 부사' though the source does not give the 51만 box's variety.",
+   "fix": "s04-09 → \"그런데 작년 12월 같은 경매장에서 '상' 등급 한 상자는 8만 원대,\" (tts: 그런데 작년 십이월 같은 경매장에서 상 등급 한 상자는 팔만 원대, facts f40); s04-11 → \"같은 사과인데, 크기와 빛깔에 따라 값이 이렇게 벌어집니다.\"",
+   "status": "resolved",
+   "resolution": "Round 2: s04-09 now '작년 12월 같은 경매장에서 상 등급 8만 원대' (f40, 2025-12-10) and s04-11 '같은 사과인데' — matches 시사IN."
+  },
+  {
+   "severity": "error",
+   "line": "s01-08",
+   "problem": "H2 fails: the price half of the paradox ('8만 6,687원 … 두 배 가까이') finishes at 208 spoken chars (38 s), after the 0:30 / ~160-char mark, because s01-04/05 spend 41 chars on the 2023 origin first. Hook scores 3/5 (H2, H5 missing), which caps hook at 6.",
+   "fix": "Delete s01-04 and s01-05 and move the 2023 흉년 into the easy answer: s01-12 → \"흔히들 2023년 흉년 탓이라고 하시죠.\" (tts: 흔히들 이천이십삼 년 흉년 탓이라고 하시죠., facts f07). s01-06 then starts '그런데 작년엔…' right after the SHARED line and the paradox ends near 167 chars; tighten s01-07 to \"그런데도 10kg 도매값은 8만 6,687원,\" to land under 160.",
+   "status": "resolved",
+   "resolution": "Round 2: s01-04/05 cut, 2023 흉년 moved to s01-12; paradox ends s01-08 at 161 spoken chars (~30 s). H2=1."
+  },
+  {
+   "severity": "error",
+   "line": "s01-19",
+   "problem": "H5 fails: the own-item check ('웃돈이 얼마나 붙었는지 가늠하는 법') starts at 79.6 s and ends at 86 s, after 1:15.",
+   "fix": "Fold it into the PROMISE list and drop the separate line: s01-16..s01-18 → \"오늘은 왜 크고 빨간 사과만 유독 비싼지,\" / \"1993년에 신청한 미국 사과가 왜 아직도 못 들어오는지,\" / \"그리고 댁에서 산 사과에 웃돈이 얼마나 붙었는지 가늠하는 법까지 짚어보겠습니다.\" Together with the s01-04/05 cut this ends the hook near 70 s. Mention why prices fall this year in the twist only.",
+   "status": "resolved",
+   "resolution": "Round 2: own-item check folded into PROMISE s01-18, ends ~73 s. H5=1."
+  },
+  {
+   "severity": "warn",
+   "line": "s09-14",
+   "problem": "'양도 아주 적어서, 미국 사과값에 맞춰 팔 수밖에 없었고요' invents a cause. JoongAng Daily gives two separate facts (4-6 tons a year; the contract was made in early 2023 so the price could not be raised; US apples cost about $1, so domestic prices made no sense). Small volume is not given as the reason.",
+   "fix": "\"양도 한 해 몇 톤 남짓이었고, 미국 현지 사과값에 맞춰 팔았다는 게 충주시 설명입니다.\"",
+   "status": "resolved",
+   "resolution": "Round 2: '양도 한 해 몇 톤뿐이었고, 미국 현지 사과값에 맞춰 팔았다는 게 충주시 설명' — JoongAng: 4-6 tons/yr; city official: US apple ~$1, domestic price makes no sense. Supported."
+  },
+  {
+   "severity": "warn",
+   "line": "s07-21",
+   "problem": "Fairness gap: the line suggests the 52.3% is mostly packing, transport and rent, but the same 시사IN paragraph breaks it into 직접비 18.6%, 간접비 6.3%, 이윤 27.4%. Profit is over half of it, and leaving that out makes the rebuttal one-sided.",
+   "fix": "\"이 비용엔 포장, 운반, 임대료도 들어 있고, 절반쯤은 상인들의 이윤입니다.\" Keep s07-22 (시사IN: 폭리나 주범이라 말하기는 조심스럽다).",
+   "status": "resolved",
+   "resolution": "Round 2: now '절반쯤은 상인들의 이윤' — 시사IN: 이윤 27.4 of 52.3 points (52%). Supported."
+  },
+  {
+   "severity": "warn",
+   "line": "s10-04",
+   "problem": "Attribution stretch: the 연합뉴스 warning (f60) is about winter produce in general (귤, 딸기, 채소; MAFRA: '내년 봄 농산물 가격이 오를 수 있다'). The line reads as a warning about apple prices.",
+   "fix": "s10-03/04 → \"올겨울 비가 잦아 볕이 모자라면,\" / \"내년 봄 농산물 값이 다시 뛸 수 있다는 경고가 나왔어요.\" s10-05 → \"사과는 이미 땄지만, 2023년처럼 내년 봄 꽃 필 무렵 날씨가 고비입니다.\" (tts 이천이십삼 년, facts f07)",
+   "status": "resolved",
+   "resolution": "Round 2: now general '내년 봄 농산물 값' + s10-05 apple-specific flowering risk. Fixed."
+  },
+  {
+   "severity": "warn",
+   "line": "s06-10",
+   "problem": "'그 사이 32년이 흘렀습니다' is a 2024 figure (데일리안 2024-03) spoken in the present tense in December 2026, when it is 34 years.",
+   "fix": "\"2024년 기준으로 이미 32년이 흘렀죠.\" (tts: 이천이십사 년 기준으로 이미 삼십이 년이 흘렀죠., facts f33)",
+   "status": "resolved",
+   "resolution": "Round 2: '2024년 기준으로 이미 32년이 흘렀죠.' Fixed."
+  },
+  {
+   "severity": "warn",
+   "line": "s11-14",
+   "problem": "'올가을 후지 10알 평균값' mislabels a one-day figure. SBS/aT gives the national average consumer price on 3 November, not an autumn average, and the tip asks viewers to benchmark against it.",
+   "fix": "\"11월 초 후지 10알 평균값은 2만 1,571원이었어요.\" (tts: 십일월 초 후지 열 알 평균값은 이만 천오백칠십일 원이었어요., facts f13)",
+   "status": "resolved",
+   "resolution": "Round 2: '11월 초 후지 10알 평균값'. Fixed."
+  },
+  {
+   "severity": "warn",
+   "line": "thumbnail",
+   "problem": "Tag '10kg 9만 원 그대로?!' says the price is still 9만 원, but the body (s08-02, s08-08) says it is coming down this month (5만 5천 원 forecast). A viewer clicking in December 2026 sees a claim the video reverses.",
+   "fix": "Keep a won figure + ?! but make it true: \"한 알 3천 원 넘던 사과?!\" (f09) or \"올해 사과, 지금 살까?!\".",
+   "status": "resolved",
+   "resolution": "Round 2: tag now '한 알 3천 원 넘던 사과?!' (f09 3,460원/알) — true, won figure + ?!."
+  },
+  {
+   "severity": "warn",
+   "line": "s09-30",
+   "problem": "'그래서 정부는 계약재배 물량을…' presents MAFRA's 2026 contract-farming plan as a response to KREI's critique of discount coupons. Neither source makes that link.",
+   "fix": "\"정부도 계약재배 물량을 3만 8천 톤에서\" (drop 그래서).",
+   "status": "resolved",
+   "resolution": "Round 2: '정부도 계약재배 물량을' — causal 그래서 dropped."
+  },
+  {
+   "severity": "warn",
+   "line": "s01-06",
+   "problem": "Three '그런데' lines in the hook (s01-06 그런데, s01-07 그런데도, s01-13 그런데) blunt the turn, and the narration overuses 그런데 throughout (s02, s04, s05).",
+   "fix": "s01-06 → \"작년엔 사과가 44만 8천 톤, 평년과 거의 같게 났습니다.\" Keep 그런데도 in s01-07 as the single turn.",
+   "status": "resolved",
+   "resolution": "Round 2: s01-06 has no 그런데; 그런데도 in s01-07 is the single turn in the paradox (s01-13 is the HALF-RIGHT key line). Body overuse logged as a new warn below."
+  },
+  {
+   "severity": "warn",
+   "line": "s02-05",
+   "status": "open",
+   "problem": "'그런데' still opens 13 lines in the body (s02-05, s02-09, s02-14, s03-12, s04-05, s04-09, s05-07, s05-19, s05-30, s06-07, s06-24, plus key lines s01-13, s08-01). The key-line turns (HALF-RIGHT, TWIST) lose force when the same word starts every third contrast.",
+   "fix": "Keep 그런데 in key lines and bridges (s05-30, s06-24). Vary the rest: s02-05 → \"도매값은 오히려 1.7배였습니다.\"; s02-14 → \"반면 대구·경북 사과밭은 1993년 3만 6,021헥타르에서\"; s04-05 → \"같은 사과에도 등급이 여럿입니다.\"; s05-07 → \"올해 후지밭은 4.6% 줄 전망입니다.\"; s06-07 → \"2026년 1월 기준으로도 아직 2단계입니다.\" (tts unchanged apart from the dropped word)."
+  },
+  {
+   "severity": "warn",
+   "line": "s01-01",
+   "status": "open",
+   "problem": "The SENSE line is told in the past ('찍히던 때가 있었죠'), while script-format asks for a present-tense moment; it also opens on the 2024 peak price rather than a price the viewer meets now. H1 still holds (object + won figure, ~6 s), so this is a polish note.",
+   "fix": "Optional: \"과일 가게 앞, 빨간 사과 10알 한 봉지에 3만 4,602원. 금사과 꼭대기 땐 이 값이 찍혔습니다.\" or keep as is; do not add digits without tts (삼만 사천육백이 원, f09)."
+  }
+ ]
+}

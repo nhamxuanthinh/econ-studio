@@ -1,0 +1,1923 @@
+{
+ "format": "single",
+ "coined_term": "때깔값",
+ "characters": [
+  {
+   "id": "okja",
+   "name": "이옥자 할머니",
+   "fictional": true,
+   "age": 72,
+   "look": "đồ vẽ: bà cụ Hàn 72 tuổi ở Daegu, tóc bạc uốn ngắn, áo len cardigan màu xanh rêu, áo trong cổ lọ màu kem, quần vải nâu, tay xách túi lưới đựng táo đỏ và vài quả táo vàng"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s01",
+   "kind": "hook",
+   "chapter": "돌아온 사과, 안 돌아온 값",
+   "lines": [
+    {
+     "id": "s01-01",
+     "text": "과일 가게 앞, 빨간 사과 10알 한 봉지에 3만 4,602원이 찍히던 때가 있었죠.",
+     "tts": "과일 가게 앞, 빨간 사과 열 알 한 봉지에 삼만 사천육백이 원이 찍히던 때가 있었죠.",
+     "vi": "Trước sạp trái cây, một túi 10 quả táo đỏ hiện giá 34.602 won - đã từng có thời như thế.",
+     "facts": [
+      "f09"
+     ]
+    },
+    {
+     "id": "s01-02",
+     "text": "손에 쥐면 묵직하고, 코끝엔 달큰한 사과 향이 올라오는데,",
+     "vi": "Cầm trong tay thấy nằng nặng, mùi táo ngọt dịu xộc lên mũi,",
+     "facts": []
+    },
+    {
+     "id": "s01-03",
+     "text": "값을 보고 슬그머니 내려놓으신 적, 여러분도 한 번쯤 있으실 겁니다.",
+     "vi": "vậy mà nhìn giá xong lại lặng lẽ đặt xuống - hẳn quý vị cũng từng một lần như thế.",
+     "facts": []
+    },
+    {
+     "id": "s01-06",
+     "text": "작년엔 사과가 44만 8천 톤, 평년과 거의 같게 났습니다.",
+     "tts": "작년엔 사과가 사십사만 팔천 톤, 평년과 거의 같게 났습니다.",
+     "vi": "Năm ngoái táo thu được 448 nghìn tấn, gần bằng năm thường.",
+     "facts": [
+      "f01",
+      "f02"
+     ]
+    },
+    {
+     "id": "s01-07",
+     "text": "그런데도 10kg 도매값은 8만 6,687원,",
+     "tts": "그런데도 십 킬로그램 도매값은 팔만 육천육백팔십칠 원,",
+     "vi": "Vậy mà giá sỉ 10kg vẫn là 86.687 won,",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s01-08",
+     "text": "2022년의 두 배 가까이에서 내려오지 않았어요.",
+     "tts": "이천이십이 년의 두 배 가까이에서 내려오지 않았어요.",
+     "vi": "gần gấp đôi năm 2022, và không chịu xuống.",
+     "facts": [
+      "f03",
+      "f05"
+     ]
+    },
+    {
+     "id": "s01-09",
+     "text": "사과는 돌아왔는데, 대체 왜 값은 안 돌아왔던 걸까요?",
+     "vi": "Táo đã quay lại, vậy rốt cuộc vì sao giá lại không quay lại?",
+     "facts": []
+    },
+    {
+     "id": "s01-10",
+     "text": "이런 말씀, 주변에서 많이 들으셨을 겁니다.",
+     "vi": "Chắc quý vị đã nghe xung quanh nói câu này nhiều lần.",
+     "facts": []
+    },
+    {
+     "id": "s01-11",
+     "text": "\"사과는 이제 제사상에만 올려요. 우리 먹을 건 못 사요.\"",
+     "vi": "\"Táo giờ chỉ để đặt lên mâm cúng thôi. Táo để nhà ăn thì không mua nổi.\"",
+     "facts": []
+    },
+    {
+     "id": "s01-12",
+     "text": "흔히들 2023년 흉년 탓이라고 하시죠.",
+     "vi": "Người ta hay bảo là do năm mất mùa 2023.",
+     "facts": [
+      "f07"
+     ],
+     "tts": "흔히들 이천이십삼 년 흉년 탓이라고 하시죠."
+    },
+    {
+     "id": "s01-13",
+     "text": "맞는 말이에요. 그런데 절반만 맞습니다.",
+     "vi": "Đúng vậy. Nhưng chỉ đúng một nửa.",
+     "facts": []
+    },
+    {
+     "id": "s01-14",
+     "text": "나머지 절반은 사과의 '때깔'에 숨어 있습니다.",
+     "vi": "Nửa còn lại nằm ẩn trong 'mã ngoài' của quả táo.",
+     "facts": []
+    },
+    {
+     "id": "s01-15",
+     "text": "명절이면 나무 궤짝 왕겨 속에서 사과를 꺼내 먹던 기억, 있으시죠?",
+     "vi": "Quý vị còn nhớ những dịp lễ Tết, thò tay vào lớp trấu trong thùng gỗ lấy táo ra ăn chứ?",
+     "facts": []
+    },
+    {
+     "id": "s01-16",
+     "text": "오늘은 왜 크고 빨간 사과만 유독 비싼지,",
+     "vi": "Hôm nay ta sẽ xem vì sao chỉ táo to và đỏ lại đắt riêng như vậy,",
+     "facts": []
+    },
+    {
+     "id": "s01-17",
+     "text": "1993년에 신청한 미국 사과가 왜 아직도 못 들어오는지,",
+     "tts": "천구백구십삼 년에 신청한 미국 사과가 왜 아직도 못 들어오는지,",
+     "vi": "vì sao táo Mỹ xin nhập từ năm 1993 đến giờ vẫn chưa vào được,",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s01-18",
+     "text": "그리고 댁에서 산 사과에 웃돈이 얼마나 붙었는지 가늠하는 법까지 짚어보겠습니다.",
+     "vi": "và cả cách ước lượng táo nhà mình mua đã bị cộng thêm bao nhiêu tiền chênh.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "context",
+   "chapter": "이상한 일 세 가지",
+   "lines": [
+    {
+     "id": "s02-01",
+     "text": "먼저 이상한 일 세 가지부터 보시죠.",
+     "vi": "Trước hết hãy xem ba chuyện lạ.",
+     "facts": []
+    },
+    {
+     "id": "s02-02",
+     "text": "하나, 사과가 더 많이 났는데 값은 더 비쌌습니다.",
+     "vi": "Một, táo thu được nhiều hơn mà giá lại đắt hơn.",
+     "facts": []
+    },
+    {
+     "id": "s02-03",
+     "text": "2020년 사과는 42만 2천 톤이 났어요.",
+     "tts": "이천이십 년 사과는 사십이만 이천 톤이 났어요.",
+     "vi": "Năm 2020 táo thu được 422 nghìn tấn.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s02-04",
+     "text": "2024년엔 46만 톤, 더 많이 났죠.",
+     "tts": "이천이십사 년엔 사십육만 톤, 더 많이 났죠.",
+     "vi": "Năm 2024 là 460 nghìn tấn, nhiều hơn.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s02-05",
+     "text": "그런데 도매값은 1.7배였습니다.",
+     "tts": "그런데 도매값은 일 점 칠 배였습니다.",
+     "vi": "Thế mà giá sỉ lại gấp 1,7 lần.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s02-06",
+     "text": "많이 나면 싸진다는 상식이 통하지 않은 겁니다.",
+     "vi": "Lẽ thường 'được mùa thì rẻ' đã không còn đúng.",
+     "facts": []
+    },
+    {
+     "id": "s02-07",
+     "text": "둘, 설이 지나도 값이 안 내려갔습니다.",
+     "vi": "Hai, qua Tết rồi mà giá vẫn không xuống.",
+     "facts": []
+    },
+    {
+     "id": "s02-08",
+     "text": "예전엔 설 앞에 올랐던 과일값이 설이 지나면 내려가곤 했죠.",
+     "vi": "Ngày trước, giá trái cây lên trước Tết rồi qua Tết lại xuống.",
+     "facts": []
+    },
+    {
+     "id": "s02-09",
+     "text": "그런데 2024년과 2025년엔 설이 지나도 오히려 올랐어요.",
+     "tts": "그런데 이천이십사 년과 이천이십오 년엔 설이 지나도 오히려 올랐어요.",
+     "vi": "Nhưng năm 2024 và 2025, qua Tết giá lại còn tăng.",
+     "facts": [
+      "f51"
+     ]
+    },
+    {
+     "id": "s02-10",
+     "text": "국책연구원 보고서에 나온 이야기입니다.",
+     "vi": "Đây là điều nêu trong báo cáo của viện nghiên cứu nhà nước.",
+     "facts": []
+    },
+    {
+     "id": "s02-11",
+     "text": "셋, 사과밭이 북쪽으로 올라가고 있습니다.",
+     "vi": "Ba, vườn táo đang dịch dần lên phía bắc.",
+     "facts": []
+    },
+    {
+     "id": "s02-12",
+     "text": "1960년대 초, 대구 사과밭은 전국의 83%였어요.",
+     "tts": "천구백육십 년대 초, 대구 사과밭은 전국의 팔십삼 퍼센트였어요.",
+     "vi": "Đầu thập niên 1960, vườn táo Daegu chiếm 83% cả nước.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s02-13",
+     "text": "열에 여덟 이상이 대구 사과였던 셈이죠.",
+     "vi": "Tức là cứ mười quả thì hơn tám quả là táo Daegu.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s02-14",
+     "text": "그런데 대구·경북 사과밭은 1993년 3만 6,021헥타르에서",
+     "tts": "그런데 대구 경북 사과밭은 천구백구십삼 년 삼만 육천이십일 헥타르에서",
+     "vi": "Nhưng vườn táo Daegu-Gyeongbuk từ 36.021 ha năm 1993",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s02-15",
+     "text": "2023년 2만 151헥타르로, 44%나 줄었습니다.",
+     "tts": "이천이십삼 년 이만 백오십일 헥타르로, 사십사 퍼센트나 줄었습니다.",
+     "vi": "giảm xuống 20.151 ha năm 2023, tức giảm tới 44%.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s02-16",
+     "text": "대신 강원도 사과밭은 2015년 721헥타르에서",
+     "tts": "대신 강원도 사과밭은 이천십오 년 칠백이십일 헥타르에서",
+     "vi": "Ngược lại, vườn táo Gangwon từ 721 ha năm 2015",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s02-17",
+     "text": "2025년 1,953헥타르로 늘었어요.",
+     "tts": "이천이십오 년 천구백오십삼 헥타르로 늘었어요.",
+     "vi": "tăng lên 1.953 ha năm 2025.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s02-18",
+     "text": "10년 만에 약 2.7배가 된 겁니다.",
+     "tts": "십 년 만에 약 이 점 칠 배가 된 겁니다.",
+     "vi": "Sau 10 năm, gấp khoảng 2,7 lần.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s02-19",
+     "text": "사과가 더위를 피해 북쪽으로 이사를 가는 셈이죠.",
+     "vi": "Có thể nói táo đang 'chuyển nhà' lên phía bắc để tránh nóng.",
+     "facts": []
+    },
+    {
+     "id": "s02-20",
+     "text": "이 세 가지가 오늘 이야기의 실마리입니다.",
+     "vi": "Ba chuyện này là đầu mối của câu chuyện hôm nay.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "character",
+   "chapter": "옥자 할머니의 사과 궤짝",
+   "lines": [
+    {
+     "id": "s03-01",
+     "text": "이쯤에서 한 분을 소개해 드릴게요.",
+     "vi": "Đến đây xin giới thiệu một người.",
+     "facts": []
+    },
+    {
+     "id": "s03-02",
+     "text": "대구에 사는 일흔두 살 이옥자 할머니입니다.",
+     "vi": "Bà Lee Ok-ja, 72 tuổi, sống ở Daegu.",
+     "facts": []
+    },
+    {
+     "id": "s03-03",
+     "text": "여러 사례를 모아 만든 가상의 인물입니다.",
+     "vi": "Đây là nhân vật hư cấu, ghép từ nhiều trường hợp có thật.",
+     "facts": []
+    },
+    {
+     "id": "s03-04",
+     "text": "할머니는 어릴 적 대구 동촌 사과밭 옆에서 자랐어요.",
+     "vi": "Hồi nhỏ bà lớn lên cạnh vườn táo Dongchon ở Daegu.",
+     "facts": []
+    },
+    {
+     "id": "s03-05",
+     "text": "가을이면 동네 전체에 새콤달콤한 사과 냄새가 났대요.",
+     "vi": "Mùa thu, cả xóm thơm mùi táo chua ngọt.",
+     "facts": []
+    },
+    {
+     "id": "s03-06",
+     "text": "겨울엔 나무 궤짝 왕겨 속에 사과를 묻어 두었답니다.",
+     "vi": "Mùa đông, táo được vùi trong trấu, trong thùng gỗ.",
+     "facts": []
+    },
+    {
+     "id": "s03-07",
+     "text": "손을 쑥 넣어 하나 꺼내면 왕겨가 사르르 떨어지고,",
+     "vi": "Thò tay vào lấy một quả, trấu rơi lả tả,",
+     "facts": []
+    },
+    {
+     "id": "s03-08",
+     "text": "차가운 사과를 옷에 쓱쓱 닦아 한 입 베어 물었대요.",
+     "vi": "bà chùi quả táo lạnh vào áo rồi cắn một miếng.",
+     "facts": []
+    },
+    {
+     "id": "s03-09",
+     "text": "'대구 사과'는 할머니의 자랑이었습니다.",
+     "vi": "'Táo Daegu' là niềm tự hào của bà.",
+     "facts": []
+    },
+    {
+     "id": "s03-10",
+     "text": "시집간 뒤에도 명절마다 사과 한 상자는 꼭 들였어요.",
+     "vi": "Lấy chồng rồi, Tết nào bà cũng mua một thùng táo.",
+     "facts": []
+    },
+    {
+     "id": "s03-11",
+     "text": "제사상에 올리고, 손주들 깎아 주고, 이웃과 나눠 먹고요.",
+     "vi": "Đặt lên mâm cúng, gọt cho cháu, chia cho hàng xóm.",
+     "facts": []
+    },
+    {
+     "id": "s03-12",
+     "text": "그런데 재작년부터 사정이 달라졌습니다.",
+     "vi": "Nhưng từ năm kia, mọi chuyện đã khác.",
+     "facts": []
+    },
+    {
+     "id": "s03-13",
+     "text": "설 앞 시장에서 사과 한 봉지 값을 보고 손이 멈췄대요.",
+     "vi": "Ở chợ trước Tết, nhìn giá một túi táo, tay bà khựng lại.",
+     "facts": []
+    },
+    {
+     "id": "s03-14",
+     "text": "그 뒤로 사과는 제사상에 올릴 것만 삽니다.",
+     "vi": "Từ đó bà chỉ mua táo để cúng.",
+     "facts": []
+    },
+    {
+     "id": "s03-15",
+     "text": "손주들 간식은 귤로 바꿨고요.",
+     "vi": "Đồ ăn vặt cho cháu thì đổi sang quýt.",
+     "facts": []
+    },
+    {
+     "id": "s03-16",
+     "text": "\"사과는 이제 제사상에만 올려요.\" 할머니 입버릇이 됐습니다.",
+     "vi": "\"Táo giờ chỉ để cúng thôi.\" - câu cửa miệng của bà.",
+     "facts": []
+    },
+    {
+     "id": "s03-17",
+     "text": "작년 가을엔 사과가 꽤 났다는데도 값은 그대로였어요.",
+     "vi": "Mùa thu năm ngoái nghe nói táo được khá, vậy mà giá vẫn y nguyên.",
+     "facts": []
+    },
+    {
+     "id": "s03-18",
+     "text": "할머니는 고개를 갸웃했습니다. \"사과가 났다는데 왜 이래?\"",
+     "vi": "Bà nghiêng đầu thắc mắc: \"Nghe nói táo được mùa mà sao lại thế?\"",
+     "facts": []
+    },
+    {
+     "id": "s03-19",
+     "text": "올해도 설이 다가옵니다.",
+     "vi": "Năm nay Tết lại sắp đến.",
+     "facts": []
+    },
+    {
+     "id": "s03-20",
+     "text": "이번 설엔 서울 사는 아들네 식구가 모두 내려온대요.",
+     "vi": "Tết này cả nhà con trai ở Seoul sẽ về.",
+     "facts": []
+    },
+    {
+     "id": "s03-21",
+     "text": "뉴스에선 올해 사과값이 내린다는데, 정말일까요?",
+     "vi": "Thời sự nói năm nay giá táo giảm, có thật không?",
+     "facts": []
+    },
+    {
+     "id": "s03-22",
+     "text": "언제, 어떤 사과를 사야 할지 할머니는 고민입니다.",
+     "vi": "Bà đang băn khoăn nên mua táo lúc nào, loại nào.",
+     "facts": []
+    },
+    {
+     "id": "s03-23",
+     "text": "할머니가 결국 어떤 사과를 사셨는지는, 끝에서 말씀드릴게요.",
+     "vi": "Cuối cùng bà mua táo gì, tôi sẽ kể ở cuối video.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "term",
+   "chapter": "때깔값",
+   "lines": [
+    {
+     "id": "s04-01",
+     "text": "여기서 꼭 짚을 게 하나 있습니다.",
+     "vi": "Ở đây có một điều nhất định phải nói rõ.",
+     "facts": []
+    },
+    {
+     "id": "s04-02",
+     "text": "뉴스에 나오는 사과 도매값은 아무 사과 값이 아닙니다.",
+     "vi": "Giá sỉ táo trên thời sự không phải giá của táo nào cũng được.",
+     "facts": []
+    },
+    {
+     "id": "s04-03",
+     "text": "'상품', 그러니까 좋은 등급 사과의 값이에요.",
+     "vi": "Đó là giá hàng 'thượng phẩm', tức táo loại tốt.",
+     "facts": [
+      "f03"
+     ]
+    },
+    {
+     "id": "s04-04",
+     "text": "제사상에 올리고 선물로 보내는, 때깔 좋은 사과죠.",
+     "vi": "Loại táo đẹp mã để đặt lên mâm cúng và đem biếu.",
+     "facts": []
+    },
+    {
+     "id": "s04-05",
+     "text": "그런데 같은 사과에도 등급이 여럿입니다.",
+     "vi": "Nhưng cùng là táo cũng có nhiều hạng.",
+     "facts": []
+    },
+    {
+     "id": "s04-06",
+     "text": "작년 가을 안동의 한 경매장에서는",
+     "vi": "Mùa thu năm ngoái, ở một sàn đấu giá tại Andong,",
+     "facts": []
+    },
+    {
+     "id": "s04-07",
+     "text": "20kg 한 상자가 51만 원에 낙찰됐어요.",
+     "tts": "이십 킬로그램 한 상자가 오십일만 원에 낙찰됐어요.",
+     "vi": "một thùng 20kg được đấu giá 510.000 won.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s04-08",
+     "text": "약 50알이 들었으니, 한 알에 1만 원이 넘었죠.",
+     "tts": "약 오십 알이 들었으니, 한 알에 만 원이 넘었죠.",
+     "vi": "Trong đó khoảng 50 quả, tức hơn 10.000 won một quả.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s04-09",
+     "text": "그런데 작년 12월 같은 경매장에서 '상' 등급 한 상자는 8만 원대,",
+     "tts": "그런데 작년 십이월 같은 경매장에서 상 등급 한 상자는 팔만 원대,",
+     "vi": "Nhưng tháng 12 năm ngoái, cũng ở sàn đấu giá đó, một thùng hạng 'thượng' chỉ khoảng 80 nghìn won,",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s04-10",
+     "text": "'보' 등급은 3만 원대에 그쳤습니다.",
+     "tts": "보 등급은 삼만 원대에 그쳤습니다.",
+     "vi": "còn hạng 'thường' chỉ 3x nghìn won.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s04-11",
+     "text": "같은 사과인데, 크기와 빛깔에 따라 값이 이렇게 벌어집니다.",
+     "vi": "Cùng là táo, mà tùy kích cỡ và màu sắc giá chênh nhau đến thế.",
+     "facts": []
+    },
+    {
+     "id": "s04-12",
+     "text": "오늘은 이 웃돈을 '때깔값'이라고 부르겠습니다.",
+     "vi": "Hôm nay ta gọi khoản tiền chênh này là 'tiền mã ngoài' (때깔값).",
+     "facts": []
+    },
+    {
+     "id": "s04-13",
+     "text": "크고, 빨갛고, 반질반질한 사과에 붙는 값입니다.",
+     "vi": "Là khoản tiền gắn vào quả táo to, đỏ, bóng loáng.",
+     "facts": []
+    },
+    {
+     "id": "s04-14",
+     "text": "금사과는 사실, 때깔값이 치솟은 사과였습니다.",
+     "vi": "Thật ra 'táo vàng' là táo có 'tiền mã ngoài' tăng vọt.",
+     "facts": []
+    },
+    {
+     "id": "s04-15",
+     "text": "사과가 다시 많이 나도, 때깔 좋은 사과는 여전히 귀했어요.",
+     "vi": "Dù táo đã nhiều trở lại, táo đẹp mã vẫn hiếm.",
+     "facts": []
+    },
+    {
+     "id": "s04-16",
+     "text": "그럼 때깔값은 왜 이렇게 버텼을까요?",
+     "vi": "Vậy vì sao 'tiền mã ngoài' lại trụ vững đến thế?",
+     "facts": []
+    },
+    {
+     "id": "s04-17",
+     "text": "크게 세 가지 이유가 있습니다. 하나씩 보시죠.",
+     "vi": "Có ba lý do lớn. Hãy xem từng cái.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "point",
+   "chapter": "첫째, 빨개지지 않는 사과",
+   "lines": [
+    {
+     "id": "s05-01",
+     "text": "첫째, 날이 더워지면서 크고 빨간 사과가 귀해졌습니다.",
+     "vi": "Thứ nhất, trời nóng lên nên táo to, đỏ trở nên hiếm.",
+     "facts": []
+    },
+    {
+     "id": "s05-02",
+     "text": "사과는 서늘한 곳을 좋아하는 과일입니다.",
+     "vi": "Táo là loại quả ưa mát.",
+     "facts": []
+    },
+    {
+     "id": "s05-03",
+     "text": "여름이 너무 더우면 빨갛게 잘 물들지 않아요.",
+     "vi": "Mùa hè quá nóng thì táo không lên màu đỏ đẹp.",
+     "facts": []
+    },
+    {
+     "id": "s05-04",
+     "text": "그래서 우리가 제일 많이 먹는 부사, 후지가 밀려나고 있습니다.",
+     "vi": "Vì thế giống Fuji (부사) mà ta ăn nhiều nhất đang bị đẩy lùi.",
+     "facts": []
+    },
+    {
+     "id": "s05-05",
+     "text": "후지는 아직 사과밭의 64.8%를 차지해요.",
+     "tts": "후지는 아직 사과밭의 육십사 점 팔 퍼센트를 차지해요.",
+     "vi": "Fuji vẫn chiếm 64,8% diện tích táo.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s05-06",
+     "text": "사과밭 셋 중 둘쯤이죠.",
+     "vi": "Khoảng hai phần ba vườn táo.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s05-07",
+     "text": "그런데 올해 후지밭은 4.6% 줄 전망입니다.",
+     "tts": "그런데 올해 후지밭은 사 점 육 퍼센트 줄 전망입니다.",
+     "vi": "Nhưng năm nay diện tích Fuji dự kiến giảm 4,6%.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s05-08",
+     "text": "대신 감홍은 7.9% 늘고,",
+     "tts": "대신 감홍은 칠 점 구 퍼센트 늘고,",
+     "vi": "Thay vào đó, giống Gamhong tăng 7,9%,",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s05-09",
+     "text": "노란 사과 같은 다른 품종은 21.5% 늘 전망이에요.",
+     "tts": "노란 사과 같은 다른 품종은 이십일 점 오 퍼센트 늘 전망이에요.",
+     "vi": "các giống khác như táo vàng dự kiến tăng 21,5%.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s05-10",
+     "text": "문제는 우리 눈이 아직 빨간 사과에 머물러 있다는 겁니다.",
+     "vi": "Vấn đề là mắt chúng ta vẫn dừng ở táo đỏ.",
+     "facts": []
+    },
+    {
+     "id": "s05-11",
+     "text": "작년 추석 선물용 사과의 83.4%가 빨간색이었어요.",
+     "tts": "작년 추석 선물용 사과의 팔십삼 점 사 퍼센트가 빨간색이었어요.",
+     "vi": "Năm ngoái, 83,4% táo quà Chuseok là táo đỏ.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s05-12",
+     "text": "소비자의 55.5%는 비싸도 색 좋은 사과를 사겠다고 했고요.",
+     "tts": "소비자의 오십오 점 오 퍼센트는 비싸도 색 좋은 사과를 사겠다고 했고요.",
+     "vi": "55,5% người mua nói dù đắt vẫn mua táo màu đẹp.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s05-13",
+     "text": "두 사람 중 한 사람 넘게요.",
+     "vi": "Tức hơn một nửa.",
+     "facts": []
+    },
+    {
+     "id": "s05-14",
+     "text": "빨간 사과만 찾는데, 빨간 사과는 귀해지니",
+     "vi": "Ai cũng chỉ tìm táo đỏ, mà táo đỏ lại hiếm dần,",
+     "facts": []
+    },
+    {
+     "id": "s05-15",
+     "text": "때깔값이 오를 수밖에 없죠.",
+     "vi": "thì 'tiền mã ngoài' không thể không tăng.",
+     "facts": []
+    },
+    {
+     "id": "s05-16",
+     "text": "사과밭 속사정도 들여다볼까요.",
+     "vi": "Hãy nhìn thêm vào bên trong vườn táo.",
+     "facts": []
+    },
+    {
+     "id": "s05-17",
+     "text": "사과밭 넓이는 2021년부터 거의 그대로입니다.",
+     "tts": "사과밭 넓이는 이천이십일 년부터 거의 그대로입니다.",
+     "vi": "Diện tích trồng táo từ 2021 gần như không đổi.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s05-18",
+     "text": "3만 3천에서 3만 4천 헥타르 사이를 오가요.",
+     "tts": "삼만 삼천에서 삼만 사천 헥타르 사이를 오가요.",
+     "vi": "Dao động trong khoảng 33-34 nghìn ha.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s05-19",
+     "text": "그런데 작년에 열매 맺는 다 큰 나무 밭은 3.7% 줄었습니다.",
+     "tts": "그런데 작년에 열매 맺는 다 큰 나무 밭은 삼 점 칠 퍼센트 줄었습니다.",
+     "vi": "Nhưng năm ngoái diện tích cây trưởng thành cho quả giảm 3,7%.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s05-20",
+     "text": "대신 어린 나무 밭이 8.5% 늘었어요.",
+     "tts": "대신 어린 나무 밭이 팔 점 오 퍼센트 늘었어요.",
+     "vi": "Còn diện tích cây non tăng 8,5%.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s05-21",
+     "text": "새 나무로 바꿔 심고 있다는 뜻입니다.",
+     "vi": "Nghĩa là người ta đang thay cây mới.",
+     "facts": []
+    },
+    {
+     "id": "s05-22",
+     "text": "어린 나무가 제대로 된 사과를 맺기까지는 몇 해가 걸리죠.",
+     "vi": "Cây non phải mất vài năm mới cho quả ra hồn.",
+     "facts": []
+    },
+    {
+     "id": "s05-23",
+     "text": "농사짓는 분들도 나이가 들었습니다.",
+     "vi": "Người làm vườn cũng đã già.",
+     "facts": []
+    },
+    {
+     "id": "s05-24",
+     "text": "과수 농가의 64.2%가 65세 이상이에요.",
+     "tts": "과수 농가의 육십사 점 이 퍼센트가 육십오 세 이상이에요.",
+     "vi": "64,2% hộ trồng cây ăn quả có chủ từ 65 tuổi trở lên.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s05-25",
+     "text": "사과밭의 70%는 아직도 영남에 있고요.",
+     "tts": "사과밭의 칠십 퍼센트는 아직도 영남에 있고요.",
+     "vi": "Và 70% vườn táo vẫn nằm ở vùng Yeongnam.",
+     "facts": [
+      "f61"
+     ]
+    },
+    {
+     "id": "s05-26",
+     "text": "더워진 남쪽 밭을 하루아침에 북쪽으로 옮길 수는 없습니다.",
+     "vi": "Không thể dời vườn ở miền nam nóng lên phía bắc chỉ trong một sớm một chiều.",
+     "facts": []
+    },
+    {
+     "id": "s05-27",
+     "text": "최근 5년 사이 사과 수확량은 56만 6천 톤에서",
+     "tts": "최근 오 년 사이 사과 수확량은 오십육만 육천 톤에서",
+     "vi": "Trong 5 năm gần đây, sản lượng táo dao động từ 566 nghìn tấn",
+     "facts": [
+      "f30"
+     ]
+    },
+    {
+     "id": "s05-28",
+     "text": "39만 4천 톤까지 크게 출렁였어요.",
+     "tts": "삼십구만 사천 톤까지 크게 출렁였어요.",
+     "vi": "xuống tận 394 nghìn tấn.",
+     "facts": [
+      "f30"
+     ]
+    },
+    {
+     "id": "s05-29",
+     "text": "날씨 한 번에 크게 흔들리는 과일이 된 겁니다.",
+     "vi": "Táo đã thành loại quả chỉ một đợt thời tiết là chao đảo.",
+     "facts": []
+    },
+    {
+     "id": "s05-30",
+     "text": "그런데 모자랄 때 빈자리를 채울 길도 막혀 있습니다.",
+     "vi": "Thế nhưng, lối để bù chỗ thiếu khi mất mùa cũng bị chặn.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "point",
+   "chapter": "둘째, 들어올 수 없는 사과",
+   "lines": [
+    {
+     "id": "s06-01",
+     "text": "둘째, 모자랄 때 채워 줄 수입 사과가 없습니다.",
+     "vi": "Thứ hai, không có táo nhập khẩu để bù khi thiếu.",
+     "facts": []
+    },
+    {
+     "id": "s06-02",
+     "text": "마트에서 외국산 생사과, 보신 적 있으세요?",
+     "vi": "Quý vị đã bao giờ thấy táo tươi nhập khẩu ở siêu thị chưa?",
+     "facts": []
+    },
+    {
+     "id": "s06-03",
+     "text": "신선한 사과는 지금 들여올 수 있는 나라가 한 곳도 없습니다.",
+     "vi": "Hiện không có nước nào được phép đưa táo tươi vào.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s06-04",
+     "text": "검역 협상을 마친 나라가 없기 때문이에요.",
+     "vi": "Vì chưa nước nào hoàn tất đàm phán kiểm dịch.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s06-05",
+     "text": "미국, 독일, 뉴질랜드 등 11개 나라가 문을 열어 달라고 했습니다.",
+     "tts": "미국, 독일, 뉴질랜드 등 열한 개 나라가 문을 열어 달라고 했습니다.",
+     "vi": "11 nước như Mỹ, Đức, New Zealand đã đề nghị mở cửa.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s06-06",
+     "text": "미국은 1993년에 신청했어요.",
+     "tts": "미국은 천구백구십삼 년에 신청했어요.",
+     "vi": "Mỹ nộp đơn từ năm 1993.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s06-07",
+     "text": "그런데 2026년 1월 기준, 아직 2단계입니다.",
+     "tts": "그런데 이천이십육 년 일월 기준, 아직 이 단계입니다.",
+     "vi": "Nhưng tính đến tháng 1/2026, vẫn ở bước 2.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s06-08",
+     "text": "모두 8단계를 거쳐야 하는데 말이죠.",
+     "tts": "모두 팔 단계를 거쳐야 하는데 말이죠.",
+     "vi": "Trong khi phải qua tổng cộng 8 bước.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s06-09",
+     "text": "가장 앞선 일본도 1992년 요청 뒤 5단계였어요.",
+     "tts": "가장 앞선 일본도 천구백구십이 년 요청 뒤 오 단계였어요.",
+     "vi": "Nhật, nước đi xa nhất, xin từ 1992 mà cũng mới ở bước 5.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s06-10",
+     "text": "2024년 기준으로 이미 32년이 흘렀죠.",
+     "tts": "이천이십사 년 기준으로 이미 삼십이 년이 흘렀죠.",
+     "vi": "Tính đến năm 2024 đã trôi qua 32 năm rồi.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s06-11",
+     "text": "이 8단계 절차에는 평균 8.1년이 걸립니다.",
+     "tts": "이 팔 단계 절차에는 평균 팔 점 일 년이 걸립니다.",
+     "vi": "Quy trình 8 bước này mất trung bình 8,1 năm.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s06-12",
+     "text": "오늘 당장 문을 연다 해도, 올 설 사과상에 오르긴 어렵다는 얘기죠.",
+     "vi": "Tức là dù có mở cửa ngay hôm nay, táo nhập cũng khó kịp lên mâm Tết năm nay.",
+     "facts": []
+    },
+    {
+     "id": "s06-13",
+     "text": "왜 이렇게 까다로울까요?",
+     "vi": "Vì sao lại khắt khe đến vậy?",
+     "facts": []
+    },
+    {
+     "id": "s06-14",
+     "text": "과일나무를 말려 죽이는 병해충 때문입니다.",
+     "vi": "Vì sâu bệnh có thể làm chết cây ăn quả.",
+     "facts": []
+    },
+    {
+     "id": "s06-15",
+     "text": "우리나라엔 과수화상병이라는 병이 이미 퍼져 있어요.",
+     "vi": "Ở Hàn Quốc, bệnh cháy lá vi khuẩn (과수화상병) đã lan ra.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s06-16",
+     "text": "2015년부터 이 병의 손실보상금만 한 해 평균 247억 원이 들었습니다.",
+     "tts": "이천십오 년부터 이 병의 손실보상금만 한 해 평균 이백사십칠억 원이 들었습니다.",
+     "vi": "Từ 2015, riêng tiền bồi thường thiệt hại vì bệnh này đã tốn trung bình 24,7 tỷ won mỗi năm.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s06-17",
+     "text": "병을 막는 데 드는 돈은 또 따로고요.",
+     "vi": "Tiền phòng trừ bệnh còn tính riêng.",
+     "facts": []
+    },
+    {
+     "id": "s06-18",
+     "text": "새 병해충이 들어오면 사과밭이 통째로 큰 피해를 볼 수 있다는 겁니다.",
+     "vi": "Nếu sâu bệnh mới du nhập, cả vườn táo có thể bị thiệt hại lớn.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s06-19",
+     "text": "그러니 사과 수입은 세금 문제라기보다 검역 문제예요.",
+     "vi": "Vậy nên chuyện nhập táo là chuyện kiểm dịch hơn là chuyện thuế.",
+     "facts": []
+    },
+    {
+     "id": "s06-20",
+     "text": "실제로 미국 사과는 후지를 빼면 이미 관세가 없습니다.",
+     "vi": "Thực tế táo Mỹ, trừ Fuji, đã được miễn thuế.",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s06-21",
+     "text": "후지도 2031년이면 관세가 사라지고요.",
+     "tts": "후지도 이천삼십일 년이면 관세가 사라지고요.",
+     "vi": "Fuji thì đến năm 2031 cũng hết thuế.",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s06-22",
+     "text": "결국 흉년이 들어도 빈자리는 국산 사과끼리 나눠야 합니다.",
+     "vi": "Rốt cuộc, dù mất mùa, chỗ thiếu vẫn chỉ có táo trong nước chia nhau lấp.",
+     "facts": []
+    },
+    {
+     "id": "s06-23",
+     "text": "때깔 좋은 사과는 더 귀해지고, 때깔값은 더 쉽게 뜁니다.",
+     "vi": "Táo đẹp mã càng hiếm, 'tiền mã ngoài' càng dễ vọt lên.",
+     "facts": []
+    },
+    {
+     "id": "s06-24",
+     "text": "그런데 사과값을 붙드는 손이 하나 더 있습니다.",
+     "vi": "Nhưng còn một bàn tay nữa giữ giá táo.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "point",
+   "chapter": "셋째, 설을 기다리는 사과",
+   "lines": [
+    {
+     "id": "s07-01",
+     "text": "셋째, 사과는 저장고에서 설을 기다립니다.",
+     "vi": "Thứ ba, táo nằm trong kho chờ Tết.",
+     "facts": []
+    },
+    {
+     "id": "s07-02",
+     "text": "사과는 가을에 따서 저장고에 넣어 두고, 이듬해까지 나눠 팝니다.",
+     "vi": "Táo hái vào mùa thu, cất kho rồi bán dần đến năm sau.",
+     "facts": []
+    },
+    {
+     "id": "s07-03",
+     "text": "그래서 올해 1월부터 10월까지 팔린 사과도 대부분 작년 사과였죠.",
+     "tts": "그래서 올해 일월부터 시월까지 팔린 사과도 대부분 작년 사과였죠.",
+     "vi": "Vì thế táo bán từ tháng 1 đến tháng 10 năm nay phần lớn là táo vụ năm ngoái.",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s07-04",
+     "text": "이 기간 10kg 도매값은 9만 1,879원이었어요.",
+     "tts": "이 기간 십 킬로그램 도매값은 구만 천팔백칠십구 원이었어요.",
+     "vi": "Trong giai đoạn đó, giá sỉ 10kg là 91.879 won.",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s07-05",
+     "text": "사과를 가진 농가에는 오래된 셈법이 있습니다.",
+     "vi": "Nhà vườn có táo có một cách tính đã thành lệ.",
+     "facts": []
+    },
+    {
+     "id": "s07-06",
+     "text": "12월 초중순엔 값이 그리 좋지 않으니,",
+     "tts": "십이월 초중순엔 값이 그리 좋지 않으니,",
+     "vi": "Đầu và giữa tháng 12 giá không tốt lắm,",
+     "facts": [
+      "f52"
+     ]
+    },
+    {
+     "id": "s07-07",
+     "text": "급한 돈이 필요하지 않으면 사과를 내놓지 않는다는 거예요.",
+     "vi": "nên nếu không cần tiền gấp thì họ không bán táo ra.",
+     "facts": [
+      "f52"
+     ]
+    },
+    {
+     "id": "s07-08",
+     "text": "설을 앞두고 내놓는 게 경험상 훨씬 값이 좋았으니까요.",
+     "vi": "Vì kinh nghiệm cho thấy bán trước Tết được giá hơn nhiều.",
+     "facts": [
+      "f52"
+     ]
+    },
+    {
+     "id": "s07-09",
+     "text": "농가를 탓할 일은 아닙니다. 한 해 농사를 제값 받으려는 거니까요.",
+     "vi": "Không thể trách nhà vườn. Họ chỉ muốn bán đúng giá công sức cả năm.",
+     "facts": []
+    },
+    {
+     "id": "s07-10",
+     "text": "다만 사는 쪽에서 보면, 설 앞에 사과도 몰리고 값도 몰립니다.",
+     "vi": "Chỉ là từ phía người mua, trước Tết táo dồn ra và giá cũng dồn lên.",
+     "facts": []
+    },
+    {
+     "id": "s07-11",
+     "text": "사과가 우리 손에 오기까지 거치는 길도 깁니다.",
+     "vi": "Con đường để quả táo đến tay ta cũng dài.",
+     "facts": []
+    },
+    {
+     "id": "s07-12",
+     "text": "농가에서 공판장, 도매시장, 마트를 거쳐 장바구니까지요.",
+     "vi": "Từ nhà vườn qua chợ đầu mối địa phương, chợ sỉ, siêu thị rồi mới vào giỏ hàng.",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s07-13",
+     "text": "2022년 조사로는 농가에서 1kg에 2,200원이던 사과가",
+     "tts": "이천이십이 년 조사로는 농가에서 일 킬로그램에 이천이백 원이던 사과가",
+     "vi": "Theo khảo sát năm 2022, táo nhà vườn bán 2.200 won/kg",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s07-14",
+     "text": "우리 손에 올 땐 6,000원이었습니다.",
+     "tts": "우리 손에 올 땐 육천 원이었습니다.",
+     "vi": "đến tay người mua thành 6.000 won.",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s07-15",
+     "text": "약 2.7배가 되는 셈이에요.",
+     "tts": "약 이 점 칠 배가 되는 셈이에요.",
+     "vi": "Tức gấp khoảng 2,7 lần.",
+     "facts": [
+      "f46"
+     ]
+    },
+    {
+     "id": "s07-16",
+     "text": "사과 유통비용은 값의 52.3%로,",
+     "tts": "사과 유통비용은 값의 오십이 점 삼 퍼센트로,",
+     "vi": "Chi phí lưu thông táo chiếm 52,3% giá,",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s07-17",
+     "text": "농산물 평균 49.2%보다 높습니다.",
+     "tts": "농산물 평균 사십구 점 이 퍼센트보다 높습니다.",
+     "vi": "cao hơn mức trung bình nông sản 49,2%.",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s07-18",
+     "text": "단계별로는 도매 단계가 26.7%로 가장 컸고요.",
+     "tts": "단계별로는 도매 단계가 이십육 점 칠 퍼센트로 가장 컸고요.",
+     "vi": "Theo từng khâu, khâu bán sỉ lớn nhất với 26,7%.",
+     "facts": [
+      "f36"
+     ]
+    },
+    {
+     "id": "s07-19",
+     "text": "한 경매장에선 농민이 낙찰가의 8%가량을 이용료로 냈어요.",
+     "tts": "한 경매장에선 농민이 낙찰가의 팔 퍼센트가량을 이용료로 냈어요.",
+     "vi": "Ở một sàn đấu giá, nông dân trả khoảng 8% giá trúng thầu làm phí sử dụng chợ.",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s07-20",
+     "text": "이 숫자만 보면 '중간에서 다 떼어 간다' 싶으시죠.",
+     "vi": "Chỉ nhìn số này, chắc quý vị nghĩ 'khâu trung gian ăn hết'.",
+     "facts": []
+    },
+    {
+     "id": "s07-21",
+     "text": "이 비용엔 포장, 운반, 임대료도 들어 있고, 절반쯤은 상인들의 이윤입니다.",
+     "vi": "Chi phí này có cả đóng gói, vận chuyển, tiền thuê mặt bằng, và khoảng một nửa là lợi nhuận của thương lái.",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s07-22",
+     "text": "유통을 금사과의 범인이라고 단정하긴 어렵다는 얘기죠.",
+     "vi": "Nên khó kết luận khâu lưu thông là thủ phạm của 'táo vàng'.",
+     "facts": []
+    },
+    {
+     "id": "s07-23",
+     "text": "다만 길이 길고 설 앞에 몰리니, 때깔값이 붙기 쉬운 구조인 건 맞습니다.",
+     "vi": "Có điều, đường dài lại dồn vào trước Tết, nên đúng là cấu trúc dễ cộng 'tiền mã ngoài'.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "twist",
+   "chapter": "올해는 왜 내려왔나",
+   "lines": [
+    {
+     "id": "s08-01",
+     "text": "그런데 여기서 이야기가 뒤집힙니다.",
+     "vi": "Nhưng đến đây câu chuyện đảo chiều.",
+     "facts": []
+    },
+    {
+     "id": "s08-02",
+     "text": "올해는 사과값이 드디어 내려오고 있어요.",
+     "vi": "Năm nay giá táo cuối cùng cũng đang xuống.",
+     "facts": []
+    },
+    {
+     "id": "s08-03",
+     "text": "11월 3일, 후지 사과 10알 평균값은 2만 1,571원이었습니다.",
+     "tts": "십일월 삼 일, 후지 사과 열 알 평균값은 이만 천오백칠십일 원이었습니다.",
+     "vi": "Ngày 3/11, giá trung bình 10 quả Fuji là 21.571 won.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s08-04",
+     "text": "1년 전보다 21% 싸졌어요.",
+     "tts": "일 년 전보다 이십일 퍼센트 싸졌어요.",
+     "vi": "Rẻ hơn năm trước 21%.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s08-05",
+     "text": "한 알에 약 2,157원꼴이죠.",
+     "tts": "한 알에 약 이천백오십칠 원꼴이죠.",
+     "vi": "Khoảng 2.157 won một quả.",
+     "facts": [
+      "f14"
+     ]
+    },
+    {
+     "id": "s08-06",
+     "text": "금사과 꼭대기 때 한 알 3,460원과 비교하면 한결 가볍습니다.",
+     "tts": "금사과 꼭대기 때 한 알 삼천사백육십 원과 비교하면 한결 가볍습니다.",
+     "vi": "So với đỉnh 'táo vàng' 3.460 won một quả thì nhẹ hơn hẳn.",
+     "facts": [
+      "f09"
+     ]
+    },
+    {
+     "id": "s08-07",
+     "text": "추석 앞 홍로 사과도 평년보다 18.6% 쌌고요.",
+     "tts": "추석 앞 홍로 사과도 평년보다 십팔 점 육 퍼센트 쌌고요.",
+     "vi": "Táo Hongro trước Chuseok cũng rẻ hơn bình niên 18,6%.",
+     "facts": [
+      "f15"
+     ]
+    },
+    {
+     "id": "s08-08",
+     "text": "이달 후지 도매값은 10kg에 5만 5천 원으로 예상됩니다.",
+     "tts": "이달 후지 도매값은 십 킬로그램에 오만 오천 원으로 예상됩니다.",
+     "vi": "Giá sỉ Fuji tháng này dự báo 55.000 won/10kg.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s08-09",
+     "text": "작년 12월 8만 3,300원보다 약 34% 낮은 값이에요.",
+     "tts": "작년 십이월 팔만 삼천삼백 원보다 약 삼십사 퍼센트 낮은 값이에요.",
+     "vi": "Thấp hơn khoảng 34% so với 83.300 won tháng 12 năm ngoái.",
+     "facts": [
+      "f11",
+      "f12"
+     ]
+    },
+    {
+     "id": "s08-10",
+     "text": "왜 내려왔을까요? 답은 간단합니다.",
+     "vi": "Vì sao lại xuống? Câu trả lời đơn giản.",
+     "facts": []
+    },
+    {
+     "id": "s08-11",
+     "text": "올해 사과가 많이 났거든요.",
+     "vi": "Vì năm nay táo được mùa.",
+     "facts": []
+    },
+    {
+     "id": "s08-12",
+     "text": "올해 사과는 50만 2천 톤으로, 작년보다 12.1% 더 날 걸로 추산됩니다.",
+     "tts": "올해 사과는 오십만 이천 톤으로, 작년보다 십이 점 일 퍼센트 더 날 걸로 추산됩니다.",
+     "vi": "Sản lượng táo năm nay ước 502 nghìn tấn, tăng 12,1% so với năm ngoái.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s08-13",
+     "text": "사과밭이 4.9% 늘고, 병도 덜 돌았어요.",
+     "tts": "사과밭이 사 점 구 퍼센트 늘고, 병도 덜 돌았어요.",
+     "vi": "Diện tích tăng 4,9%, bệnh cũng ít hơn.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s08-14",
+     "text": "그러니까 올해 값이 내린 건 하늘이 도운 덕분이 큽니다.",
+     "vi": "Tức là năm nay giá xuống phần lớn nhờ trời giúp.",
+     "facts": []
+    },
+    {
+     "id": "s08-15",
+     "text": "때깔값을 만든 구조는 그대로예요.",
+     "vi": "Cấu trúc tạo ra 'tiền mã ngoài' vẫn còn nguyên.",
+     "facts": []
+    },
+    {
+     "id": "s08-16",
+     "text": "더위, 막힌 수입, 설 앞 쏠림까지요.",
+     "vi": "Nắng nóng, cửa nhập khẩu bị đóng, và việc dồn hàng trước Tết.",
+     "facts": []
+    },
+    {
+     "id": "s08-17",
+     "text": "날씨가 한 번 틀어지면 언제든 다시 금사과가 될 수 있다는 뜻입니다.",
+     "vi": "Nghĩa là chỉ cần thời tiết trái một lần, táo lại có thể thành 'táo vàng' bất cứ lúc nào.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "fair",
+   "chapter": "공정하게 짚을 것들",
+   "lines": [
+    {
+     "id": "s09-01",
+     "text": "한쪽 얘기만 하면 안 되니, 공정하게 짚을 게 있습니다.",
+     "vi": "Không thể chỉ nói một phía, nên có vài điều cần nói cho công bằng.",
+     "facts": []
+    },
+    {
+     "id": "s09-02",
+     "text": "먼저, '농가 보호하려고 수입을 막는 것 아니냐'는 말씀.",
+     "vi": "Trước tiên là ý kiến 'có phải chặn nhập khẩu để bảo vệ nông dân không'.",
+     "facts": []
+    },
+    {
+     "id": "s09-03",
+     "text": "생사과가 안 들어오는 건 맞습니다.",
+     "vi": "Đúng là táo tươi không vào được.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s09-04",
+     "text": "다만 막혀 있는 곳은 관세가 아니라 검역 절차예요.",
+     "vi": "Chỉ có điều chỗ bị chặn không phải thuế mà là thủ tục kiểm dịch.",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s09-05",
+     "text": "문을 열지 말지는 병해충 위험과 사과값을 함께 따져 볼 일입니다.",
+     "vi": "Có mở cửa hay không là chuyện phải cân cả rủi ro sâu bệnh lẫn giá táo.",
+     "facts": []
+    },
+    {
+     "id": "s09-06",
+     "text": "다음, '냉동창고 가진 중간 상인들이 사재기한다'는 말씀.",
+     "vi": "Tiếp theo là ý kiến 'thương lái có kho lạnh găm hàng'.",
+     "facts": []
+    },
+    {
+     "id": "s09-07",
+     "text": "저장고에서 값을 기다리는 일이 있는 건 사실이에요.",
+     "vi": "Việc giữ hàng trong kho chờ giá là có thật.",
+     "facts": [
+      "f52"
+     ]
+    },
+    {
+     "id": "s09-08",
+     "text": "도매 단계 비용이 가장 큰 것도 맞고요.",
+     "vi": "Chi phí khâu bán sỉ lớn nhất cũng đúng.",
+     "facts": [
+      "f36"
+     ]
+    },
+    {
+     "id": "s09-09",
+     "text": "하지만 금사과의 출발점은 2023년 30% 흉년이었습니다.",
+     "tts": "하지만 금사과의 출발점은 이천이십삼 년 삼십 퍼센트 흉년이었습니다.",
+     "vi": "Nhưng điểm khởi đầu của 'táo vàng' là vụ mất mùa 30% năm 2023.",
+     "facts": [
+      "f07"
+     ]
+    },
+    {
+     "id": "s09-10",
+     "text": "또 하나, '미국에선 한국 사과가 더 싸다'는 사진, 기억하시죠.",
+     "vi": "Một chuyện nữa: quý vị còn nhớ bức ảnh 'ở Mỹ táo Hàn còn rẻ hơn' chứ.",
+     "facts": []
+    },
+    {
+     "id": "s09-11",
+     "text": "충주 사과가 미국에서 한 알 1.29달러에 팔려",
+     "tts": "충주 사과가 미국에서 한 알 일 점 이구 달러에 팔려",
+     "vi": "Táo Chungju bán ở Mỹ 1,29 USD một quả,",
+     "facts": [
+      "f49"
+     ]
+    },
+    {
+     "id": "s09-12",
+     "text": "많은 분이 속상해하셨습니다.",
+     "vi": "khiến nhiều người bực bội.",
+     "facts": [
+      "f49"
+     ]
+    },
+    {
+     "id": "s09-13",
+     "text": "그 사과는 값이 뛰기 전에 맺은 수출 계약대로 나간 사과였어요.",
+     "vi": "Lô táo đó được xuất theo hợp đồng ký trước khi giá tăng.",
+     "facts": [
+      "f49"
+     ]
+    },
+    {
+     "id": "s09-14",
+     "text": "양도 한 해 몇 톤뿐이었고, 미국 현지 사과값에 맞춰 팔았다는 게 충주시 설명입니다.",
+     "vi": "Lượng cũng chỉ vài tấn mỗi năm, và theo giải thích của thành phố Chungju thì táo được bán theo giá táo tại Mỹ.",
+     "facts": [
+      "f49"
+     ]
+    },
+    {
+     "id": "s09-15",
+     "text": "다만 넘베오라는 사이트 기준으로는,",
+     "vi": "Có điều, theo trang Numbeo,",
+     "facts": [
+      "f48"
+     ]
+    },
+    {
+     "id": "s09-16",
+     "text": "그해 봄 한국 사과가 1kg 6.82달러로 조사 국가 중 가장 비쌌다고 해요.",
+     "tts": "그해 봄 한국 사과가 일 킬로그램 육 점 팔이 달러로 조사 국가 중 가장 비쌌다고 해요.",
+     "vi": "mùa xuân năm đó táo Hàn 6,82 USD/kg, đắt nhất trong các nước được khảo sát.",
+     "facts": [
+      "f48"
+     ]
+    },
+    {
+     "id": "s09-17",
+     "text": "사람들이 직접 올린 값이라 참고만 하시면 됩니다.",
+     "vi": "Đó là giá do người dùng tự nhập, chỉ nên tham khảo.",
+     "facts": [
+      "f48"
+     ]
+    },
+    {
+     "id": "s09-18",
+     "text": "그리고 '금사과로 농민들이 떼돈 번다'는 말씀.",
+     "vi": "Và ý kiến 'nông dân phất lên nhờ táo vàng'.",
+     "facts": []
+    },
+    {
+     "id": "s09-19",
+     "text": "51만 원짜리 상자는 아주 드문 선물용이었습니다.",
+     "tts": "오십일만 원짜리 상자는 아주 드문 선물용이었습니다.",
+     "vi": "Thùng 510.000 won là hàng quà biếu cực hiếm.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s09-20",
+     "text": "농가 비용도 크게 늘었어요.",
+     "vi": "Chi phí của nhà vườn cũng tăng mạnh.",
+     "facts": []
+    },
+    {
+     "id": "s09-21",
+     "text": "서리를 막는 열풍기 한 대가 750만 원,",
+     "tts": "서리를 막는 열풍기 한 대가 칠백오십만 원,",
+     "vi": "Một máy quạt gió nóng chống sương giá giá 7,5 triệu won,",
+     "facts": [
+      "f54"
+     ]
+    },
+    {
+     "id": "s09-22",
+     "text": "한 과수원에서 8대를 돌리면 기계값만 6천만 원입니다.",
+     "tts": "한 과수원에서 여덟 대를 돌리면 기계값만 육천만 원입니다.",
+     "vi": "một vườn chạy 8 máy thì riêng tiền máy đã 60 triệu won.",
+     "facts": [
+      "f55"
+     ]
+    },
+    {
+     "id": "s09-23",
+     "text": "올해 기름값 부담도 30% 넘게 늘었다고 하고요.",
+     "tts": "올해 기름값 부담도 삼십 퍼센트 넘게 늘었다고 하고요.",
+     "vi": "Năm nay gánh nặng tiền dầu cũng tăng hơn 30%.",
+     "facts": [
+      "f56"
+     ]
+    },
+    {
+     "id": "s09-24",
+     "text": "한 사과 생산자 단체 관계자는 이렇게 말합니다.",
+     "vi": "Một người của hiệp hội người trồng táo nói thế này.",
+     "facts": []
+    },
+    {
+     "id": "s09-25",
+     "text": "\"4~5년 전엔 상 등급 한 상자에 3만~4만 원 받을 때도 있었다.\"",
+     "tts": "사오 년 전엔 상 등급 한 상자에 삼만에서 사만 원 받을 때도 있었다.",
+     "vi": "\"4-5 năm trước có lúc thùng hạng thượng chỉ được 30-40 nghìn won.\"",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s09-26",
+     "text": "\"이제야 겨우 인건비를 건진다\"고요.",
+     "vi": "\"Giờ mới vừa đủ tiền công.\"",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s09-27",
+     "text": "마지막으로, '명절 할인 쿠폰 뿌려도 그대로'라는 말씀.",
+     "vi": "Cuối cùng là ý kiến 'phát phiếu giảm giá dịp lễ mà giá vẫn y nguyên'.",
+     "facts": []
+    },
+    {
+     "id": "s09-28",
+     "text": "국책연구원도 잠깐 하는 할인 정책엔 한계가 있다고 봅니다.",
+     "vi": "Viện nghiên cứu nhà nước cũng cho rằng chính sách giảm giá tạm thời có giới hạn.",
+     "facts": [
+      "f50"
+     ]
+    },
+    {
+     "id": "s09-29",
+     "text": "2020년부터 2025년까지 과일 물가는 해마다 평균 8.3% 올랐거든요.",
+     "tts": "이천이십 년부터 이천이십오 년까지 과일 물가는 해마다 평균 팔 점 삼 퍼센트 올랐거든요.",
+     "vi": "Từ 2020 đến 2025, giá trái cây tăng bình quân 8,3% mỗi năm.",
+     "facts": [
+      "f50"
+     ]
+    },
+    {
+     "id": "s09-30",
+     "text": "정부도 계약재배 물량을 3만 8천 톤에서",
+     "tts": "정부도 계약재배 물량을 삼만 팔천 톤에서",
+     "vi": "Chính phủ cũng nâng lượng canh tác theo hợp đồng từ 38 nghìn tấn",
+     "facts": [
+      "f58"
+     ]
+    },
+    {
+     "id": "s09-31",
+     "text": "올해 4만 3천 톤으로 늘리기로 했습니다.",
+     "tts": "올해 사만 삼천 톤으로 늘리기로 했습니다.",
+     "vi": "lên 43 nghìn tấn trong năm nay.",
+     "facts": [
+      "f58"
+     ]
+    },
+    {
+     "id": "s09-32",
+     "text": "누구 한 사람의 잘못이라기보다, 여러 사정이 겹친 결과입니다.",
+     "vi": "Đó không phải lỗi của riêng ai, mà là kết quả của nhiều hoàn cảnh chồng lên nhau.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "worry",
+   "chapter": "남은 걱정",
+   "lines": [
+    {
+     "id": "s10-01",
+     "text": "그럼 남은 걱정은 무엇일까요?",
+     "vi": "Vậy điều còn đáng lo là gì?",
+     "facts": []
+    },
+    {
+     "id": "s10-02",
+     "text": "첫 번째는 날씨입니다.",
+     "vi": "Thứ nhất là thời tiết.",
+     "facts": []
+    },
+    {
+     "id": "s10-03",
+     "text": "올겨울 비가 잦아 볕이 모자라면,",
+     "vi": "Nếu mùa đông này mưa nhiều, thiếu nắng,",
+     "facts": [
+      "f60"
+     ]
+    },
+    {
+     "id": "s10-04",
+     "text": "내년 봄 농산물 값이 다시 뛸 수 있다는 경고가 나왔어요.",
+     "vi": "thì đã có cảnh báo giá nông sản mùa xuân năm sau có thể tăng vọt trở lại.",
+     "facts": [
+      "f60"
+     ]
+    },
+    {
+     "id": "s10-05",
+     "text": "사과는 이미 땄지만, 2023년처럼 내년 봄 꽃 필 무렵 날씨가 고비입니다.",
+     "vi": "Táo năm nay đã hái xong, nhưng như năm 2023, thời tiết lúc hoa nở mùa xuân năm sau mới là cửa ải.",
+     "facts": [
+      "f60",
+      "f07"
+     ],
+     "tts": "사과는 이미 땄지만, 이천이십삼 년처럼 내년 봄 꽃 필 무렵 날씨가 고비입니다."
+    },
+    {
+     "id": "s10-06",
+     "text": "두 번째는 먼 앞날입니다.",
+     "vi": "Thứ hai là chuyện xa hơn.",
+     "facts": []
+    },
+    {
+     "id": "s10-07",
+     "text": "2035년엔 사과밭이 3만 1,700헥타르로 줄고,",
+     "tts": "이천삼십오 년엔 사과밭이 삼만 천칠백 헥타르로 줄고,",
+     "vi": "Năm 2035 diện tích táo sẽ giảm còn 31.700 ha,",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s10-08",
+     "text": "수확도 41만 4천 톤 안팎으로 줄 거라는 전망이 있습니다.",
+     "tts": "수확도 사십일만 사천 톤 안팎으로 줄 거라는 전망이 있습니다.",
+     "vi": "sản lượng giảm còn khoảng 414 nghìn tấn, theo dự báo.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s10-09",
+     "text": "기후로 따진 사과 재배 적지는 2050년이면",
+     "tts": "기후로 따진 사과 재배 적지는 이천오십 년이면",
+     "vi": "Theo dự báo, đất hợp khí hậu để trồng táo đến năm 2050",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s10-10",
+     "text": "지금의 넷에 하나 남짓으로 줄어든다는 전망도 있고요.",
+     "vi": "chỉ còn hơn một phần tư so với hiện nay.",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s10-11",
+     "text": "이게 왜 우리 일이냐면요,",
+     "vi": "Vì sao đây là chuyện của chúng ta?",
+     "facts": []
+    },
+    {
+     "id": "s10-12",
+     "text": "제사상 사과가 해마다 날씨 운에 맡겨진다는 얘기니까요.",
+     "vi": "Vì táo trên mâm cúng mỗi năm sẽ phải trông vào vận may thời tiết.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "tips",
+   "chapter": "이번 설 사과 사는 법",
+   "lines": [
+    {
+     "id": "s11-01",
+     "text": "그럼 이번 설, 사과 사실 때 해 볼 세 가지입니다.",
+     "vi": "Vậy Tết này, khi mua táo hãy thử ba điều sau.",
+     "facts": []
+    },
+    {
+     "id": "s11-02",
+     "text": "하나, 설 바로 앞보다 12월에 미리 사 두세요.",
+     "tts": "하나, 설 바로 앞보다 십이월에 미리 사 두세요.",
+     "vi": "Một, hãy mua sẵn vào tháng 12 thay vì sát Tết.",
+     "facts": [
+      "f52"
+     ]
+    },
+    {
+     "id": "s11-03",
+     "text": "농가들도 12월 초중순엔 값이 덜 좋다고 말합니다.",
+     "tts": "농가들도 십이월 초중순엔 값이 덜 좋다고 말합니다.",
+     "vi": "Chính nhà vườn cũng nói đầu và giữa tháng 12 giá kém hơn.",
+     "facts": [
+      "f52"
+     ]
+    },
+    {
+     "id": "s11-04",
+     "text": "올해는 이달 도매값도 작년보다 한참 낮을 전망이고요.",
+     "vi": "Năm nay giá sỉ tháng này cũng dự báo thấp hơn hẳn năm ngoái.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s11-05",
+     "text": "사과는 봉지에 싸서 김치냉장고에 넣어 두시면 됩니다.",
+     "vi": "Táo thì bọc túi rồi cất vào tủ lạnh kimchi là được.",
+     "facts": []
+    },
+    {
+     "id": "s11-06",
+     "text": "둘, 크기를 한 단계 낮춰 보세요.",
+     "vi": "Hai, hãy thử hạ kích cỡ xuống một bậc.",
+     "facts": []
+    },
+    {
+     "id": "s11-07",
+     "text": "같은 날 같은 경매장에서도 '상'은 8만 원대, '보'는 3만 원대였죠.",
+     "tts": "같은 날 같은 경매장에서도 상은 팔만 원대, 보는 삼만 원대였죠.",
+     "vi": "Cùng ngày cùng sàn đấu giá, hạng 'thượng' 8x nghìn won, hạng 'thường' 3x nghìn won.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s11-08",
+     "text": "크기와 빛깔이 조금 덜할 뿐, 때깔값이 빠진 값입니다.",
+     "vi": "Chỉ kém chút về cỡ và màu, là giá đã bỏ 'tiền mã ngoài'.",
+     "facts": []
+    },
+    {
+     "id": "s11-09",
+     "text": "제사상엔 좋은 것 몇 알만, 집에서 드실 건 작은 걸로 나눠 사세요.",
+     "vi": "Mâm cúng thì vài quả đẹp, còn để nhà ăn thì mua quả nhỏ.",
+     "facts": []
+    },
+    {
+     "id": "s11-10",
+     "text": "셋, 노란 사과에도 눈길을 주세요.",
+     "vi": "Ba, hãy để mắt đến cả táo vàng.",
+     "facts": []
+    },
+    {
+     "id": "s11-11",
+     "text": "모두가 빨간 사과만 찾을수록 때깔값은 오릅니다.",
+     "vi": "Càng nhiều người chỉ tìm táo đỏ, 'tiền mã ngoài' càng tăng.",
+     "facts": []
+    },
+    {
+     "id": "s11-12",
+     "text": "조사에선 노란 사과가 맛과 값에서 만족도가 더 높게 나왔어요.",
+     "vi": "Khảo sát cho thấy táo vàng được hài lòng hơn về vị và giá.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s11-13",
+     "text": "그리고 댁에서 해 보실 셈법이 하나 있습니다.",
+     "vi": "Và có một phép tính quý vị có thể tự làm ở nhà.",
+     "facts": []
+    },
+    {
+     "id": "s11-14",
+     "text": "11월 초 후지 10알 평균값은 2만 1,571원이었어요.",
+     "tts": "십일월 초 후지 열 알 평균값은 이만 천오백칠십일 원이었어요.",
+     "vi": "Đầu tháng 11, giá trung bình 10 quả Fuji là 21.571 won.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s11-15",
+     "text": "한 알에 약 2,157원꼴입니다.",
+     "tts": "한 알에 약 이천백오십칠 원꼴입니다.",
+     "vi": "Tức khoảng 2.157 won một quả.",
+     "facts": [
+      "f14"
+     ]
+    },
+    {
+     "id": "s11-16",
+     "text": "영수증 값을 알 수로 나눠 보세요.",
+     "vi": "Hãy lấy số tiền trên hóa đơn chia cho số quả.",
+     "facts": []
+    },
+    {
+     "id": "s11-17",
+     "text": "이보다 훨씬 비싸다면, 그만큼 때깔값을 내고 계신 겁니다.",
+     "vi": "Nếu đắt hơn nhiều, đó là phần 'tiền mã ngoài' quý vị đang trả.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "kind": "ending",
+   "chapter": "다시, 옥자 할머니의 사과",
+   "lines": [
+    {
+     "id": "s12-01",
+     "text": "다시 옥자 할머니 이야기로 돌아가 볼까요.",
+     "vi": "Hãy quay lại câu chuyện của bà Ok-ja.",
+     "facts": []
+    },
+    {
+     "id": "s12-02",
+     "text": "할머니는 설을 한참 앞두고 시장에 나갔습니다.",
+     "vi": "Bà ra chợ từ lâu trước Tết.",
+     "facts": []
+    },
+    {
+     "id": "s12-03",
+     "text": "제사상에 올릴 크고 빨간 사과는 다섯 알만 골랐어요.",
+     "vi": "Táo to, đỏ để cúng, bà chỉ chọn năm quả.",
+     "facts": []
+    },
+    {
+     "id": "s12-04",
+     "text": "손주들 먹을 건 조금 작은 사과 한 봉지, 그리고 노란 사과 몇 알.",
+     "vi": "Cho các cháu ăn thì một túi táo nhỏ hơn, thêm vài quả táo vàng.",
+     "facts": []
+    },
+    {
+     "id": "s12-05",
+     "text": "영수증을 보고 알 수로 나눠 보니, 생각보다 가벼웠대요.",
+     "vi": "Nhìn hóa đơn, chia theo số quả, thấy nhẹ hơn bà tưởng.",
+     "facts": []
+    },
+    {
+     "id": "s12-06",
+     "text": "왕겨 궤짝 대신 신문지에 싸서 김치냉장고에 넣었답니다.",
+     "vi": "Thay vì thùng trấu, bà gói giấy báo rồi cất vào tủ lạnh kimchi.",
+     "facts": []
+    },
+    {
+     "id": "s12-07",
+     "text": "할머니가 웃으며 말씀하셨대요.",
+     "vi": "Bà cười nói:",
+     "facts": []
+    },
+    {
+     "id": "s12-08",
+     "text": "\"올해는 사과를 제사상에만 올리진 않겠네.\"",
+     "vi": "\"Năm nay táo không chỉ để cúng nữa rồi.\"",
+     "facts": []
+    },
+    {
+     "id": "s12-09",
+     "text": "사과는 돌아왔고, 올해는 값도 조금 내려왔습니다.",
+     "vi": "Táo đã quay lại, năm nay giá cũng xuống một chút.",
+     "facts": []
+    },
+    {
+     "id": "s12-10",
+     "text": "하지만 그건 하늘이 도운 덕분이 큽니다.",
+     "vi": "Nhưng phần lớn là nhờ trời giúp.",
+     "facts": []
+    },
+    {
+     "id": "s12-11",
+     "text": "때깔값을 만든 더위와 막힌 수입, 설 앞 쏠림은 그대로예요.",
+     "vi": "Nắng nóng, cửa nhập khẩu đóng, dồn hàng trước Tết - những thứ tạo ra 'tiền mã ngoài' vẫn còn.",
+     "facts": []
+    },
+    {
+     "id": "s12-12",
+     "text": "그러니 고르는 눈을 조금 바꾸는 것, 그게 우리가 할 수 있는 일입니다.",
+     "vi": "Vì thế đổi cách chọn một chút - đó là điều chúng ta có thể làm.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "kind": "cta",
+   "chapter": "여러분의 선택은",
+   "lines": [
+    {
+     "id": "s13-01",
+     "text": "마지막으로 여러분께 여쭤보겠습니다.",
+     "vi": "Cuối cùng xin hỏi quý vị.",
+     "facts": []
+    },
+    {
+     "id": "s13-02",
+     "text": "사과, 여러분은 어떻게 고르세요?",
+     "vi": "Táo, quý vị chọn thế nào?",
+     "facts": []
+    },
+    {
+     "id": "s13-03",
+     "text": "A, 비싸도 크고 빨간 사과.",
+     "vi": "A, đắt cũng mua táo to, đỏ.",
+     "facts": []
+    },
+    {
+     "id": "s13-04",
+     "text": "B, 작거나 노란 사과로 알뜰하게.",
+     "vi": "B, mua táo nhỏ hoặc táo vàng cho tiết kiệm.",
+     "facts": []
+    },
+    {
+     "id": "s13-05",
+     "text": "댓글로 A 또는 B를 남겨 주세요.",
+     "vi": "Hãy để lại A hoặc B ở phần bình luận.",
+     "facts": []
+    },
+    {
+     "id": "s13-06",
+     "text": "오늘 이야기가 도움이 되셨다면 구독과 좋아요 부탁드립니다.",
+     "vi": "Nếu câu chuyện hôm nay có ích, xin hãy đăng ký và bấm thích.",
+     "facts": []
+    },
+    {
+     "id": "s13-07",
+     "text": "오늘도 끝까지 함께해 주셔서 고맙습니다.",
+     "vi": "Cảm ơn quý vị đã theo dõi đến cuối.",
+     "facts": []
+    },
+    {
+     "id": "s13-08",
+     "text": "다음 이야기에서 또 뵙겠습니다.",
+     "vi": "Hẹn gặp lại ở câu chuyện sau.",
+     "facts": []
+    }
+   ]
+  }
+ ],
+ "ab_question": {
+  "q": "사과, 여러분은 어떻게 고르세요?",
+  "a": "비싸도 크고 빨간 사과",
+  "b": "작거나 노란 사과로 알뜰하게"
+ }
+}

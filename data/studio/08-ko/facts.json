@@ -1,0 +1,1157 @@
+{
+  "paradox": {
+    "statement": "사과 생산은 평년 수준으로 돌아왔는데, 사과값은 2년 내내 금사과 때 그대로였습니다",
+    "confirmed": true,
+    "evidence": [
+      "f01",
+      "f02",
+      "f03",
+      "f04",
+      "f05"
+    ],
+    "note": "Nghịch lý đứng vững với chuỗi số KAMIS do KIFC tổng hợp: sản lượng 2024 (46 vạn tấn) và 2025 (44,8 vạn tấn) đã sát mức bình niên 46,6 vạn tấn, nhưng giá sỉ Fuji 10kg 2025 vẫn 86.687 won (≈ 2024: 87.878), gấp 1,86 lần 2022, và 1-10/2026 còn 91.879 won. CẢNH BÁO: vụ 2026 được mùa (+12,1%), giá đang xuống thật (dự báo tháng 12: 55.000 won so với 83.300 năm trước; bán lẻ Hongro dịp Chuseok rẻ hơn bình niên 18,6%). Kịch bản phải nói rõ: 'năm nay cuối cùng cũng xuống, nhưng chỉ nhờ trời; cấu trúc khiến giá kẹt thì vẫn còn'. Thước đo: giá năm 2020-2026 của KIFC là giá bán của 중도매인 Seoul (KAMIS), trung bình năm; còn dự báo tháng 12 của 농경연 là giá sỉ 가락 hạng 상품 theo tháng -> KHÔNG chia hai số này cho nhau."
+  },
+  "angle_note": "Kể quanh một thùng táo Fuji 10kg và quả táo trên bàn thờ/quà Tết: người 60+ đã thấy giá 'tạm thời' kéo dài 2 năm dù mùa màng đã hồi, giờ năm nay giá mới xuống - video giải thích vì sao nó kẹt (táo to đẹp hiếm đi vì khí hậu, không nhập khẩu được, chuỗi đấu giá - kho lạnh), vì sao năm nay xuống, và dặn cách mua táo Tết khôn ngoan (tháng 12 thay vì sát Tết, táo vừa/nhỏ, táo vàng).",
+  "topic_fit": {
+    "scores": {
+      "T1": 1,
+      "T2": 2,
+      "T3": 1,
+      "T4": 1,
+      "T5": 1,
+      "T6": 1,
+      "T7": 1
+    },
+    "angle": "Một vật: thùng táo Fuji 10kg / 10 quả táo ở chợ. Nghịch lý < 25 chữ: '사과는 돌아왔는데 값은 안 돌아왔다'. Khung người mua tỉnh táo: bạn nghĩ 'giá cao vì mất mùa' là đúng một nửa; nửa còn lại là chỉ táo to đẹp mới đắt, không có táo nhập để bù, và giá đấu giá làm giá chuẩn. Năm nay giá xuống nhờ được mùa - biết lúc nào, loại nào nên mua. Bỏ khung 'đại 구 사과 몰락' làm trục chính (diện tích 2026 lại tăng 4,9% nên 'vườn táo bị chặt' không còn đúng cho năm nay), chỉ dùng Daegu → Gangwon làm ký ức ở đoạn nguyên nhân khí hậu.",
+    "verdict_quote": "사과는 제사상에만 올려요",
+    "why": "Không có điểm 0. T4 bị channel scan chấm 0 ('chưa có nghịch lý') - nay đã có nghịch lý có số: sản lượng về bình niên mà giá 2025 vẫn gấp 1,86 lần 2022. T6=1: kênh mẫu không có video táo trong 60 ngày theo channel scan (chỉ ghi chú 'táo vàng đã cũ từ 2024'). Tổng 8/8."
+  },
+  "facts": [
+    {
+      "id": "f01",
+      "claim": "2025년 사과 생산량은 448천 톤으로 전년보다 2.6% 줄었다",
+      "claim_vi": "Sản lượng táo 2025 là 448 nghìn tấn, giảm 2,6% so với năm trước",
+      "value": "448",
+      "unit": "천 톤",
+      "as_of": "2025",
+      "source": {
+        "outlet": "농림축산식품부",
+        "title": "2025년산 사과‧배 총 생산량 전년 대비 1.1% 소폭 증가",
+        "url": "https://www.mafra.go.kr/bbs/home/792/576278/artclView.do",
+        "published": "2025-12-24",
+        "quote": "사과 생산량은 전년 대비 2.6% 감소한 448천 톤으로 나타났다."
+      },
+      "confidence": "high",
+      "note": "국가데이터처 생산량조사 (확정치)."
+    },
+    {
+      "id": "f02",
+      "claim": "사과 평년 생산량은 46만 6천 톤이다",
+      "claim_vi": "Sản lượng táo bình niên là 466 nghìn tấn",
+      "value": "46만 6천",
+      "unit": "톤",
+      "as_of": "2025",
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석 — 작황·가격·재배지 북상",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09",
+        "quote": "평년 생산량은 46만 6천 톤입니다."
+      },
+      "confidence": "high",
+      "note": "평년 = 최고·최저 뺀 5년 평균 (KREI 농업전망 2026 재인용). 448천 톤은 평년보다 약 4% 적을 뿐."
+    },
+    {
+      "id": "f03",
+      "claim": "후지 10kg 도매가격은 2022년 4만 6,539원에서 2024년 8만 7,878원으로 올랐다",
+      "claim_vi": "Giá sỉ Fuji 10kg tăng từ 46.539 won (2022) lên 87.878 won (2024)",
+      "value": "8만 7,878",
+      "unit": "원/10kg",
+      "as_of": "2024",
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석 — 작황·가격·재배지 북상",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09",
+        "quote": "2023년 흉작 뒤 도매가격이 한 단계 올라섰습니다.후지 10kg 2022년 4만 6,539원 → 2024년 8만 7,878원"
+      },
+      "confidence": "high",
+      "note": "연평균, 후지 상품 10kg 서울 중도매인 판매가격 (aT KAMIS). 도매."
+    },
+    {
+      "id": "f04",
+      "claim": "생산이 평년 수준에 가까워진 2025년에도 후지 도매가격은 8만 6,687원, 2026년 1~10월은 9만 1,879원이었다",
+      "claim_vi": "Dù sản lượng 2025 gần bình niên, giá sỉ Fuji 2025 vẫn 86.687 won, 1-10/2026 là 91.879 won (10kg)",
+      "value": "8만 6,687",
+      "unit": "원/10kg",
+      "as_of": "2025",
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석 — 작황·가격·재배지 북상",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09",
+        "quote": "2023년 흉작 이후 2024년 8만 7,878원으로 올랐고, 생산이 평년 수준에 가까워진 2025년 8만 6,687원, 2026년 1~10월 9만 1,879원으로 높은 수준이 이어졌습니다."
+      },
+      "confidence": "high",
+      "note": "Cùng thước đo với f03. 2026 1~10월 phần lớn là táo vụ 2025 trong kho."
+    },
+    {
+      "id": "f05",
+      "claim": "2025년 후지 도매가격은 2022년의 약 1.86배다",
+      "claim_vi": "Giá sỉ Fuji 2025 gấp ~1,86 lần 2022",
+      "value": "1.86",
+      "unit": "배",
+      "as_of": "2025",
+      "derived": {
+        "from": [
+          "f03",
+          "f04"
+        ],
+        "calc": "86687/46539"
+      },
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09"
+      },
+      "confidence": "high",
+      "note": "'두 배 가까이' là cách nói an toàn."
+    },
+    {
+      "id": "f06",
+      "claim": "2024년 후지 도매가격은 2022년의 약 1.89배다",
+      "claim_vi": "Giá sỉ Fuji 2024 gấp ~1,89 lần 2022",
+      "value": "1.89",
+      "unit": "배",
+      "as_of": "2024",
+      "derived": {
+        "from": [
+          "f03"
+        ],
+        "calc": "87878/46539"
+      },
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f07",
+      "claim": "사과 생산량은 2022년 56만 6천 톤에서 2023년 39만 4천 톤으로 30% 줄었다",
+      "claim_vi": "Sản lượng táo giảm 30%: 566 nghìn tấn (2022) → 394 nghìn tấn (2023)",
+      "value": "39만 4천",
+      "unit": "톤",
+      "as_of": "2023",
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석 — 작황·가격·재배지 북상",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09",
+        "quote": "그런데 생산량은 2022년 56만 6천 톤에서 2023년 39만 4천 톤으로 30% 줄었습니다."
+      },
+      "confidence": "high",
+      "note": "Khởi điểm của 금사과: rét lúc ra hoa + mưa nhiều mùa hè 2023."
+    },
+    {
+      "id": "f08",
+      "claim": "2024년 3월 사과 10kg 도매가격이 사상 처음으로 9만 원을 넘었다",
+      "claim_vi": "3/2024 giá sỉ táo 10kg lần đầu vượt 90.000 won",
+      "value": "9만",
+      "unit": "원/10kg",
+      "as_of": "2024-03",
+      "source": {
+        "outlet": "YTN",
+        "title": "금사과 언제까지...\"햇사과 수확 전 가격 안정 어려워\"",
+        "url": "https://www.ytn.co.kr/_ln/0102_202403172302413486",
+        "published": "2024-03-17",
+        "quote": "사과 10kg 도매가격은 사상 처음으로 9만 원을 넘었습니다."
+      },
+      "confidence": "high",
+      "note": "Giá sỉ ngày, không phải trung bình năm."
+    },
+    {
+      "id": "f09",
+      "claim": "2024년 6월 13일 사과 10개 평균 소매가는 3만 4602원, 한 알에 3460원이었다",
+      "claim_vi": "13/6/2024 giá lẻ trung bình 10 quả táo là 34.602 won, 3.460 won/quả",
+      "value": "3만 4602",
+      "unit": "원/10개",
+      "as_of": "2024-06-13",
+      "source": {
+        "outlet": "서울신문(다음)",
+        "title": "‘금사과’는 도매법인 탓? 날씨 탓!… “법인·농민은 경제 공동체”",
+        "url": "https://v.daum.net/v/20250619050212161?f=p",
+        "published": "2025-06-19",
+        "quote": "소매가격이 정점을 찍었던 지난해 6월 13일엔 사과 10개 상(上)품 기준 평균 소매가는 3만 4602원(개당 3460원)이었다."
+      },
+      "confidence": "high",
+      "note": "Bán lẻ, đỉnh của đợt 금사과."
+    },
+    {
+      "id": "f10",
+      "claim": "올해 사과 생산량은 50만2천t으로 지난해보다 12.1% 늘 것으로 추산됐다",
+      "claim_vi": "Sản lượng táo năm nay ước 502 nghìn tấn, tăng 12,1%",
+      "value": "50만2천",
+      "unit": "t",
+      "as_of": "2026",
+      "source": {
+        "outlet": "연합뉴스",
+        "title": "올겨울 과일 가격 부담 낮아질 듯…잦은 비·일조량 부족은 변수",
+        "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1451342",
+        "published": "2026-12-09",
+        "quote": "올해 사과 생산량은 50만2천t으로 지난해보다 12.1% 증가할 것으로 추산됐다."
+      },
+      "confidence": "medium",
+      "note": "농경연 추정치 (확정치는 국가데이터처 12월 말 발표)."
+    },
+    {
+      "id": "f11",
+      "claim": "12월 사과(후지·상품) 도매가격은 10kg에 5만5천원으로 전년 8만3천300원보다 크게 낮을 전망이다",
+      "claim_vi": "Giá sỉ Fuji tháng 12 dự báo 55.000 won/10kg, thấp hơn nhiều so với 83.300 won năm trước",
+      "value": "5만5천",
+      "unit": "원/10kg",
+      "as_of": "2026-12",
+      "source": {
+        "outlet": "연합뉴스",
+        "title": "올겨울 과일 가격 부담 낮아질 듯…잦은 비·일조량 부족은 변수",
+        "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1451342",
+        "published": "2026-12-09",
+        "quote": "사과(후지·상품) 도매가격도 10㎏에 5만5천원으로 전년(8만3천300원)보다 크게 낮을 것으로 보인다."
+      },
+      "confidence": "medium",
+      "note": "Dự báo tháng, giá sỉ 가락 (상품). Không so với giá trung bình năm của KIFC (khác thước đo)."
+    },
+    {
+      "id": "f12",
+      "claim": "12월 후지 도매가격 전망은 작년보다 약 34% 낮다",
+      "claim_vi": "Dự báo giá sỉ tháng 12 thấp hơn năm trước ~34%",
+      "value": "34",
+      "unit": "%",
+      "as_of": "2026-12",
+      "derived": {
+        "from": [
+          "f11"
+        ],
+        "calc": "(83300-55000)/83300*100"
+      },
+      "source": {
+        "outlet": "연합뉴스",
+        "title": "올겨울 과일 가격 부담 낮아질 듯",
+        "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1451342",
+        "published": "2026-12-09"
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "f13",
+      "claim": "11월 3일 기준 후지 사과 10개 평균 소비자가격은 2만1천571원으로 1년 전보다 21.0% 낮았다",
+      "claim_vi": "Ngày 3/11, giá lẻ trung bình 10 quả Fuji là 21.571 won, thấp hơn năm trước 21,0%",
+      "value": "2만1천571",
+      "unit": "원/10개",
+      "as_of": "2026-11-03",
+      "source": {
+        "outlet": "SBS Biz",
+        "title": "연말 과일값 부담 덜 듯…사과·감귤 생산 늘어",
+        "url": "https://biz.sbs.co.kr/amp/article/20000344361",
+        "published": "2026-11-05",
+        "quote": "한국농수산식품유통공사(aT)에 따르면 지난 3일 기준 후지 사과 10개 평균 소비자가격은 2만1천571원으로 1년 전보다 21.0% 낮았습니다."
+      },
+      "confidence": "high",
+      "note": "Bán lẻ (aT KAMIS)."
+    },
+    {
+      "id": "f14",
+      "claim": "요즘 후지 사과 한 알 값은 평균 약 2157원이다",
+      "claim_vi": "Giá một quả Fuji hiện ~2.157 won",
+      "value": "2157",
+      "unit": "원/개",
+      "as_of": "2026-11",
+      "derived": {
+        "from": [
+          "f13"
+        ],
+        "calc": "21571/10"
+      },
+      "source": {
+        "outlet": "SBS Biz",
+        "title": "연말 과일값 부담 덜 듯",
+        "url": "https://biz.sbs.co.kr/amp/article/20000344361",
+        "published": "2026-11-05"
+      },
+      "confidence": "high",
+      "note": "So với đỉnh 3.460 won/quả (f09)."
+    },
+    {
+      "id": "f15",
+      "claim": "추석 앞 홍로 10개 소매가격은 2만2816원으로 평년 2만8015원보다 18.6% 쌌다",
+      "claim_vi": "Trước Chuseok, giá lẻ 10 quả Hongro 22.816 won, rẻ hơn bình niên (28.015 won) 18,6%",
+      "value": "2만2816",
+      "unit": "원/10개",
+      "as_of": "2026-09-04",
+      "source": {
+        "outlet": "뉴시스",
+        "title": "'금사과' 없다지만 장바구니는 무거워…추석 앞 '금배' 등장?",
+        "url": "https://www.newsis.com/view/NISX20260907_0003778459",
+        "published": "2026-09-07",
+        "quote": "7일 한국농수산식품유통공사(aT) 농산물 가격정보(KAMIS)에 따르면 홍로 상품 10개의 소매가격은 지난 4일 기준 2만2816원으로 지난해 같은 시기 3만1036원보다 26.5% 낮았다. 평년 가격인 2만8015원과 비교해도 18.6% 저렴하다."
+      },
+      "confidence": "high",
+      "note": "Bán lẻ Hongro (táo sớm), không phải Fuji. Bằng chứng: vụ 2026 đã về dưới bình niên ở bán lẻ."
+    },
+    {
+      "id": "f16",
+      "claim": "올해 사과 재배면적은 3만4850㏊로 4.9% 늘었다",
+      "claim_vi": "Diện tích táo năm nay 34.850 ha, tăng 4,9%",
+      "value": "3만4850",
+      "unit": "ha",
+      "as_of": "2026",
+      "source": {
+        "outlet": "뉴시스",
+        "title": "'금사과' 없다지만 장바구니는 무거워…추석 앞 '금배' 등장?",
+        "url": "https://www.newsis.com/view/NISX20260907_0003778459",
+        "published": "2026-09-07",
+        "quote": "재배면적이 3만4850㏊로 4.9% 늘고 생리장해와 병 발생이 줄면서 단수도 2.3% 증가할 것으로 분석됐다."
+      },
+      "confidence": "high",
+      "note": "Nghĩa là năm nay KHÔNG thể nói 'vườn táo đang thu hẹp'; nói về cây già (성목) giảm và dài hạn."
+    },
+    {
+      "id": "f17",
+      "claim": "사과 재배면적은 2021년 이후 3만 3천~3만 4천ha로 거의 같다",
+      "claim_vi": "Diện tích táo từ 2021 gần như không đổi, 33-34 nghìn ha",
+      "value": "3만 3천",
+      "unit": "ha",
+      "as_of": "2025",
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09",
+        "quote": "사과 재배면적은 2021년 이후 3만 3천~3만 4천ha로 거의 같습니다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f18",
+      "claim": "2025년 열매를 맺는 성목면적은 3.7% 줄고 어린 나무 면적은 8.5% 늘었다",
+      "claim_vi": "2025: diện tích cây trưởng thành giảm 3,7%, cây non tăng 8,5% (đang đổi giống)",
+      "value": "3.7",
+      "unit": "%",
+      "as_of": "2025",
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09",
+        "quote": "2025년 유목면적은 8.5% 늘어 1만 32ha가 됐고, 성목면적은 3.7% 줄었습니다."
+      },
+      "confidence": "high",
+      "note": "Cây non chưa cho quả thương phẩm vài năm."
+    },
+    {
+      "id": "f19",
+      "claim": "2024년 생산 46만 톤은 2020년 42만 2천 톤보다 많았지만 도매가격은 1.7배였다",
+      "claim_vi": "Sản lượng 2024 (460 nghìn tấn) nhiều hơn 2020 (422 nghìn tấn) nhưng giá sỉ gấp 1,7 lần",
+      "value": "1.7",
+      "unit": "배",
+      "as_of": "2024",
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09",
+        "quote": "2024년 생산 46만 톤은 2020년(42만 2천 톤)보다 많았지만 도매가격은 1.7배였습니다."
+      },
+      "confidence": "high",
+      "note": "Nguyên nhân 1: giá 'hàng loại 상품' chạy theo lượng táo to, đẹp, không theo tổng sản lượng."
+    },
+    {
+      "id": "f20",
+      "claim": "후지는 재배면적의 64.8%를 차지하지만 2026년에는 4.6% 줄 전망이다",
+      "claim_vi": "Fuji chiếm 64,8% diện tích nhưng 2026 dự kiến giảm 4,6%",
+      "value": "64.8",
+      "unit": "%",
+      "as_of": "2026",
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09",
+        "quote": "후지는 여전히 재배면적의 64.8%를 차지하지만, 2026년에는 4.6% 줄 것으로 전망됩니다."
+      },
+      "confidence": "high",
+      "note": "Lý do: hè nóng, táo không đỏ."
+    },
+    {
+      "id": "f21",
+      "claim": "감홍은 7.9%, 노란 사과 등 기타 품종은 21.5% 늘 전망이다",
+      "claim_vi": "Gamhong +7,9%, các giống khác (táo vàng...) +21,5%",
+      "value": "21.5",
+      "unit": "%",
+      "as_of": "2026",
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09",
+        "quote": "2026년 후지 계열 -4.6% · 감홍 +7.9% · 기타 품종 +21.5%"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f22",
+      "claim": "추석 선물용 사과의 83.4%가 빨간색이었고, 소비자의 55.5%는 비싸도 색 좋은 사과를 사겠다고 했다",
+      "claim_vi": "83,4% táo quà Chuseok là táo đỏ; 55,5% người mua chịu trả đắt hơn cho táo màu đẹp",
+      "value": "55.5",
+      "unit": "%",
+      "as_of": "2025",
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09",
+        "quote": "2025년 추석 선물용 사과의 83.4%가 빨간색이었고, 소비자의 55.5%는 비싸더라도 색이 좋은 사과를 사겠다고 답했습니다."
+      },
+      "confidence": "high",
+      "note": "Tip: táo vàng cho mức hài lòng về vị và giá cao hơn (cùng nguồn)."
+    },
+    {
+      "id": "f23",
+      "claim": "1960년대 초 대구의 사과 재배면적은 9천523㏊로 전국의 83%였다",
+      "claim_vi": "Đầu thập niên 1960, Daegu có 9.523 ha táo, bằng 83% cả nước",
+      "value": "83",
+      "unit": "%",
+      "as_of": "1960",
+      "source": {
+        "outlet": "매일신문",
+        "title": "갈수록 줄어드는 대구 사과 언제까지 맛볼 수 있을까",
+        "url": "https://www.imaeil.com/page/view/2018102619262995238",
+        "published": "2018-10-28",
+        "quote": "1960년대 초 대구의 사과 재배면적은 9천523㏊로 전국 재배면적(1만1천467㏊)의 83%에 달했다."
+      },
+      "confidence": "high",
+      "note": "Ký ức '대구 사과' của người 60+."
+    },
+    {
+      "id": "f24",
+      "claim": "대구·경북 사과 재배면적은 1993년 3만6021㏊에서 2023년 2만151㏊로 44% 줄었다",
+      "claim_vi": "Diện tích táo Daegu-Gyeongbuk giảm 44%: 36.021 ha (1993) → 20.151 ha (2023)",
+      "value": "44",
+      "unit": "%",
+      "as_of": "2023",
+      "source": {
+        "outlet": "뉴스토마토",
+        "title": "농진청, 지역 맞춤형 사과 생산 단지 조성…기후 변화 대응",
+        "url": "https://newstomato.com/ReadNews.aspx?no=1201189",
+        "published": "2023-09-13",
+        "quote": "13일 농촌진흥청에 따르면 사과 주요 생산지로 통하던 대구·경북 지역의 사과 재배 면적은 지난 1993년 3만6021헥타르(㏊)에서 올해 2만151㏊로 44% 감소했습니다."
+      },
+      "confidence": "high",
+      "note": "Nguồn gốc: 농촌진흥청."
+    },
+    {
+      "id": "f25",
+      "claim": "강원 사과 재배면적은 2015년 721ha에서 2025년 1,953ha로 늘어 전체의 5.9%가 됐다",
+      "claim_vi": "Diện tích táo Gangwon tăng từ 721 ha (2015) lên 1.953 ha (2025), chiếm 5,9%",
+      "value": "1,953",
+      "unit": "ha",
+      "as_of": "2025",
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09",
+        "quote": "강원 재배면적은 2015년 721ha에서 2025년 1,953ha로 늘어 전체의 5.9%가 됐습니다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f26",
+      "claim": "강원 사과밭은 10년 만에 약 2.7배가 됐다",
+      "claim_vi": "Vườn táo Gangwon gấp ~2,7 lần sau 10 năm",
+      "value": "2.7",
+      "unit": "배",
+      "as_of": "2025",
+      "derived": {
+        "from": [
+          "f25"
+        ],
+        "calc": "1953/721"
+      },
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f27",
+      "claim": "사과 재배적지는 2020년 469만8000㏊에서 2050년 125만㏊로 줄고 2090년에는 11만4900㏊만 남는다",
+      "claim_vi": "Đất thích hợp trồng táo: 4,698 triệu ha (2020) → 1,25 triệu ha (2050) → 114.900 ha (2090)",
+      "value": "125만",
+      "unit": "ha",
+      "as_of": "2050",
+      "source": {
+        "outlet": "이투데이",
+        "title": "기후변화에 북상하는 농작물…양구 사과·남해 감귤 뜬다",
+        "url": "https://www.etoday.co.kr/news/view/2500625",
+        "published": "2025-08-27",
+        "quote": "농촌진흥청에 따르면 사과 재배적지는 2020년 469만8000㏊(헥타아르)에서 2050년 125만㏊로 줄고, 2090년에는 11만4900㏊만 남는다."
+      },
+      "confidence": "medium",
+      "note": "Mô phỏng theo kịch bản khí hậu; 'đất thích hợp' về khí hậu, không phải diện tích đang trồng. Nói kèm '전망'."
+    },
+    {
+      "id": "f28",
+      "claim": "2035년 사과 재배면적은 3만 1,700ha로 줄고 생산은 41만 4천 톤 안팎이 될 전망이다",
+      "claim_vi": "2035: diện tích 31.700 ha, sản lượng ~414 nghìn tấn (dự báo)",
+      "value": "41만 4천",
+      "unit": "톤",
+      "as_of": "2035",
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09",
+        "quote": "한국농촌경제연구원은 2026년 사과 생산을 44만 3천 톤으로 전망했고, 2035년에는 재배면적이 3만 1,700ha로 줄어 생산이 41만 4천 톤 안팎이 될 것으로 봤습니다."
+      },
+      "confidence": "medium",
+      "note": "KREI 농업전망 2026."
+    },
+    {
+      "id": "f29",
+      "claim": "2024년 기준 국내 과수 농가의 65세 이상 고령 비율은 64.2%다",
+      "claim_vi": "2024: 64,2% hộ trồng cây ăn quả có chủ từ 65 tuổi",
+      "value": "64.2",
+      "unit": "%",
+      "as_of": "2024",
+      "source": {
+        "outlet": "경향신문",
+        "title": "고령화에…6대 과일 재배 면적 뚝",
+        "url": "https://www.khan.co.kr/article/202604132019015/",
+        "published": "2026-04-13",
+        "quote": "국가데이터처 농림어업조사 결과를 보면 2024년 기준 국내 과수 농가의 65세 이상 고령 비율은 64.2% 수준이다."
+      },
+      "confidence": "high",
+      "note": "Tất cả cây ăn quả, không riêng táo."
+    },
+    {
+      "id": "f30",
+      "claim": "최근 5년 사과 생산량은 최대 566천톤에서 최소 394천톤까지 출렁였다",
+      "claim_vi": "5 năm gần đây sản lượng dao động từ 566 xuống 394 nghìn tấn",
+      "value": "394",
+      "unit": "천톤",
+      "as_of": "2025",
+      "source": {
+        "outlet": "농림축산식품부",
+        "title": "2026년산 사과 안정 생산계획 발표",
+        "url": "https://www.mafra.go.kr/bbs/home/792/577495/artclView.do",
+        "published": "2026-04-02",
+        "quote": "실제 최근 5년간 생산량은 최대 566천톤에서 최소 394천톤까지 큰 폭의 변동폭을 보이고 있다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f31",
+      "claim": "신선 사과는 검역 협상이 끝난 나라가 없고, 11개국이 요청했으며 미국산은 1993년 신청 뒤 2026년 1월 기준 2단계에 있다",
+      "claim_vi": "Chưa nước nào xong đàm phán kiểm dịch táo tươi; 11 nước xin; Mỹ xin từ 1993, đến 1/2026 vẫn ở bước 2",
+      "value": "11",
+      "unit": "개국",
+      "as_of": "2026-01",
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09",
+        "quote": "사과는 검역 협상이 타결된 나라가 없어 신선 사과를 수입할 수 없습니다. 미국·독일·뉴질랜드 등 11개국이 절차 개시를 요청했고, 미국산은 1993년 신청 뒤 2026년 1월 기준 2단계에 있습니다."
+      },
+      "confidence": "high",
+      "note": "Không phải 'cấm nhập khẩu' bằng luật, mà là chưa xong 8 bước phân tích rủi ro."
+    },
+    {
+      "id": "f32",
+      "claim": "8단계 수입위험분석은 평균 8.1년이 걸린다",
+      "claim_vi": "Phân tích rủi ro nhập khẩu 8 bước mất trung bình 8,1 năm",
+      "value": "8.1",
+      "unit": "년",
+      "as_of": "2026",
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09",
+        "quote": "8단계 수입위험분석은 평균 8.1년이 걸립니다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f33",
+      "claim": "가장 진전된 일본산도 5단계로, 1992년 요청 뒤 32년이 지났다",
+      "claim_vi": "Nhật tiến xa nhất cũng mới bước 5, xin từ 1992, đã 32 năm",
+      "value": "32",
+      "unit": "년",
+      "as_of": "2024",
+      "source": {
+        "outlet": "데일리안",
+        "title": "국민과일 ‘사과’ 수입 어렵다…“병해충 유입 땐 생산 줄고 큰 피해 발생”",
+        "url": "https://www.dailian.co.kr/news/view/1337797/",
+        "published": "2024-03-11",
+        "quote": "가장 진전을 보이는 곳은 일본(5단계)이다. 다만 1992년 요청에 따라 32년이 지났으나 위험관리방안 작성에 머물러 있다."
+      },
+      "confidence": "high",
+      "note": "Số 2024."
+    },
+    {
+      "id": "f34",
+      "claim": "과수화상병으로 2015년부터 한 해 평균 247억원의 손실보상금이 들었다",
+      "claim_vi": "Bệnh cháy lá vi khuẩn (화상병): từ 2015, mỗi năm trung bình 24,7 tỷ won tiền bồi thường thiệt hại",
+      "value": "247억",
+      "unit": "원",
+      "as_of": "2024",
+      "source": {
+        "outlet": "데일리안",
+        "title": "국민과일 ‘사과’ 수입 어렵다",
+        "url": "https://www.dailian.co.kr/news/view/1337797/",
+        "published": "2024-03-11",
+        "quote": "2015년부터 지난해까지 한 해 평균 247억원 손실보상과 365억원 방제비용이 투입됐다."
+      },
+      "confidence": "medium",
+      "note": "Chỉ dùng con số 247억/năm (bồi thường) hoặc nói '수백억 원'. Con số 365억 phòng trừ: đoạn mở đầu gắn '한 해 평균' cho cả hai, nhưng đoạn sau chỉ viết '방제 비용은 365억원이 소요됐다' nên không rõ là trung bình năm hay tổng; KHÔNG cộng thành '~600억/năm'. Nguồn gốc 'ước đoán' là cây giống nhập lậu từ Mỹ (bài viết dùng chữ 추정)."
+    },
+    {
+      "id": "f35",
+      "claim": "한미 FTA로 미국산 사과는 후지를 빼면 이미 무관세이고, 후지도 2031년에 관세가 사라진다",
+      "claim_vi": "Theo FTA Hàn-Mỹ, táo Mỹ (trừ Fuji) đã 0% thuế; Fuji hết thuế năm 2031",
+      "value": "2031",
+      "unit": "년",
+      "as_of": "2026",
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09",
+        "quote": "한미 FTA로 미국산 사과는 후지를 빼면 이미 무관세이고, 후지도 2031년에 관세가 사라집니다."
+      },
+      "confidence": "high",
+      "note": "Rào chắn thật là kiểm dịch, không phải thuế."
+    },
+    {
+      "id": "f36",
+      "claim": "사과 유통비용 가운데 도매 단계가 26.7%로 가장 높았고, 출하 11.3%, 소매 14.3%였다",
+      "claim_vi": "Chi phí lưu thông táo theo khâu: bán sỉ 26,7% (cao nhất), xuất hàng 11,3%, bán lẻ 14,3%",
+      "value": "26.7",
+      "unit": "%",
+      "as_of": "2023",
+      "source": {
+        "outlet": "시사IN",
+        "title": "도매시장에서 마트까지, ‘비싸진’ 사과 유통 추적기",
+        "url": "https://v.daum.net/v/20260116071059150",
+        "published": "2026-01-16",
+        "quote": "출하(농민→공판장) 11.3%, 도매(경매장→중도매인) 26.7%, 소매(최종소비지) 14.3%로 나타났다."
+      },
+      "confidence": "high",
+      "note": "aT 유통실태조사 (표본). 52.3 nằm ở câu trước: ' 사과의 유통비용률은 52.3%로 다소 높았다'."
+    },
+    {
+      "id": "f37",
+      "claim": "사과의 유통비용률은 52.3%로 농산물 평균 49.2%보다 높았다",
+      "claim_vi": "Chi phí lưu thông táo 52,3%, cao hơn trung bình nông sản 49,2%",
+      "value": "52.3",
+      "unit": "%",
+      "as_of": "2023",
+      "source": {
+        "outlet": "시사IN",
+        "title": "도매시장에서 마트까지, ‘비싸진’ 사과 유통 추적기",
+        "url": "https://v.daum.net/v/20260116071059150",
+        "published": "2026-01-16",
+        "quote": "한국농수산식품유통공사(aT)의 유통 실태조사(표본조사)에 따르면, 2023년 농산물 유통비용률은 49.2%였다. 사과의 유통비용률은 52.3%로 다소 높았다."
+      },
+      "confidence": "high",
+      "note": "Chi phí lưu thông gồm cả đóng gói, vận chuyển, thuê mặt bằng - không phải toàn bộ là lãi."
+    },
+    {
+      "id": "f38",
+      "claim": "농민은 낙찰가의 8%가량을 도매시장 이용료로 낸다",
+      "claim_vi": "Nông dân trả ~8% giá đấu cho phí chợ đầu mối (6% hoa hồng + bốc dỡ, phân loại)",
+      "value": "8",
+      "unit": "%",
+      "as_of": "2025-12",
+      "source": {
+        "outlet": "시사IN",
+        "title": "도매시장에서 마트까지, ‘비싸진’ 사과 유통 추적기",
+        "url": "https://v.daum.net/v/20260116071059150",
+        "published": "2026-01-16",
+        "quote": "결국 농민들은 낙찰가의 8%가량을 ‘도매시장 이용료’로 지불하고 있었다."
+      },
+      "confidence": "medium",
+      "note": "Một ca thực tế ở chợ 안동, không phải thống kê toàn quốc."
+    },
+    {
+      "id": "f39",
+      "claim": "2025년 가을 20kg 한 상자가 51만원에 낙찰됐고, 약 50알이 들어 한 알에 1만원이 넘었다",
+      "claim_vi": "Thu 2025 một thùng 20kg đấu giá 510.000 won, ~50 quả → hơn 10.000 won/quả",
+      "value": "51만",
+      "unit": "원/20kg",
+      "as_of": "2025",
+      "source": {
+        "outlet": "시사IN",
+        "title": "도매시장에서 마트까지, ‘비싸진’ 사과 유통 추적기",
+        "url": "https://v.daum.net/v/20260116071059150",
+        "published": "2026-01-16",
+        "quote": "2025년 가을에는 안동청과에서 20kg 한 상자에 51만원짜리 낙찰가를 기록해 화제가 됐다. 사과 경매 사상 최고가였다. 이 사과 상자에는 사과 약 50알이 들었다. 도매시장 경매 가격으로도 사과 한 알에 1만원이 넘은 셈이었다."
+      },
+      "confidence": "high",
+      "note": "Kỷ lục cá biệt (hàng quà biếu đặc 2/특3) - chính nông dân gọi là 'ảo giác' (f40)."
+    },
+    {
+      "id": "f40",
+      "claim": "같은 날 상 등급 한 상자 평균단가는 8만원대, 보 등급은 3만원대에 불과했다",
+      "claim_vi": "Cùng ngày, thùng hạng 상 trung bình 8x nghìn won, hạng 보 chỉ 3x nghìn won",
+      "value": "8만",
+      "unit": "원/20kg",
+      "as_of": "2025-12-10",
+      "source": {
+        "outlet": "시사IN",
+        "title": "도매시장에서 마트까지, ‘비싸진’ 사과 유통 추적기",
+        "url": "https://v.daum.net/v/20260116071059150",
+        "published": "2026-01-16",
+        "quote": "실제로 이날 특 등급과 달리 미얀마 부사 ‘상’ 등급의 1상자 평균단가는 8만원대였다. ‘보’는 3만원대에 불과했다."
+      },
+      "confidence": "high",
+      "note": "Chợ 안동, thùng 20kg. Giá táo phân cực: táo to đẹp đắt, táo thường rẻ - cơ sở cho tip mua táo vừa/nhỏ."
+    },
+    {
+      "id": "f41",
+      "claim": "상 등급 20kg 한 상자에는 사과가 100개 정도 들어간다",
+      "claim_vi": "Thùng 20kg hạng 상 chứa ~100 quả",
+      "value": "100",
+      "unit": "개",
+      "as_of": "2025-12",
+      "source": {
+        "outlet": "시사IN",
+        "title": "도매시장에서 마트까지, ‘비싸진’ 사과 유통 추적기",
+        "url": "https://v.daum.net/v/20260116071059150",
+        "published": "2026-01-16",
+        "quote": "대개 상 등급의 경우 20kg 한 상자에 100개 정도는 들어간다."
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "f42",
+      "claim": "상 등급 사과 한 알은 약 200g이다",
+      "claim_vi": "Một quả táo hạng 상 ~200g",
+      "value": "200",
+      "unit": "g",
+      "as_of": "2025-12",
+      "derived": {
+        "from": [
+          "f41"
+        ],
+        "calc": "20*1000/100"
+      },
+      "source": {
+        "outlet": "시사IN",
+        "title": "도매시장에서 마트까지",
+        "url": "https://v.daum.net/v/20260116071059150",
+        "published": "2026-01-16"
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "f43",
+      "claim": "1인당 사과 소비량은 2026년 8.6kg에서 2035년 8.1kg으로 줄 전망이다",
+      "claim_vi": "Tiêu thụ táo/người: 8,6kg (2026) → 8,1kg (2035)",
+      "value": "8.6",
+      "unit": "kg",
+      "as_of": "2026",
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09",
+        "quote": "1인당 소비량도 2026년 8.6kg에서 2035년 8.1kg으로 줄어들 전망입니다."
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "f44",
+      "claim": "한 사람이 1년에 먹는 사과는 약 43알이다",
+      "claim_vi": "Mỗi người một năm ăn ~43 quả táo (200g/quả)",
+      "value": "43",
+      "unit": "알",
+      "as_of": "2026",
+      "derived": {
+        "from": [
+          "f43",
+          "f42"
+        ],
+        "calc": "8.6*1000/200"
+      },
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09"
+      },
+      "confidence": "medium",
+      "note": "Quy đổi đời thường: 'một tuần chưa tới một quả'."
+    },
+    {
+      "id": "f45",
+      "claim": "생산자 1kg 2200원 사과가 소비자에게는 6000원이 된다",
+      "claim_vi": "Táo nông dân bán 2.200 won/kg đến tay người mua thành 6.000 won",
+      "value": "6000",
+      "unit": "원/kg",
+      "as_of": "2022-11",
+      "source": {
+        "outlet": "뉴스토마토",
+        "title": "생산자에서 소비자까지 3배 폭리…금사과 해결 관건은 ‘유통’",
+        "url": "https://newstomato.com/ReadNews.aspx?no=1228991",
+        "published": "2024-05-02",
+        "quote": "일반적인 사과 가격은 생산자(2200원=1kg), 산지 공판장(2490원), 도매시장(3400원), 대형유통·소매업체(4050원), 소비자(6000원)입니다."
+      },
+      "confidence": "medium",
+      "note": "aT 조사 2022년 11월 기준 (trước 금사과). Số cũ; chỉ dùng minh họa 5 khâu."
+    },
+    {
+      "id": "f46",
+      "claim": "농가에서 소비자까지 사과값은 약 2.7배가 된다",
+      "claim_vi": "Từ nông trại đến người mua, giá táo ~x2,7",
+      "value": "2.7",
+      "unit": "배",
+      "as_of": "2022-11",
+      "derived": {
+        "from": [
+          "f45"
+        ],
+        "calc": "6000/2200"
+      },
+      "source": {
+        "outlet": "뉴스토마토",
+        "title": "생산자에서 소비자까지 3배 폭리",
+        "url": "https://newstomato.com/ReadNews.aspx?no=1228991",
+        "published": "2024-05-02"
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "f47",
+      "claim": "같은 조사에서 미국은 5.31달러로 4위, 일본은 4.50달러로 7위였다",
+      "claim_vi": "Numbeo 3/2024: táo Hàn 6,82 USD/kg, đắt nhất 95 nước; Mỹ 5,31, Nhật 4,50",
+      "value": "5.31",
+      "unit": "달러/kg",
+      "as_of": "2024-03-26",
+      "source": {
+        "outlet": "파이낸셜뉴스(다음)",
+        "title": "“천정부지 물가”..한국 사과·감자·바나나 값, 세계 1위",
+        "url": "https://v.daum.net/v/20240330160646327",
+        "published": "2024-03-30",
+        "quote": "같은 조사에서 △미국 4위(5.31달러) △일본 7위(4.50달러) △싱가포르 8위(4.21 달러) 등으로 나타났다."
+      },
+      "confidence": "low",
+      "note": "Numbeo là số người dùng tự nhập, không phải thống kê chính thức; thời điểm đỉnh 금사과. Dùng với hedge. Câu 6.82 nằm ở câu trước trong cùng bài ('1㎏ 기준 6.82달러(약 9124원)를 기록해 다른 95개 나라들 가운데 가장 비싼'). Không đưa lên màn hình như con số headline; luôn kèm '넘베오 기준'. Nghịch lý không phụ thuộc vào con số này."
+    },
+    {
+      "id": "f48",
+      "claim": "한국 사과값은 1㎏ 기준 6.82달러로 다른 95개 나라 가운데 가장 비쌌다",
+      "claim_vi": "Táo Hàn 6,82 USD/kg - đắt nhất trong 95 nước (Numbeo, 3/2024)",
+      "value": "6.82",
+      "unit": "달러/kg",
+      "as_of": "2024-03-26",
+      "source": {
+        "outlet": "파이낸셜뉴스(다음)",
+        "title": "“천정부지 물가”..한국 사과·감자·바나나 값, 세계 1위",
+        "url": "https://v.daum.net/v/20240330160646327",
+        "published": "2024-03-30",
+        "quote": "30일 주요국 가격 통계 비교사이트 넘베오에 따르면 지난 26일 한국의 사과 값은 1㎏ 기준 6.82달러(약 9124원)를 기록해 다른 95개 나라들 가운데 가장 비싼 것으로 집계됐다."
+      },
+      "confidence": "low",
+      "note": "Numbeo = crowdsourced. Hedge. Không đưa lên màn hình như con số headline; luôn kèm '넘베오 기준'. Nghịch lý không phụ thuộc vào con số này."
+    },
+    {
+      "id": "f49",
+      "claim": "미국에서 충주 사과가 한 알 1.29달러에 팔리는 사진이 국내 소비자들을 화나게 했다",
+      "claim_vi": "Ảnh táo Chungju bán 1,29 USD/quả ở Mỹ làm người tiêu dùng Hàn phẫn nộ (5/2024)",
+      "value": "1.29",
+      "unit": "달러/개",
+      "as_of": "2024-05",
+      "source": {
+        "outlet": "Korea JoongAng Daily(다음)",
+        "title": "Far from the tree: Koreans feeling tart over cheap U.S. price of Chungju apples",
+        "url": "https://v.daum.net/v/20240529171903557",
+        "published": "2024-05-29",
+        "quote": "The price tag of Chungju apples in the United States at $1.29 apiece has infuriated Korean consumers for being over three times cheaper than the domestic price."
+      },
+      "confidence": "medium",
+      "note": "Hợp đồng xuất khẩu ký từ đầu năm 2023, lô táo xuất ngày 18/1/2024, nên không thể nâng giá theo đợt tăng giá trong nước; lượng chỉ 4-6 tấn/năm; giá bán ở Mỹ theo mặt bằng táo Mỹ ~1 USD."
+    },
+    {
+      "id": "f50",
+      "claim": "2020~2025년 과실류 물가는 연평균 8.3% 올라 농축산물 중 가장 높았다",
+      "claim_vi": "2020-2025 giá trái cây tăng bình quân 8,3%/năm, cao nhất trong nông sản",
+      "value": "8.3",
+      "unit": "%",
+      "as_of": "2025",
+      "source": {
+        "outlet": "뉴시스",
+        "title": "과실류 물가, 5년간 年8.3% 올라…\"일시적 재정 할인정책은 한계\"",
+        "url": "https://www.newsis.com/view/NISX20260213_0003515466",
+        "published": "2026-02-14",
+        "quote": "14일 한국농촌경제연구원(KREI·농경연)이 최근 발간한 '설 명절 대비 농축산물 물가안정대책 진단과 과제'에 따르면 2020~2025년 과실류 물가는 연평균 8.3% 상승해 농축산물 품목 중 가장 높은 상승률을 기록했다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f51",
+      "claim": "2024~2025년에는 사과·배가 설 이후에도 값이 내려가지 않고 오히려 올랐다",
+      "claim_vi": "2024-2025, táo/lê sau Tết không giảm giá mà còn tăng",
+      "value": "2025",
+      "unit": "년",
+      "as_of": "2025",
+      "source": {
+        "outlet": "뉴시스",
+        "title": "과실류 물가, 5년간 年8.3% 올라",
+        "url": "https://www.newsis.com/view/NISX20260213_0003515466",
+        "published": "2026-02-14",
+        "quote": "하지만 2024~2025년 들어서는 사과·배 등 과실류의 경우, 설 이후에도 가격이 내려가지 않고 오히려 상승하는 양상을 보이고 있다."
+      },
+      "confidence": "high",
+      "note": "Trước 2023 thì giá lên trước Tết rồi xuống sau Tết."
+    },
+    {
+      "id": "f52",
+      "claim": "농민들은 12월 초중순엔 값이 좋지 않아 사과를 잘 내놓지 않고 설 앞에 출하한다",
+      "claim_vi": "Nông dân ít bán táo giữa tháng 12 vì giá thấp, đợi trước Tết mới xuất",
+      "value": "12",
+      "unit": "월",
+      "as_of": "2025-12",
+      "source": {
+        "outlet": "시사IN",
+        "title": "도매시장에서 마트까지, ‘비싸진’ 사과 유통 추적기",
+        "url": "https://v.daum.net/v/20260116071059150",
+        "published": "2026-01-16",
+        "quote": "12월 초중순은 대체로 사과 가격이 그다지 좋지 않아 연말에 급전이 필요한 경우가 아니면 사과를 내놓지 않는다. 이듬해 다가올 설을 앞두고 사과를 출하하는 것이 경험상 훨씬 가격이 높았다."
+      },
+      "confidence": "medium",
+      "note": "Lời một nông dân - cơ sở cho tip 'mua táo Tết từ tháng 12'."
+    },
+    {
+      "id": "f53",
+      "claim": "4~5년 전만 해도 상 등급 한 상자에 3만~4만원을 받을 때도 있었다",
+      "claim_vi": "4-5 năm trước có lúc thùng hạng 상 chỉ được 30-40 nghìn won",
+      "value": "3만",
+      "unit": "원",
+      "as_of": "2021",
+      "source": {
+        "outlet": "시사IN",
+        "title": "도매시장에서 마트까지, ‘비싸진’ 사과 유통 추적기",
+        "url": "https://v.daum.net/v/20260116071059150",
+        "published": "2026-01-16",
+        "quote": "그는 “4~5년 전만 해도 상 등급 한 상자에 3만~4만원을 받을 때도 있었다. 이제야 겨우 인건비를 건진다고 볼 수 있다”라고 말했다."
+      },
+      "confidence": "medium",
+      "note": "Lời 임성무, 전국사과생산자협회 사무총장."
+    },
+    {
+      "id": "f54",
+      "claim": "열풍기 한 대는 750만원이고 이 과수원에선 8대를 돌린다",
+      "claim_vi": "Một máy quạt gió nóng chống rét 7,5 triệu won; vườn này chạy 8 máy",
+      "value": "750만",
+      "unit": "원",
+      "as_of": "2025-12",
+      "source": {
+        "outlet": "시사IN",
+        "title": "도매시장에서 마트까지, ‘비싸진’ 사과 유통 추적기",
+        "url": "https://v.daum.net/v/20260116071059150",
+        "published": "2026-01-16",
+        "quote": "열풍기 한 대 가격은 750만원, 그의 과수원에서는 8대를 가동하고 있다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f55",
+      "claim": "열풍기 8대 값만 6천만원이다",
+      "claim_vi": "Riêng 8 máy quạt gió đã 60 triệu won",
+      "value": "6000만",
+      "unit": "원",
+      "as_of": "2025-12",
+      "derived": {
+        "from": [
+          "f54"
+        ],
+        "calc": "7500000*8"
+      },
+      "source": {
+        "outlet": "시사IN",
+        "title": "도매시장에서 마트까지",
+        "url": "https://v.daum.net/v/20260116071059150",
+        "published": "2026-01-16"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f56",
+      "claim": "올해 과수원 유류비 부담은 전년 대비 30% 이상 늘었다",
+      "claim_vi": "Năm nay chi phí dầu cho vườn táo tăng hơn 30%",
+      "value": "30",
+      "unit": "%",
+      "as_of": "2026",
+      "source": {
+        "outlet": "세계일보",
+        "title": "고유가에 이상기후… “사과농사 접을 판”",
+        "url": "https://www.segye.com/newsView/20260426507922",
+        "published": "2026-04-27",
+        "quote": "과수원 방제기를 가동하거나 각종 기계 장비를 운용할 때 드는 유류비 부담은 전년 대비 30% 이상 급증했다."
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "f57",
+      "claim": "사과 농사짓는 사람의 70%가 본전도 못 하고 30% 정도만 약간 이득을 봤다",
+      "claim_vi": "70% người trồng táo không hòa vốn, chỉ ~30% có lãi chút ít (năm 2023)",
+      "value": "70",
+      "unit": "%",
+      "as_of": "2023",
+      "source": {
+        "outlet": "대구MBC",
+        "title": "[만나보니] \"50년 사과 농사지었지만···꽃이 이렇게 없던 때는 처음\"",
+        "url": "https://dgmbc.com/NewsArticle/615604",
+        "published": "2024-04-27",
+        "quote": "사과 농사짓는 사람의 70%가 거의 (사과) 농사로 본전도 못 하고 속을 끓이는 그런 실정이고 겨우 한 30% 정도의 사람들이 약간의 이득을 본 그런 정도입니다."
+      },
+      "confidence": "low",
+      "note": "Cảm nhận của một nông dân Daegu 4 đời (우희윤), không phải thống kê. Hedge: '현장에서는 ~라고 말합니다'. Không đưa lên màn hình như thống kê headline; nghịch lý không phụ thuộc vào nó."
+    },
+    {
+      "id": "f58",
+      "claim": "계약재배 물량은 2025년산 38천톤에서 2026년산 43천톤으로 늘린다",
+      "claim_vi": "Lượng táo trồng theo hợp đồng nhà nước: 38 nghìn tấn (vụ 2025) → 43 nghìn tấn (vụ 2026)",
+      "value": "43",
+      "unit": "천톤",
+      "as_of": "2026",
+      "source": {
+        "outlet": "농림축산식품부",
+        "title": "2026년산 사과 안정 생산계획 발표",
+        "url": "https://www.mafra.go.kr/bbs/home/792/577495/artclView.do",
+        "published": "2026-04-02",
+        "quote": "계약재배 물량은 2025년산 38천톤에서 2026년산 43천톤(계획)으로 확대하고, 계약재배 정책자금을 활용하여 재해대응, 생육관리 등 목적의 약제‧농자재 등을 확대 공급한다."
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "f59",
+      "claim": "대구·경북 사과 비중은 64%에서 58%로, 충북은 14%에서 11%로 줄었다",
+      "claim_vi": "Tỷ trọng táo Daegu-Gyeongbuk giảm 64% → 58%, Chungbuk 14% → 11% (2009 → 2025)",
+      "value": "58",
+      "unit": "%",
+      "as_of": "2025",
+      "source": {
+        "outlet": "머니투데이",
+        "title": "\"대구·경북 너무 더워\" 강원도에 터 잡는 '사과'",
+        "url": "https://www.mt.co.kr/industry/2025/09/27/2025092607400713622",
+        "published": "2025-09-27",
+        "quote": "전통적으로 사과가 잘 자라던 대구·경북 지역은 전국 재배에서 차지하는 비중이 같은 기간 64%에서 58%로, 역시 사과로 유명한 충청북도는 14%에서 11%로 감소했다."
+      },
+      "confidence": "high",
+      "note": "'같은 기간' = 2009~2025."
+    },
+    {
+      "id": "f60",
+      "claim": "비가 계속되면 일조량 부족으로 작황이 나빠져 가격이 급등할 가능성도 있다",
+      "claim_vi": "Nếu mưa kéo dài (siêu El Nino), thiếu nắng có thể đẩy giá tăng vọt trở lại",
+      "value": "",
+      "unit": "",
+      "as_of": "2026-12",
+      "source": {
+        "outlet": "연합뉴스",
+        "title": "올겨울 과일 가격 부담 낮아질 듯…잦은 비·일조량 부족은 변수",
+        "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1451342",
+        "published": "2026-12-09",
+        "quote": "현재 일부 농가의 피해에도 전체 생산량은 지난해보다 많은 수준이지만, 비가 계속되면 일조량 부족으로 작황이 나빠져 가격이 급등할 가능성도 있다."
+      },
+      "confidence": "medium",
+      "note": "Nói chung cho nông sản mùa đông; táo đã thu hoạch, rủi ro là cho mùa ra hoa 2027."
+    },
+    {
+      "id": "f61",
+      "claim": "사과 재배면적의 70%는 여전히 영남에 있다",
+      "claim_vi": "70% diện tích táo vẫn ở Yeongnam",
+      "value": "70",
+      "unit": "%",
+      "as_of": "2025",
+      "source": {
+        "outlet": "식량과기후(KIFC)",
+        "title": "사과 시장 구조 분석",
+        "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+        "published": "2026-10-09",
+        "quote": "사과 재배면적의 70%는 여전히 영남에 있습니다."
+      },
+      "confidence": "high"
+    }
+  ],
+  "controversies": [
+    {
+      "topic": "사과 수입하면 되지 않나 (농가 보호 의혹)",
+      "what_viewers_believe": "\"농가를 보호한다는 이유로 30년 넘게 논의만 할뿐 수입을 안하는걸로 압니다\", \"싸게 해외에서 수입하면 되는데 농가에서 가만히 있겠니? 떨어질수 없는 구조다\" (클리앙 '한알에 10000원 하던 사과 근황' 댓글)",
+      "fact_ids": [
+        "f31",
+        "f32",
+        "f33",
+        "f34",
+        "f35"
+      ],
+      "handle": "Công nhận: đúng là không có táo tươi nhập khẩu, Mỹ xin từ 1993 vẫn ở bước 2/8. Nhưng rào chắn là kiểm dịch sâu bệnh (화상병: riêng tiền bồi thường đã trung bình 247억 won (24,7 tỷ won)/năm; nói '수백억 원', không cộng thành '~600억/năm'), không phải thuế (thuế táo Mỹ gần như 0). Dù mở ngay cũng mất trung bình 8,1 năm. Nói 1-2 câu ở đoạn FAIR, không đứng về phía nào."
+    },
+    {
+      "topic": "중간 상인 사재기·저장고 폭리",
+      "what_viewers_believe": "\"냉동창고 가진 중계인들이 전부 다 사서 냉동창고에 짱박혀 있는 중\", \"누군가가 사재기 폭리 취하는 듯한 느낌\" (클리앙); \"생산자에서 소비자까지 3배 폭리\" (뉴스토마토 제목)",
+      "fact_ids": [
+        "f36",
+        "f37",
+        "f38",
+        "f45",
+        "f46"
+      ],
+      "handle": "Có phần đúng: chi phí lưu thông táo 52,3%, khâu bán sỉ 26,7% (cao gấp gần 2 lần mặt bằng); người có kho lạnh có thể giữ hàng chờ giá. Nhưng 52,3% gồm cả đóng gói, vận chuyển; báo chí cũng thận trọng nói 'chưa thể gọi là thủ phạm'. Gốc của 금사과 là mất mùa 2023 (-30%)."
+    },
+    {
+      "topic": "미국에선 한국 사과가 더 싸다",
+      "what_viewers_believe": "\"어떻게 사과가 물 건너가자마자 헐값으로 둔갑하냐\", \"한국 소비자만 봉\" (충주 사과 $1.29 사진 반응, 2024)",
+      "fact_ids": [
+        "f49",
+        "f47",
+        "f48"
+      ],
+      "handle": "Táo xuất là lô nhỏ 4-6 tấn/năm, hợp đồng ký từ đầu 2023, lô hàng xuất 18/1/2024 nên không nâng giá được, phải bán theo giá táo Mỹ (~1 USD); không phải 'bán rẻ cho Mỹ, bán đắt cho ta'. Giá Hàn từng đắt nhất thế giới theo Numbeo (số tự nhập, chỉ nói kèm '넘베오 기준', không làm số headline)."
+    },
+    {
+      "topic": "농민이 금사과로 떼돈 번다",
+      "what_viewers_believe": "한 상자 51만원, 한 알 1만원 뉴스를 보고 사과 농가가 큰돈을 번다고 생각함",
+      "fact_ids": [
+        "f39",
+        "f40",
+        "f53",
+        "f54",
+        "f56",
+        "f57"
+      ],
+      "handle": "Kỷ lục 51만원 là hàng quà biếu cá biệt; cùng ngày hạng 상 8만원대, 보 3만원대/20kg. Chi phí máy chống rét, dầu (+30%), nhân công tăng. Nói ngắn ở đoạn 'ai được lợi'."
+    },
+    {
+      "topic": "정부 할인 지원은 세금 낭비",
+      "what_viewers_believe": "명절마다 할인 쿠폰 뿌려도 사과값은 그대로",
+      "fact_ids": [
+        "f50",
+        "f51",
+        "f58"
+      ],
+      "handle": "KREI cũng nhận định giảm giá tạm thời có giới hạn; trái cây tăng 8,3%/năm 2020-2025. Chính phủ chuyển sang trồng theo hợp đồng (43 nghìn tấn) và tăng tỷ lệ đậu quả."
+    }
+  ],
+  "seasonal_hook": "Tháng 12/2026: 9/12 농경연 vừa công bố giá táo tháng 12 dự báo 55.000 won/10kg, thấp hơn ~34% năm trước nhờ vụ được mùa (+12,1%) - lần đầu sau 3 năm 'táo vàng' có tin giá xuống; đúng lúc người 60+ chuẩn bị mua táo cho mâm cúng/quà Tết 설 2027. Cùng lúc cảnh báo 'siêu El Nino' mưa nhiều có thể đẩy giá lên lại vào mùa xuân."
+}
