@@ -241,10 +241,14 @@ def step_capcut(check: bool):
     claude = shutil.which("claude")
     if not claude:
         missing("CapCut MCP trong Claude Code", "chưa có lệnh claude - cài Claude Code rồi chạy lại"); return
-    if subprocess.run([claude, "mcp", "get", "capcut"], capture_output=True).returncode == 0:
-        ok("CapCut MCP trong Claude Code", "(đã đăng ký tên 'capcut')"); return
+    got = subprocess.run([claude, "mcp", "get", "capcut"], capture_output=True, text=True, encoding="utf-8", errors="replace")
+    here = VECTCUT_DIR.as_posix().lower()
+    if got.returncode == 0 and here in got.stdout.replace("\\", "/").lower():
+        ok("CapCut MCP trong Claude Code", "(tên 'capcut')"); return
     if check:
-        missing("CapCut MCP trong Claude Code", "chưa đăng ký"); return
+        missing("CapCut MCP trong Claude Code", "chưa đăng ký" if got.returncode else "đang trỏ tới bản khác"); return
+    if got.returncode == 0:                       # đăng ký cũ trỏ tới chỗ khác: trỏ lại về bản trong repo
+        run([claude, "mcp", "remove", "capcut", "-s", "user"])
     r = run([claude, "mcp", "add", "capcut", "--scope", "user", "-e", f"PYTHONPATH={VECTCUT_DIR}", "-e", "PYTHONUTF8=1",
              "--", VECTCUT_PY, VECTCUT_DIR / "mcp_server.py"])
     (fixed if r.returncode == 0 else missing)("CapCut MCP trong Claude Code",
