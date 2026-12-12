@@ -206,10 +206,8 @@
    "line": "s01-14",
    "cards": [
     {
-     "type": "big",
-     "text": "½",
-     "color": "white",
-     "sub": "절반만 맞습니다"
+     "type": "focus",
+     "text": "수출 탓?\n[절반만] 맞다"
     }
    ]
   },
@@ -294,7 +292,7 @@
   },
   {
    "line": "s02-03",
-   "bg": "bg_fish_auction_floor",
+   "bg": "bg_fish_auction_real",
    "source": "2025년 2월 · 서울신문",
    "cards": [
     {
@@ -309,13 +307,11 @@
    "line": "s02-04",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "wet_laver_pile",
-     "tag": "물김"
-    },
-    {
-     "type": "note",
-     "text": "말리기 전\n막 건진 생김"
+     "type": "clip",
+     "asset": "clip_fresh_laver_haul",
+     "label": "물김",
+     "caption": "바다에서 막 건진 생김",
+     "tag": "실제 영상"
     }
    ]
   },
@@ -369,7 +365,7 @@
   },
   {
    "line": "s02-08",
-   "bg": "bg_gim_wholesale_store",
+   "bg": "bg_dried_seaweed_shop_real",
    "source": "2025년 1월 · SBS Biz",
    "cards": [
     {
@@ -419,20 +415,8 @@
    "line": "s02-11",
    "cards": [
     {
-     "type": "vs",
-     "title": "같은 김, 다른 처지",
-     "left": {
-      "label": "바다",
-      "value": "남아서 버림",
-      "mark": "✕",
-      "asset": "wet_laver_pile"
-     },
-     "right": {
-      "label": "가게",
-      "value": "비싸짐",
-      "mark": "↑",
-      "asset": "gim_pack_ko"
-     }
+     "type": "focus",
+     "text": "바다선 버리고\n가게선 [비싸다]"
     }
    ]
   },
@@ -554,7 +538,7 @@
   },
   {
    "line": "s02-19",
-   "bg": "bg_snack_factory_packaging",
+   "bg": "bg_food_packing_line_real",
    "cards": [
     {
      "type": "big",
@@ -622,13 +606,11 @@
    "bg": "bg_korean_kitchen",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "kimbap_roll",
-     "tag": "김밥 김"
-    },
-    {
-     "type": "note",
-     "text": "우리가 사다\n굽는 그 김"
+     "type": "clip",
+     "asset": "clip_kimbap_rolling",
+     "label": "김밥",
+     "caption": "우리가 김밥 싸는 그 마른김",
+     "tag": "실제 영상"
     }
    ]
   },
@@ -769,14 +751,11 @@
    "line": "s03-07",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "oil_brush",
-     "tag": "붓으로 들기름"
-    },
-    {
-     "type": "sticker",
-     "asset": "coarse_salt",
-     "tag": "소금 솔솔"
+     "type": "clip",
+     "asset": "clip_oil_brush_gim",
+     "label": "들기름 바르기",
+     "caption": "붓으로 들기름, 소금 솔솔",
+     "tag": "실제 영상"
     }
    ]
   },
@@ -785,7 +764,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "grill_rack",
+     "asset": "grill_rack_real",
      "tag": "석쇠"
     },
     {
@@ -975,7 +954,7 @@
   },
   {
    "line": "s03-23",
-   "bg": "bg_mart_seasoned_gim",
+   "bg": "bg_snack_aisle_real",
    "cards": [
     {
      "type": "sticker",
@@ -1007,14 +986,8 @@
    "line": "s03-25",
    "cards": [
     {
-     "type": "character",
-     "asset": "char_jeongok_think",
-     "name": "정옥 할머니 (가상)",
-     "tag": "궁금증"
-    },
-    {
-     "type": "note",
-     "text": "수출 대박인데\n왜 비싸지?"
+     "type": "focus",
+     "text": "수출 대박인데\n왜 [비싸게] 먹지?"
     }
    ]
   },
@@ -1083,13 +1056,8 @@
    "line": "s04-05",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "price_down_stop",
-     "tag": "풍년이 들어도"
-    },
-    {
-     "type": "note",
-     "text": "값은 판자 위에서\n멈춘다"
+     "type": "focus",
+     "text": "풍년에도\n[판자 위]에서 멈춘다"
     }
    ]
   },
@@ -1263,7 +1231,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "thermometer",
+     "asset": "thermometer_real",
      "tag": "일본 바다"
     },
     {
@@ -1422,7 +1390,7 @@
   },
   {
    "line": "s05-14",
-   "bg": "bg_snack_factory_packaging",
+   "bg": "bg_food_packing_line_real",
    "cards": [
     {
      "type": "polaroid",
@@ -1555,11 +1523,11 @@
   },
   {
    "line": "s05-24",
-   "bg": "bg_gim_wholesale_store",
+   "bg": "bg_dried_seaweed_shop_real",
    "cards": [
     {
      "type": "sticker",
-     "asset": "gim_bundle_sok",
+     "asset": "gim_sheets_stack",
      "tag": "도매 한 속"
     }
    ]
@@ -1725,10 +1693,8 @@
    "line": "s05-34",
    "cards": [
     {
-     "type": "big",
-     "text": "장사",
-     "color": "white",
-     "sub": "욕심이라기보다 원래 그래요"
+     "type": "focus",
+     "text": "욕심보다\n[장사]의 이치"
     }
    ]
   },
@@ -1783,7 +1749,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "thermometer",
+     "asset": "thermometer_real",
      "tag": "우리 바다도"
     }
    ]
@@ -1893,10 +1859,8 @@
    "line": "s06-07",
    "cards": [
     {
-     "type": "polaroid",
-     "asset": "laver_seeding_nets",
-     "caption": "채묘",
-     "tag": "김발에 포자"
+     "type": "scene",
+     "asset": "clip_laver_seeding"
     }
    ]
   },
@@ -2084,7 +2048,7 @@
   },
   {
    "line": "s06-19",
-   "bg": "bg_fish_auction_floor",
+   "bg": "bg_fish_auction_real",
    "source": "2025년 11월 · 광주일보",
    "cards": [
     {
@@ -2250,13 +2214,8 @@
    "source": "2025년 3월 · SBS Biz",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "price_up_arrow",
-     "tag": "한번 뛴 값"
-    },
-    {
-     "type": "note",
-     "text": "풍년에도\n잘 안 내려옴"
+     "type": "focus",
+     "text": "한번 뛴 값은\n[잘 안 내려온다]"
     }
    ]
   },
@@ -2545,13 +2504,8 @@
    "line": "s07-17",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "door_narrow",
-     "tag": "좁은 문"
-    },
-    {
-     "type": "note",
-     "text": "밥상까지\n문이 좁다"
+     "type": "focus",
+     "text": "싼 물김이\n밥상까지 [못 온다]"
     }
    ]
   },
@@ -2686,7 +2640,7 @@
   },
   {
    "line": "s07-26",
-   "bg": "bg_traditional_market",
+   "bg": "bg_market_street_real",
    "source": "2026년 12월 · 금시세닷컴",
    "cards": [
     {
@@ -2787,7 +2741,7 @@
   },
   {
    "line": "s08-01",
-   "bg": "bg_mart_seasoned_gim",
+   "bg": "bg_snack_aisle_real",
    "cards": [
     {
      "type": "big",
@@ -2848,7 +2802,7 @@
   },
   {
    "line": "s08-06",
-   "bg": "bg_snack_factory_packaging",
+   "bg": "bg_food_packing_line_real",
    "source": "2026년 6월 · 세계일보",
    "cards": [
     {
@@ -2936,20 +2890,8 @@
    "line": "s08-11",
    "cards": [
     {
-     "type": "vs",
-     "title": "판매량으로 보면",
-     "left": {
-      "label": "어민",
-      "value": "어가 ↓",
-      "mark": "↓",
-      "asset": "fishing_boat"
-     },
-     "right": {
-      "label": "큰 조미김 회사",
-      "value": "판매량 ↑",
-      "mark": "↑",
-      "asset": "brand_gim_box"
-     }
+     "type": "focus",
+     "text": "늘어난 쪽은\n[큰 조미김 회사]"
     }
    ]
   },
@@ -3112,7 +3054,7 @@
   },
   {
    "line": "s09-12",
-   "bg": "bg_gim_wholesale_store",
+   "bg": "bg_dried_seaweed_shop_real",
    "cards": [
     {
      "type": "big",
@@ -3243,7 +3185,7 @@
   },
   {
    "line": "s09-21",
-   "bg": "bg_traditional_market",
+   "bg": "bg_market_street_real",
    "cards": [
     {
      "type": "sticker",
@@ -3307,9 +3249,11 @@
    "source": "2025년 8월 · 헤럴드경제",
    "cards": [
     {
-     "type": "polaroid",
-     "asset": "heavy_rain_sea",
-     "caption": "비 많이 오면"
+     "type": "clip",
+     "asset": "clip_rain_on_sea",
+     "label": "비 오는 바다",
+     "caption": "비가 많이 오면 쌓이는 중금속",
+     "tag": "실제 영상"
     }
    ]
   },
@@ -3342,13 +3286,8 @@
    "line": "s09-29",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "gears_three",
-     "tag": "톱니가 여러 개"
-    },
-    {
-     "type": "note",
-     "text": "누구 하나\n탓하기엔"
+     "type": "focus",
+     "text": "탓할 누구보다\n[톱니]가 많다"
     }
    ]
   },
@@ -3369,7 +3308,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "gim_bundle_sok",
+     "asset": "gim_sheets_stack",
      "tag": "마른김"
     },
     {
@@ -3414,10 +3353,8 @@
    "line": "s10-05",
    "cards": [
     {
-     "type": "big",
-     "text": "부족",
-     "color": "red",
-     "sub": "찾는 사람이 만드는 양을 넘어요"
+     "type": "focus",
+     "text": "찾는 양이\n만드는 양을 [넘는다]"
     }
    ]
   },
@@ -3427,7 +3364,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "thermometer",
+     "asset": "thermometer_real",
      "tag": "또 하나, 바다"
     }
    ]
@@ -3447,7 +3384,7 @@
   },
   {
    "line": "s10-08",
-   "bg": "bg_fish_auction_floor",
+   "bg": "bg_fish_auction_real",
    "source": "2026년 11월 · MTN 머니투데이방송",
    "cards": [
     {
@@ -3523,9 +3460,11 @@
    "line": "s10-13",
    "cards": [
     {
-     "type": "sticker",
-     "asset": "gim_sheets_stack",
-     "tag": "매일 밥상"
+     "type": "clip",
+     "asset": "clip_rice_gim_wrap",
+     "label": "밥상 위 김",
+     "caption": "김이 빠지는 날이 없는 밥상",
+     "tag": "실제 영상"
     }
    ]
   },
@@ -3603,7 +3542,7 @@
   },
   {
    "line": "s11-02",
-   "bg": "bg_traditional_market",
+   "bg": "bg_market_street_real",
    "cards": [
     {
      "type": "big",
@@ -3789,8 +3728,8 @@
    "line": "s11-14",
    "cards": [
     {
-     "type": "note",
-     "text": "처음에 약속한\n확인법"
+     "type": "focus",
+     "text": "약속한 확인법\n[붉은빛]이면 묵은 김"
     }
    ]
   },
@@ -3831,7 +3770,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "airtight_container",
+     "asset": "airtight_box_real",
      "tag": "방습제 + 밀폐 용기"
     }
    ]
@@ -3842,7 +3781,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "freezer_drawer",
+     "asset": "freezer_drawer_real",
      "tag": "냉동실"
     },
     {
@@ -3941,7 +3880,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "freezer_drawer",
+     "asset": "freezer_drawer_real",
      "tag": "반은 냉동실"
     },
     {
@@ -3991,10 +3930,8 @@
    "line": "s12-11",
    "cards": [
     {
-     "type": "big",
-     "text": "알고 아껴",
-     "color": "yellow",
-     "sub": "다만 이제는"
+     "type": "focus",
+     "text": "이제는\n[알고] 아낀다"
     }
    ]
   },
@@ -4055,7 +3992,7 @@
    "cards": [
     {
      "type": "sticker",
-     "asset": "gim_bundle_sok",
+     "asset": "grill_rack_real",
      "tag": "A"
     },
     {
@@ -4169,7 +4106,8 @@
    "kind": "background",
    "source": "stock",
    "brief": "trang trại nuôi rong biển trên biển nhìn từ flycam: hàng hàng lưới/phao thẳng tắp trên mặt nước xanh xám mùa đông",
-   "plain": true
+   "plain": true,
+   "query": "seaweed farm aerial sea"
   },
   {
    "id": "laver_on_ropes",
@@ -4271,12 +4209,6 @@
    "plain": true
   },
   {
-   "id": "bg_fish_auction_floor",
-   "kind": "background",
-   "source": "draw",
-   "brief": "sàn đấu giá hải sản ở cảng cá: nền xi măng ướt, thùng nhựa, sọt, người ở xa/quay lưng; không bảng giá rõ; không thẻ giá, không bảng giá, không chữ số nhìn thấy"
-  },
-  {
    "id": "discarded_laver",
    "kind": "polaroid",
    "source": "draw",
@@ -4294,12 +4226,6 @@
    "kind": "sticker",
    "source": "draw",
    "brief": "bao lưới lớn (loại 120kg) chứa rong tươi xanh đen ướt, buộc miệng, không chữ số"
-  },
-  {
-   "id": "bg_gim_wholesale_store",
-   "kind": "background",
-   "source": "draw",
-   "brief": "cửa hàng bán buôn rong biển ở chợ Hàn: chồng các bó 마른김 (bó 100 lá) cao, thùng carton, biển hiệu '김' trên mái, thẻ giá trống"
   },
   {
    "id": "gim_bundle_sok",
@@ -4348,12 +4274,6 @@
    "kind": "sticker",
    "source": "draw",
    "brief": "lá cờ Hàn Quốc (태극기) cắm trên cán nhỏ, bay nhẹ"
-  },
-  {
-   "id": "bg_snack_factory_packaging",
-   "kind": "background",
-   "source": "draw",
-   "brief": "dây chuyền đóng gói thực phẩm trong nhà máy lớn, băng chuyền với túi nhỏ, không logo"
   },
   {
    "id": "seasoned_gim_sheets",
@@ -4428,18 +4348,6 @@
    "plain": true
   },
   {
-   "id": "grill_rack",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "vỉ nướng lưới kim loại có tay cầm (석쇠)"
-  },
-  {
-   "id": "yeontan_briquette",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "viên than tổ ong (연탄) hình trụ nhiều lỗ, màu đen xám"
-  },
-  {
    "id": "clip_gim_toasting",
    "kind": "clip",
    "source": "stock",
@@ -4478,12 +4386,6 @@
    "kind": "scene",
    "source": "draw",
    "brief": "bà 정옥 (bà cụ Hàn 72 tuổi, tóc bạc ngắn uốn nhẹ, áo khoác chần bông đỏ đô, khăn len kem quàng cổ, kính gọng tròn) cùng hai đứa cháu nhỏ quanh bàn cuộn kimbap, bọn trẻ cười, đĩa kimbap đầy, ánh nắng cuối tuần"
-  },
-  {
-   "id": "bg_mart_seasoned_gim",
-   "kind": "background",
-   "source": "draw",
-   "brief": "kệ siêu thị Hàn bày đầy hộp 조미김 và dải 도시락김 nhiều màu, biển '조미김' trên kệ, thẻ giá trống; nhãn hiệu tưởng tượng, không logo thật"
   },
   {
    "id": "dosirak_gim_pack",
@@ -4653,12 +4555,6 @@
    "plain": true
   },
   {
-   "id": "laver_seeding_nets",
-   "kind": "polaroid",
-   "source": "draw",
-   "brief": "lưới nuôi rong căng trên khung, người cài bào tử (chỉ thấy tay/người nhỏ)"
-  },
-  {
    "id": "jeonnam_map",
    "kind": "sticker",
    "source": "draw",
@@ -4785,22 +4681,10 @@
    "brief": "phễu lớn: phía trên núi rong tươi từ thuyền đổ vào, cổ phễu hẹp có một xưởng nhỏ, phía dưới chỉ vài bó rong khô ra tới bàn ăn"
   },
   {
-   "id": "door_narrow",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "cánh cửa rất hẹp, phía sau một núi rong tươi chen chúc không lọt qua"
-  },
-  {
    "id": "up_big_down_small",
    "kind": "sticker",
    "source": "draw",
    "brief": "hai mũi tên: mũi tên đỏ đi lên to dài, mũi tên xanh đi xuống nhỏ ngắn"
-  },
-  {
-   "id": "bg_traditional_market",
-   "kind": "background",
-   "source": "draw",
-   "brief": "phố chợ truyền thống có mái che, các sạp hàng đồ khô, người đi xa mờ; không thẻ giá, không bảng giá, không chữ số nhìn thấy"
   },
   {
    "id": "door_wide_narrow",
@@ -4877,14 +4761,6 @@
    "brief": "tờ thông báo thu hồi màu đỏ trắng, chữ '회수' lớn, hình gói rong nhỏ"
   },
   {
-   "id": "heavy_rain_sea",
-   "kind": "polaroid",
-   "source": "stock",
-   "query": "heavy rain falling on sea",
-   "brief": "mưa lớn trút xuống mặt biển, giọt mưa tung tóe",
-   "plain": true
-  },
-  {
    "id": "lab_testing",
    "kind": "polaroid",
    "source": "stock",
@@ -4935,18 +4811,6 @@
    "plain": true
   },
   {
-   "id": "airtight_container",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "hộp nhựa kín nắp khóa bốn cạnh đựng lá rong khô, có gói hút ẩm nhỏ bên trong"
-  },
-  {
-   "id": "freezer_drawer",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "ngăn tủ đông mở ra, đồ đông lạnh gói kín bên trong"
-  },
-  {
    "id": "bg_jeongok_kitchen",
    "kind": "background",
    "source": "draw",
@@ -4979,23 +4843,123 @@
    "brief": "nút đỏ '구독' và biểu tượng ngón tay cái thích, chuông thông báo"
   },
   {
-   "id": "thumb_gim_bundle",
-   "kind": "thumb",
-   "source": "draw",
-   "size": "1280x450",
-   "brief": "Một cảnh liền duy nhất, ánh nắng ấm buổi sáng chiếu qua cửa sổ bếp Hàn Quốc: nhân vật chính là MỘT xấp rong biển khô (마른김) màu đen xanh bóng, xếp chồng dày, buộc dây kiểu một bó 100 lá, to chiếm hơn 1/3 khung hình, đặt giữa-phải trên mặt bàn gỗ. Gắn trên xấp rong là một thẻ giá đỏ thật to (không có chữ số). Bên trái, bàn tay một bà cụ (tay áo chần bông đỏ đô) cầm chổi nhỏ đang quét dầu tía tô lên một lá rong, cạnh đó hũ muối và vỉ nướng nhỏ; chỉ thấy tay, không thấy mặt buồn. Nền mờ: cửa sổ nhìn ra biển xanh có các hàng cọc lưới nuôi rong. Không chia đôi trước/sau, không ảnh ghép, không mũi tên. Màu bão hòa, tương phản mạnh, dễ nhận ra ở cỡ 160px, không có chữ."
-  },
-  {
-   "id": "price_down_stop",
-   "kind": "sticker",
-   "source": "draw",
-   "brief": "mũi tên đỏ dày đi xuống rồi dừng lại, đầu mũi tên chạm lên một tấm ván gỗ dày nằm ngang (ván màu nâu ấm), ý 'giá rơi nhưng dừng trên ván'; không chữ, không chữ số"
-  },
-  {
    "id": "rice_seaweed_hands",
    "kind": "polaroid",
    "source": "draw",
    "brief": "cận cảnh bàn tay cầm thìa cơm trắng gói trong lá rong biển khô (김), bàn ăn gia đình Hàn, ánh sáng ấm; không nhãn mác"
+  },
+  {
+   "id": "clip_fresh_laver_haul",
+   "kind": "clip",
+   "source": "stock",
+   "query": "fresh seaweed harvest pulled from sea net",
+   "brief": "video <6 s: rong biển tươi (물김) xanh đen ướt được kéo lên khỏi mặt biển từ lưới/dây nuôi, nước nhỏ giọt; chỉ thấy tay hoặc máy kéo, không mặt người, không chữ",
+   "plain": true
+  },
+  {
+   "id": "clip_kimbap_rolling",
+   "kind": "clip",
+   "source": "stock",
+   "query": "rolling kimbap seaweed bamboo mat hands",
+   "brief": "video <6 s: hai bàn tay cuộn kimbap trên mành tre, lá rong khô đen phủ cơm trắng và nhân nhiều màu; chỉ thấy tay, không chữ, không logo",
+   "plain": true
+  },
+  {
+   "id": "clip_oil_brush_gim",
+   "kind": "clip",
+   "source": "stock",
+   "query": "brushing oil on dried seaweed sheet",
+   "brief": "video <6 s: chổi nhỏ quét dầu (dầu tía tô/dầu mè) lên lá rong khô đen rồi rắc muối hạt; chỉ thấy tay, cận cảnh, ánh ấm, không chữ",
+   "plain": true
+  },
+  {
+   "id": "clip_laver_seeding",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "video <6 s: người nuôi rong căng/thả lưới giống (김발) xuống biển hoặc quay lưới trong bể gieo bào tử; người nhỏ, từ sau lưng hoặc chỉ thấy tay, không chữ"
+  },
+  {
+   "id": "clip_rain_on_sea",
+   "kind": "clip",
+   "source": "stock",
+   "query": "heavy rain falling on sea surface",
+   "brief": "video <6 s: mưa lớn trút xuống mặt biển xám, giọt mưa tung tóe trên mặt nước, cận đến trung cảnh, không người, không chữ",
+   "plain": true
+  },
+  {
+   "id": "clip_rice_gim_wrap",
+   "kind": "clip",
+   "source": "stock",
+   "query": "wrapping rice with seaweed chopsticks",
+   "brief": "video <6 s: đôi đũa gắp miếng cơm trắng gói trong lá rong khô trên bàn ăn gia đình châu Á; chỉ thấy tay, không mặt, không chữ",
+   "plain": true
+  },
+  {
+   "id": "bg_fish_auction_real",
+   "kind": "background",
+   "source": "stock",
+   "query": "fish market auction hall crates morning",
+   "brief": "sàn đấu giá hải sản ở cảng cá buổi sáng: nền xi măng ướt, thùng nhựa, sọt hàng xếp dài, người ở xa nhỏ; không bảng giá, không chữ lớn"
+  },
+  {
+   "id": "bg_dried_seaweed_shop_real",
+   "kind": "background",
+   "source": "draw",
+   "brief": "cửa hàng/sạp bán buôn rong biển khô: nhiều chồng lá rong đen xếp cao, bó buộc dây; không thẻ giá, không chữ lớn, không mặt người"
+  },
+  {
+   "id": "bg_food_packing_line_real",
+   "kind": "background",
+   "source": "draw",
+   "brief": "dây chuyền đóng gói thực phẩm trong nhà máy: băng chuyền chạy với các gói/khay nhỏ, máy móc inox, công nhân xa hoặc không có; không logo"
+  },
+  {
+   "id": "bg_snack_aisle_real",
+   "kind": "background",
+   "source": "draw",
+   "brief": "kệ siêu thị bày nhiều gói snack rong biển/đồ ăn khô màu sắc, nhìn nghiêng, mờ được; không thẻ giá đọc được, không logo lớn"
+  },
+  {
+   "id": "bg_market_street_real",
+   "kind": "background",
+   "source": "stock",
+   "query": "traditional asian market street stalls",
+   "brief": "phố chợ truyền thống châu Á có mái che, các sạp đồ khô hai bên, người đi xa nhỏ, từ sau lưng; không bảng giá đọc được"
+  },
+  {
+   "id": "thermometer_real",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "nhiệt kế thủy tinh có cột đỏ dâng cao, nền trong suốt, không vạch số đọc được"
+  },
+  {
+   "id": "grill_rack_real",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "vỉ nướng lưới kim loại có tay cầm (석쇠), nhìn chéo từ trên, nền trong suốt"
+  },
+  {
+   "id": "airtight_box_real",
+   "kind": "sticker",
+   "source": "stock",
+   "query": "airtight plastic food container lid",
+   "brief": "hộp nhựa kín nắp khóa bốn cạnh, trong suốt, nền trong suốt, không nhãn",
+   "plain": true
+  },
+  {
+   "id": "freezer_drawer_real",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "ngăn tủ đông mở ra với đồ đông lạnh gói kín, hơi lạnh nhẹ, không nhãn đọc được"
+  },
+  {
+   "id": "thumb_gim_photo",
+   "kind": "thumb",
+   "source": "stock",
+   "size": "1280x720",
+   "query": "stack of dried seaweed nori sheets on wooden table",
+   "brief": "Ảnh thật ngang: MỘT chồng lá rong biển khô (마른김) đen ánh xanh bóng, xếp dày, to và sắc nét, đặt ở nửa dưới hoặc lệch phải khung trên mặt bàn gỗ, ánh nắng ấm; nửa trên thoáng để đặt chữ; không chữ, không logo, không mặt người, màu đậm dễ nhận ở cỡ 160px.",
+   "plain": true
   }
  ]
 }

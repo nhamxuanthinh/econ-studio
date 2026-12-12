@@ -6,19 +6,21 @@
  ],
  "title": "\"이제 김도 아껴 먹어요\" 수출 1조 넘는데 김값만 안 내리는 진짜 이유",
  "thumbnail": {
+  "style": "photo",
   "images": [
-   "thumb_gim_bundle"
+   "thumb_gim_photo"
   ],
-  "arrow": false,
-  "line1": "\"바다에선 버린다던데\"",
-  "line2": "금값 된 우리 마른김",
+  "line1": "\"바다에선 [버린다던데]\"",
+  "line2": "[금값] 된 우리 마른김",
   "tag": "열 장에 1,515원?!",
   "image_briefs": [
    {
-    "id": "thumb_gim_bundle",
+    "id": "thumb_gim_photo",
     "kind": "thumb",
-    "size": "1280x450",
-    "brief": "Một cảnh liền duy nhất, ánh nắng ấm buổi sáng chiếu qua cửa sổ bếp Hàn Quốc: nhân vật chính là MỘT xấp rong biển khô (마른김) màu đen xanh bóng, xếp chồng dày, buộc dây kiểu một bó 100 lá, to chiếm hơn 1/3 khung hình, đặt giữa-phải trên mặt bàn gỗ. Gắn trên xấp rong là một thẻ giá đỏ thật to (không có chữ số). Bên trái, bàn tay một bà cụ (tay áo chần bông đỏ đô) cầm chổi nhỏ đang quét dầu tía tô lên một lá rong, cạnh đó hũ muối và vỉ nướng nhỏ; chỉ thấy tay, không thấy mặt buồn. Nền mờ: cửa sổ nhìn ra biển xanh có các hàng cọc lưới nuôi rong. Không chia đôi trước/sau, không ảnh ghép, không mũi tên. Màu bão hòa, tương phản mạnh, dễ nhận ra ở cỡ 160px, không có chữ."
+    "source": "stock",
+    "size": "1280x720",
+    "query": "stack of dried seaweed nori sheets on wooden table",
+    "brief": "Ảnh thật ngang: MỘT chồng lá rong biển khô (마른김) đen ánh xanh bóng, xếp dày, to và sắc nét, đặt ở nửa dưới hoặc lệch phải khung trên mặt bàn gỗ, ánh nắng ấm; nửa trên thoáng để đặt chữ; không chữ, không logo, không mặt người, màu đậm dễ nhận ở cỡ 160px."
    }
   ]
  },
