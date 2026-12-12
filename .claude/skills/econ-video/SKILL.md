@@ -108,7 +108,7 @@ Each stage ends on its gate. Pass the slug in every agent prompt; agents know th
 
 After the loop, report per video: title, duration, the upload folder path, the reviewer's scores,
 and anything the owner should know (failed videos with reasons, low-confidence facts, assets you
-reinterpreted). Upload folders hold: `video.mp4`, `thumbnail.jpg`, `title.txt`, `description.txt`,
+reinterpreted). Upload folders hold: `<slug>.mp4` (e.g. `03-ko.mp4`), `thumbnail.jpg`, `title.txt`, `description.txt`,
 `tags.txt`, `pinned_comment.txt`, `upload.json`, `media.html`. Give the owner the `media.html` path
 and how many real clips and photos it lists. On YouTube the owner ticks "altered or synthetic
 content" because the voice is AI.

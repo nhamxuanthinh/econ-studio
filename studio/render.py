@@ -267,7 +267,7 @@ def video(slug: str) -> Path:
     body = "".join(f"file '{Path(s['png']).as_posix()}'\nduration {s['dur']:.3f}\n" for s in specs)
     body += f"file '{Path(specs[-1]['png']).as_posix()}'\n"
     lst.write_text(body, encoding="utf-8")
-    out = pd / "upload" / "video.mp4"
+    out = project.video_path(slug)
     out.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stats",
                     "-f", "concat", "-safe", "0", "-i", str(bg_list),

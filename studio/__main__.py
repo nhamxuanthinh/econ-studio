@@ -197,12 +197,12 @@ def cmd_produce(a):
 def cmd_verify(a):
     up = project.pdir(a.slug) / "upload"
     ok = True
-    for f in ("video.mp4", "thumbnail.jpg", "title.txt", "description.txt", "tags.txt", "pinned_comment.txt", "upload.json", "media.html"):
+    for f in (project.video_name(a.slug), "thumbnail.jpg", "title.txt", "description.txt", "tags.txt", "pinned_comment.txt", "upload.json", "media.html"):
         p = up / f
         print(f"  {f}: {p.stat().st_size:,} B" if p.is_file() else f"  {f}: THIẾU")
         ok &= p.is_file()
     if ok:
-        vd = tts.duration(up / "video.mp4")
+        vd = tts.duration(project.video_path(a.slug))
         ad = project.load(a.slug, "audio/timeline.json")["duration"]
         print(f"  video {vd / 60:.2f} phút (audio {ad / 60:.2f})")
         ok &= abs(vd - ad) < 3
@@ -210,7 +210,7 @@ def cmd_verify(a):
         im = Image.open(up / "thumbnail.jpg")
         ok &= im.size == (1280, 720) and (up / "thumbnail.jpg").stat().st_size < 2_000_000
         probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_name,width,height",
-                                "-of", "csv=p=0", str(up / "video.mp4")], capture_output=True, text=True).stdout.split()
+                                "-of", "csv=p=0", str(project.video_path(a.slug))], capture_output=True, text=True).stdout.split()
         print("  streams:", probe)
     print("verify:", "OK" if ok else "LỖI")
     return 0 if ok else 1

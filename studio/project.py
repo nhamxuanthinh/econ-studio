@@ -12,7 +12,7 @@ data/studio/
     assets/*.svg                 econ-illustrator
     audio/                       TTS ai33 từng đoạn + narration.wav + timeline.json
     frames/                      PNG từng beat
-    upload/                      ĐẦU RA CUỐI: video.mp4, thumbnail.jpg, title.txt, description.txt,
+    upload/                      ĐẦU RA CUỐI: <slug>.mp4, thumbnail.jpg, title.txt, description.txt,
                                  tags.txt, pinned_comment.txt, upload.json
 """
 from __future__ import annotations
@@ -30,6 +30,15 @@ STAGES = ("research", "script", "review", "visuals", "illustrate", "tts", "rende
 
 def pdir(slug: str) -> Path:
     return S.data_dir / slug
+
+
+def video_name(slug: str) -> str:
+    """Tên file video đầu ra theo số thứ tự video (01-ko.mp4...), chia sẻ khỏi phải đổi tên."""
+    return f"{slug}.mp4"
+
+
+def video_path(slug: str) -> Path:
+    return pdir(slug) / "upload" / video_name(slug)
 
 
 def load(slug: str, name: str, default=None):

@@ -130,7 +130,8 @@ def build(slug: str) -> Path:
 <div class="src">Nguồn: {page} · Tác giả: {who} · {lic_s}{' · ' + ' · '.join(extra) if extra else ''}{' · tìm: “' + e(lic['query']) + '”' if lic.get('query') else ''}</div>
 <ul>{''.join(uses)}</ul></div></section>""")
 
-    vid = '<video id="player" src="video.mp4" controls preload="metadata"></video>' if (up / "video.mp4").is_file() else '<video id="player"></video>'
+    vn = project.video_name(slug)
+    vid = f'<video id="player" src="{e(vn)}" controls preload="metadata"></video>' if (up / vn).is_file() else '<video id="player"></video>'
     doc = f"""<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ảnh & clip thật · {e(slug)}</title><style>{CSS}</style></head><body>
 <header><div class="meta"><h1>Ảnh &amp; clip thật trong video · {e(slug)}</h1><div class="sub">{e(title)}</div>
