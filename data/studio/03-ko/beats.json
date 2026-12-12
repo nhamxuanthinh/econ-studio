@@ -566,7 +566,7 @@
    "cards": [
     {
      "type": "clip",
-     "asset": "bg_forklift_warehouse",
+     "asset": "clip_forklift_rice_sacks",
      "label": "시장격리",
      "caption": "쌀을 시장에서\n빼내는 일",
      "tag": "▶ 영상"
@@ -766,7 +766,7 @@
    "cards": [
     {
      "type": "clip",
-     "asset": "bg_rice_mill_factory",
+     "asset": "clip_rice_mill2",
      "label": "방앗간",
      "caption": "막 찧어 온 쌀\n냄새부터 달랐죠",
      "tag": "▶ 영상"
@@ -781,6 +781,10 @@
      "type": "sticker",
      "asset": "onggi_rice_jar",
      "tag": "쌀독"
+    },
+    {
+     "type": "note",
+     "text": "커다란\n쌀독"
     }
    ]
   },
@@ -1727,6 +1731,10 @@
      "type": "sticker",
      "asset": "rice_paddy_icon",
      "tag": "논도?"
+    },
+    {
+     "type": "note",
+     "text": "쌀만이\n아니다"
     }
    ]
   },
@@ -3039,7 +3047,7 @@
    "cards": [
     {
      "type": "polaroid",
-     "asset": "rice_warehouse_inside",
+     "asset": "rice_wholesale_sacks",
      "caption": "비상용 창고",
      "tag": ""
     },
@@ -3377,7 +3385,7 @@
     {
      "type": "headline",
      "outlet": "경향신문",
-     "title": "장관 \"생산자로선 억울할 수 있는 값\"",
+     "title": "장관 \"생산자로선 억울할 수도\"",
      "date": "2026년 2월"
     }
    ]
@@ -3520,7 +3528,7 @@
     {
      "type": "headline",
      "outlet": "뉴스1",
-     "title": "농경연 월별 조사, 집 쌀 소비 줄어",
+     "title": "농경연 조사, 집 쌀 소비 줄어",
      "date": "2026년 11월"
     }
    ]
@@ -4003,7 +4011,7 @@
    "cards": [
     {
      "type": "clip",
-     "asset": "bg_rice_pouring_jar",
+     "asset": "clip_rice_pouring_jar",
      "label": "보관법",
      "caption": "밀폐 용기나 병에\n나눠 담아 냉장고로",
      "tag": "▶ 영상"
@@ -4167,7 +4175,7 @@
     },
     {
      "type": "note",
-     "text": "누구 하나의\n욕심 때문만은 아냐"
+     "text": "누구 하나의\n욕심 탓만은\n아니에요"
     }
    ]
   },
@@ -4409,6 +4417,10 @@
      "type": "sticker",
      "asset": "comment_bubbles",
      "tag": "댓글"
+    },
+    {
+     "type": "note",
+     "text": "댓글에\nA 또는 B"
     }
    ]
   },
@@ -4419,6 +4431,10 @@
      "type": "sticker",
      "asset": "subscribe_bell",
      "tag": "구독"
+    },
+    {
+     "type": "note",
+     "text": "구독·좋아요\n부탁드려요"
     }
    ]
   },
@@ -5411,6 +5427,27 @@
    "kind": "sticker",
    "source": "draw",
    "brief": "bông lúa vàng trĩu hạt kiểu minh họa phẳng"
+  },
+  {
+   "id": "clip_rice_pouring_jar",
+   "kind": "clip",
+   "source": "stock",
+   "query": "pouring rice into jar",
+   "brief": "rót gạo trắng vào hũ thủy tinh/hộp kín, cận cảnh, chỉ thấy tay"
+  },
+  {
+   "id": "clip_rice_mill2",
+   "kind": "clip",
+   "source": "stock",
+   "query": "rice mill white rice pouring spout",
+   "brief": "gạo trắng vừa xát chảy từ vòi máy xay vào rổ, chỉ thấy tay"
+  },
+  {
+   "id": "clip_forklift_rice_sacks",
+   "kind": "clip",
+   "source": "stock",
+   "query": "rice sacks conveyor truck loading",
+   "brief": "bao gạo đi lên băng chuyền ra xe tải ở nhà máy xay"
   }
  ]
 }
