@@ -163,6 +163,8 @@ def frame_specs(slug: str) -> list[dict]:
             cards.append(c)
         end = tl["lines"][i + 1]["start"] if i + 1 < len(tl["lines"]) else tl["duration"] + 1.5
         specs.append({"line": ln["id"], "start": item["start"], "dur": round(end - item["start"], 3), "bg": bg, "clip": clip,
+                      # ghi đè chuyển cảnh nằm NGOÀI "beat": beat là khoá cache lớp thẻ, thêm vào đó thì vẽ lại mọi khung
+                      "transition": str(b.get("transition", "") or ""),
                       "beat": {"bg": "", "topic": b.get("topic", sec.get("chapter", "")),
                                "source": b.get("source", ""), "sub": ln["text"],
                                "logo": lang.channel, "lang": lang.code, "cards": cards}})
@@ -470,7 +472,7 @@ def transition_plan(slug: str, specs: list[dict], runs: list[dict]) -> dict[int,
         elif real(a) != real(b):
             why = "style"
         eff, sec = TRANSITIONS[why] if why else (None, 0)
-        o = str(first.get("beat", {}).get("transition", "") or "")
+        o = str(first.get("transition", "") or "")
         if o:                                      # đạo diễn hình ghi đè cho đúng chỗ này
             if o == "none":
                 eff = None

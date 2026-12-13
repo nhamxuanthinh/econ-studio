@@ -440,7 +440,7 @@ def test_transition_plan_rules(tmp_path, monkeypatch):
     rows = [("l1", "real1", ""), ("l2", "real2", ""), ("l3", "drawn", ""), ("l4", "real1", ""), ("l5", "real1", "clipx"),
             ("l6", "real3", ""), ("l7", "real2", "")]
     specs = [{"line": l, "bg": bg, "clip": c, "dur": 3.0, "beat": {}} for l, bg, c in rows]
-    specs[5]["beat"]["transition"] = "none"            # đạo diễn tắt chuyển cảnh ở đây
+    specs[5]["transition"] = "none"            # đạo diễn tắt chuyển cảnh ở đây
     runs = [r for r in render._runs(specs) if r["nf"] > 0]
     plan = render.transition_plan("v", specs, runs)
     why = {specs[runs[i]["lines"][0]]["line"]: w for i, (_, _, w) in plan.items()}
@@ -520,8 +520,8 @@ def test_transition_override_bad_seconds_does_not_crash(tmp_path, monkeypatch):
     project.save("v", "script.json", {"sections": [{"id": "s1", "kind": "point", "chapter": "A",
                                                     "lines": [{"id": "l1"}, {"id": "l2"}, {"id": "l3"}]}]})
     specs = [{"line": l, "bg": b, "clip": "", "dur": 3.0, "beat": {}} for l, b in (("l1", "a"), ("l2", "b"), ("l3", "c"))]
-    specs[1]["beat"]["transition"] = "fadeblack:0.5s"
-    specs[2]["beat"]["transition"] = "dissolve:abc"
+    specs[1]["transition"] = "fadeblack:0.5s"
+    specs[2]["transition"] = "dissolve:abc"
     runs = [r for r in render._runs(specs) if r["nf"] > 0]
     plan = render.transition_plan("v", specs, runs)
     assert plan[1][:2] == ("fadeblack", 15) and plan[2][0] == "dissolve"
@@ -561,3 +561,27 @@ def test_sfx_plan_rules_and_mix(tmp_path, monkeypatch):
     diff = y[k:k + sfx.SR // 2] - v[k:k + sfx.SR // 2]
     assert 0 < np.sqrt((diff ** 2).mean()) < np.sqrt((v ** 2).mean()) / 2
     assert project.load("v", "frames/sfx.json")[0]["sound"] == "sparkle"
+
+
+def test_transition_override_reaches_plan_from_beats(tmp_path, monkeypatch):
+    """beats.json "transition" phải đi qua frame_specs tới transition_plan (trước đây bị rơi mất ở frame_specs),
+    và không nằm trong "beat" (khoá cache lớp thẻ: thêm vào đó thì mọi khung cũ bị vẽ lại)."""
+    from studio import render, project
+    pdir = tmp_path / "v"
+    (pdir / "assets").mkdir(parents=True)
+    monkeypatch.setattr(project, "pdir", lambda slug: pdir)
+    for a in ("a", "b", "c"):
+        (pdir / "assets" / f"{a}.jpg").write_bytes(b"x")
+    project.save("v", "script.json", {"sections": [{"id": "s1", "kind": "point", "chapter": "A",
+                                                    "lines": [{"id": l, "text": "t"} for l in ("l1", "l2", "l3")]}]})
+    project.save("v", "beats.json", {"beats": [{"line": "l1", "bg": "a"},
+                                               {"line": "l2", "bg": "b", "transition": "fadeblack:0.5"},
+                                               {"line": "l3", "bg": "c"}]})
+    project.save("v", "audio/timeline.json", {"duration": 9.0, "lines": [{"line": "l1", "start": 0.0},
+                                                                         {"line": "l2", "start": 3.0},
+                                                                         {"line": "l3", "start": 6.0}]})
+    specs = render.frame_specs("v")
+    assert specs[1]["transition"] == "fadeblack:0.5" and "transition" not in specs[1]["beat"]
+    runs = [r for r in render._runs(specs) if r["nf"] > 0]
+    plan = render.transition_plan("v", specs, runs)
+    assert plan[1] == ("fadeblack", 15, "beats") and 2 not in plan     # l3: cùng đoạn, vẽ -> vẽ: cắt thẳng
