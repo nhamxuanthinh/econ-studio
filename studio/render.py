@@ -574,8 +574,9 @@ def video(slug: str) -> Path:
                   for i, (e, n, w) in sorted(plan.items())])
     out = project.video_path(slug)
     out.parent.mkdir(parents=True, exist_ok=True)
-    from . import music
+    from . import music, sfx
     narr = project.pdir(slug) / "audio" / "narration.wav"
+    narr = sfx.mix(slug, specs, narr) or narr       # hiệu ứng âm (studio/sounds/) theo luật biên tập, dưới giọng
     total = sum(r["nf"] for r in runs) / FPS
     mx = music.mix_args(slug, narr, total, 2)       # nhạc nền nhẹ dưới giọng (data/music/); không có thì chỉ giọng
     audio = ["-map", "1:a"]

@@ -120,3 +120,31 @@ does not change (the transition replaces the first frames of the next scene).
 Override on the first line of a scene in beats.json: `"transition": "none"` or an xfade name with
 optional seconds (`"fadeblack:1.0"`, `"wipeleft"`). Use it rarely: for a deliberate hard cut into a
 shock number, or a held fade before the ending. The plan of a render is in `frames/transitions.json`.
+
+## Sound effects (editor rules, applied automatically at render, every language)
+
+The channel's own sound kit lives in `studio/sounds/` (in git; table in its README.md).
+`studio/sfx.py` places one sound at the start of a line, under the voice (its loudest moment 12 dB below the voice's average), by the same
+kind of fixed meaning as transitions. **The rules are the same for every language** (ko, ja, any
+language added later): they read card types, section kinds and symbols, never the words, so no
+per-language setup is needed and no rule may depend on one language's wording.
+
+| Moment | Sound |
+|---|---|
+| `focus` card | reveal (always) |
+| first line of a `twist` section | whoosh (always) |
+| last line of the video | shimmer_up (always) |
+| first line of the video | sparkle |
+| `term` card | ding_up |
+| `question` card, `big` with `?` / `？` | hmm |
+| new `clip` card | whoosh |
+| first line of `tips` | success |
+| `big` on a section's first line (first/second, rank) | ding |
+| data card with `↑` | rise |
+| `checklist`, first sticker/polaroid of a section | pop |
+| a new character appears | plunk |
+
+Apart from the "always" rows, sounds are at least 9 s apart (about 3 per minute). You rarely need to
+touch this. Override a line in beats.json with `"sfx": "none"`, a sound name (`"rise"`) or a list
+(`["whoosh", "reveal"]`); `package.json` `"sfx": "none"` turns them off for a video. Preview with
+`python -m studio sfx <slug>`; the plan of a render is in `frames/sfx.json`.

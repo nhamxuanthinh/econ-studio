@@ -265,6 +265,12 @@ def beats(slug: str, need_assets: bool = True) -> list[Issue]:
         if first and not bt.get("bg"):
             iss.append(("error", ln["id"], "beat đầu tiên phải có bg"))
         first = False
+        o = bt.get("sfx")
+        if o and o != "none":
+            from . import sfx
+            bad = [s for s in ([o] if isinstance(o, str) else o) if s not in sfx.names()]
+            if bad:
+                iss.append(("error", ln["id"], f"sfx không có trong studio/sounds/: {', '.join(map(str, bad))}"))
         cards = bt.get("cards") or []
         if len(cards) > 2:
             iss.append(("error", ln["id"], "tối đa 2 thẻ một khung"))

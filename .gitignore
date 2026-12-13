@@ -26,6 +26,8 @@ data/analysis/channel_scan/*/
 *.db
 *.sqlite
 data/library/
+# ngoại lệ: kho hiệu ứng âm của kênh (nhỏ, cố định, dùng cho mọi ngôn ngữ) - phải có ở mọi máy
+!studio/sounds/*.mp3
 
 # nội dung video (JSON nhỏ, không có key): đưa lên git để dùng lại ở máy khác.
 # Clip/ảnh/âm thanh/khung hình/upload vẫn bị bỏ qua.

@@ -22,6 +22,17 @@ def _print_issues(what: str, iss) -> bool:
     return not errs
 
 
+def cmd_sfx(a):
+    from . import sfx
+    ev = sfx.plan(a.slug, project.load(a.slug, "frames/frames.json"))
+    for e in ev:
+        print(f"{e['at']:8.1f}s  {e['line']:8} {e['sound']:12} {e['why']}")
+    specs = project.load(a.slug, "frames/frames.json")
+    mins = (specs[-1]["start"] + specs[-1]["dur"]) / 60 if specs else 0
+    print(f"{len(ev)} âm / {mins:.1f} phút ({len(ev) / max(mins, 0.1):.1f} âm/phút)")
+    return 0
+
+
 def cmd_music(a):
     from . import music
     ts = music.tracks()
@@ -245,6 +256,7 @@ def main(argv=None):
     p = sp.add_parser("add"); p.add_argument("file"); p.add_argument("--lang", default="ko", choices=list(langs.LANGS), help="ngôn ngữ mặc định nếu file không ghi 'lang:'"); p.set_defaults(fn=cmd_add)
     sp.add_parser("queue").set_defaults(fn=cmd_queue)
     sp.add_parser("music", help="nghe và xếp hạng kho nhạc nền (êm nhất trước)").set_defaults(fn=cmd_music)
+    p = sp.add_parser("sfx", help="xem trước hiệu ứng âm sẽ đặt ở câu nào (cần frames/frames.json)"); p.add_argument("slug"); p.set_defaults(fn=cmd_sfx)
     sp.add_parser("next").set_defaults(fn=cmd_next)
     p = sp.add_parser("status"); p.add_argument("slug"); p.add_argument("--status"); p.add_argument("--stage"); p.add_argument("--error"); p.set_defaults(fn=cmd_status)
     p = sp.add_parser("check"); p.add_argument("slug"); p.add_argument("what", nargs="+", choices=list(checks.ALL)); p.add_argument("--draft", action="store_true", help="chưa có ảnh: bỏ qua kiểm tra file asset"); p.set_defaults(fn=cmd_check)

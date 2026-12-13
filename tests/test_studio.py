@@ -525,3 +525,39 @@ def test_transition_override_bad_seconds_does_not_crash(tmp_path, monkeypatch):
     runs = [r for r in render._runs(specs) if r["nf"] > 0]
     plan = render.transition_plan("v", specs, runs)
     assert plan[1][:2] == ("fadeblack", 15) and plan[2][0] == "dissolve"
+
+
+def test_sfx_plan_rules_and_mix(tmp_path, monkeypatch):
+    """Luật SFX dùng chung mọi ngôn ngữ: đọc loại thẻ / loại đoạn / ký hiệu, không đọc chữ."""
+    import numpy as np
+    from studio import project, sfx
+    pdir = tmp_path / "v"
+    pdir.mkdir()
+    monkeypatch.setattr(project, "pdir", lambda slug: pdir)
+    project.save("v", "script.json", {"sections": [
+        {"id": "s01", "kind": "hook", "lines": [{"id": f"s01-0{i}"} for i in range(1, 5)]},
+        {"id": "s02", "kind": "twist", "lines": [{"id": "s02-01"}, {"id": "s02-02"}]},
+        {"id": "s03", "kind": "cta", "lines": [{"id": "s03-01"}, {"id": "s03-02"}]}]})
+    cards = {"s01-02": [{"type": "big", "text": "なぜ？"}],                 # tiếng Nhật: dấu hỏi toàn khổ
+             "s01-03": [{"type": "stat", "value": "3", "sub": "↑"}],          # quá gần âm trước: bỏ
+             "s01-04": [{"type": "focus", "text": "x"}],                     # ưu tiên 1: luôn đặt
+             "s02-02": [{"type": "term", "term": "t"}]}
+    specs = [{"line": l, "start": t, "dur": 3, "clip": "", "beat": {"cards": cards.get(l, [])}}
+             for l, t in [("s01-01", 0), ("s01-02", 10), ("s01-03", 12), ("s01-04", 14), ("s02-01", 15),
+                          ("s02-02", 30), ("s03-01", 33), ("s03-02", 34)]]
+    project.save("v", "beats.json", {"beats": [{"line": "s03-01", "sfx": "none"}]})
+    got = [(e["line"], e["sound"]) for e in sfx.plan("v", specs)]
+    assert got == [("s01-01", "sparkle"), ("s01-02", "hmm"), ("s01-04", "reveal"), ("s02-01", "whoosh"),
+                   ("s02-02", "ding_up"), ("s03-02", "shimmer_up")]
+    project.save("v", "package.json", {"sfx": "none"})
+    assert sfx.plan("v", specs) == []
+    project.save("v", "package.json", {})
+    voice = tmp_path / "narration.wav"
+    _tone(voice, "0.3*sin(2*PI*180*t)", 38)
+    out = sfx.mix("v", specs, voice)
+    y, v = sfx._pcm(out), sfx._pcm(voice)
+    assert len(y) >= len(v) and np.abs(y).max() <= 1.0
+    k = int(14 * sfx.SR)                                  # chỗ có reveal: khác giọng gốc, nhưng nhỏ hơn giọng
+    diff = y[k:k + sfx.SR // 2] - v[k:k + sfx.SR // 2]
+    assert 0 < np.sqrt((diff ** 2).mean()) < np.sqrt((v ** 2).mean()) / 2
+    assert project.load("v", "frames/sfx.json")[0]["sound"] == "sparkle"
