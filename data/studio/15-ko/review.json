@@ -1,0 +1,261 @@
+{
+ "round": 2,
+ "scores": {
+  "hook": 8,
+  "structure": 8,
+  "accuracy": 8,
+  "fairness": 8,
+  "language": 8,
+  "packaging": 8,
+  "policy": 9
+ },
+ "verdict": "pass",
+ "checked_sources": [
+  "f01",
+  "f02",
+  "f06",
+  "f07",
+  "f08",
+  "f09",
+  "f10",
+  "f12",
+  "f13",
+  "f14",
+  "f15",
+  "f16",
+  "f18",
+  "f19",
+  "f20",
+  "f21",
+  "f22",
+  "f23",
+  "f24",
+  "f29",
+  "f30",
+  "f31",
+  "f35",
+  "f36",
+  "f37",
+  "f38",
+  "f42",
+  "f43",
+  "f44",
+  "f45",
+  "f49",
+  "f51",
+  "f54",
+  "f59",
+  "f60",
+  "f61",
+  "f62",
+  "f63",
+  "f64",
+  "f65",
+  "f72",
+  "f78",
+  "f79",
+  "f83"
+ ],
+ "rules": {
+  "Ti1": 1,
+  "Ti2": 1,
+  "Ti3": 1,
+  "Ti4": 1,
+  "Ti5": 1,
+  "Th1": 1,
+  "Th2": 1,
+  "Th3": 1,
+  "Th4": 1,
+  "Th5": 1,
+  "H1": 1,
+  "H2": 1,
+  "H3": 1,
+  "H4": 1,
+  "H5": 1
+ },
+ "notes": "Vòng 2. Đã mở lại 서울신문 2025-06-19 (v.daum.net/v/20250619050212161): f78 '착시 효과다' và f79 '전체 거래액을 기준으로 계산한 이익률은 0.8~0.9%' khớp nguyên văn. Nhưng các câu trả lời Q&A là lời của chính phóng viên (강동용·이영준), bài đứng về phía 도매법인; không có đại diện công ty nào được trích (xem issue s09-07). Đã mở f83 (경인일보 2023, Jeju): '출하 후 장기간 저장하는 중만생종' khớp, mẹo 1 giờ có nguồn. Derived f80 = 1022/0.724-1022 = 389.6, f81 = 2343/0.851-2343 = 410.2: đúng; f82 = 14.6/49.2 = 29.7%: đúng. Đánh giá f82: người viết đúng khi bác cách viết vòng 1 của tôi. Câu tôi đề xuất, '절반쯤이 유통비용이고, 그중 이윤은 일곱에 하나쯤', đặt 1/7 (14,6% của GIÁ TIÊU DÙNG) sau '그중' (tức trong CHI PHÍ LƯU THÔNG). Người nghe sẽ hiểu lãi = 1/7 của chi phí lưu thông, trong khi thực tế là ~30%, nên câu của tôi sai thước đo. Câu mới '그중 이윤은 셋에 하나도 안 되고' (29,7% < 33,3%) đúng chiều và đúng gốc. Với cả hai số, gốc là giá tiêu dùng theo KREI (17,1+17,5+14,6=49,2). Đã đối chiếu lại các dòng mà story editor đổi: s02-09 (bỏ số), s03-20 (bỏ 590원, vẫn đúng 'tối thiểu sản xuất một nửa'), s06 (chuỗi 4 ngón tay), s07-02..04, s08-06/09, s09, s12-04/05; không dòng nào làm hỏng fact. Đạt: 'check facts script package --draft' = OK, 5.239 ký tự (~16,1 phút), '그런데' 2, '아니라' 1, 31 dòng có chữ số.",
+ "issues": [
+  {
+   "severity": "error",
+   "status": "resolved",
+   "line": "s07-02",
+   "problem": "'작년 이맘때' dùng cho tháng 5/2025 trong video phát tháng 12.",
+   "fix": "Đã đổi thành '작년 봄' ở s01-05, s04-15, s07-02; '작년 이맘때' giờ chỉ còn ở s08-08 (tháng 12): đúng."
+  },
+  {
+   "severity": "error",
+   "status": "resolved",
+   "line": "s02-14",
+   "problem": "'다섯에 하나 꼴로 쪼그라들었고' trùng cụm với mức giảm 21%.",
+   "fix": "s02-13 mới: '도매값이 1년 새 다섯 토막에 한 토막만 남았고' (f44: 371/1872 = 19,8%), rõ nghĩa và đúng."
+  },
+  {
+   "severity": "error",
+   "status": "resolved",
+   "line": "s11-02",
+   "problem": "Mẹo 'mua nhiều hành sớm để dành' mâu thuẫn với s05-03.",
+   "fix": "s11-07/08: hành sớm mua vừa đủ ăn, muốn để dành thì đợi 중만생 từ tháng 6 (f83, đã đối chiếu)."
+  },
+  {
+   "severity": "error",
+   "status": "resolved",
+   "line": "s09-03",
+   "problem": "Không có lời phản bác của 도매법인.",
+   "fix": "s09-07..09 thêm '착시 효과' và 'bán 100 won không lãi nổi 1 won' (f78/f79, khớp nguồn); s09-03 đổi thành '수수료 수입'; phạt tiền có năm 2018 và đã chung thẩm (s09-05/06). Còn một chỗ gán nguồn chưa chính xác, xem issue mới s09-07."
+  },
+  {
+   "severity": "error",
+   "status": "resolved",
+   "line": "title",
+   "problem": "'마트는 1,900원' ở thì hiện tại, không có mùa.",
+   "fix": "Tiêu đề mới '\"양파 안 싸던데요\" 밭은 반토막, 마트는 찔끔 내린 진짜 이유': không có số, đúng với cả mùa xuân lẫn thông điệp của video (giá lẻ giảm 21%). Ti 5/5."
+  },
+  {
+   "severity": "warn",
+   "status": "resolved",
+   "line": "s06-13",
+   "problem": "Chi phí đấu giá/bốc dỡ bị tính vào 차비; 72,4% bị lẫn với 차비.",
+   "fix": "s06-09 'quy định 차비 là phần sau đấu giá', s06-11 'phí đấu giá do nông dân trả', s06-22 thêm nhãn '밭에서부터 따진', và có ghi chú trong disclaimer."
+  },
+  {
+   "severity": "warn",
+   "status": "resolved",
+   "line": "s09-06",
+   "problem": "Phần lãi 1/7 của toàn bộ nông sản bị áp cho hành.",
+   "fix": "s09-10..12 + f82 (xem notes: câu của người viết đúng hơn câu tôi đề xuất ở vòng 1)."
+  },
+  {
+   "severity": "warn",
+   "status": "resolved",
+   "line": "s09-04",
+   "problem": "Án phạt 116억 không có năm.",
+   "fix": "s09-05/06 '2018년 … 최종 확정'."
+  },
+  {
+   "severity": "warn",
+   "status": "resolved",
+   "line": "s12-06",
+   "problem": "Phép tính ở phần kết là vòng tròn và hứa quá.",
+   "fix": "s12-04/05 thêm '평균으로 치면 … 대략 짐작됩니다' và bỏ con số 1.300 được trình bày như kết quả. Chấp nhận."
+  },
+  {
+   "severity": "warn",
+   "status": "resolved",
+   "line": "s07-18",
+   "problem": "Quay lại dùng % mà không nói.",
+   "fix": "s07-14 '비율로 보면…' + s07-15 '원으로 따지면 이번에도 비슷한 만큼' (f80/f81)."
+  },
+  {
+   "severity": "warn",
+   "status": "resolved",
+   "line": "structure",
+   "problem": "~64 số được đọc ra; nhiều cụm số dày.",
+   "fix": "Đã bỏ 6~9cm, 1995 ở context, 2022 ở worry, 2030, 1.900 xe ben, 590원, 이달 9일, 1.300원; còn 31 dòng có chữ số, ước tính ~50 số được đọc ra."
+  },
+  {
+   "severity": "warn",
+   "status": "resolved",
+   "line": "s06-25",
+   "problem": "Point 2 không có câu bridge.",
+   "fix": "s06-25 mới: '그럼 마트값은 정말 찔끔만 내렸을까요? 원으로 따져 보면 다릅니다.'"
+  },
+  {
+   "severity": "warn",
+   "status": "open",
+   "line": "s08-02",
+   "problem": "'지금은 12월', '이달 초 2,500원쯤' chỉ đúng nếu video đăng trong tháng 12/2026.",
+   "fix": "Đăng trước ~28/12/2026; nếu muộn hơn, cập nhật số KAMIS và đổi thành '지난 12월 초'."
+  },
+  {
+   "severity": "warn",
+   "status": "resolved",
+   "line": "s03-15",
+   "problem": "Người em không được nói là nhân vật hư cấu.",
+   "fix": "s03-17 '덕수 씨 역시 … 가상의 인물입니다.'"
+  },
+  {
+   "severity": "warn",
+   "status": "resolved",
+   "line": "s09-09",
+   "problem": "Dùng 'mùa xuân' cho số liệu ngày 25/6.",
+   "fix": "s09-15 '초여름 수확철엔'. f32 (kukinews 403) vẫn chưa mở được nhưng s09-14 đã rào '분석은 있어요'."
+  },
+  {
+   "severity": "warn",
+   "status": "resolved",
+   "line": "s06-05",
+   "problem": "Gán nguồn cho một 선별장.",
+   "fix": "s06-10 '몇 해 전 신문 보도로는'."
+  },
+  {
+   "severity": "warn",
+   "status": "resolved",
+   "line": "s11-08",
+   "problem": "Hứa tiết kiệm tiền nhưng không có nguồn.",
+   "fix": "s11-11 đã hạ giọng: '혹시 … 보이면, 찌개나 볶음용으론 충분합니다'."
+  },
+  {
+   "severity": "warn",
+   "status": "resolved",
+   "line": "s09-13",
+   "problem": "14 dòng dài quá 40 ký tự.",
+   "fix": "Giờ còn 3 dòng 41 ký tự (s02-16, s09-03, s09-15): chấp nhận."
+  },
+  {
+   "severity": "warn",
+   "status": "resolved",
+   "line": "s05-09",
+   "problem": "'먹는 사람은 줄었습니다'.",
+   "fix": "s05-10 '우리가 먹는 양도 줄었습니다'."
+  },
+  {
+   "severity": "warn",
+   "status": "resolved",
+   "line": "thumbnail",
+   "problem": "Tag không có mùa.",
+   "fix": "'봄엔 500원이 1,900원?!'."
+  },
+  {
+   "severity": "warn",
+   "status": "open",
+   "line": "s09-01",
+   "problem": "Phần fair dài 20 dòng, vượt trần 15 của ghi chú §4, và bắt đầu ở ~70% thay vì ~75%.",
+   "fix": "Cắt đúng 5 dòng, giữ nguyên phản bác (s09-07..09) và án phạt có năm (s09-05/06): cắt s09-04 (đã có ý ở s09-03), s09-16 (kiểm tra thuốc trừ sâu, không phải nội dung tranh cãi), s09-18 (1995), s09-20 (bridge, vì s10-01 đã nối), s09-12 (gộp vào s09-10: '양파만이 아니라 농산물 전체로 보면, 우리가 낸 값의 절반쯤이 유통비용이에요.'). Còn 15 dòng."
+  },
+  {
+   "severity": "warn",
+   "status": "open",
+   "line": "s09-07",
+   "problem": "'작년 한 신문은 법인 쪽 설명을 이렇게 전했어요': trong bài 서울신문, câu trả lời Q&A là lời của chính phóng viên (bài đứng về phía 도매법인); không có người của công ty được trích. Gán 'lời giải thích của phía công ty' là hơi quá. f78 claim '도매법인 쪽은 … 반박했다' cũng vậy.",
+   "fix": "'작년 한 신문은 법인 편에서 이렇게 반박했어요. \"착시 효과다.\"' Sửa f78/f79 claim thành '한 신문 기사는 … 착시 효과라고 반박했다'."
+  },
+  {
+   "severity": "warn",
+   "status": "open",
+   "line": "s09-12",
+   "problem": "'양파만 따로 나눈 자료는 아직 없고요' khẳng định là không có dữ liệu, nhưng không có nguồn. Báo cáo gốc 유통실태조사 của aT có thể có bảng chia theo từng mặt hàng; chỉ là ta chưa thấy.",
+   "fix": "Nếu giữ dòng: '오늘 본 자료엔 양파만 따로 나눈 숫자가 없어요.' Nếu cắt để còn 15 dòng thì lỗi này tự hết."
+  },
+  {
+   "severity": "warn",
+   "status": "open",
+   "line": "s07-09",
+   "problem": "'2,400원 하던 마트값' làm tròn từ 2.391,6 (f74) nhưng không có từ rào (quy tắc làm tròn).",
+   "fix": "'2,400원쯤 하던 마트값에서…'"
+  },
+  {
+   "severity": "warn",
+   "status": "open",
+   "line": "s02-09",
+   "problem": "'덤프트럭으로 실어도 끝없이 줄을 설 만큼' phóng đại thay cho con số có nguồn (~1.900 xe, f69); ghi chú ưu tiên số lượng đời thường cụ thể.",
+   "fix": "'큰 덤프트럭 천구백 대쯤 분량이었어요' (f69; nếu cần giữ ngân sách số thì chuyển một số khác lên card), hoặc nói không có số: '큰 덤프트럭이 줄줄이 실어 나를 만큼이었어요'. Bỏ '끝없이'."
+  },
+  {
+   "severity": "warn",
+   "status": "open",
+   "line": "s11-14",
+   "problem": "Dòng nói nội dung của f63 nhưng mất danh sách fact id.",
+   "fix": "Thêm 'facts': ['f63']."
+  }
+ ]
+}

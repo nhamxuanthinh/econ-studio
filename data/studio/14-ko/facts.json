@@ -1,0 +1,1165 @@
+{
+ "paradox": {
+  "statement": "소주 세금은 세 번 깎였고 공장 출고가도 내렸는데, 식당 소주는 6천 원에서 꿈쩍도 안 하고 오히려 올랐습니다",
+  "confirmed": true,
+  "evidence": [
+   "f01",
+   "f02",
+   "f03",
+   "f04",
+   "f07",
+   "f08",
+   "f11",
+   "f12"
+  ],
+  "note": "Nghịch lý đứng vững: 2024 기준판매비율 22% -> 참이슬 출고가 1.247 -> 1.115 won (-132), mart/편의점 giảm 150-200 won, CPI 가공식품 소주 âm 3 tháng liền; nhưng CPI 외식 소주 tháng 1/2024 +4,8%, cả năm 2024 +0,9%. 2026: tỷ lệ lên 23,2% (lần 2, hãng không đổi giá), 11/2026 외식 소주 +3,5% (cao hơn CPI 2,7% và 외식 3,0%). 7/12/2026 국세청 행정예고 lần 3: 30,9% từ 1/1/2027, tính ra -47 won/chai nhưng 하이트진로 tuyên bố đóng băng giá xuất xưởng. THƯỚC ĐO: 'giảm' là giá xuất xưởng (출고가, đã gồm thuế, chưa VAT bán lẻ) và giá bán lẻ mart/편의점; 'tăng' là chỉ số CPI 외식 소주 (% so với cùng kỳ), không phải giá tuyệt đối. Mức '6천 원' là giá phổ biến do báo chí khảo sát (서울 주요 상권 6.000 안팎, 일반 5.000-6.000), không phải số thống kê chính thức. LƯU Ý CÔNG BẰNG: từ 9/2024 đến 5/2025 CPI 외식 소주 từng âm 9 tháng (quán giảm giá câu khách) - phải nói."
+ },
+ "angle_note": "Kể quanh một chai 참이슬 360ml trên bàn quán thịt nướng và hoá đơn của chính người xem: thuế đã giảm 3 lần, chai ở mart 1.300-1.400 won, quán nhập ~1.400-1.900 won mà vẫn bán 6.000. Người 60+ là người tỉnh táo: họ nhớ thời 2.000-3.000 won/chai, và năm nay lại nghe 'thuế soju giảm từ tháng 1' - video giải thích vì sao 47 won đó sẽ không đến bàn ăn (giá tròn nghìn won, rượu bù lỗ cho cả quán, hãng giữ phần thuế giảm) và chỉ cách giữ tiền (xem giá soju trên menu, quán 셀프 1.500 won, uống ở nhà).",
+ "topic_fit": {
+  "scores": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "T4": 1,
+   "T5": 1,
+   "T6": 1,
+   "T7": 1
+  },
+  "angle": "Một vật: chai 소주 360ml (참이슬/처음처럼) và giá trên menu quán = hoá đơn của người xem. Nghịch lý < 25 chữ: '세금은 세 번 내렸는데 소주는 6천 원'. Khung tỉnh táo/giữ tiền: 'thuế giảm thì giá giảm' chỉ đúng một nửa - ở mart đúng, ở quán thì không; biết vì sao để chọn quán và đừng chờ 47 won tháng 1/2027. Không kể về phố quán nhậu / văn hoá 회식 (video flop của kênh tham chiếu 04/12 '소주를 공짜로 줘도 안 와요' là về con hẻm quán nhậu).",
+  "verdict_quote": "식당 소주는 이제 안 시켜요",
+  "why": "Không có điểm 0. T6 cho 1 nhưng cần lưu ý: kênh tham chiếu đăng ngày 04/12/2026 video về 술집 골목 có chữ 소주 trong tiêu đề (flop) - vật thể và nghịch lý khác (con hẻm vắng vs giá chai soju), nên tiêu đề/thumbnail phải lấy chai soju + con số won làm trung tâm, không dùng hình con hẻm/quán vắng."
+ },
+ "facts": [
+  {
+   "id": "f01",
+   "claim": "2024년 기준판매비율 도입으로 참이슬 후레쉬(360㎖ 병) 출고가는 1247원에서 1115원으로 132원 내렸다",
+   "claim_vi": "Năm 2024 nhờ 기준판매비율, giá xuất xưởng 참이슬 360ml giảm từ 1.247 xuống 1.115 won (-132 won).",
+   "value": "1115",
+   "unit": "원",
+   "as_of": "2024",
+   "source": {
+    "outlet": "아주경제",
+    "title": "하이트진로·롯데칠성, 내년 1월부터 소주 출고가 인하",
+    "url": "https://www.ajunews.com/view/20231218162940670",
+    "published": "2023-12-18",
+    "quote": "이에 참이슬 후레쉬(360㎖ 병)의 출고가는 1247원에서 1115원으로 132원 인하된다."
+   },
+   "confidence": "high",
+   "note": "출고가 = giá xuất xưởng đã gồm 주세+교육세, trước VAT phân phối."
+  },
+  {
+   "id": "f02",
+   "claim": "그런데 2024년 외식 소주 가격은 전년보다 오히려 0.9% 올랐다",
+   "claim_vi": "Nhưng giá soju ở quán (CPI 외식) năm 2024 lại tăng 0,9%.",
+   "value": "0.9",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "한국경제TV",
+    "title": "내년에도 소주 세금 인하...소비자 가격은 그대로",
+    "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080129",
+    "published": "2026-12-08",
+    "quote": "하지만 2024년 외식 소주 가격은 전년보다 오히려 0.9% 올랐습니다."
+   },
+   "confidence": "high",
+   "note": "Chỉ số CPI 외식 소주 bình quân năm, không phải giá tuyệt đối."
+  },
+  {
+   "id": "f03",
+   "claim": "출고가가 내린 2024년 1월에도 외식 소주 가격은 1년 전보다 4.8% 올랐다(2월 3.9%, 3월 1.9%)",
+   "claim_vi": "Ngay tháng 1/2024 khi giá xuất xưởng giảm, giá soju ở quán vẫn +4,8% so với cùng kỳ.",
+   "value": "4.8",
+   "unit": "%",
+   "as_of": "2024-01",
+   "source": {
+    "outlet": "서울신문",
+    "title": "소주·라면값 편의점 내릴 때 음식점은 올렸다",
+    "url": "https://m.seoul.co.kr/news/2024/04/06/20240406500003",
+    "published": "2024-04-06",
+    "quote": "전년 동월 대비 외식 소주 가격 상승률은 1월 4.8%, 2월 3.9%, 3월 1.9%로 집계됐다."
+   },
+   "confidence": "high",
+   "note": "CPI 외식 소주, so với cùng tháng năm trước."
+  },
+  {
+   "id": "f04",
+   "claim": "같은 때 마트·편의점 소주 가격은 1월 -0.6%, 2월 -1.1%, 3월 -1.4%로 석 달 연속 내렸다",
+   "claim_vi": "Cùng lúc đó giá soju ở mart/cửa hàng tiện lợi giảm 3 tháng liền (-0,6%, -1,1%, -1,4%).",
+   "value": "-1.4",
+   "unit": "%",
+   "as_of": "2024-03",
+   "source": {
+    "outlet": "서울신문",
+    "title": "소주·라면값 편의점 내릴 때 음식점은 올렸다",
+    "url": "https://m.seoul.co.kr/news/2024/04/06/20240406500003",
+    "published": "2024-04-06",
+    "quote": "전년 동월 대비 소주 가격 상승률은 지난 1월 -0.6%, 2월 -1.1%, 3월 -1.4%로 집계됐다."
+   },
+   "confidence": "high",
+   "note": "CPI 가공식품 소주 (bán lẻ: mart, 편의점)."
+  },
+  {
+   "id": "f05",
+   "claim": "편의점 참이슬 360㎖ 한 병은 2100원에서 1900원으로 200원 내렸다",
+   "claim_vi": "Ở cửa hàng tiện lợi, 참이슬 giảm 2.100 -> 1.900 won (1/2024).",
+   "value": "1900",
+   "unit": "원",
+   "as_of": "2024-01",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "편의점 소줏값 내렸다…참이슬·처음처럼 360㎖ 1900원으로",
+    "url": "https://www.newsis.com/view/NISX20240102_0002578563",
+    "published": "2024-01-02",
+    "quote": "대표 제품인 참이슬 360㎖ 한병은 2100원에서 1900원으로 200원(9.5%) 인하된다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f06",
+   "claim": "이마트는 참이슬 360㎖ 한 병을 1480원에서 1330원으로 150원 내렸다",
+   "claim_vi": "Emart giảm 참이슬 từ 1.480 xuống 1.330 won.",
+   "value": "1330",
+   "unit": "원",
+   "as_of": "2024-01",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "편의점 소줏값 내렸다…참이슬·처음처럼 360㎖ 1900원으로",
+    "url": "https://www.newsis.com/view/NISX20240102_0002578563",
+    "published": "2024-01-02",
+    "quote": "이마트는 전날부터 하이트진로의 대표 상품인 '참이슬' 360㎖ 한 병 가격을 기존 1480원에서 1330원으로 150원(10%) 인하했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f07",
+   "claim": "2026년 초 소주 기준판매비율을 22.0%에서 23.2%로 올렸을 때(두 번째 세금 인하)는 두 회사 모두 값을 건드리지 않았다",
+   "claim_vi": "Đầu 2026 tỷ lệ tăng 22,0% -> 23,2% (lần giảm thuế thứ 2) nhưng hai hãng không đổi giá.",
+   "value": "23.2",
+   "unit": "%",
+   "as_of": "2026-01",
+   "source": {
+    "outlet": "뉴스스페이스",
+    "title": "[이슈&논란] 병당 47원 소주 세금 인하…하이트진로는 '출고가 동결' 택한 이유",
+    "url": "https://www.newsspace.kr/news/article.html?no=17191",
+    "published": "2026-12-09",
+    "quote": "지난해 말 소주 비율을 22.0%에서 23.2%로 올렸을 때는 두 회사 모두 값을 건드리지 않았다."
+   },
+   "confidence": "high",
+   "note": "'지난해 말' trong bài 12/2026 = cuối 2025, áp dụng từ 1/2026."
+  },
+  {
+   "id": "f08",
+   "claim": "국세청은 2026년 12월 소주 기준판매비율을 23.2%에서 30.9%로 7.7%포인트 올리는 개정안을 행정예고했다(세 번째)",
+   "claim_vi": "12/2026 국세청 dự thảo nâng tỷ lệ 23,2% -> 30,9% (lần 3), áp dụng 1/1/2027.",
+   "value": "30.9",
+   "unit": "%",
+   "as_of": "2026-12",
+   "source": {
+    "outlet": "뉴스스페이스",
+    "title": "[이슈&논란] 병당 47원 소주 세금 인하…하이트진로는 '출고가 동결' 택한 이유",
+    "url": "https://www.newsspace.kr/news/article.html?no=17191",
+    "published": "2026-12-09",
+    "quote": "행정예고문에 따르면 소주 기준판매비율은 현행 23.2%에서 30.9%로 7.7%포인트(p) 오른다."
+   },
+   "confidence": "high",
+   "note": "Mới là 행정예고 (nhận ý kiến tới 27/12), chưa phải quyết định cuối."
+  },
+  {
+   "id": "f09",
+   "claim": "세금 감소분을 다 반영하면 참이슬 360ml 출고가는 1115원에서 약 1068원으로, 처음처럼은 약 1110원에서 1063원 수준으로 내려간다",
+   "claim_vi": "Nếu phản ánh hết phần thuế giảm, 참이슬 1.115 -> ~1.068 won, 처음처럼 1.110 -> 1.063 won.",
+   "value": "1068",
+   "unit": "원",
+   "as_of": "2027-01",
+   "source": {
+    "outlet": "매일일보",
+    "title": "소주 세 부담 줄어드는데…'식당 소줏값'도 내려갈까",
+    "url": "https://www.m-i.kr/news/articleView.html?idxno=2029617",
+    "published": "2026-12-10",
+    "quote": "이를 적용하면 하이트진로의 참이슬 360ml 출고가는 병당 1115원에서 약 1068원으로, 롯데칠성음료의 처음처럼은 약 1110원에서 1063원 수준으로 내려간다."
+   },
+   "confidence": "medium",
+   "note": "Ước tính giả định giá trước thuế không đổi; chưa xảy ra."
+  },
+  {
+   "id": "f10",
+   "claim": "하이트진로는 출고가를 동결하기로 하며 포장재·물류비로 연간 600억원 이상 추가 비용이 든다고 설명했다",
+   "claim_vi": "하이트진로 đóng băng giá xuất xưởng, nói chi phí vỏ chai/logistics tăng >60 tỷ won/năm.",
+   "value": "600",
+   "unit": "억원",
+   "as_of": "2026-12",
+   "source": {
+    "outlet": "매일일보",
+    "title": "소주 세 부담 줄어드는데…'식당 소줏값'도 내려갈까",
+    "url": "https://www.m-i.kr/news/articleView.html?idxno=2029617",
+    "published": "2026-12-10",
+    "quote": "회사는 공병 등 포장재 납품단가와 물류비 상승으로 인건비와 판매관리비를 제외하고도 연간 600억원 이상의 추가 비용이 발생한다고 설명했다."
+   },
+   "confidence": "high",
+   "note": "Con số do chính công ty đưa ra."
+  },
+  {
+   "id": "f11",
+   "claim": "2026년 11월 외식 소주 물가는 1년 전보다 3.5% 올라 전체 물가(2.7%)와 외식 물가(3.0%)를 모두 웃돌았다",
+   "claim_vi": "11/2026 giá soju ở quán +3,5%, cao hơn CPI chung 2,7% và ăn ngoài 3,0%.",
+   "value": "3.5",
+   "unit": "%",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "뉴스스페이스",
+    "title": "[이슈&논란] 병당 47원 소주 세금 인하…하이트진로는 '출고가 동결' 택한 이유",
+    "url": "https://www.newsspace.kr/news/article.html?no=17191",
+    "published": "2026-12-09",
+    "quote": "지난달 외식 소주 물가는 1년 전보다 3.5% 올랐다. 같은 달 전체 소비자물가 상승률(2.7%)과 외식 물가 상승률(3.0%)을 모두 웃도는 수치다."
+   },
+   "confidence": "high",
+   "note": "'지난달' = 11/2026 (bài đăng 9/12/2026). CPI 외식 소주."
+  },
+  {
+   "id": "f12",
+   "claim": "식당 소주는 서울 주요 상권에서 6,000원 안팎이고 강남 일부는 8,000원을 넘는다",
+   "claim_vi": "Soju ở quán: khu chính Seoul khoảng 6.000 won, một số nơi Gangnam trên 8.000.",
+   "value": "6000",
+   "unit": "원",
+   "as_of": "2026-12",
+   "source": {
+    "outlet": "뉴스스페이스",
+    "title": "[이슈&논란] 병당 47원 소주 세금 인하…하이트진로는 '출고가 동결' 택한 이유",
+    "url": "https://www.newsspace.kr/news/article.html?no=17191",
+    "published": "2026-12-09",
+    "quote": "서울 주요 상권은 6,000원 안팎이고 강남 일부는 8,000원을 넘는다."
+   },
+   "confidence": "medium",
+   "note": "Giá khảo sát báo chí, không phải thống kê chính thức."
+  },
+  {
+   "id": "f13",
+   "claim": "일반 음식점 납품가는 소주 1병당 1천900원꼴로 편의점 소매가격과 엇비슷하다",
+   "claim_vi": "Quán nhập soju khoảng 1.900 won/chai (Gwangju), ngang giá cửa hàng tiện lợi.",
+   "value": "1900",
+   "unit": "원",
+   "as_of": "2026-10",
+   "source": {
+    "outlet": "파이낸셜뉴스(연합뉴스)",
+    "title": "'1천800원 vs 7천원'…광주 음식점 소주 가격 천차만별",
+    "url": "https://www.fnnews.com/news/202610010934198616",
+    "published": "2026-10-01",
+    "quote": "소주 1병당 1천900원, 맥주 1병당 2천100원꼴로 일반 편의점 소매가격과 엇비슷하다."
+   },
+   "confidence": "medium",
+   "note": "Lời một người trong ngành rượu Gwangju (5만8천/thùng 30 chai). Giá nhập khác nhau theo vùng."
+  },
+  {
+   "id": "f14",
+   "claim": "2026년 업소용 소주 360ml 통상 납품가격은 병당 1300~1500원이다",
+   "claim_vi": "Giá giao cho quán năm 2026 thường 1.300-1.500 won/chai.",
+   "value": "1500",
+   "unit": "원",
+   "as_of": "2026",
+   "source": {
+    "outlet": "뉴데일리경제",
+    "title": "소주·맥주 한 병에 1500원 … 식당 초저가 술값, 남는 장사일까",
+    "url": "https://biz.newdaily.co.kr/site/data/html/2026/10/22/2026102200128.html",
+    "published": "2026-10-22",
+    "quote": "주류 도매업체 견적 비교 플랫폼 주류찾자가 공개한 2026년 업소용 주류 가격 자료에서도 소주 360ml의 통상 납품가격은 병당 1300~1500원, 병맥주 500ml는 1500~1800원 수준으로 제시됐다."
+   },
+   "confidence": "medium",
+   "note": "Nền tảng so sánh báo giá bán buôn; f13 (1.900) là ước tính khác ở Gwangju -> nói 'chừng 1.500-1.900 won'."
+  },
+  {
+   "id": "f15",
+   "claim": "광주에는 소주를 1병당 1천800원에 파는 서민 음식점도, 7천원을 받는 고급 음식점도 있다",
+   "claim_vi": "Ở Gwangju có quán bán soju 1.800 won, có quán 7.000 won.",
+   "value": "1800",
+   "unit": "원",
+   "as_of": "2026-10",
+   "source": {
+    "outlet": "파이낸셜뉴스(연합뉴스)",
+    "title": "'1천800원 vs 7천원'…광주 음식점 소주 가격 천차만별",
+    "url": "https://www.fnnews.com/news/202610010934198616",
+    "published": "2026-10-01",
+    "quote": "소주(360㎖ 기준) 1병당 1천800원에 판매하는 '서민 음식점'이 있는가 하면 7천원을 받는 '고급 음식점'도 등장해 음식점 손님들 사이에 '폭리' 아니냐는 시선도 있다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f16",
+   "claim": "창원의 한 갈비집은 손님이 냉장고에서 직접 꺼내면 1500원, 직원이 가져다주면 5000원을 받는다",
+   "claim_vi": "Một quán sườn ở Changwon: tự lấy 1.500 won, nhân viên mang ra 5.000 won.",
+   "value": "1500",
+   "unit": "원",
+   "as_of": "2026-10",
+   "source": {
+    "outlet": "뉴데일리경제",
+    "title": "소주·맥주 한 병에 1500원 … 식당 초저가 술값, 남는 장사일까",
+    "url": "https://biz.newdaily.co.kr/site/data/html/2026/10/22/2026102200128.html",
+    "published": "2026-10-22",
+    "quote": "셀프 이용 시 1500원, 직원이 서빙할 경우 5000원을 받는 가격정책을 적용하고 있다."
+   },
+   "confidence": "high",
+   "note": "Cho thấy phần lớn chênh lệch là phí phục vụ/vận hành quán."
+  },
+  {
+   "id": "f17",
+   "claim": "일반음식점 영업이익률은 2022년 11.6%에서 2023년 8.9%, 2024년 8.7%로 떨어졌다",
+   "claim_vi": "Biên lợi nhuận quán ăn: 11,6% (2022) -> 8,9% (2023) -> 8,7% (2024).",
+   "value": "8.7",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "파이낸셜뉴스(연합뉴스)",
+    "title": "'1천800원 vs 7천원'…광주 음식점 소주 가격 천차만별",
+    "url": "https://www.fnnews.com/news/202610010934198616",
+    "published": "2026-10-01",
+    "quote": "재료비와 인건비 증가 속도가 매출 증가세를 웃돌면서 일반음식점의 영업이익률은 2022년 11.6%에서 2023년 8.9%로 떨어지며 10%대가 무너졌고, 2024년 8.7%로 더욱 낮아졌다."
+   },
+   "confidence": "high",
+   "note": "Nguồn gốc: 농식품부·농경연 외식업체 경영실태조사."
+  },
+  {
+   "id": "f18",
+   "claim": "일반음식점 매출에서 식재료비와 인건비 비중이 2024년에 처음으로 70%를 넘었다",
+   "claim_vi": "Nguyên liệu + nhân công vượt 70% doanh thu quán ăn lần đầu năm 2024.",
+   "value": "70",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "파이낸셜뉴스(연합뉴스)",
+    "title": "'1천800원 vs 7천원'…광주 음식점 소주 가격 천차만별",
+    "url": "https://www.fnnews.com/news/202610010934198616",
+    "published": "2026-10-01",
+    "quote": "국내 일반음식점의 매출에서 식재료비와 인건비가 차지하는 비중이 2024년에 처음으로 70%를 넘어선 것으로 나타났다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f19",
+   "claim": "\"출고가가 100원 정도 떨어지는 건데, 소줏값을 내리려면 1000원을 떨어뜨려야 한다\"는 게 식당 주인의 말이다",
+   "claim_vi": "Chủ quán: xuất xưởng giảm ~100 won, nhưng muốn giảm giá thì phải giảm tròn 1.000 won.",
+   "value": "1000",
+   "unit": "원",
+   "as_of": "2023-12",
+   "source": {
+    "outlet": "엠에스투데이",
+    "title": "소주 세금 내리는데 식당은 \"소줏값 못내려요\", 왜?",
+    "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=87166",
+    "published": "2023-12-19",
+    "quote": "사실상 출고가가 100원 정도 떨어지는 건데, 소줏값을 내릴려면 1000원을 떨어뜨려야 한다"
+   },
+   "confidence": "high",
+   "note": "Giá menu làm tròn theo 1.000 won (cơ chế 'giá bậc thang')."
+  },
+  {
+   "id": "f20",
+   "claim": "2022년 2월 참이슬 출고가가 85.4원 오르자 다수 음식점은 소줏값을 1000원 이상 올렸다",
+   "claim_vi": "2/2022 giá xuất xưởng tăng 85,4 won, nhiều quán tăng giá soju trên 1.000 won.",
+   "value": "85.4",
+   "unit": "원",
+   "as_of": "2022-02",
+   "source": {
+    "outlet": "서울신문",
+    "title": "소주 세금 10% 줄인다니 출고가 7% 올리는 업계… 희석된 소주 할인 효과",
+    "url": "https://m.seoul.co.kr/news/2023/12/17/20231217500101",
+    "published": "2023-12-17",
+    "quote": "지난해 2월 하이트진로가 참이슬, 진로 출고가를 7.9%(85.4원) 인상한 것을 빌미로 다수 음식점은 소주값을 1000원 이상 올렸다."
+   },
+   "confidence": "high",
+   "note": "'지난해' trong bài 12/2023 = 2022."
+  },
+  {
+   "id": "f21",
+   "claim": "세금 인하 직전인 2023년 11월 하이트진로는 출고가를 1166원에서 1247원으로 81원 올렸다",
+   "claim_vi": "Ngay trước khi giảm thuế, 11/2023 hãng tăng giá xuất xưởng 1.166 -> 1.247 won.",
+   "value": "81",
+   "unit": "원",
+   "as_of": "2023-11",
+   "source": {
+    "outlet": "아주경제",
+    "title": "[주간 유통 핫이슈] '참이슬'·'처음처럼' 출고가 내렸는데…식당 소줏값은 어떻게?",
+    "url": "https://www.ajunews.com/view/20231219155501503",
+    "published": "2023-12-19",
+    "quote": "앞서 지난 11월 하이트진로는 소주 출고가를 1166원에서 1247원으로 81원 올렸다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f22",
+   "claim": "업계는 주원료인 주정 가격이 10%, 병 가격이 20% 올랐다고 밝혔다",
+   "claim_vi": "Ngành nói giá cồn 주정 +10%, vỏ chai +20% (2023).",
+   "value": "20",
+   "unit": "%",
+   "as_of": "2023",
+   "source": {
+    "outlet": "서울신문",
+    "title": "소주 세금 10% 줄인다니 출고가 7% 올리는 업계… 희석된 소주 할인 효과",
+    "url": "https://m.seoul.co.kr/news/2023/12/17/20231217500101",
+    "published": "2023-12-17",
+    "quote": "주원료인 주정 가격이 10% 오르고 병 가격이 20% 상승하는 등 원가 부담이 커졌다"
+   },
+   "confidence": "medium",
+   "note": "Lời phía doanh nghiệp."
+  },
+  {
+   "id": "f23",
+   "claim": "2019년 참이슬 출고가는 병당 1015.7원에서 1081.2원으로 올랐다",
+   "claim_vi": "2019: giá xuất xưởng 1.015,7 -> 1.081,2 won.",
+   "value": "1081.2",
+   "unit": "원",
+   "as_of": "2019-05",
+   "source": {
+    "outlet": "이데일리",
+    "title": "\"참이슬 가격 오른다\"…하이트진로, 소주 6.45% 인상",
+    "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01767926622459400",
+    "published": "2019-04-24",
+    "quote": "하이트진로는 5월 1일(0시)부터 참이슬 후레쉬와 참이슬 오리지널(360㎖)의 공장 출고가격을 병당 1015.7원에서 65.5원 오른 1081.2원으로 변경한다고 24일 밝혔다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f24",
+   "claim": "참이슬 공장 출고가는 2012년 961.7원에서 2022년 1163.4원으로 10년 동안 200원가량 올랐다",
+   "claim_vi": "Giá xuất xưởng 참이슬: 961,7 won (2012) -> 1.163,4 won (2022), +~200 won trong 10 năm.",
+   "value": "961.7",
+   "unit": "원",
+   "as_of": "2022",
+   "source": {
+    "outlet": "의사나라뉴스",
+    "title": "소주 제조원가 550원인데 식당에선 6000원... 왜일까?",
+    "url": "https://mdmorenews.com/news/view.php?bIdx=4399",
+    "published": "2023-03-02",
+    "quote": "실제 국내에서 가장 많이 팔리는 소주인 하이트진로 참이슬의 공장 출고 가격은 2012년 961.7원에서 지난해 1163.4원으로 10년 동안 200원가량 오른 데 그쳤다."
+   },
+   "confidence": "high",
+   "note": "'지난해' = 2022. Số 1.163,4 lệch nhẹ với 1.166 ở f21 (cách làm tròn/sản phẩm) - dùng một nguồn trong một câu."
+  },
+  {
+   "id": "f25",
+   "claim": "식당 소주 한 병은 과거 2000원 수준에서 3000원, 4000원을 거쳐 6000원 시대까지 왔다",
+   "claim_vi": "Giá soju ở quán: 2.000 -> 3.000 -> 4.000 -> 6.000 won.",
+   "value": "6000",
+   "unit": "원",
+   "as_of": "2023",
+   "source": {
+    "outlet": "의사나라뉴스",
+    "title": "소주 제조원가 550원인데 식당에선 6000원... 왜일까?",
+    "url": "https://mdmorenews.com/news/view.php?bIdx=4399",
+    "published": "2023-03-02",
+    "quote": "특히 과거 2000원 수준이었던 식당의 소주 한병 가격이 3000원으로 올랐고, 몇 년 전부터 4000원으로, 급기야 6000원 시대까지 온 데는 제조사의 출고가 인상 탓이 아니라는 판단에서다."
+   },
+   "confidence": "medium",
+   "note": "Không có năm cụ thể cho từng mốc - kể như ký ức, không gắn năm."
+  },
+  {
+   "id": "f26",
+   "claim": "참이슬 360mL의 세전 반출가는 586원, 출고가는 1,115원이다",
+   "claim_vi": "Giá trước thuế 586 won, giá xuất xưởng 1.115 won.",
+   "value": "586",
+   "unit": "원",
+   "as_of": "2026",
+   "source": {
+    "outlet": "뉴스스페이스",
+    "title": "[이슈&논란] 병당 47원 소주 세금 인하…하이트진로는 '출고가 동결' 택한 이유",
+    "url": "https://www.newsspace.kr/news/article.html?no=17191",
+    "published": "2026-12-09",
+    "quote": "참이슬 360mL의 세전 반출가는 586원, 출고가는 1,115원이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f27",
+   "claim": "부가세까지 더한 병당 총세금은 522원에서 476원으로 46원가량 준다",
+   "claim_vi": "Tổng thuế/chai (gồm VAT) 522 -> 476 won, giảm ~46 won.",
+   "value": "522",
+   "unit": "원",
+   "as_of": "2026-12",
+   "source": {
+    "outlet": "뉴스스페이스",
+    "title": "[이슈&논란] 병당 47원 소주 세금 인하…하이트진로는 '출고가 동결' 택한 이유",
+    "url": "https://www.newsspace.kr/news/article.html?no=17191",
+    "published": "2026-12-09",
+    "quote": "10% 부가세까지 더하면 병당 총세금은 522원에서 476원으로 46원가량 준다."
+   },
+   "confidence": "medium",
+   "note": "Tính toán của báo theo công thức thuế; 522 = mức ở tỷ lệ 23,2%."
+  },
+  {
+   "id": "f28",
+   "claim": "6000원짜리 소주 한 병에서 음식점 마진은 4400원, 5000원일 때 3520원이다",
+   "claim_vi": "Quán lãi gộp 4.400 won/chai giá 6.000 (3.520 nếu bán 5.000).",
+   "value": "4400",
+   "unit": "원",
+   "as_of": "2023-02",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "[단독]소주 6000원 시대…음식점 4400원씩 남겨도 \"사장님 마음\"",
+    "url": "https://www.mt.co.kr/living/2023/02/23/2023022315240223403",
+    "published": "2023-02-23",
+    "quote": "음식점 마진은 소주 한병에 5000원일 때 3520원, 6000원일 때 4400원이다."
+   },
+   "confidence": "medium",
+   "note": "Lãi gộp trên chai (chưa trừ thuê nhà, nhân công), tính năm 2023."
+  },
+  {
+   "id": "f29",
+   "claim": "주류도매사는 통상 23~25%의 마진을 붙이고, 주류법상 제조사는 유통면허가 없다",
+   "claim_vi": "Nhà bán buôn cộng 23-25%; theo luật, hãng sản xuất không được tự phân phối.",
+   "value": "25",
+   "unit": "%",
+   "as_of": "2023-02",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "[단독]소주 6000원 시대…음식점 4400원씩 남겨도 \"사장님 마음\"",
+    "url": "https://www.mt.co.kr/living/2023/02/23/2023022315240223403",
+    "published": "2023-02-23",
+    "quote": "제조사가 만든 소주를 음식점 등에 공급하는 주류도매사는 통상 23~25%의 마진을 붙인다."
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f30",
+   "claim": "하이트진로 2026년 3분기 소주 부문 매출은 3675억원으로 3.5% 줄었지만 영업이익은 450억원으로 7.0% 늘었다",
+   "claim_vi": "Q3/2026 mảng soju 하이트진로: doanh thu -3,5% nhưng lợi nhuận +7,0%.",
+   "value": "7.0",
+   "unit": "%",
+   "as_of": "2026-Q3",
+   "source": {
+    "outlet": "증권경제신문",
+    "title": "하이트진로, 소주 세금 낮아진다···원가 부담 덜고 해외사업 승부수",
+    "url": "https://www.koreastocknews.com/news/articleView.html?idxno=122800",
+    "published": "2026-12-10",
+    "quote": "소주 부문 매출은 3675억원으로 3.5% 감소한 반면 영업이익은 450억원으로 7.0% 늘었다."
+   },
+   "confidence": "high",
+   "note": "Q3 2026 vs Q3 2025, hợp nhất."
+  },
+  {
+   "id": "f31",
+   "claim": "하이트진로는 광고선전비를 38.2% 줄여 이익을 지켰다",
+   "claim_vi": "하이트진로 giữ lợi nhuận nhờ cắt 38,2% chi quảng cáo (Q3).",
+   "value": "38.2",
+   "unit": "%",
+   "as_of": "2026-Q3",
+   "source": {
+    "outlet": "뉴스스페이스",
+    "title": "[이슈&논란] 병당 47원 소주 세금 인하…하이트진로는 '출고가 동결' 택한 이유",
+    "url": "https://www.newsspace.kr/news/article.html?no=17191",
+    "published": "2026-12-09",
+    "quote": "3분기 소주 매출이 3.5% 줄고도 영업이익이 7.0% 늘어난 하이트진로로서는, 광고선전비를 38.2% 줄여 지킨 이익을 세금 감소분으로 한 번 더 두껍게 할 여지가 생긴다."
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f32",
+   "claim": "병당 42원 세금 감소분을 희석식 소주 출고량에 단순 적용하면 연간 900억원대 세수가 준다",
+   "claim_vi": "Giảm 42 won/chai x sản lượng -> ngân sách mất ~90 tỷ won/năm.",
+   "value": "900",
+   "unit": "억원",
+   "as_of": "2027",
+   "source": {
+    "outlet": "뉴스스페이스",
+    "title": "[이슈&논란] 병당 47원 소주 세금 인하…하이트진로는 '출고가 동결' 택한 이유",
+    "url": "https://www.newsspace.kr/news/article.html?no=17191",
+    "published": "2026-12-09",
+    "quote": "참이슬 병당 42원(주세·교육세 기준) 감소분을 지난해 희석식 소주 출고량에 단순 적용하면 연간 900억원대 세수가 줄어드는 계산이 나온다."
+   },
+   "confidence": "low",
+   "note": "Phép tính đơn giản của báo - dùng hedge '추산'."
+  },
+  {
+   "id": "f33",
+   "claim": "2025년 희석식 소주 출고량은 79만3000kl로 전년보다 2.8% 줄었다",
+   "claim_vi": "Sản lượng soju pha 2025: 793.000 kl, -2,8%.",
+   "value": "79만3000",
+   "unit": "kl",
+   "as_of": "2025",
+   "source": {
+    "outlet": "뉴데일리경제",
+    "title": "소주·맥주 한 병에 1500원 … 식당 초저가 술값, 남는 장사일까",
+    "url": "https://biz.newdaily.co.kr/site/data/html/2026/10/22/2026102200128.html",
+    "published": "2026-10-22",
+    "quote": "희석식 소주도 79만3000kl로 같은 기간 2.8% 줄었다."
+   },
+   "confidence": "high",
+   "note": "국세청 국세통계 출고량."
+  },
+  {
+   "id": "f34",
+   "claim": "2025년 국내 주류 출고량은 298만8000kl로 1998년 이후 27년 만에 처음 300만kl를 밑돌았다",
+   "claim_vi": "Tổng sản lượng rượu 2025 dưới 3 triệu kl lần đầu sau 27 năm.",
+   "value": "298만8000",
+   "unit": "kl",
+   "as_of": "2025",
+   "source": {
+    "outlet": "뉴데일리경제",
+    "title": "소주·맥주 한 병에 1500원 … 식당 초저가 술값, 남는 장사일까",
+    "url": "https://biz.newdaily.co.kr/site/data/html/2026/10/22/2026102200128.html",
+    "published": "2026-10-22",
+    "quote": "국세청 국세통계포털에 따르면 2025년 국내 주류 출고량은 298만8000kl로 집계됐다. 국제통화기금(IMF) 외환위기 당시인 1998년 292만2000kl 이후 27년 만에 처음으로 300만kl를 밑돌았다."
+   },
+   "confidence": "high",
+   "note": "국세청 국세통계."
+  },
+  {
+   "id": "f35",
+   "claim": "LA 한인타운 식당 100곳의 소주 한 병 평균 가격은 2026년 11월 말 13.94달러였다",
+   "claim_vi": "LA Koreatown: giá soju trung bình ở 100 quán là 13,94 USD (cuối 11/2026).",
+   "value": "13.94",
+   "unit": "달러",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "미주중앙일보",
+    "title": "입고가는 4불인데 식당에선 14불…LA 한인타운 소주값 논란",
+    "url": "https://www.koreadaily.com/article/20261202011733427",
+    "published": "2026-12-02",
+    "quote": "본지가 LA 한인타운 내 100개 요식업소의 소주 가격을 취합해 분석한 결과 11월 말 기준 소주 한 병당 평균 가격은 13.94달러로 나타났다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f36",
+   "claim": "LA 식당들은 병당 입고가 4달러의 평균 3~4배를 메뉴에 붙인다",
+   "claim_vi": "Quán ở LA bán gấp 3-4 lần giá nhập 4 USD.",
+   "value": "4",
+   "unit": "달러",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "미주중앙일보",
+    "title": "입고가는 4불인데 식당에선 14불…LA 한인타운 소주값 논란",
+    "url": "https://www.koreadaily.com/article/20261202011733427",
+    "published": "2026-12-02",
+    "quote": "병당 4달러를 기준으로 보면 업소들은 평균 3~4배의 높은 가격을 메뉴에 올리고 있는 셈이다."
+   },
+   "confidence": "high",
+   "note": "So sánh quốc tế: hệ số nhân của quán Hàn ở Mỹ tương tự ở Hàn."
+  },
+  {
+   "id": "f37",
+   "claim": "대형마트·슈퍼에서 소주는 1300~1400원에 팔린다",
+   "claim_vi": "Ở mart/siêu thị soju giá 1.300-1.400 won (2026).",
+   "value": "1400",
+   "unit": "원",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "고물가 속 역발상…990원 소주·1000원대 김밥 뜬다",
+    "url": "https://www.heraldk.com/article/2026040117135542712",
+    "published": "2026-04-01",
+    "quote": "대형마트, 슈퍼에서 소주가 1300~1400원에 팔리는 점을 고려하면, 20~30% 싸진 가격이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f38",
+   "claim": "선양소주는 1병 990원짜리 '착한소주 990'을 동네 슈퍼마켓에만 990만병 공급했다",
+   "claim_vi": "선양소주 tung soju 990 won, 9,9 triệu chai, chỉ ở siêu thị khu phố.",
+   "value": "990",
+   "unit": "원",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "고물가 속 역발상…990원 소주·1000원대 김밥 뜬다",
+    "url": "https://www.heraldk.com/article/2026040117135542712",
+    "published": "2026-04-01",
+    "quote": "민생경제 회복과 골목상권 활성화를 위해 동네 슈퍼마켓에만 990만병을 공급한다."
+   },
+   "confidence": "high",
+   "note": "Hàng giới hạn; không bán được trong quán (f39). Có thể đã hết - kịch bản nói 'thời điểm ra mắt'."
+  },
+  {
+   "id": "f39",
+   "claim": "990원 소주는 동네 슈퍼마켓 전용이라 식당에서는 팔 수 없다",
+   "claim_vi": "Soju 990 won chỉ bán ở siêu thị khu phố, quán ăn không được bán.",
+   "value": "990",
+   "unit": "원",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "한국경제TV(네이트)",
+    "title": "'한 병에 990원'…착한소주가 유통 판 흔든다",
+    "url": "https://news.nate.com/view/20260408n32640",
+    "published": "2026-04-08",
+    "quote": "990원짜리 소주를 사서 식당에 팔면 최소 5배 이익을 볼 수 있는 만큼, 앞서 언급한 '되팔이족'이 기승을 부릴 수도 있는건데요."
+   },
+   "confidence": "high",
+   "note": "Câu tiếp theo trong bài: '대형마트와 편의점을 제외한 동네 슈퍼마켓 전용으로, 외식업소에서 판매할 수 없습니다.'"
+  },
+  {
+   "id": "f40",
+   "claim": "국민 10명 중 8명꼴은 식당 소주 적정가를 4천원대 이하로 봤다(3천원대 이하 45.9%, 4천원대 34.7%)",
+   "claim_vi": "Khảo sát 1/2024: ~8/10 người cho rằng giá hợp lý ở quán là dưới 5.000 won.",
+   "value": "45.9",
+   "unit": "%",
+   "as_of": "2023-12",
+   "source": {
+    "outlet": "경기일보(한양경제)",
+    "title": "\"소줏값 5천~6천원 말도 안 돼\" vs \"자영업자 속사정도 생각해야\"",
+    "url": "https://www.kyeonggi.com/article/20240105580003",
+    "published": "2024-01-05",
+    "quote": "이에 대해 응답자 중 45.9%는 ‘3천원대 이하’, 34.7%는 ‘4천원대’라고 답했따. 10명 중 8명 꼴로 적정 소주 판매가를 4천원대 이하로 꼽은 셈이다."
+   },
+   "confidence": "medium",
+   "note": "ARS 조원씨앤아이, n=1.002, 27-28/12/2023, sai số ±3,1%p, tỷ lệ phản hồi 2,5%."
+  },
+  {
+   "id": "f41",
+   "claim": "기준판매비율 도입 때 정부는 음식점도 술을 구입가보다 낮게 할인판매할 수 있다는 유권해석을 내놨다",
+   "claim_vi": "Chính phủ cho phép quán bán rượu dưới giá nhập (giảm giá) từ 2024.",
+   "value": "",
+   "unit": "",
+   "as_of": "2024-01",
+   "source": {
+    "outlet": "이투데이",
+    "title": "“왜 음식점만 내려야 하나요?”…6000원 된 소줏값 인하는 ‘언감생심’ [르포]",
+    "url": "https://www.etoday.co.kr/news/view/2322255",
+    "published": "2024-01-21",
+    "quote": "정부가 기준판매율 도입과 더불어 소매점, 음식점 등 주류 소매업자는 소비자를 대상으로 주류를 구입가보다 낮은 가격으로 할인판매할 수 있다는 유권해석도 내놨다."
+   },
+   "confidence": "high",
+   "note": "Đây là lý do có quán 1.500 won / 1.800 won (f15, f16)."
+  },
+  {
+   "id": "f42",
+   "claim": "식당 주인들은 출고가가 내려도 도매업자들이 가격을 내리지 않는다고 말한다",
+   "claim_vi": "Chủ quán: giá xuất xưởng giảm nhưng nhà bán buôn không giảm giá giao.",
+   "value": "",
+   "unit": "",
+   "as_of": "2024-01",
+   "source": {
+    "outlet": "이투데이",
+    "title": "“왜 음식점만 내려야 하나요?”…6000원 된 소줏값 인하는 ‘언감생심’ [르포]",
+    "url": "https://www.etoday.co.kr/news/view/2322255",
+    "published": "2024-01-21",
+    "quote": "소주 출고가가 내려간다고 해도 도매업자들이 가격을 내리지 않고 있다"
+   },
+   "confidence": "medium",
+   "note": "Lời một chủ quán ở Gangnam; chưa có số liệu chính thức về giá bán buôn."
+  },
+  {
+   "id": "f43",
+   "claim": "외식 소주 물가는 9개월 연속 내리다가 2025년 6월 0.1% 올라 반등했다",
+   "claim_vi": "CPI 외식 소주 giảm 9 tháng liền từ 9/2024, tới 6/2025 mới tăng lại 0,1%.",
+   "value": "0.1",
+   "unit": "%",
+   "as_of": "2025-06",
+   "source": {
+    "outlet": "대한경제",
+    "title": "소주·맥주 가격 상승 전환, 자영업자 '미끼 전략' 끝나나",
+    "url": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202507080945039120770",
+    "published": "2025-07-08",
+    "quote": "8일 통계청에 따르면 지난달 외식 소주 품목의 소비자물가지수가 전년 동월 대비 0.1% 상승한 것으로 나타났다. 이는 지난해 9월(-0.6%) 이후 9개월간 지속된 하락세가 처음으로 반전된 것이다."
+   },
+   "confidence": "high",
+   "note": "PHÍA BÊN KIA: đã có giai đoạn quán giảm giá (mồi câu khách) - 'fair'."
+  },
+  {
+   "id": "f44",
+   "claim": "2023년 외식 소주 물가 상승률은 7.3%로 마트·편의점 소주 2.6%의 2.8배였다",
+   "claim_vi": "2023: soju ở quán +7,3%, gấp 2,8 lần soju bán lẻ (+2,6%).",
+   "value": "7.3",
+   "unit": "%",
+   "as_of": "2023",
+   "source": {
+    "outlet": "서울신문",
+    "title": "소주·라면값 편의점 내릴 때 음식점은 올렸다",
+    "url": "https://m.seoul.co.kr/news/2024/04/06/20240406500003",
+    "published": "2024-04-06",
+    "quote": "지난해 외식 소주 물가 상승률은 7.3%로 일반 가공식품 소주 물가 상승률 2.6%의 2.8배에 이른다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f45",
+   "claim": "2025년 5월 전국 호프주점 수는 1년 전보다 8.3% 줄었다",
+   "claim_vi": "Số quán bia (호프) 5/2025 giảm 8,3% so với năm trước.",
+   "value": "8.3",
+   "unit": "%",
+   "as_of": "2025-05",
+   "source": {
+    "outlet": "토픽트리",
+    "title": "외식 소주·맥주 가격 10개월 만에 반등, 식당 판매가 최대 8천 원까지 상승",
+    "url": "https://topictree.co.kr/economy/liquor-prices-rebound/",
+    "published": "2025-07-14",
+    "quote": "올해 5월 기준 전국 호프주점 수는 1년 전보다 8.3% 감소했고"
+   },
+   "confidence": "medium",
+   "note": "Nguồn thứ cấp; dùng cho đoạn 'quán cũng khổ'."
+  },
+  {
+   "id": "f46",
+   "claim": "누리꾼들은 \"6천원이면 매입가 1천원 기준 600프로 비싸게 파는 것\", \"올라간 건 절대 내려오지 않는다\"고 반응했다",
+   "claim_vi": "Bình luận Naver: '6.000 won là bán đắt 600%', 'đã lên thì không bao giờ xuống'.",
+   "value": "600",
+   "unit": "%",
+   "as_of": "2024-01",
+   "source": {
+    "outlet": "경기일보(한양경제)",
+    "title": "\"소줏값 5천~6천원 말도 안 돼\" vs \"자영업자 속사정도 생각해야\"",
+    "url": "https://www.kyeonggi.com/article/20240105580003",
+    "published": "2024-01-05",
+    "quote": "한 누리꾼은 “(소주 1병당) 6천원이면 매입가를 1천원으로 잡았을 때 600프로 비싸게 파는 것인데, 부가세를 감안해도 너무한 것 같다”고 말했다."
+   },
+   "confidence": "low",
+   "note": "Ý kiến người xem, không phải dữ kiện. '600프로' là cách tính sai (6000/1000 = 6 lần = đắt hơn 500%) - kịch bản không lặp lại con số này như sự thật."
+  },
+  {
+   "id": "f47",
+   "claim": "식당 소주 한 병 6,000원은 공장 출고가 1115원의 약 5.4배다",
+   "claim_vi": "Giá ở quán 6.000 won gấp ~5,4 lần giá xuất xưởng.",
+   "value": "5.4",
+   "unit": "배",
+   "as_of": "2026-12",
+   "derived": {
+    "from": [
+     "f12",
+     "f01"
+    ],
+    "calc": "6000/1115"
+   },
+   "source": {
+    "outlet": "뉴스스페이스",
+    "title": "[이슈&논란] 병당 47원 소주 세금 인하…하이트진로는 '출고가 동결' 택한 이유",
+    "url": "https://www.newsspace.kr/news/article.html?no=17191",
+    "published": "2026-12-09"
+   },
+   "confidence": "medium",
+   "note": "So giá menu (gồm VAT, dịch vụ) với giá xuất xưởng (gồm thuế rượu, chưa VAT)."
+  },
+  {
+   "id": "f48",
+   "claim": "2027년 세금 감소분은 병당 약 47원이다",
+   "claim_vi": "Phần thuế giảm 2027: ~47 won/chai.",
+   "value": "47",
+   "unit": "원",
+   "as_of": "2027-01",
+   "derived": {
+    "from": [
+     "f09"
+    ],
+    "calc": "1115-1068"
+   },
+   "source": {
+    "outlet": "매일일보",
+    "title": "소주 세 부담 줄어드는데…'식당 소줏값'도 내려갈까",
+    "url": "https://www.m-i.kr/news/articleView.html?idxno=2029617",
+    "published": "2026-12-10"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f49",
+   "claim": "47원은 식당 소주값 6,000원의 0.8%에 불과하다",
+   "claim_vi": "47 won chỉ bằng 0,8% giá 6.000 won ở quán.",
+   "value": "0.8",
+   "unit": "%",
+   "as_of": "2027-01",
+   "derived": {
+    "from": [
+     "f48",
+     "f12"
+    ],
+    "calc": "47/6000*100"
+   },
+   "source": {
+    "outlet": "매일일보",
+    "title": "소주 세 부담 줄어드는데…'식당 소줏값'도 내려갈까",
+    "url": "https://www.m-i.kr/news/articleView.html?idxno=2029617",
+    "published": "2026-12-10"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f50",
+   "claim": "식당 소주 한 병 값 6,000원이면 마트 소주(1400원)를 4병 넘게 산다",
+   "claim_vi": "6.000 won một chai ở quán = hơn 4 chai ở mart.",
+   "value": "4.3",
+   "unit": "병",
+   "as_of": "2026",
+   "derived": {
+    "from": [
+     "f12",
+     "f37"
+    ],
+    "calc": "6000/1400"
+   },
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "고물가 속 역발상…990원 소주·1000원대 김밥 뜬다",
+    "url": "https://www.heraldk.com/article/2026040117135542712",
+    "published": "2026-04-01"
+   },
+   "confidence": "medium",
+   "note": "Dùng mức trên 1.400 cho thận trọng (mart 1.300-1.400)."
+  },
+  {
+   "id": "f51",
+   "claim": "출고가에서 세금은 522원, 절반에 가까운 약 47%다",
+   "claim_vi": "Thuế chiếm ~47% giá xuất xưởng.",
+   "value": "46.8",
+   "unit": "%",
+   "as_of": "2026",
+   "derived": {
+    "from": [
+     "f27",
+     "f26"
+    ],
+    "calc": "522/1115*100"
+   },
+   "source": {
+    "outlet": "뉴스스페이스",
+    "title": "[이슈&논란] 병당 47원 소주 세금 인하…하이트진로는 '출고가 동결' 택한 이유",
+    "url": "https://www.newsspace.kr/news/article.html?no=17191",
+    "published": "2026-12-09"
+   },
+   "confidence": "medium",
+   "note": "522 gồm cả VAT 10% trên giá xuất xưởng nên tỷ lệ này hơi phóng đại phần 'trong' 1.115; nói 'gần một nửa' với hedge."
+  },
+  {
+   "id": "f52",
+   "claim": "참이슬 출고가는 2012년부터 2026년까지 약 16% 올랐지만 식당 소주는 3000원에서 6000원으로 2배가 됐다",
+   "claim_vi": "Giá xuất xưởng +~16% (2012-2026), giá ở quán gấp đôi 3.000 -> 6.000.",
+   "value": "15.9",
+   "unit": "%",
+   "as_of": "2026",
+   "derived": {
+    "from": [
+     "f24",
+     "f01"
+    ],
+    "calc": "(1115-961.7)/961.7*100"
+   },
+   "source": {
+    "outlet": "의사나라뉴스",
+    "title": "소주 제조원가 550원인데 식당에선 6000원... 왜일까?",
+    "url": "https://mdmorenews.com/news/view.php?bIdx=4399",
+    "published": "2023-03-02"
+   },
+   "confidence": "medium",
+   "note": "Phần 'gấp đôi' lấy từ f25 (không có năm cụ thể) - nói 'vài năm trước 3.000 won'."
+  },
+  {
+   "id": "f53",
+   "claim": "식당이 소주 한 병(납품가 1천900원)을 6,000원에 팔면 병당 4,100원이 남는다(운영비 제외 전)",
+   "claim_vi": "Bán 6.000 won, nhập 1.900 -> chênh 4.100 won/chai (trước chi phí).",
+   "value": "4100",
+   "unit": "원",
+   "as_of": "2026",
+   "derived": {
+    "from": [
+     "f12",
+     "f13"
+    ],
+    "calc": "6000-1900"
+   },
+   "source": {
+    "outlet": "파이낸셜뉴스(연합뉴스)",
+    "title": "'1천800원 vs 7천원'…광주 음식점 소주 가격 천차만별",
+    "url": "https://www.fnnews.com/news/202610010934198616",
+    "published": "2026-10-01"
+   },
+   "confidence": "medium",
+   "note": "Chênh lệch gộp, chưa trừ thuê nhà, nhân công, VAT đầu ra."
+  },
+  {
+   "id": "f54",
+   "claim": "한국 식당은 납품가 1천900원의 약 3.2배를 받아, LA 한인타운(3~4배)과 비슷하다",
+   "claim_vi": "Hệ số nhân ở Hàn ~3,2 lần, giống LA (3-4 lần).",
+   "value": "3.2",
+   "unit": "배",
+   "as_of": "2026",
+   "derived": {
+    "from": [
+     "f12",
+     "f13"
+    ],
+    "calc": "6000/1900"
+   },
+   "source": {
+    "outlet": "파이낸셜뉴스(연합뉴스)",
+    "title": "'1천800원 vs 7천원'…광주 음식점 소주 가격 천차만별",
+    "url": "https://www.fnnews.com/news/202610010934198616",
+    "published": "2026-10-01"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f55",
+   "claim": "2025년 출고된 희석식 소주를 360ml 병으로 치면 약 22억 병이다",
+   "claim_vi": "Sản lượng 2025 tương đương ~2,2 tỷ chai 360ml.",
+   "value": "22억",
+   "unit": "병",
+   "as_of": "2025",
+   "derived": {
+    "from": [
+     "f33",
+     "f01"
+    ],
+    "calc": "793000*1000*1000/360"
+   },
+   "source": {
+    "outlet": "뉴데일리경제",
+    "title": "소주·맥주 한 병에 1500원 … 식당 초저가 술값, 남는 장사일까",
+    "url": "https://biz.newdaily.co.kr/site/data/html/2026/10/22/2026102200128.html",
+    "published": "2026-10-22"
+   },
+   "confidence": "medium",
+   "note": "Quy đổi: 1 kl = 1.000 L = 1.000.000 ml. Có cả chai 640ml/pet nên đây là 'tương đương'."
+  },
+  {
+   "id": "f56",
+   "claim": "한 주류 업계 관계자는 음식점의 영업 이윤은 대부분 주류 매출에서 나오고, 술값은 한번 오르면 쉽게 내리지 않는다고 말했다",
+   "claim_vi": "Một người trong ngành rượu: lợi nhuận của quán phần lớn đến từ doanh thu rượu, giá rượu đã lên thì khó xuống.",
+   "value": "",
+   "unit": "",
+   "as_of": "2023-12",
+   "source": {
+    "outlet": "서울신문",
+    "title": "소주 세금 10% 줄인다니 출고가 7% 올리는 업계… 희석된 소주 할인 효과",
+    "url": "https://m.seoul.co.kr/news/2023/12/17/20231217500101",
+    "published": "2023-12-17",
+    "quote": "주류 업계 관계자는 “음식점의 영업 이윤은 대부분 주류 매출에서 나오고, 술값은 하방경직성이 커 한번 오르면 쉽게 내리지 않기 때문에 출고가가 몇십원 내렸다고 가격을 500원 단위로 내리는 곳은 없을 것”이라며"
+   },
+   "confidence": "medium",
+   "note": "Lời một người trong ngành (ẩn danh), không phải thống kê -> nói 'một người trong ngành rượu nói'."
+  },
+  {
+   "id": "f57",
+   "claim": "식당 업주들은 임대료·전기세·인건비를 생각하면 소줏값 인하는 어렵고, 전체 매출에서 주류 매출 비율이 커 가격을 내리기 쉽지 않다고 말한다",
+   "claim_vi": "Chủ quán: tiền thuê, điện, nhân công tăng; doanh thu rượu chiếm phần lớn nên khó giảm giá soju.",
+   "value": "",
+   "unit": "",
+   "as_of": "2024-01",
+   "source": {
+    "outlet": "이투데이",
+    "title": "“왜 음식점만 내려야 하나요?”…6000원 된 소줏값 인하는 ‘언감생심’ [르포]",
+    "url": "https://www.etoday.co.kr/news/view/2322255",
+    "published": "2024-01-21",
+    "quote": "“비싼 임대료와 나날이 오르는 전기세, 인건비 등 비용을 생각하면 소줏값 인하는 언감생심이나 다름없다”며 “전체 매출에서 주류 매출이 차지하는 비율이 많기 때문에 현재 가격을 내리기는 쉽지 않다”고 했다."
+   },
+   "confidence": "medium",
+   "note": "Lời chủ quán khu Gangnam (르포) - phía quán tự giải thích."
+  },
+  {
+   "id": "f58",
+   "claim": "2023년 11월 인상 전 출고가 1166원과 비교하면 2024년 1월 출고가 1115원은 51원 낮다",
+   "claim_vi": "So với giá trước đợt tăng 11/2023 (1.166 won), giá 1.115 won chỉ thấp hơn 51 won.",
+   "value": "51",
+   "unit": "원",
+   "as_of": "2024-01",
+   "derived": {
+    "from": [
+     "f21",
+     "f01"
+    ],
+    "calc": "1166-1115"
+   },
+   "source": {
+    "outlet": "아주경제",
+    "title": "[주간 유통 핫이슈] '참이슬'·'처음처럼' 출고가 내렸는데…식당 소줏값은 어떻게?",
+    "url": "https://www.ajunews.com/view/20231219155501503",
+    "published": "2023-12-19"
+   },
+   "confidence": "high",
+   "note": "Thực giảm so với trước khi tăng giá."
+  },
+  {
+   "id": "f59",
+   "claim": "식당 소주 6,000원에서 마트 소주 1,400원을 빼면 한 병에 4,600원을 더 내는 셈이다",
+   "claim_vi": "6.000 won ở quán trừ 1.400 won ở mart = trả thêm 4.600 won/chai (phép tính tại nhà cho người xem).",
+   "value": "4600",
+   "unit": "원",
+   "as_of": "2026",
+   "derived": {
+    "from": [
+     "f12",
+     "f37"
+    ],
+    "calc": "6000-1400"
+   },
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "고물가 속 역발상…990원 소주·1000원대 김밥 뜬다",
+    "url": "https://www.heraldk.com/article/2026040117135542712",
+    "published": "2026-04-01"
+   },
+   "confidence": "medium",
+   "note": "Giá quán (khảo sát báo chí 12/2026, Seoul) vs giá mart (4/2026); khác tầng, dùng làm mốc tự tính."
+  },
+  {
+   "id": "f60",
+   "claim": "업계 관계자는 자영업자들이 영업 프로모션을 위해 술값을 할인해 왔고 이번엔 꽤 길게 이어졌다고 설명했다",
+   "claim_vi": "Người trong ngành: quán giảm giá rượu để câu khách, đợt này kéo dài khá lâu (9/2024-5/2025).",
+   "value": "",
+   "unit": "",
+   "as_of": "2025-07",
+   "source": {
+    "outlet": "대한경제",
+    "title": "소주·맥주 가격 상승 전환, 자영업자 '미끼 전략' 끝나나",
+    "url": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202507080945039120770",
+    "published": "2025-07-08",
+    "quote": "업계 관계자는 “업체별로 영업 프로모션을 위해 술값을 할인해왔다”며 “통상 행사 기간이 1-2개월인 데 비해 이번엔 꽤 길게 이어졌던 것 같다”고 설명했다."
+   },
+   "confidence": "medium",
+   "note": "PHÍA BÊN KIA (fair)."
+  }
+ ],
+ "controversies": [
+  {
+   "topic": "식당 폭리 vs 자영업자 사정",
+   "what_viewers_believe": "1천~1천900원에 들여와 6천 원 받는 건 폭리다 / 반대로 임대료·인건비 생각하면 어쩔 수 없다",
+   "fact_ids": [
+    "f13",
+    "f17",
+    "f18",
+    "f28",
+    "f40",
+    "f46",
+    "f16"
+   ],
+   "handle": "Đoạn fair: lãi gộp ~4.100 won/chai là thật, nhưng biên lợi nhuận cả quán chỉ 8,7% và rượu đang gánh phần lỗ của đồ ăn; quán tự phục vụ chỉ lấy 1.500 won cho thấy phần lớn là phí phục vụ."
+  },
+  {
+   "topic": "제조사가 세금 인하분을 챙긴다",
+   "what_viewers_believe": "세금 깎아주면 회사만 배불린다, 인하 직전에 출고가를 올렸다",
+   "fact_ids": [
+    "f21",
+    "f10",
+    "f30",
+    "f31",
+    "f07"
+   ],
+   "handle": "Nói rõ: 2023/11 tăng 81 won rồi 2024/01 giảm 132 won (net -51 so với trước tăng); 2026 và 2027 hãng giữ giá, lợi nhuận mảng soju +7%. Hãng viện chi phí vỏ chai/logistics tăng hơn 600억원 (60 tỷ won)/năm."
+  },
+  {
+   "topic": "도매상이 안 내린다 / 유통 구조",
+   "what_viewers_believe": "중간 도매상이 마진을 다 먹는다",
+   "fact_ids": [
+    "f29",
+    "f42",
+    "f13",
+    "f14"
+   ],
+   "handle": "1-2 câu: luật cấm hãng tự phân phối, bán buôn cộng 23-25%; giá giao quán 1.300-1.900 won - phần lớn chênh lệch vẫn nằm ở quán."
+  },
+  {
+   "topic": "세금이 반이다 / 정부는 세수만 잃는다",
+   "what_viewers_believe": "소주값의 절반이 세금, 정부가 세금 깎아봐야 소비자는 못 느낀다",
+   "fact_ids": [
+    "f51",
+    "f27",
+    "f32"
+   ],
+   "handle": "Gần một nửa giá xuất xưởng là thuế (hedge); lần giảm 2027 làm ngân sách mất ~90 tỷ won/năm (추산) mà chưa chắc tới bàn ăn."
+  },
+  {
+   "topic": "주정·병 원가 상승",
+   "what_viewers_believe": "원료값이 올라 어쩔 수 없다는 건 핑계",
+   "fact_ids": [
+    "f22",
+    "f24",
+    "f52"
+   ],
+   "handle": "Giá xuất xưởng chỉ +~16% từ 2012, còn giá quán gấp đôi; chi phí nguyên liệu là lý do thật nhưng nhỏ."
+  }
+ ],
+ "seasonal_hook": "Ngày 7/12/2026 국세청 행정예고 nâng 기준판매비율 soju lên 30,9% từ 1/1/2027 (lần giảm thuế thứ 3, ~47 won/chai), 하이트진로 ngay lập tức tuyên bố đóng băng giá; giữa mùa 송년회/연말 모임 tháng 12 khi người xem gọi soju nhiều nhất và tin '소주 세금 내린다' đang lên báo - câu hỏi 'tháng 1 soju ở quán có rẻ hơn không?' đúng lúc.",
+ "viewer_beliefs_note": "Không đọc được trực tiếp bình luận YouTube/Naver (trang không trả nội dung bình luận); bình luận Naver lấy qua bài 경기일보 1/2024 trích dẫn, và ý kiến chủ quán/khách từ các bài 르포 (이투데이, 미주중앙일보)."
+}

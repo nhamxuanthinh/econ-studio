@@ -1,0 +1,252 @@
+{
+ "round": 3,
+ "scores": {
+  "hook": 9,
+  "structure": 8,
+  "accuracy": 8,
+  "fairness": 9,
+  "language": 8,
+  "packaging": 8,
+  "policy": 9
+ },
+ "verdict": "pass",
+ "checked_sources": [
+  "f01",
+  "f02",
+  "f03",
+  "f04",
+  "f05",
+  "f06",
+  "f08",
+  "f09",
+  "f11",
+  "f12",
+  "f14",
+  "f15",
+  "f16",
+  "f17",
+  "f19",
+  "f20",
+  "f21",
+  "f22",
+  "f23",
+  "f25",
+  "f27",
+  "f28",
+  "f29",
+  "f30",
+  "f31",
+  "f32",
+  "f33",
+  "f34",
+  "f35",
+  "f36",
+  "f37",
+  "f38",
+  "f39",
+  "f40",
+  "f41",
+  "f42",
+  "f47",
+  "f48",
+  "f49",
+  "f50",
+  "f52",
+  "f53",
+  "f54",
+  "f57",
+  "f58",
+  "f59",
+  "f60",
+  "f61",
+  "f62",
+  "f63",
+  "f64",
+  "f65",
+  "f66",
+  "f67",
+  "f68",
+  "f69",
+  "f70",
+  "f71",
+  "f72",
+  "f76",
+  "f77",
+  "f78"
+ ],
+ "rules": {
+  "Ti1": 1,
+  "Ti2": 1,
+  "Ti3": 1,
+  "Ti4": 1,
+  "Ti5": 1,
+  "Th1": 1,
+  "Th2": 1,
+  "Th3": 1,
+  "Th4": 1,
+  "Th5": 1,
+  "H1": 1,
+  "H2": 1,
+  "H3": 1,
+  "H4": 1,
+  "H5": 1
+ },
+ "evidence": {
+  "hook": "Only one number (800g) in the first 160 chars; paradox and the '대체 왜' question by s01-06 (~22 s); 1977 contrast moved to s01-12; home memory s01-13 (~51 s); promise now names all three causes incl. the closed apple door (s01-16, f47) and the 장바구니 셈법 (s01-18, ~71 s).",
+  "structure": "Length 5,166 chars = 15.9 min. Twist 65.7%, fair 71.2%, worry 80.3%, tips 86.3% (exactly 3), ending 90.5%. Point 2 again ends on its bridge (s06-23/24); the character lines sit after the green-tip line (s06-20/21). Ending closes with the tip-one calculation and the term.",
+  "accuracy": "All round-1 and round-2 fixes verified. f78 quote matches the saved 팜인사이트 copy word for word ('…700원에 사올 수밖에 없는 구조적 한계가 존재하는 것이다'); s09-07/08 now give the article's structural reason for the Japan gap and s09-09 keeps disease/freight/FX for the recent rise only (f59). s09-10/11 scope the KREI finding to many items (f54). Ending s12-12: 18,281/10 ÷ 279 = 6.55 on 13 Nov (f60-f62), so '여덟이 채 안 됐어요' is true and consistent with the tip-one rule. KAMIS 2026 table unchanged (323 / 25,925 / 35,120).",
+  "fairness": "Fair section now concedes the Japan gap (f77), gives the importers' structural explanation from the counter-source (f78), separates the recent-rise causes (f59), scopes KREI (f54), hedges Numbeo, and leaves 'who keeps the difference' open without blaming any group.",
+  "language": "Natural 해요체; '그런데' 1, 'A가 아니라 B' 0; tts all correct (사오 일, 이천육백 원쯤, 육백오십 그램쯤). s06-23 '그래서' follows a line about tariffs and does not connect.",
+  "packaging": "Unchanged title/thumbnail, all Ti/Th rules met; story now promises the apple-door and Japan-gap points that the body delivers; one over-promise about the pesticide rumour.",
+  "policy": "Character disclosed (s03-03, story); no private person; no company named; tips are storage and common sense only."
+ },
+ "issues": [
+  {
+   "severity": "error",
+   "line": "s12-14",
+   "status": "resolved",
+   "problem": "Round 1: '오늘은 … 800g쯤' used the annual average as today's figure.",
+   "fix": "Now s12-12/13: this autumn's ~650g (f61, f62), and the apple purchase follows logically from the tip-one rule."
+  },
+  {
+   "severity": "warn",
+   "line": "s06-18",
+   "status": "resolved",
+   "problem": "Round 1: unsourced causal line about price stability.",
+   "fix": "Cut; the new s06-12 '그래서 마트는 필요한 날에 맞춰…' follows from the ripening-date control in s06-09..11 (f42, f40)."
+  },
+  {
+   "severity": "warn",
+   "line": "s04-11",
+   "status": "resolved",
+   "problem": "Round 1: '해마다 거의 제자리' unsupported.",
+   "fix": "Now s04-10/11: attributed 30-year trend, income 'six times nearly' (f27)."
+  },
+  {
+   "severity": "warn",
+   "line": "structure",
+   "status": "resolved",
+   "problem": "Round 1: fair at 69.8%.",
+   "fix": "Fair now 72.2%, worry 80%, tips 86%, as proposed; the twist-before-fair order is accepted."
+  },
+  {
+   "severity": "warn",
+   "line": "s09-10",
+   "status": "resolved",
+   "problem": "Round 1: Japan gap framed as undecided.",
+   "fix": "Now s09-06 + s09-09 with f77."
+  },
+  {
+   "severity": "warn",
+   "line": "s01-05",
+   "status": "resolved",
+   "problem": "Round 1: three numbers in the first 160 chars.",
+   "fix": "보름 removed, 1977 moved to s01-12."
+  },
+  {
+   "severity": "warn",
+   "line": "s05-09",
+   "status": "resolved",
+   "problem": "Round 1: '세계의 바나나' overstated f64.",
+   "fix": "Now '세계에서 사고파는 바나나'."
+  },
+  {
+   "severity": "warn",
+   "line": "s06-22",
+   "status": "resolved",
+   "problem": "Round 1: green tip called a trace of the voyage.",
+   "fix": "Now s06-19 '배에 오를 땐 송이 전체가 이런 초록빛이었어요.'"
+  },
+  {
+   "severity": "warn",
+   "line": "s09-06",
+   "status": "resolved",
+   "problem": "Round 1: KREI finding read as banana-specific.",
+   "fix": "Now s09-08 '품목 전반에서'."
+  },
+  {
+   "severity": "warn",
+   "line": "s09-08",
+   "status": "resolved",
+   "problem": "Round 1: ambiguous 1,500원 환율.",
+   "fix": "Number removed (s09-07); but see the new error on s09-07."
+  },
+  {
+   "severity": "warn",
+   "line": "s09-03",
+   "status": "resolved",
+   "problem": "Round 1: unclear who sells at the higher price.",
+   "fix": "Now '필리핀이 일본보다 우리한테 비싸게 파는 거냐고'."
+  },
+  {
+   "severity": "warn",
+   "line": "s03-21",
+   "status": "resolved",
+   "problem": "Round 1: unsourced 만 원.",
+   "fix": "Now '네댓 알만 담아도 만 원이 넘는데' with f03."
+  },
+  {
+   "severity": "warn",
+   "line": "s11-12",
+   "status": "resolved",
+   "problem": "Round 1: a 4th tip.",
+   "fix": "셈법 is now part of tip one (s11-02..05); exactly 3 tips."
+  },
+  {
+   "severity": "warn",
+   "line": "s02-20",
+   "status": "resolved",
+   "problem": "Round 1: '지금' on a 2024 fact.",
+   "fix": "Now s02-18 '요 몇 해' with f28, f29."
+  },
+  {
+   "severity": "warn",
+   "line": "s01-12",
+   "status": "resolved",
+   "problem": "Round 1: half-right payoff skipped point 3.",
+   "fix": "Now s01-11 '…나라 문을 넘는 방식' and s01-16 promises the apple door."
+  },
+  {
+   "severity": "warn",
+   "line": "s04-04",
+   "status": "resolved",
+   "problem": "Round 1: exact '약 2,593원' read aloud.",
+   "fix": "Now '2,600원쯤' (0.3% off f03)."
+  },
+  {
+   "severity": "warn",
+   "line": "s10-06",
+   "status": "resolved",
+   "problem": "Round 1: two Philippine shares without a year.",
+   "fix": "Now s10-05 '재작년엔 셋 중 둘 정도'."
+  },
+  {
+   "severity": "warn",
+   "line": "s06-10",
+   "status": "resolved",
+   "problem": "Round 1: tts '사에서 오 일'.",
+   "fix": "Now '사오 일'."
+  },
+  {
+   "severity": "error",
+   "line": "s09-07",
+   "status": "resolved",
+   "problem": "'다만 그 까닭은 바나나 병과 운송비, 그리고 환율이 크다고 봤어요' attributes the Japan price GAP to disease, freight and FX. In 팜인사이트 (f59/f77 article) those are the reasons for the RECENT price spike ('최근의 가격 급등은 … 공급 충격 탓이 크다'). The same article explains the gap with Japan by structure: '일본이 규모의 경제로 … 500원에 사올 때, 우리는 중소규모의 수입업자가 플레이어로 나서고, 상대적으로 작은 시장 규모 등으로 인해 700원에 사올 수밖에 없는 구조적 한계'. The quote does not mean what the line says; it also drops the importer-side explanation the fair section needs.",
+   "fix": "Add a fact (e.g. f78, same URL, quote the '구조적 한계' sentence) and rewrite s09-07 as two lines: '다만 그 까닭은, 일본은 큰 종합상사가 대량으로 사 오고 우리는 작은 수입사들이 그때그때 사 오는 구조 탓이 크다고 봤어요.' [f78] / '최근 오름세는 바나나 병과 운송비, 환율 탓이 크다고 했고요.' [f59]. — Round 3: done (s09-07/08 with f78, s09-09 with f59)."
+  },
+  {
+   "severity": "warn",
+   "line": "s06-23",
+   "status": "resolved",
+   "problem": "Story-editor addition placed after the point-2 bridge: s06-21/22 lead into tariffs ('나라의 문, 바로 관세예요.'), then s06-23 '그래서 할머니는 늘 꼭지가 초록인 송이를 고르세요' follows with a '그래서' that does not connect to tariffs, and the point no longer ends on its bridge.",
+   "fix": "Move s06-23 and s06-24 up to right after s06-19 (the green-tip lines), so the section ends on s06-21/22. — Round 3: done (now s06-20/21, point ends on s06-23/24)."
+  },
+  {
+   "severity": "warn",
+   "line": "title",
+   "status": "resolved",
+   "problem": "package.json story promises '농약 소문은 사실인지도 공정하게 짚습니다', but the script only refutes the 'Japan won't eat them' and carbide parts (s09-10..13); it never says whether pesticide use is true (no fact covers residues).",
+   "fix": "In story write: \"'농약 범벅이라 일본은 안 먹는다'는 소문의 앞뒤도 공정하게 짚습니다.\" — Round 3: done in story."
+  }
+ ]
+}

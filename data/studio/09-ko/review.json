@@ -1,0 +1,303 @@
+{
+ "round": 3,
+ "scores": {
+  "hook": 9,
+  "structure": 8,
+  "accuracy": 8,
+  "fairness": 9,
+  "language": 8,
+  "packaging": 9,
+  "policy": 9
+ },
+ "verdict": "pass",
+ "checked_sources": [
+  "f01",
+  "f02",
+  "f03",
+  "f04",
+  "f05",
+  "f06",
+  "f08",
+  "f09",
+  "f10",
+  "f11",
+  "f12",
+  "f13",
+  "f15",
+  "f18",
+  "f19",
+  "f20",
+  "f21",
+  "f22",
+  "f23",
+  "f24",
+  "f27",
+  "f28",
+  "f29",
+  "f30",
+  "f31",
+  "f32",
+  "f33",
+  "f34",
+  "f35",
+  "f37",
+  "f39",
+  "f40",
+  "f41",
+  "f42",
+  "f43",
+  "f44",
+  "f45",
+  "f46",
+  "f47",
+  "f50",
+  "f55",
+  "f57",
+  "f58",
+  "f59",
+  "f60",
+  "f61",
+  "f63",
+  "f64",
+  "f65",
+  "f74",
+  "f76",
+  "f77"
+ ],
+ "rules": {
+  "Ti1": 1,
+  "Ti2": 1,
+  "Ti3": 1,
+  "Ti4": 1,
+  "Ti5": 1,
+  "Th1": 1,
+  "Th2": 1,
+  "Th3": 1,
+  "Th4": 1,
+  "Th5": 1,
+  "H1": 1,
+  "H2": 1,
+  "H3": 1,
+  "H4": 1,
+  "H5": 1
+ },
+ "evidence": {
+  "hook": "H1-H5 đạt: s01-01 giá + cảnh nướng ('넘던 때가 있었습니다'); s01-04 nói mốc '3년 전 그 봄'; nghịch lý xong ở ~133 ký tự; s01-06 câu hỏi 'vì sao'; s01-10 ký ức nhà; s01-13/14 hứa phép tính tại nhà.",
+  "structure": "Đủ khuôn single; context 15 dòng, các point 22/21/16 dòng, fair 15 dòng (đúng giới hạn); mỗi point có nhân vật quay lại; kết kể như kế hoạch Tết và nhắc lại thuật ngữ. 15,6 phút (5.073 ký tự), trong khung 15.5-19.5.",
+  "accuracy": "Đã đối chiếu lại các fact của dòng mới hoặc dòng bị sửa: f77 (bản lưu + trang thật), f01 (3년 전), f12 (6/2024), f34, f41, f44/f40 (nhân quả 'cung giảm', trích từ 헤럴드), f57/f76. Không còn câu nào nói năm 2026 bò rẻ; mọi số cũ đều có mốc trong lời đọc. 4 dòng cảnh mới thêm (s05-04 lò mổ lúc sáng sớm, s07-07, s08-17, s10-07/08) chỉ là cảnh và nhân vật, không có khẳng định nào là sự thật.",
+  "fairness": "4 tin đồn được trả lời có số và có phản hồi của chính phủ; 유통 = lương + thuê; giá có giảm theo tính theo won/con (s05-18/19); quán ăn không bị đổ lỗi (s07-14/15); s08-20..26 tách đúng theo tầng; s09-15 không ai có lỗi.",
+  "language": "Giọng tự nhiên, 그런데 5, 'A가 아니라 B' 1, tts khớp text, câu ngắn. Còn một cụm 3 số ở s08-10..14, không chặn.",
+  "packaging": "Tựa 40 ký tự, có mốc '3년 전', 1 số → Ti 5/5. Thumbnail không đổi → Th 5/5.",
+  "policy": "Nhân vật là 가상; không nêu tên quán; không có lời khuyên y tế/tài chính."
+ },
+ "issues": [
+  {
+   "severity": "error",
+   "line": "s06-01",
+   "problem": "'등심은 소 한 마리에서 몇 근 안 나옵니다' (cùng với s01-12 '몇 근뿐인지', chapter '등심은 몇 근뿐', s06-23 '등심 몇 근만', s06-24 '같은 몇 근') sai về lượng: f30 ghi 35kg 등심/con = khoảng 58 근 (1 근 = 600g, f41). Người xem 60+ nghe 'vài 근' sẽ hiểu là 3-5 근.",
+   "fix": "Dựng hình ảnh trên tỷ lệ có nguồn (f31): s06-01 '둘째, 등심은 소 한 마리 살코기 여덟 근 중 한 근뿐입니다.'; chapter '둘째, 여덟 근 중 한 근'; s01-12 '오늘은 소 한 마리 고기에서 등심이 얼마나 귀한지,'; s06-23 '지금 우리는 그 소에서 여덟 근 중 한 근만 골라 찾는 셈입니다.'; s06-24 '모두가 그 한 근을 찾으니, …'.",
+   "status": "resolved",
+   "resolution": "Đã sửa: s06-01/s06-18 nói \"여덟 근 중 한 근\" (f31), s01-11 \"등심이 왜 그리 귀한지\", đổi chapter; không còn \"몇 근\"."
+  },
+  {
+   "severity": "error",
+   "line": "s04-03",
+   "problem": "'같은 한우 등심 1인분을 대형마트에서 사면요' — f05 (đã mở bài 매일경제) không nói hạng của cả quán lẫn siêu thị; chữ '같은' là khẳng định không có nguồn, đúng ngay cặp so sánh dựng nên thuật ngữ (ghi chú đợt 2 §2: khác hạng/tầng thì lời đọc phải nói một lần).",
+   "fix": "Bỏ '같은' và thêm một dòng nhãn không số: '3년 전 봄, 한우 등심 1인분을 대형마트에서 사면요,' / '2만 원 정도였습니다.' / '등급은 가게마다 달라 딱 맞는 비교는 아니지만,' / '고깃집 값의 셋 중 하나쯤이죠.'",
+   "status": "resolved",
+   "resolution": "Đã sửa: bỏ \"같은\", thêm dòng nhãn s04-05 \"등급은 가게마다 달라 딱 맞는 비교는 아니지만\"."
+  },
+  {
+   "severity": "error",
+   "line": "s02-07",
+   "problem": "Sai mốc thời gian: f18 là giá bò cái 600kg 1/2022 → đầu 2023 (bài 2/2023). Câu đi sau s02-03 '정점이던 2022년 겨울' và nói '이듬해 겨울까지 1년 새' nên nghe như từ cuối 2022 đến mùa đông 2023.",
+   "fix": "Không thêm số năm mới (cổng sẽ đòi fact): '그해 초부터 이듬해 초까지, 1년 새 150만 원 넘게 깎였어요.' (tts: '그해 초부터 이듬해 초까지, 일 년 새 백오십만 원 넘게 깎였어요.'), 'của năm đó' = 2022 của s02-03.",
+   "status": "resolved",
+   "resolution": "Đã sửa: nay là s02-06 \"그해 초부터 이듬해 초까지\", khớp f18."
+  },
+  {
+   "severity": "error",
+   "line": "s01-07",
+   "problem": "text và tts là hai câu khác nhau: text '3년 전 봄, 신문에 실린 조사 결과입니다.' / tts '삼 년 전 봄, 서울 고깃집들을 조사한 숫자입니다.' Phụ đề sẽ không khớp với giọng đọc.",
+   "fix": "Chọn một câu cho cả hai, ví dụ text '3년 전 봄, 서울 고깃집들을 조사한 숫자입니다.' / tts '삼 년 전 봄, 서울 고깃집들을 조사한 숫자입니다.'",
+   "status": "resolved",
+   "resolution": "Đã sửa: bỏ dòng đó, không còn dòng nào text lệch tts (s08-15 chỉ khác 10월/시월)."
+  },
+  {
+   "severity": "warn",
+   "line": "s07-16",
+   "problem": "Thuật ngữ 불판 몫 có 3 tỷ lệ khác nhau: s04-06 'nốt 셋 중 둘' (theo f05: siêu thị = 1/3 giá quán), s04-12/s07-22/s12-12 '절반 넘게' (f05+f11), s07-16 '고기만큼' (= đúng một nửa, theo f11 'tầm một nửa'). f05 (2023, 1/3) và f11 (2024, ~1/2, khác phần thịt/hạng) cho hai mức khác nhau; '절반 넘게' là mức chung mà cả hai đều cho phép. Khán giả nghe ba con số cho một thuật ngữ.",
+   "fix": "Chỉ giữ một câu nói: '절반 넘게'. s04-06 → '그럼 나머지는 무슨 값일까요?'; s07-16 → '고기값에 맞먹는 돈을 불판 몫으로 한 번 더 내는 셈이죠.' (hoặc bỏ dòng); card ghi '2023: 마트 ≈ 1/3 · 2024: 마트 ≈ 1/2'.",
+   "status": "resolved",
+   "resolution": "Đã sửa: \"고기만큼\" và \"셋 중 둘\" đã bỏ; s04-13/s07-12/s12-13 đều là \"절반 넘게\"."
+  },
+  {
+   "severity": "warn",
+   "line": "s08-22",
+   "problem": "s08-21..23 xác nhận lời bà '소값 쌀 땐 고깃집이 안 내리더니, 오르니까 고기값은 잘도 오르네' bằng cách so 2 tầng khác nhau: lúc giá xuống là giá menu quán (f02), lúc giá lên là giá bán lẻ ở 정육점 (f39). Không có fact nào về giá quán 2026, và f12/f13 cho thấy giá bán lẻ cũng đã giảm theo năm 2024. Phạm quy tắc 'cùng tầng trong một phép so'.",
+   "fix": "Tách theo tầng: s08-21 '할머니 말씀, 절반은 맞습니다.' / s08-22 '고깃집 차림표는 소값이 내릴 때 꿈쩍 않았죠.' / s08-23 '정육점 등심값은 내릴 때도 내렸고, 오를 때도 따라 올랐습니다.' rồi giữ s08-24..27.",
+   "status": "resolved",
+   "resolution": "Đã sửa: s08-20..22 và s08-27/28 tách theo tầng (차림표 vs 정육점), có f02/f12/f39."
+  },
+  {
+   "severity": "warn",
+   "line": "s06-24",
+   "problem": "Câu tự mâu thuẫn trong cùng một point: s06-18 vừa nói 'giá 등심 ở siêu thị đã xuống dưới mức thời Covid' (f13) mà s06-24 lại kết '그 몇 근 값은 잘 안 내려가죠'. Chỗ không giảm là quán ăn, còn siêu thị thì có giảm.",
+   "fix": "'모두가 같은 부위를 찾으니, 고깃집 등심값은 더 안 내려가죠.' (cùng với sửa '몇 근' ở issue s06-01)",
+   "status": "resolved",
+   "resolution": "Đã sửa: s06-19 nói về \"고깃집 등심값\", câu về giá siêu thị đã bỏ."
+  },
+  {
+   "severity": "warn",
+   "line": "s06-12",
+   "problem": "Câu nhân quả nói chắc '덜 찾는 부위 쪽으로 몰렸습니다' và s06-19 '더 깊이 내려간 셈': không có fact nào so mức giảm giữa các phần thịt. f13 chỉ cho thấy 설도 thấp hơn mức 2016 và 등심 thấp hơn mức 2020 (hai mốc khác nhau); f33/f34 là lời giải thích của ngành.",
+   "fix": "Thêm từ rào: s06-12 '덜 찾는 부위 쪽이 더 많이 떠안았다는 게 업계 설명입니다.'; s06-19 '덜 찾는 부위가 더 싸게 풀린 셈이죠.' (bỏ 'càng xuống sâu hơn').",
+   "status": "resolved",
+   "resolution": "Đã sửa: s06-09 có rào \"…떠안았다는 설명이 나옵니다\", bỏ câu \"더 깊이 내려간\"."
+  },
+  {
+   "severity": "warn",
+   "line": "s09-14",
+   "problem": "Hứa '농협 탓, 수입 소고기, 원산지 얘기는 장보기 요령에서 볼게요' nhưng phần mẹo chỉ nói 원산지; 수입 nằm ở phần worry (s10-09/10), 농협 đã nói ở s05-23/24 và không quay lại.",
+   "fix": "'농협 얘기는 앞에서 짚었고, 수입 소고기와 원산지는 뒤에서 짧게 볼게요.'",
+   "status": "resolved",
+   "resolution": "Đã sửa: s09-13/14 nói 농협 + f65; s09-15 hứa \"뒤에서\" và s10-10/11 (수입), s11-17/18 (원산지) giữ lời."
+  },
+  {
+   "severity": "warn",
+   "line": "title",
+   "problem": "'소값 20% 빠져도 고깃집만 오른' không có mốc thời gian. Video lên vào tháng 12/2026, lúc báo chí đang đưa tin 'giá Hanwoo cao nhất 5 năm' (f40, f41), nên người xem dễ hiểu là bò đang rẻ. Trong lời đọc thì mốc đã có (s01-05/07), nhưng tựa thì không.",
+   "fix": "Ví dụ: '\"한우는 집에서만 먹어요\" 소값 20% 빠질 때도 고깃집만 오른 진짜 이유' (42 ký tự, vẫn 1 số) hoặc '\"한우는 집에서만 먹어요\" 소값 떨어질 때도 고깃집만 안 내린 진짜 이유'.",
+   "status": "resolved",
+   "resolution": "Đã sửa: tựa có \"3년 전\" (40 ký tự, 1 số)."
+  },
+  {
+   "severity": "warn",
+   "line": "s11-18",
+   "problem": "Số 53 (f63) gồm mọi loại 축산물 (nguồn: vi phạm thịt heo 82, thịt bò 15…), còn câu đặt trong phần mẹo mua 한우 nên nghe như 53 nơi bán thịt bò giả.",
+   "fix": "Dùng fact chỉ về thịt bò f64: '올가을 추석 단속에서도 쇠고기 원산지 위반이 27건 나왔습니다.' (tts '…이십칠 건…'), hoặc giữ 53 và nói '고기 원산지를 속여 판 53곳'.",
+   "status": "resolved",
+   "resolution": "Đã sửa: dùng f64 (27 vụ vi phạm thịt bò)."
+  },
+  {
+   "severity": "warn",
+   "line": "s10-09",
+   "problem": "'수입 소고기도 더는 싸지 않습니다' nói quá: f55 갈비살 Mỹ 5.801 won/100g vẫn chỉ khoảng một nửa 등심 Hanwoo hạng 1 (11.973, f39). Fact chỉ cho thấy giá có tăng.",
+   "fix": "'수입 소고기도 예전만큼 싸지는 않습니다.'",
+   "status": "resolved",
+   "resolution": "Đã sửa: nay là s10-10 \"예전만큼 싸지는 않습니다\"."
+  },
+  {
+   "severity": "warn",
+   "line": "s05-07",
+   "problem": "'송아지 때부터 먹여 키운 값이죠' gọi 806만 (giá nông dân nhận, f20) là chi phí nuôi, trong khi năm đó nông dân lỗ (f43: chi phí > doanh thu). s05-10 '소 키운 값보다' lặp lại cách hiểu sai này.",
+   "fix": "s05-07 '806만 원 남짓이었습니다. 농가가 손에 쥔 돈이죠.'; s05-10 '농가가 받은 돈보다 나르고 파는 데 든 돈이 더 컸던 겁니다.'",
+   "status": "resolved",
+   "resolution": "Đã sửa: \"농가가 손에 쥔 돈이죠\"; s05-10 \"농가가 받은 돈보다…\"."
+  },
+  {
+   "severity": "warn",
+   "line": "s02-18",
+   "problem": "Giá trung bình 15 quán (6만 원 trở lên, s02-14) đặt cạnh giá của một quán (5만6천, f09) rồi s02-19 hỏi '왜 오르나요?': tai nghe thấy giá giảm từ 6만 xuống 5만6천 mà lại hỏi vì sao tăng. Hai số khác tầng mẫu (trung bình vs một quán), lại thêm một số ở cụm đã dày.",
+   "fix": "Bỏ số: '그때도 서울 고깃집 등심 1인분은 5만 원을 훌쩍 넘었고, 신문은 \"고깃집 가격은 왜 오르나요?\"라고 물었죠.' hoặc nói 'quán này không phải trung bình' trên card và bỏ 5만6천 khỏi lời đọc.",
+   "status": "resolved",
+   "resolution": "Đã sửa: bỏ số 5만6천; s02-14 chỉ nói chiều đi (xem issue mới về fact)."
+  },
+  {
+   "severity": "warn",
+   "line": "s12-02",
+   "problem": "Phần kết kể Tết 2027 ở thì quá khứ (đã đợi đợt giảm giá, đã nướng thịt sáng mùng 1, đã gọi cho em trai), trong khi video phát vào giữa tháng 12/2026 và s03-33/34 vừa hỏi 'mua ở đâu'. Dòng thời gian không khớp.",
+   "fix": "Kể dưới dạng kế hoạch: s12-02 '할머니는 이번 설, 할인 행사 날을 기다리기로 했답니다.'; s12-03..07 dùng '-기로 했대요 / -할 생각이래요'; hoặc dời cảnh sang 송년회 tháng 12 năm nay.",
+   "status": "resolved",
+   "resolution": "Đã sửa: phần kết kể như kế hoạch (기다리기로 했답니다 / 생각이래요)."
+  },
+  {
+   "severity": "warn",
+   "line": "s07-10",
+   "problem": "Mật độ số vượt quy tắc ≤2 số/30 giây (ghi chú §2) ở 4 cụm: s07-10..19 (4만6천, 3만, 1만5천, 180, 150 trong ~190 ký tự); s08-07..13 (2만4천, 7만2천, 1만1천, 10만 trong ~130 ký tự); s05-07..20 (806만, 855만, 34만, 33만, 1,660만); s02-10..14 (160만, 4만7천, 6만 cùng 356만, 150만 ở ngay trước).",
+   "fix": "Đưa lên card: s07-11 '3만 원' (chỉ đọc 'tính ra 100그램은 gần gấp đôi siêu thị'); s08-13 '안심 10만 원' (hoặc s08-12 '1만 1천'); s05-20 '1,660만' → '한 마리 값이 워낙 크니, 티가 잘 안 납니다.'; s02-04 bỏ '356만' (đã có '7년 내리').",
+   "status": "resolved",
+   "resolution": "Phần lớn đã sửa (bỏ 3만, 1만5천, 2만4천, 10만, 1,660만, 356만). Cụm còn lại được ghi ở issue mới s02-12."
+  },
+  {
+   "severity": "warn",
+   "line": "s05-04",
+   "problem": "'정육점 칼잡이' trong tiếng Hàn có sắc thái khinh miệt (côn đồ cầm dao), không hợp với giọng điệu tôn trọng người làm nghề ở phần 유통.",
+   "fix": "'트럭 기사, 도축장 일꾼, 정육점 손질 기술자까지 여러 손을 거치죠.'",
+   "status": "resolved",
+   "resolution": "Đã sửa: \"고기 써는 정육점 기술자\"."
+  },
+  {
+   "severity": "warn",
+   "line": "s07-02",
+   "problem": "f06 là '한 음식점 관계자'; '고깃집 사장님 말' quy lời cho chủ quán, cũng ngầm hiểu là 'các chủ quán' nói chung.",
+   "fix": "'한 한우 고깃집 관계자의 말을 들어 보시죠.'",
+   "status": "resolved",
+   "resolution": "Đã sửa: \"한 고깃집 관계자\"."
+  },
+  {
+   "severity": "warn",
+   "line": "s07-24",
+   "problem": "f47 là chỉ số lượng bán thịt bò trung bình trên mỗi quán (−5,4 điểm), không phải mọi quán đều vắng khách.",
+   "fix": "'올가을엔 소고기 고깃집 한 곳당 팔린 양이 1년 전보다 줄었다는 조사도 나왔고요.'",
+   "status": "resolved",
+   "resolution": "Đã sửa: nay là s07-14 \"한 곳당 팔린 양\"."
+  },
+  {
+   "severity": "error",
+   "line": "s01-04",
+   "problem": "Số cũ không có mốc thời gian trong lời đọc (ghi chú đợt 2 §2: số cũ hơn ~6 tháng phải nói mốc bằng lời; card không thay được). Giá 6만 원 ở s01-01 là số 3/2023 (f03), và s01-04 '같은 해 봄' chỉ về một năm chưa hề được nói. Người xem tháng 12/2026 (lúc báo chí nói giá Hanwoo cao nhất 5 năm) phải đợi ~500 ký tự, tới s02-13 '3년 전 봄엔 아까 그 값', mới biết đó là chuyện của 3 năm trước. Nghịch lý trong hook nghe như chuyện hiện tại.",
+   "fix": "Nói mốc ở s01-04 (là mốc thời gian, không phải số lượng mới): '3년 전 그 봄, 경매장 소값은 바닥으로 떨어지고 있었어요.' (tts '삼 년 전 그 봄, …', facts f01; quote f01 có '3년 전'). Nếu muốn giữ hook chỉ có 2 số thì dùng '몇 해 전 그 봄, …' và để s01-01 nói '…6만 원이 넘던 때가 있었습니다.'",
+   "status": "resolved",
+   "resolution": "Đã sửa: s01-01 \"…6만 원이 넘던 때가 있었습니다\", s01-04 \"3년 전 그 봄, …\" (f01, tts \"삼 년 전\"). Lời đọc đã có mốc, không còn hiểu là chuyện năm nay."
+  },
+  {
+   "severity": "warn",
+   "line": "s09-03",
+   "problem": "Bản chỉnh đã bỏ mốc '재작년 6월': f12 là số 6/2024, nay chỉ còn '소값이 싸던 그 무렵', là số cũ không rõ năm, đặt ngay sau câu bác bỏ tin đồn.",
+   "fix": "'재작년 6월, 경매 소값이 열에 하나 가까이 더 내리자,' (tts '재작년 유월, …')",
+   "status": "resolved",
+   "resolution": "Đã sửa: \"재작년 6월\" (tts \"재작년 유월\")."
+  },
+  {
+   "severity": "warn",
+   "line": "s02-14",
+   "problem": "'…재작년, 그때 고깃집 값은 거꾸로 올라갔습니다' trích f09, nhưng quote của f09 chỉ có giá một quán (5만6천), không nói giá tăng. Ý 'tăng' có trong bài 세계일보 ('시중 한우전문점 고깃값은 고공행진을 하고 있다', tôi đã mở và kiểm) nhưng chưa thành fact.",
+   "fix": "Thêm fact mới trích câu '시중 한우전문점 고깃값은 고공행진을 하고 있다' (segye 20240610510205, 2024-06) và gắn vào s02-14, s08-21, s08-28, s09-05; hoặc đổi s02-14 thành '…그때 고깃집 값은 오히려 올랐다는 기사가 이어졌습니다.'",
+   "status": "resolved",
+   "resolution": "Đã sửa: thêm f77 (\"반면 시중 한우전문점 고깃값은 고공행진을 하고 있다\"; đã đối chiếu với bản lưu và trang thật), gắn vào s02-14, s08-21, s08-26."
+  },
+  {
+   "severity": "warn",
+   "line": "s06-10",
+   "problem": "Câu nhắc lại f34 nói mạnh hơn nguồn: nguồn nói '특수부위를 비싸게 넘겨도 나머지 부위가 안 팔리면 이윤이 줄어든다' (lãi giảm, và nói về 특수부위, không phải 등심), còn câu viết là '등심만 잘 팔리고 … 결국 손해랍니다' (lỗ).",
+   "fix": "'고기 다루는 업체 말로는, 비싼 부위만 잘 팔리고 나머지가 쌓이면 남는 게 줄어든답니다.'",
+   "status": "resolved",
+   "resolution": "Đã sửa: s06-10/11 \"비싼 부위만 잘 팔리고 나머지가 쌓이면, 남는 게 줄어든답니다\", đúng với f34."
+  },
+  {
+   "severity": "warn",
+   "line": "s08-13",
+   "problem": "'요 몇 해 사이 가장 비싸다는 기사도 나왔습니다' đứng ngay sau giá 등심 한 근 nên nghe như 등심 cao nhất 5 năm, nhưng thân bài f41 nói đó là 안심 ('한우 안심 소비자가격이 최근 5년 새 가장 높은'); tiêu đề bài viết chỉ nói chung là 한우값.",
+   "fix": "'한우값이 요 몇 해 사이 가장 비싸다는 기사도 나왔습니다.' hoặc '안심은 요 몇 해 사이 가장 비싸다는 기사도 나왔고요.'",
+   "status": "resolved",
+   "resolution": "Đã sửa: nay là s08-12 \"한우값이 요 몇 해 사이 가장 비싸다는 기사\"."
+  },
+  {
+   "severity": "warn",
+   "line": "s09-15",
+   "problem": "Phần fair dài 16 dòng, vượt giới hạn 15 của ghi chú đợt 2 §4 (writer cũng đã tự ghi nhận).",
+   "fix": "Bỏ s09-15 (phần sau tự nói tới 수입/원산지), hoặc gộp s09-13+s09-14 thành một dòng: '농협 얘기도 많았죠. 정부는 농협이 직접 손질하는 몫을 2030년까지 늘리겠답니다.'",
+   "status": "resolved",
+   "resolution": "Đã sửa: fair còn 15 dòng."
+  },
+  {
+   "severity": "warn",
+   "line": "s02-12",
+   "problem": "Mật độ số vẫn vượt mức ≤2 số/30 giây ở s02-06..13: 150만, 160만, 4만 7천, 6만 trong ~130 ký tự (~24 giây). Ngoài ra s08-11..15 (7만 2천, 1만 1천, 일곱에 하나) có 3 số trong ~90 ký tự.",
+   "fix": "Đưa s02-09 '160만 원' lên card và đọc '재작년엔 소 한 마리 팔 때마다 오히려 밑졌습니다.' (số này đã có trong story/description); s08-12 có thể đọc '1년 전보다 한 근에 만 원 넘게…' hoặc chuyển lên card.",
+   "status": "resolved",
+   "resolution": "Đã sửa: bỏ 160만 (s02-09 \"오히려 밑졌습니다\"), bỏ 3,360 và 5,700 ở phần mẹo. Còn lại s08-10/11/14 có 3 số trong ~100 ký tự (giá một cân + mức tăng + 1/7): thấp hơn mức của vòng trước, không chặn."
+  }
+ ]
+}

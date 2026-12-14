@@ -1,0 +1,292 @@
+{
+ "round": 2,
+ "scores": {
+  "hook": 8,
+  "structure": 8,
+  "accuracy": 8,
+  "fairness": 8,
+  "language": 8,
+  "packaging": 8,
+  "policy": 9
+ },
+ "verdict": "pass",
+ "checked_sources": [
+  "f01",
+  "f02",
+  "f04",
+  "f05",
+  "f06",
+  "f09",
+  "f10",
+  "f11",
+  "f12",
+  "f13",
+  "f14",
+  "f15",
+  "f16",
+  "f18",
+  "f19",
+  "f20",
+  "f21",
+  "f22",
+  "f23",
+  "f24",
+  "f25",
+  "f26",
+  "f27",
+  "f28",
+  "f29",
+  "f30",
+  "f31",
+  "f32",
+  "f33",
+  "f34",
+  "f35",
+  "f36",
+  "f37",
+  "f39",
+  "f40",
+  "f41",
+  "f42",
+  "f43",
+  "f44",
+  "f45",
+  "f51",
+  "f52",
+  "f53",
+  "f54",
+  "f55",
+  "f56",
+  "f57",
+  "f59",
+  "f60",
+  "f61",
+  "f62",
+  "f64",
+  "f65",
+  "f67",
+  "f68",
+  "f70",
+  "f71",
+  "f72",
+  "f73",
+  "f74",
+  "f75",
+  "f76"
+ ],
+ "rules": {
+  "Ti1": 1,
+  "Ti2": 1,
+  "Ti3": 1,
+  "Ti4": 1,
+  "Ti5": 1,
+  "Th1": 1,
+  "Th2": 1,
+  "Th3": 1,
+  "Th4": 1,
+  "Th5": 1,
+  "H1": 1,
+  "H2": 1,
+  "H3": 1,
+  "H4": 1,
+  "H5": 1
+ },
+ "issues": [
+  {
+   "severity": "error",
+   "line": "s03-02",
+   "problem": "Vi phạm _notes/script-discussion.md §6: nhân vật 16 đã được producer chốt là 권정자 할머니 (nữ, 72, 경북 안동, 떡집 운영 퇴직, mỗi năm ngâm 매실청), thay 윤금례 vì trùng 09 (bà đầu bếp bếp ăn trường ở Jeolla). Kịch bản vẫn dùng 윤금례, 65 tuổi, 광양 (전남), cựu đầu bếp 급식실 — đúng mẫu bị cấm. Lan ra s03-01..30, s05-21/22, s06-11/24, s07-09/10/24/25, s09-10, s11-01..14, characters[], package.story.",
+   "fix": "Đổi thành 권정자 할머니, 72세, 경북 안동, 떡집 30년 운영 후 은퇴. s03-02: '경북 안동에 사는 일흔두 살 권정자 할머니입니다.' s03-04: '안동 시장에서 서른 해 떡집을 하다 은퇴했어요.' s03-10/11 đổi sang ký ức tiệm bánh (đường trong 약식/경단 고명); s03-13 bỏ '광양은 매화로 이름난 고장' (thay bằng mua 매실 ở 장날); s07-09/10 '떡집 하던 할머니는… 쌀을 미리 들여 놓으면…'; s11-06 '떡집에서 한 푼 두 푼 아끼던 셈법'. Thoại phương ngữ đổi từ Jeolla (알겄어/있겄제/좋것네/가간디) sang 경북 nhẹ (예: '우리 같은 사람이 우째 아니껴', '환율 탓도 있겠지러'). Tiện thể hình 방앗간 ở s04 khớp ngay với nghề 떡집: cho bà nói một câu ở s04. Cập nhật characters[] (look) và package.story.",
+   "status": "resolved",
+   "note_round2": "resolved: 권정자, 72, 경북 안동, 떡집 30년+; characters[], story, dialogue (경북: 없었니더/알겠노/아이가/있겠제) all updated; no 윤금례/광양 left."
+  },
+  {
+   "severity": "error",
+   "line": "s02-16",
+   "problem": "'회사들이 값을 내린 건 올해 2월에 와서였습니다' sai sự thật: theo 머니투데이/경향 (12/2/2026, f31 note) 3사 đã tự hạ giá 7/2025, 11/2025, 1/2026; 공정위 tính 2 trong 8 lần đổi giá là giảm (f23); 큐원 1kg giảm ~23% trong 2025 (f13) — chính kịch bản dùng điều này ở s10-09. Mâu thuẫn nội bộ và với nguồn.",
+   "fix": "Thay bằng: '작년 여름부터 회사들이 값을 조금씩 내리긴 했어요.' + 's02-17 올해 2월에 또 내렸는데, 가장 많이 내린 경우로 쳐도 1kg 한 봉지에 143원쯤이었어요.' (facts f31/f23 + f16/f18). Nếu giữ ý 'chậm và ít', dẫn 공정위 ở s05-12/13 thay vì khẳng định ở đây.",
+   "status": "resolved",
+   "note_round2": "resolved: s02-14 '작년 여름부터 회사들이 값을 조금씩 내리긴 했어요' (f75 경향 12/2/2026, verified) + s02-15/16 2월 cut, 143원 max hedged."
+  },
+  {
+   "severity": "error",
+   "line": "s05-19",
+   "problem": "Giai đoạn pháp lý bị kể sai bản chất: '누가 맞는지, 최종 결론은 아직 안 났습니다' khiến người xem hiểu việc thông đồng còn đang tranh cãi. Thực tế: ở sơ thẩm hình sự các bị cáo của CJ/삼양 '범행을 모두 인정하고 반성' (쿠키뉴스 23/4/2026, cùng bài với f53); 2 CEO CJ, 삼양 xin lỗi chính thức tại 국감 7/10/2026 (f56, chưa dùng); CJ xin lỗi, rút khỏi 제당협회 ngay 2/2026. Thứ còn chưa chung cuộc là: vụ kiện hành chính về QUYẾT ĐỊNH/MỨC PHẠT (f55; theo 아시아경제 9/11/2026 các hãng cãi về '관련 매출', 삼양·대한제당 được 집행정지 nộp phạt) và kháng cáo của công tố về MỨC ÁN (f54). Chưa có phúc thẩm tính tới 13/12/2026 (đã tìm, không thấy). Cùng lỗi ở s08-15.",
+   "fix": "s05-15..19 viết lại, mỗi dòng một giai đoạn, ngày theo nguồn, không thuật ngữ khó: '두 회사는 재판에서 담합을 인정했고, 올가을 국회에서 고개 숙여 사과했습니다.' / '다만 과징금이 너무 많다며 세 회사 모두 소송을 냈어요.' / '임원들은 첫 재판에서 징역형에 집행유예를 받았는데, 검찰은 벌이 가볍다며 항소했고요.' / '과징금 액수와 형량은, 아직 최종 결론이 안 났습니다.' Cần thêm fact cho lời thừa nhận tại tòa (quote 쿠키뉴스 '피고인들이 범행을 모두 인정하고 반성') và dùng f56. s08-15 đổi thành '과징금과 형량의 최종 판단은 아직 남아 있으니…'.",
+   "status": "resolved",
+   "note_round2": "resolved: s05-15..19 now admission at first trial (f73, verified in 쿠키뉴스) → 국감 apology (f56) → suits over fine size (f55/f74) → 집행유예 + prosecutors' appeal on leniency (f51/f54/f76, verified) → '과징금 액수와 벌의 무게는, 아직 최종 결론이 안 났습니다' — accurate as of 13/12/2026 (no appeal ruling found). s08-16 matches."
+  },
+  {
+   "severity": "error",
+   "line": "s09-12",
+   "problem": "Lẫn 과점 với 담합: '세 집 눈치 속에서, 오를 땐 어김없었다는 게 공정위 판단' gán kết luận của 공정위 (về hành vi THỎA THUẬN 8 lần, f25) cho 'ánh mắt dè chừng' (cấu trúc 3 nhà). 공정위 không nói tăng giá 'không thất bại' vì 눈치 mà vì 담합. Vi phạm notes §3 '과점 ≠ 담합' mà chính s04-17/18 đã tách rõ.",
+   "fix": "'세 회사가 값을 맞췄던 동안엔, 올릴 때 한 번도 실패하지 않았다는 게 공정위 판단이었으니까요.' Tương tự sửa s07-23 (xem warn bên dưới).",
+   "status": "resolved",
+   "note_round2": "resolved: s09-10/11 '세 회사가 값을 맞추던 동안엔, 올릴 때 한 번도 실패하지 않았다는 게 공정위 판단'."
+  },
+  {
+   "severity": "error",
+   "line": "title",
+   "problem": "'원료 반값에 20원 내린' ghép hai thời kỳ khác nhau: 20원 là 백설 1kg 1/2025→11/2025 (f10/f12), cùng kỳ đó đường thô chỉ giảm 'hơn 30%' (f11) — chính s01-04/05 nói đúng '열에 셋'. 'Nửa giá' là 2/2026 so với cuối 2023 (f04), lúc đó các hãng hạ ~143원/túi (f18). Tiêu đề hứa một so sánh mà thân bài không đưa ra (rubric: so sánh cùng thước đo/cùng kỳ). Thumbnail tag 'Nguyên liệu nửa giá' + line1 '20원 내린 게 다예요' lặp cùng ghép sai.",
+   "fix": "title: '\"설탕은 이제 이름 안 보고 사요\" 원료 급락에 20원 내린 진짜 이유' (39 ký tự, 1 số). Bỏ/viết lại titles[0] và titles[2] tương tự; titles[1] '원료는 반값인데 봉지값은 그대로' cũng ghép 2025 với 2026 — đổi thành '원료는 뚝 떨어졌는데'.",
+   "status": "resolved",
+   "note_round2": "resolved: '원료 급락에 20원 내린' — both refer to 2025 (f11 30%+, f12 20원); 39 chars, one number."
+  },
+  {
+   "severity": "warn",
+   "line": "thumbnail",
+   "problem": "Th3=0: tag '원료는 반값인데?!' không có con số won/lượng của túi đường; đồng thời lặp lỗi ghép thời kỳ. line1 '20원 내린 게 다예요' ở thì hiện tại trong khi 2/2026 đã hạ thêm ~143원.",
+   "fix": "line1: '\"뉴스만 [내렸어요]\"'; tag: '1kg에 20원 내린 게 다?!' (hoặc '작년 1년에 20원?!'). Giữ line2 '설탕값 [세 집 눈치]'.",
+   "status": "resolved",
+   "note_round2": "resolved: line1 '뉴스만 [내렸어요]', tag '작년 1년에 20원?!' (Th3=1, past tense)."
+  },
+  {
+   "severity": "warn",
+   "line": "s05-20",
+   "problem": "Lời phản bác đặt dưới tên '회사들은 … 말합니다' nhưng nguồn f15 là một '식품업계 관계자' giấu tên, 12/2025, trước kết luận 공정위. Lập trường hiện tại của chính các hãng (đã nhận tội tại tòa, xin lỗi tại 국감, nhưng kiện vì cho rằng mức phạt/관련 매출 tính quá cao) không có trong kịch bản. Notes: một bài báo/một người ≠ 'các công ty'.",
+   "fix": "'업계에선 환율이 오르고 값이 출렁여 쉽게 못 내린다고 설명합니다.' và để lập trường các hãng ở dòng s05 mới (xem lỗi s05-19): '과징금이 지나치게 많이 매겨졌다는 게 회사들 주장입니다.' (cần fact từ 아시아경제 9/11/2026 hoặc bài tương đương).",
+   "status": "resolved",
+   "note_round2": "resolved: companies' current position in s05-17 (fine too high, f74 medium, phrased as their claim); 환율 explanation attributed to 업계 in s07-06."
+  },
+  {
+   "severity": "warn",
+   "line": "s08-03",
+   "problem": "Phần FAIR về '처벌이 약하다' bỏ con số công bằng mà controversies.handle yêu cầu và người gọi kiểm: mức phạt được giảm 20% vì hợp tác điều tra (f28: 1차 조정 산정기준에서 각각 20%씩 감액; ~4,949억 → ~3,958억). Notes §3: số giúp công bằng nói gọn nhưng không được bỏ. Bình luận '꼴랑 벌금 2억' (f52, phạt hình sự pháp nhân) cũng chưa được đáp.",
+   "fix": "Thêm sau s08-03: '게다가 조사에 협조했다고, 과징금은 다섯에 하나씩 깎였어요.' (f28). Nếu đủ chỗ: '재판에서 회사에 매긴 벌금은 따로 2억 원씩이었고요.' (f52) — nhớ quy tắc 1 số/dòng.",
+   "status": "resolved",
+   "note_round2": "resolved: s08-04 cooperation cut '다섯에 하나씩 깎였어요' (f28)."
+  },
+  {
+   "severity": "warn",
+   "line": "s08-05",
+   "problem": "'그 10조는 밀가루와 설탕을 합친 매출 규모' khẳng định nguồn gốc con số '10조' trong bình luận, nhưng đó là suy luận của writer (f68 derived: 9조2628억, lệch ~8% so với 10조, và là ước tính của 검찰 về '담합 규모', không phải doanh thu do 공정위 tính). Hướng sửa số (doanh thu ≠ lời) là đúng.",
+   "fix": "'그 10조는, 검찰이 밀가루와 설탕을 합쳐 9조 원 남짓으로 본 담합 매출에서 나온 말로 보여요.' rồi giữ s08-06 '남긴 이익과는 다릅니다.' và s08-07.",
+   "status": "resolved",
+   "note_round2": "resolved: s08-06 hedged '…9조 원 남짓에서 나온 말 같아요' (f67/f68)."
+  },
+  {
+   "severity": "warn",
+   "line": "s07-16",
+   "problem": "Câu của thẩm phán ('폭리를 취했다고 보이진 않는다', f53) được đặt dưới '회사들 말에도 일리가 있다' mà không nói chính thẩm phán đó đã kết tội; dễ nghe như tòa minh oan. Nguồn: câu này nằm trong lý do lượng hình, cùng đoạn với '피고인들이 범행을 모두 인정'.",
+   "fix": "s07-16: '첫 재판의 판사는 담합을 유죄로 보면서도, 이런 점을 짚었어요.' Giữ s07-17/18. f53 chỉ nói về CJ và 삼양: s07-18 '두 회사가 폭리를 취했다고 보이진 않는다고요.'",
+   "status": "resolved",
+   "note_round2": "resolved: s07-15 '판사는 값을 맞춘 걸 유죄로 보면서도'; s07-17 '두 회사'."
+  },
+  {
+   "severity": "warn",
+   "line": "s07-23",
+   "problem": "'세 집 눈치 속에선, 이 기울어짐을…' gắn bất đối xứng (kết luận về 담합, f24/f25) với 눈치 (cấu trúc). Cùng kiểu ở s11-15 '설탕값은 세 집 눈치로 움직입니다' — hiện tại, khái quát, trong khi điều đã được xác nhận là thỏa thuận 2021-2025.",
+   "fix": "s07-23: '파는 집이 셋뿐이니, 이 기울어짐을 바로잡을 네 번째 집도 없었습니다.' s11-15: '설탕값은 세 집 눈치 속에서 움직여 왔습니다.'",
+   "status": "resolved",
+   "note_round2": "resolved: s07-23 '파는 집이 셋뿐이니…'; s11-17 '움직여 왔습니다'."
+  },
+  {
+   "severity": "warn",
+   "line": "s09-02",
+   "problem": "'국제 설탕값이 다시 오르고 있어요' (và s03-25) ở thì tiếp diễn, nhưng số mới nhất là FAO 11/2026 GIẢM 9.7% trong một tháng (f59); xu hướng tăng là so với cùng kỳ (+14.2% 9/2026, +23.6% 11/2026). s09-04 'chỉ giảm chút' cũng nói nhẹ mức −9.7%/tháng.",
+   "fix": "s09-02: '국제 설탕값이 1년 전보다 다시 비싸졌어요.' s03-25: '국제 설탕값이 작년보다 다시 올랐다는 소식이에요.' s09-04: '지난달엔 한 달 새 열에 하나쯤 내렸지만,'.",
+   "status": "resolved",
+   "note_round2": "resolved: s09-02 '1년 전보다 다시 비싸졌어요', s03-23 '작년보다 다시 올랐다'; monthly drop line removed, y/y framing correct."
+  },
+  {
+   "severity": "warn",
+   "line": "s01-13",
+   "problem": "'마트 설탕 열 봉지 중 아홉이 어디서 오는지' — 90% là thị phần toàn thị trường (chủ yếu B2B, f42), không phải kệ siêu thị; f22 note yêu cầu nói '셈'.",
+   "fix": "'오늘은 우리 설탕 열에 아홉을 누가 만드는지,' (bỏ chữ 마트/봉지) hoặc thêm '…인 셈인지'.",
+   "status": "resolved",
+   "note_round2": "resolved: s01-12 '우리 설탕 열에 아홉을 누가 만드는지'."
+  },
+  {
+   "severity": "warn",
+   "line": "s07-11",
+   "problem": "'실제로 올해는 공장에서 파는 설탕값이 내려왔습니다' khái quát từ số của một công ty (삼양사, f20). Notes §3: một công ty ≠ cả ngành.",
+   "fix": "'실제로 올해는 한 회사가 공장에서 파는 설탕값이 내려왔습니다.'",
+   "status": "resolved",
+   "note_round2": "resolved: '한 회사가 공장에서 파는 설탕값'."
+  },
+  {
+   "severity": "warn",
+   "line": "s06-13",
+   "problem": "'그래서 정부는 … 몫을 정해 두고 있어요' — '그래서' nối với lời Tổng thống (s06-12) như nguyên nhân; hạn ngạch 12만t đã có từ trước, không fact nào nói quan hệ đó (notes §3 sổ nhân quả).",
+   "fix": "'정부는 낮은 세금으로 들여오는 몫을 정해 두고 있어요.' (bỏ 그래서).",
+   "status": "resolved",
+   "note_round2": "resolved: 그래서 removed."
+  },
+  {
+   "severity": "warn",
+   "line": "s08-13",
+   "problem": "'여러분 짐작이 상당 부분 맞았던 셈이죠' — chấp nhận được vì các hãng đã nhận tội, nhưng nên neo vào nguồn để không nghe như phán xét.",
+   "fix": "'공정위 판단대로라면, 여러분 짐작이 상당 부분 맞았던 셈이죠.'",
+   "status": "resolved",
+   "note_round2": "resolved: s08-14 '공정위 판단대로라면'."
+  },
+  {
+   "severity": "warn",
+   "line": "s05-16",
+   "problem": "Notes §3 yêu cầu giai đoạn pháp lý gọn, tránh từ tòa án; s05-15..18 dùng 처분/불복/소송/집행유예/판결/항소 liền 4 dòng. Thứ tự cũng đảo (kiện 5/2026 kể trước án 4/2026).",
+   "fix": "Dùng bản viết lại ở issue s05-19 (thứ tự: nhận tội/xin lỗi → án sơ thẩm 4월 → 검찰 항소 → kiện mức phạt), lời thường: '징역형이지만 실제로 감옥엔 가지 않는 집행유예'.",
+   "status": "resolved",
+   "note_round2": "resolved: plain words (감옥행은 면했는데 / 다시 다투고), chronological order."
+  },
+  {
+   "severity": "warn",
+   "line": "structure",
+   "problem": "Fair (s08) bắt đầu ở ~68% thời lượng (notes §4: ~75%); hook dài 6.6% (script-format: 0-5%) dù PROMISE vẫn xong ở ~355 ký tự (< 400, đạt notes). Writer đã tự báo hook 6.6%: chấp nhận được, không bắt buộc cắt.",
+   "fix": "Có thể gộp s01-07 vào s01-08 ('장 보러 가면 이런 말씀, 자주 들으시죠.') để hook về ~6%; dời s05-20..24 hoặc thêm cảnh nhân vật ở s07 để fair rơi gần 72-75%.",
+   "status": "open",
+   "note_round2": "hook now 6.2% (accepted). Fair still starts at 67.1% and is 16 lines (notes §4: ~75%, ≤15). Judged acceptable: points are compact and the tail (worry+tips+ending ≈ 33%) carries scene and character, which notes §4 prefers; not an error. See new issue s08-16 for the line count."
+  },
+  {
+   "severity": "warn",
+   "line": "s03-01",
+   "problem": "Câu dịch-như và dài ý: '설탕 봉지를 해마다 가장 많이 드는 분 가운데 한 분을 소개해 드릴게요.'",
+   "fix": "'이쯤에서 설탕을 해마다 열 봉지씩 사는 분을 한 분 모셔 볼게요.' (khi đổi nhân vật).",
+   "status": "resolved",
+   "note_round2": "resolved: '해마다 설탕을 열 봉지씩 사는 분을 한 분 소개할게요'."
+  },
+  {
+   "severity": "warn",
+   "line": "s04-15",
+   "problem": "'떡값이 아니라 설탕 봉지값이 꿈쩍 않던 거죠' nghe gượng (dùng 'A가 아니라 B' cho một phép so sánh không ai nhầm).",
+   "fix": "'꿈쩍 않던 게 떡값이 아니라, 우리 설탕 봉지값이었던 거죠.' hoặc bỏ dòng.",
+   "status": "resolved",
+   "note_round2": "resolved: line removed."
+  },
+  {
+   "severity": "warn",
+   "line": "package.story",
+   "problem": "story: '회사들이 내린 값은 한 봉지에 143원쯤' bỏ rào 'gặp mức giảm lớn nhất' (f18 là ước tính ZDNet cho mức tối đa 6%); tên/địa phương nhân vật phải đổi. summary: '형사 재판은 항소심 진행' — chỉ biết 검찰 đã nộp kháng cáo (f54), chưa có nguồn về phiên phúc thẩm.",
+   "fix": "story: '가장 많이 내린 경우로 쳐도 한 봉지에 143원쯤이었죠' + '안동에서 해마다 매실청을 담그는 권정자 할머니'. summary: '형사 1심 판결엔 검찰이 항소'.",
+   "status": "resolved",
+   "note_round2": "resolved: 143원 hedged, 권정자/안동, summary says 검찰이 항소."
+  },
+  {
+   "severity": "warn",
+   "line": "s01-05",
+   "status": "open",
+   "problem": "'같은 기간 이 봉지값은 딱 20원 내렸어요' — 20원 là riêng 백설 (CJ, f10); cùng kỳ 큐원 1kg giảm ~23% (f13). Hook và package.summary ('마트 하얀 설탕 1kg 값은 1년 동안 20원') khái quát một nhãn thành mọi túi đường. Hướng chung vẫn đúng (CPI đường 2025 +0.9%, f05) nên không phải error; s10-09/10 có nói chênh lệch giữa hãng.",
+   "fix": "s01-05: '같은 기간, 가장 많이 팔리는 봉지값은 딱 20원 내렸어요.' (cần quote 점유율 40%+ của CJ từ cùng bài 한경 nếu nói '가장 많이 팔리는'), hoặc '같은 기간 한 1등 회사 봉지값은…'. summary: '대표 하얀 설탕 1kg 값은 1년 동안 20원'."
+  },
+  {
+   "severity": "warn",
+   "line": "s08-16",
+   "status": "open",
+   "problem": "Fair có 16 dòng (notes §4: ≤ 15) và bắt đầu ở ~67% (script-format: 75-82%).",
+   "fix": "Gộp s08-15 vào s08-14 hoặc bỏ s08-15 ('수입하면 되지 않느냐는 말씀은, 둘째 이유에서 함께 보셨고요') — ý này đã nằm trong s06-11/12. Vị trí 67% chấp nhận được, không bắt buộc dời."
+  },
+  {
+   "severity": "warn",
+   "line": "s02-07",
+   "status": "open",
+   "problem": "'그 꼭대기 무렵 값의 반토막' — f04 so với 'cuối 2023', không phải đỉnh 10/2023; tỷ lệ 14/27 ≈ 0.52 vẫn đúng 'nửa' nhưng dòng chỉ gắn f04.",
+   "fix": "Thêm f01 vào facts của s02-07, hoặc nói '재작년 말 값의 반토막' theo f04 (nhãn thời gian rõ hơn: '2023년 말')."
+  },
+  {
+   "severity": "warn",
+   "line": "s01-02",
+   "status": "open",
+   "problem": "H4: dòng 달고나 (ký ức nhà ~0:50) đã bị bỏ; ký ức nhà duy nhất trong hook giờ là s01-02 (~0:05), ngắn. Vẫn tính H4=1 vì là ký ức dùng túi đường ở nhà và đứng trước PROMISE (notes §4), nhưng yếu.",
+   "fix": "Tuỳ chọn: thêm một dòng ngắn trước s01-12, ví dụ '유월이면 매실 위에 설탕을 켜켜이 붓던 그 봉지 말이에요.'"
+  }
+ ]
+}

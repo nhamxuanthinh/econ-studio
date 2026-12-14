@@ -70,5 +70,77 @@
   "status": "failed",
   "stage": "render",
   "error": "still not clean after 3 render rounds"
+ },
+ {
+  "slug": "09-ko",
+  "lang": "ko",
+  "topic": "한우: 소값은 떨어졌는데 왜 고깃집 한우는 그대로인가",
+  "notes": "한우 산지 소값(도매가) 하락, 사육 두수 과잉, 농가 적자; 식당·정육점 소비자가 유지; 유통 단계 마진; 한우 반값 행사",
+  "status": "done",
+  "stage": "done",
+  "error": ""
+ },
+ {
+  "slug": "10-ko",
+  "lang": "ko",
+  "topic": "라면: 밀가루값은 내렸는데 왜 라면값은 그대로인가",
+  "notes": "국제 밀·팜유 가격 하락; 라면 가격 인상·인하 이력(2023 정부 압박 인하); 원가 구성; 가격 하방경직성",
+  "status": "done",
+  "stage": "done",
+  "error": ""
+ },
+ {
+  "slug": "11-ko",
+  "lang": "ko",
+  "topic": "바나나: 지구 반대편에서 오는데 왜 국산 과일보다 싼가",
+  "notes": "1970~80년대 바나나는 귀한 과일; 1991 수입 자유화; 필리핀·에콰도르 대량 재배; 사과·배 등 국산 과일값과 비교",
+  "status": "waiting",
+  "stage": "visuals",
+  "error": "kịch bản đã duyệt (review pass), chờ chủ kênh quyết định làm video"
+ },
+ {
+  "slug": "12-ko",
+  "lang": "ko",
+  "topic": "인삼: 창고에 남아도는데 왜 홍삼은 비싼가",
+  "notes": "인삼 재배 면적·산지 가격 하락, 재고 누적; 홍삼 제품 가격·선물; 가공·브랜드 마진",
+  "status": "waiting",
+  "stage": "visuals",
+  "error": "kịch bản đã duyệt (review pass), chờ chủ kênh quyết định làm video"
+ },
+ {
+  "slug": "13-ko",
+  "lang": "ko",
+  "topic": "오징어: 국민 반찬이 왜 금징어가 됐나",
+  "notes": "동해 오징어 어획량 급감, 수온 변화, 중국 어선; 마른오징어·오징어채 가격; 수입 오징어 비중",
+  "status": "waiting",
+  "stage": "visuals",
+  "error": "kịch bản đã duyệt (review pass), chờ chủ kênh quyết định làm video"
+ },
+ {
+  "slug": "14-ko",
+  "lang": "ko",
+  "topic": "소주: 출고가는 내렸는데 왜 식당 소주는 6천 원인가",
+  "notes": "2024 기준판매비율 도입으로 출고가 인하; 식당 소주 가격 5천→6천 원; 마트 vs 식당 가격 차",
+  "status": "waiting",
+  "stage": "visuals",
+  "error": "kịch bản đã duyệt (review pass), chờ chủ kênh quyết định làm video"
+ },
+ {
+  "slug": "15-ko",
+  "lang": "ko",
+  "topic": "양파: 밭은 갈아엎는데 왜 마트 양파는 싸지 않나",
+  "notes": "산지 폐기, 산지 가격 폭락; 소매가와 산지가 차이; 저장·유통 비용; 수입 양파",
+  "status": "waiting",
+  "stage": "visuals",
+  "error": "kịch bản đã duyệt (review pass), chờ chủ kênh quyết định làm video; số giá tháng 12 chỉ đúng nếu đăng trước ~28/12/2026"
+ },
+ {
+  "slug": "16-ko",
+  "lang": "ko",
+  "topic": "설탕: 국제 설탕값은 내렸는데 왜 설탕값은 안 내려오나",
+  "notes": "국제 원당 가격 하락; 국내 제당 3사 과점; 공정위 설탕 가격 담합 조사; 설탕 가격 인하 압박",
+  "status": "waiting",
+  "stage": "visuals",
+  "error": "kịch bản đã duyệt (review pass), chờ chủ kênh quyết định làm video"
  }
 ]

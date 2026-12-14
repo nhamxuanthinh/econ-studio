@@ -1,0 +1,1293 @@
+{
+ "paradox": {
+  "statement": "작년 우리 바다 오징어는 두 배 넘게 잡혔고 수입도 역대 최대였는데, 오징어값은 오히려 더 올랐습니다",
+  "confirmed": true,
+  "evidence": [
+   "f01",
+   "f02",
+   "f03",
+   "f04",
+   "f05",
+   "f06",
+   "f07"
+  ],
+  "note": "Nghịch lý đứng vững: 2025 mực gần bờ +128.5% (~31,000t, f01), kim ngạch nhập kỷ lục 749 triệu USD (+33%, f02; báo viết thẳng \"đánh bắt tăng mạnh mà nhập vẫn tăng\", f03), vậy mà CPI mực tháng 12/2025 +7.4% (f04), giá bán lẻ mực đông lạnh/kg 2025 = 20,108 won, cao nhất chuỗi (f05), và 12/2026 một con 6,408 won, +14.4%/+22.4% (f06). Fair: hè 2025 khi mực về, giá có giảm (PPI mực tươi -36.3% một tháng, f15) - nghịch lý là theo năm, không phải từng tuần. Chìa khóa: hàng nhập phần lớn là mực khổng lồ Nam Mỹ cho 진미채/짬뽕/đồ chiên (f24-f26), không thay được mực ống Đông Hải cho 물회/마른오징어; mực ống viễn dương (Tây Nam Đại Tây Dương, ~90% tiêu thụ theo KMI - hedge) cũng giảm (f11, f35) và phải tranh với 500+ tàu TQ (f31). Số 2025 \"bắt gấp đôi\" là bật lên từ đáy 2024 thấp kỷ lục; 2026 lại giảm (Gangwon 37% cùng kỳ, f17; 10/2026 -62.2% so bình năm, f22)."
+ },
+ "angle_note": "Kể từ con mực trên bàn ăn (một con mực đông lạnh 6,408 won, một bó mực khô 10 con ~7.8만 won): năm ngoái biển mình bắt gấp đôi, nhập khẩu kỷ lục, mà giá vẫn lên - vì sao? Ba bánh răng: (1) mực ống Đông Hải là loài \"nước lạnh\" - biển ấm lên (18.74 độ, 2024), bãi đẻ dời bắc 27km/10 năm, cá cam ăn mực tăng gấp đôi; 2025 chỉ là năm bật lại, 2026 lại tụt; (2) hàng nhập là \"mực khác\" - mực khổng lồ Peru cho 진미채, 짬뽕, đồ chiên; không thay mực ống cho 물회, mực khô; giá nhập cũng lên (container gấp 3 - giới buôn); (3) mực viễn dương ở Tây Nam Đại Tây Dương - nguồn chính của bàn ăn Hàn - phải giành với 500+ tàu TQ, và cũng giảm (73,867 -> 52,122t). Người 60+ quan tâm vì mực là món ăn hằng ngày cả đời (오징어볶음, 진미채 반찬, mực khô nhậu), nhớ thời 속초 10 con 1만 원; khung \"người mua tỉnh táo\": biết loại mực nào cho món nào, mực đông lạnh viễn dương rẻ hơn ~1,000 won/con, mua mùa tháng 6-8 sau mùa cấm, săn 수산대전, tránh giá lưu niệm Ulleung gấp 2.7 lần online.",
+ "topic_fit": {
+  "scores": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "T4": 1,
+   "T5": 1,
+   "T6": 1,
+   "T7": 1
+  },
+  "angle": "Một vật: con mực (오징어 한 마리 / mực khô 10 con). Nghịch lý < 25 chữ: '더 잡고 더 사왔는데 값은 또 올랐다' (17 chữ). Khung: người mua tỉnh táo - biết 'mực nào' mình đang mua (mực ống Đông Hải vs mực khổng lồ nhập vs mực viễn dương), chọn đúng loại, đúng mùa, đúng chỗ. Tránh khung 'bị lừa ăn mực TQ'. Khác 05-ko (cá thu): đó là 'dư cá mà ăn cá nhập' do KÍCH CỠ; đây là 'cung tăng mà giá tăng' do LOÀI và ngư trường xa.",
+  "verdict_quote": "이제 오징어 못 사 먹어요",
+  "why": "Đủ 8/8. T1: một con mực chụp riêng được. T2: người 60+ mua mực/mực khô/진미채 hằng năm. T3: 6,408 won/con, 78,079 won/10 con khô - người xem là người mua. T4: \"더 잡고 더 사왔는데 값은 또 올랐다\". T5: người xem là người mua tỉnh táo, được dặn giữ tiền (chọn loại, mùa, tránh giá du lịch). T6: kênh chưa làm mực trong 60 ngày; 05-ko là cá thu với nghịch lý khác (kích cỡ/xuất khẩu). T7: không phải TOP7."
+ },
+ "facts": [
+  {
+   "id": "f01",
+   "claim": "2025년 연근해 오징어 생산량은 약 3만1000톤으로 전년보다 128.5% 늘었다",
+   "claim_vi": "Năm 2025 sản lượng mực gần bờ ~31,000 tấn, tăng 128.5% so với 2024 (năm thấp kỷ lục).",
+   "value": "128.5",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "뉴시스(뉴스통)",
+    "title": "'오징어의 귀환'…남미 어획량 회복에 수입 폭증",
+    "url": "https://www.newstong.co.kr/view3.aspx?seq=14800580",
+    "published": "2026-11-07",
+    "quote": "해양수산부는 2025년 연근해 오징어 생산량은 약 3만1000톤으로 전년보다 128.5% 증가한 것으로 집계했다."
+   },
+   "confidence": "high",
+   "note": "Số 해수부 (연근해). Bật lên vì 2024 thấp kỷ lục; vẫn thấp hơn bình năm (sedaily: 평년 38,272t, không lấy được trang hankyung)."
+  },
+  {
+   "id": "f02",
+   "claim": "지난해(2025년) 오징어 수입액은 7억4900만달러로 33% 늘어 역대 최대였다",
+   "claim_vi": "Năm 2025 kim ngạch nhập khẩu mực 749 triệu USD, +33%, cao kỷ lục.",
+   "value": "33",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "매일경제(다음)",
+    "title": "\"이 튀김은 싫어하는 사람 못봤네요\"...오징어 수입액 1조원 넘어 역대 최대",
+    "url": "https://v.daum.net/v/20260309224203552",
+    "published": "2026-03-09",
+    "quote": "지난해 오징어 수입액은 전년보다 33% 늘어난 7억4900만달러로 역대 최대치를 기록했다."
+   },
+   "confidence": "high",
+   "note": "Kim ngạch (USD), nguồn aT. Tiêu đề bài nói \"1조원\" là quy đổi won."
+  },
+  {
+   "id": "f03",
+   "claim": "국내 어획량이 전년보다 크게 늘었는데도 수입이 확대됐다",
+   "claim_vi": "Chính báo viết: đánh bắt trong nước tăng mạnh mà nhập khẩu vẫn tăng - nghịch lý được nguồn nêu thẳng.",
+   "value": "",
+   "unit": "",
+   "as_of": "2025",
+   "source": {
+    "outlet": "매일경제(다음)",
+    "title": "\"이 튀김은 싫어하는 사람 못봤네요\"...오징어 수입액 1조원 넘어 역대 최대",
+    "url": "https://v.daum.net/v/20260309224203552",
+    "published": "2026-03-09",
+    "quote": "국내 어획량이 전년보다 크게 늘었는데도 수입이 확대된 것이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f04",
+   "claim": "2025년 12월 오징어 가격은 1년 전보다 7.4% 올랐다 (소비자물가)",
+   "claim_vi": "Tháng 12/2025 giá mực (CPI) vẫn tăng 7.4% so với cùng kỳ - dù năm đó bắt nhiều hơn và nhập kỷ lục.",
+   "value": "7.4",
+   "unit": "%",
+   "as_of": "2025-12",
+   "source": {
+    "outlet": "인사이트",
+    "title": "울릉도 마른 오징어가 17만원?... \"온라인에선 6만원대 판매\" 시끌",
+    "url": "https://www.insight.co.kr/news/552764",
+    "published": "2026-05-04",
+    "quote": "지난해 12월 국가데이터처 소비자물가 동향 조사에 따르면 수산물 물가지수는 1년 전보다 5.9% 상승했으며, 오징어 가격은 7.4% 올랐다."
+   },
+   "confidence": "high",
+   "note": "CPI (giá bán lẻ), cùng kỳ năm trước."
+  },
+  {
+   "id": "f05",
+   "claim": "냉동 오징어 소비자가격은 2021년 1㎏당 1만5260원에서 2025년 2만108원으로 31.8% 올랐다",
+   "claim_vi": "Giá bán lẻ mực đông lạnh: 15,260 won/kg (2021) -> 20,108 won/kg (2025), +31.8%.",
+   "value": "20108",
+   "unit": "원/kg",
+   "as_of": "2025",
+   "source": {
+    "outlet": "경향신문",
+    "title": "남대서양 해역서 벌어지는 ‘금징어 전쟁’···대형선 허용 vs. 지역업체·환경단체 반발",
+    "url": "https://www.khan.co.kr/article/202603030600081/",
+    "published": "2026-03-03",
+    "quote": "냉동 오징어의 소비자 가격은 2021년 1㎏당 1만5260원에서 지난해 2만108원으로 31.8% 올랐다."
+   },
+   "confidence": "high",
+   "note": "Nguồn: 수협 수산경제연구원 '2026 수산경제전망', bán lẻ, danh nghĩa."
+  },
+  {
+   "id": "f06",
+   "claim": "최근(2026년 12월) 연근해산 냉동 오징어(대) 한 마리는 6408원으로 전년보다 14.4%, 평년보다 22.4% 비싸다",
+   "claim_vi": "Đầu 12/2026 một con mực đông lạnh gần bờ (cỡ lớn) 6,408 won, +14.4% so với năm trước, +22.4% so với bình năm.",
+   "value": "6408",
+   "unit": "원/마리",
+   "as_of": "2026-12",
+   "source": {
+    "outlet": "세계일보(연합)",
+    "title": "어획량 급감 오징어, 평년대비 가격 22.4% 올라",
+    "url": "https://www.segye.com/newsView/20261206508506",
+    "published": "2026-12-06",
+    "quote": "어획량이 줄면서 최근 연근해산 냉동 오징어(대) 한 마리 가격은 6408원으로 전년과 평년보다 각각 14.4%, 22.4% 올랐다."
+   },
+   "confidence": "high",
+   "note": "Giá bán lẻ aT/KAMIS, đo 3/12/2026 (theo bài cùng tin)."
+  },
+  {
+   "id": "f07",
+   "claim": "2025년 오징어 국내 생산량은 8만3128톤, 수입량은 12만1797톤으로 수입이 국내 생산보다 많았다",
+   "claim_vi": "Năm 2025: sản xuất trong nước 83,128t (gần bờ + viễn dương), nhập khẩu 121,797t - nhập nhiều hơn sản xuất.",
+   "value": "121797",
+   "unit": "톤",
+   "as_of": "2025",
+   "source": {
+    "outlet": "MTN 머니투데이방송",
+    "title": "문금주 \"수협 공판장 수입산 비중 43%…어민 보호 외면\"",
+    "url": "https://news.mtn.co.kr/news-detail/2026092313574191924",
+    "published": "2026-09-23",
+    "quote": "오징어의 경우 지난해 국내 생산량은 8만3128톤인 반면, 수입량은 12만1797톤으로 국내 생산량을 웃돌았다."
+   },
+   "confidence": "high",
+   "note": "Số liệu 국감 (의원실 문금주). 83,128 = 연근해 31,006 + 원양 52,122 (f58). Khối lượng nhập là theo 수협/해수부; KOSFA dùng định nghĩa khác (không dùng)."
+  },
+  {
+   "id": "f08",
+   "claim": "동해 오징어 어획량은 1999년 22만5122톤으로 정점을 찍었고, 2023~2025년엔 그 10%에도 못 미쳤다",
+   "claim_vi": "Đỉnh mực biển Đông Hàn: 225,122t năm 1999; 2023-2025 chưa tới 10% đỉnh (ngưỡng \"sụp đổ nghề cá\").",
+   "value": "225122",
+   "unit": "톤",
+   "as_of": "1999",
+   "source": {
+    "outlet": "뉴스펭귄",
+    "title": "앞으로 동해에는 오징어 하나도 없다?",
+    "url": "https://www.newspenguin.com/news/articleView.html?idxno=22270",
+    "published": "2026-10-07",
+    "quote": "1999년 22만5122톤으로 정점을 찍었던 동해 오징어 어획량은 2023~2025년 역사적 최대 어획량의 10%에도 미치지 못했다."
+   },
+   "confidence": "high",
+   "note": "Phạm vi: biển Đông (동해). Đừng chia cho số toàn quốc 2024 (f09) - khác phạm vi."
+  },
+  {
+   "id": "f09",
+   "claim": "국내 연근해 살오징어 어획량은 2009년 18만9160톤에서 2024년 1만3546톤으로 약 92.8% 줄었다",
+   "claim_vi": "Mực ống (살오징어) gần bờ toàn quốc: 189,160t (2009) -> 13,546t (2024), -92.8%.",
+   "value": "13546",
+   "unit": "톤",
+   "as_of": "2024",
+   "source": {
+    "outlet": "서울경제",
+    "title": "\"한국 바다서 씨가 말랐다?\" 오징어 어획량 93% 급감…대신 남미산 수입 급증",
+    "url": "https://m.sedaily.com/article/20111580",
+    "published": "2026-11-08",
+    "quote": "국립수산과학원 자료에 따르면 국내 연근해 살오징어 어획량은 2009년 18만 9160톤에서 2024년 1만 3546톤으로 약 92.8% 줄었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f10",
+   "claim": "2024년 오징어 생산량은 1만3천톤으로 42.1% 줄어 역대 최저였다. 수온이 평년보다 2~4℃ 높았다",
+   "claim_vi": "2024 mực chỉ ~13 nghìn tấn, -42.1%, thấp kỷ lục; nước biển cao hơn bình năm 2-4 độ.",
+   "value": "42.1",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "노컷뉴스",
+    "title": "지난해 연근해 오징어 생산량 역대 최저…전체 수산물 생산량 2.2% 감소",
+    "url": "https://www.nocutnews.co.kr/news/6302998",
+    "published": "2025-03-05",
+    "quote": "특히 수온이 전, 평년 대비 평균 2~4℃ 높게 형성되면서 오징어, 갈치 등의 생산량이 크게 줄었다. 오징어의 경우 생산량은 1만3천톤으로 전년보다 42.1% 감소하면서 역대 최저 생산치를 기록했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f11",
+   "claim": "연근해 오징어는 2021년 6만880t에서 2025년 3만1006t으로 반 토막 났고, 원양도 7만3867t에서 5만2122t으로 줄었다",
+   "claim_vi": "Gần bờ: 60,880t (2021) -> 31,006t (2025); viễn dương: 73,867t -> 52,122t.",
+   "value": "31006",
+   "unit": "톤",
+   "as_of": "2025",
+   "source": {
+    "outlet": "경향신문",
+    "title": "남대서양 해역서 벌어지는 ‘금징어 전쟁’···대형선 허용 vs. 지역업체·환경단체 반발",
+    "url": "https://www.khan.co.kr/article/202603030600081/",
+    "published": "2026-03-03",
+    "quote": "국가데이터처 국가통계포털을 보면, 연근해에서 잡힌 오징어는 2021년 6만880t에서 지난해 3만1006t으로 4년 만에 반 토막 났다. 원양 어획량도 같은 기간 7만3867t에서 5만2122t으로 줄었다."
+   },
+   "confidence": "high",
+   "note": "KOSIS. Sedaily (f12) ghi 60,851->30,976 và viễn dương 68,301->53,595 - lệch nhỏ do bản cập nhật/định nghĩa; trong một phép so chỉ dùng một bộ."
+  },
+  {
+   "id": "f12",
+   "claim": "연근해 오징어 생산량은 2021년 6만851톤에서 2025년 3만976톤으로 4년 만에 절반 수준이 됐다",
+   "claim_vi": "Bộ số thứ hai (KOSIS qua sedaily): 60,851t -> 30,976t.",
+   "value": "30976",
+   "unit": "톤",
+   "as_of": "2025",
+   "source": {
+    "outlet": "서울경제",
+    "title": "오징어회 한 접시 먹기도 부담되네…\"왜 이렇게 비싸요?\" 40% 넘게 훅 올랐다는데",
+    "url": "https://www.sedaily.com/article/20039691",
+    "published": "2026-05-03",
+    "quote": "국가통계포털 어업생산동향에 따르면 연근해 오징어 생산량은 2021년 6만851톤에서 2025년 3만976톤으로 4년 만에 절반 수준으로 줄었다."
+   },
+   "confidence": "medium",
+   "note": "Khác nhẹ f11; dùng f11 làm chuẩn."
+  },
+  {
+   "id": "f13",
+   "claim": "연근해 물오징어 중급 한 마리 평균 가격은 2022년 5659원에서 2026년 7932원으로 40% 넘게 올랐다",
+   "claim_vi": "Một con mực tươi gần bờ (trung bình): 5,659 won (2022) -> 7,932 won (2026), +40%.",
+   "value": "7932",
+   "unit": "원/마리",
+   "as_of": "2026",
+   "source": {
+    "outlet": "서울경제",
+    "title": "오징어회 한 접시 먹기도 부담되네…\"왜 이렇게 비싸요?\" 40% 넘게 훅 올랐다는데",
+    "url": "https://www.sedaily.com/article/20039691",
+    "published": "2026-05-03",
+    "quote": "연근해 물오징어 중급 1마리 평균 가격은 올해 7932원을 기록했다. 2022년 5659원에서 4년 만에 40% 넘게 오른 수치다."
+   },
+   "confidence": "high",
+   "note": "Giá bán lẻ KAMIS, bình quân năm 2026 tính tới đầu 5/2026."
+  },
+  {
+   "id": "f14",
+   "claim": "국내 냉동 오징어 소비자가격은 2014년 ㎏당 6985원에서 2023년 1만5622원으로 123.7% 올랐다",
+   "claim_vi": "Giá bán lẻ mực đông lạnh: 6,985 won/kg (2014) -> 15,622 won/kg (2023), +123.7%.",
+   "value": "123.7",
+   "unit": "%",
+   "as_of": "2023",
+   "source": {
+    "outlet": "서울경제",
+    "title": "\"한국 바다서 씨가 말랐다?\" 오징어 어획량 93% 급감…대신 남미산 수입 급증",
+    "url": "https://m.sedaily.com/article/20111580",
+    "published": "2026-11-08",
+    "quote": "수협중앙회 수산경제연구원에 따르면 국내 냉동 오징어 소비자가격은 2014년 ㎏당 6985원에서 2023년 1만 5622원으로 123.7% 올랐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f15",
+   "claim": "2025년 6월 동해 오징어가 반짝 풍어였을 때 물오징어 값은 한 달 새 36.3% 떨어졌다",
+   "claim_vi": "Tháng 6/2025 mực về tạm thời: giá sản xuất mực tươi giảm 36.3% trong một tháng - giá có xuống khi có cá.",
+   "value": "36.3",
+   "unit": "%",
+   "as_of": "2025-06",
+   "source": {
+    "outlet": "오토트리뷴",
+    "title": "\"한 달 만에 36% 폭락\"... 소비자는 두 팔 벌려 환영, 국민 해산물 정체는?",
+    "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=38773",
+    "published": "2025-07-25",
+    "quote": "특히 물 오징어는 한 달 새 36.3% 떨어졌고 냉동 오징어는 전년 동기 대비 7.3% 하락한 것으로 조사됐다."
+   },
+   "confidence": "high",
+   "note": "Chỉ số giá sản xuất (한국은행 PPI), không phải bán lẻ. Fair point: khi cá về, giá có giảm; đợt tăng 2026 đi kèm sản lượng giảm lại."
+  },
+  {
+   "id": "f16",
+   "claim": "울릉 오징어 어획량은 2000년 1만1315톤에서 2025년 141톤으로 줄었고, 2026년 1~9월엔 54톤에 불과하다",
+   "claim_vi": "Ulleung: 11,315t (2000) -> 141t (2025); 1-9/2026 chỉ 54t.",
+   "value": "141",
+   "unit": "톤",
+   "as_of": "2025",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "\"국내산도 못 믿겠네\"…그많던 울릉도 오징어는 어디로 갔을까",
+    "url": "https://biz.heraldcorp.com/article/10937310",
+    "published": "2026-11-15",
+    "quote": "울릉지역 오징어 어획량은 2000년 1만1315톤(t)에서 2015년 1852톤, 2020년 1172톤으로 줄었다. 2025년에는 141톤까지 떨어졌다. 1.2% 수준이다. 올해는 1~9월 어획량이 54톤에 불과하다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f17",
+   "claim": "2026년 1월 1일~9월 22일 강원 동해안 오징어 어획량은 849톤으로 1년 전 같은 기간 2273톤의 37%에 그쳤다",
+   "claim_vi": "Gangwon 1/1-22/9/2026: 849t, chỉ 37% cùng kỳ 2025 (2,273t).",
+   "value": "849",
+   "unit": "톤",
+   "as_of": "2026-09",
+   "source": {
+    "outlet": "한국경제TV(한국경제 인용)",
+    "title": "\"고향 가도 이젠 못 먹네\"...어획량 급감에 가격 ‘폭등’",
+    "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202609260034",
+    "published": "2026-09-26",
+    "quote": "강원도가 집계한 올해 1월 1일부터 9월 22일까지 동해안 오징어 누적 어획량은 849톤으로 지난해 같은 기간 2273톤의 37% 수준에 불과하다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f18",
+   "claim": "2024년 우리 바다 연평균 표층 수온은 18.74도로 57년 관측 사상 가장 높았다. 오징어가 살기 좋은 수온은 12~18도다",
+   "claim_vi": "Nhiệt độ mặt biển TB 2024: 18.74 độ, cao nhất 57 năm; mực ưa 12-18 độ.",
+   "value": "18.74",
+   "unit": "도",
+   "as_of": "2024",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "생맥주에 마른오징어, 이젠 옛말?…8개월새 2배 올랐다",
+    "url": "https://biz.heraldcorp.com/article/10522568",
+    "published": "2025-07-02",
+    "quote": "국립수산과학원에 따르면 지난해 우리 바다의 연평균 표층 수온은 18.74도로 최근 57년(1968~2024년)간 관측된 수온 중 가장 높았다. 오징어가 살기 좋은 수온은 12~18도로 알려져 있다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f19",
+   "claim": "가을철 오징어 산란에 맞는 수온의 중심이 10년마다 약 27㎞씩 북쪽으로 옮겨갔다",
+   "claim_vi": "Tâm vùng nước hợp cho mực đẻ mùa thu dịch lên bắc ~27km mỗi 10 năm (2000-2025).",
+   "value": "27",
+   "unit": "㎞",
+   "as_of": "2025",
+   "source": {
+    "outlet": "뉴스펭귄",
+    "title": "앞으로 동해에는 오징어 하나도 없다?",
+    "url": "https://www.newspenguin.com/news/articleView.html?idxno=22270",
+    "published": "2026-10-07",
+    "quote": "가을철 오징어 산란에 적합한 수온의 중심은 10년마다 약 27㎞씩 북쪽으로 이동했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f20",
+   "claim": "따뜻한 물을 좋아하는 방어는 2014년 1만1158톤에서 2023년 2만5372톤으로 늘었다",
+   "claim_vi": "Cá cam (방어, ưa nước ấm, ăn mực) tăng 11,158t -> 25,372t (2014-2023).",
+   "value": "25372",
+   "unit": "톤",
+   "as_of": "2023",
+   "source": {
+    "outlet": "뉴스펭귄",
+    "title": "앞으로 동해에는 오징어 하나도 없다?",
+    "url": "https://www.newspenguin.com/news/articleView.html?idxno=22270",
+    "published": "2026-10-07",
+    "quote": "방어 어획량은 2014년 1만1158톤에서 2023년 2만5372톤으로 증가했다."
+   },
+   "confidence": "high",
+   "note": "Bài cùng nguồn lưu ý: không thể kết luận 방어 trực tiếp gây giảm mực."
+  },
+  {
+   "id": "f21",
+   "claim": "1968~2023년 한국 해역 표층 수온은 1.44도 올랐다",
+   "claim_vi": "Nhiệt độ mặt biển vùng biển Hàn tăng 1.44 độ (1968-2023).",
+   "value": "1.44",
+   "unit": "도",
+   "as_of": "2023",
+   "source": {
+    "outlet": "서울경제(네이트)",
+    "title": "지금도 비싼데 큰일 났다…\"85% 사라져\" 오징어 없어진 동해서 무슨 일이",
+    "url": "https://m.news.nate.com/view/20260908n31744",
+    "published": "2026-09-08",
+    "quote": "1968~2023년 한국 해역 표층 수온은 1.44도 상승했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f22",
+   "claim": "2026년 10월 오징어 생산량은 2309t으로 전년 같은 달보다 11.1%, 평년보다 62.2% 적었다",
+   "claim_vi": "Tháng 10/2026 sản lượng mực 2,309t: -11.1% so với năm trước, -62.2% so với bình năm.",
+   "value": "2309",
+   "unit": "톤",
+   "as_of": "2026-10",
+   "source": {
+    "outlet": "경상일보",
+    "title": "'국민 생선' 고등어·오징어 가격 들썩",
+    "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1073885",
+    "published": "2026-11-30",
+    "quote": "서해안 조업 대상 변화와 동해안 어황 부진이 겹치며 지난달 오징어 생산량은 2309t에 그쳤다. 이는 전년 동월 대비 11.1%, 평년 대비 62.2% 감소한 수치다."
+   },
+   "confidence": "high",
+   "note": "KMI 수산물수급정보센터; gồm gần bờ + viễn dương nhập về."
+  },
+  {
+   "id": "f23",
+   "claim": "2026년 10월 오징어(신선냉장) 산지가격은 ㎏당 1만958원으로 평년(8267원)보다 32.6% 비쌌다",
+   "claim_vi": "Giá tại cảng (산지) 10/2026: 10,958 won/kg, +32.6% so với bình năm 8,267.",
+   "value": "10958",
+   "unit": "원/kg",
+   "as_of": "2026-10",
+   "source": {
+    "outlet": "경북일보(연합)",
+    "title": "오징어·고등어 어획 부진에 가격 상승…장바구니 부담 커져",
+    "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092462",
+    "published": "2026-11-29",
+    "quote": "지난달 오징어(신선냉장) 산지가격은 ㎏당 1만958원으로 평년 동월(8267원) 대비 32.6%나 비쌌다."
+   },
+   "confidence": "high",
+   "note": "Giá tại nơi sản xuất (산지), không phải bán lẻ."
+  },
+  {
+   "id": "f24",
+   "claim": "2025년 페루산 오징어 수입량은 4만7000톤으로 전년보다 109.7% 늘었다",
+   "claim_vi": "Năm 2025 nhập mực Peru 47,000t, +109.7% (mực khổng lồ 대왕오징어).",
+   "value": "47000",
+   "unit": "톤",
+   "as_of": "2025",
+   "source": {
+    "outlet": "서울경제",
+    "title": "\"한국 바다서 씨가 말랐다?\" 오징어 어획량 93% 급감…대신 남미산 수입 급증",
+    "url": "https://m.sedaily.com/article/20111580",
+    "published": "2026-11-08",
+    "quote": "8일 식품의약품안전처의 2025년 수입식품 통계에 따르면 지난해 페루산 오징어 수입량은 4만 7000톤으로 전년보다 109.7% 증가했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f25",
+   "claim": "늘어난 남미산은 짬뽕·볶음 같은 외식 메뉴에 주로 쓰이는 대왕오징어다",
+   "claim_vi": "Hàng Nam Mỹ tăng là mực khổng lồ dùng cho 짬뽕, món xào ngoài hàng - khác loài với mực ống Đông Hải.",
+   "value": "",
+   "unit": "",
+   "as_of": "2025",
+   "source": {
+    "outlet": "서울경제",
+    "title": "\"한국 바다서 씨가 말랐다?\" 오징어 어획량 93% 급감…대신 남미산 수입 급증",
+    "url": "https://m.sedaily.com/article/20111580",
+    "published": "2026-11-08",
+    "quote": "우리나라 오징어 어획량이 정체돼 있는 가운데 짬뽕과 볶음류 등 외식 메뉴에 주로 쓰이는 대왕오징어 등 남미산 수입량이 빠르게 늘고 있다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f26",
+   "claim": "해수부는 진미채·튀김 같은 가공용 원양 오징어가 줄어 수입이 늘었다고 설명했다",
+   "claim_vi": "Bộ Hải dương: mực viễn dương dùng làm 진미채 (mực sợi tẩm), đồ chiên giảm nên nhập tăng.",
+   "value": "",
+   "unit": "",
+   "as_of": "2025",
+   "source": {
+    "outlet": "매일경제(다음)",
+    "title": "\"이 튀김은 싫어하는 사람 못봤네요\"...오징어 수입액 1조원 넘어 역대 최대",
+    "url": "https://v.daum.net/v/20260309224203552",
+    "published": "2026-03-09",
+    "quote": "해양수산부 관계자는 “지난해 진미채나 튀김 등 가공용으로 쓰이는 원양 오징어 생산량이 크게 줄어 관련 수입이 증가했다”고 설명했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f27",
+   "claim": "페루 어획이 회복됐는데도 2025년 1~9월 페루산 냉동 오징어 수입단가는 오히려 올랐다",
+   "claim_vi": "Peru đánh bắt hồi phục mà đơn giá nhập mực Peru đông lạnh 1-9/2025 vẫn tăng.",
+   "value": "",
+   "unit": "",
+   "as_of": "2025",
+   "source": {
+    "outlet": "뉴시스(뉴스통)",
+    "title": "'오징어의 귀환'…남미 어획량 회복에 수입 폭증",
+    "url": "https://www.newstong.co.kr/view3.aspx?seq=14800580",
+    "published": "2026-11-07",
+    "quote": "다만 어획량 회복이 곧바로 수입 오징어 가격 하락으로 이어진 것은 아니다. 지난해 1~9월 페루산 냉동 오징어의 수입단가는 전년 같은 기간보다 상승했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f28",
+   "claim": "업계에 따르면 수입 오징어 컨테이너 1개 단가는 3년 전 8000만원 선에서 2억원대 후반으로 3배 올랐다",
+   "claim_vi": "Theo giới buôn: giá một container mực nhập từ ~80 triệu won lên cuối 200 triệu won, gấp 3 trong 3 năm (tính tới 7/2025).",
+   "value": "3",
+   "unit": "배",
+   "as_of": "2025",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "생맥주에 마른오징어, 이젠 옛말?…8개월새 2배 올랐다",
+    "url": "https://biz.heraldcorp.com/article/10522568",
+    "published": "2025-07-02",
+    "quote": "업계에 따르면 3년 전에는 컨테이너 1개당 단가가 8000만원 선이었지만 최근에는 2억원대 후반으로 3배 올랐다."
+   },
+   "confidence": "medium",
+   "note": "Lời giới buôn, không phải thống kê; nói với hedge 업계 추산."
+  },
+  {
+   "id": "f29",
+   "claim": "페루 정부는 2025년 대왕오징어 어획량이 전년보다 252% 늘었다고 추산했다",
+   "claim_vi": "Peru ước tính sản lượng mực khổng lồ 2025 +252%, xuất khẩu +210.6% (so sánh nước ngoài: bên kia đại dương hồi phục).",
+   "value": "252",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "뉴시스(뉴스통)",
+    "title": "'오징어의 귀환'…남미 어획량 회복에 수입 폭증",
+    "url": "https://www.newstong.co.kr/view3.aspx?seq=14800580",
+    "published": "2026-11-07",
+    "quote": "페루 정부는 올해 1월 자료에서 2025년 대왕오징어류 어획량은 전년보다 252%, 수출은 210.6% 증가한 것으로 추산했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f30",
+   "claim": "한국해양수산개발원은 국내에서 소비되는 오징어의 약 90%가 남서대서양에서 생산된다고 추산했다",
+   "claim_vi": "KMI ước ~90% mực tiêu thụ ở Hàn Quốc được đánh bắt ở Tây Nam Đại Tây Dương (Argentina-Falkland).",
+   "value": "90",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "경향신문",
+    "title": "남대서양 해역서 벌어지는 ‘금징어 전쟁’···대형선 허용 vs. 지역업체·환경단체 반발",
+    "url": "https://www.khan.co.kr/article/202603030600081/",
+    "published": "2026-03-03",
+    "quote": "한국해양수산개발원은 국내에서 소비되는 오징어의 약 90%가 이 해역에서 생산된다고 추산했다."
+   },
+   "confidence": "medium",
+   "note": "Con số ước tính, có vẻ cao so với nhập Peru/Chile; dùng với hedge \"추정\". Có thể ý là mực ống (Illex) viễn dương + nhập từ tàu TQ cùng ngư trường."
+  },
+  {
+   "id": "f31",
+   "claim": "남서대서양 공해에는 중국 어선 500여척이 오징어를 잡고 있다",
+   "claim_vi": "Ở vùng biển quốc tế Tây Nam Đại Tây Dương có hơn 500 tàu TQ đánh mực.",
+   "value": "500",
+   "unit": "척",
+   "as_of": "2026",
+   "source": {
+    "outlet": "경향신문",
+    "title": "남대서양 해역서 벌어지는 ‘금징어 전쟁’···대형선 허용 vs. 지역업체·환경단체 반발",
+    "url": "https://www.khan.co.kr/article/202603030600081/",
+    "published": "2026-03-03",
+    "quote": "이 해역에는 중국 어선 500여척이 조업하고 있는데, 한국도 국제적인 규제 도입시 어획량 할당을 확보하기 위해 조업 실적을 미리 쌓겠다는 계산도 깔려 있다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f32",
+   "claim": "해수부 관계자는 중국 배가 남서대서양에서 잡은 오징어가 매년 6만t씩 우리나라로 수입된다고 말했다",
+   "claim_vi": "Quan chức Bộ: mỗi năm ~60,000t mực do tàu TQ đánh ở Tây Nam Đại Tây Dương nhập vào Hàn - \"mực Trung Quốc\" phần lớn không phải từ biển TQ.",
+   "value": "6",
+   "unit": "만t",
+   "as_of": "2026",
+   "source": {
+    "outlet": "경향신문",
+    "title": "남대서양 해역서 벌어지는 ‘금징어 전쟁’···대형선 허용 vs. 지역업체·환경단체 반발",
+    "url": "https://www.khan.co.kr/article/202603030600081/",
+    "published": "2026-03-03",
+    "quote": "이 관계자는 “중국 배들이 남서대서양에서 잡은 오징어가 매년 6만t씩 우리나라로 수입되고 있다”며"
+   },
+   "confidence": "medium",
+   "note": "Lời quan chức, không phải thống kê hải quan."
+  },
+  {
+   "id": "f33",
+   "claim": "이 해역에서 한국 배는 500t급 채낚기 29척과 3000t급 트롤선 11척이 조업해 왔다",
+   "claim_vi": "Tàu Hàn ở đó: 29 tàu câu mực 500t + 11 tàu kéo 3,000t (so với 500+ tàu TQ).",
+   "value": "29",
+   "unit": "척",
+   "as_of": "2026",
+   "source": {
+    "outlet": "경향신문",
+    "title": "남대서양 해역서 벌어지는 ‘금징어 전쟁’···대형선 허용 vs. 지역업체·환경단체 반발",
+    "url": "https://www.khan.co.kr/article/202603030600081/",
+    "published": "2026-03-03",
+    "quote": "그동안 부산 지역 500t급 채낚기 어선 29척과 3000t급 트롤선 11척이 정부 허가를 받아 이 해역에서 조업 중이었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f34",
+   "claim": "정부는 대형 트롤선 투입으로 생산이 최대 2000t 늘고 소비자 가격이 10% 내릴 수 있다고 기대한다",
+   "claim_vi": "Chính phủ cho thêm tàu kéo cỡ lớn, kỳ vọng +2,000t và giá bán lẻ -10%; bị DN nhỏ và nhóm môi trường phản đối.",
+   "value": "2000",
+   "unit": "t",
+   "as_of": "2026",
+   "source": {
+    "outlet": "경향신문",
+    "title": "남대서양 해역서 벌어지는 ‘금징어 전쟁’···대형선 허용 vs. 지역업체·환경단체 반발",
+    "url": "https://www.khan.co.kr/article/202603030600081/",
+    "published": "2026-03-03",
+    "quote": "정부는 대형 트롤선 투입으로 올해 오징어 생산량이 최대 2000t 늘고, 소비자 가격은 10% 하락할 수 있다고 기대한다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f35",
+   "claim": "2026년 10월 원양산 오징어 반입량은 970t으로 전년 같은 달보다 20.6% 적었다",
+   "claim_vi": "Tháng 10/2026 mực viễn dương nhập về chỉ 970t, -20.6% so với năm trước, -28% so với bình năm.",
+   "value": "970",
+   "unit": "t",
+   "as_of": "2026-10",
+   "source": {
+    "outlet": "경북일보(연합)",
+    "title": "오징어·고등어 어획 부진에 가격 상승…장바구니 부담 커져",
+    "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092462",
+    "published": "2026-11-29",
+    "quote": "원양산 오징어 반입량 역시 970t으로 전월 대비 80.5% 감소했다. 작년 및 평년 동월에 비해서도 각각 20.6%, 28.0% 줄어든 수준이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f36",
+   "claim": "2026년 11월 26일 연근해산 냉동 오징어(대)는 6197원, 원양산 냉동 오징어(중)는 5186원이었다",
+   "claim_vi": "26/11/2026: mực đông lạnh gần bờ (lớn) 6,197 won/con (+12.6%), viễn dương (vừa) 5,186 won/con (+6%).",
+   "value": "5186",
+   "unit": "원/마리",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "조선일보(네이트)",
+    "title": "10% 넘게 뛴 고등어, 오징어 가격…수입 고등어는 한 마리 6000원 육박",
+    "url": "https://m.news.nate.com/view/20261129n05744",
+    "published": "2026-11-29",
+    "quote": "지난 26일 기준, 연근해산 냉동 오징어(대)는 한 마리에 6197원으로 전년 대비 12.6% 올랐다. 원양산 냉동 오징어(중)도 5186원으로 1년 전보다 6% 올랐다."
+   },
+   "confidence": "high",
+   "note": "Khác cỡ (대 vs 중) - so giá chỉ là gợi ý mua, không phải cùng một hàng."
+  },
+  {
+   "id": "f37",
+   "claim": "위성 분석 논문에 따르면 2017년 900척 이상, 2018년 700척 이상의 중국 어선이 동해 북한 수역에서 16만t 이상의 살오징어를 잡았다",
+   "claim_vi": "Nghiên cứu vệ tinh (GFW, Science Advances 2020): 2017 >900 tàu, 2018 >700 tàu TQ trong vùng biển Triều Tiên đánh >160,000t mực.",
+   "value": "16",
+   "unit": "만t",
+   "as_of": "2018",
+   "source": {
+    "outlet": "경북매일",
+    "title": "울릉도 '금징어(오징어)' 중국어선 불법 조업 탓",
+    "url": "https://kbmaeil.com/article/202007270284184",
+    "published": "2020-07-27",
+    "quote": "'Illuminating Dark Fishing Fleets in North Korea' 라는 논문에 따르면 2017년에 900척 이상, 2018년 700척 이상의 중국어선이 동해 북한수역 내에서 16만t 이상의 살 오징어를 어획했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f38",
+   "claim": "동해 북한 수역의 중국 어선은 2020년 2389척에서 2021년 554척, 2022년 33척으로 급감했다",
+   "claim_vi": "Tàu TQ ở vùng biển Triều Tiên (Đông Hải): 2,389 (2020) -> 554 (2021) -> 33 (2022) - do phí vào ngư trường tăng, COVID.",
+   "value": "33",
+   "unit": "척",
+   "as_of": "2022",
+   "source": {
+    "outlet": "문화일보",
+    "title": "동해 오징어 쓸어가던 중국어선 다 어디갔을까?",
+    "url": "https://www.munhwa.com/article/11327219",
+    "published": "2022-11-10",
+    "quote": "중국 어선의 동해 북한수역 조업은 2004년부터 시작됐으며 그해 140척에서 2013년 1326척, 2020년 2389척으로 급증했으나 2021년 554척, 올해 33척으로 갑자기 급감 추세로 전환됐다."
+   },
+   "confidence": "high",
+   "note": "Số 동해어업관리단. Sau 2022 không tìm được số mới."
+  },
+  {
+   "id": "f39",
+   "claim": "강원 동해안 오징어 어획량은 2020년 8653t, 2021년 6232t, 2022년 3552t, 2023년 1364t으로 계속 줄었다",
+   "claim_vi": "Mực bờ Đông Gangwon vẫn giảm tiếp: 8,653t (2020) -> 6,232 -> 3,552 -> 1,364t (2023) - ngay cả khi tàu TQ rút đi.",
+   "value": "1364",
+   "unit": "t",
+   "as_of": "2023",
+   "source": {
+    "outlet": "세계일보",
+    "title": "\"오징어 안 잡혀요\"… 동해안 조업 포기 속출",
+    "url": "https://www.segye.com/newsView/20240214518109",
+    "published": "2024-02-15",
+    "quote": "지난해 강원 동해안에서 잡힌 오징어는 1364t으로 2022년(3552t)의 절반에도 미치지 못했다. 지난해 동해안 오징어 어획량은 20년 전인 2004년(2만2000t)의 6% 수준이다. 동해안 오징어 어획량은 2020년 8653t, 2021년 6232t 등으로 매년 감소하는 추세다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f40",
+   "claim": "국립수산과학원 박사는 중국 어선이 북한 쪽에서 조업을 시작한 2004년 이후 오징어가 줄기 시작했고, 1990년대보다 수온이 2~4도 올랐다고 했다",
+   "claim_vi": "Chuyên gia NIFS: mực bắt đầu giảm từ 2004 khi tàu TQ vào; nước biển ấm hơn 2-4 độ so với thập niên 1990 - cả hai nguyên nhân.",
+   "value": "2004",
+   "unit": "년",
+   "as_of": "2024",
+   "source": {
+    "outlet": "세계일보",
+    "title": "\"오징어 안 잡혀요\"… 동해안 조업 포기 속출",
+    "url": "https://www.segye.com/newsView/20240214518109",
+    "published": "2024-02-15",
+    "quote": "김중진 국립수산과학원 박사는 “중국 어선이 동해 북한쪽 해역에서 조업을 시작한 2004년 이후 오징어 개체수가 감소하기 시작했다”고 전했다. 김 박사는 “1990년대에 비해 2010년대 들어 오징어 어장이 주로 형성된 동해안을 중심으로 수온이 2∼4도 올랐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f41",
+   "claim": "국내 어선의 불법 공조 조업도 오징어 씨를 말렸다",
+   "claim_vi": "Tàu Hàn cũng có lỗi: tàu câu bật đèn gom mực, tàu lưới kéo vét sạch (공조 조업 trái phép).",
+   "value": "",
+   "unit": "",
+   "as_of": "2024",
+   "source": {
+    "outlet": "세계일보",
+    "title": "\"오징어 안 잡혀요\"… 동해안 조업 포기 속출",
+    "url": "https://www.segye.com/newsView/20240214518109",
+    "published": "2024-02-15",
+    "quote": "국내 어선들의 불법 공조 조업도 오징어 씨를 말렸다. 채낚기 어선이 집어등을 밝혀 오징어를 모으면 저인망 어선이 쓸어 담는 방식이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f42",
+   "claim": "2021년부터 몸통 15㎝ 이하 어린 살오징어(총알오징어)는 잡지 못하게 했지만 혼획으로 여전히 유통됐다",
+   "claim_vi": "Từ 2021 cấm bắt mực non thân <=15cm (\"mực viên đạn\"), nhưng vẫn lọt ra chợ qua đánh bắt lẫn.",
+   "value": "15",
+   "unit": "㎝",
+   "as_of": "2021",
+   "source": {
+    "outlet": "이투데이",
+    "title": "어린 살오징어 '총알·한입·미니 오징어' 둔갑…정부 \"불법포획 엄정 대응\"",
+    "url": "https://www.etoday.co.kr/news/view/2007760",
+    "published": "2021-03-24",
+    "quote": "올해부터 15㎝ 이하 살오징어는 잡지 못하도록 금지체장을 강화했지만 여전히 다른 물고기에 섞여 잡히는 혼획 등으로 시중에 유통되고 있다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f43",
+   "claim": "살오징어 어획량은 2020년 5만6000톤으로 2014년 16만4000톤보다 60% 이상 줄었다",
+   "claim_vi": "Mực ống: 164,000t (2014) -> 56,000t (2020), -60%.",
+   "value": "56000",
+   "unit": "톤",
+   "as_of": "2020",
+   "source": {
+    "outlet": "이투데이",
+    "title": "어린 살오징어 '총알·한입·미니 오징어' 둔갑…정부 \"불법포획 엄정 대응\"",
+    "url": "https://www.etoday.co.kr/news/view/2007760",
+    "published": "2021-03-24",
+    "quote": "살오징어의 지난해 어획량은 5만6000톤으로 2014년 16만4000톤 대비 60% 이상이 급감했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f44",
+   "claim": "강원 동해안 참다랑어 어획량은 2021년 39t에서 2026년 상반기에만 438t으로 쿼터 한도에 닿았다",
+   "claim_vi": "Bên được lợi: cá ngừ vây xanh ở Gangwon 39t (2021) -> 438t chỉ nửa đầu 2026, chạm hạn ngạch.",
+   "value": "438",
+   "unit": "t",
+   "as_of": "2026",
+   "source": {
+    "outlet": "서울경제(네이트)",
+    "title": "지금도 비싼데 큰일 났다…\"85% 사라져\" 오징어 없어진 동해서 무슨 일이",
+    "url": "https://m.news.nate.com/view/20260908n31744",
+    "published": "2026-09-08",
+    "quote": "반면 2021년 39t에 불과했던 강원 동해안 참다랑어(참치) 어획량은 올해 상반기에만 438t을 기록하며 어획 쿼터 한도에 도달했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f45",
+   "claim": "수협 공판장의 수입산 취급 비중은 물량 기준 2021년 37%에서 2026년 8월 43%로 올랐다",
+   "claim_vi": "Tỷ trọng hàng nhập ở sàn đấu giá 수협: 37% (2021) -> 43% (8/2026) - nhà nhập khẩu/phân phối hưởng lợi, ngư dân bị chê bỏ rơi.",
+   "value": "43",
+   "unit": "%",
+   "as_of": "2026-08",
+   "source": {
+    "outlet": "MTN 머니투데이방송",
+    "title": "문금주 \"수협 공판장 수입산 비중 43%…어민 보호 외면\"",
+    "url": "https://news.mtn.co.kr/news-detail/2026092313574191924",
+    "published": "2026-09-23",
+    "quote": "수협 공판장 수입산 취급 비중은 물량 기준 2021년 37%에서 2026년 8월 43%로 상승했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f46",
+   "claim": "2024년 원양 오징어는 남서대서양 어장 덕분에 생산량이 100.4% 급증했다",
+   "claim_vi": "Viễn dương biến động mạnh: 2024 mực viễn dương +100.4% nhờ ngư trường Tây Nam Đại Tây Dương dày.",
+   "value": "100.4",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "노컷뉴스",
+    "title": "지난해 연근해 오징어 생산량 역대 최저…전체 수산물 생산량 2.2% 감소",
+    "url": "https://www.nocutnews.co.kr/news/6302998",
+    "published": "2025-03-05",
+    "quote": "특히 오징어는 남서 대서양해역의 어장 밀집으로 생산량이 100.4% 급증했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f47",
+   "claim": "기후 시나리오별 전망에서 동해 오징어는 빠르면 2043년, 늦어도 2048년 '0 어획'에 이를 수 있다",
+   "claim_vi": "Mô hình khí hậu: nghề mực Đông Hải có thể về \"0\" sớm nhất 2043 (phát thải cao), muộn nhất 2048 (cắt giảm mạnh).",
+   "value": "2043",
+   "unit": "년",
+   "as_of": "2026",
+   "source": {
+    "outlet": "뉴스펭귄",
+    "title": "앞으로 동해에는 오징어 하나도 없다?",
+    "url": "https://www.newspenguin.com/news/articleView.html?idxno=22270",
+    "published": "2026-10-07",
+    "quote": "해당 연구에서 기후변화 시나리오별로 오징어 어획량을 전망한 결과, 탄소 배출량이 가장 많은 시나리오에서는 2043년, 온실가스 감축이 가장 강한 시나리오에서도 2048년 ‘0 어획’ 상태에 이를 것으로 전망됐다."
+   },
+   "confidence": "medium",
+   "note": "Mô hình chỉ dựa trên khí hậu; không tính quản lý nguồn lợi, di cư. Nói với hedge."
+  },
+  {
+   "id": "f48",
+   "claim": "국립수산과학원 조사에서 오징어 새끼가 발견된 지점 비율은 2025~2026년에 가장 낮았다",
+   "claim_vi": "Tỷ lệ điểm khảo sát thấy mực con thấp nhất trong 2025-2026 (từ 2018).",
+   "value": "2026",
+   "unit": "년",
+   "as_of": "2026",
+   "source": {
+    "outlet": "뉴스펭귄",
+    "title": "앞으로 동해에는 오징어 하나도 없다?",
+    "url": "https://www.newspenguin.com/news/articleView.html?idxno=22270",
+    "published": "2026-10-07",
+    "quote": "과학원이 2018년부터 오징어 새끼를 조사해 온 결과, 오징어 새끼가 발견된 지점의 비율은 2025~2026년에 가장 낮았다."
+   },
+   "confidence": "medium",
+   "note": "Chuỗi chỉ 7-8 năm, chưa kết luận xu hướng."
+  },
+  {
+   "id": "f49",
+   "claim": "강원 근해채낚기 오징어배 60척 중 18척(32%)이 2024년 초 감척을 신청했다",
+   "claim_vi": "Đầu 2024, 18/60 tàu câu mực Gangwon (32%) xin giải bản tàu - nghề đang mất.",
+   "value": "18",
+   "unit": "척",
+   "as_of": "2024",
+   "source": {
+    "outlet": "세계일보",
+    "title": "\"오징어 안 잡혀요\"… 동해안 조업 포기 속출",
+    "url": "https://www.segye.com/newsView/20240214518109",
+    "published": "2024-02-15",
+    "quote": "14일 강원도환동해본부에 따르면 오징어잡이 근해채낚기 어선 60척 가운데 32%에 해당하는 18척이 올해 초 감척을 신청했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f50",
+   "claim": "마른오징어 10마리(중품) 소매가격은 7만8079원으로 평년(6만5873원)보다 18.53% 높았다",
+   "claim_vi": "Mực khô 10 con (loại vừa) bán lẻ 78,079 won, +18.53% so với bình năm 65,873 (1/7/2025).",
+   "value": "78079",
+   "unit": "원",
+   "as_of": "2025-07",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "생맥주에 마른오징어, 이젠 옛말?…8개월새 2배 올랐다",
+    "url": "https://biz.heraldcorp.com/article/10522568",
+    "published": "2025-07-02",
+    "quote": "한국농수산식품유통공사(aT) 농산물유통정보에 따르면 1일 기준 마른오징어 10마리(중품 기준) 소매 가격은 7만8079원이다. 평년(6만5873원) 대비 18.53% 상승했다."
+   },
+   "confidence": "high",
+   "note": "Số mới nhất có trang mở được; 2026 không tìm được nguồn công khai mở được (KAMIS cần truy vấn)."
+  },
+  {
+   "id": "f51",
+   "claim": "울릉도 관광지에서 마른오징어를 온라인 가격의 3배에 달하는 17만원에 팔아 바가지 논란이 일었다",
+   "claim_vi": "Tiệm lưu niệm Ulleung bán mực khô 170,000 won - gấp ~3 lần giá online, bị tố chặt chém (5/2026).",
+   "value": "17",
+   "unit": "만원",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "인사이트",
+    "title": "울릉도 마른 오징어가 17만원?... \"온라인에선 6만원대 판매\" 시끌",
+    "url": "https://www.insight.co.kr/news/552764",
+    "published": "2026-05-04",
+    "quote": "울릉도 관광지에서 마른오징어를 온라인 가격의 3배에 달하는 17만원에 판매하고 있는 것으로 전해져 바가지 논란이 일었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f52",
+   "claim": "같은 포장의 울릉도산 마른오징어는 온라인에서 10미 6만3900원에 팔렸다",
+   "claim_vi": "Cùng bao bì mực khô Ulleung bán online 10 con 63,900 won.",
+   "value": "63900",
+   "unit": "원",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "인사이트",
+    "title": "울릉도 마른 오징어가 17만원?... \"온라인에선 6만원대 판매\" 시끌",
+    "url": "https://www.insight.co.kr/news/552764",
+    "published": "2026-05-04",
+    "quote": "이날 기준 영상 속 오징어와 동일한 포장지의 울릉도산 마른오징어는 10미에 6만3900원에 판매되고 있다. 이는 현지 기념품점 가격의 약 3분의 1 수준이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f53",
+   "claim": "살오징어 금어기는 4월 1일~5월 31일, 몸통 15cm 이하는 잡을 수 없다",
+   "claim_vi": "Mùa cấm bắt mực ống: 1/4-31/5; thân <=15cm cấm (trừ khi <20% sản lượng). Mua mực tươi từ tháng 6.",
+   "value": "15",
+   "unit": "cm",
+   "as_of": "2025",
+   "source": {
+    "outlet": "인천광역시 해양항공국",
+    "title": "금어기·금지체장 안내",
+    "url": "https://www.incheon.go.kr/ocean/OC020701",
+    "published": "2025-02-21",
+    "quote": "살오징어 4월 1일 ~ 5월 31일 까지 외투장 15cm이하 (어획량 중 20%미만인 경우 제외)"
+   },
+   "confidence": "high",
+   "note": "Theo bảng tóm tắt 수산자원관리법 시행령 trên trang Incheon; một số nghề chỉ 1-30/4."
+  },
+  {
+   "id": "f54",
+   "claim": "2025년 여름 동해안에 오징어가 돌아왔을 땐 항구에서 2마리 1만 원, 3마리 2만 원 선에 팔렸다",
+   "claim_vi": "Hè 2025 khi mực về: ở cảng 2 con 10,000 won, 3 con 20,000 won.",
+   "value": "2",
+   "unit": "마리",
+   "as_of": "2025-07",
+   "source": {
+    "outlet": "오토트리뷴",
+    "title": "\"한 달 만에 36% 폭락\"... 소비자는 두 팔 벌려 환영, 국민 해산물 정체는?",
+    "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=38773",
+    "published": "2025-07-25",
+    "quote": "가격은 지역과 시기에 따라 차이가 있지만 일반적으로 2마리에 1만 원, 3마리에 2만 원 선에서 거래되고 있다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f55",
+   "claim": "편의점 숏다리는 2022년 2100원에서 2900원으로 올랐다",
+   "claim_vi": "Snack mực \"숏다리\" ở cửa hàng tiện lợi: 2,100 -> 2,900 won (2022-2025).",
+   "value": "2900",
+   "unit": "원",
+   "as_of": "2025",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "생맥주에 마른오징어, 이젠 옛말?…8개월새 2배 올랐다",
+    "url": "https://biz.heraldcorp.com/article/10522568",
+    "published": "2025-07-02",
+    "quote": "2022년 2100원이었던 숏다리 가격은 2900원이 됐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f56",
+   "claim": "해수부는 대한민국 수산대전 같은 정부 할인행사에서 오징어를 의무 할인품목으로 지정해 왔다",
+   "claim_vi": "Chính phủ đưa mực vào danh mục giảm giá bắt buộc của 대한민국 수산대전 - mẹo: mua đợt này.",
+   "value": "",
+   "unit": "",
+   "as_of": "2024",
+   "source": {
+    "outlet": "이데일리",
+    "title": "'金징어' 값 잡히나…30일 원양 오징어 1.5만t 국내에 들어온다",
+    "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02207446638861040",
+    "published": "2024-04-29",
+    "quote": "이에 해수부는 ‘대한민국 수산대전’등 정부지원 할인행사를 통해 오징어를 의무 할인품목으로 지정해 소비자 부담을 낮추고,"
+   },
+   "confidence": "medium",
+   "note": "Tin 2024; 11/2026 해수부 nói xem xét hỗ trợ giảm giá thêm cho hải sản khác (chosun)."
+  },
+  {
+   "id": "f57",
+   "claim": "일본 하코다테 어민의 2017년 살오징어 어획량은 6만1000톤으로 10년 전의 30%도 안 됐다",
+   "claim_vi": "Nhật: ngư dân Hakodate 2017 đánh 61,000t mực Thái Bình Dương, <30% mười năm trước; Nhật cũng phải nhập (Mikiya 50% từ nước ngoài).",
+   "value": "61000",
+   "unit": "톤",
+   "as_of": "2017",
+   "source": {
+    "outlet": "The Independent (Yahoo News)",
+    "title": "Japan's squid industry in crisis amid record low catches",
+    "url": "https://news.yahoo.com/japan-squid-industry-crisis-amid-050429463.html",
+    "published": "2018",
+    "quote": "fishermen reportedly caught 61,000 tonnes of Pacific flying squid in 2017, marking a 13 per cent drop compared to the previous year – and less than 30 per cent of the total squid catch 10 years earlier."
+   },
+   "confidence": "medium",
+   "note": "Bài cũ (~2018), số có lẽ là toàn Nhật chứ không chỉ Hakodate; dùng như bối cảnh \"nước láng giềng cũng thế\", hedge."
+  },
+  {
+   "id": "f58b",
+   "claim": "일본의 오징어채 과자 회사 미키야는 오징어의 최대 50%를 아르헨티나 등 해외에서 들여온다",
+   "claim_vi": "Công ty mực sợi Nhật Mikiya lấy tới 50% mực từ nước ngoài (Argentina) - y như 진미채 ở Hàn.",
+   "value": "50",
+   "unit": "%",
+   "as_of": "2018",
+   "source": {
+    "outlet": "The Independent (Yahoo News)",
+    "title": "Japan's squid industry in crisis amid record low catches",
+    "url": "https://news.yahoo.com/japan-squid-industry-crisis-amid-050429463.html",
+    "published": "2018",
+    "quote": "Mikiya, a company famed for producing shredded squid snacks, which once depended on products sourced at its base in Hakodate, now secures up to 50 per cent of its squid from outside Japan, including Argentina, Kyodo reports."
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f58",
+   "claim": "2025년 국내 오징어 생산(연근해+원양)은 8만3128t이다",
+   "claim_vi": "Kiểm chéo: 31,006 + 52,122 = 83,128t, khớp số 국감 (f07).",
+   "value": "83128",
+   "unit": "톤",
+   "as_of": "2025",
+   "source": {
+    "outlet": "경향신문",
+    "title": "남대서양 해역서 벌어지는 ‘금징어 전쟁’···대형선 허용 vs. 지역업체·환경단체 반발",
+    "url": "https://www.khan.co.kr/article/202603030600081/",
+    "published": "2026-03-03"
+   },
+   "derived": {
+    "from": [
+     "f11"
+    ],
+    "calc": "31006+52122"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f59",
+   "claim": "2025년 우리나라에 풀린 오징어 열에 여섯은 수입산이었다(약 59%)",
+   "claim_vi": "Tỷ trọng nhập trong tổng cung (sản xuất + nhập, chưa trừ xuất/tồn kho): ~59.4% - \"열에 여섯\".",
+   "value": "59.4",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "MTN 머니투데이방송",
+    "title": "문금주 \"수협 공판장 수입산 비중 43%…어민 보호 외면\"",
+    "url": "https://news.mtn.co.kr/news-detail/2026092313574191924",
+    "published": "2026-09-23"
+   },
+   "derived": {
+    "from": [
+     "f07"
+    ],
+    "calc": "121797/(121797+83128)*100"
+   },
+   "confidence": "medium",
+   "note": "Xấp xỉ: chưa trừ xuất khẩu và tồn kho; nói \"열에 여섯 가까이\" với hedge 추산."
+  },
+  {
+   "id": "f60",
+   "claim": "2025년 오징어 수입량은 국내 생산의 약 1.5배였다",
+   "claim_vi": "Nhập gấp ~1.47 lần sản xuất trong nước.",
+   "value": "1.47",
+   "unit": "배",
+   "as_of": "2025",
+   "source": {
+    "outlet": "MTN 머니투데이방송",
+    "title": "문금주 \"수협 공판장 수입산 비중 43%…어민 보호 외면\"",
+    "url": "https://news.mtn.co.kr/news-detail/2026092313574191924",
+    "published": "2026-09-23"
+   },
+   "derived": {
+    "from": [
+     "f07"
+    ],
+    "calc": "121797/83128"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f61",
+   "claim": "2024년 연근해 살오징어는 2009년의 14분의 1로 줄었다 — 열네 마리 잡히던 자리에 한 마리",
+   "claim_vi": "2009 bắt 14 con thì 2024 còn 1 con.",
+   "value": "13.96",
+   "unit": "배",
+   "as_of": "2024",
+   "source": {
+    "outlet": "서울경제",
+    "title": "\"한국 바다서 씨가 말랐다?\" 오징어 어획량 93% 급감…대신 남미산 수입 급증",
+    "url": "https://m.sedaily.com/article/20111580",
+    "published": "2026-11-08"
+   },
+   "derived": {
+    "from": [
+     "f09"
+    ],
+    "calc": "189160/13546"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f62",
+   "claim": "울릉도 오징어는 25년 새 백 마리 중 한 마리꼴만 남았다(1.2%)",
+   "claim_vi": "Ulleung: còn ~1.2% - \"백 마리 중 한 마리\".",
+   "value": "1.25",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "\"국내산도 못 믿겠네\"…그많던 울릉도 오징어는 어디로 갔을까",
+    "url": "https://biz.heraldcorp.com/article/10937310",
+    "published": "2026-11-15"
+   },
+   "derived": {
+    "from": [
+     "f16"
+    ],
+    "calc": "141/11315*100"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f63",
+   "claim": "마른오징어 한 마리 값은 약 7800원꼴이다",
+   "claim_vi": "Một con mực khô ~7,808 won.",
+   "value": "7807.9",
+   "unit": "원",
+   "as_of": "2025-07",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "생맥주에 마른오징어, 이젠 옛말?…8개월새 2배 올랐다",
+    "url": "https://biz.heraldcorp.com/article/10522568",
+    "published": "2025-07-02"
+   },
+   "derived": {
+    "from": [
+     "f50"
+    ],
+    "calc": "78079/10"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f64",
+   "claim": "냉동 오징어 1kg 값은 2014년(6985원)에서 2025년(2만108원)까지 약 2.9배가 됐다",
+   "claim_vi": "Giá mực đông lạnh/kg gấp ~2.88 lần trong 11 năm (cùng nguồn 수협 수산경제연구원).",
+   "value": "2.88",
+   "unit": "배",
+   "as_of": "2025",
+   "source": {
+    "outlet": "경향신문",
+    "title": "남대서양 해역서 벌어지는 ‘금징어 전쟁’···대형선 허용 vs. 지역업체·환경단체 반발",
+    "url": "https://www.khan.co.kr/article/202603030600081/",
+    "published": "2026-03-03"
+   },
+   "derived": {
+    "from": [
+     "f14",
+     "f05"
+    ],
+    "calc": "20108/6985"
+   },
+   "confidence": "high",
+   "note": "Cả hai số từ 수협 수산경제연구원, bán lẻ, danh nghĩa."
+  },
+  {
+   "id": "f65",
+   "claim": "원양산 냉동 오징어를 고르면 연근해산보다 한 마리에 약 1000원 싸다",
+   "claim_vi": "Chọn mực đông lạnh viễn dương rẻ hơn ~1,011 won/con (khác cỡ: 대 vs 중).",
+   "value": "1011",
+   "unit": "원",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "조선일보(네이트)",
+    "title": "10% 넘게 뛴 고등어, 오징어 가격…수입 고등어는 한 마리 6000원 육박",
+    "url": "https://m.news.nate.com/view/20261129n05744",
+    "published": "2026-11-29"
+   },
+   "derived": {
+    "from": [
+     "f36"
+    ],
+    "calc": "6197-5186"
+   },
+   "confidence": "high",
+   "note": "Khác cỡ; mẹo mua, không phải so cùng hàng."
+  },
+  {
+   "id": "f66",
+   "claim": "울릉도 기념품점 마른오징어는 같은 포장 온라인 값의 약 2.7배였다",
+   "claim_vi": "Giá tiệm lưu niệm gấp ~2.66 lần giá online cùng bao bì.",
+   "value": "2.66",
+   "unit": "배",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "인사이트",
+    "title": "울릉도 마른 오징어가 17만원?... \"온라인에선 6만원대 판매\" 시끌",
+    "url": "https://www.insight.co.kr/news/552764",
+    "published": "2026-05-04"
+   },
+   "derived": {
+    "from": [
+     "f51",
+     "f52"
+    ],
+    "calc": "170000/63900"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f67",
+   "claim": "물오징어 한 마리 값은 2022년보다 약 40% 비싸졌다",
+   "claim_vi": "Mực tươi/con +40.2% (2022->2026).",
+   "value": "40.17",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "서울경제",
+    "title": "오징어회 한 접시 먹기도 부담되네…\"왜 이렇게 비싸요?\" 40% 넘게 훅 올랐다는데",
+    "url": "https://www.sedaily.com/article/20039691",
+    "published": "2026-05-03"
+   },
+   "derived": {
+    "from": [
+     "f13"
+    ],
+    "calc": "(7932-5659)/5659*100"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f68",
+   "claim": "남서대서양에서 조업해 온 한국 배는 채낚기 29척과 트롤선 11척, 모두 40척이다",
+   "claim_vi": "Tàu Hàn ở Tây Nam Đại Tây Dương: 29 tàu câu + 11 tàu kéo = 40 tàu (so với 500+ tàu TQ).",
+   "value": "40",
+   "unit": "척",
+   "as_of": "2026",
+   "source": {
+    "outlet": "경향신문",
+    "title": "남대서양 해역서 벌어지는 ‘금징어 전쟁’···대형선 허용 vs. 지역업체·환경단체 반발",
+    "url": "https://www.khan.co.kr/article/202603030600081/",
+    "published": "2026-03-03"
+   },
+   "derived": {
+    "from": [
+     "f33"
+    ],
+    "calc": "29+11"
+   },
+   "confidence": "high"
+  }
+ ],
+ "controversies": [
+  {
+   "topic": "중국 어선 싹쓸이 (동해 북한 수역)",
+   "what_viewers_believe": "Bình luận top nhiều nhất. KBS 다큐 '대화퇴' (2023, ~68만 view): '중공어선은 무늬만 민간이지 해적' (61 like), '불법어선은 엄중처벌', '나라에 힘이 없으니'. 목포MBC '오징어가 금징어가 된 이유' (2019, 3.6만): '중국놈들이 쌍끌이로 싹 다 잡아가고 우린 다시 돈 주고 사먹고'. 디씨멘터리 (9/2026, 3.8만) có video phản biện '범인으로 몰린 중국 배가 줄자, 동해 오징어는 더 줄었다'.",
+   "fact_ids": [
+    "f37",
+    "f38",
+    "f39",
+    "f40",
+    "f31",
+    "f32"
+   ],
+   "handle": "Công nhận: nghiên cứu vệ tinh cho thấy 2017-2018 hơn 700-900 tàu TQ đánh >160,000t ở vùng biển Triều Tiên (f37) - đó là thật và có góp phần. Nhưng tàu TQ ở đó giảm từ 2,389 (2020) xuống 33 (2022) (f38) mà mực bờ Đông vẫn giảm tiếp 8,653 -> 1,364t (f39) - nên nước biển ấm là bánh răng lớn hơn hiện nay; chuyên gia NIFS nói cả hai (f40). Cũng nói: tàu Hàn từng 공조 조업 trái phép (f41). Ở ngư trường xa (Đại Tây Dương), TQ có 500+ tàu (f31) và chính mực tàu TQ đánh ở đó được nhập vào Hàn ~6만t/năm (f32)."
+  },
+  {
+   "topic": "총알오징어 (새끼 오징어) 남획",
+   "what_viewers_believe": "목포MBC (2019): '종자를 어부들 지들 손으로 잡아 파는 형국' (top, 20 like), '총알오징어 자체가 치어', 'nhắc bài học 노가리/명태'.",
+   "fact_ids": [
+    "f42",
+    "f43",
+    "f53"
+   ],
+   "handle": "Đúng là có: 2021 mới cấm mực thân <=15cm, vẫn lọt qua đánh bắt lẫn (f42). Nói 1 câu, nối với mẹo: thấy \"총알/한입/미니 오징어\" giá rẻ thì đó là mực non - không mua giúp nguồn lợi."
+  },
+  {
+   "topic": "울릉도 마른오징어 17만원 바가지",
+   "what_viewers_believe": "YTN (5/2026, 5.3만 view): '이 인간들 모두 여행 가지 맙시다' (157 like), '울릉도 정신나갔네' (108), '냉동오징어 사와서 저동항에서 말려서 파는데 17만원' (44), '옛날에는 산지가 더 쌌는데'.",
+   "fact_ids": [
+    "f51",
+    "f52",
+    "f66",
+    "f16"
+   ],
+   "handle": "Cùng bao bì online 63,900 won/10 con, tiệm lưu niệm gấp ~2.7 lần (f66). Công bằng: Ulleung giờ chỉ bắt 141t/năm (f16) nên mực \"thật Ulleung\" hiếm; còn bình luận \"mực đông lạnh mang về phơi\" chưa có nguồn kiểm chứng - không khẳng định. Mẹo: so giá online, xem nhãn xuất xứ."
+  },
+  {
+   "topic": "수입산이 국산 시장 잠식 / 중국산 오징어 품질",
+   "what_viewers_believe": "Bình luận 'xuất rẻ nhập đắt', '우린 다시 중국놈에게 돈 주고 사먹고'; 국감 (문금주): 수협 공판장 수입산 43%, 'bỏ rơi ngư dân'.",
+   "fact_ids": [
+    "f45",
+    "f07",
+    "f24",
+    "f25",
+    "f32"
+   ],
+   "handle": "Nói rõ: hàng nhập phần lớn là mực khổng lồ Nam Mỹ cho chế biến (f24-f26) và mực Đại Tây Dương do tàu TQ đánh (f32) - \"중국산\" thường là xuất xứ tàu, không phải biển TQ. Không có bằng chứng về vấn đề an toàn trong nguồn đã đọc - không nói tới."
+  },
+  {
+   "topic": "한번 오른 가격은 안 내린다",
+   "what_viewers_believe": "디씨멘터리 (2026): '금징어의 가격을 잊지 못해서 내리면 손해라고 생각' (6 like), '한번 올린 가격 내리기 쉽지 않지. 안사먹어야 내려감'.",
+   "fact_ids": [
+    "f15",
+    "f54",
+    "f06",
+    "f22"
+   ],
+   "handle": "Fair: hè 2025 khi mực về, giá xuống thật (PPI -36.3% một tháng, ở cảng 2 con 1만 won) (f15, f54). Giá 2026 lên lại đi kèm sản lượng tụt (-62.2% so bình năm, f22). Không có bằng chứng thao túng trong nguồn đã đọc."
+  },
+  {
+   "topic": "대형 트롤선 투입 (대기업 vs 중소 채낚기, 환경)",
+   "what_viewers_believe": "Ít trong bình luận người xem; là tranh cãi trên báo (경향 3/2026).",
+   "fact_ids": [
+    "f34",
+    "f33",
+    "f31"
+   ],
+   "handle": "Nhắc 1 câu ở đoạn worry/fair: chính phủ kỳ vọng -10% giá, nhưng DN nhỏ và nhóm môi trường phản đối."
+  }
+ ],
+ "viewer_beliefs_note": "Đã đọc top comment (yt-dlp, sắp theo like) của 4 video: 'KBS 다큐 대화퇴' (2023-01-25, ~68만 view); 'YTN 울릉도 17만 원 마른오징어 논란' (2026-05-04, ~5.3만); '디씨멘터리 범인으로 몰린 중국 배가 줄자, 동해 오징어는 더 줄었다' (2026-09-14, ~3.8만); '목포MBC 오징어가 금징어가 된 이유 #총알오징어' (2019-05-23, ~3.6만). Chủ đề lặp lại: giận tàu TQ (mạnh nhất), mực non 총알오징어, chặt chém du lịch Ulleung, 'giá đã lên thì không xuống', nhớ thời rẻ ('97년 속초 40마리 1만원'). Không mở được bình luận Naver.",
+ "seasonal_hook": "Tuần này (giữa 12/2026): báo đồng loạt đưa tin mực lên giá - 6,408 won/con, +14.4% (세계일보 6/12), giá tại cảng tháng 10 gần gấp đôi trong 2 tháng (한국경제 11/12, không mở được trang), sản lượng 10/2026 -62.2% so bình năm; cuối năm là mùa mực khô nhậu, 진미채 반찬 cho Tết; đúng lúc người xem đi chợ cuối năm."
+}

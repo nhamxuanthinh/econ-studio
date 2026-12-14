@@ -1,0 +1,4167 @@
+{
+ "beats": [
+  {
+   "line": "s01-01",
+   "bg": "bg_convenience_store_night",
+   "source": "2025년 3월 · 주간경향",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ramen_bag_red",
+     "tag": "편의점 한 봉지"
+    },
+    {
+     "type": "stat",
+     "label": "신라면 한 봉지",
+     "value": "1,000",
+     "unit": "원",
+     "sub": "편의점 낱개"
+    }
+   ]
+  },
+  {
+   "line": "s01-02",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "clip_noodle_block_hands"
+    }
+   ]
+  },
+  {
+   "line": "s01-03",
+   "bg": "bg_wheat_field_wind",
+   "source": "2026년 3월 · 매일경제",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "올봄 뉴스",
+     "title": "밀가루값 내려 라면값도 인하",
+     "date": "올봄"
+    }
+   ]
+  },
+  {
+   "line": "s01-04",
+   "source": "2026년 3월 · CNews",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "값을 내린 라면",
+     "value": "41",
+     "unit": "개 제품",
+     "sub": "라면 회사 네 곳"
+    }
+   ]
+  },
+  {
+   "line": "s01-05",
+   "source": "2026년 3월 · 매일경제",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "올봄 라면값",
+     "left": {
+      "label": "41개 제품",
+      "value": "인하",
+      "mark": "↓"
+     },
+     "right": {
+      "label": "신라면",
+      "value": "그대로",
+      "mark": "✕"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s01-06",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flour_sack",
+     "tag": "밀가루는 싸졌다는데"
+    },
+    {
+     "type": "note",
+     "text": "왜 내 라면은\n그대로?"
+    }
+   ]
+  },
+  {
+   "line": "s01-07",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "speech_bubbles_ko",
+     "tag": "주변에서 듣는 말"
+    }
+   ]
+  },
+  {
+   "line": "s01-08",
+   "cards": [
+    {
+     "type": "note",
+     "text": "내가 사는 라면은\n안 내렸어"
+    }
+   ]
+  },
+  {
+   "line": "s01-09",
+   "bg": "bg_noodle_factory_line",
+   "cards": [
+    {
+     "type": "big",
+     "text": "욕심?",
+     "color": "red",
+     "sub": "라면 회사 탓?"
+    }
+   ]
+  },
+  {
+   "line": "s01-10",
+   "cards": [
+    {
+     "type": "gauge",
+     "value": 40,
+     "label": "회사 욕심 탓?",
+     "left": "그것만은 아님",
+     "right": "전부 욕심"
+    }
+   ]
+  },
+  {
+   "line": "s01-11",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_flour_bowl",
+     "caption": "밀가루↓ 라면↓?",
+     "tag": "틀린 말은 아님"
+    }
+   ]
+  },
+  {
+   "line": "s01-12",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "그건 이야기의\n[절반]뿐"
+    }
+   ]
+  },
+  {
+   "line": "s01-13",
+   "bg": "bg_winter_night_street",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_ramen_pot_steam",
+     "label": "추운 밤",
+     "caption": "냄비 뚜껑에\n후후 불어 먹던 라면",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s01-14",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "오늘 따져 볼 것",
+     "items": [
+      {
+       "text": "한 봉지 속 밀가루는 몇 원?",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s01-15",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "오늘 따져 볼 것",
+     "items": [
+      {
+       "text": "한 봉지 속 밀가루는 몇 원?",
+       "mark": "?"
+      },
+      {
+       "text": "왜 잘 팔리는 라면만 뺐나?",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s01-16",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "오늘 따져 볼 것",
+     "items": [
+      {
+       "text": "한 봉지 속 밀가루는 몇 원?",
+       "mark": "?"
+      },
+      {
+       "text": "왜 잘 팔리는 라면만 뺐나?",
+       "mark": "?"
+      },
+      {
+       "text": "우리 집 라면, 한 봉지 얼마꼴?",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s01-17",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ramen_bag_red",
+     "tag": "천 원짜리 한 봉지"
+    },
+    {
+     "type": "note",
+     "text": "차례로\n짚어 봅니다"
+    }
+   ]
+  },
+  {
+   "line": "s02-01",
+   "bg": "bg_supermarket_noodle_aisle",
+   "source": "2025년 3월 · 비즈워치",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "라면값, 지난 몇 해",
+     "items": [
+      {
+       "when": "2022년 가을",
+       "text": "인상 ↑"
+      },
+      {
+       "when": "이듬해 여름",
+       "text": "인하 ↓"
+      },
+      {
+       "when": "작년 봄",
+       "text": "다시 인상 ↑"
+      },
+      {
+       "when": "올해 초",
+       "text": "또 인하?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-02",
+   "source": "2025년 3월 · 비즈워치",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_arrow_up",
+     "tag": "라면값 인상"
+    },
+    {
+     "type": "note",
+     "text": "2022년 가을"
+    }
+   ]
+  },
+  {
+   "line": "s02-03",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_wheat_harvest",
+     "label": "원재료",
+     "caption": "밀가루며 기름이며\n한창 치솟던 때",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s02-04",
+   "bg": "bg_government_building",
+   "source": "2023년 6월 · 뉴시스",
+   "cards": [
+    {
+     "type": "big",
+     "text": "정부",
+     "color": "white",
+     "sub": "이듬해 여름"
+    }
+   ]
+  },
+  {
+   "line": "s02-05",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "microphone_press",
+     "tag": "당시 경제부총리"
+    }
+   ]
+  },
+  {
+   "line": "s02-06",
+   "source": "2023년 6월 · 뉴시스",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "경제부총리 발언",
+     "title": "\"밀값 내렸으니 라면값도 내렸으면\"",
+     "date": "이듬해 여름"
+    }
+   ]
+  },
+  {
+   "line": "s02-07",
+   "bg": "bg_ramen_bowl_table",
+   "source": "2023년 6월 · 뉴시스",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_arrow_down",
+     "tag": "그 여름"
+    },
+    {
+     "type": "note",
+     "text": "농심,\n신라면값 인하"
+    }
+   ]
+  },
+  {
+   "line": "s02-08",
+   "source": "2023년 7월 · 세계일보",
+   "cards": [
+    {
+     "type": "big",
+     "text": "13년",
+     "color": "yellow",
+     "sub": "만의 라면값 인하"
+    }
+   ]
+  },
+  {
+   "line": "s02-09",
+   "source": "2023년 7월 · 세계일보",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "동네 가게 신라면",
+     "left": {
+      "label": "인하 전",
+      "value": "1,000원"
+     },
+     "right": {
+      "label": "그 여름",
+      "value": "950원",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s02-10",
+   "bg": "bg_rain_window_city",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "hourglass",
+     "tag": "오래가지 못한 값"
+    }
+   ]
+  },
+  {
+   "line": "s02-11",
+   "source": "2025년 3월 · 주간경향",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "신라면 한 봉지",
+     "value": "1,000",
+     "unit": "원",
+     "sub": "작년 봄, 다시"
+    }
+   ]
+  },
+  {
+   "line": "s02-12",
+   "source": "2025년 3월 · 비즈워치",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "신라면 한 봉지",
+     "items": [
+      {
+       "when": "인하 전",
+       "text": "1,000원"
+      },
+      {
+       "when": "그 여름",
+       "text": "950원"
+      },
+      {
+       "when": "작년 봄",
+       "text": "1,000원"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-13",
+   "bg": "bg_flour_mill_silos",
+   "source": "2026년 5월 · ZDNet Korea",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flour_sack",
+     "tag": "올해 초"
+    },
+    {
+     "type": "note",
+     "text": "밀가루 회사들\n밀가루값 인하"
+    }
+   ]
+  },
+  {
+   "line": "s02-14",
+   "source": "2026년 3월 · MBC",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_arrow_down",
+     "tag": "그 여름 뒤 처음"
+    },
+    {
+     "type": "note",
+     "text": "라면 회사들도\n값 인하"
+    }
+   ]
+  },
+  {
+   "line": "s02-15",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "그 목록에\n[신라면은 없었다]"
+    }
+   ]
+  },
+  {
+   "line": "s02-16",
+   "source": "2026년 3월 · ZDNet Korea",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "인하 목록에서 빠진 라면",
+     "items": [
+      {
+       "text": "신라면",
+       "mark": "✕"
+      },
+      {
+       "text": "진라면",
+       "mark": "✕"
+      },
+      {
+       "text": "참깨라면",
+       "mark": "✕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s02-17",
+   "source": "2026년 3월 · 매일경제",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "인하 목록에서 빠진 라면",
+     "items": [
+      {
+       "text": "신라면",
+       "mark": "✕"
+      },
+      {
+       "text": "진라면",
+       "mark": "✕"
+      },
+      {
+       "text": "참깨라면",
+       "mark": "✕"
+      },
+      {
+       "text": "불닭볶음면",
+       "mark": "✕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s03-01",
+   "bg": "bg_korean_apartments_dusk",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_incheon_city",
+     "caption": "인천",
+     "tag": "오늘의 주인공"
+    }
+   ]
+  },
+  {
+   "line": "s03-02",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_han_pot",
+     "name": "한병철 할아버지 (가상)",
+     "tag": "예순여덟 · 인천"
+    }
+   ]
+  },
+  {
+   "line": "s03-03",
+   "cards": [
+    {
+     "type": "note",
+     "text": "여러 사례로 만든\n가상의 인물"
+    }
+   ]
+  },
+  {
+   "line": "s03-04",
+   "bg": "bg_bus_depot_night",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_city_bus_night",
+     "label": "시내버스",
+     "caption": "서른 해 넘게\n운전대를 잡았다",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s03-05",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "alarm_clock",
+     "tag": "막차 뒤엔 자정"
+    },
+    {
+     "type": "note",
+     "text": "늘 자정\n넘어 퇴근"
+    }
+   ]
+  },
+  {
+   "line": "s03-06",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_steering_wheel",
+     "caption": "꽁꽁 언 손",
+     "tag": "겨울 운전대"
+    }
+   ]
+  },
+  {
+   "line": "s03-07",
+   "bg": "bg_depot_memory_stove",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "kerosene_stove",
+     "tag": "석유 곤로"
+    },
+    {
+     "type": "sticker",
+     "asset": "yellow_pot",
+     "tag": "찌그러진 양은 냄비"
+    }
+   ]
+  },
+  {
+   "line": "s03-08",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_noodles_into_pot",
+     "label": "물이 끓으면",
+     "caption": "봉지를 북 뜯어\n면을 넣고",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s03-09",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "soup_packet",
+     "tag": "스프 투하"
+    },
+    {
+     "type": "note",
+     "text": "매콤한 냄새\n차고지에 확!"
+    }
+   ]
+  },
+  {
+   "line": "s03-10",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "scene_han_depot_lid"
+    }
+   ]
+  },
+  {
+   "line": "s03-11",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "foggy_glasses",
+     "tag": "김 서린 안경"
+    }
+   ]
+  },
+  {
+   "line": "s03-12",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_han_smile",
+     "name": "한병철 할아버지 (가상)",
+     "tag": "입버릇"
+    },
+    {
+     "type": "note",
+     "text": "국물 한 모금이면\n피로가 다 녹지"
+    }
+   ]
+  },
+  {
+   "line": "s03-13",
+   "bg": "bg_korean_kitchen_night",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_spicy_broth",
+     "caption": "그 국물 한 모금",
+     "tag": "할아버지 입버릇"
+    }
+   ]
+  },
+  {
+   "line": "s03-14",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ramen_bowl",
+     "tag": "지금도 밤참"
+    }
+   ]
+  },
+  {
+   "line": "s03-15",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "yellow_pot",
+     "tag": "그 시절 그 냄비"
+    },
+    {
+     "type": "note",
+     "text": "노란 양은 냄비\n그대로"
+    }
+   ]
+  },
+  {
+   "line": "s03-16",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_han_pot",
+     "name": "한병철 할아버지 (가상)",
+     "tag": "막차 시간이면…"
+    }
+   ]
+  },
+  {
+   "line": "s03-17",
+   "bg": "bg_apartment_convenience_store",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "slippers",
+     "tag": "슬리퍼 끌고"
+    },
+    {
+     "type": "sticker",
+     "asset": "ramen_bag_red",
+     "tag": "빨간 봉지 하나"
+    }
+   ]
+  },
+  {
+   "line": "s03-18",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "올봄 그 뉴스",
+     "title": "라면값 내린다",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "line": "s03-19",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_han_puzzled",
+     "name": "한병철 할아버지 (가상)",
+     "tag": "봉지를 든 채 한참"
+    }
+   ]
+  },
+  {
+   "line": "s03-20",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "wallet",
+     "tag": "계산대 앞"
+    }
+   ]
+  },
+  {
+   "line": "s03-21",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "오를 땐 금방\n[내릴 땐 왜 내 것만]"
+    }
+   ]
+  },
+  {
+   "line": "s03-22",
+   "bg": "bg_snowy_apartment",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_kids_snow",
+     "caption": "겨울방학",
+     "tag": "손주 둘, 일주일"
+    }
+   ]
+  },
+  {
+   "line": "s03-23",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_han_smile",
+     "name": "한병철 할아버지 (가상)",
+     "tag": "손주들이 제일 좋아하는"
+    }
+   ]
+  },
+  {
+   "line": "s03-24",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_egg_ramen",
+     "caption": "계란 톡, 파 송송",
+     "tag": "할아버지표 라면"
+    }
+   ]
+  },
+  {
+   "line": "s03-25",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "넉넉히 사 두려면?",
+     "items": [
+      {
+       "text": "어디서 살까?",
+       "mark": "?"
+      },
+      {
+       "text": "무얼 살까?",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s03-26",
+   "cards": [
+    {
+     "type": "note",
+     "text": "할아버지의 선택은\n끝에서"
+    }
+   ]
+  },
+  {
+   "line": "s04-01",
+   "bg": "bg_won_note_table",
+   "source": "2025년 3월 · 주간경향",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ramen_bag_red",
+     "tag": "신라면 한 봉지"
+    },
+    {
+     "type": "stat",
+     "label": "조각내 볼 값",
+     "value": "1,000",
+     "unit": "원",
+     "sub": "한 봉지"
+    }
+   ]
+  },
+  {
+   "line": "s04-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "scissors",
+     "tag": "가위로 싹둑"
+    },
+    {
+     "type": "sticker",
+     "asset": "won_bill_1000",
+     "tag": "천 원짜리 한 장"
+    }
+   ]
+  },
+  {
+   "line": "s04-03",
+   "source": "2026년 2월 · IB토마토",
+   "cards": [
+    {
+     "type": "big",
+     "text": "다섯 조각",
+     "color": "yellow",
+     "sub": "업계 추산 라면 원가"
+    }
+   ]
+  },
+  {
+   "line": "s04-04",
+   "bg": "bg_flour_bowl",
+   "source": "2026년 2월 · IB토마토",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flour_sack",
+     "tag": "밀가루"
+    },
+    {
+     "type": "checklist",
+     "title": "원가 다섯 조각",
+     "items": [
+      {
+       "text": "밀가루",
+       "mark": "✓"
+      },
+      {
+       "text": "면 튀기는 기름",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s04-05",
+   "source": "2026년 2월 · IB토마토",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "plastic_film",
+     "tag": "봉지·상자"
+    },
+    {
+     "type": "checklist",
+     "title": "원가 다섯 조각",
+     "items": [
+      {
+       "text": "밀가루",
+       "mark": "✓"
+      },
+      {
+       "text": "면 튀기는 기름",
+       "mark": "✓"
+      },
+      {
+       "text": "포장",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s04-06",
+   "source": "2026년 2월 · IB토마토",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "delivery_truck",
+     "tag": "광고·물류·행사"
+    },
+    {
+     "type": "checklist",
+     "title": "원가 다섯 조각",
+     "items": [
+      {
+       "text": "밀가루 · 기름",
+       "mark": "✓"
+      },
+      {
+       "text": "포장",
+       "mark": "✓"
+      },
+      {
+       "text": "광고·물류·행사",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s04-07",
+   "source": "2026년 2월 · IB토마토",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "soup_packet",
+     "tag": "스프 등 나머지"
+    },
+    {
+     "type": "checklist",
+     "title": "원가 다섯 조각",
+     "items": [
+      {
+       "text": "밀가루 · 기름",
+       "mark": "✓"
+      },
+      {
+       "text": "포장",
+       "mark": "✓"
+      },
+      {
+       "text": "광고·물류·행사",
+       "mark": "✓"
+      },
+      {
+       "text": "스프 등 나머지",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s04-08",
+   "bg": "bg_dry_noodle_blocks",
+   "source": "2026년 2월 · IB토마토",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 20,
+     "display": "다섯에 하나",
+     "label": "원가 중 밀가루 몫",
+     "sub": "많아야"
+    }
+   ]
+  },
+  {
+   "line": "s04-09",
+   "source": "2026년 2월 · IB토마토",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "천 원 봉지 속 밀가루 몫",
+     "value": "200",
+     "unit": "원쯤",
+     "sub": "넉넉히 쳐도"
+    }
+   ]
+  },
+  {
+   "line": "s04-10",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "coins_100won",
+     "tag": "백 원짜리 두 개"
+    }
+   ]
+  },
+  {
+   "line": "s04-11",
+   "bg": "bg_flour_hands",
+   "cards": [
+    {
+     "type": "term",
+     "term": "밀가루 한 조각",
+     "gloss": "천 원 봉지값 가운데 밀가루 몫. 많아야 다섯에 하나",
+     "label": "오늘의 말"
+    }
+   ]
+  },
+  {
+   "line": "s04-12",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "줄어드는 건\n[이 한 조각뿐]"
+    }
+   ]
+  },
+  {
+   "line": "s04-13",
+   "source": "2026년 2월 · IB토마토",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "scene_five_pieces"
+    }
+   ]
+  },
+  {
+   "line": "s04-14",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_trucks_highway",
+     "label": "따로 움직이는 값",
+     "caption": "비닐값도 트럭 기름값도\n밀가루와 따로",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s04-15",
+   "bg": "bg_han_living_room",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_han_puzzled",
+     "name": "한병철 할아버지 (가상)",
+     "tag": "뉴스를 듣고"
+    },
+    {
+     "type": "sticker",
+     "asset": "ramen_bag_red",
+     "tag": "봉지 전체",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s04-16",
+   "cards": [
+    {
+     "type": "note",
+     "text": "내린 건\n밀가루 한 조각뿐"
+    }
+   ]
+  },
+  {
+   "line": "s04-17",
+   "cards": [
+    {
+     "type": "big",
+     "text": "얼마?",
+     "color": "cyan",
+     "sub": "올해 이 한 조각"
+    }
+   ]
+  },
+  {
+   "line": "s04-18",
+   "cards": [
+    {
+     "type": "note",
+     "text": "왜 하필\n신라면을 뺐을까?"
+    }
+   ]
+  },
+  {
+   "line": "s04-19",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "세 가지 이유",
+     "items": [
+      {
+       "text": "첫째",
+       "mark": "?"
+      },
+      {
+       "text": "둘째",
+       "mark": "?"
+      },
+      {
+       "text": "셋째",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-01",
+   "bg": "bg_wheat_grains_closeup",
+   "topic": "첫째, 밀가루 한 조각",
+   "cards": [
+    {
+     "type": "big",
+     "text": "첫째",
+     "color": "yellow",
+     "sub": "봉지에 닿는 건 몇 원"
+    }
+   ]
+  },
+  {
+   "line": "s05-02",
+   "source": "2026년 5월 · ZDNet Korea",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "flour_sack",
+     "tag": "공장에서 내보내는 값"
+    },
+    {
+     "type": "sticker",
+     "asset": "price_arrow_down",
+     "tag": "올해 초 인하",
+     "small": true
+    }
+   ]
+  },
+  {
+   "line": "s05-03",
+   "source": "2026년 5월 · ZDNet Korea",
+   "cards": [
+    {
+     "type": "note",
+     "text": "가장 많이 내린 곳\n기준으로 셈하면"
+    }
+   ]
+  },
+  {
+   "line": "s05-04",
+   "source": "2026년 2월 · IB토마토",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "coins_100won",
+     "tag": "아까 그 200원 조각"
+    },
+    {
+     "type": "note",
+     "text": "여기서\n줄어드는 돈은?"
+    }
+   ]
+  },
+  {
+   "line": "s05-05",
+   "source": "2025년 3월 · 주간경향",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "천 원 봉지 속",
+     "unit": "원",
+     "items": [
+      {
+       "label": "밀가루 몫",
+       "value": 200,
+       "display": "200원"
+      },
+      {
+       "label": "줄어드는 돈",
+       "value": 16,
+       "display": "16원",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-06",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "coins_10won",
+     "tag": "십 원짜리 두 개도 안 돼"
+    }
+   ]
+  },
+  {
+   "line": "s05-07",
+   "source": "2025년 3월 · 주간경향",
+   "cards": [
+    {
+     "type": "note",
+     "text": "천 원을 통째로\n원가로 친 셈"
+    }
+   ]
+  },
+  {
+   "line": "s05-08",
+   "bg": "bg_han_living_room",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ramen_back_label",
+     "tag": "봉지 뒷면"
+    }
+   ]
+  },
+  {
+   "line": "s05-09",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "깨알 같은 원재료 칸",
+     "items": [
+      {
+       "text": "밀가루",
+       "mark": "✓"
+      },
+      {
+       "text": "팜유",
+       "mark": "✓"
+      },
+      {
+       "text": "전분",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-10",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_han_magnifier",
+     "name": "한병철 할아버지 (가상)",
+     "tag": "돋보기로 한 줄 한 줄"
+    }
+   ]
+  },
+  {
+   "line": "s05-11",
+   "cards": [
+    {
+     "type": "note",
+     "text": "밀가루가\n다가 아니었구먼"
+    }
+   ]
+  },
+  {
+   "line": "s05-12",
+   "bg": "bg_palm_plantation",
+   "source": "2026년 2월 · IB토마토",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_noodle_frying",
+     "label": "기름 조각",
+     "caption": "면은 팜유에\n튀긴다",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-13",
+   "source": "2026년 2월 · IB토마토",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "농심이 사들인 팜유값",
+     "items": [
+      {
+       "when": "2023년",
+       "text": "출발"
+      },
+      {
+       "when": "작년 가을",
+       "text": "다섯에 하나 남짓 ↑"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-14",
+   "source": "2026년 2월 · IB토마토",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "palm_fruit",
+     "tag": "팜유"
+    },
+    {
+     "type": "donut",
+     "value": 20,
+     "display": "다섯에 하나 남짓",
+     "label": "팜유값 오름폭",
+     "sub": "2023년 → 작년 가을"
+    }
+   ]
+  },
+  {
+   "line": "s05-15",
+   "source": "2026년 3월 · 농림축산식품부",
+   "cards": [
+    {
+     "type": "gauge",
+     "value": 30,
+     "label": "국제 기름값, 정부 판단",
+     "left": "많이 내림",
+     "right": "한창때"
+    }
+   ]
+  },
+  {
+   "line": "s05-16",
+   "source": "2026년 2월 · IB토마토",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "기름값, 두 가지 눈",
+     "left": {
+      "label": "정부가 본 국제 값",
+      "value": "많이 내림",
+      "mark": "↓"
+     },
+     "right": {
+      "label": "농심이 사 온 값",
+      "value": "해마다 오름",
+      "mark": "↑"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s05-17",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_cargo_ship",
+     "label": "수입",
+     "caption": "밀도 기름도\n바다 건너 달러로",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s05-18",
+   "bg": "bg_seoul_financial_district",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "1달러",
+     "value": "1,500",
+     "unit": "원 넘어",
+     "sub": "올봄 환율"
+    }
+   ]
+  },
+  {
+   "line": "s05-19",
+   "source": "2026년 3월 · 뉴시스",
+   "cards": [
+    {
+     "type": "big",
+     "text": "처음",
+     "color": "red",
+     "sub": "금융위기 뒤로"
+    }
+   ]
+  },
+  {
+   "line": "s05-20",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "밀가루는 가볍게\n[기름은 무겁게]"
+    }
+   ]
+  },
+  {
+   "line": "s05-21",
+   "bg": "bg_grain_silos",
+   "source": "2026년 2월 · 뉴스1",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "hourglass",
+     "tag": "봉지에 닿기까지"
+    }
+   ]
+  },
+  {
+   "line": "s05-22",
+   "source": "2026년 2월 · 뉴스1",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "contract_paper",
+     "tag": "미리 정한 값에 구매"
+    }
+   ]
+  },
+  {
+   "line": "s05-23",
+   "source": "2026년 4월 · 머니투데이",
+   "cards": [
+    {
+     "type": "timeline",
+     "title": "원료값이 움직이면",
+     "items": [
+      {
+       "when": "지금",
+       "text": "국제 원료값 변동"
+      },
+      {
+       "when": "두세 달 뒤",
+       "text": "수입값에 반영"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s05-24",
+   "bg": "bg_han_living_room",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_han_puzzled",
+     "name": "한병철 할아버지 (가상)",
+     "tag": "고개를 갸웃"
+    }
+   ]
+  },
+  {
+   "line": "s05-25",
+   "cards": [
+    {
+     "type": "note",
+     "text": "뉴스에선\n내렸다던데?"
+    }
+   ]
+  },
+  {
+   "line": "s05-26",
+   "cards": [
+    {
+     "type": "big",
+     "text": "???",
+     "color": "cyan",
+     "sub": "그 목록 속 수수께끼"
+    }
+   ]
+  },
+  {
+   "line": "s06-01",
+   "bg": "bg_store_shelves_blur",
+   "topic": "둘째, 안 건드린 간판 라면",
+   "source": "2026년 3월 · 비즈워치",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘째",
+     "color": "yellow",
+     "sub": "간판 라면은 그대로"
+    }
+   ]
+  },
+  {
+   "line": "s06-02",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ramen_five_packs",
+     "tag": "농심 많이 팔리는 다섯"
+    }
+   ]
+  },
+  {
+   "line": "s06-03",
+   "source": "2026년 3월 · 비즈워치",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "농심 많이 팔리는 다섯",
+     "items": [
+      {
+       "text": "신라면 · 짜파게티",
+       "mark": ""
+      },
+      {
+       "text": "육개장사발면",
+       "mark": ""
+      },
+      {
+       "text": "너구리",
+       "mark": ""
+      },
+      {
+       "text": "안성탕면",
+       "mark": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-04",
+   "source": "2026년 3월 · 비즈워치",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "값을 내린 건?",
+     "items": [
+      {
+       "text": "신라면 · 짜파게티",
+       "mark": "✕"
+      },
+      {
+       "text": "육개장사발면",
+       "mark": "✕"
+      },
+      {
+       "text": "너구리",
+       "mark": "✕"
+      },
+      {
+       "text": "안성탕면",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s06-05",
+   "source": "2026년 3월 · ZDNet Korea",
+   "cards": [
+    {
+     "type": "note",
+     "text": "오뚜기:\n진라면·참깨라면 뺌"
+    }
+   ]
+  },
+  {
+   "line": "s06-06",
+   "source": "2026년 3월 · 매일경제",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "삼양",
+     "left": {
+      "label": "삼양라면",
+      "value": "내림",
+      "mark": "↓"
+     },
+     "right": {
+      "label": "불닭볶음면",
+      "value": "그대로",
+      "mark": "✕"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s06-07",
+   "bg": "bg_shopper_cart_aisle",
+   "source": "2026년 3월 · SBS Biz",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "언론 지적",
+     "title": "많이 찾는 라면 빠져 체감 효과 낮아",
+     "date": "올봄"
+    }
+   ]
+  },
+  {
+   "line": "s06-08",
+   "cards": [
+    {
+     "type": "big",
+     "text": "왜?",
+     "color": "red",
+     "sub": "간판 라면만 쏙"
+    }
+   ]
+  },
+  {
+   "line": "s06-09",
+   "source": "2025년 3월 · 아시아경제",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 40,
+     "display": "열에 넷",
+     "label": "신라면 몫",
+     "sub": "농심 국내 라면 매출 중"
+    }
+   ]
+  },
+  {
+   "line": "s06-10",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "간판 라면값은\n곧 [회사 살림]"
+    }
+   ]
+  },
+  {
+   "line": "s06-11",
+   "bg": "bg_office_ledger",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "coin_purse",
+     "tag": "회사 주머니 사정"
+    }
+   ]
+  },
+  {
+   "line": "s06-12",
+   "source": "2026년 3월 · CNews",
+   "cards": [
+    {
+     "type": "note",
+     "text": "천 원어치 팔아\n남긴 돈은?"
+    }
+   ]
+  },
+  {
+   "line": "s06-13",
+   "source": "2026년 3월 · CNews",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "천 원어치 팔아 남긴 돈",
+     "value": "62",
+     "unit": "원쯤",
+     "sub": "값 내린 그해"
+    }
+   ]
+  },
+  {
+   "line": "s06-14",
+   "source": "2026년 3월 · CNews",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "천 원어치 팔아 남긴 돈",
+     "left": {
+      "label": "값 내린 그해",
+      "value": "62원"
+     },
+     "right": {
+      "label": "이듬해",
+      "value": "47원",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s06-15",
+   "source": "2026년 3월 · 미디어펜",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_arrow_up",
+     "tag": "값 다시 올린 뒤"
+    },
+    {
+     "type": "note",
+     "text": "한국 쪽 회사만 봐도\n남긴 돈 크게 ↑"
+    }
+   ]
+  },
+  {
+   "line": "s06-16",
+   "bg": "bg_apartment_convenience_store",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_han_puzzled",
+     "name": "한병철 할아버지 (가상)",
+     "tag": "진열대 앞에서"
+    }
+   ]
+  },
+  {
+   "line": "s06-17",
+   "source": "2026년 3월 · CNews",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ramen_bag_orange",
+     "tag": "옆 칸 안성탕면"
+    },
+    {
+     "type": "note",
+     "text": "정말\n내려 있었다"
+    }
+   ]
+  },
+  {
+   "line": "s06-18",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_han_smile",
+     "name": "한병철 할아버지 (가상)",
+     "tag": "허허"
+    },
+    {
+     "type": "note",
+     "text": "내가 사는 건\n쏙 빠졌네"
+    }
+   ]
+  },
+  {
+   "line": "s06-19",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ramen_bag_red",
+     "tag": "늘 먹던 그 라면"
+    },
+    {
+     "type": "note",
+     "text": "입맛은\n쉽게 안 바뀐다"
+    }
+   ]
+  },
+  {
+   "line": "s06-20",
+   "bg": "bg_container_port",
+   "cards": [
+    {
+     "type": "big",
+     "text": "회사 말",
+     "color": "white",
+     "sub": "들어 봐야죠"
+    }
+   ]
+  },
+  {
+   "line": "s06-21",
+   "source": "2026년 3월 · ZDNet Korea",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_port_containers",
+     "label": "해외로",
+     "caption": "불닭은 열에 여덟 넘게\n해외에 판다",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s06-22",
+   "source": "2026년 3월 · ZDNet Korea",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "globe",
+     "tag": "해외에서도 내려 달라?"
+    }
+   ]
+  },
+  {
+   "line": "s06-23",
+   "source": "2026년 7월 · 허프포스트코리아",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sale_tag_ko",
+     "tag": "할인·증정 행사"
+    },
+    {
+     "type": "note",
+     "text": "봉지값은 묶고\n행사는 늘리고"
+    }
+   ]
+  },
+  {
+   "line": "s06-24",
+   "source": "2026년 3월 · 한국경제TV",
+   "cards": [
+    {
+     "type": "gauge",
+     "value": 18,
+     "label": "값 내리면 더 사 먹나?",
+     "left": "거의 그대로",
+     "right": "훨씬 많이"
+    }
+   ]
+  },
+  {
+   "line": "s06-25",
+   "cards": [
+    {
+     "type": "note",
+     "text": "정말 비싸기만\n할까?"
+    }
+   ]
+  },
+  {
+   "line": "s07-01",
+   "bg": "bg_city_night_bokeh",
+   "topic": "라면은 덜 오른 편?",
+   "cards": [
+    {
+     "type": "big",
+     "text": "숫자 하나",
+     "color": "cyan",
+     "sub": "고개를 갸웃"
+    }
+   ]
+  },
+  {
+   "line": "s07-02",
+   "source": "2026년 3월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "microphone_press",
+     "tag": "대통령, 취임 직후"
+    }
+   ]
+  },
+  {
+   "line": "s07-03",
+   "source": "2026년 3월 · 머니투데이",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "라면 한 개에",
+     "value": "2,000",
+     "unit": "원?",
+     "sub": "진짜냐"
+    }
+   ]
+  },
+  {
+   "line": "s07-04",
+   "bg": "bg_supermarket_checkout",
+   "source": "2026년 3월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ramen_multipack",
+     "tag": "다섯 개 묶음"
+    },
+    {
+     "type": "note",
+     "text": "묶음값 ÷ 다섯\n전국 평균"
+    }
+   ]
+  },
+  {
+   "line": "s07-05",
+   "source": "2026년 3월 · 머니투데이",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "신라면 한 봉지",
+     "left": {
+      "label": "낱개 가격표",
+      "value": "1,000원",
+      "asset": "ramen_bag_red"
+     },
+     "right": {
+      "label": "전국 묶음 평균",
+      "value": "914원",
+      "mark": "↓",
+      "asset": "ramen_multipack"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s07-06",
+   "bg": "bg_chinese_restaurant_kitchen",
+   "source": "2026년 3월 · 머니투데이",
+   "cards": [
+    {
+     "type": "big",
+     "text": "6년",
+     "color": "yellow",
+     "sub": "오른 폭 견주기"
+    }
+   ]
+  },
+  {
+   "line": "s07-07",
+   "source": "2026년 3월 · 머니투데이",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 26,
+     "display": "넷에 하나 남짓",
+     "label": "신라면 6년 오름폭",
+     "sub": "6년 동안"
+    }
+   ]
+  },
+  {
+   "line": "s07-08",
+   "source": "2026년 3월 · 머니투데이",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_jjajangmyeon",
+     "label": "짜장면",
+     "caption": "절반 가까이\n올랐다",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s07-09",
+   "source": "2026년 3월 · 머니투데이",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "6년 동안 오른 폭",
+     "left": {
+      "label": "라면",
+      "value": "넷에 하나",
+      "mark": "↑",
+      "asset": "ramen_bowl"
+     },
+     "right": {
+      "label": "짜장면",
+      "value": "절반 가까이",
+      "mark": "↑",
+      "asset": "jjajang_bowl"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s07-10",
+   "bg": "bg_tokyo_street",
+   "source": "2026년 4월 · 뉴데일리",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "올여름 신라면 봉지값",
+     "left": {
+      "label": "일본",
+      "value": "올랐다",
+      "mark": "↑",
+      "asset": "flag_japan"
+     },
+     "right": {
+      "label": "한국",
+      "value": "그대로",
+      "mark": "✓",
+      "asset": "flag_korea"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s07-11",
+   "bg": "bg_han_living_room",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "old_phone",
+     "tag": "손주 전화"
+    }
+   ]
+  },
+  {
+   "line": "s07-12",
+   "cards": [
+    {
+     "type": "note",
+     "text": "그래도 우리나라가\n싼 편이네요?"
+    }
+   ]
+  },
+  {
+   "line": "s07-13",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_han_puzzled",
+     "name": "한병철 할아버지 (가상)",
+     "tag": "수화기를 든 채"
+    }
+   ]
+  },
+  {
+   "line": "s07-14",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "덜 오른 거지\n[내린 건 아니다]"
+    }
+   ]
+  },
+  {
+   "line": "s07-15",
+   "cards": [
+    {
+     "type": "big",
+     "text": "맞아요",
+     "color": "yellow",
+     "sub": "맞는 말씀"
+    }
+   ]
+  },
+  {
+   "line": "s07-16",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "one_way_sign",
+     "tag": "오르면 안 내려온다?"
+    }
+   ]
+  },
+  {
+   "line": "s08-01",
+   "bg": "bg_escalator_up",
+   "topic": "셋째, 한번 오른 값",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋째",
+     "color": "yellow",
+     "sub": "한번 오르면…"
+    }
+   ]
+  },
+  {
+   "line": "s08-02",
+   "source": "2026년 2월 · 뉴스1",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "speech_bubbles_ko",
+     "tag": "업계 사람의 말"
+    }
+   ]
+  },
+  {
+   "line": "s08-03",
+   "source": "2026년 2월 · 뉴스1",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "밀가루가 조금 내리면",
+     "items": [
+      {
+       "text": "값 올릴 일은 막는다",
+       "mark": "✓"
+      },
+      {
+       "text": "값 내리기는 어렵다",
+       "mark": "✕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s08-04",
+   "source": "2026년 5월 · ZDNet Korea",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 20,
+     "display": "한 조각",
+     "label": "원가 속 밀가루 몫",
+     "sub": "내린 몫도 작을 수밖에"
+    }
+   ]
+  },
+  {
+   "line": "s08-05",
+   "bg": "bg_summer_city_heat",
+   "source": "2026년 3월 · CNews",
+   "cards": [
+    {
+     "type": "note",
+     "text": "값 내린 기억 =\n아픈 기억"
+    }
+   ]
+  },
+  {
+   "line": "s08-06",
+   "source": "2023년 7월 · 세계일보",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "그 여름 신라면 인하",
+     "value": "50",
+     "unit": "원",
+     "sub": "한 봉지에"
+    }
+   ]
+  },
+  {
+   "line": "s08-07",
+   "source": "2023년 6월 · 파이낸셜뉴스",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "매일 한 봉지씩 먹으면",
+     "unit": "원",
+     "items": [
+      {
+       "label": "한 봉지",
+       "value": 50,
+       "display": "50원"
+      },
+      {
+       "label": "한 달",
+       "value": 1500,
+       "display": "1,500원",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s08-08",
+   "source": "2023년 6월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "comment_bubbles",
+     "tag": "그때 기사 댓글"
+    }
+   ]
+  },
+  {
+   "line": "s08-09",
+   "bg": "bg_senior_center",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_han_pot",
+     "name": "한병철 할아버지 (가상)",
+     "tag": "그 여름 기억"
+    }
+   ]
+  },
+  {
+   "line": "s08-10",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "scene_senior_center_tv"
+    }
+   ]
+  },
+  {
+   "line": "s08-11",
+   "cards": [
+    {
+     "type": "note",
+     "text": "금방\n도로 올랐지"
+    }
+   ]
+  },
+  {
+   "line": "s08-12",
+   "cards": [
+    {
+     "type": "big",
+     "text": "사실",
+     "color": "white",
+     "sub": "정말 그랬다"
+    }
+   ]
+  },
+  {
+   "line": "s08-13",
+   "source": "2026년 3월 · CNews",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "내리고 나서",
+     "left": {
+      "label": "사는 쪽",
+      "value": "겨우 그거냐",
+      "mark": "✕"
+     },
+     "right": {
+      "label": "파는 쪽",
+      "value": "남는 돈 줄어",
+      "mark": "↓"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s08-14",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "내리고 나서\n[양쪽 다 서운]"
+    }
+   ]
+  },
+  {
+   "line": "s08-15",
+   "bg": "bg_ballot_box",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_arrow_up",
+     "tag": "줄지어 대기"
+    },
+    {
+     "type": "note",
+     "text": "오를 일은\n줄지어"
+    }
+   ]
+  },
+  {
+   "line": "s08-16",
+   "source": "2026년 7월 · 세계일보",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ballot_box",
+     "tag": "올여름 지방선거"
+    }
+   ]
+  },
+  {
+   "line": "s08-17",
+   "source": "2026년 7월 · 세계일보",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "언론 보도",
+     "title": "식품업계, 미뤄 둔 값 올리기 본격화",
+     "date": "선거 뒤"
+    }
+   ]
+  },
+  {
+   "line": "s08-18",
+   "source": "2026년 7월 · 뉴스트리",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "clip_cup_noodle_pour"
+    }
+   ]
+  },
+  {
+   "line": "s08-19",
+   "bg": "bg_convenience_store_night",
+   "source": "2026년 7월 · Daum",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "육개장사발면",
+     "value": "1,200",
+     "unit": "원",
+     "sub": "동네 가게"
+    }
+   ]
+  },
+  {
+   "line": "s08-20",
+   "source": "2025년 3월 · 주간경향",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "편의점에서 집으면",
+     "left": {
+      "label": "봉지라면",
+      "value": "봉지값",
+      "asset": "ramen_bag_red"
+     },
+     "right": {
+      "label": "컵라면",
+      "value": "+동전 두 개",
+      "mark": "↑",
+      "asset": "cup_noodle_plain"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s08-21",
+   "source": "2026년 7월 · ZDNet Korea",
+   "cards": [
+    {
+     "type": "big",
+     "text": "그대로",
+     "color": "yellow",
+     "sub": "봉지 신라면만은"
+    }
+   ]
+  },
+  {
+   "line": "s08-22",
+   "bg": "bg_korean_kitchen_night",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_han_puzzled",
+     "name": "한병철 할아버지 (가상)",
+     "tag": "마음이 급해진"
+    }
+   ]
+  },
+  {
+   "line": "s08-23",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ramen_box",
+     "tag": "쟁여 둘까?"
+    }
+   ]
+  },
+  {
+   "line": "s08-24",
+   "cards": [
+    {
+     "type": "note",
+     "text": "그 마음\n충분히 이해"
+    }
+   ]
+  },
+  {
+   "line": "s08-25",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "comment_bubbles",
+     "tag": "여러분 말씀부터"
+    }
+   ]
+  },
+  {
+   "line": "s09-01",
+   "bg": "bg_flour_sacks_warehouse",
+   "topic": "공정하게 짚을 것들",
+   "cards": [
+    {
+     "type": "big",
+     "text": "담합?",
+     "color": "red",
+     "sub": "여러분 말씀 하나"
+    }
+   ]
+  },
+  {
+   "line": "s09-02",
+   "source": "2026년 5월 · ZDNet Korea",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "gavel",
+     "tag": "공정거래위원회"
+    }
+   ]
+  },
+  {
+   "line": "s09-03",
+   "source": "2026년 5월 · ZDNet Korea",
+   "cards": [
+    {
+     "type": "big",
+     "text": "7곳",
+     "color": "red",
+     "sub": "밀가루 회사, 값·물량 담합"
+    }
+   ]
+  },
+  {
+   "line": "s09-04",
+   "source": "2026년 5월 · ZDNet Korea",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "밀가루 회사 과징금",
+     "value": "6,710",
+     "unit": "억 원",
+     "sub": "일곱 곳 합계"
+    }
+   ]
+  },
+  {
+   "line": "s09-05",
+   "source": "2026년 5월 · ZDNet Korea",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "price_arrow_up",
+     "tag": "담합 기간"
+    },
+    {
+     "type": "note",
+     "text": "공장 밀가루값\n크게 올랐다"
+    }
+   ]
+  },
+  {
+   "line": "s09-06",
+   "source": "2026년 5월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "apology_bow",
+     "tag": "고개 숙여 사과"
+    }
+   ]
+  },
+  {
+   "line": "s09-07",
+   "bg": "bg_courthouse",
+   "source": "2026년 5월 · ZDNet Korea",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "document_folder",
+     "tag": "검찰 고발"
+    },
+    {
+     "type": "note",
+     "text": "결론은\n따로 지켜봐야"
+    }
+   ]
+  },
+  {
+   "line": "s09-08",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "담합은\n[밀가루 회사] 얘기"
+    }
+   ]
+  },
+  {
+   "line": "s09-09",
+   "source": "2026년 2월 · IB토마토",
+   "cards": [
+    {
+     "type": "donut",
+     "value": 20,
+     "display": "한 조각",
+     "label": "라면 원가 속 밀가루",
+     "sub": "많아야 다섯에 하나"
+    }
+   ]
+  },
+  {
+   "line": "s09-10",
+   "bg": "bg_shopper_cart_aisle",
+   "source": "2026년 3월 · SBS Biz",
+   "cards": [
+    {
+     "type": "big",
+     "text": "쇼?",
+     "color": "red",
+     "sub": "여러분 말씀 둘"
+    }
+   ]
+  },
+  {
+   "line": "s09-11",
+   "source": "2026년 3월 · CNews",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "올봄 라면값 인하",
+     "items": [
+      {
+       "text": "값 내린 라면도 있다",
+       "mark": "✓"
+      },
+      {
+       "text": "많이 사는 라면은 빠졌다",
+       "mark": "✕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s09-12",
+   "bg": "bg_cargo_ship_sea",
+   "source": "2026년 1월 · 이투데이",
+   "cards": [
+    {
+     "type": "big",
+     "text": "수출?",
+     "color": "cyan",
+     "sub": "여러분 말씀 셋"
+    }
+   ]
+  },
+  {
+   "line": "s09-13",
+   "source": "2026년 3월 · ZDNet Korea",
+   "cards": [
+    {
+     "type": "note",
+     "text": "해외 값까지\n걸려 있다"
+    }
+   ]
+  },
+  {
+   "line": "s09-14",
+   "bg": "bg_snack_bar",
+   "source": "2023년 7월 · 세계일보",
+   "cards": [
+    {
+     "type": "big",
+     "text": "분식집?",
+     "color": "white",
+     "sub": "여러분 말씀 넷"
+    }
+   ]
+  },
+  {
+   "line": "s09-15",
+   "source": "2023년 7월 · 세계일보",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_snackbar_cooking",
+     "label": "분식집 한 그릇",
+     "caption": "봉지값 말고도\n사람 손과 가겟세",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s10-01",
+   "bg": "bg_dark_clouds_city",
+   "topic": "남은 걱정",
+   "cards": [
+    {
+     "type": "big",
+     "text": "앞으로?",
+     "color": "cyan",
+     "sub": "걱정이 남는다"
+    }
+   ]
+  },
+  {
+   "line": "s10-02",
+   "source": "2026년 6월 · 뉴시스",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "1달러",
+     "value": "1,560",
+     "unit": "원 넘어",
+     "sub": "올여름 환율"
+    }
+   ]
+  },
+  {
+   "line": "s10-03",
+   "source": "2026년 2월 · IB토마토",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "wheat_grains",
+     "tag": "밀"
+    },
+    {
+     "type": "sticker",
+     "asset": "palm_fruit",
+     "tag": "기름"
+    }
+   ]
+  },
+  {
+   "line": "s10-04",
+   "source": "2026년 12월 · 뉴스1",
+   "cards": [
+    {
+     "type": "headline",
+     "outlet": "이달 초 물가 통계",
+     "title": "가공식품값, 1년 만에 가장 많이 올라",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "line": "s10-05",
+   "source": "2026년 7월 · ZDNet Korea",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "농심 라면값",
+     "left": {
+      "label": "컵라면",
+      "value": "올랐다",
+      "mark": "↑",
+      "asset": "cup_noodle_plain"
+     },
+     "right": {
+      "label": "봉지라면",
+      "value": "버티는 중",
+      "mark": "✓",
+      "asset": "ramen_bag_red"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s10-06",
+   "bg": "bg_family_kitchen_table",
+   "cards": [
+    {
+     "type": "note",
+     "text": "이게 왜\n우리 일이냐면"
+    }
+   ]
+  },
+  {
+   "line": "s10-07",
+   "source": "2025년 10월 · 서울신문",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "한 사람이 한 해 먹은 라면",
+     "value": "79",
+     "unit": "개쯤",
+     "sub": "재작년 기준"
+    }
+   ]
+  },
+  {
+   "line": "s10-08",
+   "source": "2025년 10월 · 서울신문",
+   "cards": [
+    {
+     "type": "big",
+     "text": "닷새",
+     "color": "yellow",
+     "sub": "에 한 번꼴"
+    }
+   ]
+  },
+  {
+   "line": "s10-09",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "몇십 원이라도\n[자주 내는 돈]"
+    }
+   ]
+  },
+  {
+   "line": "s10-10",
+   "cards": [
+    {
+     "type": "note",
+     "text": "라면값은\n우리가 못 정해"
+    }
+   ]
+  },
+  {
+   "line": "s10-11",
+   "bg": "bg_korean_kitchen_night",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "yellow_pot",
+     "tag": "우리 부엌에서"
+    }
+   ]
+  },
+  {
+   "line": "s11-01",
+   "bg": "bg_supermarket_aisle_wide",
+   "topic": "이번 주 해 볼 세 가지",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "이번 주 해 볼 세 가지",
+     "items": [
+      {
+       "text": "하나",
+       "mark": "?"
+      },
+      {
+       "text": "둘",
+       "mark": "?"
+      },
+      {
+       "text": "셋",
+       "mark": "?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-02",
+   "cards": [
+    {
+     "type": "big",
+     "text": "하나",
+     "color": "yellow",
+     "sub": "묶음으로 사고 나눠 보기"
+    }
+   ]
+  },
+  {
+   "line": "s11-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "receipt_ko",
+     "tag": "영수증 ÷ 봉지 수"
+    }
+   ]
+  },
+  {
+   "line": "s11-04",
+   "source": "2025년 3월 · 주간경향",
+   "cards": [
+    {
+     "type": "stat",
+     "label": "동네 가게 낱개",
+     "value": "1,000",
+     "unit": "원",
+     "sub": "신라면 한 봉지"
+    }
+   ]
+  },
+  {
+   "line": "s11-05",
+   "source": "2026년 3월 · 머니투데이",
+   "cards": [
+    {
+     "type": "bars",
+     "title": "신라면 한 봉지",
+     "unit": "원",
+     "items": [
+      {
+       "label": "동네 가게 낱개",
+       "value": 1000,
+       "display": "1,000원"
+      },
+      {
+       "label": "전국 묶음 평균",
+       "value": 914,
+       "display": "914원",
+       "highlight": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-06",
+   "source": "2025년 3월 · 주간경향",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "shopping_basket",
+     "tag": "어디서 사느냐"
+    },
+    {
+     "type": "note",
+     "text": "가게마다\n몇십 원 차이"
+    }
+   ]
+  },
+  {
+   "line": "s11-07",
+   "bg": "bg_grocery_shelf_hand",
+   "cards": [
+    {
+     "type": "big",
+     "text": "둘",
+     "color": "yellow",
+     "sub": "값 내린 라면 골라 보기"
+    }
+   ]
+  },
+  {
+   "line": "s11-08",
+   "source": "2026년 3월 · 매일경제",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "올봄 값 내린 라면",
+     "items": [
+      {
+       "text": "안성탕면",
+       "mark": "✓"
+      },
+      {
+       "text": "삼양라면",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s11-09",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ramen_bag_orange",
+     "tag": "입에 맞는다면"
+    },
+    {
+     "type": "note",
+     "text": "같은 돈으로\n더 넉넉히"
+    }
+   ]
+  },
+  {
+   "line": "s11-10",
+   "cards": [
+    {
+     "type": "big",
+     "text": "셋",
+     "color": "yellow",
+     "sub": "할인·덤 행사 노리기"
+    }
+   ]
+  },
+  {
+   "line": "s11-11",
+   "source": "2026년 7월 · 허프포스트코리아",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "sale_tag_ko",
+     "tag": "마트·편의점 행사"
+    }
+   ]
+  },
+  {
+   "line": "s11-12",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_supermarket_shopper",
+     "label": "진열대",
+     "caption": "'하나 더' 딱지\n챙기기",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s11-13",
+   "bg": "bg_smartphone_hands",
+   "source": "2026년 3월 · 머니투데이",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "smartphone",
+     "tag": "한국소비자원 '참가격'"
+    },
+    {
+     "type": "note",
+     "text": "가게별 라면값\n견줘 보기"
+    }
+   ]
+  },
+  {
+   "line": "s11-14",
+   "cards": [
+    {
+     "type": "note",
+     "text": "자녀분께\n부탁해 보세요"
+    }
+   ]
+  },
+  {
+   "line": "s11-15",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "쟁여 두실 땐",
+     "items": [
+      {
+       "text": "유통기한 안에 먹을 만큼",
+       "mark": "✓"
+      },
+      {
+       "text": "행사 때 사 두기",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s12-01",
+   "bg": "bg_city_bus_interior",
+   "topic": "할아버지의 냄비 뚜껑",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_han_smile",
+     "name": "한병철 할아버지 (가상)",
+     "tag": "다시, 할아버지 이야기"
+    }
+   ]
+  },
+  {
+   "line": "s12-02",
+   "cards": [
+    {
+     "type": "polaroid",
+     "asset": "polaroid_city_bus",
+     "caption": "버스 타고 마트로",
+     "tag": "주말 장보기"
+    }
+   ]
+  },
+  {
+   "line": "s12-03",
+   "bg": "bg_supermarket_checkout",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ramen_multipack",
+     "tag": "다섯 개 묶음"
+    },
+    {
+     "type": "sticker",
+     "asset": "receipt_ko",
+     "tag": "영수증 ÷ 다섯"
+    }
+   ]
+  },
+  {
+   "line": "s12-04",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "coins_10won",
+     "tag": "몇십 원"
+    },
+    {
+     "type": "note",
+     "text": "편의점 천 원보다\n싸네"
+    }
+   ]
+  },
+  {
+   "line": "s12-05",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ramen_bag_orange",
+     "tag": "안성탕면도 한 묶음"
+    }
+   ]
+  },
+  {
+   "line": "s12-06",
+   "cards": [
+    {
+     "type": "checklist",
+     "title": "할아버지의 장보기",
+     "items": [
+      {
+       "text": "한꺼번에 쟁이기",
+       "mark": "✕"
+      },
+      {
+       "text": "손주 일주일 먹을 만큼",
+       "mark": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "s12-07",
+   "cards": [
+    {
+     "type": "vs",
+     "title": "누구 몫?",
+     "left": {
+      "label": "손주들 몫",
+      "value": "신라면",
+      "asset": "ramen_bag_red"
+     },
+     "right": {
+      "label": "할아버지 밤참",
+      "value": "안성탕면",
+      "asset": "ramen_bag_orange"
+     }
+    }
+   ]
+  },
+  {
+   "line": "s12-08",
+   "bg": "bg_han_home_evening",
+   "cards": [
+    {
+     "type": "clip",
+     "asset": "clip_pot_boiling",
+     "label": "첫날 밤",
+     "caption": "노란 양은 냄비\n보글보글",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "line": "s12-09",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "scene_kids_ramen"
+    }
+   ]
+  },
+  {
+   "line": "s12-10",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_han_pot",
+     "name": "한병철 할아버지 (가상)",
+     "tag": "면을 저으며"
+    }
+   ]
+  },
+  {
+   "line": "s12-11",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "won_bill_1000",
+     "tag": "라면 천 원 중"
+    },
+    {
+     "type": "note",
+     "text": "밀가루는\n한 조각뿐"
+    }
+   ]
+  },
+  {
+   "line": "s12-12",
+   "source": "2025년 3월 · 주간경향",
+   "cards": [
+    {
+     "type": "big",
+     "text": "몇 원",
+     "color": "yellow",
+     "sub": "밀가루값이 내려도"
+    }
+   ]
+  },
+  {
+   "line": "s12-13",
+   "cards": [
+    {
+     "type": "focus",
+     "text": "[밀가루 한 조각]\n이 말 하나면"
+    }
+   ]
+  },
+  {
+   "line": "s12-14",
+   "bg": "bg_grocery_shelf_hand",
+   "cards": [
+    {
+     "type": "note",
+     "text": "무얼 살지는\n우리가 정한다"
+    }
+   ]
+  },
+  {
+   "line": "s12-15",
+   "bg": "bg_noodles_steam_closeup",
+   "cards": [
+    {
+     "type": "scene",
+     "asset": "scene_lid_grandkid"
+    }
+   ]
+  },
+  {
+   "line": "s12-16",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_han_smile",
+     "name": "한병철 할아버지 (가상)",
+     "tag": "후후 불어 먹어라"
+    },
+    {
+     "type": "note",
+     "text": "차고지에서\n먹던 그 맛"
+    }
+   ]
+  },
+  {
+   "line": "s13-01",
+   "bg": "bg_ramen_bowl_overhead",
+   "topic": "여러분의 선택은",
+   "cards": [
+    {
+     "type": "big",
+     "text": "질문",
+     "color": "cyan",
+     "sub": "마지막으로"
+    }
+   ]
+  },
+  {
+   "line": "s13-02",
+   "cards": [
+    {
+     "type": "note",
+     "text": "라면,\n어떻게 고르세요?"
+    }
+   ]
+  },
+  {
+   "line": "s13-03",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ramen_bag_red",
+     "tag": "A · 늘 먹던 그 라면"
+    }
+   ]
+  },
+  {
+   "line": "s13-04",
+   "cards": [
+    {
+     "type": "sticker",
+     "asset": "ramen_bag_orange",
+     "tag": "B · 값 내린 다른 라면"
+    }
+   ]
+  },
+  {
+   "line": "s13-05",
+   "cards": [
+    {
+     "type": "question",
+     "q": "라면, 여러분은 어떻게 고르세요?",
+     "a": "몇십 원 더 줘도 늘 먹던 그 라면",
+     "b": "값을 내린 다른 라면으로 바꿔 본다"
+    }
+   ]
+  },
+  {
+   "line": "s13-06",
+   "bg": "bg_city_night_bokeh",
+   "cards": [
+    {
+     "type": "note",
+     "text": "구독 · 좋아요\n부탁드려요"
+    }
+   ]
+  },
+  {
+   "line": "s13-07",
+   "cards": [
+    {
+     "type": "character",
+     "asset": "char_han_smile",
+     "name": "한병철 할아버지 (가상)",
+     "tag": "끝까지 고맙습니다"
+    }
+   ]
+  },
+  {
+   "line": "s13-08",
+   "cards": [
+    {
+     "type": "big",
+     "text": "다음에",
+     "color": "yellow",
+     "sub": "또 뵙겠습니다"
+    }
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "id": "bg_convenience_store_night",
+   "kind": "background",
+   "source": "draw",
+   "brief": "mặt tiền cửa hàng tiện lợi ban đêm, đèn sáng trắng hắt ra vỉa hè, xa; video nếu có; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "plain": true
+  },
+  {
+   "id": "bg_wheat_field_wind",
+   "kind": "background",
+   "source": "stock",
+   "brief": "cánh đồng lúa mì vàng lay trong gió (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "golden wheat field wind",
+   "plain": true
+  },
+  {
+   "id": "bg_noodle_factory_line",
+   "kind": "background",
+   "source": "stock",
+   "brief": "dây chuyền nhà máy mì ăn liền, những vắt mì xoăn chạy trên băng chuyền (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "instant noodle factory production line",
+   "plain": true
+  },
+  {
+   "id": "bg_winter_night_street",
+   "kind": "background",
+   "source": "stock",
+   "brief": "phố đêm mùa đông, hơi thở trắng, đèn đường ấm, tuyết nhẹ (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "winter night street snow lights",
+   "plain": true
+  },
+  {
+   "id": "bg_supermarket_noodle_aisle",
+   "kind": "background",
+   "source": "stock",
+   "brief": "lối đi siêu thị mờ, kệ hàng khô hai bên, không thấy rõ nhãn mác; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "supermarket aisle blurred shelves",
+   "plain": true
+  },
+  {
+   "id": "bg_government_building",
+   "kind": "background",
+   "source": "stock",
+   "brief": "tòa nhà cơ quan chính phủ hiện đại, cờ bay, trời xanh; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "government building exterior flags",
+   "plain": true
+  },
+  {
+   "id": "bg_ramen_bowl_table",
+   "kind": "background",
+   "source": "stock",
+   "brief": "tô mì nóng trên bàn gỗ, hơi bốc lên, ánh sáng ấm (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "bowl of hot noodles steam table",
+   "plain": true
+  },
+  {
+   "id": "bg_rain_window_city",
+   "kind": "background",
+   "source": "stock",
+   "brief": "mưa chảy trên cửa kính, phố mờ phía sau (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "rain on window city blurred",
+   "plain": true
+  },
+  {
+   "id": "bg_flour_mill_silos",
+   "kind": "background",
+   "source": "stock",
+   "brief": "nhà máy xay bột và silo ngũ cốc cao, trời chiều; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "flour mill grain silos",
+   "plain": true
+  },
+  {
+   "id": "bg_korean_apartments_dusk",
+   "kind": "background",
+   "source": "stock",
+   "brief": "khu chung cư cao tầng kiểu Hàn Quốc lúc chạng vạng, đèn cửa sổ sáng dần (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "korean apartment complex dusk",
+   "plain": true
+  },
+  {
+   "id": "bg_bus_depot_night",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bãi đỗ xe buýt thành phố ban đêm, hàng xe buýt nối đuôi dưới đèn; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "plain": true
+  },
+  {
+   "id": "bg_depot_memory_stove",
+   "kind": "background",
+   "source": "draw",
+   "brief": "ký ức thập niên 90 ở Incheon, Hàn Quốc: phòng nghỉ tài xế ở bãi xe buýt ban đêm mùa đông, bếp dầu (석유 곤로) với nồi nhôm vàng móp (양은 냄비) bốc hơi, vài tài xế mặc áo khoác ngồi quây từ phía sau, cửa sổ thấy xe buýt; tông sepia ấm; không chữ số"
+  },
+  {
+   "id": "bg_korean_kitchen_night",
+   "kind": "background",
+   "source": "stock",
+   "brief": "góc bếp gia đình buổi tối, đèn vàng ấm trên bếp, cửa sổ tối; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "home kitchen at night warm light",
+   "plain": true
+  },
+  {
+   "id": "bg_apartment_convenience_store",
+   "kind": "background",
+   "source": "draw",
+   "brief": "cửa hàng tiện lợi dưới chân chung cư ban đêm, nhìn từ bên ngoài qua kính, kệ hàng mờ; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "plain": true
+  },
+  {
+   "id": "bg_snowy_apartment",
+   "kind": "background",
+   "source": "stock",
+   "brief": "sân chung cư phủ tuyết ngày đông, trẻ em nhỏ xa xa từ phía sau (video tuyết rơi); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "snow falling apartment playground winter",
+   "plain": true
+  },
+  {
+   "id": "bg_won_note_table",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bàn bếp gỗ nhà Hàn Quốc nhìn từ trên: một tờ tiền giấy 천원 màu xanh lam (không vẽ chữ số), cây kéo, gói mì đỏ không logo bên cạnh; tông ấm; không chữ số"
+  },
+  {
+   "id": "bg_flour_bowl",
+   "kind": "background",
+   "source": "stock",
+   "brief": "bột mì trắng trong bát và rây bột, bụi bột bay (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "flour sifting bowl kitchen",
+   "plain": true
+  },
+  {
+   "id": "bg_dry_noodle_blocks",
+   "kind": "background",
+   "source": "stock",
+   "brief": "cận cảnh các vắt mì ăn liền khô xếp chồng, không bao bì; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "dry instant noodle blocks close up",
+   "plain": true
+  },
+  {
+   "id": "bg_flour_hands",
+   "kind": "background",
+   "source": "stock",
+   "brief": "đôi tay nhào bột trên mặt bàn rắc bột (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "hands kneading flour dough",
+   "plain": true
+  },
+  {
+   "id": "bg_han_living_room",
+   "kind": "background",
+   "source": "draw",
+   "brief": "phòng khách căn hộ nhỏ của ông 한병철 ở Incheon, Hàn Quốc, buổi tối: sofa cũ, bàn thấp, TV, rèm, đèn vàng ấm; không người; không chữ số"
+  },
+  {
+   "id": "bg_wheat_grains_closeup",
+   "kind": "background",
+   "source": "stock",
+   "brief": "cận cảnh hạt lúa mì đổ thành dòng (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "wheat grains pouring close up",
+   "plain": true
+  },
+  {
+   "id": "bg_palm_plantation",
+   "kind": "background",
+   "source": "stock",
+   "brief": "đồn điền cọ dầu, buồng quả cọ đỏ cam, ánh nắng (video drone nếu có); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "palm oil plantation aerial",
+   "plain": true
+  },
+  {
+   "id": "bg_seoul_financial_district",
+   "kind": "background",
+   "source": "stock",
+   "brief": "khu tài chính Seoul với các tòa nhà kính cao tầng, xe chạy (video timelapse); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "seoul business district skyline",
+   "plain": true
+  },
+  {
+   "id": "bg_grain_silos",
+   "kind": "background",
+   "source": "stock",
+   "brief": "dãy silo ngũ cốc ở cảng, băng tải hạt (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "grain silos port conveyor",
+   "plain": true
+  },
+  {
+   "id": "bg_store_shelves_blur",
+   "kind": "background",
+   "source": "draw",
+   "brief": "kệ hàng tạp hóa mờ ảo (bokeh), không đọc được nhãn; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "plain": true
+  },
+  {
+   "id": "bg_shopper_cart_aisle",
+   "kind": "background",
+   "source": "stock",
+   "brief": "người đẩy xe hàng giữa lối siêu thị, nhìn từ phía sau, mờ (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "shopper pushing cart supermarket from behind",
+   "plain": true
+  },
+  {
+   "id": "bg_office_ledger",
+   "kind": "background",
+   "source": "stock",
+   "brief": "bàn làm việc với sổ sách, máy tính tay, kính, ánh sáng chiều; không số đọc được; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "office desk calculator ledger",
+   "plain": true
+  },
+  {
+   "id": "bg_container_port",
+   "kind": "background",
+   "source": "stock",
+   "brief": "cảng container với cần cẩu bốc hàng, nhìn từ trên cao (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "container port cranes aerial",
+   "plain": true
+  },
+  {
+   "id": "bg_city_night_bokeh",
+   "kind": "background",
+   "source": "stock",
+   "brief": "đèn thành phố ban đêm nhòe bokeh (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "city lights night bokeh",
+   "plain": true
+  },
+  {
+   "id": "bg_supermarket_checkout",
+   "kind": "background",
+   "source": "stock",
+   "brief": "quầy thanh toán siêu thị, băng chuyền, mờ, người từ phía sau; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "supermarket checkout counter blurred",
+   "plain": true
+  },
+  {
+   "id": "bg_chinese_restaurant_kitchen",
+   "kind": "background",
+   "source": "stock",
+   "brief": "bếp quán ăn: đầu bếp kéo sợi mì, chảo lửa (video), người từ phía sau hoặc chỉ tay; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "noodle restaurant kitchen chef wok",
+   "plain": true
+  },
+  {
+   "id": "bg_tokyo_street",
+   "kind": "background",
+   "source": "stock",
+   "brief": "phố mua sắm Tokyo ban ngày, người đi bộ nhỏ xa (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "tokyo shopping street",
+   "plain": true
+  },
+  {
+   "id": "bg_escalator_up",
+   "kind": "background",
+   "source": "stock",
+   "brief": "thang cuốn đi lên trong nhà ga (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "escalator going up",
+   "plain": true
+  },
+  {
+   "id": "bg_summer_city_heat",
+   "kind": "background",
+   "source": "stock",
+   "brief": "phố mùa hè nắng gắt, ve sầu, hơi nóng bốc trên đường (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "plain": true
+  },
+  {
+   "id": "bg_senior_center",
+   "kind": "background",
+   "source": "draw",
+   "brief": "phòng 경로당 (nhà sinh hoạt người cao tuổi) Hàn Quốc: sàn ondol, đệm ngồi, TV treo tường, bình trà, vài cụ ngồi xem TV nhìn từ phía sau; tông ấm; không chữ số"
+  },
+  {
+   "id": "bg_ballot_box",
+   "kind": "background",
+   "source": "draw",
+   "brief": "thùng phiếu và lá phiếu được bỏ vào, phòng bầu cử (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "plain": true
+  },
+  {
+   "id": "bg_flour_sacks_warehouse",
+   "kind": "background",
+   "source": "stock",
+   "brief": "kho chứa bao bột mì xếp chồng, xe nâng (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "flour sacks warehouse stacked",
+   "plain": true
+  },
+  {
+   "id": "bg_courthouse",
+   "kind": "background",
+   "source": "stock",
+   "brief": "tòa nhà tòa án cột đá, trời xám; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "courthouse building exterior",
+   "plain": true
+  },
+  {
+   "id": "bg_cargo_ship_sea",
+   "kind": "background",
+   "source": "stock",
+   "brief": "tàu chở hàng lớn trên biển (video drone); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "cargo ship sea aerial",
+   "plain": true
+  },
+  {
+   "id": "bg_snack_bar",
+   "kind": "background",
+   "source": "stock",
+   "brief": "quán ăn nhỏ bình dân, quầy bếp, nồi nước sôi, không thực đơn giá đọc được; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "small noodle shop interior",
+   "plain": true
+  },
+  {
+   "id": "bg_dark_clouds_city",
+   "kind": "background",
+   "source": "stock",
+   "brief": "mây đen kéo qua thành phố (video timelapse); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "dark storm clouds over city timelapse",
+   "plain": true
+  },
+  {
+   "id": "bg_family_kitchen_table",
+   "kind": "background",
+   "source": "stock",
+   "brief": "bàn ăn gia đình buổi tối, bát đũa, người chỉ thấy tay; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "family dinner table hands",
+   "plain": true
+  },
+  {
+   "id": "bg_supermarket_aisle_wide",
+   "kind": "background",
+   "source": "stock",
+   "brief": "lối đi siêu thị rộng, sáng, mờ (video đi chậm qua); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "supermarket aisle walking pov",
+   "plain": true
+  },
+  {
+   "id": "bg_grocery_shelf_hand",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bàn tay lấy một món hàng khỏi kệ, kệ mờ (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "plain": true
+  },
+  {
+   "id": "bg_smartphone_hands",
+   "kind": "background",
+   "source": "draw",
+   "brief": "đôi tay người lớn tuổi cầm điện thoại thông minh, màn hình không đọc được; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "plain": true
+  },
+  {
+   "id": "bg_city_bus_interior",
+   "kind": "background",
+   "source": "stock",
+   "brief": "bên trong xe buýt thành phố ban ngày, cửa sổ phố trôi qua (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "city bus interior window view",
+   "plain": true
+  },
+  {
+   "id": "bg_han_home_evening",
+   "kind": "background",
+   "source": "draw",
+   "brief": "bếp nhỏ nhà ông 한병철 ở Incheon, Hàn Quốc, tối mùa đông: bếp gas với nồi nhôm vàng (양은 냄비) bốc hơi, cửa sổ tuyết, đèn ấm; không người; không chữ số"
+  },
+  {
+   "id": "bg_noodles_steam_closeup",
+   "kind": "background",
+   "source": "stock",
+   "brief": "cận cảnh sợi mì được gắp lên từ nồi, hơi nóng bốc (video); không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "noodles lifted chopsticks steam close up",
+   "plain": true
+  },
+  {
+   "id": "bg_ramen_bowl_overhead",
+   "kind": "background",
+   "source": "stock",
+   "brief": "tô mì cay nhìn từ trên xuống, trứng, hành lá, không bao bì; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "spicy ramen bowl overhead egg",
+   "plain": true
+  },
+  {
+   "id": "clip_noodle_block_hands",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "video <6 s: đôi tay cầm và bóp nhẹ vắt mì ăn liền khô, sợi xoăn, không bao bì; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu; người chỉ nhỏ, từ phía sau hoặc chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "clip_ramen_pot_steam",
+   "kind": "clip",
+   "source": "stock",
+   "query": "instant noodles boiling pot steam",
+   "brief": "video <6 s: nồi mì đang sôi, hơi bốc nghi ngút trong đêm lạnh; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu; người chỉ nhỏ, từ phía sau hoặc chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "clip_wheat_harvest",
+   "kind": "clip",
+   "source": "stock",
+   "query": "combine harvester wheat field",
+   "brief": "video <6 s: máy gặt đập liên hợp gặt lúa mì; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu; người chỉ nhỏ, từ phía sau hoặc chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "clip_city_bus_night",
+   "kind": "clip",
+   "source": "stock",
+   "query": "city bus driving at night",
+   "brief": "video <6 s: xe buýt thành phố chạy trên đường ban đêm, đèn sáng; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu; người chỉ nhỏ, từ phía sau hoặc chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "clip_noodles_into_pot",
+   "kind": "clip",
+   "source": "stock",
+   "query": "dropping noodles into boiling water",
+   "brief": "video <6 s: thả vắt mì vào nồi nước sôi; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu; người chỉ nhỏ, từ phía sau hoặc chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "polaroid_egg_ramen",
+   "kind": "polaroid",
+   "source": "stock",
+   "brief": "nồi mì có quả trứng vừa đập và hành lá thái, cận cảnh; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "ramen egg green onion pot close up",
+   "plain": true
+  },
+  {
+   "id": "clip_trucks_highway",
+   "kind": "clip",
+   "source": "stock",
+   "query": "trucks on highway",
+   "brief": "video <6 s: xe tải chạy trên đường cao tốc; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu; người chỉ nhỏ, từ phía sau hoặc chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "clip_noodle_frying",
+   "kind": "clip",
+   "source": "stock",
+   "query": "instant noodles frying in oil factory",
+   "brief": "video <6 s: vắt mì được chiên trong dầu ở nhà máy; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu; người chỉ nhỏ, từ phía sau hoặc chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "clip_cargo_ship",
+   "kind": "clip",
+   "source": "stock",
+   "query": "cargo ship sailing ocean",
+   "brief": "video <6 s: tàu hàng rẽ sóng giữa biển; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu; người chỉ nhỏ, từ phía sau hoặc chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "clip_jjajangmyeon",
+   "kind": "clip",
+   "source": "stock",
+   "query": "black bean noodles jjajangmyeon mixing",
+   "brief": "video <6 s: trộn bát mì tương đen 짜장면 bằng đũa; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu; người chỉ nhỏ, từ phía sau hoặc chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "clip_port_containers",
+   "kind": "clip",
+   "source": "stock",
+   "query": "container ship loading cranes",
+   "brief": "video <6 s: cần cẩu bốc container lên tàu; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu; người chỉ nhỏ, từ phía sau hoặc chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "clip_cup_noodle_pour",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "video <6 s: rót nước sôi vào cốc mì, cốc trơn không nhãn; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu; người chỉ nhỏ, từ phía sau hoặc chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "clip_snackbar_cooking",
+   "kind": "clip",
+   "source": "stock",
+   "query": "cook making noodles small restaurant kitchen",
+   "brief": "video <6 s: đầu bếp quán nhỏ nấu mì, chỉ thấy tay và nồi; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu; người chỉ nhỏ, từ phía sau hoặc chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "clip_supermarket_shopper",
+   "kind": "clip",
+   "source": "stock",
+   "query": "woman shopping supermarket aisle",
+   "brief": "video <6 s: người đi chợ siêu thị nhìn kệ, từ phía sau; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu; người chỉ nhỏ, từ phía sau hoặc chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "polaroid_city_bus",
+   "kind": "polaroid",
+   "source": "stock",
+   "brief": "xe buýt thành phố chạy trên phố ban ngày, nhìn ngang, không số tuyến đọc rõ; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "city bus street daytime",
+   "plain": true
+  },
+  {
+   "id": "clip_pot_boiling",
+   "kind": "clip",
+   "source": "stock",
+   "query": "water boiling in pot close up",
+   "brief": "video <6 s: nước sôi sủi bọt trong nồi nhôm; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu; người chỉ nhỏ, từ phía sau hoặc chỉ thấy tay",
+   "plain": true
+  },
+  {
+   "id": "flour_sack",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "bao bột mì vải/giấy trơn, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "flour sack isolated",
+   "plain": true
+  },
+  {
+   "id": "polaroid_flour_bowl",
+   "kind": "polaroid",
+   "source": "stock",
+   "brief": "bát bột mì trắng và nắm lúa mì trên bàn gỗ; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "flour bowl wheat ears table",
+   "plain": true
+  },
+  {
+   "id": "microphone_press",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "cụm micro họp báo trên bục, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "plain": true
+  },
+  {
+   "id": "hourglass",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "đồng hồ cát, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "hourglass isolated",
+   "plain": true
+  },
+  {
+   "id": "polaroid_incheon_city",
+   "kind": "polaroid",
+   "source": "stock",
+   "brief": "toàn cảnh thành phố Incheon Hàn Quốc / cầu Incheon, trời chiều; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "incheon city skyline bridge",
+   "plain": true
+  },
+  {
+   "id": "alarm_clock",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "đồng hồ báo thức cổ, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "vintage alarm clock isolated",
+   "plain": true
+  },
+  {
+   "id": "polaroid_steering_wheel",
+   "kind": "polaroid",
+   "source": "stock",
+   "brief": "đôi tay đeo găng nắm vô lăng xe buýt ngày đông, chỉ thấy tay; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "bus driver hands steering wheel",
+   "plain": true
+  },
+  {
+   "id": "kerosene_stove",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "bếp dầu kiểu cũ, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "plain": true
+  },
+  {
+   "id": "yellow_pot",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "nồi nhôm vàng có nắp (양은 냄비), ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "yellow aluminum pot lid isolated",
+   "plain": true
+  },
+  {
+   "id": "foggy_glasses",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "cặp kính bị hơi nước phủ mờ, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "plain": true
+  },
+  {
+   "id": "polaroid_spicy_broth",
+   "kind": "polaroid",
+   "source": "stock",
+   "brief": "cận cảnh nước dùng mì cay đỏ sóng sánh trong nồi; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "spicy noodle soup broth close up",
+   "plain": true
+  },
+  {
+   "id": "ramen_bowl",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "bát mì nóng trơn, không bao bì, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "bowl of noodle soup isolated",
+   "plain": true
+  },
+  {
+   "id": "slippers",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "đôi dép lê trong nhà, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "house slippers isolated",
+   "plain": true
+  },
+  {
+   "id": "wallet",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "ví da cũ mở, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "old leather wallet isolated",
+   "plain": true
+  },
+  {
+   "id": "polaroid_kids_snow",
+   "kind": "polaroid",
+   "source": "stock",
+   "brief": "hai đứa trẻ chơi tuyết, nhìn từ phía sau; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "two kids playing snow from behind",
+   "plain": true
+  },
+  {
+   "id": "scissors",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "cây kéo, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "scissors isolated",
+   "plain": true
+  },
+  {
+   "id": "plastic_film",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "cuộn màng nhựa đóng gói, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "plastic packaging film roll",
+   "plain": true
+  },
+  {
+   "id": "delivery_truck",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "xe tải giao hàng, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "delivery truck isolated",
+   "plain": true
+  },
+  {
+   "id": "palm_fruit",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "buồng quả cọ dầu đỏ cam, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "oil palm fruit bunch isolated",
+   "plain": true
+  },
+  {
+   "id": "wheat_grains",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "nắm hạt lúa mì và bông lúa, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "wheat grains ears isolated",
+   "plain": true
+  },
+  {
+   "id": "old_phone",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "điện thoại bàn có dây, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "landline telephone isolated",
+   "plain": true
+  },
+  {
+   "id": "jjajang_bowl",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "bát mì tương đen 짜장면, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "jjajangmyeon black bean noodles bowl",
+   "plain": true
+  },
+  {
+   "id": "coin_purse",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "ví đựng tiền xu rỗng, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "empty coin purse isolated",
+   "plain": true
+  },
+  {
+   "id": "globe",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "quả địa cầu, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "globe isolated",
+   "plain": true
+  },
+  {
+   "id": "ballot_box",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thùng phiếu trong suốt, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu"
+  },
+  {
+   "id": "gavel",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "búa gỗ của thẩm phán, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "judge gavel isolated",
+   "plain": true
+  },
+  {
+   "id": "document_folder",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "tập hồ sơ giấy tờ, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "document folder papers isolated",
+   "plain": true
+  },
+  {
+   "id": "shopping_basket",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "giỏ mua hàng siêu thị trống, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "empty shopping basket isolated",
+   "plain": true
+  },
+  {
+   "id": "smartphone",
+   "kind": "sticker",
+   "source": "stock",
+   "brief": "điện thoại thông minh màn hình trống, ảnh cắt nền; không bảng giá, không nhãn hay con số đọc được, không logo hay bao bì thương hiệu",
+   "query": "smartphone blank screen isolated",
+   "plain": true
+  },
+  {
+   "id": "ramen_bag_red",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "gói mì ăn liền đỏ kiểu Hàn Quốc (gợi Shin nhưng KHÔNG logo, không chữ thương hiệu), có hình tô mì, mặt gói căng, viền bóng"
+  },
+  {
+   "id": "ramen_bag_orange",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "gói mì ăn liền màu cam-vàng kiểu Hàn (đại diện món đã giảm giá), không logo, không chữ thương hiệu"
+  },
+  {
+   "id": "ramen_multipack",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "lốc 5 gói mì đỏ bọc màng nhựa trong, kiểu Hàn, không logo, không chữ số"
+  },
+  {
+   "id": "cup_noodle_plain",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "cốc mì ăn liền giấy màu đỏ-trắng, nắp bóc hé, không logo, không chữ số"
+  },
+  {
+   "id": "ramen_back_label",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "mặt sau gói mì đỏ Hàn Quốc: bảng 원재료명 chữ Hàn nhỏ li ti ghi 소맥분, 팜유, 전분… (không chữ số)"
+  },
+  {
+   "id": "ramen_box",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thùng carton đựng mì gói, nắp mở thấy các gói đỏ, không logo, không chữ số"
+  },
+  {
+   "id": "ramen_five_packs",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "năm gói mì Hàn xếp quạt, năm màu khác nhau (đỏ, đen, cam, xanh, vàng), không logo, không chữ thương hiệu"
+  },
+  {
+   "id": "soup_packet",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "gói súp bột đỏ nhỏ xé góc, bột ớt rơi ra, chữ Hàn '스프', không logo"
+  },
+  {
+   "id": "speech_bubbles_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "ba bong bóng thoại chồng nhau, chữ Hàn ngắn '라면값?', '그대로네', '왜?'"
+  },
+  {
+   "id": "comment_bubbles",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "các bong bóng bình luận kiểu web Hàn, chữ '겨우 그거냐', '에이~', không chữ số, không tên người"
+  },
+  {
+   "id": "price_arrow_up",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "mũi tên đỏ lớn chỉ lên kèm ký hiệu ₩, không chữ số"
+  },
+  {
+   "id": "price_arrow_down",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "mũi tên xanh lớn chỉ xuống kèm ký hiệu ₩, không chữ số"
+  },
+  {
+   "id": "won_bill_1000",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tờ tiền giấy 1000 won Hàn Quốc màu xanh lam cách điệu, KHÔNG vẽ chữ số, chỉ chữ '원'"
+  },
+  {
+   "id": "coins_100won",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hai đồng xu bạc kiểu 100 won Hàn, hình hoa văn, KHÔNG chữ số"
+  },
+  {
+   "id": "coins_10won",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "hai đồng xu đồng nhỏ kiểu 10 won Hàn, hình tháp, KHÔNG chữ số"
+  },
+  {
+   "id": "contract_paper",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tờ hợp đồng chữ Hàn '구매 계약서', con dấu đỏ, không chữ số"
+  },
+  {
+   "id": "sale_tag_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "thẻ khuyến mãi siêu thị Hàn màu vàng-đỏ, chữ '하나 더!' và '할인', không chữ số"
+  },
+  {
+   "id": "receipt_ko",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "tờ hóa đơn siêu thị Hàn '영수증', các dòng kẻ mờ, không chữ số"
+  },
+  {
+   "id": "one_way_sign",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "biển báo một chiều mũi tên chỉ lên, chữ Hàn '오르막만', ý tưởng giá chỉ tăng"
+  },
+  {
+   "id": "apology_bow",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "ba bóng người mặc vest cúi đầu xin lỗi trước bàn họp báo, không mặt, không chữ số"
+  },
+  {
+   "id": "flag_japan",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "lá cờ Nhật Bản phấp phới"
+  },
+  {
+   "id": "flag_korea",
+   "kind": "sticker",
+   "source": "draw",
+   "brief": "lá cờ Hàn Quốc (태극기) phấp phới"
+  },
+  {
+   "id": "scene_han_depot_lid",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "Ông 한병철 thời trẻ (tóc đen, áo khoác tài xế xanh than) cùng hai đồng nghiệp ngồi quanh bếp dầu ở bãi xe buýt Incheon đêm đông, ăn mì bằng nắp nồi nhôm vàng, hơi nóng, kính mờ"
+  },
+  {
+   "id": "scene_five_pieces",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "tờ tiền giấy won xanh lam bị cắt làm năm mảnh nhãn chữ Hàn: '밀가루' (mảnh tô vàng nổi bật), '기름', '포장', '광고·물류', '스프'; bốn mảnh kia có mũi tên đi hướng riêng; không chữ số"
+  },
+  {
+   "id": "scene_senior_center_tv",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "Trong 경로당: ông 한병철 (xem look) và mấy cụ ngồi bệt xem TV tin tức, màn hình TV có hình gói mì đỏ và mũi tên xuống, không chữ số"
+  },
+  {
+   "id": "scene_kids_ramen",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "Ông 한병철 (xem look) đứng bếp khuấy nồi nhôm vàng, hai đứa cháu (trai 9 tuổi, gái 7 tuổi) chạy ùa tới hít mùi, bếp ấm, tối mùa đông"
+  },
+  {
+   "id": "scene_lid_grandkid",
+   "kind": "scene",
+   "source": "draw",
+   "brief": "Ông 한병철 (xem look) gắp mì vào nắp nồi nhôm vàng đưa cho đứa cháu, cháu thổi phù phù, hơi bốc, ánh đèn vàng"
+  },
+  {
+   "id": "char_han_pot",
+   "kind": "character",
+   "source": "draw",
+   "brief": "ông 한병철 68 tuổi (xem characters.look): tóc muối tiêu cắt ngắn, kính gọng kim loại, áo khoác bông xanh than, khăn len xám; đứng, hai tay cầm cái nồi nhôm vàng móp có nắp, mặt hiền hoài niệm"
+  },
+  {
+   "id": "char_han_puzzled",
+   "kind": "character",
+   "source": "draw",
+   "brief": "ông 한병철 68 tuổi (xem characters.look): tóc muối tiêu cắt ngắn, kính gọng kim loại, áo khoác bông xanh than, khăn len xám; đứng, tay cầm gói mì đỏ không logo, tay kia gãi đầu, lông mày nhíu, mặt khó hiểu"
+  },
+  {
+   "id": "char_han_magnifier",
+   "kind": "character",
+   "source": "draw",
+   "brief": "ông 한병철 68 tuổi (xem characters.look): tóc muối tiêu cắt ngắn, kính gọng kim loại, áo khoác bông xanh than, khăn len xám; hơi cúi, một tay cầm kính lúp soi mặt sau gói mì đỏ, mặt chăm chú"
+  },
+  {
+   "id": "char_han_smile",
+   "kind": "character",
+   "source": "draw",
+   "brief": "ông 한병철 68 tuổi (xem characters.look): tóc muối tiêu cắt ngắn, kính gọng kim loại, áo khoác bông xanh than, khăn len xám; đứng, cười hiền mắt híp, một tay giơ lên vẫy, vui vẻ"
+  },
+  {
+   "id": "thumb_ramen_pot",
+   "kind": "thumb",
+   "source": "stock",
+   "size": "1280x720",
+   "query": "instant ramen noodles boiling yellow aluminum pot",
+   "brief": "Ảnh thật khổ ngang >= 1280 px: một vắt mì gói xoăn đang sôi trong cái nồi nhôm vàng (양은 냄비) kiểu Hàn, nước dùng đỏ, hơi nóng bốc lên, chụp cận, sắc nét, đặt ở nửa dưới hoặc một bên khung hình; ánh sáng ấm; không chữ, không bao bì có logo hay nhãn hiệu, không mặt người nhận ra được; phần trên khung thoáng để đặt chữ",
+   "plain": true
+  }
+ ]
+}

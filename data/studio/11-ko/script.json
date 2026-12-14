@@ -1,0 +1,1737 @@
+{
+ "format": "single",
+ "coined_term": "공장 과일",
+ "characters": [
+  {
+   "id": "jeonghui",
+   "name": "서정희 할머니",
+   "fictional": true,
+   "age": 66,
+   "look": "đồ vẽ: bà Hàn 66 tuổi ở Chuncheon (Gangwon), cựu hộ lý bệnh viện; tóc ngắn đen pha bạc kẹp gọn sau tai, gương mặt hiền, đeo kính gọng tròn màu đồi mồi, áo khoác dạ màu xanh lam nhạt, áo len cổ tròn màu kem, khăn lụa màu hồng đất; tay xách túi vải có một nải chuối vàng còn hơi xanh ở cuống"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s01",
+   "kind": "hook",
+   "chapter": "사과보다 싼 바나나",
+   "lines": [
+    {
+     "id": "s01-01",
+     "text": "마트 과일 코너, 사과 한 알 값이면 바나나가 800g쯤 손에 들립니다.",
+     "tts": "마트 과일 코너, 사과 한 알 값이면 바나나가 팔백 그램쯤 손에 들립니다.",
+     "vi": "Ở quầy trái cây siêu thị, tiền một quả táo cầm được khoảng 800g chuối.",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s01-02",
+     "text": "노란 송이는 묵직하고, 달큰한 냄새가 코끝에 닿죠.",
+     "vi": "Nải chuối vàng nặng tay, mùi ngọt thoảng tới mũi.",
+     "facts": []
+    },
+    {
+     "id": "s01-03",
+     "text": "사과 앞에서 망설이다 바나나부터 담으신 적, 있으시죠?",
+     "vi": "Hẳn các bạn cũng từng đứng phân vân trước táo rồi bỏ chuối vào giỏ trước.",
+     "facts": []
+    },
+    {
+     "id": "s01-04",
+     "text": "한데 가만 생각해 보면 이상합니다.",
+     "vi": "Nhưng nghĩ kỹ lại thì thấy lạ.",
+     "facts": []
+    },
+    {
+     "id": "s01-05",
+     "text": "사과는 우리 땅에서 나고, 바나나는 먼 바다를 건너오거든요.",
+     "vi": "Táo mọc trên đất mình, còn chuối phải vượt biển xa mới tới.",
+     "facts": []
+    },
+    {
+     "id": "s01-06",
+     "text": "멀리서 오는 과일이, 대체 왜 우리 사과보다 쌀까요?",
+     "vi": "Trái cây từ xa tới, rốt cuộc vì sao lại rẻ hơn táo của mình?",
+     "facts": []
+    },
+    {
+     "id": "s01-07",
+     "text": "장터에서 이런 말씀, 자주 들으셨을 겁니다.",
+     "vi": "Ở chợ chắc các bạn hay nghe câu này.",
+     "facts": []
+    },
+    {
+     "id": "s01-08",
+     "text": "\"사과는 너무 비싸서, 차라리 바나나 사요.\"",
+     "vi": "\"Táo đắt quá, thà mua chuối còn hơn.\"",
+     "facts": []
+    },
+    {
+     "id": "s01-09",
+     "text": "흔히들 '거기는 품삯이 싸니까' 하고 넘어가시죠.",
+     "vi": "Người ta thường gạt đi: 'Bên đó tiền công rẻ mà'.",
+     "facts": []
+    },
+    {
+     "id": "s01-10",
+     "text": "틀린 말은 아닙니다. 다만 절반만 맞습니다.",
+     "vi": "Không sai. Nhưng chỉ đúng một nửa.",
+     "facts": []
+    },
+    {
+     "id": "s01-11",
+     "text": "남은 절반은 바나나가 자라고, 배를 타고, 나라 문을 넘는 방식에 숨어 있어요.",
+     "vi": "Nửa còn lại nằm ở cách chuối mọc, lên tàu và qua cửa khẩu quốc gia.",
+     "facts": []
+    },
+    {
+     "id": "s01-12",
+     "text": "1977년엔 바나나 한 개가 자장면 한 그릇보다 비쌌습니다.",
+     "tts": "천구백칠십칠 년엔 바나나 한 개가 자장면 한 그릇보다 비쌌습니다.",
+     "vi": "Năm 1977, một quả chuối còn đắt hơn một bát mì tương đen.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s01-13",
+     "text": "어릴 적 병문안 보따리에 바나나 한 송이가 들어 있으면,",
+     "vi": "Hồi nhỏ, trong túi quà đi thăm người ốm mà có một nải chuối,",
+     "facts": []
+    },
+    {
+     "id": "s01-14",
+     "text": "그게 최고의 선물이었죠.",
+     "vi": "thì đó là món quà quý nhất.",
+     "facts": []
+    },
+    {
+     "id": "s01-15",
+     "text": "오늘은 바나나가 1년 내내 쏟아져 나오는 까닭,",
+     "tts": "오늘은 바나나가 일 년 내내 쏟아져 나오는 까닭,",
+     "vi": "Hôm nay ta sẽ xem vì sao chuối tuôn ra quanh năm,",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s01-16",
+     "text": "사과는 외국에서 생으로 한 알도 못 들여오는 사정,",
+     "vi": "chuyện táo tươi thì không nhập nổi một quả nào từ nước ngoài,",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s01-17",
+     "text": "그리고 '바나나가 일본보다 비싸다'는 말의 속사정까지 짚어보겠습니다.",
+     "vi": "và cả chuyện thật đằng sau câu 'chuối Hàn đắt hơn Nhật'.",
+     "facts": []
+    },
+    {
+     "id": "s01-18",
+     "text": "끝에선 댁 장바구니로 해 보실 셈법도 알려 드릴게요.",
+     "vi": "Cuối video có một phép tính bạn làm ngay với giỏ đi chợ của mình.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "context",
+   "chapter": "사과 주고 바나나 받던 시절",
+   "lines": [
+    {
+     "id": "s02-01",
+     "text": "시계를 한국전쟁 무렵으로 돌려 보겠습니다.",
+     "vi": "Hãy quay đồng hồ về thời Chiến tranh Triều Tiên.",
+     "facts": []
+    },
+    {
+     "id": "s02-02",
+     "text": "1952년 여름 신문에 이런 기사가 실렸어요.",
+     "tts": "천구백오십이 년 여름 신문에 이런 기사가 실렸어요.",
+     "vi": "Báo mùa hè năm 1952 có bài thế này.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s02-03",
+     "text": "나라에서 우리 사과를 내다 팔고, 그 대신 바나나를 들여왔다는 겁니다.",
+     "vi": "Nhà nước bán táo của ta ra nước ngoài, đổi lại nhập chuối về.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s02-04",
+     "text": "사과를 주고 바나나를 받던 시절이 있었던 거죠.",
+     "vi": "Đã có thời ta đưa táo để nhận chuối.",
+     "facts": []
+    },
+    {
+     "id": "s02-05",
+     "text": "그 뒤로도 바나나는 오랫동안 귀한 손님이었습니다.",
+     "vi": "Sau đó chuối vẫn là 'khách quý' rất lâu.",
+     "facts": []
+    },
+    {
+     "id": "s02-06",
+     "text": "1977년 봄, 신문에 실린 바나나값을 보면요,",
+     "tts": "천구백칠십칠 년 봄, 신문에 실린 바나나값을 보면요,",
+     "vi": "Xem giá chuối in trên báo mùa xuân năm 1977 thì,",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s02-07",
+     "text": "바나나 한 송이 값이면 자장면을 스물일곱 그릇 넘게 먹었습니다.",
+     "vi": "Tiền một nải chuối ăn được hơn 27 bát mì tương đen.",
+     "facts": [
+      "f11",
+      "f12",
+      "f14"
+     ]
+    },
+    {
+     "id": "s02-08",
+     "text": "지금은 거꾸로죠. 서울 자장면 한 그릇 값이면 바나나를 두 킬로그램 넘게 삽니다.",
+     "vi": "Giờ thì ngược lại: tiền một bát mì tương đen ở Seoul mua được hơn hai ký chuối.",
+     "facts": [
+      "f15",
+      "f16"
+     ]
+    },
+    {
+     "id": "s02-09",
+     "text": "80년대까지도 바나나는 값비싼 고급 과일이었습니다.",
+     "tts": "팔십 년대까지도 바나나는 값비싼 고급 과일이었습니다.",
+     "vi": "Đến thập niên 80, chuối vẫn là trái cây cao cấp đắt tiền.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s02-10",
+     "text": "그 무렵엔 제주에서 바나나 농사도 지었어요.",
+     "vi": "Thời đó Jeju cũng trồng chuối.",
+     "facts": []
+    },
+    {
+     "id": "s02-11",
+     "text": "1989년 제주의 바나나 농가는 1,608가구에 이르렀습니다.",
+     "tts": "천구백팔십구 년 제주의 바나나 농가는 천육백팔 가구에 이르렀습니다.",
+     "vi": "Năm 1989, Jeju có tới 1.608 hộ trồng chuối.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s02-12",
+     "text": "'세 상자만 팔면 자식 대학 등록금이 나온다'는 말까지 돌았대요.",
+     "vi": "Còn có câu truyền miệng: 'bán ba thùng chuối là đủ học phí đại học cho con'.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s02-13",
+     "text": "그러다 1991년, 바나나가 수입 금지 품목에서 빠집니다.",
+     "tts": "그러다 천구백구십일 년, 바나나가 수입 금지 품목에서 빠집니다.",
+     "vi": "Rồi năm 1991, chuối ra khỏi danh mục cấm nhập khẩu.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s02-14",
+     "text": "수입 바나나가 밀려들면서 값은 몇 해 사이 크게 내려앉았죠.",
+     "vi": "Chuối nhập tràn vào, giá sụt mạnh trong vài năm.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s02-15",
+     "text": "제주 바나나 농가는 1996년, 관광용 두 곳만 남았습니다.",
+     "tts": "제주 바나나 농가는 천구백구십육 년, 관광용 두 곳만 남았습니다.",
+     "vi": "Đến 1996, Jeju chỉ còn hai hộ trồng chuối để phục vụ khách tham quan.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s02-16",
+     "text": "많은 농가가 밭을 감귤과 한라봉으로 바꿨어요.",
+     "vi": "Nhiều hộ chuyển vườn sang quýt và hallabong.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s02-17",
+     "text": "아무도 잘못하지 않았는데, 한 시대가 그렇게 저물었습니다.",
+     "vi": "Không ai làm sai cả, vậy mà một thời đã khép lại như thế.",
+     "facts": []
+    },
+    {
+     "id": "s02-18",
+     "text": "그리고 요 몇 해, 바나나는 우리가 가장 많이 들여오는 과일입니다.",
+     "vi": "Và mấy năm gần đây, chuối là loại trái cây nước ta nhập nhiều nhất.",
+     "facts": [
+      "f28",
+      "f29"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "character",
+   "chapter": "정희 할머니의 바나나",
+   "lines": [
+    {
+     "id": "s03-01",
+     "text": "여기서 한 분을 모셔 볼게요.",
+     "vi": "Xin giới thiệu một người.",
+     "facts": []
+    },
+    {
+     "id": "s03-02",
+     "text": "춘천에 사는 서정희 할머니, 올해 예순여섯입니다.",
+     "vi": "Bà Seo Jeong-hui sống ở Chuncheon, năm nay sáu mươi sáu tuổi.",
+     "facts": []
+    },
+    {
+     "id": "s03-03",
+     "text": "여러 사례를 모아 만든 가상의 인물이에요.",
+     "vi": "Đây là nhân vật hư cấu, ghép từ nhiều trường hợp.",
+     "facts": []
+    },
+    {
+     "id": "s03-04",
+     "text": "할머니는 서른 해 넘게 병원에서 간호조무사로 일하셨습니다.",
+     "vi": "Bà làm hộ lý ở bệnh viện hơn ba mươi năm.",
+     "facts": []
+    },
+    {
+     "id": "s03-05",
+     "text": "그 시절 바나나는 시장에서도 아무나 못 사는 과일이었습니다.",
+     "vi": "Thời ấy chuối là thứ quả ở chợ không phải ai cũng mua nổi.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s03-06",
+     "text": "열 살 무렵, 할머니는 홍역을 크게 앓아 누웠어요.",
+     "vi": "Khoảng 10 tuổi, bà bị sởi nặng, nằm liệt.",
+     "facts": []
+    },
+    {
+     "id": "s03-07",
+     "text": "열이 펄펄 끓던 어느 저녁,",
+     "vi": "Một buổi tối sốt hầm hập,",
+     "facts": []
+    },
+    {
+     "id": "s03-08",
+     "text": "일 마치고 온 아버지가 신문지에 싼 걸 내미십니다.",
+     "vi": "Bố đi làm về, chìa ra một thứ gói trong giấy báo.",
+     "facts": []
+    },
+    {
+     "id": "s03-09",
+     "text": "바나나, 딱 한 개였어요.",
+     "vi": "Một quả chuối, đúng một quả.",
+     "facts": []
+    },
+    {
+     "id": "s03-10",
+     "text": "노란 껍질에 까만 점이 송송 박힌, 손바닥만 한 바나나.",
+     "vi": "Quả chuối to bằng bàn tay, vỏ vàng lấm tấm chấm đen.",
+     "facts": []
+    },
+    {
+     "id": "s03-11",
+     "text": "껍질을 벗기자 방 안 가득 달큰한 냄새가 퍼집니다.",
+     "vi": "Vừa bóc vỏ, mùi ngọt lan khắp phòng.",
+     "facts": []
+    },
+    {
+     "id": "s03-12",
+     "text": "할머니는 반만 먹고, 나머지 반은 남동생 손에 쥐여 줬어요.",
+     "vi": "Bà ăn một nửa, nửa còn lại dúi vào tay em trai.",
+     "facts": []
+    },
+    {
+     "id": "s03-13",
+     "text": "그 냄새는 지금도 코끝에 남아 있다고 하세요.",
+     "vi": "Bà bảo mùi hương ấy đến giờ vẫn còn vương nơi chóp mũi.",
+     "facts": []
+    },
+    {
+     "id": "s03-14",
+     "text": "병원에서 일하던 시절엔 병실 머리맡마다 바나나 송이가 놓여 있었고요.",
+     "vi": "Hồi làm ở bệnh viện, đầu giường bệnh nào cũng có nải chuối.",
+     "facts": []
+    },
+    {
+     "id": "s03-15",
+     "text": "할머니에게 바나나는 '아픈 사람 곁에 놓는 과일'이 됐습니다.",
+     "vi": "Với bà, chuối thành 'trái cây đặt bên người ốm'.",
+     "facts": []
+    },
+    {
+     "id": "s03-16",
+     "text": "지금은 어떨까요?",
+     "vi": "Còn bây giờ thì sao?",
+     "facts": []
+    },
+    {
+     "id": "s03-17",
+     "text": "할머니는 장 볼 때마다 바나나 한 송이를 꼭 담으십니다.",
+     "vi": "Lần nào đi chợ bà cũng mua một nải chuối.",
+     "facts": []
+    },
+    {
+     "id": "s03-18",
+     "text": "아침엔 우유에 갈아 드시고,",
+     "vi": "Buổi sáng xay với sữa uống,",
+     "facts": []
+    },
+    {
+     "id": "s03-19",
+     "text": "손주들은 학원 가는 길에 하나씩 들고 나가요.",
+     "vi": "các cháu đi học thêm thì mỗi đứa cầm theo một quả.",
+     "facts": []
+    },
+    {
+     "id": "s03-20",
+     "text": "그런데 할머니는 요즘 마트에서 자꾸 고개를 갸웃하십니다.",
+     "vi": "Nhưng dạo này ở siêu thị bà cứ nghiêng đầu thắc mắc.",
+     "facts": []
+    },
+    {
+     "id": "s03-21",
+     "text": "사과는 네댓 알만 담아도 만 원이 넘는데,",
+     "vi": "Táo chỉ bỏ bốn năm quả vào giỏ đã quá 10.000 won,",
+     "facts": [
+      "f03"
+     ]
+    },
+    {
+     "id": "s03-22",
+     "text": "바나나는 한 송이에 몇천 원이면 되니까요.",
+     "vi": "còn chuối một nải vài nghìn won là đủ.",
+     "facts": []
+    },
+    {
+     "id": "s03-23",
+     "text": "\"이렇게 싸도 되나? 혹시 약을 잔뜩 친 거 아냐?\"",
+     "vi": "\"Rẻ thế này có ổn không? Hay là phun thuốc đầy ra?\"",
+     "facts": []
+    },
+    {
+     "id": "s03-24",
+     "text": "다음 주엔 함께 일했던 선배 간호사가 입원한 병원에 가 보셔야 합니다.",
+     "vi": "Tuần sau bà phải vào viện thăm chị y tá đồng nghiệp cũ.",
+     "facts": []
+    },
+    {
+     "id": "s03-25",
+     "text": "며느리는 웃으며 말합니다.",
+     "vi": "Con dâu cười bảo:",
+     "facts": []
+    },
+    {
+     "id": "s03-26",
+     "text": "\"어머님, 요즘 누가 병문안에 바나나를 들고 가요?\"",
+     "vi": "\"Mẹ ơi, giờ ai còn mang chuối đi thăm người ốm nữa?\"",
+     "facts": []
+    },
+    {
+     "id": "s03-27",
+     "text": "할머니는 아직 마음을 정하지 못하셨습니다.",
+     "vi": "Bà vẫn chưa quyết.",
+     "facts": []
+    },
+    {
+     "id": "s03-28",
+     "text": "바나나는 어쩌다 이렇게 흔해졌을까. 믿고 먹어도 될까.",
+     "vi": "Sao chuối lại thành phổ biến thế. Có ăn yên tâm được không.",
+     "facts": []
+    },
+    {
+     "id": "s03-29",
+     "text": "그 답을 함께 찾아가 보겠습니다.",
+     "vi": "Ta cùng đi tìm câu trả lời.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "term",
+   "chapter": "공장 과일",
+   "lines": [
+    {
+     "id": "s04-01",
+     "text": "먼저 지금 값부터 같은 저울에 올려 보죠.",
+     "vi": "Trước hết hãy đặt giá hiện nay lên cùng một bàn cân.",
+     "facts": []
+    },
+    {
+     "id": "s04-02",
+     "text": "한국농수산식품유통공사가 모은 올해 평균 소매가입니다.",
+     "vi": "Đây là giá bán lẻ trung bình năm nay do Tổng công ty Lưu thông Nông thủy sản thu thập.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s04-03",
+     "text": "수입 바나나 100g은 323원.",
+     "tts": "수입 바나나 백 그램은 삼백이십삼 원.",
+     "vi": "Chuối nhập: 323 won/100g.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s04-04",
+     "text": "후지 사과는 한 알에 2,600원쯤입니다.",
+     "tts": "후지 사과는 한 알에 이천육백 원쯤입니다.",
+     "vi": "Táo Fuji khoảng 2.600 won một quả.",
+     "facts": [
+      "f02",
+      "f03"
+     ]
+    },
+    {
+     "id": "s04-05",
+     "text": "사과는 알로, 바나나는 무게로 파니 맞대 보면,",
+     "vi": "Táo bán theo quả, chuối bán theo cân, nên đặt cạnh nhau thì,",
+     "facts": []
+    },
+    {
+     "id": "s04-06",
+     "text": "사과 한 알 값으로 바나나 800g쯤을 사는 셈이에요.",
+     "tts": "사과 한 알 값으로 바나나 팔백 그램쯤을 사는 셈이에요.",
+     "vi": "tiền một quả táo mua được khoảng 800g chuối.",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s04-07",
+     "text": "마트에서 고개를 갸웃하던 정희 할머니 셈도 바로 이거였죠.",
+     "vi": "Phép tính khiến bà Jeong-hui thắc mắc ở siêu thị chính là đây.",
+     "facts": []
+    },
+    {
+     "id": "s04-08",
+     "text": "신고 배는 사과보다도 한 알 값이 더 나가고요.",
+     "vi": "Lê Singo một quả còn đắt hơn táo.",
+     "facts": [
+      "f05",
+      "f06"
+     ]
+    },
+    {
+     "id": "s04-09",
+     "text": "사과가 풍년이라 값이 크게 내린 올가을에도, 바나나 쪽이 여전히 쌌습니다.",
+     "vi": "Ngay cả mùa thu này, khi táo được mùa và giảm giá mạnh, chuối vẫn rẻ hơn.",
+     "facts": [
+      "f61",
+      "f62",
+      "f63"
+     ]
+    },
+    {
+     "id": "s04-10",
+     "text": "한 농업 전문지에 따르면, 30년 동안 바나나값은 거의 그대로였어요.",
+     "vi": "Theo một tờ báo chuyên ngành nông nghiệp, 30 năm qua giá chuối gần như đứng yên.",
+     "facts": [
+      "f27"
+     ],
+     "tts": "한 농업 전문지에 따르면, 삼십 년 동안 바나나값은 거의 그대로였어요."
+    },
+    {
+     "id": "s04-11",
+     "text": "그사이 우리 벌이는 여섯 배 가까이 늘었는데 말이죠.",
+     "vi": "Trong khi thu nhập của chúng ta tăng gần 6 lần.",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s04-12",
+     "text": "어떻게 바나나만 30년을 버틸 수 있었을까요?",
+     "tts": "어떻게 바나나만 삼십 년을 버틸 수 있었을까요?",
+     "vi": "Sao riêng chuối lại trụ giá được suốt 30 năm?",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s04-13",
+     "text": "바나나를 들여오는 큰 회사들은",
+     "vi": "Các công ty lớn nhập chuối",
+     "facts": []
+    },
+    {
+     "id": "s04-14",
+     "text": "크기도 빛깔도 고른 바나나를 공산품처럼 쏟아냅니다.",
+     "vi": "tuôn ra những quả chuối đều kích cỡ, đều màu như hàng công nghiệp.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s04-15",
+     "text": "날씨 운에 기대는 사과와는 사정이 딴판이죠.",
+     "vi": "Hoàn toàn khác với táo phải trông vào may rủi thời tiết.",
+     "facts": []
+    },
+    {
+     "id": "s04-16",
+     "text": "오늘은 이런 바나나를 '공장 과일'이라고 부르겠습니다.",
+     "vi": "Hôm nay ta gọi loại chuối này là 'trái cây nhà máy'.",
+     "facts": []
+    },
+    {
+     "id": "s04-17",
+     "text": "밭에서 자라지만, 공장처럼 달력에 맞춰 나오는 과일이라는 뜻이에요.",
+     "vi": "Nghĩa là mọc ngoài ruộng nhưng ra hàng theo lịch như nhà máy.",
+     "facts": []
+    },
+    {
+     "id": "s04-18",
+     "text": "공장 과일은 어떻게 이렇게 싸게 우리 식탁까지 올까요?",
+     "vi": "Trái cây nhà máy làm sao tới bàn ăn của ta với giá rẻ thế?",
+     "facts": []
+    },
+    {
+     "id": "s04-19",
+     "text": "세 가지로 나눠 보겠습니다.",
+     "vi": "Ta chia thành ba ý.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "point",
+   "chapter": "첫째, 쉬지 않는 바나나밭",
+   "lines": [
+    {
+     "id": "s05-01",
+     "text": "첫째, 바나나밭은 쉬지 않습니다.",
+     "vi": "Thứ nhất, ruộng chuối không bao giờ nghỉ.",
+     "facts": []
+    },
+    {
+     "id": "s05-02",
+     "text": "바나나는 모종을 심고 약 1년이면 첫 수확을 합니다.",
+     "tts": "바나나는 모종을 심고 약 일 년이면 첫 수확을 합니다.",
+     "vi": "Chuối trồng cây con khoảng 1 năm là thu hoạch lứa đầu.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s05-03",
+     "text": "그리고 1년 내내, 많이 거둘 수 있어요.",
+     "tts": "그리고 일 년 내내, 많이 거둘 수 있어요.",
+     "vi": "Và thu được nhiều, quanh năm.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s05-04",
+     "text": "사과는 어떨까요? 한 해 한 번, 가을에 거두죠.",
+     "vi": "Còn táo? Mỗi năm một lần, vào mùa thu.",
+     "facts": []
+    },
+    {
+     "id": "s05-05",
+     "text": "봄 서리 한 번, 여름 더위 한 번에 한 해 농사가 흔들리고요.",
+     "vi": "Một đợt sương giá mùa xuân, một đợt nóng mùa hè là cả vụ lung lay.",
+     "facts": []
+    },
+    {
+     "id": "s05-06",
+     "text": "바나나는 줄기에 매달린 큰 송이 하나가",
+     "vi": "Với chuối, một buồng lớn treo trên thân",
+     "facts": []
+    },
+    {
+     "id": "s05-07",
+     "text": "23~27kg이나 나갑니다.",
+     "tts": "이십삼에서 이십칠 킬로그램이나 나갑니다.",
+     "vi": "nặng tới 23-27kg.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s05-08",
+     "text": "어른이 두 팔로 안아도 휘청할 무게죠.",
+     "vi": "Người lớn ôm bằng hai tay cũng thấy chao đảo.",
+     "facts": []
+    },
+    {
+     "id": "s05-09",
+     "text": "게다가 세계에서 사고파는 바나나는 거의 한 품종입니다.",
+     "vi": "Hơn nữa, chuối mua bán trên thế giới gần như chỉ một giống.",
+     "facts": [
+      "f64"
+     ]
+    },
+    {
+     "id": "s05-10",
+     "text": "캐번디시라는 품종이 상업용 바나나의 열에 아홉이 넘어요.",
+     "vi": "Giống Cavendish chiếm hơn chín phần mười chuối thương mại.",
+     "facts": [
+      "f64"
+     ]
+    },
+    {
+     "id": "s05-11",
+     "text": "크기도, 맛도, 익는 속도도 고르니",
+     "vi": "Kích cỡ, vị, tốc độ chín đều như nhau,",
+     "facts": []
+    },
+    {
+     "id": "s05-12",
+     "text": "따고, 싣고, 익히는 일이 한 줄로 척척 이어집니다.",
+     "vi": "nên hái, xếp lên tàu, ủ chín cứ thế nối thành một dây chuyền.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s05-13",
+     "text": "작년 수입액으로 보면, 우리 바나나는 열에 여섯이 필리핀산이에요.",
+     "vi": "Tính theo kim ngạch nhập năm ngoái, 6/10 chuối của ta là hàng Philippines.",
+     "facts": [
+      "f30",
+      "f31"
+     ]
+    },
+    {
+     "id": "s05-14",
+     "text": "지구 반대편 에콰도르산은 열에 하나 꼴이고요.",
+     "vi": "Chuối Ecuador bên kia trái đất chỉ khoảng 1/10.",
+     "facts": [
+      "f30"
+     ]
+    },
+    {
+     "id": "s05-15",
+     "text": "이제 많은 분이 짐작하시는 품삯 이야기입니다.",
+     "vi": "Giờ đến chuyện tiền công mà nhiều người vẫn đoán.",
+     "facts": []
+    },
+    {
+     "id": "s05-16",
+     "text": "필리핀 바나나 산지인 다바오 지역은",
+     "vi": "Ở vùng Davao, vựa chuối của Philippines,",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s05-17",
+     "text": "농업 노동자의 법정 최저 일당이 우리 돈 만 원 남짓입니다.",
+     "vi": "lương tối thiểu theo luật của lao động nông nghiệp là hơn mười nghìn won một ngày.",
+     "facts": [
+      "f35",
+      "f36",
+      "f37"
+     ]
+    },
+    {
+     "id": "s05-18",
+     "text": "우리 최저임금 한 시간치와 비슷하죠.",
+     "vi": "Ngang một giờ lương tối thiểu ở Hàn.",
+     "facts": [
+      "f38",
+      "f39"
+     ]
+    },
+    {
+     "id": "s05-19",
+     "text": "실제 받는 품삯은 농장마다 다를 수 있습니다.",
+     "vi": "Tiền công thực nhận có thể khác nhau tùy đồn điền.",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s05-20",
+     "text": "'품삯이 싸서'라는 말이 틀리지 않은 건 이 대목이에요.",
+     "vi": "Câu 'vì tiền công rẻ' không sai chính là ở chỗ này.",
+     "facts": []
+    },
+    {
+     "id": "s05-21",
+     "text": "다만 거기에 쉬지 않는 밭과 한 가지 품종이 겹쳐야, 공장 과일이 됩니다.",
+     "vi": "Nhưng phải cộng thêm ruộng không nghỉ và một giống duy nhất thì mới thành trái cây nhà máy.",
+     "facts": []
+    },
+    {
+     "id": "s05-22",
+     "text": "정희 할머니가 마트에서 보는 바나나가 늘 비슷한 크기, 빛깔인 것도 그래서예요.",
+     "vi": "Chuối bà Jeong-hui thấy ở siêu thị lúc nào cũng cỡ na ná, màu na ná, cũng vì vậy.",
+     "facts": []
+    },
+    {
+     "id": "s05-23",
+     "text": "하지만 아무리 많이 거둬도, 바다를 건너다 상하면 소용없겠죠.",
+     "vi": "Nhưng thu nhiều đến đâu mà qua biển bị hỏng thì cũng vô ích.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "point",
+   "chapter": "둘째, 초록빛으로 떠나는 배",
+   "lines": [
+    {
+     "id": "s06-01",
+     "text": "둘째, 바나나는 초록색일 때 배에 오릅니다.",
+     "vi": "Thứ hai, chuối lên tàu khi còn xanh.",
+     "facts": []
+    },
+    {
+     "id": "s06-02",
+     "text": "덜 익은 채로 따서, 천천히 익힐 수 있는 과일이거든요.",
+     "vi": "Vì đây là loại quả hái lúc chưa chín rồi ủ chín từ từ được.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s06-03",
+     "text": "산지에서 진공 포장한 바나나는",
+     "vi": "Chuối được đóng gói chân không ngay tại vùng trồng,",
+     "facts": [
+      "f41"
+     ]
+    },
+    {
+     "id": "s06-04",
+     "text": "섭씨 14도 가까이를 지키며 들여온다고 알려져 있어요.",
+     "tts": "섭씨 십사 도 가까이를 지키며 들여온다고 알려져 있어요.",
+     "vi": "và được biết là giữ ở gần 14 độ C suốt đường về.",
+     "facts": [
+      "f41"
+     ]
+    },
+    {
+     "id": "s06-05",
+     "text": "필리핀에서 우리 항구까지는 보름이면 닿고요.",
+     "vi": "Từ Philippines tới cảng nước ta chừng nửa tháng.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s06-06",
+     "text": "에콰도르처럼 먼 곳은 40일쯤 걸립니다.",
+     "tts": "에콰도르처럼 먼 곳은 사십 일쯤 걸립니다.",
+     "vi": "Nơi xa như Ecuador thì mất khoảng 40 ngày.",
+     "facts": [
+      "f76"
+     ]
+    },
+    {
+     "id": "s06-07",
+     "text": "그동안 바나나는 차갑게, 푸른 채로 잠들어 있는 셈이죠.",
+     "vi": "Suốt thời gian đó chuối như ngủ yên, lạnh và còn xanh.",
+     "facts": []
+    },
+    {
+     "id": "s06-08",
+     "text": "바다 위에서 익지 않고 시간을 버는 과일인 겁니다.",
+     "vi": "Đó là loại quả 'câu giờ' trên biển mà không chín.",
+     "facts": []
+    },
+    {
+     "id": "s06-09",
+     "text": "항구에 내리면 이천, 평택, 음성의 큰 숙성 창고로 갑니다.",
+     "vi": "Cập cảng, chuối được đưa tới các kho ủ lớn ở Icheon, Pyeongtaek, Eumseong.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s06-10",
+     "text": "거기서 4~5일 동안 노랗게 익혀요.",
+     "tts": "거기서 사오 일 동안 노랗게 익혀요.",
+     "vi": "Ở đó ủ chín vàng trong 4-5 ngày.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s06-11",
+     "text": "창고 문을 여는 날을 정하면, 노래지는 날도 정해지는 거예요.",
+     "vi": "Chọn ngày mở cửa kho là chọn luôn ngày chuối vàng.",
+     "facts": []
+    },
+    {
+     "id": "s06-12",
+     "text": "그래서 마트는 필요한 날에 맞춰 바나나를 받을 수 있어요.",
+     "vi": "Nhờ vậy siêu thị nhận chuối đúng ngày cần.",
+     "facts": [
+      "f40",
+      "f42"
+     ]
+    },
+    {
+     "id": "s06-13",
+     "text": "사과는 어떨까요?",
+     "vi": "Còn táo thì sao?",
+     "facts": []
+    },
+    {
+     "id": "s06-14",
+     "text": "가을에 한꺼번에 거둔 걸 저장고에 넣어 두고, 이듬해까지 나눠 팝니다.",
+     "vi": "Thu một lần vào mùa thu, cất kho rồi bán dần tới năm sau.",
+     "facts": []
+    },
+    {
+     "id": "s06-15",
+     "text": "바나나는 저장 대신, 1년 내내 새로 따서 실어 오는 쪽이에요.",
+     "tts": "바나나는 저장 대신, 일 년 내내 새로 따서 실어 오는 쪽이에요.",
+     "vi": "Chuối thì không cất kho, mà quanh năm hái mới rồi chở về.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s06-16",
+     "text": "정희 할머니 댁 식탁의 바나나도",
+     "vi": "Nải chuối trên bàn ăn nhà bà Jeong-hui",
+     "facts": []
+    },
+    {
+     "id": "s06-17",
+     "text": "사 올 땐 꼭지가 살짝 초록빛이죠.",
+     "vi": "lúc mua về cuống vẫn còn hơi xanh.",
+     "facts": []
+    },
+    {
+     "id": "s06-18",
+     "text": "이틀쯤 지나면 샛노래지고, 그다음엔 깨 같은 점이 생깁니다.",
+     "vi": "Chừng hai hôm là vàng ươm, rồi lấm tấm đốm như hạt mè.",
+     "facts": []
+    },
+    {
+     "id": "s06-19",
+     "text": "배에 오를 땐 송이 전체가 이런 초록빛이었어요.",
+     "vi": "Lúc lên tàu, cả nải đều xanh như thế.",
+     "facts": [
+      "f33",
+      "f42"
+     ]
+    },
+    {
+     "id": "s06-20",
+     "text": "그래서 할머니는 늘 꼭지가 초록인 송이를 고르세요.",
+     "vi": "Vì thế bà luôn chọn nải còn xanh cuống.",
+     "facts": []
+    },
+    {
+     "id": "s06-21",
+     "text": "주말까지 두고 하나씩 드시려고요.",
+     "vi": "Để ăn dần từng quả tới cuối tuần.",
+     "facts": []
+    },
+    {
+     "id": "s06-22",
+     "text": "'멀리서 오니 비쌀 것'이라는 짐작이 바나나에선 잘 맞지 않는 까닭이죠.",
+     "vi": "Vì thế phỏng đoán 'từ xa tới thì đắt' không đúng lắm với chuối.",
+     "facts": []
+    },
+    {
+     "id": "s06-23",
+     "text": "하지만 멀리서 오는 과일 앞엔 문이 하나 더 있습니다.",
+     "vi": "Nhưng trước trái cây từ xa còn một cánh cửa nữa.",
+     "facts": []
+    },
+    {
+     "id": "s06-24",
+     "text": "나라의 문, 바로 관세예요.",
+     "vi": "Cửa của quốc gia, chính là thuế quan.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "point",
+   "chapter": "셋째, 열린 문, 낮아지는 문턱",
+   "lines": [
+    {
+     "id": "s07-01",
+     "text": "셋째, 바나나 앞의 문은 열려 있고, 문턱도 낮아지고 있습니다.",
+     "vi": "Thứ ba, cửa trước chuối đã mở, và ngưỡng cửa còn đang hạ xuống.",
+     "facts": []
+    },
+    {
+     "id": "s07-02",
+     "text": "앞서 보셨듯, 바나나는 1991년부터 자유롭게 들어왔죠.",
+     "tts": "앞서 보셨듯, 바나나는 천구백구십일 년부터 자유롭게 들어왔죠.",
+     "vi": "Như đã thấy, từ 1991 chuối được nhập tự do.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s07-03",
+     "text": "재작년 마지막 날, 필리핀과 맺은 자유무역협정이 시작됐어요.",
+     "vi": "Ngày cuối năm kia, FTA với Philippines bắt đầu có hiệu lực.",
+     "facts": [
+      "f49"
+     ]
+    },
+    {
+     "id": "s07-04",
+     "text": "필리핀 바나나 관세는 해마다 조금씩 내려가, 5년 안에 아예 없어집니다.",
+     "vi": "Thuế chuối Philippines giảm dần mỗi năm, trong 5 năm sẽ về 0.",
+     "facts": [
+      "f48"
+     ],
+     "tts": "필리핀 바나나 관세는 해마다 조금씩 내려가, 오 년 안에 아예 없어집니다."
+    },
+    {
+     "id": "s07-05",
+     "text": "베트남산은 관세가 아예 없어서 값이 조금 더 싼 편이라고 하고요.",
+     "vi": "Chuối Việt Nam không chịu thuế nên được nói là rẻ hơn chút.",
+     "facts": [
+      "f50"
+     ]
+    },
+    {
+     "id": "s07-06",
+     "text": "작년엔 물가를 잡겠다며 바나나 관세를 한동안 깎아 주기도 했습니다.",
+     "vi": "Năm ngoái, để kìm giá, nhà nước còn giảm thuế chuối một thời gian.",
+     "facts": [
+      "f52",
+      "f29"
+     ]
+    },
+    {
+     "id": "s07-07",
+     "text": "그때 깎아 준 세금도 적지 않았어요.",
+     "vi": "Số thuế được giảm khi đó cũng không nhỏ.",
+     "facts": [
+      "f52"
+     ]
+    },
+    {
+     "id": "s07-08",
+     "text": "정희 할머니는 사과도 들여오면 싸지지 않나 싶으셨대요.",
+     "vi": "Bà Jeong-hui từng nghĩ, nhập táo vào thì chẳng phải táo cũng rẻ sao.",
+     "facts": []
+    },
+    {
+     "id": "s07-09",
+     "text": "마트 과일 코너엔 수입 과일이 줄지어 있는데, 외국 사과는 본 적이 없으셨거든요.",
+     "vi": "Quầy trái cây ở siêu thị đầy hàng nhập, vậy mà bà chưa từng thấy táo ngoại.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s07-10",
+     "text": "사과는 사정이 다릅니다.",
+     "vi": "Táo thì khác.",
+     "facts": []
+    },
+    {
+     "id": "s07-11",
+     "text": "생사과는 지금 들여올 수 있는 나라가 한 곳도 없어요.",
+     "vi": "Hiện không có nước nào được phép đưa táo tươi vào.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s07-12",
+     "text": "식물 검역 협상을 마친 나라가 아직 없어서입니다.",
+     "vi": "Vì chưa nước nào hoàn tất đàm phán kiểm dịch thực vật.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s07-13",
+     "text": "미국이 문을 두드린 게 1993년인데,",
+     "tts": "미국이 문을 두드린 게 천구백구십삼 년인데,",
+     "vi": "Mỹ gõ cửa từ năm 1993,",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s07-14",
+     "text": "아직 절차의 초입에 머물러 있어요.",
+     "vi": "mà vẫn còn ở bước đầu của thủ tục.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s07-15",
+     "text": "병해충을 막으려는 절차라, 어느 한쪽을 탓할 일은 아니에요.",
+     "vi": "Đó là thủ tục để ngăn sâu bệnh, không nên trách bên nào.",
+     "facts": []
+    },
+    {
+     "id": "s07-16",
+     "text": "다만 결과만 보면 이렇습니다.",
+     "vi": "Chỉ là nhìn kết quả thì thế này.",
+     "facts": []
+    },
+    {
+     "id": "s07-17",
+     "text": "바나나는 여러 나라에서 골라 들여올 수 있고,",
+     "vi": "Chuối có thể chọn nhập từ nhiều nước,",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s07-18",
+     "text": "사과는 흉년이 들어도 우리 사과끼리 빈자리를 메워야 하죠.",
+     "vi": "còn táo mất mùa thì cũng chỉ táo trong nước bù cho nhau.",
+     "facts": []
+    },
+    {
+     "id": "s07-19",
+     "text": "그러고 보니 마트 사과 상자엔 늘 우리 고장 이름만 적혀 있었죠.",
+     "vi": "Nghĩ lại thì trên thùng táo ở siêu thị lúc nào cũng chỉ ghi tên vùng trong nước.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s07-20",
+     "text": "공장 과일은 문이 열릴수록 더 싸게 들어오는 과일인 셈입니다.",
+     "vi": "Trái cây nhà máy là loại cửa càng mở càng vào rẻ hơn.",
+     "facts": []
+    },
+    {
+     "id": "s07-21",
+     "text": "정희 할머니가 병원에서 한창 일하던 90년대,",
+     "tts": "정희 할머니가 병원에서 한창 일하던 구십 년대,",
+     "vi": "Thập niên 90, khi bà Jeong-hui đang làm việc hăng nhất ở viện,",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s07-22",
+     "text": "동네 과일 가게마다 바나나가 수북이 쌓이기 시작했대요.",
+     "vi": "chuối bắt đầu chất đống ở mọi sạp trái cây trong xóm.",
+     "facts": []
+    },
+    {
+     "id": "s07-23",
+     "text": "병실 머리맡의 바나나 송이도 해마다 흔해졌고요.",
+     "vi": "Nải chuối ở đầu giường bệnh cũng năm nào cũng phổ biến hơn.",
+     "facts": []
+    },
+    {
+     "id": "s07-24",
+     "text": "병문안 선물이던 바나나가, 아이들 간식이 된 거죠.",
+     "vi": "Chuối từ quà thăm người ốm đã thành đồ ăn vặt của trẻ con.",
+     "facts": []
+    },
+    {
+     "id": "s07-25",
+     "text": "자, 그럼 이렇게 싼 공장 과일, 누구에게나 좋기만 할까요?",
+     "vi": "Vậy trái cây nhà máy rẻ như thế, có tốt với tất cả mọi người không?",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "twist",
+   "chapter": "싼 바나나의 뒷모습",
+   "lines": [
+    {
+     "id": "s08-01",
+     "text": "이쯤에서 고개를 갸웃하실 이야기가 하나 있습니다.",
+     "vi": "Đến đây có một chuyện sẽ khiến bạn ngạc nhiên.",
+     "facts": []
+    },
+    {
+     "id": "s08-02",
+     "text": "싼 바나나는 우리 과일 농가에도 조용히 영향을 줍니다.",
+     "vi": "Chuối rẻ cũng âm thầm ảnh hưởng tới nhà vườn trái cây của ta.",
+     "facts": []
+    },
+    {
+     "id": "s08-03",
+     "text": "올가을 한국농촌경제연구원이 분석한 결과가 있어요.",
+     "vi": "Có một phân tích của Viện Kinh tế Nông thôn Hàn Quốc công bố mùa thu này.",
+     "facts": [
+      "f52",
+      "f53"
+     ]
+    },
+    {
+     "id": "s08-04",
+     "text": "작년에 관세를 깎아 바나나가 더 들어오자,",
+     "vi": "Năm ngoái, giảm thuế làm chuối vào nhiều hơn,",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s08-05",
+     "text": "농가가 받는 감귤값과 사과값이 아주 조금씩 내려갔다고요.",
+     "vi": "và giá quýt, giá táo nhà vườn nhận được giảm đi một chút xíu.",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s08-06",
+     "text": "바나나와 사과가 한 장바구니를 두고 다투는 사이라는 뜻이죠.",
+     "vi": "Nghĩa là chuối và táo đang tranh nhau cùng một giỏ đi chợ.",
+     "facts": []
+    },
+    {
+     "id": "s08-07",
+     "text": "제주 바나나밭이 감귤밭으로 바뀌던 그 시절이 떠오르는 대목입니다.",
+     "vi": "Nghe lại nhớ thời vườn chuối Jeju chuyển thành vườn quýt.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s08-08",
+     "text": "정희 할머니 댁 간식 바구니에서도, 사과 자리를 바나나가 차지했죠.",
+     "vi": "Ngay trong giỏ ăn vặt nhà bà Jeong-hui, chuối cũng đã chiếm chỗ của táo.",
+     "facts": []
+    },
+    {
+     "id": "s08-09",
+     "text": "어릴 적 신문지에 싸여 오던 그 한 개가, 이젠 매일 먹는 간식이 됐으니까요.",
+     "vi": "Quả chuối từng được gói giấy báo mang về thời thơ ấu, giờ đã thành món ăn vặt hằng ngày.",
+     "facts": []
+    },
+    {
+     "id": "s08-10",
+     "text": "바나나 탓도, 사과 농가 탓도 아닙니다. 장바구니가 하나일 뿐이에요.",
+     "vi": "Không phải lỗi của chuối, cũng chẳng phải lỗi nhà vườn táo. Chỉ là giỏ đi chợ thì có một.",
+     "facts": []
+    },
+    {
+     "id": "s08-11",
+     "text": "그리고 하나 더, 깎아 준 관세는 우리 장바구니까지 다 내려왔을까요?",
+     "vi": "Và thêm nữa: phần thuế được giảm có xuống hết tới giỏ đi chợ của ta không?",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "fair",
+   "chapter": "공정하게 짚을 것들",
+   "lines": [
+    {
+     "id": "s09-01",
+     "text": "한쪽 얘기만 하면 안 되니, 공정하게 짚어 보겠습니다.",
+     "vi": "Không thể chỉ nói một phía, nên xin nói cho công bằng.",
+     "facts": []
+    },
+    {
+     "id": "s09-02",
+     "text": "먼저 '수입상들이 값을 주무른다, 일본보다 비싸다'는 말씀.",
+     "vi": "Trước hết là câu 'nhà nhập khẩu thao túng giá, đắt hơn cả Nhật'.",
+     "facts": []
+    },
+    {
+     "id": "s09-03",
+     "text": "작년 가을엔 대통령도, 필리핀이 일본보다 우리한테 비싸게 파는 거냐고 물었죠.",
+     "vi": "Mùa thu năm ngoái, Tổng thống cũng hỏi phải chăng Philippines bán cho ta đắt hơn cho Nhật.",
+     "facts": [
+      "f67"
+     ]
+    },
+    {
+     "id": "s09-04",
+     "text": "외국의 한 물가 비교 사이트에서도, 재작년 봄 우리 바나나가 가장 비싸게 나왔고요.",
+     "vi": "Một trang so sánh giá nước ngoài cũng cho thấy mùa xuân năm kia chuối nước ta đắt nhất.",
+     "facts": [
+      "f08",
+      "f09"
+     ]
+    },
+    {
+     "id": "s09-05",
+     "text": "다만 이용자들이 직접 올린 값이라 참고만 하시면 됩니다.",
+     "vi": "Nhưng đó là giá người dùng tự nhập, chỉ nên tham khảo.",
+     "facts": []
+    },
+    {
+     "id": "s09-06",
+     "text": "반대쪽 농업 전문지도, 일본보다 비싼 건 사실이라고 인정합니다.",
+     "vi": "Ngay cả tờ báo nông nghiệp bên phản bác cũng thừa nhận chuối ta đắt hơn Nhật là thật.",
+     "facts": [
+      "f77"
+     ]
+    },
+    {
+     "id": "s09-07",
+     "text": "다만 그 까닭은, 일본은 큰 종합상사가 대량으로 사 오고,",
+     "vi": "Nhưng họ cho rằng: Nhật có tổng thương xã lớn mua số lượng lớn,",
+     "facts": [
+      "f78"
+     ]
+    },
+    {
+     "id": "s09-08",
+     "text": "우리는 작은 수입사들이 그때그때 사 오는 구조 탓이 크다고 봤어요.",
+     "vi": "còn ta là các nhà nhập khẩu nhỏ mua từng đợt, chính cấu trúc đó là nguyên nhân chủ yếu.",
+     "facts": [
+      "f78"
+     ]
+    },
+    {
+     "id": "s09-09",
+     "text": "최근 오름세는 바나나 병과 운송비, 환율 탓이 크다고 했고요.",
+     "vi": "Còn đợt tăng giá gần đây thì chủ yếu do bệnh chuối, cước vận tải và tỷ giá.",
+     "facts": [
+      "f59"
+     ]
+    },
+    {
+     "id": "s09-10",
+     "text": "국책연구원은, 관세를 깎아도 가게 값은 농가 값만큼 내려가진 않았다고 봤어요.",
+     "vi": "Viện nghiên cứu nhà nước thì thấy giảm thuế xong, giá ở cửa hàng không giảm bằng giá nông dân bán.",
+     "facts": [
+      "f54"
+     ]
+    },
+    {
+     "id": "s09-11",
+     "text": "바나나 하나만 따로 본 건 아니고, 여러 품목을 함께 본 결과예요.",
+     "vi": "Đó không phải chỉ riêng chuối, mà là kết quả xem chung nhiều mặt hàng.",
+     "facts": [
+      "f54"
+     ]
+    },
+    {
+     "id": "s09-12",
+     "text": "일본보다 비싼 건 맞고, 그 차이가 누구 몫인지는 아직 결론이 안 났어요.",
+     "vi": "Đắt hơn Nhật là đúng, còn phần chênh ấy vào túi ai thì chưa có kết luận.",
+     "facts": [
+      "f77"
+     ]
+    },
+    {
+     "id": "s09-13",
+     "text": "다음은 '농약 범벅이라 일본 사람은 안 먹는다'는 소문.",
+     "vi": "Tiếp theo là tin đồn 'đầy thuốc trừ sâu nên người Nhật không ăn'.",
+     "facts": []
+    },
+    {
+     "id": "s09-14",
+     "text": "십여 년 전 기사를 보면, 일본도 바나나 열에 아홉 넘게 필리핀산을 들여왔어요.",
+     "vi": "Theo một bài báo hơn mười năm trước, Nhật cũng nhập hơn 9/10 chuối từ Philippines.",
+     "facts": [
+      "f69"
+     ]
+    },
+    {
+     "id": "s09-15",
+     "text": "약품으로 하루 만에 익힌다는 말도 있죠.",
+     "vi": "Cũng có lời đồn chuối được ủ chín bằng hóa chất chỉ trong một ngày.",
+     "facts": []
+    },
+    {
+     "id": "s09-16",
+     "text": "같은 기사는, 우리나라엔 그런 방식이 없다고 했어요.",
+     "vi": "Cùng bài báo ấy nói ở nước ta không có cách làm đó.",
+     "facts": [
+      "f68"
+     ]
+    },
+    {
+     "id": "s09-17",
+     "text": "정희 할머니처럼 마음이 쓰이시면, 껍질 벗겨 드시고 손 한 번 씻으시면 돼요.",
+     "vi": "Nếu còn lo như bà Jeong-hui, cứ bóc vỏ rồi ăn và rửa tay một lần là được.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "worry",
+   "chapter": "남은 걱정",
+   "lines": [
+    {
+     "id": "s10-01",
+     "text": "남은 걱정도 있습니다. 바로 공장 과일의 약점이에요.",
+     "vi": "Vẫn còn nỗi lo. Đó là điểm yếu của trái cây nhà máy.",
+     "facts": []
+    },
+    {
+     "id": "s10-02",
+     "text": "한 품종만 키우니, 병 하나에 다 같이 흔들릴 수 있습니다.",
+     "vi": "Chỉ trồng một giống thì một căn bệnh là cùng lung lay hết.",
+     "facts": [
+      "f64"
+     ]
+    },
+    {
+     "id": "s10-03",
+     "text": "옛 주력 품종 그로미셸은 파나마병으로 1960년대에 사라졌어요.",
+     "tts": "옛 주력 품종 그로미셸은 파나마병으로 천구백육십 년대에 사라졌어요.",
+     "vi": "Giống chủ lực cũ Gros Michel đã biến mất vào thập niên 1960 vì bệnh Panama.",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s10-04",
+     "text": "한 유통 잡지에 따르면, 필리핀 바나나는 한때 우리 시장을 거의 다 차지했는데,",
+     "vi": "Theo một tạp chí phân phối, chuối Philippines từng chiếm gần hết thị trường nước ta,",
+     "facts": [
+      "f66"
+     ]
+    },
+    {
+     "id": "s10-05",
+     "text": "병으로 생산이 줄면서 재작년엔 셋 중 둘 정도로 내려왔다고 합니다.",
+     "vi": "nhưng vì bệnh mà sản lượng giảm, năm kia chỉ còn khoảng 2/3.",
+     "facts": [
+      "f66"
+     ]
+    },
+    {
+     "id": "s10-06",
+     "text": "다행히 작년엔 필리핀 바나나 수출이 다시 크게 늘었어요.",
+     "vi": "May là năm ngoái xuất khẩu chuối của Philippines lại tăng mạnh.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s10-07",
+     "text": "또 하나는 환율입니다. 바나나는 달러를 주고 사 오니까요.",
+     "vi": "Nỗi lo thứ hai là tỷ giá. Vì chuối mua về bằng đô la.",
+     "facts": [
+      "f30",
+      "f58"
+     ]
+    },
+    {
+     "id": "s10-08",
+     "text": "작년 이맘때는 바나나값이 1년 새 열에 하나 넘게 오르기도 했어요.",
+     "tts": "작년 이맘때는 바나나값이 일 년 새 열에 하나 넘게 오르기도 했어요.",
+     "vi": "Giờ này năm ngoái, giá chuối từng tăng hơn 1/10 chỉ trong một năm.",
+     "facts": [
+      "f58"
+     ]
+    },
+    {
+     "id": "s10-09",
+     "text": "정희 할머니의 아침 바나나 우유 값도 환율 따라 달라질 수 있다는 얘기죠.",
+     "vi": "Nghĩa là ly sữa chuối buổi sáng của bà Jeong-hui cũng có thể đổi giá theo tỷ giá.",
+     "facts": []
+    },
+    {
+     "id": "s10-10",
+     "text": "이게 왜 우리 일이냐면요,",
+     "vi": "Vì sao đây là chuyện của chúng ta,",
+     "facts": []
+    },
+    {
+     "id": "s10-11",
+     "text": "사과가 비쌀 때 기댈 언덕이 바로 바나나이기 때문입니다.",
+     "vi": "vì khi táo đắt, chỗ dựa của ta chính là chuối.",
+     "facts": []
+    },
+    {
+     "id": "s10-12",
+     "text": "그래도 지나친 걱정은 마세요. 바나나는 여러 나라에서 들어오니까요.",
+     "vi": "Dù vậy đừng lo quá. Chuối vào từ nhiều nước mà.",
+     "facts": [
+      "f28",
+      "f30"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "tips",
+   "chapter": "이번 주 바나나 장보기",
+   "lines": [
+    {
+     "id": "s11-01",
+     "text": "그럼 이번 주 장보실 때 해 보실 세 가지입니다.",
+     "vi": "Vậy đây là ba việc có thể làm khi đi chợ tuần này.",
+     "facts": []
+    },
+    {
+     "id": "s11-02",
+     "text": "하나, 가격표 귀퉁이의 바나나 100g 값을 보세요.",
+     "tts": "하나, 가격표 귀퉁이의 바나나 백 그램 값을 보세요.",
+     "vi": "Một, xem giá 100g chuối ở góc bảng giá.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s11-03",
+     "text": "사과 한 알 값을, 그 바나나 100g 값으로 나눠 보세요.",
+     "vi": "Lấy giá một quả táo chia cho giá 100g chuối đó.",
+     "facts": [
+      "f01"
+     ],
+     "tts": "사과 한 알 값을, 그 바나나 백 그램 값으로 나눠 보세요."
+    },
+    {
+     "id": "s11-04",
+     "text": "올해 평균으로는 여덟쯤이 나옵니다.",
+     "vi": "Theo giá trung bình năm nay, ra khoảng 8.",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s11-05",
+     "text": "여덟보다 크면 사과가 비싼 날, 작으면 사과가 싼 날이에요.",
+     "vi": "Lớn hơn 8 là hôm táo đắt, nhỏ hơn là hôm táo rẻ.",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s11-06",
+     "text": "둘, 사 오시면 봉지에서 꺼내 바람 잘 통하는 곳에 두세요.",
+     "vi": "Hai, mua về thì lấy ra khỏi túi, để nơi thoáng gió.",
+     "facts": [
+      "f72"
+     ]
+    },
+    {
+     "id": "s11-07",
+     "text": "덜 익은 바나나를 냉장고에 넣으면 껍질이 검게 변할 수 있어요.",
+     "vi": "Chuối chưa chín mà cho vào tủ lạnh thì vỏ có thể bị thâm đen.",
+     "facts": [
+      "f70"
+     ]
+    },
+    {
+     "id": "s11-08",
+     "text": "셋, 점이 많아지면 껍질을 벗겨 얼려 두세요.",
+     "vi": "Ba, khi đốm nhiều lên thì bóc vỏ cho vào ngăn đá.",
+     "facts": [
+      "f71"
+     ]
+    },
+    {
+     "id": "s11-09",
+     "text": "얼린 바나나는 2~3개월 안에 드시면 됩니다.",
+     "tts": "얼린 바나나는 이삼 개월 안에 드시면 됩니다.",
+     "vi": "Chuối đông lạnh nên ăn trong 2-3 tháng.",
+     "facts": [
+      "f71"
+     ]
+    },
+    {
+     "id": "s11-10",
+     "text": "아침에 우유랑 갈면, 정희 할머니처럼 근사한 한 잔이 되죠.",
+     "vi": "Sáng xay với sữa là thành một ly ngon như của bà Jeong-hui.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "kind": "ending",
+   "chapter": "다시, 정희 할머니의 바나나",
+   "lines": [
+    {
+     "id": "s12-01",
+     "text": "정희 할머니는 결국, 병원 가는 길에 바나나 한 송이를 사셨습니다.",
+     "vi": "Cuối cùng, trên đường tới bệnh viện bà Jeong-hui vẫn mua một nải chuối.",
+     "facts": []
+    },
+    {
+     "id": "s12-02",
+     "text": "꼭지가 살짝 초록빛인, 이틀쯤 지나면 딱 먹기 좋을 송이로요.",
+     "vi": "Chọn nải cuống còn hơi xanh, chừng hai hôm nữa là vừa ăn.",
+     "facts": []
+    },
+    {
+     "id": "s12-03",
+     "text": "병실의 선배가 웃습니다. \"아직도 바나나야?\"",
+     "vi": "Người đàn chị trong phòng bệnh cười: \"Vẫn là chuối à?\"",
+     "facts": []
+    },
+    {
+     "id": "s12-04",
+     "text": "그러고는 옛 병동 이야기를 꺼내요.",
+     "vi": "Rồi kể chuyện khu bệnh ngày xưa.",
+     "facts": []
+    },
+    {
+     "id": "s12-05",
+     "text": "\"그땐 머리맡에 이거 한 송이 있으면 다들 부러워했지.\"",
+     "vi": "\"Hồi đó đầu giường mà có một nải thế này là ai cũng ghen tị.\"",
+     "facts": []
+    },
+    {
+     "id": "s12-06",
+     "text": "할머니도 웃으며 대답하죠.",
+     "vi": "Bà cũng cười đáp:",
+     "facts": []
+    },
+    {
+     "id": "s12-07",
+     "text": "\"흔해졌어도, 아플 땐 이게 제일이야.\"",
+     "vi": "\"Có phổ biến rồi thì lúc ốm vẫn là nhất.\"",
+     "facts": []
+    },
+    {
+     "id": "s12-08",
+     "text": "두 사람은 바나나 하나를 반씩 나눠 먹습니다.",
+     "vi": "Hai người chia đôi một quả chuối.",
+     "facts": []
+    },
+    {
+     "id": "s12-09",
+     "text": "어릴 적 남동생과 그랬던 것처럼요.",
+     "vi": "Như hồi nhỏ bà từng chia với em trai.",
+     "facts": []
+    },
+    {
+     "id": "s12-10",
+     "text": "손에 남은 달큰한 냄새가, 꼭 그 옛날 같습니다.",
+     "vi": "Mùi ngọt còn vương trên tay, y như ngày xưa.",
+     "facts": []
+    },
+    {
+     "id": "s12-11",
+     "text": "집에 오는 길, 할머니는 가격표 앞에서 그 셈을 해 보셨어요.",
+     "vi": "Trên đường về, bà đứng trước bảng giá làm đúng phép tính ấy.",
+     "facts": []
+    },
+    {
+     "id": "s12-12",
+     "text": "사과 한 알 값을 바나나 100g 값으로 나눠 보니, 여덟이 채 안 됐어요.",
+     "tts": "사과 한 알 값을 바나나 백 그램 값으로 나눠 보니, 여덟이 채 안 됐어요.",
+     "vi": "Chia giá một quả táo cho giá 100g chuối, ra chưa tới 8.",
+     "facts": [
+      "f60",
+      "f61",
+      "f62"
+     ]
+    },
+    {
+     "id": "s12-13",
+     "text": "사과가 싼 날이었던 거죠. 손주들 줄 사과도 몇 알 담으셨습니다.",
+     "vi": "Hóa ra là hôm táo rẻ. Bà bỏ thêm mấy quả táo cho các cháu.",
+     "facts": []
+    },
+    {
+     "id": "s12-14",
+     "text": "바나나는 하늘보다 달력에 맞춰 나오는 공장 과일입니다.",
+     "vi": "Chuối là trái cây nhà máy, ra hàng theo lịch hơn là theo trời.",
+     "facts": []
+    },
+    {
+     "id": "s12-15",
+     "text": "그래서 바다를 건너와도, 우리 사과보다 쌀 수 있는 거죠.",
+     "vi": "Vì thế dù vượt biển tới, nó vẫn có thể rẻ hơn táo của ta.",
+     "facts": []
+    },
+    {
+     "id": "s12-16",
+     "text": "값은 싸졌어도, 바나나 한 송이에 담긴 마음은 그대로입니다.",
+     "vi": "Giá đã rẻ, nhưng tấm lòng gói trong một nải chuối thì vẫn vậy.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "kind": "cta",
+   "chapter": "여러분의 선택은",
+   "lines": [
+    {
+     "id": "s13-01",
+     "text": "마지막으로 여러분께 여쭤보겠습니다.",
+     "vi": "Cuối cùng xin hỏi các bạn.",
+     "facts": []
+    },
+    {
+     "id": "s13-02",
+     "text": "과일 바구니, 여러분 댁은 어떻게 채우세요?",
+     "vi": "Giỏ trái cây nhà bạn, bạn lấp đầy thế nào?",
+     "facts": []
+    },
+    {
+     "id": "s13-03",
+     "text": "A, 그래도 제철 국산 과일이 먼저.",
+     "vi": "A, dù sao trái cây trong nước đúng mùa vẫn trước.",
+     "facts": []
+    },
+    {
+     "id": "s13-04",
+     "text": "B, 값 착한 바나나를 자주.",
+     "vi": "B, mua chuối giá mềm thường xuyên.",
+     "facts": []
+    },
+    {
+     "id": "s13-05",
+     "text": "댓글로 A 또는 B를 남겨 주세요.",
+     "vi": "Hãy để lại A hoặc B ở phần bình luận.",
+     "facts": []
+    },
+    {
+     "id": "s13-06",
+     "text": "오늘 이야기가 도움이 되셨다면 구독과 좋아요 부탁드립니다.",
+     "vi": "Nếu thấy hữu ích, xin hãy đăng ký và bấm thích.",
+     "facts": []
+    },
+    {
+     "id": "s13-07",
+     "text": "오늘도 끝까지 함께해 주셔서 고맙습니다.",
+     "vi": "Cảm ơn đã đồng hành đến cuối.",
+     "facts": []
+    },
+    {
+     "id": "s13-08",
+     "text": "다음 이야기에서 또 뵙겠습니다.",
+     "vi": "Hẹn gặp lại ở câu chuyện sau.",
+     "facts": []
+    }
+   ]
+  }
+ ],
+ "ab_question": {
+  "q": "과일 바구니, 여러분 댁은 어떻게 채우세요?",
+  "a": "그래도 제철 국산 과일이 먼저",
+  "b": "값 착한 바나나를 자주"
+ }
+}

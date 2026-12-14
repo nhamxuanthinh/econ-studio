@@ -1,0 +1,264 @@
+{
+ "round": 3,
+ "scores": {
+  "hook": 8,
+  "structure": 7,
+  "accuracy": 8,
+  "fairness": 8,
+  "language": 8,
+  "packaging": 8,
+  "policy": 9
+ },
+ "verdict": "pass",
+ "checked_sources": [
+  "f01",
+  "f02",
+  "f03",
+  "f04",
+  "f05",
+  "f06",
+  "f07",
+  "f08",
+  "f09",
+  "f10",
+  "f11",
+  "f14",
+  "f15",
+  "f16",
+  "f17",
+  "f18",
+  "f19",
+  "f20",
+  "f24",
+  "f25",
+  "f26",
+  "f27",
+  "f28",
+  "f29",
+  "f31",
+  "f32",
+  "f33",
+  "f34",
+  "f35",
+  "f37",
+  "f39",
+  "f40",
+  "f41",
+  "f42",
+  "f45",
+  "f46",
+  "f47",
+  "f48",
+  "f49",
+  "f50",
+  "f51",
+  "f52",
+  "f53",
+  "f54",
+  "f55",
+  "f56"
+ ],
+ "rules": {
+  "Ti1": 1,
+  "Ti2": 1,
+  "Ti3": 1,
+  "Ti4": 1,
+  "Ti5": 1,
+  "Th1": 1,
+  "Th2": 1,
+  "Th3": 1,
+  "Th4": 1,
+  "Th5": 1,
+  "H1": 1,
+  "H2": 1,
+  "H3": 1,
+  "H4": 1,
+  "H5": 1
+ },
+ "evidence": {
+  "hook": "5/5 H1-H5: s01-01 nói 'mực bắt ở biển nhà ta' + 6,408원; nghịch lý và câu hỏi ở s01-07, có giới hạn '우리 바다에선'; ký ức trong nhà ở s01-12; lời hứa phép chia ở s01-15. Chỉ 2 số trong 160 ký tự đầu.",
+  "structure": "CTA đã sửa (s13-01..04: A, B khớp ab_question, có dòng xin bình luận A hoặc B). Mỗi point ≤ 25 dòng (23/24/24), nhân vật quay lại cả ba point, thuật ngữ 4 lần, ending quay về quầy đông lạnh. Còn một warn: fair bắt đầu ở 69% (chuẩn ~75%).",
+  "accuracy": "Không còn dòng nào trộn phạm vi. Số 연근해 toàn quốc gọi là 가까운/우리 바다 (s01-04, s02-09, s05-02, s05-04, s07-08, s11-05, s11-07, s12-11). 동해 chỉ dùng cho f08 (s02-10), f15 (s09-03, nguồn tự gọi đó là đợt mực về 동해), f17 (s05-17), f38/f39 (s09-07..10), f44 (s08-05), f47 (s10-03) và các cảnh. s07-08 'gần bờ bắt nhiều hơn, xa bờ giảm mạnh' khớp f01/f26. Chuỗi f38 nhất quán (trang munhwa vẫn trả 403, dựa vào quote đã lưu). Line2 thumbnail '동해 [오징어]의 몰락' có f08 làm chỗ dựa: đỉnh 225,122t năm 1999, 2023-2025 chưa tới 10% đỉnh; f39 và f16 củng cố thêm.",
+  "fairness": "Biển nóng và đánh bắt quá mức đều được nêu (s12-11: f10/f40/f41); TQ được nói hai chiều, không kết luận; f15 nằm trong fair; dự báo 2043 có nhãn; f48 đã có lại câu rào chuỗi số ngắn (s10-06); lời người bạn ở s04-09 và s08-09 được ghi là lời kể.",
+  "language": "Tự nhiên, khoảng 45 lần đọc số, không dòng nào > 40 ký tự, tts đúng, '그런데' 2 lần. s11-11 nay đặt đúng chỗ, sau dòng mực 총알. Hai tên '우리 바다' và '가까운 바다' cùng chỉ 연근해 (s02-03 nối hai tên với nhau) – nhất quán về phạm vi.",
+  "packaging": "Ti 5/5, Th 5/5; title 39 ký tự, có '작년', quote được nói ở s03-21; tag '냉동 한 마리 6,408원?!' khớp f06 và ảnh mực đông lạnh; disclaimer đã cập nhật (bỏ '열에 여섯', định nghĩa ba tên gọi). Còn sót nhỏ: story vẫn viết '더 잡고 더 들여왔는데' không có giới hạn.",
+  "policy": "Nhân vật được nói là 가상; không nêu tên cá nhân hay công ty; không lời khuyên y tế/tài chính."
+ },
+ "issues": [
+  {
+   "severity": "warn",
+   "line": "s05-19",
+   "problem": "'올해는 다시 뚝. 이게 요즘 우리 바다 오징어입니다' nói về toàn bộ biển nhà ta, nhưng fact gắn cho 'năm nay' chỉ có f17 (Gangwon). Số toàn quốc năm 2026 là f22 (tháng 10/2026 -11.1% so với năm trước, -62.2% so với bình năm), chưa gắn vào dòng này.",
+   "fix": "Thêm f22 vào facts của s05-19 (không phải đổi chữ).",
+   "status": "open"
+  },
+  {
+   "severity": "warn",
+   "line": "title",
+   "problem": "Story trong package vẫn viết '더 잡고 더 들여왔는데' không có giới hạn; script (s01-07) đã sửa thành '우리 바다에선 더 잡고'.",
+   "fix": "Trong story: '우리 바다에선 더 잡고, 밖에서도 더 들여왔는데, 왜 값은 내려오지 않았을까요?'",
+   "status": "open"
+  },
+  {
+   "severity": "error",
+   "line": "s07-09",
+   "problem": "Nhãn mới '동해 오징어' (s02-04) dùng cho số 연근해 toàn quốc: s05-02 (f10 thấp kỷ lục là số cả nước), s05-04 (f09 '국내 연근해 살오징어'), s07-09 'năm Đông Hải bắt được nhiều hơn' (f01 là toàn bộ 연근해), s11-05 'mực Đông Hải cỡ lớn' (f36 là 연근해산), s02-09. Đợt hồi 2025 phần lớn ở biển Tây (Gunsan, Taean), nên s07-09 sai về phạm vi. Cùng lúc s02-10, s05-17, s09-10, s10-03 dùng 동해 đúng nghĩa (f08, f17, f39, f47), nên một từ trong video mang hai phạm vi khác nhau – đúng thứ batch notes yêu cầu soi kỹ (근해/원양/수입 gọi đúng mỗi khi đọc số).",
+   "fix": "Lấy nhãn cố định 'mực biển gần' (가까운 바다 오징어) đối với 'mực biển xa' (먼 바다 오징어) – vẫn giữ được nhịp tên gọi mà story editor muốn. s02-03/04: '하나는 우리 가까운 바다에서 잡는 오징어예요. 뉴스에선 '연근해산'이라고 하는데, 오늘은 '가까운 바다 오징어'라 부를게요.' Sửa s02-09 ('가까운 바다와 먼 바다에서 잡은 걸 다 합친 것보다'), s05-02 ('재작년 가까운 바다 오징어는…'), s05-04 ('우리 바다 살오징어 열네 마리…'), s07-09 ('가까운 바다에서 더 잡힌 그해, 먼 바다 쪽은 크게 줄어든 거죠.' – bỏ luôn '비어 버린', vì 원양 2025 vẫn là 52,122t), s11-05 ('가까운 바다 오징어 큰 것보다'), s12-11 ('우리 바다 오징어가 줄었는데'). Chỉ giữ '동해' cho f08/f17/f39/f47 và cảnh nhân vật. Đổi định nghĩa trong disclaimer_extra cho khớp.",
+   "status": "resolved"
+  },
+  {
+   "severity": "error",
+   "line": "s13-04",
+   "problem": "CTA hỏng: s13-03 ('B, 요리에 맞춰 원양산이나 수입산도 괜찮다.') và s13-04 ('B, 요리에 맞춰 먼 바다나 들여온 오징어도 괜찮다.') đều là phương án B – bản cũ chưa xóa; dòng xin bình luận A hoặc B (script-format: 'ask to comment A or B') đã mất.",
+   "fix": "Xóa s13-03; sau dòng B thêm '댓글로 A 또는 B를 남겨 주세요.'; giữ B khớp ab_question.b ('요리에 맞춰 먼 바다나 들여온 오징어도 괜찮다').",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "structure",
+   "problem": "Fair vẫn bắt đầu ở 69% (vòng 1: 67%; chuẩn ~75%), worry 76%, tips 80%. Các cảnh thêm vào đã đẩy lên được 2 điểm phần trăm nhưng tổng thời lượng lại giảm còn ~15.9 phút. Vòng 3: fair vẫn bắt đầu ở 69% (worry 75%, tips 80%, ending 90%), thời lượng 15.7 phút – nằm trong khung 15.5-16 phút mà batch notes chấp nhận; tỷ lệ các phần vẫn lệch về đầu nhưng không còn dòng nào sai sự thật.",
+   "fix": "Thêm 4-6 dòng cảnh/nhân vật trong s06 hoặc s07 (vd. 말순 mua thử một con 대왕오징어 토막 rồi so với 살오징어 khi xào) hoặc rút s10/s11 1-2 dòng, để fair bắt đầu ở ≥ 72-75%.",
+   "status": "open"
+  },
+  {
+   "severity": "warn",
+   "line": "s04-09",
+   "problem": "Dòng cảnh mới '할머니 고향 속초 항구에도, 불 꺼진 채 묶여 있는 배가 늘었습니다' là khẳng định sự thật về riêng 속초, gắn f49 – nhưng f49 là số đơn xin giải bản tàu (감척) của cả Gangwon, không nói gì về tàu nằm bến ở 속초.",
+   "fix": "Biến nó thành lời kể của nhân vật: '속초 친구 말로는, 항구에 불 꺼진 채 묶여 있는 배가 늘었대요.' hoặc nói chung theo f49: '강원도 항구마다 불 꺼진 배가 늘었습니다.'",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s11-10",
+   "problem": "'말순 할머니도 처음엔 '이게 웬 횡재냐' 했답니다' đứng ngay sau dòng 수산대전 và trước dòng 총알오징어, nên nghe như bà mừng vì đợt giảm giá; ý định (bà suýt mua mực con giá rẻ) chỉ hiểu ra ở dòng sau.",
+   "fix": "Chuyển xuống sau s11-11 và nói rõ: '말순 할머니도 싸게 쌓인 총알오징어 묶음을 보고, 처음엔 '이게 웬 횡재냐' 했답니다.'",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s10-06",
+   "problem": "'오징어 새끼가 보이는 곳도, 조사 이래 가장 적습니다' đã bỏ mốc 2018, nên mất tín hiệu là chuỗi số chỉ có 7-8 năm; nguồn f48 nói rõ chưa thể kết luận xu hướng dài hạn (confidence medium).",
+   "fix": "'오징어 새끼가 보이는 곳도, 조사를 시작한 지 몇 해 안 되지만 요즘이 가장 적습니다.'",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s08-10",
+   "problem": "'속초 친구 말로는, 요즘 어판장엔 오징어 상자 대신 방어 상자가 쌓인대요' là lời đồn của một nhân vật hư cấu nhưng nghe như tin về chợ cá 속초 thật; không có fact về 방어 ở 속초 (f20 là số cả nước, f44 là cá ngừ Gangwon).",
+   "fix": "Làm mềm và gắn f44: '속초 친구는 요즘 어판장에서 오징어보다 방어, 참치를 더 자주 본대요.' (facts f20, f44).",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "thumbnail",
+   "problem": "disclaimer_extra vẫn giải thích '열에 여섯 가까이' – cụm này không còn được đọc trong video (s02-09 nay chỉ nói hàng nhập nhiều hơn sản lượng trong nước) – và định nghĩa '동해 오징어 = 연근해산' (xem lỗi s07-09).",
+   "fix": "Bỏ câu về '열에 여섯 가까이' (hoặc thay bằng 'Hàng nhập 2025 121,797t so với sản lượng trong nước 83,128t, theo 국감 자료'); sửa định nghĩa thành '가까운 바다 오징어 = 연근해산'.",
+   "status": "resolved"
+  },
+  {
+   "severity": "error",
+   "line": "s09-09",
+   "problem": "Vòng 1: ghép ước tính vệ tinh 2017 (f37) với số đếm chính thức 2022 (f38).",
+   "fix": "Dùng một chuỗi f38.",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s04-15",
+   "problem": "Vòng 1: '아무도 잘못하지 않았는데' mâu thuẫn với f41/f37.",
+   "fix": "Viết lại.",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "title",
+   "problem": "Vòng 1: quote trong title không có trong thân bài; không có mốc năm.",
+   "fix": "Thêm dòng có quote, thêm '작년'.",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "thumbnail",
+   "problem": "Vòng 1: tag giá mực đông lạnh đặt trên ảnh mực tươi; disclaimer ghi KAMIS.",
+   "fix": "Ảnh mực đông lạnh, tag '냉동', nguồn 연합.",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s01-07",
+   "problem": "Vòng 1: '더 잡고' chỉ đúng với 연근해.",
+   "fix": "Nói rõ '우리 바다에선'.",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s01-01",
+   "problem": "Vòng 1: giá đầu tiên không nói đó là mực bắt ở biển nhà ta.",
+   "fix": "Thêm '우리 바다에서 잡은'.",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s06-08",
+   "problem": "Vòng 1: ý 'hàng nhập không lấp được chỗ trống' chưa có rào.",
+   "fix": "Rào lại ('어려워 보입니다', s06-10).",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s05-07",
+   "problem": "Vòng 1: mật độ số (~60-66; point 1 ~10).",
+   "fix": "Cắt còn khoảng 45 lần đọc số; point 1 khoảng 5.",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s01-12",
+   "problem": "Vòng 1: H4 không có ký ức trong nhà.",
+   "fix": "Ký ức 연탄불 마른오징어.",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s12-13",
+   "problem": "Vòng 1: kết bài chỉ nêu một nguyên nhân.",
+   "fix": "s12-11 nêu cả biển nóng lẫn đánh bắt.",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s05-21",
+   "problem": "Vòng 1: dùng '작년 이맘때' cho số cộng dồn.",
+   "fix": "'작년 같은 기간' (s05-18).",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s11-05",
+   "problem": "Vòng 1: so giá hai cỡ khác nhau mà không nói bên nào nhỏ hơn.",
+   "fix": "s11-04 nói rõ cỡ vừa.",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s04-10",
+   "problem": "Vòng 1: đọc lệch 육십 척 / 열여덟 척.",
+   "fix": "Đổi thành '열 척 중 세 척'.",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s08-04",
+   "problem": "Vòng 1: số cá cam thiếu mốc năm.",
+   "fix": "Thêm '2023년까지'.",
+   "status": "resolved"
+  },
+  {
+   "severity": "warn",
+   "line": "s09-13",
+   "problem": "Vòng 1: số 43% là của mọi hải sản nhưng nghe như của mực.",
+   "fix": "'수입 수산물 비중'.",
+   "status": "resolved"
+  }
+ ]
+}

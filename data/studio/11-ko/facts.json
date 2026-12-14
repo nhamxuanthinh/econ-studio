@@ -1,0 +1,1454 @@
+{
+ "paradox": {
+  "statement": "바다 건너 보름을 실려 오는 바나나가, 우리 땅에서 난 사과보다 훨씬 쌉니다 — 사과 한 알 값이면 바나나 800g입니다",
+  "confirmed": true,
+  "evidence": [
+   "f01",
+   "f02",
+   "f03",
+   "f04",
+   "f05",
+   "f06",
+   "f08",
+   "f09",
+   "f10"
+  ],
+  "note": "Nghịch lý đứng vững trên cùng một trang KAMIS (giá bán lẻ, trung bình năm 2026): chuối nhập 323 won/100g (≈3.230 won/kg) trong khi táo Fuji 25.925 won/10 quả (≈2.593 won/quả) và lê Singo 35.120 won/10 quả. Ngay cả tháng 11/2026 khi táo rớt 30% (18.281 won/10 quả), một quả táo vẫn bằng ~655g chuối. So theo kg (Numbeo 2024, số cộng đồng, độ tin cậy trung bình): táo 6,80 USD/kg gần gấp đôi chuối 3,44 USD/kg. LƯU Ý THƯỚC ĐO: KAMIS táo tính theo QUẢ, chuối theo 100g -> chỉ được so 'một quả táo = bao nhiêu gam chuối', không tự quy đổi táo ra kg. 'Bên kia trái đất' chỉ đúng với chuối Ecuador (~40 ngày tàu, ~10% thị phần); phần lớn là Philippines (~15 ngày) và Việt Nam -> kịch bản nên nói 'bay/thuyền hàng nghìn km, nửa tháng trên biển', không nói mọi quả chuối đều từ bên kia địa cầu. TWIST cần nói: chuối rẻ so với táo Hàn nhưng lại ĐẮT so với thế giới (Numbeo 2024 xếp Hàn Quốc đắt nhất 95 nước; Tổng thống Lee hỏi tại sao đắt hơn Nhật)."
+ },
+ "angle_note": "Kể quanh nải chuối trên bàn ăn: người 60+ nhớ thời một quả chuối đắt hơn bát mì đen (1977: 343 won vs 200 won), 'Reply 1988' cả nhà chia một quả - nay một nải vài nghìn won, rẻ hơn táo nhà mình. Video giải thích 3 lý do (cây chuối ra quả quanh năm + công nhật đồn điền ~1 vạn won; tàu lạnh chở chuối xanh rồi ủ chín ở Icheon; cửa nhập khẩu mở từ 1991 và thuế đang về 0, còn táo tươi thì cửa vẫn đóng vì kiểm dịch), rồi lật lại: chuối Hàn vẫn đắt so với thế giới, và giá có thể tăng (tỷ giá, bệnh TR4). Người xem là người mua tỉnh táo: biết so giá theo 100g, biết lúc nào chuối rẻ, cất giữ không phí.",
+ "topic_fit": {
+  "scores": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "T4": 1,
+   "T5": 1,
+   "T6": 1,
+   "T7": 1
+  },
+  "angle": "Một vật: nải chuối (바나나 한 송이) đặt cạnh quả táo. Nghịch lý < 25 chữ: '멀리서 오는데 사과보다 싸다' (hoặc '사과 한 알 값이면 바나나 800g'). Khung người mua tỉnh táo/được minh oan: 'Chọn chuối vì rẻ là đúng — nhưng chỉ đúng một nửa': rẻ so với táo Hàn, mà vẫn đắt so với thế giới; biết vì sao và khi nào nên mua. Tránh khung 'bị lừa/담합' làm trục chính (chỉ nói ở đoạn FAIR).",
+  "verdict_quote": "차라리 바나나 사요",
+  "why": "Không có điểm 0. T1: một vật chụp được (nải chuối). T2=2: người 60+ mua chuối hằng tuần và nhớ thời chuối là quà quý. T3: giá 100g/nải/quả, người xem là người mua. T4: nghịch lý có số trên cùng bảng KAMIS. T5: người xem là người mua khôn, không phải nạn nhân. T6: kênh chưa có video chuối (kênh vừa làm táo 08-ko - dùng táo làm đối chứng, không làm lại nghịch lý giá táo). T7: không phải TOP7. Tổng 8/8."
+ },
+ "facts": [
+  {
+   "id": "f01",
+   "claim": "수입 바나나 100g 소매가격은 2026년 평균 323원으로, 평년 312원과 거의 같다",
+   "claim_vi": "Chuối nhập khẩu bán lẻ trung bình 2026: 323 won/100g, gần như bằng mức bình niên 312 won.",
+   "value": "323",
+   "unit": "원/100g",
+   "as_of": "2026",
+   "source": {
+    "outlet": "KAMIS(한국농수산식품유통공사)",
+    "title": "세부가격정보 > 소매가격 > 부류별 (2026년 기준 당년평균/전년평균/등락률/연평년)",
+    "url": "https://www.kamis.or.kr/customer/price/agricultureRetail/catalogue.do",
+    "published": "2026-12-13",
+    "quote": "바나나 수입 100g 상품 323 315 2.5 312"
+   },
+   "confidence": "high",
+   "note": "Giá bán lẻ hạng 상품; cột: trung bình năm 2026 (tới ngày truy cập 13/12/2026) / trung bình 2025 (315) / chênh lệch % / bình niên (312). Trang động, giá trị có thể thay đổi khi tải lại."
+  },
+  {
+   "id": "f02",
+   "claim": "사과(후지) 10개 소매가격은 2026년 평균 25,925원이다",
+   "claim_vi": "Táo Fuji 10 quả bán lẻ trung bình 2026: 25.925 won.",
+   "value": "25925",
+   "unit": "원/10개",
+   "as_of": "2026",
+   "source": {
+    "outlet": "KAMIS(한국농수산식품유통공사)",
+    "title": "세부가격정보 > 소매가격 > 부류별",
+    "url": "https://www.kamis.or.kr/customer/price/agricultureRetail/catalogue.do",
+    "published": "2026-12-13",
+    "quote": "사과 후지 10개 상품 25,925 28,073 -7.7 27,758"
+   },
+   "confidence": "high",
+   "note": "Bán lẻ, hạng 상품, tính theo QUẢ (KAMIS không công bố trọng lượng mỗi quả) -> không quy ra kg."
+  },
+  {
+   "id": "f03",
+   "claim": "사과 한 알 값은 2026년 평균 약 2,593원이다",
+   "claim_vi": "Một quả táo Fuji trung bình 2026 ≈ 2.593 won.",
+   "value": "2592.5",
+   "unit": "원/개",
+   "as_of": "2026",
+   "derived": {
+    "from": [
+     "f02"
+    ],
+    "calc": "25925/10"
+   },
+   "source": {
+    "outlet": "KAMIS",
+    "url": "https://www.kamis.or.kr/customer/price/agricultureRetail/catalogue.do",
+    "published": "2026-12-13"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f04",
+   "claim": "사과 한 알 값이면 수입 바나나 약 800g을 살 수 있다",
+   "claim_vi": "Tiền một quả táo mua được khoảng 800g chuối (gần một nải).",
+   "value": "803",
+   "unit": "g",
+   "as_of": "2026",
+   "derived": {
+    "from": [
+     "f01",
+     "f02"
+    ],
+    "calc": "25925/10/323*100"
+   },
+   "source": {
+    "outlet": "KAMIS",
+    "url": "https://www.kamis.or.kr/customer/price/agricultureRetail/catalogue.do",
+    "published": "2026-12-13"
+   },
+   "confidence": "high",
+   "note": "Cùng nguồn, cùng năm, cùng hạng 상품, đều là giá bán lẻ."
+  },
+  {
+   "id": "f05",
+   "claim": "배(신고) 10개 소매가격은 2026년 평균 35,120원이다",
+   "claim_vi": "Lê Singo 10 quả bán lẻ trung bình 2026: 35.120 won.",
+   "value": "35120",
+   "unit": "원/10개",
+   "as_of": "2026",
+   "source": {
+    "outlet": "KAMIS(한국농수산식품유통공사)",
+    "title": "세부가격정보 > 소매가격 > 부류별",
+    "url": "https://www.kamis.or.kr/customer/price/agricultureRetail/catalogue.do",
+    "published": "2026-12-13",
+    "quote": "배 신고 10개 상품 35,120 38,728 -9.3 39,107"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f06",
+   "claim": "배 한 개 값은 약 3,512원이다",
+   "claim_vi": "Một quả lê ≈ 3.512 won.",
+   "value": "3512",
+   "unit": "원/개",
+   "as_of": "2026",
+   "derived": {
+    "from": [
+     "f05"
+    ],
+    "calc": "35120/10"
+   },
+   "source": {
+    "outlet": "KAMIS",
+    "url": "https://www.kamis.or.kr/customer/price/agricultureRetail/catalogue.do",
+    "published": "2026-12-13"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f07",
+   "claim": "수입 바나나 1kg은 2026년 평균 약 3,230원이다",
+   "claim_vi": "1kg chuối ≈ 3.230 won (trung bình 2026).",
+   "value": "3230",
+   "unit": "원/kg",
+   "as_of": "2026",
+   "derived": {
+    "from": [
+     "f01"
+    ],
+    "calc": "323*1000/100"
+   },
+   "source": {
+    "outlet": "KAMIS",
+    "url": "https://www.kamis.or.kr/customer/price/agricultureRetail/catalogue.do",
+    "published": "2026-12-13"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f08",
+   "claim": "넘베오 집계에서 한국 바나나값은 1㎏당 3.44달러였다",
+   "claim_vi": "Theo Numbeo (3/2024), chuối ở Hàn 3,44 USD/kg - đắt nhất trong các nước được so.",
+   "value": "3.44",
+   "unit": "달러/kg",
+   "as_of": "2024-03",
+   "source": {
+    "outlet": "이코노미스트",
+    "title": "무섭게 오르는 물가…K-사과·감자·바나나 값, 세계 1위",
+    "url": "https://economist.co.kr/article/view/ecn202403310002",
+    "published": "2024-03-31",
+    "quote": "품목별로는 ▲바나나(1㎏당 3.44달러) ▲감자(3.93달러) ▲오렌지(1㎏당 5.71달러) 등이 1위다."
+   },
+   "confidence": "medium",
+   "note": "Numbeo là số liệu do người dùng tự nhập (crowdsourced), không phải thống kê chính thức -> nói kèm hedge."
+  },
+  {
+   "id": "f09",
+   "claim": "같은 집계에서 한국 사과값은 1㎏ 기준 6.80달러로 95개 나라 가운데 가장 비쌌다",
+   "claim_vi": "Cùng nguồn: táo Hàn 6,80 USD/kg, đắt nhất 95 nước.",
+   "value": "6.80",
+   "unit": "달러/kg",
+   "as_of": "2024-03",
+   "source": {
+    "outlet": "이코노미스트",
+    "title": "무섭게 오르는 물가…K-사과·감자·바나나 값, 세계 1위",
+    "url": "https://economist.co.kr/article/view/ecn202403310002",
+    "published": "2024-03-31",
+    "quote": "31일 국가·도시 비교 통계 사이트 넘베오에 따르면 한국의 사과 값은 1㎏ 기준 6.80달러(약 9163원)를 기록해 다른 95개 나라들 가운데 가장 비싼 것으로 집계됐다."
+   },
+   "confidence": "medium",
+   "note": "Numbeo crowdsourced; tháng 3/2024 là đỉnh 금사과."
+  },
+  {
+   "id": "f10",
+   "claim": "1kg 기준으로 사과는 바나나의 약 2배 값이다",
+   "claim_vi": "Theo kg, táo đắt gần gấp đôi chuối (Numbeo 2024).",
+   "value": "1.98",
+   "unit": "배",
+   "as_of": "2024-03",
+   "derived": {
+    "from": [
+     "f08",
+     "f09"
+    ],
+    "calc": "6.80/3.44"
+   },
+   "source": {
+    "outlet": "이코노미스트",
+    "url": "https://economist.co.kr/article/view/ecn202403310002",
+    "published": "2024-03-31"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f11",
+   "claim": "1977년 신문에는 수입 바나나 16개 한 송이가 5500원에 거래됐다고 나온다",
+   "claim_vi": "Báo năm 1977: một nải 16 quả chuối nhập giá 5.500 won.",
+   "value": "5500",
+   "unit": "원/송이",
+   "as_of": "1977",
+   "source": {
+    "outlet": "농민신문",
+    "title": "[바나나 변천사] 1970년대 고급 수입과일 대명사…국내산은 이유식 재료로도 활용",
+    "url": "https://www.nongmin.com/article/20210611339739",
+    "published": "2021-06-11",
+    "quote": "1977년 4월21일자 한 신문에서는 수입 바나나 16개 한송이가 5500원에 거래됐다는 사실을 확인할 수 있다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f12",
+   "claim": "당시 바나나 한 개(343원)가 200원 하던 자장면보다 비쌌다",
+   "claim_vi": "Thời đó một quả chuối (343 won) đắt hơn bát mì tương đen (200 won).",
+   "value": "343",
+   "unit": "원/개",
+   "as_of": "1977",
+   "source": {
+    "outlet": "농민신문",
+    "title": "[바나나 변천사] 1970년대 고급 수입과일 대명사…국내산은 이유식 재료로도 활용",
+    "url": "https://www.nongmin.com/article/20210611339739",
+    "published": "2021-06-11",
+    "quote": "당시 200원 정도였던 자장면보다 바나나 한개(343원) 값이 더 비쌌다는 얘기다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f13",
+   "claim": "1977년 바나나 한 개 값은 자장면 한 그릇의 약 1.7배였다",
+   "claim_vi": "1977: một quả chuối ≈ 1,7 bát mì đen.",
+   "value": "1.72",
+   "unit": "배",
+   "as_of": "1977",
+   "derived": {
+    "from": [
+     "f12"
+    ],
+    "calc": "343/200"
+   },
+   "source": {
+    "outlet": "농민신문",
+    "url": "https://www.nongmin.com/article/20210611339739",
+    "published": "2021-06-11"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f14",
+   "claim": "1977년 바나나 한 송이 값이면 자장면 27그릇 반을 먹을 수 있었다",
+   "claim_vi": "1977: tiền một nải chuối = 27,5 bát mì đen.",
+   "value": "27.5",
+   "unit": "그릇",
+   "as_of": "1977",
+   "derived": {
+    "from": [
+     "f11",
+     "f12"
+    ],
+    "calc": "5500/200"
+   },
+   "source": {
+    "outlet": "농민신문",
+    "url": "https://www.nongmin.com/article/20210611339739",
+    "published": "2021-06-11"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f15",
+   "claim": "서울 자장면 평균 가격은 7,692원이다",
+   "claim_vi": "Giá mì đen trung bình ở Seoul: 7.692 won (tháng 2/2026).",
+   "value": "7692",
+   "unit": "원",
+   "as_of": "2026-02",
+   "source": {
+    "outlet": "YTN",
+    "title": "참가격 외식비 (2026년 2월 서울)",
+    "url": "https://www.ytn.co.kr/_ln/0102_202603241117013572",
+    "published": "2026-03-24",
+    "quote": "24일 한국소비자원 가격정보포털 ‘참가격’에 따르면 지난달 서울의 자장면 평균 가격은 7,692원으로 전월(7,654원)보다 약 0.5% 상승했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f16",
+   "claim": "지금은 자장면 한 그릇 값으로 바나나 약 2.4kg을 산다",
+   "claim_vi": "Nay tiền một bát mì đen mua được ~2,4kg chuối (khoảng 2 nải).",
+   "value": "2381",
+   "unit": "g",
+   "as_of": "2026",
+   "derived": {
+    "from": [
+     "f15",
+     "f01"
+    ],
+    "calc": "7692/323*100"
+   },
+   "source": {
+    "outlet": "YTN / KAMIS",
+    "url": "https://www.ytn.co.kr/_ln/0102_202603241117013572",
+    "published": "2026-03-24"
+   },
+   "confidence": "high",
+   "note": "Mì đen tháng 2/2026 (참가격, Seoul) chia giá chuối trung bình 2026 (KAMIS, toàn quốc) - quy đổi minh họa."
+  },
+  {
+   "id": "f17",
+   "claim": "1952년 상공부는 사과를 수출하는 대신 바나나를 들여왔다",
+   "claim_vi": "Năm 1952 Bộ Thương công xuất táo để đổi lấy chuối (hàng đổi hàng).",
+   "value": "1952",
+   "unit": "년",
+   "as_of": "1952",
+   "source": {
+    "outlet": "농민신문",
+    "title": "[바나나 변천사] 1970년대 고급 수입과일 대명사…국내산은 이유식 재료로도 활용",
+    "url": "https://www.nongmin.com/article/20210611339739",
+    "published": "2021-06-11",
+    "quote": "1952년 7월16일자 기사에는 상공부가 구상무역으로 사과를 수출하는 대신 바나나를 수입했다는 내용이 기록돼 있다."
+   },
+   "confidence": "high",
+   "note": "Chi tiết hook rất đẹp: 70 năm trước táo đổi lấy chuối."
+  },
+  {
+   "id": "f18",
+   "claim": "드라마 '응답하라 1988' 속 바나나 한 개 값 2000원은 2025년 물가로 한 송이 12만원쯤이다",
+   "claim_vi": "Trong 'Reply 1988', một quả chuối 2.000 won; quy ra giá 2025 thì một nải khoảng 12 vạn won.",
+   "value": "12",
+   "unit": "만원",
+   "as_of": "1988",
+   "source": {
+    "outlet": "중앙SUNDAY (다음)",
+    "title": "값 싸졌지만 누군가는 피해, 바나나 대중화의 교훈",
+    "url": "https://v.daum.net/v/20260411001855110",
+    "published": "2026-04-11",
+    "quote": "2015년 방영된 인기 드라마 ‘응답하라 1988’에는 3인 가족이 바나나 한 개를 곱게 잘라 나눠 먹는 장면이 나오는데 당시 바나나 한 개 값은 2000원. 2025년 물가로 환산하면 바나나 한 송이에 대충 12만원쯤 된다."
+   },
+   "confidence": "medium",
+   "note": "Ước tính của tác giả (GS Lee Tae-hwan), 'đại khái' -> nói kèm 추정."
+  },
+  {
+   "id": "f19",
+   "claim": "80년대까지 바나나는 값비싼 고급 과일이었다",
+   "claim_vi": "Đến thập niên 80 chuối vẫn là trái cây xa xỉ.",
+   "value": "80",
+   "unit": "년대",
+   "as_of": "1980s",
+   "source": {
+    "outlet": "중앙SUNDAY (다음)",
+    "title": "값 싸졌지만 누군가는 피해, 바나나 대중화의 교훈",
+    "url": "https://v.daum.net/v/20260411001855110",
+    "published": "2026-04-11",
+    "quote": "80년대까지 한국에서 바나나는 맛있고 영양 많은 과일일뿐더러 값비싼 고급 과일이었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f20",
+   "claim": "바나나는 1991년 수입금지 품목에서 빠졌다",
+   "claim_vi": "Năm 1991 chuối ra khỏi danh mục cấm nhập khẩu.",
+   "value": "1991",
+   "unit": "년",
+   "as_of": "1991",
+   "source": {
+    "outlet": "슬로우뉴스",
+    "title": "바나나 스캔들: 농약투성이라 일본에선 안 먹는다 '카더라'의 진실",
+    "url": "https://slownews.kr/49076",
+    "published": "2015-12-11",
+    "quote": "우선, 대한민국에서 바나나가 ‘수입금지’ 품목에서 제외된 건 1991년이다."
+   },
+   "confidence": "high",
+   "note": "Cùng bài: lệnh tự do hóa bắt đầu thi hành từ cuối 1990; mốc chính thức thường nói là 1991."
+  },
+  {
+   "id": "f21",
+   "claim": "수입이 열리자 바나나값은 눈앞에서 10분의 1로 떨어졌다",
+   "claim_vi": "Mở cửa nhập khẩu, giá chuối rơi còn 1/10 ngay trước mắt người tiêu dùng.",
+   "value": "10",
+   "unit": "분의 1",
+   "as_of": "1991",
+   "source": {
+    "outlet": "중앙SUNDAY (다음)",
+    "title": "값 싸졌지만 누군가는 피해, 바나나 대중화의 교훈",
+    "url": "https://v.daum.net/v/20260411001855110",
+    "published": "2026-04-11",
+    "quote": "바나나값이 눈앞에서 10분의 1로 떨어지는 것을 직접 본 한국 소비자들에게 이런 사실은 경제학을 공부하지 않아도 쉽게 와 닿는 것이었다."
+   },
+   "confidence": "medium",
+   "note": "Diễn đạt của tác giả, không phải chuỗi giá chính thức. Slownews (f20) nhớ rằng giá không sụp ngay mà giảm mạnh khi chuối Philippines thay chuối Ecuador (giữa thập niên 90) -> nói '몇 년 새'."
+  },
+  {
+   "id": "f22",
+   "claim": "1989년 제주 바나나 농가는 1,608가구, 재배면적은 133만 평이었다",
+   "claim_vi": "1989: Jeju có 1.608 hộ trồng chuối, 133 vạn pyeong.",
+   "value": "1608",
+   "unit": "가구",
+   "as_of": "1989",
+   "source": {
+    "outlet": "한국일보",
+    "title": "국산 바나나 사실상 전멸",
+    "url": "https://www.hankookilbo.com/news/article/199611160092022972",
+    "published": "1996-11-16",
+    "quote": "80년 제주도 서귀포지역에서 처음 시작된 바나나농사는 89년에 재배면적 133만평 재배농가 1,608가구에 이를 정도로 인기를 모았으나 91년 수입자유화가 되면서 바나나농사가구가 격감, 드디어 올해는 두 농가만이 남은 것으로 공식집계 됐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f23",
+   "claim": "1996년 제주 바나나 농가는 관광용 두 곳만 남았다",
+   "claim_vi": "Đến 1996 chỉ còn 2 hộ (trồng cho khách tham quan).",
+   "value": "1996",
+   "unit": "년",
+   "as_of": "1996",
+   "source": {
+    "outlet": "한국일보",
+    "title": "국산 바나나 사실상 전멸",
+    "url": "https://www.hankookilbo.com/news/article/199611160092022972",
+    "published": "1996-11-16",
+    "quote": "현재 국내에는 제주도 서귀포지역에서 관광객들의 견학을 위해 두 농가가 1,200평의 땅에 바나나농사를 짓고 있으나 바나나를 팔아 수익을 올리는 것이 아니라 관광수입이 주목적인 상태다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f24",
+   "claim": "국산 바나나는 1989년 2만톤을 거뒀지만 1991년 수입자유화 뒤 1993년 자취를 감췄다",
+   "claim_vi": "Chuối nội 1989 thu 2 vạn tấn, sau tự do hóa 1991 thì biến mất năm 1993.",
+   "value": "2",
+   "unit": "만톤",
+   "as_of": "1989",
+   "source": {
+    "outlet": "서울경제",
+    "title": "30년 만에 광명 찾은 국산 바나나…3배 비싸도 잘 팔리는 이유는?",
+    "url": "https://sedaily.com/NewsView/1Z47Q4MSDX",
+    "published": "2020-06-29",
+    "quote": "약 30년 전 제주에서 생산을 시작한 국산 바나나는 1989년 연간 수확량이 2만톤에 달했으나 1991년 수입자유화 조치 이후 저렴한 가격의 수입 바나나에 치여 1993년 자취를 감췄다."
+   },
+   "confidence": "high",
+   "note": "Mốc 'biến mất' khác nhau giữa báo (1993 vs 1996 còn 2 hộ) -> nói '90년대 중반까지 사실상 사라졌다'."
+  },
+  {
+   "id": "f25",
+   "claim": "개방 전 제주에선 바나나 세 상자만 팔면 자식 대학 등록금이 나온다는 말이 있었다",
+   "claim_vi": "Trước khi mở cửa, ở Jeju có câu: bán ba thùng chuối là đủ học phí đại học cho con.",
+   "value": "세 상자",
+   "unit": "",
+   "source": {
+    "outlet": "중앙SUNDAY (다음)",
+    "title": "값 싸졌지만 누군가는 피해, 바나나 대중화의 교훈",
+    "url": "https://v.daum.net/v/20260411001855110",
+    "published": "2026-04-11",
+    "quote": "시장 개방 전 제주도에서는 바나나 세 상자만 팔면 자식 대학 등록금이 나온다는 이야기가 있었다."
+   },
+   "confidence": "medium",
+   "note": "Giai thoại (이야기) - nói như lời truyền miệng."
+  },
+  {
+   "id": "f26",
+   "claim": "1994년 바나나 한 송이는 3,000~4,000원을 호가했다",
+   "claim_vi": "Một nải chuối 1994: 3.000-4.000 won; 2023: khoảng 4.000 won - danh nghĩa gần như không đổi 30 năm.",
+   "value": "4000",
+   "unit": "원/송이",
+   "as_of": "1994",
+   "source": {
+    "outlet": "팜인사이트",
+    "title": "[팩트체크] “대통령님, 바나나는 억울합니다”… 30년 데이터가 가리키는 '진짜 범인'은?",
+    "url": "https://www.farminsight.net/news/articleView.html?idxno=15620",
+    "published": "2025-12-01",
+    "quote": "1994년, 바나나 한 송이는 3,000~4,000원을 호가했다."
+   },
+   "confidence": "medium",
+   "note": "Giá theo nải (trọng lượng không cố định). Năm 2023 xem f74."
+  },
+  {
+   "id": "f27",
+   "claim": "30년 동안 바나나값은 1.1배 오르는 데 그쳤고, 소득은 5.8배 늘었다",
+   "claim_vi": "30 năm: giá chuối chỉ x1,1, thu nhập x5,8 -> giá thực rơi còn 1/5-1/3.",
+   "value": "1.1",
+   "unit": "배",
+   "as_of": "1994-2023",
+   "source": {
+    "outlet": "팜인사이트",
+    "title": "[팩트체크] “대통령님, 바나나는 억울합니다”… 30년 데이터가 가리키는 '진짜 범인'은?",
+    "url": "https://www.farminsight.net/news/articleView.html?idxno=15620",
+    "published": "2025-12-01",
+    "quote": "바나나는 1.1배, 쌀은 1.6배 오르는 데 그쳤다. 소득은 5.8배나 늘었으니, 체감 가격은 30년 전의 1/5 ~ 1/3 수준으로 폭락한 셈이다."
+   },
+   "confidence": "medium",
+   "note": "Phân tích của báo chuyên ngành, giá danh nghĩa 1994 vs 2023."
+  },
+  {
+   "id": "f28",
+   "claim": "바나나는 한 해 약 40만 톤이 들어와 수입량으로 전체 과일 중 1위다",
+   "claim_vi": "Chuối nhập ~40 vạn tấn/năm, đứng đầu mọi loại trái cây.",
+   "value": "40",
+   "unit": "만 톤",
+   "as_of": "2024",
+   "source": {
+    "outlet": "로티스(LoTIS, 물류기술 통합정보시스템)",
+    "title": "페루산 바나나 원산지는 페루산 일까?",
+    "url": "https://www.lotis.or.kr/news/5527",
+    "published": "2024-10-25",
+    "quote": "우리나라에서 바나나 연간 수입량은 약 40만 톤에 달하며 이는 전체 과일 중 1위인데, 2012년까지 필리핀산이 99%의 독점비율 이후 국내수입업체들의 수입지역 다변화 전략 등으로 중남미산 바나나 수입비중이 높아져, 현재 약 20% 비율로 페루를 비롯한 중남미산 수입이 빠른 속도로 늘고 있다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f29",
+   "claim": "바나나 수입량은 2024년 40만772t이었다",
+   "claim_vi": "Nhập chuối 2024: 400.772 tấn; 2025 (1-11): 336.000 tấn (giảm vì hết thuế hạn ngạch + tỷ giá).",
+   "value": "400772",
+   "unit": "t",
+   "as_of": "2025",
+   "source": {
+    "outlet": "농민신문 (다음)",
+    "title": "고환율·할당관세 종료…수입과일 줄 듯",
+    "url": "https://v.daum.net/v/20251219050046255",
+    "published": "2025-12-19",
+    "quote": "바나나·파인애플·망고의 2024년 수입량은 40만772t·8만1574t·3만5382t이다."
+   },
+   "confidence": "high",
+   "note": "2025 (1-11) xem f75 (관세청)."
+  },
+  {
+   "id": "f30",
+   "claim": "2025년 바나나 수입액 3억 1500만 달러 가운데 필리핀이 1억 8900만 달러, 베트남이 7150만 달러였다",
+   "claim_vi": "2025: tổng nhập chuối 315 triệu USD; Philippines 189 triệu, Việt Nam 71,5 triệu, Ecuador ~9,6%.",
+   "value": "315000000",
+   "unit": "달러",
+   "as_of": "2025",
+   "source": {
+    "outlet": "CNews(더코모디티뉴스)",
+    "title": "마트 바나나 원산지 보니 에콰도르 아니면 필리핀",
+    "url": "https://www.thecommoditiesnews.com/news/articleView.html?idxno=11094",
+    "published": "2026-05-03",
+    "quote": "지난해의 경우 전체 바나나 수입액 3억 1500만 달러 중 약 9.6%를 차지했다. 1위는 필리핀(1억 8900만 달러)이었으며 2위는 베트남(7150만 달러)이었다."
+   },
+   "confidence": "high",
+   "note": "Theo GIÁ TRỊ (USD), không phải khối lượng."
+  },
+  {
+   "id": "f31",
+   "claim": "2025년 수입액 기준 필리핀산 비중은 약 60%다",
+   "claim_vi": "Philippines ≈ 60% giá trị nhập chuối 2025.",
+   "value": "60",
+   "unit": "%",
+   "as_of": "2025",
+   "derived": {
+    "from": [
+     "f30"
+    ],
+    "calc": "189000000/315000000*100"
+   },
+   "source": {
+    "outlet": "CNews(더코모디티뉴스)",
+    "url": "https://www.thecommoditiesnews.com/news/articleView.html?idxno=11094",
+    "published": "2026-05-03"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f32",
+   "claim": "바나나는 심은 뒤 약 1년이면 수확하고, 20개 정도 달린 한 송이 무게는 평균 23~27㎏이다",
+   "claim_vi": "Chuối trồng ~1 năm là thu; một buồng (~20 quả theo bài) nặng trung bình 23-27kg.",
+   "value": "23~27",
+   "unit": "kg",
+   "as_of": "2020",
+   "source": {
+    "outlet": "서울경제",
+    "title": "30년 만에 광명 찾은 국산 바나나…3배 비싸도 잘 팔리는 이유는?",
+    "url": "https://sedaily.com/NewsView/1Z47Q4MSDX",
+    "published": "2020-06-29",
+    "quote": "바나나 모종을 심은 뒤 수확까지 걸리는 시간은 약 1년으로, 한 송이에 20개 정도가 달린 바나나의 무게는 평균 23~27㎏에 달한다."
+   },
+   "confidence": "high",
+   "note": "Số đo ở trang trại Jeju; '한 송이' ở đây là cả buồng trên cây, khác 'nải' bán ở siêu thị. So với táo: cây táo mới trồng mất vài năm mới cho quả, thu 1 lần/năm."
+  },
+  {
+   "id": "f33",
+   "claim": "바나나는 1년 내내 대량으로 수확할 수 있고, 덜 익은 상태로 따서 천천히 익힐 수 있다",
+   "claim_vi": "Chuối thu hoạch quanh năm với số lượng lớn, hái lúc còn xanh rồi ủ chín dần -> dễ xuất khẩu.",
+   "value": "1",
+   "unit": "년 내내",
+   "source": {
+    "outlet": "아시아경제",
+    "title": "[과학을읽다]바나나, 정말 멸종할까?",
+    "url": "https://view.asiae.co.kr/article/2018121315155432230",
+    "published": "2018-12-13",
+    "quote": "바나나는 1년 내내 대량으로 수확할 수 있고, 쉽게 껍질을 벗겨 먹을 수 있으며, 덜 익은 상태로 수확해 천천히 익힐 수 있어 수출도 쉽습니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f34",
+   "claim": "필리핀은 2025년 바나나 수출이 30% 늘어 세계 두 번째 수출국 자리를 되찾았다",
+   "claim_vi": "2025 Philippines xuất 3 triệu tấn chuối (+30%), giành lại vị trí số 2 thế giới sau khi hồi phục từ bệnh TR4.",
+   "value": "30",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "Philippine Daily Inquirer",
+    "title": "PH back as world's No. 2 banana exporter",
+    "url": "https://newsinfo.inquirer.net/2312160/ph-back-as-worlds-no-2-banana-exporter",
+    "published": "2026-09-27",
+    "quote": "The Philippines shipped 3 million metric tons of bananas in 2025, marking a 30-percent improvement from a year ago, based on a report from the United Nations’ Food and Agriculture Organization (FAO)."
+   },
+   "confidence": "high",
+   "note": "Khối lượng 3 triệu tấn (FAO). Hàn Quốc nhập ~40 vạn tấn/năm, tức một phần nhỏ của riêng sản lượng xuất khẩu Philippines."
+  },
+  {
+   "id": "f35",
+   "claim": "필리핀 다바오 지역 농업 노동자 최저 일당은 525페소다",
+   "claim_vi": "Lương tối thiểu ngày của lao động nông nghiệp vùng Davao (vựa chuối Mindanao): 525 peso (từ 1/9/2026).",
+   "value": "525",
+   "unit": "페소/일",
+   "as_of": "2026-09-01",
+   "source": {
+    "outlet": "People Matters SEA",
+    "title": "Davao Region minimum wage workers receive second tranche of pay hike",
+    "url": "https://sea.peoplemattersglobal.com/news/compensation-benefits/davao-region-minimum-wage-workers-receive-second-tranche-of-pay-hike-51884",
+    "published": "2026-09-01",
+    "quote": "Under the new wage rates, the daily minimum wage for workers in the agriculture sector has increased from P515 to P525."
+   },
+   "confidence": "high",
+   "note": "Lương TỐI THIỂU theo luật (Wage Order RB XI-24), áp dụng cả đồn điền; lương thực tế có thể cao hơn/thấp hơn (báo cáo NGO Nhật về vi phạm)."
+  },
+  {
+   "id": "f36",
+   "claim": "필리핀 1페소는 20.6856원이다",
+   "claim_vi": "Tỷ giá 12/12/2026: 1 PHP = 20,6856 KRW.",
+   "value": "20.6856",
+   "unit": "원",
+   "as_of": "2026-12-12",
+   "source": {
+    "outlet": "FXExchangeRate",
+    "title": "필리핀 페소(PHP) 으로 대한민국 원(KRW) 환율 역사",
+    "url": "https://kr.fxexchangerate.com/php/krw-exchange-rates-history.html",
+    "published": "2026-12-12",
+    "quote": "1 PHP = 20.6856 KRW"
+   },
+   "confidence": "medium",
+   "note": "Trang tỷ giá tham khảo; chỉ dùng để quy đổi ước tính."
+  },
+  {
+   "id": "f37",
+   "claim": "필리핀 바나나 농장 노동자의 하루 최저 일당은 약 1만 860원이다",
+   "claim_vi": "525 peso ≈ 10.860 won/ngày.",
+   "value": "10860",
+   "unit": "원/일",
+   "as_of": "2026-12",
+   "derived": {
+    "from": [
+     "f35",
+     "f36"
+    ],
+    "calc": "525*20.6856"
+   },
+   "source": {
+    "outlet": "People Matters SEA / FXExchangeRate",
+    "url": "https://sea.peoplemattersglobal.com/news/compensation-benefits/davao-region-minimum-wage-workers-receive-second-tranche-of-pay-hike-51884",
+    "published": "2026-09-01"
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f38",
+   "claim": "2026년 한국 최저임금은 시간당 1만320원이다",
+   "claim_vi": "Lương tối thiểu Hàn 2026: 10.320 won/giờ.",
+   "value": "10320",
+   "unit": "원/시간",
+   "as_of": "2026",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "최저임금 1만320원…육아기 10시 출근에 '노란봉투법' 시행[새해 달라지는 것]",
+    "url": "https://www.newsis.com/view/NISX20251230_0003460121",
+    "published": "2025-12-30",
+    "quote": "우선 2026년도 시간당 최저임금은 현행 1만30원에서 1만320원으로 290원(2.9%) 오른다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f39",
+   "claim": "필리핀 농장의 하루 일당이 한국 최저임금 한 시간치와 비슷하다",
+   "claim_vi": "Một NGÀY công đồn điền Philippines ≈ một GIỜ lương tối thiểu Hàn (tỷ lệ 1,05).",
+   "value": "1.05",
+   "unit": "배",
+   "as_of": "2026",
+   "derived": {
+    "from": [
+     "f35",
+     "f36",
+     "f38"
+    ],
+    "calc": "525*20.6856/10320"
+   },
+   "source": {
+    "outlet": "People Matters SEA / FXExchangeRate / 뉴시스",
+    "url": "https://www.newsis.com/view/NISX20251230_0003460121",
+    "published": "2025-12-30"
+   },
+   "confidence": "medium",
+   "note": "So lương tối thiểu luật định với nhau, không phải chi phí nhân công thực tế của từng nông trại."
+  },
+  {
+   "id": "f40",
+   "claim": "필리핀산 바나나는 물류가 15일밖에 걸리지 않는다",
+   "claim_vi": "Chuối Philippines đi tàu ~15 ngày; Ecuador ~40 ngày.",
+   "value": "15",
+   "unit": "일",
+   "as_of": "2024",
+   "source": {
+    "outlet": "더바이어(The Buyer)",
+    "title": "[더바이어 443호] ② 수입 과일 시장 변화",
+    "url": "https://www.withbuyer.com/news/articleView.html?idxno=24539",
+    "published": "2024-02-20",
+    "quote": "필리핀은 물류가 15일밖에 거리지 않아 시장에서 바나나가 급하게 필요할 때 즉시 공급이 가능하다는 장점이 있다."
+   },
+   "confidence": "high",
+   "note": "Ecuador xem f76."
+  },
+  {
+   "id": "f41",
+   "claim": "바나나는 산지에서 진공 포장한 채 13.8도를 유지하며 들여온다",
+   "claim_vi": "Chuối được đóng chân không, giữ 13,8 độ suốt hành trình tàu lạnh.",
+   "value": "13.8",
+   "unit": "도",
+   "source": {
+    "outlet": "슬로우뉴스",
+    "title": "바나나 스캔들: 농약투성이라 일본에선 안 먹는다 '카더라'의 진실",
+    "url": "https://slownews.kr/49076",
+    "published": "2015-12-11",
+    "quote": "산지에서 배송하는 경우 ‘진공으로 포장한 상태에서 13.8도를 유지’하면서 들여온다."
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f42",
+   "claim": "수입 바나나는 4~5일 후숙을 거치며, 다국적기업은 이천·평택·음성에 대규모 후숙저장고를 두고 있다",
+   "claim_vi": "Chuối nhập được ủ chín 4-5 ngày trong kho ủ lớn của các tập đoàn ở Icheon, Pyeongtaek, Eumseong.",
+   "value": "4∼5",
+   "unit": "일",
+   "as_of": "2021",
+   "source": {
+    "outlet": "농민신문",
+    "title": "[바나나 변천사] 1970년대 고급 수입과일 대명사…국내산은 이유식 재료로도 활용",
+    "url": "https://www.nongmin.com/article/20210611339739",
+    "published": "2021-06-11",
+    "quote": "바나나는 보통 수확 후 4∼5일 후숙기를 거쳐야 하는데 다국적기업은 경기 이천·평택, 충북 음성 등에 대규모 후숙저장고를 세워놓고 표준화·규격화된 바나나를 기성품처럼 쏟아낸다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f43",
+   "claim": "2022년 필리핀산 바나나 수입은 23만4106t, 2750억원어치였다",
+   "claim_vi": "2022: nhập 234.106 tấn chuối Philippines, trị giá 2.750 tỷ won (206,17 triệu USD).",
+   "value": "234106",
+   "unit": "t",
+   "as_of": "2022",
+   "source": {
+    "outlet": "뉴시스 (네이트)",
+    "title": "'바나나' 흔해진 이유는?…韓-필리핀 FTA 체결로 더 싸진다[세쓸통]",
+    "url": "https://news.nate.com/view/20230910n01958",
+    "published": "2023-09-10",
+    "quote": "지난해 우리나라가 수입한 필리핀산 바나나는 23만4106t(톤)입니다. 수입액만 따지면 2억617만 달러로 한화 2750억원에 달합니다."
+   },
+   "confidence": "high",
+   "note": "Giá trị nhập khẩu (giá tại cửa khẩu theo thống kê hải quan, chưa gồm thuế 30%, ủ chín, phân phối)."
+  },
+  {
+   "id": "f44",
+   "claim": "필리핀 바나나가 항구에 닿을 때 값은 1kg에 약 1,175원이다",
+   "claim_vi": "Giá nhập (tại cảng) chuối Philippines 2022 ≈ 1.175 won/kg.",
+   "value": "1175",
+   "unit": "원/kg",
+   "as_of": "2022",
+   "derived": {
+    "from": [
+     "f43"
+    ],
+    "calc": "275000000000/234106/1000"
+   },
+   "source": {
+    "outlet": "뉴시스 (네이트)",
+    "url": "https://news.nate.com/view/20230910n01958",
+    "published": "2023-09-10"
+   },
+   "confidence": "medium",
+   "note": "Đơn giá nhập khẩu bình quân, trước thuế quan và chi phí trong nước; năm 2022."
+  },
+  {
+   "id": "f45",
+   "claim": "사과 1kg은 생산자 2200원에서 소비자 6000원이 된다",
+   "claim_vi": "Táo: nông dân bán 2.200 won/kg, người tiêu dùng trả 6.000 won/kg.",
+   "value": "2200",
+   "unit": "원/kg",
+   "as_of": "2024",
+   "source": {
+    "outlet": "뉴스토마토",
+    "title": "2200원이 6000원…유통에서 3배 뛴 사과값",
+    "url": "https://newstomato.com/ReadNews.aspx?no=1228991",
+    "published": "2024-05-02",
+    "quote": "일반적인 사과 가격은 생산자(2200원=1kg), 산지 공판장(2490원), 도매시장(3400원), 대형유통·소매업체(4050원), 소비자(6000원)입니다."
+   },
+   "confidence": "medium",
+   "note": "Ví dụ 'giá điển hình' của báo năm 2024, không phải chuỗi thống kê."
+  },
+  {
+   "id": "f46",
+   "claim": "바다를 건너온 바나나의 수입 단가는 사과 농가 출하가의 절반 남짓이다",
+   "claim_vi": "Giá chuối nhập tại cảng (~1.175 won/kg) chỉ bằng ~53% giá táo tại vườn (2.200 won/kg).",
+   "value": "0.53",
+   "unit": "배",
+   "derived": {
+    "from": [
+     "f43",
+     "f45"
+    ],
+    "calc": "275000000000/234106/1000/2200"
+   },
+   "source": {
+    "outlet": "뉴시스 / 뉴스토마토",
+    "url": "https://newstomato.com/ReadNews.aspx?no=1228991",
+    "published": "2024-05-02"
+   },
+   "confidence": "medium",
+   "note": "Hai năm khác nhau (2022 vs 2024) và hai khâu khác nhau (giá nhập tại cảng vs giá nông dân bán) -> chỉ nói '절반 남짓', kèm hedge."
+  },
+  {
+   "id": "f47",
+   "claim": "신선 사과는 검역 협상이 타결된 나라가 없어 수입할 수 없고, 미국산은 1993년 신청 뒤 아직 2단계다",
+   "claim_vi": "Táo tươi không nhập được vì chưa nước nào xong đàm phán kiểm dịch; Mỹ xin từ 1993 vẫn ở bước 2.",
+   "value": "1993",
+   "unit": "년",
+   "as_of": "2026-01",
+   "source": {
+    "outlet": "foodandclimate.or.kr (농식품부 설명·KREI 농업전망 2026 정리)",
+    "title": "사과 수급 전망",
+    "url": "https://www.foodandclimate.or.kr/food-security/commodity-outlook/apple/",
+    "published": "2026-10-09",
+    "quote": "외국산 과일은 식물방역법에 따라 8단계 수입위험분석을 마쳐야 들어올 수 있습니다. 사과는 검역 협상이 타결된 나라가 없어 신선 사과를 수입할 수 없습니다. 미국·독일·뉴질랜드 등 11개국이 절차 개시를 요청했고, 미국산은 1993년 신청 뒤 2026년 1월 기준 2단계에 있습니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f48",
+   "claim": "한·필리핀 FTA로 필리핀산 바나나 관세 30%는 매해 6%씩 내려 5년 안에 없어진다",
+   "claim_vi": "FTA Hàn-Philippines: thuế chuối 30% giảm 6 điểm/năm, về 0 trong 5 năm.",
+   "value": "30",
+   "unit": "%",
+   "as_of": "2024-12",
+   "source": {
+    "outlet": "MBC",
+    "title": "\"연말 이후 필리핀산 바나나 싸져\"‥31일 한국·필리핀 FTA 발효",
+    "url": "https://imnews.imbc.com/news/2024/econo/article/6670833_36452.html",
+    "published": "2024-12-26",
+    "quote": "필리핀산 바나나 관세는 현재의 30%에서 단계적으로 낮춰 5년 안에 철폐되며 FTA 발효 첫해부터 매해 6%씩 관세가 내려갑니다."
+   },
+   "confidence": "high",
+   "note": "Chưa tìm được nguồn công bố mức thuế áp dụng đúng năm 2026 -> không nói con số thuế 2026; chỉ nói 'đang giảm dần'. Có cơ chế safeguard: vượt lượng chuẩn thì áp lại thuế."
+  },
+  {
+   "id": "f49",
+   "claim": "한·필리핀 FTA는 2024년 12월 31일 발효됐다",
+   "claim_vi": "FTA có hiệu lực ngày 31/12/2024.",
+   "value": "31",
+   "unit": "일",
+   "as_of": "2024-12-31",
+   "source": {
+    "outlet": "MBC",
+    "title": "\"연말 이후 필리핀산 바나나 싸져\"‥31일 한국·필리핀 FTA 발효",
+    "url": "https://imnews.imbc.com/news/2024/econo/article/6670833_36452.html",
+    "published": "2024-12-26",
+    "quote": "오는 31일부터 우리나라가 필리핀에 수출하는 내연기관 자동차 관세가 철폐되고, 필리핀산 바나나의 수입 관세도 5년에 걸쳐 단계적으로 없어집니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f50",
+   "claim": "베트남산 바나나는 관세가 0%라 값이 다소 싸다",
+   "claim_vi": "Chuối Việt Nam thuế 0% nên rẻ hơn chút (nhưng vị chưa ổn định).",
+   "value": "0",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "더바이어(The Buyer)",
+    "title": "[더바이어 443호] ② 수입 과일 시장 변화",
+    "url": "https://www.withbuyer.com/news/articleView.html?idxno=24539",
+    "published": "2024-02-20",
+    "quote": "그럼에도 관세가 0%이기 때문에 가격은 다소 저렴하다."
+   },
+   "confidence": "high",
+   "note": "Câu trước cùng bài: vùng trồng mới, 'vị chưa ổn định'."
+  },
+  {
+   "id": "f51",
+   "claim": "에콰도르산은 관세 30%를 5년에 걸쳐 없애기로 했고, 지금 관세는 약 24% 수준이다",
+   "claim_vi": "Ecuador (SECA): thuế 30% xóa trong 5 năm; hiện khoảng 24%.",
+   "value": "24",
+   "unit": "%",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "CNews(더코모디티뉴스)",
+    "title": "마트 바나나 원산지 보니 에콰도르 아니면 필리핀",
+    "url": "https://www.thecommoditiesnews.com/news/articleView.html?idxno=11094",
+    "published": "2026-05-03",
+    "quote": "SECA에 따라 우리나라는 바나나에 부과된 관세 30%를 5년 동안에 단계별로 철폐하기 때문이다. 현재 적용되는 관세는 약 24%수준이다."
+   },
+   "confidence": "medium",
+   "note": "Câu '24%' trong bài không ghi rõ là thuế của nước nào (có thể là mức chung/Philippines) -> chỉ dùng có hedge hoặc bỏ."
+  },
+  {
+   "id": "f52",
+   "claim": "2025년 할당관세로 바나나에 깎아 준 관세는 371억6천만원이었다",
+   "claim_vi": "2025: thuế hạn ngạch 0% cho chuối = miễn ~371,6 tỷ won thuế.",
+   "value": "371억6천만",
+   "unit": "원",
+   "as_of": "2025",
+   "source": {
+    "outlet": "골든타임즈",
+    "title": "2,653억원 관세 깎아줬는데 물가 낮춘 효과는 0.00272%",
+    "url": "https://goldentimes.kr/1232869",
+    "published": "2026-10-21",
+    "quote": "사료가 550억6천만원으로 가장 많았고 바나나 371억6천만원, 망고 219억8천만원, 설탕 211억7천만원, 커피 193억5천만원 등이었다."
+   },
+   "confidence": "high",
+   "note": "Nguồn gốc: KREI 9/2026 「농축산물 수입관세 농업분야 영향분석」, qua nghị sĩ Shin Jang-sik."
+  },
+  {
+   "id": "f53",
+   "claim": "바나나 할당관세로 수입이 늘자 감귤 생산자가격은 0.20%, 사과는 0.16% 떨어졌다",
+   "claim_vi": "Chuối nhập tăng làm giá nông dân quýt -0,20%, táo -0,16% (KREI) - chuối cạnh tranh với trái cây nội.",
+   "value": "0.16",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "골든타임즈",
+    "title": "2,653억원 관세 깎아줬는데 물가 낮춘 효과는 0.00272%",
+    "url": "https://goldentimes.kr/1232869",
+    "published": "2026-10-21",
+    "quote": "KREI는 2025년 바나나 할당관세로 바나나 수입이 증가하면서 감귤 생산자가격 0.20%, 사과 0.16%, 복숭아 0.12%, 참외 0.11%, 토마토 0.08%, 포도 0.07%, 단감 0.07%, 딸기 0.06%가 각각 하락한 것으로 분석했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f54",
+   "claim": "관세를 깎아도 모든 품목에서 소비자가격 하락폭이 생산자가격 하락폭보다 작았다",
+   "claim_vi": "KREI: giảm thuế thì giá người tiêu dùng giảm ít hơn giá người sản xuất ở mọi mặt hàng.",
+   "value": "모든 품목",
+   "unit": "",
+   "source": {
+    "outlet": "골든타임즈",
+    "title": "2,653억원 관세 깎아줬는데 물가 낮춘 효과는 0.00272%",
+    "url": "https://goldentimes.kr/1232869",
+    "published": "2026-10-21",
+    "quote": "KREI 역시 모든 품목에서 생산자 가격 하락폭보다 소비자 가격 하락폭이 작게 나타났다고 분석했다."
+   },
+   "confidence": "high",
+   "note": "Dùng cho đoạn FAIR (nghi ngờ phân phối hưởng phần giảm thuế)."
+  },
+  {
+   "id": "f55",
+   "claim": "제주 국산 유기농 바나나는 1㎏당 9,998원으로 수입 바나나의 3배다",
+   "claim_vi": "Chuối hữu cơ Jeju bán 9.998 won/kg, gấp 3 chuối nhập (2020).",
+   "value": "9998",
+   "unit": "원/kg",
+   "as_of": "2020",
+   "source": {
+    "outlet": "서울경제",
+    "title": "30년 만에 광명 찾은 국산 바나나…3배 비싸도 잘 팔리는 이유는?",
+    "url": "https://sedaily.com/NewsView/1Z47Q4MSDX",
+    "published": "2020-06-29",
+    "quote": "가격은 1㎏당 9,998원 수준으로 수입 일반 바나나의 3배에 달하지만 찾는 고객이 많아 성수기인 가을에는 지금의 3배에 달하는 주간 600박스로 물량을 확대할 계획이다."
+   },
+   "confidence": "high",
+   "note": "Giá 2020 ở Homeplus; dùng để cho thấy chi phí trồng chuối trong nhà kính sưởi ở Hàn."
+  },
+  {
+   "id": "f56",
+   "claim": "국내 바나나 재배면적은 2017년 7.6㏊에서 2019년 28㏊로 늘었다",
+   "claim_vi": "Diện tích chuối nội: 7,6ha (2017) -> 28ha (2019), vẫn rất nhỏ.",
+   "value": "28",
+   "unit": "ha",
+   "as_of": "2019",
+   "source": {
+    "outlet": "농민신문",
+    "title": "[바나나 변천사] 1970년대 고급 수입과일 대명사…국내산은 이유식 재료로도 활용",
+    "url": "https://www.nongmin.com/article/20210611339739",
+    "published": "2021-06-11",
+    "quote": "2017년 7.6㏊에서 2019년 28㏊로 2년 새 3.7배 확대됐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f57",
+   "claim": "90년대를 거치며 제주 바나나 농가는 대부분 문을 닫고 감귤·한라봉이 자리를 대신했다",
+   "claim_vi": "Thập niên 90, đa số hộ chuối Jeju đóng cửa, chuyển sang quýt, hallabong.",
+   "value": "90",
+   "unit": "년대",
+   "as_of": "1990s",
+   "source": {
+    "outlet": "중앙SUNDAY (다음)",
+    "title": "값 싸졌지만 누군가는 피해, 바나나 대중화의 교훈",
+    "url": "https://v.daum.net/v/20260411001855110",
+    "published": "2026-04-11",
+    "quote": "실제로 90년대를 거치면서 제주도의 바나나 농가는 대부분 문을 닫았고 감귤이나 한라봉 등이 그 자리를 대신했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f58",
+   "claim": "수입 바나나 100g의 2025년 12월 평균 가격은 333원으로 전년 동기보다 14.8% 올랐다",
+   "claim_vi": "12/2025: chuối 333 won/100g, +14,8% so với năm trước (do tỷ giá cao).",
+   "value": "333",
+   "unit": "원/100g",
+   "as_of": "2025-12",
+   "source": {
+    "outlet": "네이트 뉴스 [물가 돋보기]",
+    "title": "연말 과일·계란 가격 상승세···고환율·조류독감에 식탁물가 들썩",
+    "url": "https://news.nate.com/view/20251227n01672",
+    "published": "2025-12-27",
+    "quote": "수입 바나나 100g의 12월 평균 가격은 333원으로 전년 동기 대비 14.8% 올랐다."
+   },
+   "confidence": "high",
+   "note": "Câu trước: '수입과일 가격을 고환율 직격탄을 맞았다.'"
+  },
+  {
+   "id": "f59",
+   "claim": "최근 바나나값 상승은 파나마병 확산, 물류비, 1500원에 육박하는 원달라 환율 탓이 크다",
+   "claim_vi": "Giá chuối tăng gần đây chủ yếu do bệnh Panama (TR4), cước vận tải, tỷ giá gần 1.500 won/USD - không phải do trung gian 'làm giá'.",
+   "value": "1500",
+   "unit": "원/달러",
+   "as_of": "2025",
+   "source": {
+    "outlet": "팜인사이트",
+    "title": "[팩트체크] “대통령님, 바나나는 억울합니다”… 30년 데이터가 가리키는 '진짜 범인'은?",
+    "url": "https://www.farminsight.net/news/articleView.html?idxno=15620",
+    "published": "2025-12-01",
+    "quote": "최근의 가격 급등은 유통의 농간이라기보다, 파나마병(TR4) 확산과 기후 위기로 인한 전 지구적 작황 부진, 그리고 물류비 상승, 1500원에 육박하는 원달라 환율이라는 ‘공급 충격’ 탓이 크다."
+   },
+   "confidence": "medium",
+   "note": "Ý kiến phân tích của báo chuyên ngành nông nghiệp."
+  },
+  {
+   "id": "f60",
+   "claim": "올해 11월 수입 바나나 100g은 279원으로 6.06% 내렸고, 베트남산 작황이 좋아 수입량이 0.8% 늘었다",
+   "claim_vi": "13/11/2026: chuối 279 won/100g (-6,06%); chuối Việt Nam được mùa, nhập +0,8%.",
+   "value": "279",
+   "unit": "원/100g",
+   "as_of": "2026-11-13",
+   "source": {
+    "outlet": "파이낸셜뉴스",
+    "title": "제철 과일값 줄줄이 하락.. 연말 장바구니 물가 모처럼 '훈풍'",
+    "url": "https://www.fnnews.com/news/202611131557352782",
+    "published": "2026-11-15",
+    "quote": "수입 과일인 바나나(100g)는 279원으로 6.06% 하락했다. 한국농촌경제연구원 농업관측센터 관계자는 \"베트남산의 작황 호조로 수입량이 전년 대비 0.8% 증가했다\"며"
+   },
+   "confidence": "high",
+   "note": "Bài không nói rõ -6,06% so với mốc nào (có thể so tuần/tháng trước) -> chỉ nói '내렸다'."
+  },
+  {
+   "id": "f61",
+   "claim": "11월 13일 사과 10개 소매가격은 1만8281원으로 1년 전보다 30.68% 내렸다",
+   "claim_vi": "13/11/2026: táo 10 quả 18.281 won, -30,68% so với cùng kỳ (được mùa).",
+   "value": "18281",
+   "unit": "원/10개",
+   "as_of": "2026-11-13",
+   "source": {
+    "outlet": "파이낸셜뉴스",
+    "title": "제철 과일값 줄줄이 하락.. 연말 장바구니 물가 모처럼 '훈풍'",
+    "url": "https://www.fnnews.com/news/202611131557352782",
+    "published": "2026-11-15",
+    "quote": "15일 농산물유통정보(KAMIS)에 따르면 지난 13일 기준 사과 소매가격(10개)은 1만8281원으로 전년 동기대비 30.68% 하락했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f62",
+   "claim": "사과값이 30% 넘게 내린 올가을에도 사과 한 알 값이면 바나나 약 655g이다",
+   "claim_vi": "Ngay cả khi táo rẻ nhất (11/2026), một quả táo vẫn = ~655g chuối.",
+   "value": "655",
+   "unit": "g",
+   "as_of": "2026-11-13",
+   "derived": {
+    "from": [
+     "f60",
+     "f61"
+    ],
+    "calc": "18281/10/279*100"
+   },
+   "source": {
+    "outlet": "파이낸셜뉴스",
+    "url": "https://www.fnnews.com/news/202611131557352782",
+    "published": "2026-11-15"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f63",
+   "claim": "올해 사과 생산량은 49만6000t으로 10.8% 늘 전망이다",
+   "claim_vi": "Sản lượng táo 2026 dự kiến 496.000 tấn, +10,8%.",
+   "value": "49만6000",
+   "unit": "t",
+   "as_of": "2026",
+   "source": {
+    "outlet": "파이낸셜뉴스",
+    "title": "제철 과일값 줄줄이 하락.. 연말 장바구니 물가 모처럼 '훈풍'",
+    "url": "https://www.fnnews.com/news/202611131557352782",
+    "published": "2026-11-15",
+    "quote": "한국농촌경제연구원 농업관측센터에 따르면 올해 사과 생산량은 49만6000t으로 전년 대비 10.8% 증가할 것으로 예상된다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f64",
+   "claim": "지금 우리가 먹는 캐번디시는 전 세계 상업용 바나나의 90% 이상이다",
+   "claim_vi": "Giống Cavendish chiếm >90% chuối thương mại thế giới -> độc canh, dễ bị dịch.",
+   "value": "90",
+   "unit": "%",
+   "source": {
+    "outlet": "나우뉴스(서울신문)",
+    "title": "‘바나나’가 멸종위기에 처한 이유",
+    "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20240820601017",
+    "published": "2024-08-20",
+    "quote": "이를 대체해 등장한 바나나종이 바로 현재 우리가 먹고있는 캐번디시(Cavendish)로 전세계 상업용 바나나의 90% 이상을 차지하고 있다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f65",
+   "claim": "예전 주력 품종 그로미셸은 파나마병으로 1960년대에 완전히 사라졌다",
+   "claim_vi": "Giống cũ Gros Michel bị bệnh Panama xóa sổ trong thập niên 1960.",
+   "value": "1960",
+   "unit": "년대",
+   "source": {
+    "outlet": "아시아경제",
+    "title": "[과학을읽다]바나나, 정말 멸종할까?",
+    "url": "https://view.asiae.co.kr/article/2018121315155432230",
+    "published": "2018-12-13",
+    "quote": "1950년대 파나마에서 파나마병이 발병해 수출되는 바나나를 통해 전 세계로 퍼지면서 당시 바나나의 주력 품종이던 그로미셀은 1960년대에 완전히 사라집니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f66",
+   "claim": "필리핀은 과거 한국 바나나 시장의 95%를 차지했지만 병 때문에 생산이 줄어 지금은 약 65%다",
+   "claim_vi": "Philippines từng chiếm 95% thị phần, nay ~65% vì bệnh làm giảm sản lượng, chi phí tăng.",
+   "value": "65",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "더바이어(The Buyer)",
+    "title": "[더바이어 443호] ② 수입 과일 시장 변화",
+    "url": "https://www.withbuyer.com/news/articleView.html?idxno=24539",
+    "published": "2024-02-20",
+    "quote": "현재 한국 시장은 필리핀 바나나가 약 65% 시장점유율을 보이고, 이어 베트남, 코스타리카, 에콰도르·페루·과테말라 등이 차지하고 있다. 필리핀은 과거 95%의 시장점유율을 자랑했으나 필리핀 바나나의 고질적인 병으로 인해 생산량이 감소됨에 따라 원가도 오르는 추세다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f67",
+   "claim": "대통령은 '필리핀이 일본엔 500원, 한국엔 700원에 파는 거냐'고 물었다",
+   "claim_vi": "30/9/2025 tại họp nội các, TT Lee Jae-myung hỏi: 'Philippines bán cho Nhật 500 won, cho Hàn 700 won à?' và nghi độc quyền/thông đồng.",
+   "value": "700",
+   "unit": "원",
+   "as_of": "2025-09-30",
+   "source": {
+    "outlet": "이데일리 (다음)",
+    "title": "\"에이, 말이 안돼\"...李대통령, 바나나 값 오른 이유 듣더니",
+    "url": "https://v.daum.net/v/20250930185846972",
+    "published": "2025-09-30",
+    "quote": "그럼 필리핀에서 바나나 수출할 때 일본에는 500원에 팔고 한국에 700원에 팔고 그런다는 거냐?"
+   },
+   "confidence": "high",
+   "note": "500/700 là ví dụ tu từ của Tổng thống, KHÔNG phải giá thật. Bộ trưởng Song trả lời: tỷ giá cao từ 12/2023."
+  },
+  {
+   "id": "f68",
+   "claim": "칼슘 카바이드 후숙은 4~5시간이면 끝나지만 지금 한국에선 쓰지 않는다",
+   "claim_vi": "Ủ bằng đất đèn (calcium carbide) chỉ 4-5 giờ nhưng đã bị loại bỏ lâu, hiện không còn ở Hàn; nay dùng ethylene 5-7 ngày.",
+   "value": "4~5",
+   "unit": "시간",
+   "source": {
+    "outlet": "슬로우뉴스",
+    "title": "바나나 스캔들: 농약투성이라 일본에선 안 먹는다 '카더라'의 진실",
+    "url": "https://slownews.kr/49076",
+    "published": "2015-12-11",
+    "quote": "에틸렌 가스 후숙 방식이 짧아도 5일, 길면 1주일가량 소요되는 데 비하여 칼슘 카바이드를 사용하면 비용이 적게 들면서도 후숙 공정이 완료되기까지 고작 4~5시간이면 끝난다."
+   },
+   "confidence": "medium",
+   "note": "Câu sau cùng bài: '…칼슘 카바이드를 사용한 후속 공정은 현재 대한민국에는 존재하지 않는다.' Bài 2015; chưa tìm được kiểm tra mới hơn."
+  },
+  {
+   "id": "f69",
+   "claim": "2010년 일본 바나나 수입 110만 9천 톤 가운데 93%가 필리핀산이었다",
+   "claim_vi": "2010: Nhật nhập 1,109 triệu tấn chuối, 93% từ Philippines -> tin đồn 'Nhật không ăn chuối Philippines' là sai.",
+   "value": "93",
+   "unit": "%",
+   "as_of": "2010",
+   "source": {
+    "outlet": "슬로우뉴스",
+    "title": "바나나 스캔들: 농약투성이라 일본에선 안 먹는다 '카더라'의 진실",
+    "url": "https://slownews.kr/49076",
+    "published": "2015-12-11",
+    "quote": "일본에 수입된 바나나의 총 수입량은 약 110만 9천 톤이며, 이 중 1위가 필리핀산으로, 약 103만 5천 톤으로 전체 물량 중 93%를 차지하고 있으며"
+   },
+   "confidence": "high",
+   "note": "Số liệu do Bộ Nông Lâm Thủy sản Nhật trả lời tác giả."
+  },
+  {
+   "id": "f70",
+   "claim": "바나나 적정 보관 온도는 약 15~20도로, 덜 익은 바나나를 냉장고에 넣으면 껍질이 검게 변할 수 있다",
+   "claim_vi": "Bảo quản chuối ở ~15-20 độ; chuối chưa chín cho vào tủ lạnh dễ bị thâm vỏ (tổn thương lạnh).",
+   "value": "15~20",
+   "unit": "도",
+   "source": {
+    "outlet": "레이디경향",
+    "title": "“바나나 한 송이 그대로 탁자 위” 빨리 상한다…오래 가는 보관법은?",
+    "url": "https://lady.khan.co.kr/cooking/article/202611200700001",
+    "published": "2026-11-20",
+    "quote": "바나나는 열대과일로 추위에 약하다. 적절한 보관 온도는 약 15~20도다. 아직 덜 익은 바나나를 냉장고에 넣으면 숙성이 제대로 진행되지 않거나 껍질이 검게 변하는 저온장해가 발생할 수 있다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f71",
+   "claim": "껍질 벗겨 얼린 바나나는 2~3개월 안에 먹는 것이 좋다",
+   "claim_vi": "Chuối bóc vỏ đông lạnh nên dùng trong 2-3 tháng.",
+   "value": "2~3",
+   "unit": "개월",
+   "source": {
+    "outlet": "뉴스와",
+    "title": "“검은 점이 늘었는데 냉장고라니”…바나나는 껍질 벗겨 냉동",
+    "url": "https://www.news-wa.com/amp/life/lifeinfo/2026/11/24/20261124500050",
+    "published": "2026-11-24",
+    "quote": "냉동한 바나나는 2~3개월 안에 먹는 것이 좋다."
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f72",
+   "claim": "바나나는 사 온 봉지에서 꺼내 통풍이 잘되는 곳에 두는 것이 좋다",
+   "claim_vi": "Lấy chuối ra khỏi túi nilon, để chỗ thoáng (ethylene tích tụ trong túi làm chín nhanh).",
+   "value": "봉지에서 꺼내",
+   "unit": "",
+   "source": {
+    "outlet": "레이디경향",
+    "title": "바나나, 왜 봉지에 넣어 팔까?…오래오래 두고 먹는 법",
+    "url": "https://lady.khan.co.kr/cooking/article/202605080828001",
+    "published": "2026-05-08",
+    "quote": "실제로 식품 저장 관련 전문가들은 바나나를 오래 보관하려면 구매 후 봉지에서 꺼내 통풍이 잘되는 곳에 두는 것이 좋다고 조언한다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f73",
+   "claim": "바나나값은 2026년 평균이 평년보다 약 3.5% 높을 뿐이다",
+   "claim_vi": "Giá chuối 2026 chỉ cao hơn bình niên ~3,5% - rất ổn định so với táo.",
+   "value": "3.5",
+   "unit": "%",
+   "as_of": "2026",
+   "derived": {
+    "from": [
+     "f01"
+    ],
+    "calc": "(323-312)/312*100"
+   },
+   "source": {
+    "outlet": "KAMIS",
+    "url": "https://www.kamis.or.kr/customer/price/agricultureRetail/catalogue.do",
+    "published": "2026-12-13"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f74",
+   "claim": "2023년 마트에서 바나나 한 송이는 약 4,000원 내외였다",
+   "claim_vi": "2023: một nải chuối ở siêu thị khoảng 4.000 won - gần như bằng năm 1994.",
+   "value": "4000",
+   "unit": "원/송이",
+   "as_of": "2023",
+   "source": {
+    "outlet": "팜인사이트",
+    "title": "[팩트체크] “대통령님, 바나나는 억울합니다”… 30년 데이터가 가리키는 '진짜 범인'은?",
+    "url": "https://www.farminsight.net/news/articleView.html?idxno=15620",
+    "published": "2025-12-01",
+    "quote": "그렇다면 2023년은 어떨까? 마트에서 바나나 한 송이는 약 4,000원 내외다."
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f75",
+   "claim": "2025년 바나나 수입량은 11월까지 33만6000t이었다",
+   "claim_vi": "2025 (1-11): nhập 336.000 tấn chuối, ít hơn 2024 do hết thuế hạn ngạch 0% (30/6/2025) và tỷ giá.",
+   "value": "33만6000",
+   "unit": "t",
+   "as_of": "2025",
+   "source": {
+    "outlet": "농민신문 (다음)",
+    "title": "고환율·할당관세 종료…수입과일 줄 듯",
+    "url": "https://v.daum.net/v/20251219050046255",
+    "published": "2025-12-19",
+    "quote": "관세청 수출입무역통계에 따르면 올들어 11월까지 신선 바나나·파인애플·망고 수입량은 33만6000t·6만2087t·3만1698t으로 집계됐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f76",
+   "claim": "에콰도르산 바나나는 물류에 약 40일이 걸린다",
+   "claim_vi": "Chuối Ecuador mất ~40 ngày trên đường (gần đúng 'bên kia trái đất').",
+   "value": "40",
+   "unit": "일",
+   "as_of": "2024",
+   "source": {
+    "outlet": "더바이어(The Buyer)",
+    "title": "[더바이어 443호] ② 수입 과일 시장 변화",
+    "url": "https://www.withbuyer.com/news/articleView.html?idxno=24539",
+    "published": "2024-02-20",
+    "quote": "물류가 약 40일이 걸리는데도 도착 퀄리티가 충분히 유지될 정도로 바나나 상태가 좋기 때문이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f77",
+   "claim": "바나나 수입상 의혹에 반박한 농업 전문지도 한국 바나나값이 일본보다 비싼 것은 사실이라고 인정했다",
+   "claim_vi": "Ngay cả bài báo nông nghiệp phản bác nghi vấn nhà nhập khẩu cũng thừa nhận giá chuối Hàn đắt hơn Nhật là sự thật; cái còn tranh cãi là vì sao.",
+   "value": "일본보다 비싼 것은 사실",
+   "unit": "",
+   "as_of": "2025-12",
+   "source": {
+    "outlet": "팜인사이트",
+    "title": "[팩트체크] “대통령님, 바나나는 억울합니다”… 30년 데이터가 가리키는 '진짜 범인'은?",
+    "url": "https://www.farminsight.net/news/articleView.html?idxno=15620",
+    "published": "2025-12-01",
+    "quote": "대통령의 지적처럼 한국의 바나나 가격이 일본보다 비싼 것은 사실이다."
+   },
+   "confidence": "medium",
+   "note": "Cùng bài với f27/f59; nguồn phản bác nhưng vẫn thừa nhận chênh lệch với Nhật."
+  },
+  {
+   "id": "f78",
+   "claim": "농업 전문지는 일본보다 비싼 까닭을, 일본은 종합상사가 규모의 경제로 사 오고 한국은 중소규모 수입사가 주로 현물로 사 오는 구조적 한계로 설명했다",
+   "claim_vi": "Báo nông nghiệp giải thích chênh lệch với Nhật bằng cấu trúc: Nhật mua qua tổng thương xã quy mô lớn, Hàn chủ yếu do nhà nhập khẩu vừa và nhỏ mua hàng giao ngay.",
+   "value": "구조적 한계",
+   "unit": "",
+   "as_of": "2025-12",
+   "source": {
+    "outlet": "팜인사이트",
+    "title": "[팩트체크] “대통령님, 바나나는 억울합니다”… 30년 데이터가 가리키는 '진짜 범인'은?",
+    "url": "https://www.farminsight.net/news/articleView.html?idxno=15620",
+    "published": "2025-12-01",
+    "quote": "일본의 ‘종합상사(Sogo Shosha)’ 중심 농산물 조달 체계는 우리와 비교할 때 매우 고도화되어 있다. 미쓰비시 같은 거대 상사들이 전 세계 식량 자원을 입도선매하며 막강한 ‘바잉 파워(Buying Power)’를 휘두른다. 반면, 한국은 중소규모의 수입사가 주로 현물을 구매해 온다. 즉, 일본이 ‘규모의 경제’로 다양한 거래방식을 혼용해 500원에 사올 때, 우리는 중소규모의 수입업자가 플레이어로 나서고, 상대적으로 작은 시장 규모 등으로 인해 700원에 사올 수밖에 없는 구조적 한계가 존재하는 것이다."
+   },
+   "confidence": "medium",
+   "note": "500/700원 là ví dụ tu từ theo câu hỏi của Tổng thống, không phải giá thật; không đọc ra."
+  }
+ ],
+ "controversies": [
+  {
+   "topic": "수입상 담합·독과점, 일본보다 비싸다",
+   "what_viewers_believe": "\"수입상들이 바나나 가지고 가격장난질을 좀 친다고 하죠\", \"필리핀산 바나나 가격이 우리나라가 제일 비싸고 수입업자들도 단합인지 뭔가 해서 거의 독과점이라고\" (클리앙 '필리핀 바나나 가격이 장난질이 좀 심하죠'); \"도대체 중간에서 누가 장난을 치길래 이렇게 비싼가?\" (팜인사이트가 정리한 국민 정서); 대통령 \"일본에는 500원, 한국엔 700원에 파는 거냐\" (2025.9.30 국무회의)",
+   "fact_ids": [
+    "f67",
+    "f08",
+    "f58",
+    "f59",
+    "f52",
+    "f54",
+    "f27",
+    "f74",
+    "f77",
+    "f78"
+   ],
+   "handle": "Công nhận một phần: theo Numbeo 2024 chuối Hàn đắt nhất các nước được so, và KREI thấy giảm thuế không truyền hết xuống giá bán lẻ. Nhưng chưa có kết luận chính thức về thông đồng; phần tăng 2025 trùng với tỷ giá gần 1.500 won và bệnh TR4. Và nhìn 30 năm, giá chuối danh nghĩa gần như đứng yên (x1,1) khi thu nhập x5,8. Nói 1-2 câu ở FAIR, không phán ai đúng."
+  },
+  {
+   "topic": "농약·방부제 범벅 바나나, 일본은 안 먹는다",
+   "what_viewers_believe": "'수입 바나나'가 필리핀 농민을 죽이고, 농약투성이며, 일본에서는 불매 운동으로 수입이 줄어 우리나라로 몰렸다는 글이 SNS에 공유됨 (슬로우뉴스 2015 정리); \"많은 방부제와 살충, 살균을 위한 농약이 살포되었음을 알 수 있다\" (오마이뉴스 기고)",
+   "fact_ids": [
+    "f69",
+    "f41",
+    "f33",
+    "f77",
+    "f78"
+   ],
+   "handle": "Tin đồn 'Nhật không ăn' sai: 2010 Nhật nhập 1,1 triệu tấn, 93% từ Philippines. Chuối tươi lâu vì được hái xanh, chở lạnh 13,8 độ rồi ủ chín, không phải vì chất bảo quản. Có phun thuốc ở đồn điền (bằng máy bay) như mọi nơi trồng chuối - nói thẳng, khuyên bóc vỏ/rửa tay; không phóng đại."
+  },
+  {
+   "topic": "카바이드 같은 약품으로 억지로 익힌다",
+   "what_viewers_believe": "수입 바나나는 화학약품(카바이드)으로 하루 만에 노랗게 만든다",
+   "fact_ids": [
+    "f68",
+    "f42"
+   ],
+   "handle": "Ủ chín bằng ethylene (hormone tự nhiên của quả, táo cũng tỏa ra) mất 4-7 ngày ở kho Icheon/Pyeongtaek; carbide từng có nhưng đã bị loại, Slownews 2015 xác nhận không còn ở Hàn. Nguồn cũ -> nói '알려져 있다'."
+  },
+  {
+   "topic": "필리핀 농장 노동자 착취",
+   "what_viewers_believe": "\"그들의 저임금이 있었기에 3천원만 주면 푸짐한 바나나가 우리 식탁에 올라오는 것이다\" (오마이뉴스 기고, 일당 1.1달러 주장)",
+   "fact_ids": [
+    "f35",
+    "f37",
+    "f39"
+   ],
+   "handle": "Con số 1,1 USD là cũ, không dùng. Số hiện hành: lương tối thiểu nông nghiệp Davao 525 peso ≈ 1,09 vạn won/ngày - bằng khoảng một giờ lương tối thiểu Hàn. Nói như một sự thật về chênh lệch chi phí, không quy tội người mua."
+  },
+  {
+   "topic": "바나나가 멸종한다",
+   "what_viewers_believe": "파나마병 때문에 곧 바나나가 사라진다",
+   "fact_ids": [
+    "f64",
+    "f65",
+    "f34",
+    "f66"
+   ],
+   "handle": "Rủi ro có thật với giống Cavendish (>90% thương mại; Gros Michel từng biến mất thập niên 1960), nhưng 2025 Philippines đã hồi phục (+30% xuất khẩu). Nói là 'mối lo cho giá tương lai', không nói 'sắp tuyệt chủng'."
+  },
+  {
+   "topic": "바나나 개방이 국산 농가를 죽였다",
+   "what_viewers_believe": "수입 개방으로 제주 바나나 농가가 망했고, 싼 수입 과일이 사과·귤 농가까지 누른다",
+   "fact_ids": [
+    "f22",
+    "f23",
+    "f57",
+    "f53"
+   ],
+   "handle": "Đúng: 1.608 hộ (1989) còn 2 hộ (1996), chuyển sang quýt/hallabong; KREI 2026 xác nhận chuối nhập làm giá táo, quýt tại vườn giảm nhẹ (0,16-0,20%). Câu 'không ai sai cả' (아무도 잘못하지 않았는데) hợp ở đây."
+  }
+ ],
+ "seasonal_hook": "Tháng 12/2026: táo vừa rẻ hơn năm ngoái 30% (được mùa 49,6 vạn tấn) nhưng một quả táo vẫn bằng ~655g chuối - đúng lúc người 60+ đi chợ cuối năm, chuẩn bị Tết. Tin mới: KREI (9/2026, báo 10/2026) công bố miễn thuế chuối 371,6 tỷ won mà người tiêu dùng hưởng ít; chuối Việt Nam được mùa, giá chuối tháng 11 giảm. Thuế chuối Philippines đang giảm dần mỗi năm theo FTA (về 0 trong 5 năm từ cuối 2024)."
+}

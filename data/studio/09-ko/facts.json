@@ -1,0 +1,1444 @@
+{
+ "paradox": {
+  "statement": "소값은 3년 새 20% 떨어졌는데, 고깃집 한우 등심은 오히려 28.6% 올랐습니다",
+  "confirmed": true,
+  "evidence": [
+   "f01",
+   "f02",
+   "f03",
+   "f07",
+   "f08",
+   "f09",
+   "f14",
+   "f15"
+  ],
+  "note": "Nghịch lý đứng vững cho giai đoạn giá bò sụp (2020->2023/24): giá sỉ 1+ -20% trong 3 năm (f01) trong khi giá 등심 ở 15 quán Hanwoo Seoul +28,6% (f02); 2024 giá sỉ -7% mà quán vẫn 5만6000원/150g (f08-f09); 1/2023 giá sỉ thăn nội -22% mà bán lẻ chỉ -2,4% (f14). CẢNH BÁO 1: ở SIÊU THỊ giá có giảm theo (chính phủ: 6/2024 sỉ -9,5%, 등심 bán lẻ -10,2%, f12-f13) -> nghịch lý rõ nhất là ở QUÁN ĂN; tính theo won/con thì nông dân -34만, người mua -33만 (f27-f28) nên % nhỏ hơn chủ yếu vì chi phí lưu thông cố định ~855만/con. CẢNH BÁO 2: năm 2026 chu kỳ đã đảo: đàn bò giảm 11,4% so đỉnh, giá sỉ 11/2026 +15%, bán lẻ thăn nội +27,1%, 등심 cao nhất 5 năm (f38-f44). Kịch bản phải nói: 'giá bò rớt thì quán không hạ; giờ giá bò lên thì giá thịt lên ngay' và không được nói giá bò đang rẻ năm nay. Đo lường: giá sỉ = 경락/도매 thân thịt bò thiến (won/kg); giá quán = menu 1 suất 150g; giá bán lẻ = KAPE 등심 hạng 1 won/100g. KHÔNG chia trực tiếp các loại cho nhau trừ f36 (đã ghi chú khập khiễng)."
+ },
+ "angle_note": "Kể quanh một suất 등심 150g ở quán Hanwoo và một cân (600g) mua ở siêu thị: người 60+ nhớ thời 'giá bò rớt thảm' 2023-24 mà quán vẫn 6만원, giờ cuối 2026 giá lại cao nhất 5 năm trước Tết. Video giải thích 3 lý do (chi phí lưu thông cố định ~855만/con, phần nướng chỉ là lát mỏng của con bò, giá quán là tiền người-điện-mặt bằng chứ không phải giá thịt) và dặn cách mua Hanwoo Tết khôn ngoan: đợt giảm giá chính phủ, hạng 1/2 thay vì 1++, phần 불고기/국거리, shop trực tiếp, app 여기고기, kiểm số 이력.",
+ "topic_fit": {
+  "scores": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "T4": 1,
+   "T5": 1,
+   "T6": 1,
+   "T7": 1
+  },
+  "angle": "Một vật: miếng 등심 Hanwoo (suất 150g ở quán / một cân 600g ở chợ). Nghịch lý < 25 chữ: '소값은 떨어져도 고깃집 등심은 올랐다'. Khung người mua tỉnh táo: 'tại thương lái ăn chặn' là đúng một nửa; nửa còn lại là chi phí cố định, phần nướng hiếm, và giá quán là giá dịch vụ. Biết vậy thì mua Hanwoo ở đâu, lúc nào, hạng nào cho Tết 2027. Không dùng khung 'bị lừa'.",
+  "verdict_quote": "한우는 집에서만 먹어요",
+  "why": "Không có điểm 0. T2=2: 60+ mua Hanwoo ít nhất dịp 명절/quà biếu và đi quán. T6=1: kênh tham chiếu 얄궂은 경제학 chưa có video bò/Hanwoo trong mẫu 11/11-4/12/2026 (lưu ý: kênh khác '아는게 힘이다' đăng 9/11/2026 video cùng đề 'TOP4', chỉ 4,7k view). Tổng 8/8."
+ },
+ "facts": [
+  {
+   "id": "f01",
+   "claim": "한우 도매가격은 3년 전보다 1+등급 기준 20% 떨어졌다",
+   "claim_vi": "Giá sỉ bò Hanwoo hạng 1+ giảm 20% so với 3 năm trước (2020 -> 3/2023).",
+   "value": "20",
+   "unit": "%",
+   "as_of": "2023-03",
+   "source": {
+    "outlet": "매일경제(다음뉴스)",
+    "title": "식당서 한우 먹으려면…1인분에 6만원 훌쩍",
+    "url": "https://v.daum.net/v/0XTjPXg1np",
+    "published": "2023-03-20",
+    "quote": "치솟는 음식점 한우 가격과 달리 한우 도매가격은 3년 전과 비교하면 '투뿔(1++)' 등급 기준 12%, '원뿔(1+)' 등급 기준 20% 하락했다."
+   },
+   "confidence": "high",
+   "note": "Giá sỉ (thân thịt, bán nguyên con), không phải giá bán lẻ. 1++ giảm 12%."
+  },
+  {
+   "id": "f02",
+   "claim": "서울 한우전문점 등심 값은 2020년보다 평균 28.6%, 안심은 34.8% 올랐다",
+   "claim_vi": "Giá thăn lưng (등심) ở quán chuyên Hanwoo Seoul tăng 28,6% so với 2020; thăn nội (안심) +34,8%.",
+   "value": "28.6",
+   "unit": "%",
+   "as_of": "2023-03",
+   "source": {
+    "outlet": "매일경제(다음뉴스)",
+    "title": "식당서 한우 먹으려면…1인분에 6만원 훌쩍",
+    "url": "https://v.daum.net/v/0XTjPXg1np",
+    "published": "2023-03-20",
+    "quote": "3년 전인 2020년 가격과 비교하면 등심은 평균 28.6%, 안심은 평균 34.8% 올랐다."
+   },
+   "confidence": "high",
+   "note": "Khảo sát 15 quán nổi tiếng ở Seoul do 한국물가정보 làm cho 매일경제, giá menu quán (không phải siêu thị)."
+  },
+  {
+   "id": "f03",
+   "claim": "서울 주요 15개 한우전문 음식점의 등심 150g 값은 평균 6만299원이었다",
+   "claim_vi": "15 quán Hanwoo lớn ở Seoul: 150g thăn lưng trung bình 60.299 won.",
+   "value": "6만299",
+   "unit": "원",
+   "as_of": "2023-03",
+   "source": {
+    "outlet": "매일경제(다음뉴스)",
+    "title": "식당서 한우 먹으려면…1인분에 6만원 훌쩍",
+    "url": "https://v.daum.net/v/0XTjPXg1np",
+    "published": "2023-03-20",
+    "quote": "20일 매일경제신문이 가격조사 전문기관 한국물가정보에 의뢰해 서울 지역 주요 15개 한우전문 음식점의 이달 초 기준 등심·안심 판매 가격을 조사한 결과 150g 기준 등심은 평균 6만299원, 안심은 평균 6만6904원으로 집계됐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f04",
+   "claim": "일부 고깃집은 값은 그대로 두고 1인분을 180g에서 150g으로 줄였다",
+   "claim_vi": "Một số quán giữ giá nhưng giảm suất từ 180g xuống 150g (tăng giá ngầm).",
+   "value": "150",
+   "unit": "g",
+   "as_of": "2023-03",
+   "source": {
+    "outlet": "매일경제(다음뉴스)",
+    "title": "식당서 한우 먹으려면…1인분에 6만원 훌쩍",
+    "url": "https://v.daum.net/v/0XTjPXg1np",
+    "published": "2023-03-20",
+    "quote": "일부 음식점은 가격은 그대로 두고 1인분 정량을 기존 180g에서 150g으로 줄이는 방식으로 사실상 가격 인상을 하기도 했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f05",
+   "claim": "대형마트 한우 등심 1인분은 2만원 선으로 고깃집 6만원의 3분의 1 수준이다",
+   "claim_vi": "Một suất thăn lưng Hanwoo ở siêu thị khoảng 20.000 won, bằng 1/3 giá quán (60.000).",
+   "value": "2만",
+   "unit": "원",
+   "as_of": "2023-03",
+   "source": {
+    "outlet": "매일경제(다음뉴스)",
+    "title": "식당서 한우 먹으려면…1인분에 6만원 훌쩍",
+    "url": "https://v.daum.net/v/0XTjPXg1np",
+    "published": "2023-03-20",
+    "quote": "대형마트 한우 등심 1인분 가격은 2만원 선으로 음식점 평균 6만원과 비교하면 3분의 1 수준이다."
+   },
+   "confidence": "high",
+   "note": "'2만원 선' là con số làm tròn của báo; dùng hedge '정도'."
+  },
+  {
+   "id": "f06",
+   "claim": "식당 측은 인건비와 전기료가 올라 값을 내릴 수 없다고 말했다",
+   "claim_vi": "Phía quán nói: giá sỉ dao động nên khó hạ ngay, lại thêm lương nhân viên, tiền điện tăng.",
+   "value": "",
+   "unit": "",
+   "as_of": "2023-03",
+   "source": {
+    "outlet": "매일경제(다음뉴스)",
+    "title": "식당서 한우 먹으려면…1인분에 6만원 훌쩍",
+    "url": "https://v.daum.net/v/0XTjPXg1np",
+    "published": "2023-03-20",
+    "quote": "한 음식점 관계자는 \"한우 가격 변동폭이 심해 도매가격이 떨어졌다고 당장 가격에 반영하기 힘들고, 그 밖에도 인건비와 전기료 등이 많이 올라 가격을 올릴 수밖에 없다\"고 말했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f07",
+   "claim": "고깃집 등심 1인분은 2022년 1분기 5만8511원에서 처음 6만원을 넘었다",
+   "claim_vi": "Suất thăn lưng ở quán: quý 1/2022 là 58.511 won, đầu 2023 lần đầu vượt 60.000.",
+   "value": "5만8511",
+   "unit": "원",
+   "as_of": "2022",
+   "source": {
+    "outlet": "매일경제(다음뉴스)",
+    "title": "식당서 한우 먹으려면…1인분에 6만원 훌쩍",
+    "url": "https://v.daum.net/v/0XTjPXg1np",
+    "published": "2023-03-20",
+    "quote": "한우 등심 1인분 가격은 지난해 1분기 기준 평균 5만8511원이었는데 처음으로 6만원을 넘어선 것이다."
+   },
+   "confidence": "high",
+   "note": "Quote nói '지난해 1분기' = 2022 (bài 3/2023)."
+  },
+  {
+   "id": "f08",
+   "claim": "2024년 5월 한우 도매가격은 1kg당 1만6846원으로 1년 전보다 7% 내렸다",
+   "claim_vi": "Tháng 5/2024 giá sỉ Hanwoo 16.846 won/kg, giảm 7% so với năm trước.",
+   "value": "1만6846",
+   "unit": "원/kg",
+   "as_of": "2024-05",
+   "source": {
+    "outlet": "세계일보",
+    "title": "한우 가격 내려간다는데, 고깃집 가격은 왜 오르나요",
+    "url": "https://www.segye.com/newsView/20240610510205",
+    "published": "2024-06-11",
+    "quote": "지난달 한우 도매가격은 1kg당 1만6846원으로 1년 전보다 7% 하락했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f09",
+   "claim": "같은 때 서울 용산의 한 한우전문점은 등심 1인분(150g)을 5만6000원에 팔았다",
+   "claim_vi": "Cùng lúc, một quán Hanwoo ở Yongsan bán suất thăn lưng 150g giá 56.000 won.",
+   "value": "5만6000",
+   "unit": "원",
+   "as_of": "2024-06",
+   "source": {
+    "outlet": "세계일보",
+    "title": "한우 가격 내려간다는데, 고깃집 가격은 왜 오르나요",
+    "url": "https://www.segye.com/newsView/20240610510205",
+    "published": "2024-06-11",
+    "quote": "서울 용산 A한우전문점의 경우 한우불고기 1인분(120g)을 5만3000~6만3000원에, 한우 등심 1인분(150g)을 5만6000원에 각각 판매했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f10",
+   "claim": "서울의 한 고깃집 채끝등심 150g 1인분은 4만6000원, 100g에 3만원 수준이다",
+   "claim_vi": "Một quán ở Seoul: suất 150g 채끝등심 46.000 won, ~30.000 won/100g.",
+   "value": "4만6000",
+   "unit": "원",
+   "as_of": "2024-07",
+   "source": {
+    "outlet": "세계일보",
+    "title": "한우농가 경영난 심각하다는데…‘등심’ 1인분에 4만6000원?",
+    "url": "https://www.segye.com/newsView/20240704502168",
+    "published": "2024-07-04",
+    "quote": "서울의 한 고깃집, 한우 채끝등심 150g 1인분 가격은 4만6000원으로 100g에 3만원 수준이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f11",
+   "claim": "같은 때 대형마트 한우 등심 100g은 1만4980원으로 대체로 식당의 절반 선이다",
+   "claim_vi": "Siêu thị: thăn lưng Hanwoo 14.980 won/100g, khoảng một nửa giá quán.",
+   "value": "1만4980",
+   "unit": "원/100g",
+   "as_of": "2024-07",
+   "source": {
+    "outlet": "세계일보",
+    "title": "한우농가 경영난 심각하다는데…‘등심’ 1인분에 4만6000원?",
+    "url": "https://www.segye.com/newsView/20240704502168",
+    "published": "2024-07-04",
+    "quote": "대형마트에선 한우 등심 100g의 가격은 1만4980원이다. 등급에 따라 다르지만 대체로 음식점 가격의 절반 선이다."
+   },
+   "confidence": "high",
+   "note": "Giá siêu thị này không ghi hạng; so sánh với quán chỉ mang tính minh hoạ."
+  },
+  {
+   "id": "f12",
+   "claim": "정부 설명: 2024년 6월 도매가격이 9.5% 내릴 때 등심 1등급 소비자가격은 10.2% 내렸다",
+   "claim_vi": "Chính phủ: 6/2024 giá sỉ -9,5%, giá bán lẻ 등심 hạng 1 -10,2% (tức siêu thị có giảm theo).",
+   "value": "10.2",
+   "unit": "%",
+   "as_of": "2024-06",
+   "source": {
+    "outlet": "대한민국 정책브리핑(농식품부)",
+    "title": "농식품부 “한우 소비자가격, 도매가 변동분 반영돼 하락 중”",
+    "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148931333",
+    "published": "2024-07-11",
+    "quote": "2024년 6월 한우 도매가격(거세우)은 16,715원/㎏으로 전년 동기 대비 9.5% 하락했으며, 같은 시기 한우 소비자가격은(등심 1등급)은 8,481원/㎏으로 전년 동기 대비 10.2% 하락하는 등"
+   },
+   "confidence": "high",
+   "note": "Văn bản bộ ghi '8,481원/㎏' nhưng thực ra là /100g (lỗi đơn vị trong nguồn). Đây là giá bán lẻ (KAPE), không phải giá quán."
+  },
+  {
+   "id": "f13",
+   "claim": "등심 1등급 소비자가격은 2020년 100g당 10,006원에서 2024년 8,481원으로 내려 2020년 수준보다도 낮아졌다",
+   "claim_vi": "Giá bán lẻ 등심 hạng 1: 10.006 won/100g (6/2020) -> 8.481 (6/2024).",
+   "value": "8,481",
+   "unit": "원/100g",
+   "as_of": "2024-06",
+   "source": {
+    "outlet": "대한민국 정책브리핑(농식품부)",
+    "title": "농식품부 “한우 소비자가격, 도매가 변동분 반영돼 하락 중”",
+    "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148931333",
+    "published": "2024-07-11",
+    "quote": "같은 시기 등심 1등급 소비자가격은 소고기 가격이 본격적으로 상승하기 전인 2020년 수준보다도 낮고, 설도 1등급 소비자가격은 8년 전인 2016년 수준 보다도 낮아졌습니다. * 등심 1등급 : (’20.6월) 10,006원/100g → (’22.6월) 10,523 → (’24.6월) 8,481"
+   },
+   "confidence": "high",
+   "note": "Cùng giai đoạn này giá quán (f02) lại tăng: mấu chốt của nghịch lý là ở quán ăn, không phải ở siêu thị."
+  },
+  {
+   "id": "f14",
+   "claim": "2023년 1월 대형유통업체 안심 1등급 도매가격은 22.0% 내렸지만 소비자가격은 2.4% 내리는 데 그쳤다",
+   "claim_vi": "1/2023: giá sỉ thăn nội hạng 1 ở chuỗi lớn -22,0% nhưng giá bán lẻ chỉ -2,4%.",
+   "value": "2.4",
+   "unit": "%",
+   "as_of": "2023-01",
+   "source": {
+    "outlet": "오피니언뉴스",
+    "title": "한우값 폭락에도 소비자 체감 여전히 '시들'",
+    "url": "https://www.opinionnews.co.kr/news/articleView.html?idxno=81000",
+    "published": "2023-02-23",
+    "quote": "대형유통업체의 안심(100g) 1등급의 지난달 평균 도매가격은 6336원으로 전년 동월(8118원) 대비 22.0% 하락한 것으로 나타났다. 같은 기간 소비자가격은 2.4% 하락했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f15",
+   "claim": "2023년 1월 한우 평균 도매가격은 ㎏당 1만 5904원으로 1년 전보다 20.4% 폭락했다",
+   "claim_vi": "1/2023 giá sỉ Hanwoo 15.904 won/kg, giảm 20,4% so với cùng kỳ.",
+   "value": "20.4",
+   "unit": "%",
+   "as_of": "2023-01",
+   "source": {
+    "outlet": "오피니언뉴스",
+    "title": "한우값 폭락에도 소비자 체감 여전히 '시들'",
+    "url": "https://www.opinionnews.co.kr/news/articleView.html?idxno=81000",
+    "published": "2023-02-23",
+    "quote": "23일 농림축산식품부에 따르면 지난달 기준 한우 평균 도매가격은 ㎏당 1만 5904원으로 전년 동월(1만 9972원) 대비 20.4% 폭락했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f16",
+   "claim": "한우 거세 도매가격은 2021년 ㎏당 평균 2만2667원에서 2022년 2만980원으로 떨어졌다",
+   "claim_vi": "Giá sỉ bò thiến: TB 22.667 won/kg (2021) -> 20.980 (2022).",
+   "value": "2만980",
+   "unit": "원/kg",
+   "as_of": "2022",
+   "source": {
+    "outlet": "세계일보",
+    "title": "한우값은 ‘뚝뚝’ 소비자는 ‘감감’… 문제는 유통구조",
+    "url": "https://www.segye.com/newsView/20230209525438",
+    "published": "2023-02-12",
+    "quote": "2021년 1㎏당(한우 거세) 평균 2만2667원이던 도매가격은 지난해에는 2만980까지 떨어졌다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f17",
+   "claim": "2022년 등심 1등급 100g 평균 소비자가격은 1만553원으로 전년(1만298원)과 큰 차이가 없었다",
+   "claim_vi": "Bán lẻ 등심 hạng 1 năm 2022: 10.553 won/100g, gần như bằng 2021 (10.298).",
+   "value": "1만553",
+   "unit": "원/100g",
+   "as_of": "2022",
+   "source": {
+    "outlet": "세계일보",
+    "title": "한우값은 ‘뚝뚝’ 소비자는 ‘감감’… 문제는 유통구조",
+    "url": "https://www.segye.com/newsView/20230209525438",
+    "published": "2023-02-12",
+    "quote": "실제 지난해 한우 1등급 등심 100g의 평균 소비자가격은 1만553원으로, 전년(1만298원)과 큰 차이가 없었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f18",
+   "claim": "600㎏ 한우 암소 산지가격은 1년 새 602만6000원에서 447만3000원으로 떨어졌다",
+   "claim_vi": "Giá bò cái 600kg tại trại: 6,026 triệu -> 4,473 triệu won trong 1 năm (1/2022 -> 1/2023).",
+   "value": "447만3000",
+   "unit": "원",
+   "as_of": "2023-01",
+   "source": {
+    "outlet": "세계일보",
+    "title": "한우값은 ‘뚝뚝’ 소비자는 ‘감감’… 문제는 유통구조",
+    "url": "https://www.segye.com/newsView/20230209525438",
+    "published": "2023-02-12",
+    "quote": "600㎏ 한우 암소의 산지가격은 지난해(1월 기준) 602만6000원에서 올해 447만3000원까지 하락했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f19",
+   "claim": "한우 사육 마릿수는 2015년 276만9000마리에서 2022년 352만8000마리까지 7년 연속 늘었다",
+   "claim_vi": "Đàn Hanwoo: 2,769 triệu con (2015) -> 3,528 triệu (2022), tăng 7 năm liền.",
+   "value": "352만8000",
+   "unit": "마리",
+   "as_of": "2022",
+   "source": {
+    "outlet": "세계일보",
+    "title": "한우값은 ‘뚝뚝’ 소비자는 ‘감감’… 문제는 유통구조",
+    "url": "https://www.segye.com/newsView/20230209525438",
+    "published": "2023-02-12",
+    "quote": "2015년 276만9000마리던 한우는 지난해(352만8000마리)까지 7년 연속 늘었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f20",
+   "claim": "거세 한우 1+등급 한 마리를 팔아 농가가 받는 돈은 2023년 840만2070원에서 2024년 806만4284원으로 4.0% 줄었다",
+   "claim_vi": "Tiền nông dân nhận cho 1 con bò thiến 1+: 8.402.070 -> 8.064.284 won (-4,0%).",
+   "value": "806만4284",
+   "unit": "원",
+   "as_of": "2024",
+   "source": {
+    "outlet": "머니투데이(서플 전재)",
+    "title": "한우 한 마리 유통비용 855만원…고깃값 낮출 해법은",
+    "url": "https://supple.kr/news/cmwzjo951v4f8kwp84epfon26",
+    "published": "2026-11-28",
+    "quote": "28일 축산물품질평가원(축평원)에 따르면 거세 한우 1+등급의 마리당 농가 수취가격은 2023년 840만2070원에서 2024년 806만4284원으로 4.0% 떨어졌다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f21",
+   "claim": "같은 기간 한 마리 기준 소비자가격은 1694만9425원에서 1662만1400원으로 1.9% 내렸다",
+   "claim_vi": "Giá người tiêu dùng quy cho 1 con: 16.949.425 -> 16.621.400 won (-1,9%).",
+   "value": "1.9",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "머니투데이(서플 전재)",
+    "title": "한우 한 마리 유통비용 855만원…고깃값 낮출 해법은",
+    "url": "https://supple.kr/news/cmwzjo951v4f8kwp84epfon26",
+    "published": "2026-11-28",
+    "quote": "같은 기간 한 마리 기준으로 환산한 소비자가격은 1694만9425원에서 1662만1400원으로 1.9% 내렸다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f22",
+   "claim": "한 마리당 유통비용은 854만7355원에서 855만7116원으로 오히려 조금 늘었다",
+   "claim_vi": "Chi phí lưu thông mỗi con: 8.547.355 -> 8.557.116 won, còn tăng nhẹ.",
+   "value": "855만7116",
+   "unit": "원",
+   "as_of": "2024",
+   "source": {
+    "outlet": "머니투데이(서플 전재)",
+    "title": "한우 한 마리 유통비용 855만원…고깃값 낮출 해법은",
+    "url": "https://supple.kr/news/cmwzjo951v4f8kwp84epfon26",
+    "published": "2026-11-28",
+    "quote": "같은 기간 마리당 유통비용은 854만7355원에서 855만7116원으로 오히려 소폭 늘었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f23",
+   "claim": "출하부터 소매까지 유통비용은 한우 소매가격의 51.5%이고, 인건비·임차료 같은 간접비가 27.7%로 가장 컸다",
+   "claim_vi": "Chi phí lưu thông = 51,5% giá bán lẻ; lớn nhất là chi phí gián tiếp (lương, thuê mặt bằng) 27,7%.",
+   "value": "51.5",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "머니투데이(서플 전재)",
+    "title": "소 키운 농가 806만원, 유통비 855만원…배보다 배꼽이 커진 한우값",
+    "url": "https://supple.kr/news/cmx10wdrs0ah9kwp8pw5b2w50",
+    "published": "2026-11-29",
+    "quote": "축평원 조사에서 출하부터 소매까지의 유통비용은 한우 소매가격의 51.5%였다. 항목별로는 인건비·임차료 등 간접비가 소매가격의 27.7%로 가장 컸다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f24",
+   "claim": "도매가가 내려도 매장의 인건비·임차료는 그대로 들고, 앞서 산 재고 때문에 시차도 생긴다",
+   "claim_vi": "Giá sỉ giảm nhưng lương, tiền thuê vẫn vậy; hàng tồn mua giá cũ khiến giá bán chậm theo.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "머니투데이(서플 전재)",
+    "title": "한우 한 마리 유통비용 855만원…고깃값 낮출 해법은",
+    "url": "https://supple.kr/news/cmwzjo951v4f8kwp84epfon26",
+    "published": "2026-11-28",
+    "quote": "매장 단계에서도 비용은 바로 줄지 않는다. 도매가가 내려도 인건비·임차료는 그대로 든다. 앞서 들여온 재고를 파는 동안 새 매입가격이 판매가에 반영되기까지 시차가 생기기도 한다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f25",
+   "claim": "소고기 유통비용률은 2017년 49.9%, 2021년 54% 등 해마다 50% 안팎이었다",
+   "claim_vi": "Tỉ lệ chi phí lưu thông thịt bò 2017-2021 luôn quanh 50% (49,9% ... 54%).",
+   "value": "54",
+   "unit": "%",
+   "as_of": "2021",
+   "source": {
+    "outlet": "세계일보",
+    "title": "한우값은 ‘뚝뚝’ 소비자는 ‘감감’… 문제는 유통구조",
+    "url": "https://www.segye.com/newsView/20230209525438",
+    "published": "2023-02-12",
+    "quote": "소고기 소매가격에서 유통비가 차지하는 비중을 뜻하는 유통비용률은 2017년 49.9%, 2018년 51.2%, 2019년 49.7%, 2020년 49%, 2021년 54%로 매년 50% 전후를 기록했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f26",
+   "claim": "유통비용이 농가 몫보다 한 마리에 49만원쯤 더 많다",
+   "claim_vi": "Chi phí lưu thông nhiều hơn phần nông dân nhận ~492.832 won/con.",
+   "value": "492832",
+   "unit": "원",
+   "as_of": "2024",
+   "derived": {
+    "from": [
+     "f20",
+     "f22"
+    ],
+    "calc": "8557116-8064284"
+   },
+   "source": {
+    "outlet": "머니투데이(서플 전재)",
+    "title": "한우 한 마리 유통비용 855만원…고깃값 낮출 해법은",
+    "url": "https://supple.kr/news/cmwzjo951v4f8kwp84epfon26",
+    "published": "2026-11-28"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f27",
+   "claim": "2023→2024 농가 수취가격은 한 마리에 약 34만원 줄었다",
+   "claim_vi": "Phần nông dân nhận giảm ~337.786 won/con.",
+   "value": "337786",
+   "unit": "원",
+   "as_of": "2024",
+   "derived": {
+    "from": [
+     "f20"
+    ],
+    "calc": "8402070-8064284"
+   },
+   "source": {
+    "outlet": "머니투데이(서플 전재)",
+    "title": "한우 한 마리 유통비용 855만원…고깃값 낮출 해법은",
+    "url": "https://supple.kr/news/cmwzjo951v4f8kwp84epfon26",
+    "published": "2026-11-28"
+   },
+   "confidence": "high",
+   "note": "Báo MT tóm tắt: nông dân -34만, người tiêu dùng -33만 -> tính theo won thì giảm gần như trọn vẹn; % nhỏ hơn chỉ vì gốc giá bán lẻ lớn gấp đôi."
+  },
+  {
+   "id": "f28",
+   "claim": "같은 기간 소비자가격은 한 마리에 약 33만원 줄었다",
+   "claim_vi": "Giá người tiêu dùng (quy 1 con) giảm ~328.025 won.",
+   "value": "328025",
+   "unit": "원",
+   "as_of": "2024",
+   "derived": {
+    "from": [
+     "f21"
+    ],
+    "calc": "16949425-16621400"
+   },
+   "source": {
+    "outlet": "머니투데이(서플 전재)",
+    "title": "한우 한 마리 유통비용 855만원…고깃값 낮출 해법은",
+    "url": "https://supple.kr/news/cmwzjo951v4f8kwp84epfon26",
+    "published": "2026-11-28"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f29",
+   "claim": "한우 한 마리에서 나오는 살코기는 평균 273.4kg이다",
+   "claim_vi": "Một con Hanwoo cho trung bình 273,4kg thịt nạc.",
+   "value": "273.4",
+   "unit": "kg",
+   "as_of": "2021",
+   "source": {
+    "outlet": "데일리벳(농촌진흥청 자료)",
+    "title": "한우 마리당 273kg 고기 생산‥돼지는 62kg",
+    "url": "https://www.dailyvet.co.kr/print?id=146210",
+    "published": "2021-04-21",
+    "quote": "이중 살코기량은 평균 273.4kg을 기록했다."
+   },
+   "confidence": "high",
+   "note": "Số liệu tỉ lệ thịt xẻ của 농진청 (khảo sát 2016-2020), công bố 4/2021."
+  },
+  {
+   "id": "f30",
+   "claim": "한 마리에서 등심은 35kg, 안심은 7kg만 나온다",
+   "claim_vi": "Một con chỉ cho 35kg thăn lưng, 7kg thăn nội (sườn 54kg, nạm 41kg).",
+   "value": "35",
+   "unit": "kg",
+   "as_of": "2021",
+   "source": {
+    "outlet": "데일리벳(농촌진흥청 자료)",
+    "title": "한우 마리당 273kg 고기 생산‥돼지는 62kg",
+    "url": "https://www.dailyvet.co.kr/print?id=146210",
+    "published": "2021-04-21",
+    "quote": "주요 부위별로는 갈비가 54kg으로 가장 많았다. 양지는 약 41kg, 등심 35kg, 안심 7kg이 한우 1마리에서 생산됐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f31",
+   "claim": "등심은 한 마리 살코기의 약 12.8%로, 여덟 근 중 한 근꼴이다",
+   "claim_vi": "Thăn lưng ~12,8% thịt nạc của con bò, khoảng 1 trong 8 cân.",
+   "value": "12.8",
+   "unit": "%",
+   "as_of": "2021",
+   "derived": {
+    "from": [
+     "f29",
+     "f30"
+    ],
+    "calc": "35/273.4*100"
+   },
+   "source": {
+    "outlet": "데일리벳(농촌진흥청 자료)",
+    "title": "한우 마리당 273kg 고기 생산‥돼지는 62kg",
+    "url": "https://www.dailyvet.co.kr/print?id=146210",
+    "published": "2021-04-21"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f32",
+   "claim": "안심은 한 마리 살코기의 약 2.6%로, 마흔 근 중 한 근꼴이다",
+   "claim_vi": "Thăn nội chỉ ~2,6% thịt nạc, khoảng 1 trong 40 cân.",
+   "value": "2.56",
+   "unit": "%",
+   "as_of": "2021",
+   "derived": {
+    "from": [
+     "f29",
+     "f30"
+    ],
+    "calc": "7/273.4*100"
+   },
+   "source": {
+    "outlet": "데일리벳(농촌진흥청 자료)",
+    "title": "한우 마리당 273kg 고기 생산‥돼지는 62kg",
+    "url": "https://www.dailyvet.co.kr/print?id=146210",
+    "published": "2021-04-21"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f33",
+   "claim": "구이용 부위는 값이 잘 안 내려가며, 등심은 소 전체의 5~8% 수준이다",
+   "claim_vi": "Phần nướng (등심/안심/채끝) gần như không giảm giá; 등심 chỉ chiếm 5-8% con bò (theo ngành).",
+   "value": "8",
+   "unit": "%",
+   "as_of": "2023-02",
+   "source": {
+    "outlet": "세계일보",
+    "title": "한우값은 ‘뚝뚝’ 소비자는 ‘감감’… 문제는 유통구조",
+    "url": "https://www.segye.com/newsView/20230209525438",
+    "published": "2023-02-12",
+    "quote": "소비자들이 많이 찾는 등심, 안심, 채끝살 등 구이용 제품은 가격 하락의 영향을 거의 받지 않는다는 게 업계 설명이다. 등심의 경우 소 전체에서 차지하는 비중은 5∼8% 수준에 그치기에 수요에 비해 공급이 많다고 하기 어려운 상황이다."
+   },
+   "confidence": "medium",
+   "note": "'업계 설명' -> hedge. Khác f31 vì f31 tính trên thịt nạc, đây là trên toàn con."
+  },
+  {
+   "id": "f34",
+   "claim": "육가공업체: 특수부위를 비싸게 넘겨도 나머지 부위가 안 팔리면 이윤이 줄어든다",
+   "claim_vi": "Doanh nghiệp chế biến: bán phần ngon giá cao nhưng phần ít người mua tồn kho thì lãi giảm.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "머니투데이(서플 전재)",
+    "title": "소 키운 농가 806만원, 유통비 855만원…배보다 배꼽이 커진 한우값",
+    "url": "https://supple.kr/news/cmx10wdrs0ah9kwp8pw5b2w50",
+    "published": "2026-11-29",
+    "quote": "한 육가공업체 관계자는 \"특수부위를 비싸게 넘겨도 나머지 부위가 안 팔리면 이윤이 줄어든다\"며 \"식당에서 찾는 부위는 주문이 들어오면 바로 나가는데 마냥 보관하고 있을 수도 없으니 재고가 쌓이면 값을 낮춰서라도 내보낼 때가 있다\"고 말했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f35",
+   "claim": "2026년 1월 한우 지육 경매가는 ㎏당 2만748원, 등심 1등급 소비자가는 ㎏당 9만9640원이었다",
+   "claim_vi": "1/2026: giá đấu giá thân thịt 20.748 won/kg; bán lẻ 등심 hạng 1: 99.640 won/kg.",
+   "value": "9만9640",
+   "unit": "원/kg",
+   "as_of": "2026-01",
+   "source": {
+    "outlet": "비즈워치",
+    "title": "\"산지에서는 폭락이라는데\"…한우 가격, 왜 안 떨어지나",
+    "url": "https://news.bizwatch.co.kr/article/consumer/2026/01/19/0036",
+    "published": "2026-01-20",
+    "quote": "실제로 지난 16일 기준 한우 지육 경매가격은 ㎏당 2만748원이었지만, 한우 등심 1등급 소비자 가격은 ㎏당 9만9640원이었다."
+   },
+   "confidence": "high",
+   "note": "Thân thịt (지육) còn xương, mỡ, mọi phần rẻ; so sánh với 등심 là khập khiễng, đó là lý do con số '20배' trên TV gây hiểu lầm."
+  },
+  {
+   "id": "f36",
+   "claim": "등심 소비자가는 지육 경매가의 약 4.8배다",
+   "claim_vi": "Bán lẻ 등심 ~4,8 lần giá thân thịt.",
+   "value": "4.8",
+   "unit": "배",
+   "as_of": "2026-01",
+   "derived": {
+    "from": [
+     "f35"
+    ],
+    "calc": "99640/20748"
+   },
+   "source": {
+    "outlet": "비즈워치",
+    "title": "\"산지에서는 폭락이라는데\"…한우 가격, 왜 안 떨어지나",
+    "url": "https://news.bizwatch.co.kr/article/consumer/2026/01/19/0036",
+    "published": "2026-01-20"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f37",
+   "claim": "거세 한우 1+등급 한 마리 소매가격은 1662만1400원으로 도매가격의 1.49배였다",
+   "claim_vi": "Giá bán lẻ quy 1 con = 16.621.400 won, gấp 1,49 giá sỉ.",
+   "value": "1.49",
+   "unit": "배",
+   "as_of": "2024",
+   "source": {
+    "outlet": "머니투데이(서플 전재)",
+    "title": "소 키운 농가 806만원, 유통비 855만원…배보다 배꼽이 커진 한우값",
+    "url": "https://supple.kr/news/cmx10wdrs0ah9kwp8pw5b2w50",
+    "published": "2026-11-29",
+    "quote": "거세 한우 1+등급의 마리당 소매가격은 1662만1400원으로 도매가격(1118만9811원)의 1.49배였다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f38",
+   "claim": "2026년 11월 한우 안심 1등급 평균 소비자가격은 100g당 1만6631원으로 1년 전보다 27.1% 올랐다",
+   "claim_vi": "11/2026 thăn nội hạng 1: 16.631 won/100g, +27,1% so với năm trước.",
+   "value": "27.1",
+   "unit": "%",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "한우 집에서 먹어도 1인분에 5만원…스테이크 포기하고 삼겹살 구웠다",
+    "url": "https://www.heraldk.com/article/2026120619570366945",
+    "published": "2026-12-06",
+    "quote": "7일 축산물품질평가원 축산유통정보에 따르면 지난달 한우 안심 1등급의 평균 소비자가격은 100g당 1만6631원으로 전년 동월 대비 27.1% 올랐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f39",
+   "claim": "2026년 11월 한우 등심 1등급은 100g당 1만1973원으로 1년 전보다 18.5% 올랐다",
+   "claim_vi": "11/2026 thăn lưng hạng 1: 11.973 won/100g, +18,5%.",
+   "value": "1만1973",
+   "unit": "원/100g",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "한우 집에서 먹어도 1인분에 5만원…스테이크 포기하고 삼겹살 구웠다",
+    "url": "https://www.heraldk.com/article/2026120619570366945",
+    "published": "2026-12-06",
+    "quote": "등심 가격도 가파른 상승세를 보이고 있다. 지난달 한우 등심 1등급의 평균 소비자가격은 100g당 1만1973원으로 전년 동월 대비 18.5% 상승했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f40",
+   "claim": "2026년 11월 한우 거세우 도매가격은 ㎏당 2만4092원으로 전년 동월보다 15.0% 올랐다",
+   "claim_vi": "11/2026 giá sỉ bò thiến: 24.092 won/kg, +15,0% (so bình niên +23,2%).",
+   "value": "2만4092",
+   "unit": "원/kg",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "한우 집에서 먹어도 1인분에 5만원…스테이크 포기하고 삼겹살 구웠다",
+    "url": "https://www.heraldk.com/article/2026120619570366945",
+    "published": "2026-12-06",
+    "quote": "공급 감소로 도매가격도 높은 수준을 유지하고 있다. 지난달 한우(거세우) 평균 도매가격은 ㎏당 2만4092원으로 전년 동월 대비 15.0%, 평년 대비 23.2% 상승했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f41",
+   "claim": "안심 한 근(600g)은 9만9786원으로 10만원에 육박한다",
+   "claim_vi": "Một cân (600g) thăn nội: 99.786 won, gần 100.000.",
+   "value": "9만9786",
+   "unit": "원",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "한우값 5년새 최고 “도축물량 부족 2년더”",
+    "url": "https://biz.heraldcorp.com/article/10962352",
+    "published": "2026-12-08",
+    "quote": "한 근(600g)으로 환산하면 9만9786원으로 10만원에 육박한다. 지난해 같은 기간(7만8486원)보다 2만원 이상 비싸졌다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f42",
+   "claim": "2026년 2월 도매가격은 20% 뛰었지만 등심 1등급 소비자가격은 5.2% 오르는 데 그쳤다",
+   "claim_vi": "2/2026: giá sỉ +20%, giá bán lẻ 등심 hạng 1 chỉ +5,2% -> bán lẻ trễ nhịp cả khi giá lên.",
+   "value": "5.2",
+   "unit": "%",
+   "as_of": "2026-02",
+   "source": {
+    "outlet": "SBS Biz",
+    "title": "안 그래도 먹기 힘든데…한우, 연말까지 '무서운 가격'",
+    "url": "https://biz.sbs.co.kr/amp/article/20000297141",
+    "published": "2026-03-13",
+    "quote": "2월에는 도매가격이 작년보다 20% 뛰었습니다. 도매가격 상승에 따라 소비자가격도 올랐습니다. 지난 2월 한우 1등급 등심 소비자가격은 100ｇ당 9946원으로 작년보다 5.2% 상승했습니다."
+   },
+   "confidence": "high",
+   "note": "Cân bằng: giá bán lẻ 'dính' theo cả hai chiều (trễ nhịp), về sau mới đuổi kịp (11/2026 +18,5%)."
+  },
+  {
+   "id": "f43",
+   "claim": "한우 비육우는 한 마리당 2024년 161만4000원, 2025년 99만9000원 손해로 4년 연속 적자다",
+   "claim_vi": "Bò vỗ béo lỗ 1,614 triệu won/con (2024), 999 nghìn (2025): lỗ 4 năm liền.",
+   "value": "99만9000",
+   "unit": "원",
+   "as_of": "2025",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "한우 집에서 먹어도 1인분에 5만원…스테이크 포기하고 삼겹살 구웠다",
+    "url": "https://www.heraldk.com/article/2026120619570366945",
+    "published": "2026-12-06",
+    "quote": "국가데이터처의 ‘2025년 축산물생산비조사 결과’에 따르면 지난해 한우 비육우의 마리당 순손실은 99만9000원이다. 마리당 총수입은 평균 922만7000원이지만 사육비는 1022만6000원에 달해 100만원 가까운 순손실을 보는 구조다. 마리당 순손실은 2022년 68만9000원에서 2023년 142만6000원, 2024년 161만4000원 등으로 확대됐다. 지난해에는 적자 폭이 줄었지만, 4년 연속 적자를 기록했다."
+   },
+   "confidence": "high",
+   "note": "2025 = năm điều tra 'năm ngoái' trong báo 12/2026. Năm 2026 giá cao nên có thể đã có lãi, chưa có số."
+  },
+  {
+   "id": "f44",
+   "claim": "한우 사육 마릿수는 정점이던 2022년 말 355만7000마리보다 11.4% 적다",
+   "claim_vi": "Đàn Hanwoo nay ít hơn 11,4% so với đỉnh cuối 2022 (3,557 triệu con).",
+   "value": "11.4",
+   "unit": "%",
+   "as_of": "2026-12",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "한우 집에서 먹어도 1인분에 5만원…스테이크 포기하고 삼겹살 구웠다",
+    "url": "https://www.heraldk.com/article/2026120619570366945",
+    "published": "2026-12-06",
+    "quote": "사육 규모가 정점을 찍었던 2022년 말(355만7000마리)과 비교하면 11.4% 적은 규모다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f45",
+   "claim": "2028년 도축 마릿수는 82만8000마리로 정점이던 2024년 99만 마리보다 16.4% 적을 전망이다",
+   "claim_vi": "Số bò giết mổ 2028 dự kiến 828 nghìn, ít hơn 16,4% so với đỉnh 2024 (990 nghìn).",
+   "value": "16.4",
+   "unit": "%",
+   "as_of": "2028",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "한우 집에서 먹어도 1인분에 5만원…스테이크 포기하고 삼겹살 구웠다",
+    "url": "https://www.heraldk.com/article/2026120619570366945",
+    "published": "2026-12-06",
+    "quote": "2028년 도축 마릿수는 82만8000마리로 정점을 찍었던 2024년(99만 마리)보다 16.4% 적다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f46",
+   "claim": "2026년 10월 가정 내 한우고기 구매량은 전년 동월보다 14.0% 줄었다",
+   "claim_vi": "10/2026 lượng Hanwoo hộ gia đình mua giảm 14,0%.",
+   "value": "14.0",
+   "unit": "%",
+   "as_of": "2026-10",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "한우 집에서 먹어도 1인분에 5만원…스테이크 포기하고 삼겹살 구웠다",
+    "url": "https://www.heraldk.com/article/2026120619570366945",
+    "published": "2026-12-06",
+    "quote": "가격 부담이 커지는 가운데 소비도 위축되고 있다. 지난 10월 가정 내 한우고기 평균 구매량은 건당 315g으로 전년 동월 대비 14.0% 감소했다. 등심과 안심 등 구이류 구매량은 15.0%, 정육류 구매량은 13.0% 줄었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f47",
+   "claim": "소고기 외식 점포당 매출량 지수는 전년 동월보다 5.4포인트 떨어졌다",
+   "claim_vi": "Chỉ số lượng bán thịt bò mỗi quán ăn giảm 5,4 điểm.",
+   "value": "5.4",
+   "unit": "포인트",
+   "as_of": "2026-10",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "한우 집에서 먹어도 1인분에 5만원…스테이크 포기하고 삼겹살 구웠다",
+    "url": "https://www.heraldk.com/article/2026120619570366945",
+    "published": "2026-12-06",
+    "quote": "외식 소비도 줄었다. 같은 기간 소고기 외식 점포당 매출량 지수는 전년 동월 대비 5.4포인트 하락했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f48",
+   "claim": "농경연은 2027년 거세우 경락값을 1㎏당 2만4500원 안팎으로 2026년(2만3500원)보다 4.3% 높게 봤다",
+   "claim_vi": "KREI dự báo giá đấu giá 2027 ~24.500 won/kg, cao hơn 2026 (23.500) 4,3%.",
+   "value": "2만4500",
+   "unit": "원/kg",
+   "as_of": "2027",
+   "source": {
+    "outlet": "농민신문",
+    "title": "‘한우’ 도축마릿수 더 감소…내년 경락값 오름세 지속될 듯",
+    "url": "https://www.nongmin.com/article/20261207500592",
+    "published": "2026-12-07",
+    "quote": "농경연은 내년 거세우 경락값을 1㎏당 2만4500원 안팎으로 올해 평균(2만3500원)보다 4.3% 높게 봤다."
+   },
+   "confidence": "high",
+   "note": "Năm 2026/2027 lấy từ '올해/내년' trong bài 12/2026."
+  },
+  {
+   "id": "f49",
+   "claim": "농협은 경락값이 2028년 2만4000원대를 정점으로 2030년 2만2500원대로 내려갈 것으로 봤다",
+   "claim_vi": "Nonghyup: giá đỉnh 2028 (~24.000) rồi giảm về ~22.500 năm 2030.",
+   "value": "2만2500",
+   "unit": "원/kg",
+   "as_of": "2030",
+   "source": {
+    "outlet": "농민신문",
+    "title": "‘한우’ 도축마릿수 더 감소…내년 경락값 오름세 지속될 듯",
+    "url": "https://www.nongmin.com/article/20261207500592",
+    "published": "2026-12-07",
+    "quote": "이에 따라 농협은 거세우 경락값이 2028년 2만4000원대를 정점으로 2029년 2만3000원대, 2030년 2만2500원대로 내려갈 것으로 예상했다."
+   },
+   "confidence": "medium",
+   "note": "Dự báo."
+  },
+  {
+   "id": "f50",
+   "claim": "2026년 1~10월 한우 정액 판매는 12.0% 늘었고, 10월 수송아지값은 553만원으로 20.6% 올랐다",
+   "claim_vi": "Tinh dịch bò bán ra 1-10/2026 +12,0%; bê đực 6-7 tháng 5,53 triệu won (+20,6%): nông dân lại đua nuôi -> 3 năm sau lại dư.",
+   "value": "553만",
+   "unit": "원",
+   "as_of": "2026-10",
+   "source": {
+    "outlet": "농민신문",
+    "title": "‘한우’ 도축마릿수 더 감소…내년 경락값 오름세 지속될 듯",
+    "url": "https://www.nongmin.com/article/20261207500592",
+    "published": "2026-12-07",
+    "quote": "입식 경쟁이 이미 과열됐다는 평가도 있다. 올 1∼10월 한우 정액 판매량은 188만1000스트로우로 지난해보다 12.0% 늘었다. 송아지 산지가격도 강세다. 올 10월 6∼7개월령 수송아지는 553만원, 암송아지는 398만원으로 전년보다 20.6%, 20.4% 올랐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f51",
+   "claim": "일본은 표준 판매가격이 표준 생산비보다 낮으면 그 차액의 90%를 비육 농가에 지원한다",
+   "claim_vi": "Nhật (牛マルキン): khi giá bán chuẩn thấp hơn chi phí chuẩn, bù 90% phần chênh cho nông dân vỗ béo.",
+   "value": "90",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "허프포스트코리아",
+    "title": "첫 법정 한우의 날… 소비자는 비싸고 농가는 적자",
+    "url": "https://www.huffingtonpost.kr/article/261701",
+    "published": "2026-11-01",
+    "quote": "일본 농림수산성에 따르면, 이 제도는 소를 키우는 데 드는 표준 생산비보다 표준 판매 가격이 낮아지면 생산비에서 판매가격을 뺀 금액의 90%를 농가에 지원하는 방식이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f52",
+   "claim": "미국도 소고기 소매값이 2023년 말부터 2025년 11월까지 20% 가까이 올랐다",
+   "claim_vi": "Mỹ: giá bán lẻ thịt bò tươi tăng gần 20% từ cuối 2023 đến 11/2025, trên 9 USD/pound.",
+   "value": "20",
+   "unit": "%",
+   "as_of": "2025-11",
+   "source": {
+    "outlet": "RFD-TV",
+    "title": "Protein Prices Diverge as Beef Breaks from the Pack on Supply Pressure",
+    "url": "https://www.rfdtv.com/protein-prices-diverge-as-beef-breaks-from-the-pack-on-supply-pressure",
+    "published": "2026-01-10",
+    "quote": "All-fresh beef retail values increased nearly 20 percent from late 2023 through November 2025, with prices exceeding $9 per pound and holding there without a typical fall pullback."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f53",
+   "claim": "미국에서도 2025년 말 소매값이 뛸 때 농가 몫은 그 속도를 따라가지 못했다",
+   "claim_vi": "Mỹ cũng vậy: cuối 2025 phần của người chăn nuôi trong đồng đô la bán lẻ không theo kịp giá bán lẻ.",
+   "value": "",
+   "unit": "",
+   "as_of": "2025",
+   "source": {
+    "outlet": "RFD-TV",
+    "title": "Protein Prices Diverge as Beef Breaks from the Pack on Supply Pressure",
+    "url": "https://www.rfdtv.com/protein-prices-diverge-as-beef-breaks-from-the-pack-on-supply-pressure",
+    "published": "2026-01-10",
+    "quote": "Beef farmers’ share of the retail dollar improved compared with earlier years, but failed to keep pace with accelerating retail prices late in 2025."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f54",
+   "claim": "2026년부터 미국산 소고기 관세가 0%가 됐다",
+   "claim_vi": "Từ 2026 thuế thịt bò Mỹ về 0% theo KORUS FTA.",
+   "value": "0",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "허프포스트코리아",
+    "title": "첫 법정 한우의 날… 소비자는 비싸고 농가는 적자",
+    "url": "https://www.huffingtonpost.kr/article/261701",
+    "published": "2026-11-01",
+    "quote": "특히 올해 한미 자유무역협정(FTA)에 따라 미국산 소고기의 협정관세율이 0%가 되면서 한우 산업의 가격 경쟁력 확보도 중요해졌다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f55",
+   "claim": "미국산 냉장 갈비살도 100g당 5801원으로 전년 동월보다 17.6% 올랐다",
+   "claim_vi": "Sườn bò Mỹ ướp lạnh cũng 5.801 won/100g, +17,6%.",
+   "value": "5801",
+   "unit": "원/100g",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "한우 집에서 먹어도 1인분에 5만원…스테이크 포기하고 삼겹살 구웠다",
+    "url": "https://www.heraldk.com/article/2026120619570366945",
+    "published": "2026-12-06",
+    "quote": "상대적으로 저렴한 수입 소고기로 눈을 돌려도 가격 부담은 만만치 않다. 지난달 미국산 냉장 갈비살의 평균 소비자가격은 100g당 5801원으로 전년 동월 대비 17.6%, 평년 대비 32.1% 상승했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f56",
+   "claim": "업계는 국내 소고기 시장에서 수입산 비중을 70%로 본다",
+   "claim_vi": "Ngành ước thịt bò nhập chiếm ~70% thị trường.",
+   "value": "70",
+   "unit": "%",
+   "as_of": "2023-02",
+   "source": {
+    "outlet": "세계일보",
+    "title": "한우값은 ‘뚝뚝’ 소비자는 ‘감감’… 문제는 유통구조",
+    "url": "https://www.segye.com/newsView/20230209525438",
+    "published": "2023-02-12",
+    "quote": "업계에서는 국내 소고기시장에서 수입산이 차지하는 비중이 70%에 달하는 것으로 보고 있다."
+   },
+   "confidence": "medium",
+   "note": "Ước tính ngành (업계 추산), 2023."
+  },
+  {
+   "id": "f57",
+   "claim": "한우의 날 행사에서 1등급 등심은 100g당 8,430원 이하로, 10월 중순 소비자가격보다 30~33% 쌌다",
+   "claim_vi": "Đợt 한우의 날 (28/10-8/11/2026): 등심 hạng 1 <= 8.430 won/100g, rẻ hơn giá giữa tháng 10 khoảng 30-33%.",
+   "value": "8,430",
+   "unit": "원/100g",
+   "as_of": "2026-10",
+   "source": {
+    "outlet": "농림축산식품부 보도자료",
+    "title": "소(牛)프라이즈 대한민국 한우세일 실시",
+    "url": "https://www.mafra.go.kr/bbs/home/792/582066/artclView.do",
+    "published": "2026-10-27",
+    "quote": "할인판매 가격은 1등급 기준으로 등심은 8,430원/100g, 양지는 4,430원/100g, 그밖에 불고기․국거리류는 3,360원/100g 이하로 판매되며, 이는 10월 중순 소비자가격과 비교하더라도 30~33% 저렴한 수준*이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f58",
+   "claim": "'최대 63.0%' 할인은 업체별 정상가격과 비교한 숫자다",
+   "claim_vi": "'Giảm tối đa 63%' là so với giá niêm yết của từng cửa hàng, không phải giá thị trường.",
+   "value": "63.0",
+   "unit": "%",
+   "as_of": "2026-10",
+   "source": {
+    "outlet": "농림축산식품부 보도자료",
+    "title": "소(牛)프라이즈 대한민국 한우세일 실시",
+    "url": "https://www.mafra.go.kr/bbs/home/792/582066/artclView.do",
+    "published": "2026-10-27",
+    "quote": "또한, 이번 할인 행사에 참여한 업체별로 부위와 등급에 따라 할인가격은 상이하나, 정상가격과 비교하면 최대 63.0%까지 인하된 가격으로 판매된다."
+   },
+   "confidence": "high",
+   "note": "Giải thích nghi ngờ 'tăng giá rồi giảm 50%': so với giá thị trường thật (KAPE) thì rẻ hơn ~31%, không phải 50-63%."
+  },
+  {
+   "id": "f59",
+   "claim": "추석 행사 때 1등급 등심은 100g당 7천590원, 불고기·국거리는 3천310원 이하였다",
+   "claim_vi": "Đợt Chuseok 9/2026: 등심 hạng 1 7.590 won/100g; bulgogi/canh 3.310 won.",
+   "value": "7천590",
+   "unit": "원/100g",
+   "as_of": "2026-09",
+   "source": {
+    "outlet": "SBS Biz",
+    "title": "등심 100g에 7590원…추석 한우 최대 52% 할인",
+    "url": "https://biz.sbs.co.kr/amp/article/20000333869",
+    "published": "2026-09-10",
+    "quote": "업체 할인판매 가격은 1등급 기준으로 등심은 100g당 7천590원, 양지는 4천300원, 그밖에 불고기·국거리류는 3천310원 이하입니다. 9월 상순 소비자가격 대비 약 31~34% 저렴한 수준입니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f60",
+   "claim": "한우협회 직영몰 연말 특가: 등심 100g 2등급 5,700원, 1등급 6,600원, 1++등급 8,500원",
+   "claim_vi": "Shop trực tiếp của Hội Hanwoo (24-28/11/2026): 등심 100g hạng 2: 5.700, hạng 1: 6.600, 1++: 8.500 won.",
+   "value": "5,700",
+   "unit": "원/100g",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "한국영농신문",
+    "title": "한우 등심 100g 5,700원부터…전국한우협회, 연말 특가전",
+    "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=72020",
+    "published": "2026-11-24",
+    "quote": "판매 가격은 100g 기준 2등급 5,700원, 1등급 6,600원, 1+등급 7,300원, 1++등급 8,500원이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f61",
+   "claim": "한우 할인 정보는 축산물품질평가원 가격 비교 앱 '여기고기'에서 확인할 수 있다",
+   "claim_vi": "Thông tin giảm giá xem ở app '여기고기' của KAPE.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "세계일보",
+    "title": "1등급 한우 등심 8430원…안창·토시살 특수부위도 ‘반값’",
+    "url": "https://www.segye.com/newsView/20261101501749",
+    "published": "2026-11-01",
+    "quote": "한우 행사 정보는 한우자조금·전국한우협회 누리집과 축산물품질평가원의 가격 비교 앱 ‘여기고기’에서 확인할 수 있다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f62",
+   "claim": "단기비육 한우는 일반 한우보다 약 20~43% 싸게 팔렸다",
+   "claim_vi": "Hanwoo vỗ béo ngắn ngày (<=28 tháng) bán rẻ hơn 20-43%.",
+   "value": "43",
+   "unit": "%",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "허프포스트코리아",
+    "title": "첫 법정 한우의 날… 소비자는 비싸고 농가는 적자",
+    "url": "https://www.huffingtonpost.kr/article/261701",
+    "published": "2026-11-01",
+    "quote": "올해 5월에는 일부 유통매장에서 일반 한우보다 약 20~43% 저렴한 가격에 단기비육 한우를 판매했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f63",
+   "claim": "2026년 여름 단속에서 외국산을 국내산으로 속여 판 53개 업체가 형사입건됐다",
+   "claim_vi": "Hè 2026: 53 cơ sở bị khởi tố vì ghi thịt ngoại thành nội.",
+   "value": "53",
+   "unit": "개",
+   "as_of": "2026-07",
+   "source": {
+    "outlet": "농림축산식품부(농관원) 보도자료",
+    "title": "농관원, 휴가철 축산물 원산지 위반 106개소 적발",
+    "url": "https://www.mafra.go.kr/bbs/home/792/578682/artclView.do",
+    "published": "2026-08-09",
+    "quote": "이번 단속으로 적발된 업체 중 외국산 축산물을 국내산 등으로 원산지를 거짓표시하여 판매한 53개 업체는 형사입건하였으며"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f64",
+   "claim": "추석 원산지 단속에서 쇠고기 위반은 27건이었다",
+   "claim_vi": "Đợt kiểm tra Chuseok 2026: 27 vụ vi phạm xuất xứ thịt bò.",
+   "value": "27",
+   "unit": "건",
+   "as_of": "2026-09",
+   "source": {
+    "outlet": "농림축산식품부(농관원) 보도자료",
+    "title": "“국내산인 줄 알았는데”... 농관원, 추석 농식품 원산지 위반 256개소 적발",
+    "url": "https://www.mafra.go.kr/bbs/home/792/579325/artclView.do",
+    "published": "2026-10-01",
+    "quote": "전체 위반품목은 273건으로 배추김치가 84건으로 가장 많았고, 돼지고기 38건, 콩 32건, 쇠고기 27건, 닭고기 12건, 대추 9건 등의 순이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f65",
+   "claim": "정부는 농협 공판장 한우 직접 가공 비중을 2024년 32%에서 2030년 40% 이상으로 높인다",
+   "claim_vi": "Chính phủ: tỉ lệ Nonghyup tự pha lóc tại lò mổ 32% (2024) -> >=40% (2030).",
+   "value": "40",
+   "unit": "%",
+   "as_of": "2030",
+   "source": {
+    "outlet": "머니투데이(서플 전재)",
+    "title": "한우 한 마리 유통비용 855만원…고깃값 낮출 해법은",
+    "url": "https://supple.kr/news/cmwzjo951v4f8kwp84epfon26",
+    "published": "2026-11-28",
+    "quote": "유통 단계를 줄이는 방안도 담겼다. 농협 공판장 네 곳의 한우 직접 가공 비중을 2024년 32%에서 2030년 40% 이상으로 높인다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f66",
+   "claim": "정부는 이를 통해 비용을 최대 10% 낮추겠다는 생각이다",
+   "claim_vi": "Mục tiêu giảm chi phí tối đa 10%.",
+   "value": "10",
+   "unit": "%",
+   "as_of": "2026-01",
+   "source": {
+    "outlet": "비즈워치",
+    "title": "\"산지에서는 폭락이라는데\"…한우 가격, 왜 안 떨어지나",
+    "url": "https://news.bizwatch.co.kr/article/consumer/2026/01/19/0036",
+    "published": "2026-01-20",
+    "quote": "정부는 이를 통해 비용을 최대 10% 낮추겠다는 생각이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f67",
+   "claim": "고깃집 등심을 한 근(600g)으로 치면 약 24만원이다",
+   "claim_vi": "Quy ra 1 cân (600g), thăn lưng ở quán ~241.196 won.",
+   "value": "241196",
+   "unit": "원",
+   "as_of": "2023-03",
+   "derived": {
+    "from": [
+     "f03",
+     "f41"
+    ],
+    "calc": "60299/150*600"
+   },
+   "source": {
+    "outlet": "매일경제(다음뉴스)",
+    "title": "식당서 한우 먹으려면…1인분에 6만원 훌쩍",
+    "url": "https://v.daum.net/v/0XTjPXg1np",
+    "published": "2023-03-20"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f68",
+   "claim": "2026년 11월 마트·정육점 등심 1등급 한 근(600g)은 약 7만2천원이다",
+   "claim_vi": "11/2026 thăn lưng hạng 1 bán lẻ quy 1 cân ~71.838 won.",
+   "value": "71838",
+   "unit": "원",
+   "as_of": "2026-11",
+   "derived": {
+    "from": [
+     "f39",
+     "f41"
+    ],
+    "calc": "11973*600/100"
+   },
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "한우 집에서 먹어도 1인분에 5만원…스테이크 포기하고 삼겹살 구웠다",
+    "url": "https://www.heraldk.com/article/2026120619570366945",
+    "published": "2026-12-06"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f69",
+   "claim": "한우 비육우는 2021년 29만2천원 흑자에서 2022년 68만9천원 적자로 돌아섰다",
+   "claim_vi": "Bò vỗ béo: lãi 292 nghìn won/con (2021) -> lỗ 689 nghìn (2022) và lỗ tiếp.",
+   "value": "68만9천",
+   "unit": "원",
+   "as_of": "2022",
+   "source": {
+    "outlet": "SBS Biz",
+    "title": "한우 비싸서 못 먹는데…한마리 팔면 161만원 손해?",
+    "url": "https://biz.sbs.co.kr/amp/article/20000237051",
+    "published": "2025-05-27",
+    "quote": "한우 비육우 순수익은 2021년 29만2천원에서 2022년 -68만9천원으로 적자로 돌아서 2023년(-142만6천원)과 지난해 3년째 '마이너스'를 기록했습니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f70",
+   "claim": "2020년 서울 한우전문점 등심 1인분(150g)은 약 4만 7천 원이었다",
+   "claim_vi": "Năm 2020 (thời Covid bắt đầu) suất 등심 150g ở quán Hanwoo Seoul khoảng 46.889 won (suy từ 60.299 won và mức tăng 28,6%).",
+   "value": "46889",
+   "unit": "원",
+   "as_of": "2020",
+   "derived": {
+    "from": [
+     "f02",
+     "f03"
+    ],
+    "calc": "60299/(100+28.6)*100"
+   },
+   "source": {
+    "outlet": "매일경제(다음뉴스)",
+    "title": "식당서 한우 먹으려면…1인분에 6만원 훌쩍",
+    "url": "https://v.daum.net/v/0XTjPXg1np",
+    "published": "2023-03-20"
+   },
+   "confidence": "high",
+   "note": "Suy ngược từ giá 3/2023 và mức tăng 28,6% so với 2020; cùng tầng (giá menu quán, 150g)."
+  },
+  {
+   "id": "f71",
+   "claim": "마트·정육점 등심 1등급 한 근(600g) 값은 1년 새 약 1만 1천 원 올랐다",
+   "claim_vi": "Giá bán lẻ 등심 hạng 1 quy ra 1 cân (600g) tăng ~11.214 won trong 1 năm (11/2025 -> 11/2026).",
+   "value": "11214",
+   "unit": "원",
+   "as_of": "2026-11",
+   "derived": {
+    "from": [
+     "f39",
+     "f41"
+    ],
+    "calc": "11973*600/100-11973*600/100/(100+18.5)*100"
+   },
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "한우 집에서 먹어도 1인분에 5만원…스테이크 포기하고 삼겹살 구웠다",
+    "url": "https://www.heraldk.com/article/2026120619570366945",
+    "published": "2026-12-06"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f72",
+   "claim": "600kg 한우 암소 산지가격은 1년 새 약 155만 원 떨어졌다",
+   "claim_vi": "Giá bò cái 600kg tại trại giảm ~1.553.000 won trong 1 năm (1/2022 -> 1/2023).",
+   "value": "1553000",
+   "unit": "원",
+   "as_of": "2023-01",
+   "derived": {
+    "from": [
+     "f18"
+    ],
+    "calc": "6026000-4473000"
+   },
+   "source": {
+    "outlet": "세계일보",
+    "title": "한우값은 ‘뚝뚝’ 소비자는 ‘감감’… 문제는 유통구조",
+    "url": "https://www.segye.com/newsView/20230209525438",
+    "published": "2023-02-12"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f73",
+   "claim": "한우 유통비용 가운데 인건비·임차료 같은 간접비가 절반 남짓(약 53.8%)이다",
+   "claim_vi": "Trong chi phí lưu thông, chi phí gián tiếp (lương, thuê mặt bằng) chiếm ~53,8%, tức hơn một nửa.",
+   "value": "53.8",
+   "unit": "%",
+   "as_of": "2024",
+   "derived": {
+    "from": [
+     "f23"
+    ],
+    "calc": "27.7/51.5*100"
+   },
+   "source": {
+    "outlet": "머니투데이(서플 전재)",
+    "title": "소 키운 농가 806만원, 유통비 855만원…배보다 배꼽이 커진 한우값",
+    "url": "https://supple.kr/news/cmx10wdrs0ah9kwp8pw5b2w50",
+    "published": "2026-11-29"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f74",
+   "claim": "1인분을 180g에서 150g으로 줄이면 고기가 여섯 점 중 한 점꼴(약 16.7%) 줄어든다",
+   "claim_vi": "Giảm suất từ 180g xuống 150g = bớt ~16,7% thịt, khoảng 1 trong 6 miếng.",
+   "value": "16.7",
+   "unit": "%",
+   "as_of": "2023-03",
+   "derived": {
+    "from": [
+     "f04"
+    ],
+    "calc": "(180-150)/180*100"
+   },
+   "source": {
+    "outlet": "매일경제(다음뉴스)",
+    "title": "식당서 한우 먹으려면…1인분에 6만원 훌쩍",
+    "url": "https://v.daum.net/v/0XTjPXg1np",
+    "published": "2023-03-20"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f75",
+   "claim": "한 근(600g) 값을 여섯으로 나누면 100g 값이다",
+   "claim_vi": "Giá 1 cân (600g) chia 6 = giá 100g (đơn vị bếp).",
+   "value": "6",
+   "unit": "",
+   "as_of": "2026-12",
+   "derived": {
+    "from": [
+     "f41"
+    ],
+    "calc": "600/100"
+   },
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "한우값 5년새 최고 “도축물량 부족 2년더”",
+    "url": "https://biz.heraldcorp.com/article/10962352",
+    "published": "2026-12-08"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f76",
+   "claim": "한우의 날 행사가로 불고기·국거리는 등심의 약 40% 값으로 절반이 안 된다",
+   "claim_vi": "Giá đợt giảm: bulgogi/canh ~39,9% giá 등심, chưa tới một nửa.",
+   "value": "39.9",
+   "unit": "%",
+   "as_of": "2026-10",
+   "derived": {
+    "from": [
+     "f57"
+    ],
+    "calc": "3360/8430*100"
+   },
+   "source": {
+    "outlet": "농림축산식품부 보도자료",
+    "title": "소(牛)프라이즈 대한민국 한우세일 실시",
+    "url": "https://www.mafra.go.kr/bbs/home/792/582066/artclView.do",
+    "published": "2026-10-27"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f77",
+   "claim": "2024년 6월, 한우 도매가격이 내리는 동안 시중 한우전문점 고깃값은 고공행진을 했다",
+   "claim_vi": "Tháng 6/2024, trong khi giá sỉ Hanwoo giảm, giá thịt ở các quán chuyên Hanwoo vẫn leo cao.",
+   "value": "",
+   "unit": "",
+   "as_of": "2024-06",
+   "source": {
+    "outlet": "세계일보",
+    "title": "한우 가격 내려간다는데, 고깃집 가격은 왜 오르나요",
+    "url": "https://www.segye.com/newsView/20240610510205",
+    "published": "2024-06-11",
+    "quote": "반면 시중 한우전문점 고깃값은 고공행진을 하고 있다."
+   },
+   "confidence": "high"
+  }
+ ],
+ "controversies": [
+  {
+   "topic": "중간 유통업자 폭리 / 유통 구조 (가장 많은 댓글)",
+   "what_viewers_believe": "\"도매가는 하락했는데 소비자가는 여전히 비싸. 중간 유통업자들이 폭리하는 구조\" (852 likes, SBS 2024); \"유통업자들은 절대 손해 안봄. 리스크는 농가가 지고\" (채널A); \"유통과정 어디에선가 엄청난 도둑질이\" (머니투데이 댓글 2026-11)",
+   "fact_ids": [
+    "f22",
+    "f23",
+    "f24",
+    "f25",
+    "f26",
+    "f27",
+    "f28"
+   ],
+   "handle": "Công nhận: chi phí lưu thông > phần nông dân (855만 vs 806만/con), chiếm 51,5% giá bán lẻ. Nhưng phần lớn nhất là lương + thuê mặt bằng (27,7%), không phải 'lãi đen'; và năm 2024 người mua cũng được giảm ~33만/con khi nông dân mất ~34만. Nói 1-2 câu ở FAIR."
+  },
+  {
+   "topic": "'유통 거치며 20배' (채널A 2024 보도) ",
+   "what_viewers_believe": "\"20배 주고 식당가서 먹으면 흑우\"; có người phản bác: \"손질전 가격에서 20배를 잡는게 아니라 손질후 원가에서 비교하셔야죠\"",
+   "fact_ids": [
+    "f35",
+    "f36",
+    "f37",
+    "f29"
+   ],
+   "handle": "Thân thịt (지육) còn xương mỡ; so với 등심 bán lẻ thì ~4,8 lần, còn cả con thì bán lẻ chỉ 1,49 lần giá sỉ. Con số '20 lần' so hai thứ khác nhau."
+  },
+  {
+   "topic": "반값 할인은 '값 올려놓고 반값' 아니냐",
+   "what_viewers_believe": "\"가격 두배 올려놓고 50프로 할인\", \"1등급 등심 100그램 7천원이 반값이라고? 정가같은데?\", \"반값이라해서 가보면 아니든데\" (KBS 2026-10-29, 21만 view)",
+   "fact_ids": [
+    "f57",
+    "f58",
+    "f59"
+   ],
+   "handle": "Một nửa đúng: 'tối đa 63%' là so giá niêm yết từng cửa hàng; so với giá thị trường thật (KAPE) thì rẻ hơn ~30-33%. Vẫn đáng mua nhưng đừng tin chữ '반값'."
+  },
+  {
+   "topic": "농협·축협 책임 / 직거래 왜 안 하나",
+   "what_viewers_believe": "\"농협.축협의 존재 이유가 뭔가? 직거래를 개선하지 않고\" (684 likes), \"농협이 모든 문제의 근원\"",
+   "fact_ids": [
+    "f65",
+    "f66",
+    "f60"
+   ],
+   "handle": "Chính phủ đang buộc Nonghyup tự pha lóc 32%->40% (2030), mục tiêu giảm chi phí tối đa 10%; giáo sư nói chỉ cắt lưu thông thì có giới hạn. Gợi ý shop trực tiếp của hội nông dân như mẹo."
+  },
+  {
+   "topic": "수입 소고기 / 미국산 무관세 / '수입산도 맛있다'",
+   "what_viewers_believe": "\"안 먹어 수입산도 맛있다\", \"코스트코가 더 저렴하고 퀄리티 좋아요\"",
+   "fact_ids": [
+    "f54",
+    "f55",
+    "f56"
+   ],
+   "handle": "Thuế Mỹ về 0% từ 2026, nhưng giá bò Mỹ cũng tăng 17,6% (cung Mỹ thấp nhất từ 2019, tỷ giá) -> nhập khẩu không còn là lối thoát rẻ như trước."
+  },
+  {
+   "topic": "가짜 한우 / 원산지 둔갑",
+   "what_viewers_believe": "\"1근에 9900원 한우\" (KBS 2019, 30만 view): \"싸고 좋은건 없다\", \"먹는걸로 장난치면 처벌\"",
+   "fact_ids": [
+    "f63",
+    "f64"
+   ],
+   "handle": "Vẫn còn: hè 2026 53 cơ sở bị khởi tố vì ghi ngoại thành nội; Chuseok 2026 27 vụ thịt bò. Mẹo: tra số 이력번호 trên nhãn; giá rẻ bất thường thì nghi."
+  },
+  {
+   "topic": "오른 가격은 절대 안 내린다 (가격 하방경직)",
+   "what_viewers_believe": "\"오른가격은 절대 안 내리지. 한국의 시장 상황\" (채널A 댓글)",
+   "fact_ids": [
+    "f12",
+    "f13",
+    "f42",
+    "f02"
+   ],
+   "handle": "Ở siêu thị thì có giảm (6/2024 -10,2%, 등심 hạng 1 2024 thấp hơn 2020); quán ăn mới là nơi không giảm. Và giá bán lẻ trễ cả chiều lên (2/2026 sỉ +20%, lẻ +5,2%)."
+  }
+ ],
+ "seasonal_hook": "Giữa tháng 12/2026: báo 6-8/12 đưa tin 'giá Hanwoo cao nhất 5 năm' (thăn nội 1 cân gần 10만원), KREI 2/12 dự báo quý 1/2027 (Tết 설 đầu tháng 2) giá đấu giá 24.500 won/kg, cao hơn cùng kỳ 11,7%; đúng lúc người 60+ tính mua Hanwoo cho 송년회 và quà/mâm Tết. Hội Hanwoo vừa có đợt đặc giá cuối năm 24-28/11 và 2026 là năm đầu tiên 한우의 날 (1/11) thành ngày luật định."
+}

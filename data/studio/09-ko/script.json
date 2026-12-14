@@ -1,0 +1,1645 @@
+{
+ "format": "single",
+ "coined_term": "불판 몫",
+ "characters": [
+  {
+   "id": "bongsun",
+   "name": "김봉순 할머니",
+   "fictional": true,
+   "age": 69,
+   "look": "đồ vẽ: bà cụ Hàn 69 tuổi ở Gwangju, nguyên đầu bếp bếp ăn trường tiểu học; tóc muối tiêu búi thấp, đeo kính gọng mảnh, áo khoác phao dài màu đỏ đô, khăn quàng len màu be, tay xách túi vải đựng gói thịt bọc giấy"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s01",
+   "kind": "hook",
+   "chapter": "소값은 떨어졌는데",
+   "lines": [
+    {
+     "id": "s01-01",
+     "text": "숯불 위 한우 등심이 지글지글, 1인분에 6만 원이 넘던 때가 있었습니다.",
+     "tts": "숯불 위 한우 등심이 지글지글, 일 인분에 육만 원이 넘던 때가 있었습니다.",
+     "vi": "Đã có thời thăn lưng Hanwoo xèo xèo trên than hồng, một suất vượt 60.000 won.",
+     "facts": [
+      "f03",
+      "f07"
+     ]
+    },
+    {
+     "id": "s01-02",
+     "text": "고소한 냄새에 군침은 도는데, 차림표 앞에선 멈칫하게 되죠.",
+     "vi": "Mùi thơm làm ứa nước miếng, nhưng trước tờ thực đơn thì ai cũng khựng lại."
+    },
+    {
+     "id": "s01-03",
+     "text": "여러분도 한 번쯤 그러셨을 겁니다.",
+     "vi": "Chắc quý vị cũng từng như vậy."
+    },
+    {
+     "id": "s01-04",
+     "text": "3년 전 그 봄, 경매장 소값은 바닥으로 떨어지고 있었어요.",
+     "tts": "삼 년 전 그 봄, 경매장 소값은 바닥으로 떨어지고 있었어요.",
+     "vi": "Mùa xuân 3 năm trước ấy, giá bò ở chợ đấu giá đang rơi xuống đáy.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s01-05",
+     "text": "코로나 무렵보다 다섯에 하나꼴로 싸졌는데,",
+     "vi": "Rẻ đi khoảng một phần năm so với thời Covid,",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s01-06",
+     "text": "고깃집 등심은 왜 오히려 비싸졌을까요?",
+     "vi": "vậy sao thăn lưng ở quán nướng lại còn đắt hơn?"
+    },
+    {
+     "id": "s01-07",
+     "text": "이런 말씀 자주 들으시죠. \"한우는 집에서만 먹어요.\"",
+     "vi": "Câu này chắc quý vị nghe quanh mình nhiều: \"Hanwoo thì chỉ ăn ở nhà thôi.\""
+    },
+    {
+     "id": "s01-08",
+     "text": "중간 상인이 다 떼먹어서일까요?",
+     "vi": "Có phải vì thương lái ở giữa ăn chặn hết?"
+    },
+    {
+     "id": "s01-09",
+     "text": "맞는 구석도 있지만, 절반만 맞습니다.",
+     "vi": "Có phần đúng, nhưng chỉ đúng một nửa."
+    },
+    {
+     "id": "s01-10",
+     "text": "잔칫날 소고기 한 근, 신문지에 싸 들고 오시던 아버지 기억나시죠?",
+     "vi": "Còn nhớ người cha ngày có cỗ cầm về một cân thịt bò gói giấy báo chứ?"
+    },
+    {
+     "id": "s01-11",
+     "text": "오늘은 소 한 마리를 다 발라도 등심이 왜 그리 귀한지,",
+     "vi": "Hôm nay ta sẽ xem vì sao lóc hết cả con bò mà thăn lưng vẫn quý đến thế,"
+    },
+    {
+     "id": "s01-12",
+     "text": "고깃집 1인분 값에서 고기값은 얼마쯤인지,",
+     "tts": "고깃집 일 인분 값에서 고기값은 얼마쯤인지,",
+     "vi": "trong giá một suất ở quán thì tiền thịt là bao nhiêu,",
+     "facts": [
+      "f03"
+     ]
+    },
+    {
+     "id": "s01-13",
+     "text": "그리고 소값이 다시 뛴 올해, 설 한우 한 근 값을",
+     "vi": "và năm nay khi giá bò lại tăng, cách tự tính giá một cân Hanwoo cho Tết",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s01-14",
+     "text": "댁에서 따져 보는 법까지 짚어보겠습니다.",
+     "vi": "ngay tại nhà mình."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "context",
+   "chapter": "소가 넘치던 해",
+   "lines": [
+    {
+     "id": "s02-01",
+     "text": "먼저 그 무렵 축사 이야기부터 해 볼게요.",
+     "vi": "Trước hết, câu chuyện ở chuồng bò thời đó."
+    },
+    {
+     "id": "s02-02",
+     "text": "한우는 7년을 내리 늘었습니다.",
+     "tts": "한우는 칠 년을 내리 늘었습니다.",
+     "vi": "Đàn Hanwoo tăng liền 7 năm.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s02-03",
+     "text": "2022년 겨울, 그 숫자가 정점을 찍었어요.",
+     "tts": "이천이십이 년 겨울, 그 숫자가 정점을 찍었어요.",
+     "vi": "Mùa đông 2022, con số ấy lên đỉnh.",
+     "facts": [
+      "f44"
+     ]
+    },
+    {
+     "id": "s02-04",
+     "text": "외양간마다 소가 꽉 차니, 소값이 무너졌습니다.",
+     "vi": "Chuồng nào cũng chật bò, giá bò sụp đổ."
+    },
+    {
+     "id": "s02-05",
+     "text": "농가가 다 자란 암소 한 마리를 내다 팔 때 받는 값은요,",
+     "vi": "Giá nông dân nhận khi bán một con bò cái trưởng thành,"
+    },
+    {
+     "id": "s02-06",
+     "text": "그해 초부터 이듬해 초까지, 1년 새 150만 원 넘게 깎였어요.",
+     "tts": "그해 초부터 이듬해 초까지, 일 년 새 백오십만 원 넘게 깎였어요.",
+     "vi": "Từ đầu năm ấy đến đầu năm sau, trong một năm đã bị hụt hơn 1,5 triệu won.",
+     "facts": [
+      "f72",
+      "f18"
+     ]
+    },
+    {
+     "id": "s02-07",
+     "text": "소값이 빠질 때마다 축사 주인들 속도 까맣게 타들어 갔습니다.",
+     "vi": "Mỗi lần giá bò rớt, lòng chủ chuồng như bị thiêu đen."
+    },
+    {
+     "id": "s02-08",
+     "text": "키워서 팔수록 손해였거든요.",
+     "vi": "Vì càng nuôi bán càng lỗ."
+    },
+    {
+     "id": "s02-09",
+     "text": "재작년엔 소 한 마리 팔 때마다 오히려 밑졌습니다.",
+     "vi": "Năm kia, cứ bán một con bò là lại lỗ.",
+     "facts": [
+      "f43"
+     ]
+    },
+    {
+     "id": "s02-10",
+     "text": "그럼 같은 때 고깃집은요?",
+     "vi": "Vậy cùng lúc đó quán nướng thì sao?"
+    },
+    {
+     "id": "s02-11",
+     "text": "서울 한우 고깃집들의 등심 1인분은요,",
+     "tts": "서울 한우 고깃집들의 등심 일 인분은요,",
+     "vi": "Suất thăn lưng ở các quán Hanwoo Seoul,",
+     "facts": [
+      "f03"
+     ]
+    },
+    {
+     "id": "s02-12",
+     "text": "코로나 무렵엔 4만 7천 원쯤이었는데,",
+     "tts": "코로나 무렵엔 사만 칠천 원쯤이었는데,",
+     "vi": "thời Covid khoảng 47.000 won,",
+     "facts": [
+      "f70"
+     ]
+    },
+    {
+     "id": "s02-13",
+     "text": "3년 전 봄엔 아까 그 값, 6만 원을 넘었습니다.",
+     "tts": "삼 년 전 봄엔 아까 그 값, 육만 원을 넘었습니다.",
+     "vi": "mùa xuân 3 năm trước đã vượt mức giá lúc nãy, 60.000 won.",
+     "facts": [
+      "f03",
+      "f07"
+     ]
+    },
+    {
+     "id": "s02-14",
+     "text": "소값이 싸던 그 몇 해, 고깃집 값은 오히려 올라갔습니다.",
+     "vi": "Những năm giá bò rẻ ấy, giá ở quán nướng lại còn tăng.",
+     "facts": [
+      "f02",
+      "f77"
+     ]
+    },
+    {
+     "id": "s02-15",
+     "text": "올해는 반대로 소값이 뛰었는데, 그 얘기는 뒤에서 따로 할게요.",
+     "vi": "Năm nay thì ngược lại, giá bò tăng vọt; chuyện đó lát nữa nói riêng.",
+     "facts": [
+      "f40"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "character",
+   "chapter": "봉순 할머니의 외양간",
+   "lines": [
+    {
+     "id": "s03-01",
+     "text": "이쯤에서 한 분을 모셔 볼게요.",
+     "vi": "Đến đây, xin giới thiệu một người."
+    },
+    {
+     "id": "s03-02",
+     "text": "광주에 사는 예순아홉 살 김봉순 할머니입니다.",
+     "vi": "Bà Kim Bong-sun, 69 tuổi, sống ở Gwangju."
+    },
+    {
+     "id": "s03-03",
+     "text": "여러 사례를 모아 만든 가상의 인물이에요.",
+     "vi": "Đây là nhân vật hư cấu, ghép từ nhiều trường hợp."
+    },
+    {
+     "id": "s03-04",
+     "text": "할머니는 전남 장흥 시골집에서 자랐습니다.",
+     "vi": "Bà lớn lên ở một ngôi nhà quê tại Jangheung, Jeonnam."
+    },
+    {
+     "id": "s03-05",
+     "text": "새벽이면 아궁이 가마솥에서 쇠죽 끓는 구수한 냄새가 났대요.",
+     "vi": "Sáng sớm, mùi cám bò nấu trong nồi gang trên bếp lò thơm nức."
+    },
+    {
+     "id": "s03-06",
+     "text": "외양간에선 워낭 소리가 딸랑딸랑 울렸고요.",
+     "vi": "Trong chuồng, tiếng chuông cổ bò leng keng."
+    },
+    {
+     "id": "s03-07",
+     "text": "어린 봉순이는 소 고삐를 잡고 논둑길을 따라 걷곤 했답니다.",
+     "vi": "Cô bé Bong-sun hay cầm dây cương dắt bò đi dọc bờ ruộng."
+    },
+    {
+     "id": "s03-08",
+     "text": "누렁소 한 마리가 그 집의 가장 큰 재산이었습니다.",
+     "vi": "Một con bò vàng là tài sản lớn nhất của nhà."
+    },
+    {
+     "id": "s03-09",
+     "text": "오빠가 서울로 대학 가던 해, 아버지는 그 소를 팔았답니다.",
+     "vi": "Năm anh trai lên Seoul học đại học, cha bà đã bán con bò ấy."
+    },
+    {
+     "id": "s03-10",
+     "text": "소 팔아 자식 공부시키던 시절이었죠.",
+     "vi": "Đó là thời bán bò cho con đi học."
+    },
+    {
+     "id": "s03-11",
+     "text": "할머니는 평생 광주의 한 초등학교 급식실에서 밥을 지었어요.",
+     "vi": "Cả đời bà nấu cơm ở bếp ăn của một trường tiểu học tại Gwangju."
+    },
+    {
+     "id": "s03-12",
+     "text": "아이들 먹일 소고기 미역국을 끓이는 날이면 제일 신이 났대요.",
+     "vi": "Những hôm nấu canh rong biển thịt bò cho bọn trẻ là bà vui nhất."
+    },
+    {
+     "id": "s03-13",
+     "text": "고향엔 지금도 남동생 봉석 씨가 한우를 키웁니다.",
+     "vi": "Ở quê, em trai bà là Bong-seok vẫn nuôi Hanwoo."
+    },
+    {
+     "id": "s03-14",
+     "text": "명절에 내려가 보면 동생네 축사엔 소가 빼곡했대요.",
+     "vi": "Mỗi lần về quê dịp lễ, chuồng nhà em trai bò đứng chật kín."
+    },
+    {
+     "id": "s03-15",
+     "text": "재작년 봄, 할머니 생신이었어요.",
+     "vi": "Mùa xuân năm kia là sinh nhật bà."
+    },
+    {
+     "id": "s03-16",
+     "text": "서울 사는 자식들이 큰맘 먹고 한우 고깃집을 잡았죠.",
+     "vi": "Các con ở Seoul quyết chí đặt một quán Hanwoo."
+    },
+    {
+     "id": "s03-17",
+     "text": "불판 위 등심은 입에서 살살 녹았대요.",
+     "vi": "Thăn lưng trên vỉ nướng tan ngay trong miệng."
+    },
+    {
+     "id": "s03-18",
+     "text": "손주 녀석은 한 점만 더 달라며 젓가락을 내밀었고요.",
+     "vi": "Thằng cháu còn chìa đũa xin thêm một miếng."
+    },
+    {
+     "id": "s03-19",
+     "text": "상을 물릴 무렵, 계산서를 받아 든 할머니는 말문이 막혔습니다.",
+     "vi": "Lúc dọn bàn, cầm tờ hóa đơn, bà cứng họng."
+    },
+    {
+     "id": "s03-20",
+     "text": "급식실에서 평생 장을 봐 온 눈으로 계산서를 몇 번이고 들여다봤대요.",
+     "vi": "Bằng con mắt cả đời đi chợ cho bếp ăn trường, bà nhìn đi nhìn lại tờ hóa đơn."
+    },
+    {
+     "id": "s03-21",
+     "text": "자식들 앞이라 내색은 못 하고, 그날 밤 잠을 설쳤답니다.",
+     "vi": "Trước mặt con cái không dám lộ ra, đêm đó bà trằn trọc mất ngủ."
+    },
+    {
+     "id": "s03-22",
+     "text": "그 주에 동생한테서 전화가 왔어요.",
+     "vi": "Tuần đó, em trai gọi điện."
+    },
+    {
+     "id": "s03-23",
+     "text": "\"누님, 소는 팔면 팔수록 밑져요.\"",
+     "vi": "\"Chị ơi, bò bán càng nhiều càng lỗ.\""
+    },
+    {
+     "id": "s03-24",
+     "text": "할머니는 수화기를 든 채 한참 말이 없었습니다.",
+     "vi": "Bà cầm ống nghe, lặng đi hồi lâu."
+    },
+    {
+     "id": "s03-25",
+     "text": "\"소는 헐값이라는데, 등심은 왜 이리 비싸냐?\"",
+     "vi": "\"Bò thì nói rẻ như cho, sao thăn lưng lại đắt thế này?\""
+    },
+    {
+     "id": "s03-26",
+     "text": "그 뒤로 할머니한테 입버릇이 하나 생겼습니다.",
+     "vi": "Từ đó bà có một câu cửa miệng."
+    },
+    {
+     "id": "s03-27",
+     "text": "\"한우는 집에서만 먹어요.\"",
+     "vi": "\"Hanwoo thì chỉ ăn ở nhà thôi.\""
+    },
+    {
+     "id": "s03-28",
+     "text": "그런데 올해는 또 사정이 달라졌어요.",
+     "vi": "Nhưng năm nay tình hình lại khác."
+    },
+    {
+     "id": "s03-29",
+     "text": "이번엔 소값이 올라, 동네 정육점 등심값도 훌쩍 뛰었거든요.",
+     "vi": "Lần này giá bò tăng, giá thăn lưng ở hàng thịt khu phố cũng nhảy vọt.",
+     "facts": [
+      "f39",
+      "f40"
+     ]
+    },
+    {
+     "id": "s03-30",
+     "text": "설엔 손주들까지 다 모입니다.",
+     "vi": "Tết này con cháu sẽ về đông đủ."
+    },
+    {
+     "id": "s03-31",
+     "text": "큰손주는 벌써 전화로 \"할머니, 소고기!\" 하고 노래를 부른대요.",
+     "vi": "Đứa cháu lớn đã gọi điện réo \"Bà ơi, thịt bò!\" suốt."
+    },
+    {
+     "id": "s03-32",
+     "text": "탕국도 끓이고, 등심도 한 번은 구워 주고 싶대요.",
+     "vi": "Bà muốn nấu canh thịt và cho các cháu ăn thăn lưng nướng một bữa."
+    },
+    {
+     "id": "s03-33",
+     "text": "어디서, 무엇을, 어떻게 사야 할까요?",
+     "vi": "Nên mua ở đâu, mua gì, mua thế nào?"
+    },
+    {
+     "id": "s03-34",
+     "text": "할머니의 선택은 끝에서 말씀드릴게요.",
+     "vi": "Lựa chọn của bà, xin kể ở cuối."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "term",
+   "chapter": "불판 몫",
+   "lines": [
+    {
+     "id": "s04-01",
+     "text": "여기서 꼭 짚을 게 하나 있습니다.",
+     "vi": "Ở đây có một điều cần nói rõ."
+    },
+    {
+     "id": "s04-02",
+     "text": "고깃집 1인분 값이 다 고기값은 아니라는 겁니다.",
+     "tts": "고깃집 일 인분 값이 다 고기값은 아니라는 겁니다.",
+     "vi": "Giá một suất ở quán không phải toàn là tiền thịt.",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s04-03",
+     "text": "3년 전 봄, 한우 등심 1인분을 대형마트에서 사면요,",
+     "tts": "삼 년 전 봄, 한우 등심 일 인분을 대형마트에서 사면요,",
+     "vi": "Mùa xuân 3 năm trước, mua một suất thăn lưng Hanwoo ở siêu thị lớn thì,",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s04-04",
+     "text": "2만 원 정도였습니다.",
+     "tts": "이만 원 정도였습니다.",
+     "vi": "thì khoảng 20.000 won.",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s04-05",
+     "text": "등급은 가게마다 달라 딱 맞는 비교는 아니지만,",
+     "vi": "Hạng thịt mỗi nơi một khác nên so vậy chưa thật khớp, nhưng"
+    },
+    {
+     "id": "s04-06",
+     "text": "고깃집 값의 셋 중 하나쯤이죠.",
+     "vi": "Khoảng một phần ba giá ở quán.",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s04-07",
+     "text": "그럼 나머지는 무슨 값일까요?",
+     "vi": "Vậy phần còn lại là tiền gì?"
+    },
+    {
+     "id": "s04-08",
+     "text": "숯불을 피우고 불판을 갈아 주는 손,",
+     "vi": "Bàn tay nhóm than, thay vỉ nướng,"
+    },
+    {
+     "id": "s04-09",
+     "text": "상추와 김치, 된장찌개까지 차려 주는 상,",
+     "vi": "mâm bày rau xà lách, kim chi, cả canh tương,"
+    },
+    {
+     "id": "s04-10",
+     "text": "가게 세와 전기료, 그리고 가게가 남기는 돈까지요.",
+     "vi": "tiền thuê, tiền điện, và cả phần lời của quán."
+    },
+    {
+     "id": "s04-11",
+     "text": "오늘은 이걸 '불판 몫'이라고 부르겠습니다.",
+     "vi": "Hôm nay ta gọi phần này là 'phần vỉ nướng'."
+    },
+    {
+     "id": "s04-12",
+     "text": "고기 말고, 고기를 구워 먹는 자리에 내는 값이에요.",
+     "vi": "Không phải tiền thịt, mà là tiền cho chỗ ngồi nướng thịt."
+    },
+    {
+     "id": "s04-13",
+     "text": "가게마다 다르지만, 1인분 값의 절반 넘게가 불판 몫입니다.",
+     "tts": "가게마다 다르지만, 일 인분 값의 절반 넘게가 불판 몫입니다.",
+     "vi": "Mỗi quán một khác, nhưng hơn một nửa giá một suất là phần bếp than.",
+     "facts": [
+      "f05",
+      "f11"
+     ]
+    },
+    {
+     "id": "s04-14",
+     "text": "불판 몫이 나쁜 돈이라는 얘기는 아닙니다.",
+     "vi": "Không phải nói phần vỉ nướng là tiền xấu."
+    },
+    {
+     "id": "s04-15",
+     "text": "집에선 못 내는 불맛과, 설거지 없는 한 끼 값이니까요.",
+     "vi": "Đó là tiền cho vị than mà ở nhà không có, và một bữa không phải rửa bát."
+    },
+    {
+     "id": "s04-16",
+     "text": "남이 숯불을 피워 주는 동안, 우리는 앉아서 고기만 뒤집으면 되죠.",
+     "vi": "Người khác nhóm than cho, mình chỉ ngồi lật thịt."
+    },
+    {
+     "id": "s04-17",
+     "text": "집에서 구우면 어떨까요?",
+     "vi": "Thế nếu nướng ở nhà thì sao?"
+    },
+    {
+     "id": "s04-18",
+     "text": "프라이팬 하나에 상추 한 봉지, 김치는 냉장고에 있죠.",
+     "vi": "Một cái chảo, một túi rau xà lách, kim chi thì có sẵn trong tủ lạnh."
+    },
+    {
+     "id": "s04-19",
+     "text": "대신 연기와 기름 냄새, 설거지는 우리 차지고요.",
+     "vi": "Đổi lại khói, mùi dầu mỡ và rửa bát là việc của mình."
+    },
+    {
+     "id": "s04-20",
+     "text": "불판 몫을 돈 대신 우리 품으로 내는 셈입니다.",
+     "vi": "Tức là ta trả phần vỉ nướng bằng công sức thay cho tiền."
+    },
+    {
+     "id": "s04-21",
+     "text": "다만 소값이 떨어져서 줄어드는 건 고기값 쪽입니다.",
+     "vi": "Chỉ là khi giá bò giảm, phần giảm theo là phần tiền thịt."
+    },
+    {
+     "id": "s04-22",
+     "text": "그런데 고깃집 값이 안 내려온 사연은 세 갈래입니다.",
+     "vi": "Nhưng chuyện giá ở quán nướng không chịu xuống có ba nhánh."
+    },
+    {
+     "id": "s04-23",
+     "text": "고기값 쪽에 둘, 불판 몫 쪽에 하나요.",
+     "vi": "Hai nhánh ở phía tiền thịt, một nhánh ở phía phần bếp than."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "point",
+   "chapter": "첫째, 소값은 절반뿐",
+   "lines": [
+    {
+     "id": "s05-01",
+     "text": "첫째, 가게 고기값에서 소값은 절반이 채 안 됩니다.",
+     "vi": "Thứ nhất, trong giá thịt ở cửa hàng, giá con bò chưa tới một nửa.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s05-02",
+     "text": "소가 고기가 되어 정육점 진열장에 오기까지,",
+     "vi": "Từ con bò thành miếng thịt nằm trong tủ kính hàng thịt,"
+    },
+    {
+     "id": "s05-03",
+     "text": "잡고, 부위별로 나누고, 포장하고, 차에 실어 나르죠.",
+     "vi": "phải giết mổ, pha lóc từng phần, đóng gói, chở đi."
+    },
+    {
+     "id": "s05-04",
+     "text": "새벽 도축장 불빛 아래, 하얀 작업복들이 바삐 움직이죠.",
+     "vi": "Dưới ánh đèn lò mổ lúc rạng sáng, những bộ đồ trắng tất bật."
+    },
+    {
+     "id": "s05-05",
+     "text": "트럭 기사, 도축장 일꾼, 고기 써는 정육점 기술자까지 여러 손을 거칩니다.",
+     "vi": "Qua bao nhiêu bàn tay: tài xế xe tải, công nhân lò mổ, thợ pha thịt ở hàng thịt."
+    },
+    {
+     "id": "s05-06",
+     "text": "그 길에 드는 돈이 생각보다 큽니다.",
+     "vi": "Chi phí trên con đường đó lớn hơn ta nghĩ."
+    },
+    {
+     "id": "s05-07",
+     "text": "소값이 싸던 그때, 봉석 씨 같은 농가가 수소 한 마리 팔고 받은 돈은요,",
+     "vi": "Hồi giá bò rẻ ấy, nhà nông như ông Bong-seok bán một con bò đực thì nhận được,",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s05-08",
+     "text": "806만 원 남짓이었습니다. 농가가 손에 쥔 돈이죠.",
+     "tts": "팔백육만 원 남짓이었습니다. 농가가 손에 쥔 돈이죠.",
+     "vi": "hơn 8,06 triệu won. Đó là tiền nhà nông cầm về tay.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s05-09",
+     "text": "그 소가 가게에 오기까지 든 유통비용은,",
+     "vi": "Còn chi phí lưu thông để con bò đó tới cửa hàng,"
+    },
+    {
+     "id": "s05-10",
+     "text": "855만 원쯤이었어요.",
+     "tts": "팔백오십오만 원쯤이었어요.",
+     "vi": "khoảng 8,55 triệu won.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s05-11",
+     "text": "농가가 받은 돈보다 나르고 파는 데 든 돈이 더 컸던 겁니다.",
+     "vi": "Tiền chở và bán còn lớn hơn tiền nhà nông nhận được.",
+     "facts": [
+      "f20",
+      "f22"
+     ]
+    },
+    {
+     "id": "s05-12",
+     "text": "그럼 아까 그 말, 중간 상인이 다 떼먹는다는 말은 맞을까요?",
+     "vi": "Vậy câu lúc nãy, rằng thương lái ăn chặn hết, có đúng không?"
+    },
+    {
+     "id": "s05-13",
+     "text": "그렇게만 보기는 어렵습니다.",
+     "vi": "Khó mà nhìn đơn giản như vậy."
+    },
+    {
+     "id": "s05-14",
+     "text": "이 비용에서 가장 큰 덩어리는 사람 손과 가게 세예요.",
+     "vi": "Khoản lớn nhất trong chi phí này là công người và tiền thuê.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s05-15",
+     "text": "유통비용의 절반 넘게가 인건비와 임차료 같은 간접비입니다.",
+     "vi": "Hơn một nửa chi phí lưu thông là chi phí gián tiếp như lương, tiền thuê.",
+     "facts": [
+      "f73"
+     ]
+    },
+    {
+     "id": "s05-16",
+     "text": "이런 비용은 소값이 내려도 그대로 들죠.",
+     "vi": "Những khoản này vẫn tốn như cũ dù giá bò giảm.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s05-17",
+     "text": "먼저 사 둔 고기를 다 팔 때까지 값이 늦게 바뀌기도 하고요.",
+     "vi": "Lại còn phải bán hết thịt mua từ trước nên giá đổi chậm.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s05-18",
+     "text": "그때 농가가 한 마리에 덜 받은 만큼, 가게 값도 거의 그만큼 내렸어요.",
+     "vi": "Hồi đó nhà nông nhận ít đi bao nhiêu một con, thì giá bán lẻ tính cả con cũng giảm gần chừng ấy.",
+     "facts": [
+      "f27",
+      "f28"
+     ]
+    },
+    {
+     "id": "s05-19",
+     "text": "다만 소 한 마리 값이 워낙 크니, 한 근 값에선 티가 안 났던 거죠.",
+     "vi": "Chỉ là giá cả con bò quá lớn, nên tính ra một cân thì chẳng thấy khác.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s05-20",
+     "text": "봉순 할머니 동생이 소를 팔아 밑지던 그해에도,",
+     "vi": "Ngay trong năm em trai bà Bong-sun bán bò bị lỗ,"
+    },
+    {
+     "id": "s05-21",
+     "text": "우리가 낸 고기값의 절반 넘게는 원래 소값이 아니었어요.",
+     "vi": "thì hơn nửa tiền thịt ta trả vốn đã không phải là tiền con bò.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s05-22",
+     "text": "다음은 고기값이 안 내려간 두 번째 사연입니다.",
+     "vi": "Tiếp theo là lý do thứ hai khiến tiền thịt không giảm."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "point",
+   "chapter": "둘째, 여덟 근 중 한 근",
+   "lines": [
+    {
+     "id": "s06-01",
+     "text": "둘째, 등심은 소 한 마리 살코기 여덟 근 중 한 근뿐입니다.",
+     "vi": "Thứ hai, thăn lưng chỉ là 1 cân trong 8 cân thịt nạc của một con bò.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s06-02",
+     "text": "농촌진흥청이 한우 한 마리를 뼈와 기름 빼고 살코기만 나눠 본 결과예요.",
+     "vi": "Đó là kết quả Cục Phát triển Nông thôn bỏ xương, mỡ và chia riêng phần thịt nạc của một con Hanwoo.",
+     "facts": [
+      "f29",
+      "f31"
+     ]
+    },
+    {
+     "id": "s06-03",
+     "text": "안심은 더 귀해서, 마흔 근 중 한 근꼴이고요.",
+     "vi": "Thăn nội còn hiếm hơn, bốn mươi cân mới có một cân.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s06-04",
+     "text": "그런데 고깃집에서 다들 찾는 게 바로 이 등심과 안심이죠.",
+     "vi": "Vậy mà ở quán nướng ai cũng tìm đúng thăn lưng và thăn nội.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s06-05",
+     "text": "한 신문이 전한 업계 설명은 이렇습니다.",
+     "vi": "Một tờ báo dẫn lời giải thích của ngành như sau.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s06-06",
+     "text": "구이용 부위는 소값이 떨어져도 영향을 거의 안 받는다고요.",
+     "vi": "Các phần để nướng hầu như không bị ảnh hưởng dù giá bò giảm.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s06-07",
+     "text": "찾는 사람은 많은데 나오는 양은 적으니까요.",
+     "vi": "Vì người tìm thì nhiều mà lượng thì ít.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s06-08",
+     "text": "그럼 소값이 떨어진 몫은 어디로 갔을까요?",
+     "vi": "Vậy phần giá bò giảm đã đi đâu?"
+    },
+    {
+     "id": "s06-09",
+     "text": "덜 찾는 부위 쪽이 더 많이 떠안았다는 설명이 나옵니다.",
+     "vi": "Có lời giải thích rằng phần thịt ít người tìm đã gánh phần lớn hơn.",
+     "facts": [
+      "f33",
+      "f34"
+     ]
+    },
+    {
+     "id": "s06-10",
+     "text": "고기 다루는 업체 말로는요,",
+     "vi": "Theo lời một doanh nghiệp chế biến thịt,",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s06-11",
+     "text": "비싼 부위만 잘 팔리고 나머지가 쌓이면, 남는 게 줄어든답니다.",
+     "vi": "chỉ phần đắt bán chạy còn phần khác ùn lại thì lãi sẽ mỏng đi.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s06-12",
+     "text": "그래서 남는 부위는 값을 낮춰서라도 내보낼 때가 있다고요.",
+     "vi": "Vì thế có lúc phần thừa phải hạ giá để đẩy ra.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s06-13",
+     "text": "실제로 소값이 싸던 그때, 불고기나 국거리로 많이 쓰는 설도는",
+     "vi": "Thực tế, hồi giá bò rẻ ấy, phần đùi 설도 hay dùng làm bulgogi hay nấu canh",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s06-14",
+     "text": "8년 전 값보다도 싸졌다고 정부가 밝혔어요.",
+     "tts": "팔 년 전 값보다도 싸졌다고 정부가 밝혔어요.",
+     "vi": "rẻ hơn cả giá 8 năm trước, chính phủ cho biết.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s06-15",
+     "text": "봉순 할머니 어릴 적엔 잔칫날 소 한 마리를 잡으면,",
+     "vi": "Thời bà Bong-sun còn nhỏ, ngày có cỗ mà mổ một con bò,"
+    },
+    {
+     "id": "s06-16",
+     "text": "국 끓이고, 산적 굽고, 뼈까지 고아 먹었대요.",
+     "vi": "thì nấu canh, nướng xiên, hầm cả xương mà ăn."
+    },
+    {
+     "id": "s06-17",
+     "text": "꼬리부터 뼈까지, 버릴 데가 없는 소였죠.",
+     "vi": "Từ đuôi tới xương, con bò chẳng bỏ phần nào."
+    },
+    {
+     "id": "s06-18",
+     "text": "잔치 끝엔 동네 어른들이 고깃국 한 그릇씩 받아 가셨고요.",
+     "vi": "Tiệc xong, các cụ trong làng mỗi người còn mang về một bát canh thịt."
+    },
+    {
+     "id": "s06-19",
+     "text": "지금 우리는 그 소에서 여덟 근 중 한 근, 등심만 골라 찾습니다.",
+     "vi": "Còn nay ta chỉ chọn tìm thăn lưng, 1 cân trong 8 cân của con bò ấy.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s06-20",
+     "text": "모두가 같은 부위를 찾으니, 고깃집 등심값은 더 안 내려가죠.",
+     "vi": "Ai cũng tìm cùng một phần thịt, nên giá thăn lưng ở quán nướng càng khó xuống."
+    },
+    {
+     "id": "s06-21",
+     "text": "다음은 고깃집 불판 몫, 그 자체입니다.",
+     "vi": "Tiếp theo là chính phần vỉ nướng ở quán."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "point",
+   "chapter": "셋째, 꿈쩍 않는 불판 몫",
+   "lines": [
+    {
+     "id": "s07-01",
+     "text": "셋째, 불판 몫은 소값과 따로 움직입니다.",
+     "vi": "Thứ ba, phần vỉ nướng chuyển động riêng, không theo giá bò."
+    },
+    {
+     "id": "s07-02",
+     "text": "한 고깃집 관계자의 말을 들어 보시죠.",
+     "vi": "Hãy nghe lời một người làm ở quán nướng."
+    },
+    {
+     "id": "s07-03",
+     "text": "\"도매가격이 떨어졌다고 당장 가격에 반영하기 힘들다.\"",
+     "vi": "\"Giá sỉ giảm thì cũng khó phản ánh ngay vào giá bán.\"",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s07-04",
+     "text": "\"인건비와 전기료 등이 많이 올라 가격을 올릴 수밖에 없다\"고요.",
+     "vi": "\"Lương nhân viên, tiền điện tăng nhiều nên buộc phải tăng giá.\"",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s07-05",
+     "text": "평생 급식실에서 밥을 지어 온 봉순 할머니는 압니다.",
+     "vi": "Bà Bong-sun, cả đời nấu cơm ở bếp ăn trường, hiểu rõ điều này."
+    },
+    {
+     "id": "s07-06",
+     "text": "한 끼 값의 큰 몫은 재료보다 사람 손과 불값이라는 걸요.",
+     "vi": "Phần lớn giá một bữa là công người và tiền lửa, hơn là nguyên liệu."
+    },
+    {
+     "id": "s07-07",
+     "text": "급식실 밥 한 그릇에도 조리사 여럿의 손이 갔으니까요.",
+     "vi": "Vì ở bếp ăn trường, một bát cơm cũng qua tay bao nhiêu cô cấp dưỡng."
+    },
+    {
+     "id": "s07-08",
+     "text": "값 대신 양을 줄이는 방법도 있습니다.",
+     "vi": "Còn có cách bớt lượng thay vì tăng giá."
+    },
+    {
+     "id": "s07-09",
+     "text": "3년 전엔 값은 두고 1인분을 180그램에서",
+     "tts": "삼 년 전엔 값은 두고 일 인분을 백팔십 그램에서",
+     "vi": "3 năm trước có quán giữ giá nhưng giảm suất từ 180g",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s07-10",
+     "text": "150그램으로 줄인 집들이 있었어요.",
+     "tts": "백오십 그램으로 줄인 집들이 있었어요.",
+     "vi": "xuống còn 150g.",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s07-11",
+     "text": "같은 값에 고기 여섯 점 중 한 점이 빠졌어요.",
+     "vi": "Cùng giá mà cứ 6 miếng thịt thì mất 1 miếng.",
+     "facts": [
+      "f74"
+     ]
+    },
+    {
+     "id": "s07-12",
+     "text": "봉순 할머니 생신 날 계산서도 그랬을 겁니다.",
+     "vi": "Hóa đơn ngày sinh nhật bà Bong-sun chắc cũng thế."
+    },
+    {
+     "id": "s07-13",
+     "text": "그날 낸 돈의 절반 넘게는 불판과 자리, 사람 손에 낸 값이었어요.",
+     "vi": "Hơn nửa số tiền hôm đó là trả cho bếp nướng, chỗ ngồi và công người.",
+     "facts": [
+      "f05",
+      "f11"
+     ]
+    },
+    {
+     "id": "s07-14",
+     "text": "그렇다고 그 돈이 다 사장님 주머니로 가는 건 아닙니다.",
+     "vi": "Nhưng không phải số tiền đó vào hết túi chủ quán."
+    },
+    {
+     "id": "s07-15",
+     "text": "올가을엔 소고기 고깃집 한 곳당 팔린 양이 1년 전보다 줄었다는 조사도 나왔고요.",
+     "tts": "올가을엔 소고기 고깃집 한 곳당 팔린 양이 일 년 전보다 줄었다는 조사도 나왔고요.",
+     "vi": "Mùa thu này còn có khảo sát cho thấy lượng bán mỗi quán thịt bò giảm so với 1 năm trước.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s07-16",
+     "text": "내려갈 땐 굼뜬 불판 몫, 그렇다면 소값이 오를 땐 어떨까요?",
+     "vi": "Phần vỉ nướng chậm giảm, vậy khi giá bò tăng thì sao?"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "twist",
+   "chapter": "올해는 거꾸로",
+   "lines": [
+    {
+     "id": "s08-01",
+     "text": "그런데 올해, 이 이야기가 거꾸로 돌아갑니다.",
+     "vi": "Thế nhưng năm nay, câu chuyện quay ngược lại."
+    },
+    {
+     "id": "s08-02",
+     "text": "소값이 다시 뛰었거든요.",
+     "vi": "Vì giá bò lại tăng vọt.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s08-03",
+     "text": "소가 넘치던 시절이 지나고, 한우 숫자가 줄었습니다.",
+     "vi": "Thời thừa bò qua đi, số lượng Hanwoo đã giảm.",
+     "facts": [
+      "f44"
+     ]
+    },
+    {
+     "id": "s08-04",
+     "text": "정점 때보다 아홉 마리에 한 마리꼴로 줄었어요.",
+     "vi": "Ít hơn lúc đỉnh khoảng một trong chín con.",
+     "facts": [
+      "f44"
+     ]
+    },
+    {
+     "id": "s08-05",
+     "text": "소가 줄자, 지난달 경매장 소값은 1년 전보다 꽤 올랐어요.",
+     "tts": "소가 줄자, 지난달 경매장 소값은 일 년 전보다 꽤 올랐어요.",
+     "vi": "Bò ít đi, tháng trước giá bò ở chợ đấu giá đã tăng khá so với 1 năm trước.",
+     "facts": [
+      "f44",
+      "f40"
+     ]
+    },
+    {
+     "id": "s08-06",
+     "text": "봉석 씨 전화 목소리도 올해는 한결 밝아졌대요.",
+     "vi": "Giọng ông Bong-seok qua điện thoại năm nay cũng tươi hẳn."
+    },
+    {
+     "id": "s08-07",
+     "text": "정육점 등심값도 따라 올랐습니다.",
+     "vi": "Giá thăn lưng ở hàng thịt cũng tăng theo.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s08-08",
+     "text": "유리 진열장 속 붉은 등심 위, 가격표 숫자가 또 바뀌어 있었죠.",
+     "vi": "Trên miếng thăn lưng đỏ trong tủ kính, con số trên nhãn giá lại đổi."
+    },
+    {
+     "id": "s08-09",
+     "text": "지난달 마트와 정육점의 1등급 등심 한 근 값은요,",
+     "tts": "지난달 마트와 정육점의 일 등급 등심 한 근 값은요,",
+     "vi": "Giá một cân (600g) thăn lưng hạng 1 ở siêu thị và hàng thịt tháng trước,",
+     "facts": [
+      "f68"
+     ]
+    },
+    {
+     "id": "s08-10",
+     "text": "약 7만 2천 원입니다.",
+     "tts": "약 칠만 이천 원입니다.",
+     "vi": "khoảng 72.000 won.",
+     "facts": [
+      "f68"
+     ]
+    },
+    {
+     "id": "s08-11",
+     "text": "1년 전보다 한 근에 1만 1천 원쯤 비싸졌어요.",
+     "tts": "일 년 전보다 한 근에 만 천 원쯤 비싸졌어요.",
+     "vi": "Đắt hơn khoảng 11.000 won mỗi cân so với 1 năm trước.",
+     "facts": [
+      "f71"
+     ]
+    },
+    {
+     "id": "s08-12",
+     "text": "한우값이 요 몇 해 사이 가장 비싸다는 기사도 나왔습니다.",
+     "vi": "Còn có bài báo nói giá Hanwoo đắt nhất trong mấy năm gần đây.",
+     "facts": [
+      "f41"
+     ]
+    },
+    {
+     "id": "s08-13",
+     "text": "값이 뛰자 집에서 사 먹는 한우도 줄었어요.",
+     "vi": "Giá tăng, Hanwoo mua về ăn ở nhà cũng giảm."
+    },
+    {
+     "id": "s08-14",
+     "text": "지난 10월엔 한 번에 사는 양이 1년 전보다 일곱에 하나꼴 줄었답니다.",
+     "tts": "지난 시월엔 한 번에 사는 양이 일 년 전보다 일곱에 하나꼴 줄었답니다.",
+     "vi": "Tháng 10 vừa rồi, lượng mua mỗi lần giảm khoảng một phần bảy so với 1 năm trước.",
+     "facts": [
+      "f46"
+     ]
+    },
+    {
+     "id": "s08-15",
+     "text": "봉순 할머니도 정육점 앞에서 혀를 찼대요.",
+     "vi": "Bà Bong-sun đứng trước hàng thịt cũng tặc lưỡi."
+    },
+    {
+     "id": "s08-16",
+     "text": "설 장바구니 생각에 한숨부터 나왔답니다.",
+     "vi": "Nghĩ tới giỏ đi chợ Tết là thở dài."
+    },
+    {
+     "id": "s08-17",
+     "text": "급식실 시절 몸에 밴 셈이 절로 돌아갔대요.",
+     "vi": "Thói quen tính toán từ thời bếp ăn trường tự bật lên."
+    },
+    {
+     "id": "s08-18",
+     "text": "설 대목엔 더 오를까 싶어 마음까지 급해졌고요.",
+     "vi": "Lại sợ cận Tết giá còn lên nữa nên lòng càng sốt ruột."
+    },
+    {
+     "id": "s08-19",
+     "text": "\"소값 쌀 땐 고깃집이 안 내리더니, 오르니까 고기값은 잘도 오르네.\"",
+     "vi": "\"Bò rẻ thì quán không hạ giá, bò lên thì giá thịt lên ngay.\""
+    },
+    {
+     "id": "s08-20",
+     "text": "할머니 말씀, 절반은 맞습니다.",
+     "vi": "Lời bà đúng một nửa."
+    },
+    {
+     "id": "s08-21",
+     "text": "고깃집 차림표는 소값이 내릴 때 꿈쩍 않았죠.",
+     "vi": "Thực đơn quán nướng chẳng nhúc nhích khi giá bò xuống.",
+     "facts": [
+      "f02",
+      "f77"
+     ]
+    },
+    {
+     "id": "s08-22",
+     "text": "정육점 값은 오를 때도 늦게 따라왔어요.",
+     "vi": "Giá ở hàng thịt, lúc lên cũng theo chậm."
+    },
+    {
+     "id": "s08-23",
+     "text": "올해 2월, 경매 소값이 1년 새 다섯에 하나꼴 뛰었을 때도",
+     "tts": "올해 이월, 경매 소값이 일 년 새 다섯에 하나꼴 뛰었을 때도",
+     "vi": "Tháng 2 năm nay, khi giá đấu giá tăng khoảng một phần năm trong 1 năm,",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s08-24",
+     "text": "등심 소비자값은 그보다 훨씬 덜 올랐거든요.",
+     "vi": "giá bán lẻ thăn lưng tăng ít hơn nhiều.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s08-25",
+     "text": "정육점 값은 늦게라도 소값을 따라갑니다.",
+     "vi": "Giá ở hàng thịt dù chậm vẫn đi theo giá bò.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s08-26",
+     "text": "하지만 고깃집 차림표는 한 번 오르면 잘 안 내려오죠.",
+     "vi": "Còn thực đơn quán nướng đã lên một lần thì khó xuống.",
+     "facts": [
+      "f02",
+      "f77"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "fair",
+   "chapter": "공정하게 짚을 것들",
+   "lines": [
+    {
+     "id": "s09-01",
+     "text": "한쪽 얘기만 하면 안 되니, 공정하게 짚을 게 있습니다.",
+     "vi": "Không thể chỉ nói một phía, có mấy điều cần nói cho công bằng."
+    },
+    {
+     "id": "s09-02",
+     "text": "'오른 값은 절대 안 내린다'고요? 마트와 정육점 값은 내린 적이 있습니다.",
+     "vi": "Trước hết, câu 'giá đã lên thì không bao giờ xuống'? Giá ở siêu thị và hàng thịt từng giảm.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s09-03",
+     "text": "재작년 6월, 경매 소값이 열에 하나 가까이 더 내리자,",
+     "tts": "재작년 유월, 경매 소값이 열에 하나 가까이 더 내리자,",
+     "vi": "Tháng 6 năm kia, khi giá đấu giá giảm thêm gần một phần mười,",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s09-04",
+     "text": "1등급 등심 소비자값도 열에 하나 남짓 내렸다고 정부가 밝혔어요.",
+     "tts": "일 등급 등심 소비자값도 열에 하나 남짓 내렸다고 정부가 밝혔어요.",
+     "vi": "chính phủ cho biết giá bán lẻ thăn lưng hạng 1 cũng giảm hơn một phần mười.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s09-05",
+     "text": "다음, '산지 소값과 등심값이 몇 배나 차이 난다'는 말씀.",
+     "vi": "Tiếp theo, câu 'giá bò ở trại và giá thăn lưng chênh nhau bao nhiêu lần'."
+    },
+    {
+     "id": "s09-06",
+     "text": "올해 초 등심 소비자값은 경매 소값의 다섯 배 가까이였습니다.",
+     "vi": "Đầu năm nay giá bán lẻ thăn lưng gần gấp năm giá đấu giá.",
+     "facts": [
+      "f35",
+      "f36"
+     ]
+    },
+    {
+     "id": "s09-07",
+     "text": "그런데 경매 소값은 뼈와 기름까지 붙은 몸통 값이에요.",
+     "vi": "Nhưng giá đấu giá là giá cả thân thịt còn dính xương và mỡ.",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s09-08",
+     "text": "소 한 마리 전체로 보면, 가게 값은 경매값의 한 배 반쯤입니다.",
+     "vi": "Tính cả con bò thì giá cửa hàng khoảng gấp rưỡi giá đấu giá.",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s09-09",
+     "text": "마지막으로 '반값 행사는 올려 놓고 깎는 것'이라는 말씀.",
+     "vi": "Cuối cùng là câu 'đợt giảm nửa giá là nâng giá lên rồi mới giảm'."
+    },
+    {
+     "id": "s09-10",
+     "text": "'최대 몇십 퍼센트'는 가게마다 정한 원래 값에 견준 숫자가 맞습니다.",
+     "vi": "Con số 'giảm tối đa bao nhiêu phần trăm' đúng là so với giá niêm yết riêng của từng cửa hàng.",
+     "facts": [
+      "f58"
+     ]
+    },
+    {
+     "id": "s09-11",
+     "text": "다만 시장 평균값과 견줘도 셋 중 하나 가까이 쌌어요.",
+     "vi": "Nhưng so với giá trung bình thị trường vẫn rẻ gần một phần ba.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s09-12",
+     "text": "농협은 뭘 하느냐는 말씀도 많았죠.",
+     "vi": "Cũng nhiều người hỏi: Nonghyup làm gì?"
+    },
+    {
+     "id": "s09-13",
+     "text": "정부는 농협이 직접 손질하는 몫을 2030년까지 늘리겠답니다.",
+     "tts": "정부는 농협이 직접 손질하는 몫을 이천삼십 년까지 늘리겠답니다.",
+     "vi": "Chính phủ nói sẽ tăng phần Nonghyup tự pha lóc đến năm 2030.",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s09-14",
+     "text": "수입 소고기와 원산지 얘기는 뒤에서 짧게 볼게요.",
+     "vi": "Chuyện bò nhập khẩu và xuất xứ, lát nữa ta xem nhanh."
+    },
+    {
+     "id": "s09-15",
+     "text": "누구 한 사람이 잘못해서라기보다, 구조가 그렇게 짜여 있는 겁니다.",
+     "vi": "Không phải lỗi của riêng ai, mà là cấu trúc vốn được sắp như vậy."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "worry",
+   "chapter": "남은 걱정",
+   "lines": [
+    {
+     "id": "s10-01",
+     "text": "그럼 남은 걱정은 무엇일까요?",
+     "vi": "Vậy điều còn đáng lo là gì?"
+    },
+    {
+     "id": "s10-02",
+     "text": "하나는 비싼 값이 한동안 갈 수 있다는 겁니다.",
+     "vi": "Một là giá cao có thể kéo dài một thời gian."
+    },
+    {
+     "id": "s10-03",
+     "text": "2028년에도 잡는 소는",
+     "tts": "이천이십팔 년에도 잡는 소는",
+     "vi": "Đến năm 2028, số bò giết mổ",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s10-04",
+     "text": "재작년보다 여섯 마리에 한 마리꼴 적을 거라는 전망이에요.",
+     "vi": "được dự báo ít hơn năm kia khoảng một trong sáu con.",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s10-05",
+     "text": "다른 하나는 이 고리가 또 돈다는 겁니다.",
+     "vi": "Hai là cái vòng này lại quay."
+    },
+    {
+     "id": "s10-06",
+     "text": "값이 오르자 송아지를 들이려는 농가가 다시 늘고 있어요.",
+     "vi": "Giá lên, nông dân lại đua nhau mua bê về nuôi.",
+     "facts": [
+      "f50"
+     ]
+    },
+    {
+     "id": "s10-07",
+     "text": "봉석 씨도 송아지를 몇 마리 더 들일까, 요즘 셈이 많대요.",
+     "vi": "Ông Bong-seok cũng đang tính toán mãi xem có nên nhập thêm vài con bê."
+    },
+    {
+     "id": "s10-08",
+     "text": "외양간 송아지 울음소리가 다시 늘어날지도 모르죠.",
+     "vi": "Tiếng bê kêu trong chuồng có khi sẽ lại nhiều lên."
+    },
+    {
+     "id": "s10-09",
+     "text": "송아지 값도 1년 새 다섯에 하나꼴 뛰었고요.",
+     "tts": "송아지 값도 일 년 새 다섯에 하나꼴 뛰었고요.",
+     "vi": "Giá bê cũng tăng khoảng một phần năm trong 1 năm.",
+     "facts": [
+      "f50"
+     ]
+    },
+    {
+     "id": "s10-10",
+     "text": "몇 년 뒤 소가 또 넘쳐 농가가 밑질 수 있다는 걱정도 나옵니다.",
+     "vi": "Có lo ngại vài năm nữa bò lại thừa và nông dân lại lỗ.",
+     "facts": [
+      "f50"
+     ]
+    },
+    {
+     "id": "s10-11",
+     "text": "수입 소고기도 예전만큼 싸지는 않습니다.",
+     "vi": "Bò nhập khẩu cũng không còn rẻ như trước."
+    },
+    {
+     "id": "s10-12",
+     "text": "관세가 없어졌는데도 미국산 갈비살값이 1년 새 꽤 올랐거든요.",
+     "tts": "관세가 없어졌는데도 미국산 갈비살값이 일 년 새 꽤 올랐거든요.",
+     "vi": "Dù đã bỏ thuế, giá sườn bò Mỹ vẫn tăng đáng kể trong 1 năm.",
+     "facts": [
+      "f54",
+      "f55"
+     ]
+    },
+    {
+     "id": "s10-13",
+     "text": "이게 왜 우리 일이냐면요,",
+     "vi": "Vì sao đây là chuyện của chúng ta,"
+    },
+    {
+     "id": "s10-14",
+     "text": "명절 한우상 값이 소값 오르내림 따라 몇 해씩 출렁인다는 얘기니까요.",
+     "vi": "Vì nghĩa là giá mâm Hanwoo ngày lễ sẽ chao đảo theo nhịp lên xuống của giá bò, mỗi đợt vài năm."
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "tips",
+   "chapter": "설 한우 사는 법",
+   "lines": [
+    {
+     "id": "s11-01",
+     "text": "그럼 이번 설 한우, 이렇게 사 보시면 어떨까요? 세 가지입니다.",
+     "vi": "Vậy Hanwoo Tết này, thử mua theo ba cách sau xem sao."
+    },
+    {
+     "id": "s11-02",
+     "text": "하나, 할인 행사 때 사되, '반값' 글자보다 100그램 값을 보세요.",
+     "tts": "하나, 할인 행사 때 사되, 반값 글자보다 백 그램 값을 보세요.",
+     "vi": "Một, mua vào đợt giảm giá, nhưng hãy nhìn giá 100g hơn là chữ 'nửa giá'.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s11-03",
+     "text": "지난가을 한우의 날, 1등급 등심은 100그램에 8,430원 이하였어요.",
+     "tts": "지난가을 한우의 날, 일 등급 등심은 백 그램에 팔천사백삼십 원 이하였어요.",
+     "vi": "Ngày Hanwoo mùa thu vừa rồi, thăn lưng hạng 1 dưới 8.430 won/100g.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s11-04",
+     "text": "추석 앞에도 이런 행사가 열렸고요.",
+     "vi": "Trước Chuseok cũng có đợt như vậy.",
+     "facts": [
+      "f59"
+     ]
+    },
+    {
+     "id": "s11-05",
+     "text": "행사 소식은 축산물품질평가원 앱 '여기고기'에서 볼 수 있어요.",
+     "vi": "Thông tin đợt giảm giá xem được trên app 'Yeogigogi' của Viện Đánh giá Chất lượng Sản phẩm Chăn nuôi.",
+     "facts": [
+      "f61"
+     ]
+    },
+    {
+     "id": "s11-06",
+     "text": "자녀분께 한번 깔아 달라고 해 보세요.",
+     "vi": "Hãy nhờ con cái cài giúp."
+    },
+    {
+     "id": "s11-07",
+     "text": "둘, 구이는 조금만, 국거리와 불고기는 넉넉히.",
+     "vi": "Hai, thịt nướng một ít, thịt nấu canh và bulgogi thì nhiều."
+    },
+    {
+     "id": "s11-08",
+     "text": "같은 행사에서 불고기·국거리는 등심 값의 절반도 안 됐어요.",
+     "vi": "Cùng đợt giảm giá, thịt bulgogi và thịt nấu canh chưa bằng nửa giá thăn lưng.",
+     "facts": [
+      "f57",
+      "f76"
+     ]
+    },
+    {
+     "id": "s11-09",
+     "text": "떡국 고명, 탕국, 산적엔 오히려 이쪽이 제격이고요.",
+     "vi": "Làm nhân topping canh bánh gạo, canh thịt, xiên nướng thì phần này còn hợp hơn."
+    },
+    {
+     "id": "s11-10",
+     "text": "등심도 꼭 제일 높은 등급일 필요는 없고요.",
+     "vi": "Thăn lưng cũng không nhất thiết phải hạng cao nhất."
+    },
+    {
+     "id": "s11-11",
+     "text": "셋, 한 근 값을 여섯으로 나눠 보세요.",
+     "vi": "Ba, hãy lấy giá một cân chia cho sáu.",
+     "facts": [
+      "f75"
+     ]
+    },
+    {
+     "id": "s11-12",
+     "text": "그게 100그램 값입니다.",
+     "tts": "그게 백 그램 값입니다.",
+     "vi": "Đó là giá 100g.",
+     "facts": [
+      "f75"
+     ]
+    },
+    {
+     "id": "s11-13",
+     "text": "지난달 1등급 등심 평균은 100그램에 1만 2천 원쯤이었어요.",
+     "tts": "지난달 일 등급 등심 평균은 백 그램에 만 이천 원쯤이었어요.",
+     "vi": "Tháng trước giá trung bình thăn lưng hạng 1 khoảng 12.000 won/100g.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s11-14",
+     "text": "이보다 한참 비싸면 다른 가게도 둘러보시고,",
+     "vi": "Nếu đắt hơn hẳn thì hãy xem thêm cửa hàng khác,"
+    },
+    {
+     "id": "s11-15",
+     "text": "터무니없이 싸면 원산지부터 의심해 보세요.",
+     "vi": "nếu rẻ vô lý thì hãy nghi ngờ xuất xứ trước."
+    },
+    {
+     "id": "s11-16",
+     "text": "올가을 추석 단속에서도 쇠고기 원산지 위반이 27건 나왔습니다.",
+     "tts": "올가을 추석 단속에서도 쇠고기 원산지 위반이 이십칠 건 나왔습니다.",
+     "vi": "Đợt kiểm tra dịp Chuseok mùa thu này vẫn phát hiện 27 vụ vi phạm xuất xứ thịt bò.",
+     "facts": [
+      "f64"
+     ]
+    },
+    {
+     "id": "s11-17",
+     "text": "포장에 붙은 이력번호도 꼭 한번 확인하시고요.",
+     "vi": "Và nhớ kiểm tra mã truy xuất dán trên bao bì."
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "kind": "ending",
+   "chapter": "봉순 할머니의 설 불판",
+   "lines": [
+    {
+     "id": "s12-01",
+     "text": "봉순 할머니는 이번 설, 어떻게 하기로 했을까요?",
+     "vi": "Tết này bà Bong-sun quyết định thế nào?"
+    },
+    {
+     "id": "s12-02",
+     "text": "정육점 할인 행사 날을 기다리기로 했답니다.",
+     "vi": "Bà quyết định chờ ngày hàng thịt giảm giá."
+    },
+    {
+     "id": "s12-03",
+     "text": "등심은 한 근만, 탕국 끓일 국거리는 넉넉히 살 생각이래요.",
+     "vi": "Thăn lưng chỉ một cân, thịt nấu canh thì mua nhiều."
+    },
+    {
+     "id": "s12-04",
+     "text": "전단지의 한 근 값을 여섯으로 나눠 보니, 평균보다 한결 가볍더래요.",
+     "vi": "Bà lấy giá một cân trên tờ rơi chia sáu, thấy nhẹ hơn mức trung bình hẳn."
+    },
+    {
+     "id": "s12-05",
+     "text": "설날 아침, 거실 한가운데 전기 불판이 펴질 겁니다.",
+     "vi": "Sáng mùng một, giữa phòng khách sẽ bày ra một bếp nướng điện."
+    },
+    {
+     "id": "s12-06",
+     "text": "손주들이 둘러앉으면 등심이 지글지글 익어 가겠죠.",
+     "vi": "Đám cháu ngồi quây quanh, thăn lưng sẽ xèo xèo chín dần."
+    },
+    {
+     "id": "s12-07",
+     "text": "어릴 적 쇠죽 냄새 대신, 고소한 고기 냄새가 거실에 퍼질 테고요.",
+     "vi": "Thay mùi cháo bò thuở nhỏ, mùi thịt thơm sẽ lan khắp phòng khách."
+    },
+    {
+     "id": "s12-08",
+     "text": "손주들이 \"할머니 고기가 제일 맛있다\" 하면, 할머니는 그걸로 됐답니다.",
+     "vi": "Chỉ cần đám cháu khen \"thịt bà nướng ngon nhất\" là bà mãn nguyện."
+    },
+    {
+     "id": "s12-09",
+     "text": "고향의 동생 봉석 씨한테는 벌써 전화를 걸었답니다.",
+     "vi": "Bà đã gọi điện cho em trai Bong-seok ở quê."
+    },
+    {
+     "id": "s12-10",
+     "text": "\"봉석아, 올해 소는 제값 받았니?\"",
+     "vi": "\"Bong-seok à, năm nay bò bán được giá chứ?\""
+    },
+    {
+     "id": "s12-11",
+     "text": "손주 접시에 고기를 올려 주며, 할머니는 이렇게 말하겠죠.",
+     "vi": "Vừa gắp thịt vào đĩa cháu, bà sẽ nói thế này."
+    },
+    {
+     "id": "s12-12",
+     "text": "\"한우는 집에서만 먹어요. 그래야 손주들 배불리 먹이지.\"",
+     "vi": "\"Hanwoo thì ăn ở nhà thôi. Có vậy mới cho các cháu ăn no.\""
+    },
+    {
+     "id": "s12-13",
+     "text": "고깃집 등심 1인분, 절반 넘게는 불판 몫입니다.",
+     "tts": "고깃집 등심 일 인분, 절반 넘게는 불판 몫입니다.",
+     "vi": "Một suất thăn lưng ở quán, hơn một nửa là phần vỉ nướng.",
+     "facts": [
+      "f05",
+      "f11"
+     ]
+    },
+    {
+     "id": "s12-14",
+     "text": "그래서 소값이 내려도 고깃집 값은 좀처럼 안 내려오죠.",
+     "vi": "Vì vậy dù giá bò giảm, giá ở quán hiếm khi giảm."
+    },
+    {
+     "id": "s12-15",
+     "text": "값표 앞에서 한 번 나눠 보는 것, 그게 우리 셈법입니다.",
+     "vi": "Đứng trước bảng giá mà chia thử một lần, đó là cách tính của chúng ta."
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "kind": "cta",
+   "chapter": "여러분의 선택은",
+   "lines": [
+    {
+     "id": "s13-01",
+     "text": "마지막으로 여러분께 여쭤보겠습니다.",
+     "vi": "Cuối cùng xin hỏi quý vị."
+    },
+    {
+     "id": "s13-02",
+     "text": "설 한우, 여러분은 어디서 드세요?",
+     "vi": "Hanwoo ngày Tết, quý vị ăn ở đâu?"
+    },
+    {
+     "id": "s13-03",
+     "text": "A, 그래도 고깃집 숯불에 구워 먹는다.",
+     "vi": "A, dù sao vẫn nướng than ở quán."
+    },
+    {
+     "id": "s13-04",
+     "text": "B, 사다가 집에서 구워 먹는다.",
+     "vi": "B, mua về nướng ở nhà."
+    },
+    {
+     "id": "s13-05",
+     "text": "댓글로 A 또는 B를 남겨 주세요.",
+     "vi": "Hãy để lại A hoặc B trong bình luận."
+    },
+    {
+     "id": "s13-06",
+     "text": "오늘 이야기가 도움이 되셨다면 구독과 좋아요 부탁드립니다.",
+     "vi": "Nếu câu chuyện hôm nay có ích, xin đăng ký và bấm thích."
+    },
+    {
+     "id": "s13-07",
+     "text": "오늘도 끝까지 함께해 주셔서 고맙습니다.",
+     "vi": "Cảm ơn quý vị đã ở lại đến cuối."
+    },
+    {
+     "id": "s13-08",
+     "text": "다음 이야기에서 또 뵙겠습니다.",
+     "vi": "Hẹn gặp lại ở câu chuyện sau."
+    }
+   ]
+  }
+ ],
+ "ab_question": {
+  "q": "설 한우, 여러분은 어디서 드세요?",
+  "a": "그래도 고깃집 숯불에 구워 먹는다",
+  "b": "사다가 집에서 구워 먹는다"
+ }
+}

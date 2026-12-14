@@ -1,0 +1,1750 @@
+{
+ "format": "single",
+ "coined_term": "세 집 눈치",
+ "characters": [
+  {
+   "id": "kwon",
+   "name": "권정자 할머니",
+   "fictional": true,
+   "age": 72,
+   "look": "đồ vẽ: bà Hàn 72 tuổi ở Andong (Gyeongbuk), từng mở tiệm bánh gạo (떡집) ở chợ hơn 30 năm; tóc bạc ngắn uốn, gương mặt tròn hiền, áo len cardigan màu rượu vang ngoài áo cổ lọ kem, tạp dề vải trắng có vết bột gạo, quần vải nâu; tay ôm mấy túi đường trắng 1kg; trong bếp có hũ thủy tinh lớn ngâm mơ xanh phủ đường trắng và một chiếc xửng hấp (시루) cũ bằng gốm"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s01",
+   "kind": "hook",
+   "chapter": "원료는 반값, 봉지는 그대로",
+   "lines": [
+    {
+     "id": "s01-01",
+     "text": "마트 설탕 칸 앞, 1kg 봉지를 들면 손안에서 설탕이 사각사각 움직입니다.",
+     "tts": "마트 설탕 칸 앞, 일 킬로그램 봉지를 들면 손안에서 설탕이 사각사각 움직입니다.",
+     "vi": "Trước kệ đường ở siêu thị, nhấc túi 1kg lên là nghe hạt đường lạo xạo chuyển động trong tay.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s01-02",
+     "text": "김장할 때, 청 담글 때마다 몇 봉지씩 들어 보셨을 거예요.",
+     "vi": "Mỗi mùa muối kimchi, mỗi lần ngâm 청, hẳn quý vị đã xách vài túi như thế.",
+     "facts": []
+    },
+    {
+     "id": "s01-03",
+     "text": "작년 한 해, 이 봉지 뒤에서 이상한 일이 벌어졌습니다.",
+     "vi": "Năm ngoái, phía sau chiếc túi này đã xảy ra một chuyện lạ.",
+     "facts": []
+    },
+    {
+     "id": "s01-04",
+     "text": "설탕 원료값은 열에 셋 넘게 떨어졌는데,",
+     "vi": "Giá nguyên liệu làm đường giảm hơn 3 phần 10,",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s01-05",
+     "text": "같은 기간, 가장 큰 회사의 봉지값은 딱 20원 내렸어요.",
+     "tts": "같은 기간, 가장 큰 회사의 봉지값은 딱 이십 원 내렸어요.",
+     "vi": "mà cùng kỳ, túi đường của hãng lớn nhất chỉ giảm đúng 20 won.",
+     "facts": [
+      "f12",
+      "f10",
+      "f77"
+     ]
+    },
+    {
+     "id": "s01-06",
+     "text": "원료값은 뚝 떨어졌는데, 봉지는 왜 꿈쩍도 안 했을까요?",
+     "vi": "Nguyên liệu rớt giá mạnh, sao túi đường lại không nhúc nhích?",
+     "facts": []
+    },
+    {
+     "id": "s01-07",
+     "text": "장 보러 가면 이런 말씀이 자주 들립니다.",
+     "vi": "Đi chợ hay nghe người ta nói thế này.",
+     "facts": []
+    },
+    {
+     "id": "s01-08",
+     "text": "\"설탕값 내렸다고 뉴스에 나오던데, 마트 가 보면 그대로예요.\"",
+     "vi": "\"Tin tức bảo giá đường giảm, ra siêu thị thì vẫn y nguyên.\"",
+     "facts": []
+    },
+    {
+     "id": "s01-09",
+     "text": "흔히들 환율이 올라서 그렇다고 하시죠.",
+     "vi": "Người ta hay bảo là do tỷ giá tăng.",
+     "facts": []
+    },
+    {
+     "id": "s01-10",
+     "text": "맞는 말이에요. 그런데 절반만 맞습니다.",
+     "vi": "Đúng vậy. Nhưng chỉ đúng một nửa.",
+     "facts": []
+    },
+    {
+     "id": "s01-11",
+     "text": "남은 절반은 설탕을 만드는 회사가 몇 곳이냐에 숨어 있어요.",
+     "vi": "Nửa còn lại nằm ở chỗ: có bao nhiêu công ty làm ra đường.",
+     "facts": []
+    },
+    {
+     "id": "s01-12",
+     "text": "유월이면 매실 위에 붓던, 바로 그 설탕 봉지 얘기예요.",
+     "vi": "Chính là túi đường tháng 6 nào ta cũng đổ lên mơ xanh.",
+     "facts": []
+    },
+    {
+     "id": "s01-13",
+     "text": "오늘은 우리 설탕 열에 아홉을 누가 만드는지,",
+     "vi": "Hôm nay ta sẽ xem 9 phần 10 đường của chúng ta do ai làm ra,",
+     "facts": [
+      "f21",
+      "f22"
+     ]
+    },
+    {
+     "id": "s01-14",
+     "text": "나라 기관이 밝혀낸 여덟 번의 값 맞추기가 무엇인지,",
+     "vi": "8 lần 'khớp giá' mà cơ quan nhà nước phát hiện là gì,",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s01-15",
+     "text": "그리고 댁의 설탕 봉지가 비싸게 산 건지,",
+     "vi": "và túi đường nhà mình có bị mua đắt không,",
+     "facts": []
+    },
+    {
+     "id": "s01-16",
+     "text": "'100g당' 숫자 하나로 가늠하는 법까지 짚어보겠습니다.",
+     "tts": "'백 그램당' 숫자 하나로 가늠하는 법까지 짚어보겠습니다.",
+     "vi": "cách ước lượng chỉ bằng một con số 'giá mỗi 100g'.",
+     "facts": [
+      "f65"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "context",
+   "chapter": "꼭대기에서 반토막까지",
+   "lines": [
+    {
+     "id": "s02-01",
+     "text": "먼저 설탕 원료값이 걸어온 길부터 보시죠.",
+     "vi": "Trước hết hãy xem giá nguyên liệu đường đã đi con đường nào.",
+     "facts": []
+    },
+    {
+     "id": "s02-02",
+     "text": "설탕의 원료는 '원당'이라고 부릅니다.",
+     "vi": "Nguyên liệu của đường gọi là 'đường thô' (원당).",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s02-03",
+     "text": "우리 설탕은 대부분 원당을 외국에서 들여와, 국내 공장에서 만들어요.",
+     "vi": "Đường của ta phần lớn là nhập đường thô từ nước ngoài rồi tinh luyện ở nhà máy trong nước.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s02-04",
+     "text": "원당값은 2023년 가을, 꼭대기를 찍었습니다.",
+     "tts": "원당값은 이천이십삼 년 가을, 꼭대기를 찍었습니다.",
+     "vi": "Giá đường thô lên đỉnh vào mùa thu 2023.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s02-05",
+     "text": "전쟁이 터진 뒤 치솟은 값이었죠.",
+     "vi": "Đó là mức giá vọt lên sau khi chiến tranh nổ ra.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s02-06",
+     "text": "그 뒤로는 오르내리면서도 큰 흐름은 내리막이었어요.",
+     "vi": "Sau đó dù lên xuống nhưng xu hướng lớn là dốc xuống.",
+     "facts": []
+    },
+    {
+     "id": "s02-07",
+     "text": "그리고 올해 2월, 그 꼭대기 무렵 값의 반토막이 났습니다.",
+     "tts": "그리고 올해 이월, 그 꼭대기 무렵 값의 반토막이 났습니다.",
+     "vi": "Rồi tháng 2 năm nay, giá chỉ còn một nửa so với quanh lúc đỉnh ấy.",
+     "facts": [
+      "f04",
+      "f01"
+     ]
+    },
+    {
+     "id": "s02-08",
+     "text": "다섯 해 남짓 만에 가장 싼 값이었죠.",
+     "vi": "Mức rẻ nhất trong hơn 5 năm.",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s02-09",
+     "text": "그럼 그사이 우리 설탕값은 어땠을까요?",
+     "vi": "Vậy trong lúc đó giá đường của ta thế nào?",
+     "facts": []
+    },
+    {
+     "id": "s02-10",
+     "text": "재작년, 설탕 물가는 거꾸로 열에 하나 넘게 올랐습니다.",
+     "vi": "Năm kia, giá tiêu dùng của đường lại tăng ngược hơn 1 phần 10.",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s02-11",
+     "text": "작년에도 오름폭은 작았지만 또 올랐고요.",
+     "vi": "Năm ngoái mức tăng nhỏ nhưng vẫn tăng tiếp.",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s02-12",
+     "text": "원료는 내리막을 타는데, 설탕은 오르막을 탄 겁니다.",
+     "vi": "Nguyên liệu xuống dốc, còn đường lại leo dốc.",
+     "facts": []
+    },
+    {
+     "id": "s02-13",
+     "text": "작년까지 다섯 해를 길게 보면, 우리 설탕값은 절반 가까이 뛰었습니다.",
+     "vi": "Nhìn dài 5 năm tới năm ngoái, giá đường của ta tăng gần một nửa.",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s02-14",
+     "text": "작년 여름부터 회사들이 값을 조금씩 내리긴 했어요.",
+     "vi": "Từ mùa hè năm ngoái, các công ty cũng có hạ giá chút một.",
+     "facts": [
+      "f75",
+      "f13"
+     ]
+    },
+    {
+     "id": "s02-15",
+     "text": "올해 2월에 또 내렸지만,",
+     "tts": "올해 이월에 또 내렸지만,",
+     "vi": "Tháng 2 năm nay lại hạ nữa, nhưng",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s02-16",
+     "text": "가장 많이 내린 경우로 쳐도, 1kg 한 봉지에 143원쯤이었어요.",
+     "tts": "가장 많이 내린 경우로 쳐도, 일 킬로그램 한 봉지에 백사십삼 원쯤이었어요.",
+     "vi": "kể cả trường hợp hạ nhiều nhất, mỗi túi 1kg cũng chỉ chừng 143 won.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s02-17",
+     "text": "원료값이 반토막 날 때, 봉지값은 동전 몇 개만큼 움직인 셈입니다.",
+     "vi": "Khi nguyên liệu còn một nửa, giá túi đường chỉ nhúc nhích bằng vài đồng xu.",
+     "facts": []
+    },
+    {
+     "id": "s02-18",
+     "text": "엇갈린 두 길 사이에 무엇이 있었는지,",
+     "vi": "Giữa hai con đường ngược chiều ấy có gì,",
+     "facts": []
+    },
+    {
+     "id": "s02-19",
+     "text": "한 분의 부엌에서부터 들여다보겠습니다.",
+     "vi": "ta hãy bắt đầu nhìn từ căn bếp của một người.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "character",
+   "chapter": "안동 할머니의 매실청",
+   "lines": [
+    {
+     "id": "s03-01",
+     "text": "이쯤에서 한 분을 소개해 드릴게요.",
+     "vi": "Đến đây xin giới thiệu một người.",
+     "facts": []
+    },
+    {
+     "id": "s03-02",
+     "text": "경북 안동에 사는 일흔두 살 권정자 할머니입니다.",
+     "vi": "Đó là bà Kwon Jeong-ja, 72 tuổi, sống ở Andong, Gyeongbuk.",
+     "facts": []
+    },
+    {
+     "id": "s03-03",
+     "text": "여러 사례를 모아 만든 가상의 인물이에요.",
+     "vi": "Đây là nhân vật hư cấu, ghép từ nhiều trường hợp.",
+     "facts": []
+    },
+    {
+     "id": "s03-04",
+     "text": "안동 시장 골목에서 서른 해 넘게 떡집을 하다 은퇴했어요.",
+     "vi": "Bà mở tiệm bánh gạo trong ngõ chợ Andong hơn 30 năm rồi nghỉ hưu.",
+     "facts": []
+    },
+    {
+     "id": "s03-05",
+     "text": "할머니의 설탕 기억은 새벽 떡 시루에서 시작돼요.",
+     "vi": "Ký ức về đường của bà bắt đầu từ xửng hấp bánh lúc rạng sáng.",
+     "facts": []
+    },
+    {
+     "id": "s03-06",
+     "text": "동트기 전 시루에서 김이 오르면, 가게 안이 온통 하얘졌어요.",
+     "vi": "Trước bình minh, hơi bốc lên từ xửng là cả tiệm trắng xóa.",
+     "facts": []
+    },
+    {
+     "id": "s03-07",
+     "text": "인절미 콩고물엔 설탕을 한 줌씩 섞어 고소하고 달큰하게 했고요.",
+     "vi": "Bột đậu rắc bánh injeolmi được trộn một nắm đường cho thơm bùi, ngọt dịu.",
+     "facts": []
+    },
+    {
+     "id": "s03-08",
+     "text": "설탕은 봉지로 안 사고, 큰 포대로 받아 썼답니다.",
+     "vi": "Đường thì không mua túi nhỏ mà nhận nguyên bao lớn.",
+     "facts": []
+    },
+    {
+     "id": "s03-09",
+     "text": "포대 값이 오르는 해엔, 떡 한 판 값을 두고 밤새 셈을 했대요.",
+     "vi": "Năm nào giá bao đường lên, bà thức trắng tính lại giá một mẻ bánh.",
+     "facts": []
+    },
+    {
+     "id": "s03-10",
+     "text": "지금 할머니 부엌에서 설탕은 매실청 몫입니다.",
+     "vi": "Giờ trong bếp của bà, đường là để ngâm 매실청 (siro mơ).",
+     "facts": []
+    },
+    {
+     "id": "s03-11",
+     "text": "매실은 해마다 유월, 시장에서 상자째 들여와요.",
+     "vi": "Mơ xanh thì tháng 6 hằng năm bà mua nguyên thùng ở chợ.",
+     "facts": []
+    },
+    {
+     "id": "s03-12",
+     "text": "영감님과 마주 앉아 매실을 씻고, 꼭지를 하나하나 땁니다.",
+     "vi": "Bà ngồi đối diện ông nhà, rửa mơ, ngắt từng cuống.",
+     "facts": []
+    },
+    {
+     "id": "s03-13",
+     "text": "이 집 방식은 매실 무게만큼 설탕을 붓는 거예요.",
+     "vi": "Cách của nhà bà là đổ đường bằng đúng cân nặng của mơ.",
+     "facts": []
+    },
+    {
+     "id": "s03-14",
+     "text": "푸른 매실 위로 하얀 설탕을 켜켜이 덮으면, 유리병 안이 눈 내린 것처럼 하얘져요.",
+     "vi": "Phủ từng lớp đường trắng lên mơ xanh, trong hũ thủy tinh trắng xóa như tuyết rơi.",
+     "facts": []
+    },
+    {
+     "id": "s03-15",
+     "text": "석 달쯤 지나 뚜껑을 열면, 새콤한 향이 부엌 가득 번진답니다.",
+     "vi": "Chừng ba tháng sau mở nắp, mùi chua thơm lan khắp gian bếp.",
+     "facts": []
+    },
+    {
+     "id": "s03-16",
+     "text": "그 청을 서울 사는 딸네와 이웃에 나눠 주는 게 할머니의 자랑이에요.",
+     "vi": "Chia hũ siro ấy cho nhà con gái ở Seoul và hàng xóm là niềm tự hào của bà.",
+     "facts": []
+    },
+    {
+     "id": "s03-17",
+     "text": "그러니 설탕을 한 번에 열 봉지씩 사 옵니다.",
+     "vi": "Nên mỗi lần bà mua đường cả chục túi.",
+     "facts": []
+    },
+    {
+     "id": "s03-18",
+     "text": "올해 초, 설탕값을 내린다는 뉴스에 할머니는 귀가 번쩍 뜨였대요.",
+     "vi": "Đầu năm nay, nghe tin giá đường giảm, bà mừng lắm.",
+     "facts": []
+    },
+    {
+     "id": "s03-19",
+     "text": "막상 마트에 가 보니 가격표는 거의 그대로였습니다.",
+     "vi": "Nhưng ra siêu thị thì bảng giá gần như y nguyên.",
+     "facts": []
+    },
+    {
+     "id": "s03-20",
+     "text": "가장 많이 내렸다 쳐도, 열 봉지에 1,430원쯤이었으니까요.",
+     "tts": "가장 많이 내렸다 쳐도, 열 봉지에 천사백삼십 원쯤이었으니까요.",
+     "vi": "Vì kể cả giảm nhiều nhất thì mười túi cũng chỉ bớt khoảng 1.430 won.",
+     "facts": [
+      "f71"
+     ]
+    },
+    {
+     "id": "s03-21",
+     "text": "할머니는 혼잣말을 했답니다. \"원료가 반값이 됐다더니, 이게 다가?\"",
+     "vi": "Bà lẩm bẩm: \"Nghe nói nguyên liệu còn nửa giá, vậy mà chỉ có thế này thôi à?\"",
+     "facts": []
+    },
+    {
+     "id": "s03-22",
+     "text": "옛 떡집 단골은 시장에서 만나 이러더래요. \"설탕은 이제 이름 안 보고 사요.\"",
+     "vi": "Một khách quen cũ của tiệm bánh gặp bà ở chợ thì bảo: \"Giờ tôi mua đường chẳng nhìn tên nữa.\"",
+     "facts": []
+    },
+    {
+     "id": "s03-23",
+     "text": "그리고 요즘, 할머니 귀에 또 다른 뉴스가 들어옵니다.",
+     "vi": "Rồi dạo này, bà lại nghe một tin khác.",
+     "facts": []
+    },
+    {
+     "id": "s03-24",
+     "text": "국제 설탕값이 작년보다 다시 올랐다는 소식이에요.",
+     "vi": "Tin rằng giá đường thế giới lại cao hơn năm ngoái.",
+     "facts": [
+      "f57",
+      "f60"
+     ]
+    },
+    {
+     "id": "s03-25",
+     "text": "겨울이면 손주들이 내려와, 뜨거운 유자차를 호호 불며 마십니다.",
+     "vi": "Mùa đông các cháu về, thổi phù phù những cốc trà thanh yên nóng.",
+     "facts": []
+    },
+    {
+     "id": "s03-26",
+     "text": "유자 향이 거실 가득 퍼지면, 그제야 겨울이 온 것 같대요.",
+     "vi": "Mùi thanh yên lan khắp phòng khách thì bà mới thấy mùa đông thật sự đến.",
+     "facts": []
+    },
+    {
+     "id": "s03-27",
+     "text": "그 유자청도 곧 담가야 하는데,",
+     "vi": "Bà cũng sắp phải ngâm 유자청 (siro thanh yên),",
+     "facts": []
+    },
+    {
+     "id": "s03-28",
+     "text": "설탕을 지금 사 둬야 할지 망설여집니다.",
+     "vi": "mà phân vân có nên mua đường ngay bây giờ không.",
+     "facts": []
+    },
+    {
+     "id": "s03-29",
+     "text": "할머니가 마트에서 어떤 봉지를 집었는지는, 마지막에 다시 보겠습니다.",
+     "vi": "Bà đã chọn túi đường nào ở siêu thị, cuối video ta sẽ xem lại.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "term",
+   "chapter": "세 집 눈치",
+   "lines": [
+    {
+     "id": "s04-01",
+     "text": "권정자 할머니가 떡집을 하던 시장 골목을 떠올려 보시죠.",
+     "vi": "Hãy hình dung con ngõ chợ nơi bà Kwon từng mở tiệm bánh gạo.",
+     "facts": []
+    },
+    {
+     "id": "s04-02",
+     "text": "명절 앞이면 떡 찌는 김이 골목까지 자욱하던 곳 말이에요.",
+     "vi": "Cái nơi mà trước Tết hơi hấp bánh tteok bốc mù cả con hẻm.",
+     "facts": []
+    },
+    {
+     "id": "s04-03",
+     "text": "그 동네에 방앗간이 딱 세 집뿐이라고 해 봅시다.",
+     "vi": "Giả sử khu đó chỉ có đúng 3 cái cối xay gạo.",
+     "facts": []
+    },
+    {
+     "id": "s04-04",
+     "text": "쌀값이 크게 떨어졌어요. 떡값도 내려야 맞겠죠.",
+     "vi": "Giá gạo giảm mạnh. Lẽ ra giá bánh tteok cũng phải giảm.",
+     "facts": []
+    },
+    {
+     "id": "s04-05",
+     "text": "그런데 먼저 내리는 집이 없습니다.",
+     "vi": "Nhưng không nhà nào hạ giá trước.",
+     "facts": []
+    },
+    {
+     "id": "s04-06",
+     "text": "한 집이 내리면 나머지 두 집도 따라 내려야 하니까요.",
+     "vi": "Vì một nhà hạ thì hai nhà kia cũng phải hạ theo.",
+     "facts": []
+    },
+    {
+     "id": "s04-07",
+     "text": "내려 봐야 손님은 그대로고, 셋 다 벌이만 줄어들 테니까요.",
+     "vi": "Hạ giá thì khách vẫn thế, cả ba chỉ bớt tiền kiếm được.",
+     "facts": []
+    },
+    {
+     "id": "s04-08",
+     "text": "다들 옆집 눈치만 봅니다.",
+     "vi": "Ai cũng chỉ dò ý nhà bên cạnh.",
+     "facts": []
+    },
+    {
+     "id": "s04-09",
+     "text": "이웃 마을 떡을 사 오려 해도, 고갯길 통행료가 만만치 않고요.",
+     "vi": "Muốn mua bánh làng bên thì phí qua đèo cũng chẳng rẻ.",
+     "facts": []
+    },
+    {
+     "id": "s04-10",
+     "text": "오늘은 이걸 '세 집 눈치'라고 부르겠습니다.",
+     "vi": "Hôm nay ta gọi hiện tượng này là 'dò ý ba nhà' (세 집 눈치).",
+     "facts": []
+    },
+    {
+     "id": "s04-11",
+     "text": "파는 집이 셋뿐이고 바깥 물건이 들어오기 어려우면,",
+     "vi": "Khi chỉ có ba nhà bán và hàng bên ngoài khó vào,",
+     "facts": []
+    },
+    {
+     "id": "s04-12",
+     "text": "값을 먼저 내리는 집이 좀처럼 나오지 않는 모양새죠.",
+     "vi": "thì hiếm khi có nhà nào chịu hạ giá trước.",
+     "facts": []
+    },
+    {
+     "id": "s04-13",
+     "text": "할머니도 웃으며 그러셨대요. \"쌀값 내렸다고 먼저 떡값 내린 집은 없었니더.\"",
+     "vi": "Bà cũng cười bảo: \"Gạo rẻ đi cũng chẳng nhà nào hạ giá bánh trước đâu.\"",
+     "facts": []
+    },
+    {
+     "id": "s04-14",
+     "text": "방앗간 세 집을 설탕 공장 세 곳으로, 쌀을 원당으로 바꿔 보세요.",
+     "vi": "Hãy thay ba nhà xay bằng ba nhà máy đường, và gạo bằng đường thô.",
+     "facts": []
+    },
+    {
+     "id": "s04-15",
+     "text": "우리 설탕이 바로 이 세 집 눈치 속에 있었습니다.",
+     "vi": "Đường của chúng ta đã nằm đúng trong 'dò ý ba nhà' ấy.",
+     "facts": []
+    },
+    {
+     "id": "s04-16",
+     "text": "여기서 꼭 짚을 게 하나 있어요.",
+     "vi": "Ở đây có một điều phải nói rõ.",
+     "facts": []
+    },
+    {
+     "id": "s04-17",
+     "text": "눈치를 보는 것과, 몰래 만나 값을 짜는 건 전혀 다른 일입니다.",
+     "vi": "Dò ý nhau và lén gặp nhau để thỏa thuận giá là hai chuyện hoàn toàn khác.",
+     "facts": []
+    },
+    {
+     "id": "s04-18",
+     "text": "셋뿐인 건 시장의 생김새이고, 짜고 맞추는 건 법을 어기는 행동이죠.",
+     "vi": "Chỉ có ba nhà là hình dạng của thị trường; còn bàn nhau khớp giá là hành vi vi phạm pháp luật.",
+     "facts": []
+    },
+    {
+     "id": "s04-19",
+     "text": "설탕에선 이 둘이 어떻게 얽혀 있었을까요?",
+     "vi": "Với đường, hai chuyện đó đan vào nhau ra sao?",
+     "facts": []
+    },
+    {
+     "id": "s04-20",
+     "text": "세 갈래로 나눠 보겠습니다.",
+     "vi": "Ta chia làm ba nhánh.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "point",
+   "chapter": "첫째, 세 집뿐인 설탕",
+   "lines": [
+    {
+     "id": "s05-01",
+     "text": "첫째, 우리 설탕을 만드는 곳은 사실상 세 집뿐입니다.",
+     "vi": "Thứ nhất, nơi làm ra đường của ta trên thực tế chỉ có ba nhà.",
+     "facts": []
+    },
+    {
+     "id": "s05-02",
+     "text": "CJ제일제당, 삼양사, 대한제당이에요.",
+     "vi": "CJ CheilJedang, Samyang và Daehan Sugar.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s05-03",
+     "text": "이 세 회사 몫이 시장의 열에 아홉이 넘어요.",
+     "vi": "Phần của ba công ty này vượt 9 phần 10 thị trường.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s05-04",
+     "text": "설탕은 마트보다 과자, 빵, 음료 회사로 가는 몫이 큰 물건입니다.",
+     "vi": "Đường là mặt hàng mà phần bán cho các hãng bánh kẹo, bánh mì, đồ uống lớn hơn phần bán ở siêu thị.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s05-05",
+     "text": "우리는 봉지로 한 번, 빵과 과자 속으로 또 한 번 설탕값을 내는 셈이죠.",
+     "vi": "Ta trả tiền đường một lần qua túi đường, thêm một lần nữa qua bánh mì, bánh kẹo.",
+     "facts": []
+    },
+    {
+     "id": "s05-06",
+     "text": "그럼 세 집은 정말 서로 눈치만 보고 있었을까요?",
+     "vi": "Vậy ba nhà thật sự chỉ dò ý nhau thôi sao?",
+     "facts": []
+    },
+    {
+     "id": "s05-07",
+     "text": "공정거래위원회, 값 담합을 살피는 나라 기관이 올해 초 결론을 냈습니다.",
+     "vi": "Ủy ban Thương mại Công bằng, cơ quan nhà nước giám sát thông đồng giá, đã ra kết luận đầu năm nay.",
+     "facts": [
+      "f23",
+      "f26"
+     ]
+    },
+    {
+     "id": "s05-08",
+     "text": "2021년 겨울부터 작년 봄까지,",
+     "tts": "이천이십일 년 겨울부터 작년 봄까지,",
+     "vi": "Từ mùa đông 2021 đến mùa xuân năm ngoái,",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s05-09",
+     "text": "세 회사가 여덟 번, 값을 바꾸는 폭과 때를 맞췄다고요.",
+     "vi": "ba công ty đã 8 lần thống nhất mức và thời điểm đổi giá.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s05-10",
+     "text": "그중 여섯 번은 값을 올릴 때였습니다.",
+     "vi": "Trong đó 6 lần là khi tăng giá.",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s05-11",
+     "text": "더 눈여겨볼 건, 값을 내릴 때였어요.",
+     "vi": "Điều đáng để ý hơn là lúc hạ giá.",
+     "facts": []
+    },
+    {
+     "id": "s05-12",
+     "text": "원당값이 내린 것보다 설탕값은 덜 내리고,",
+     "vi": "Họ hạ giá đường ít hơn mức giảm của đường thô,",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s05-13",
+     "text": "내리는 때도 일부러 늦췄다는 게 공정위 판단이에요.",
+     "vi": "và cố ý lùi thời điểm hạ giá: đó là kết luận của Ủy ban.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s05-14",
+     "text": "과징금은 4천억 원 가까이 매겨졌습니다.",
+     "tts": "과징금은 사천억 원 가까이 매겨졌습니다.",
+     "vi": "Tiền phạt hành chính gần 400 tỷ won.",
+     "facts": [
+      "f30",
+      "f29"
+     ]
+    },
+    {
+     "id": "s05-15",
+     "text": "검찰이 따로 재판에 넘긴 두 회사는, 거기서 잘못을 모두 인정했어요.",
+     "vi": "Hai công ty bị công tố đưa ra tòa riêng đã thừa nhận toàn bộ sai phạm ở đó.",
+     "facts": [
+      "f73",
+      "f51",
+      "f46"
+     ]
+    },
+    {
+     "id": "s05-16",
+     "text": "올가을엔 두 회사 대표가 국회에 나와 고개 숙여 사과했고요.",
+     "vi": "Mùa thu năm nay, CEO hai công ty ra Quốc hội cúi đầu xin lỗi.",
+     "facts": [
+      "f56"
+     ]
+    },
+    {
+     "id": "s05-17",
+     "text": "다만 과징금이 너무 많이 매겨졌다며, 세 회사 모두 소송을 냈습니다.",
+     "vi": "Nhưng cả ba công ty đều kiện, cho rằng tiền phạt bị tính quá cao.",
+     "facts": [
+      "f55",
+      "f74"
+     ]
+    },
+    {
+     "id": "s05-18",
+     "text": "임원들은 감옥행은 면했는데, 검찰은 벌이 가볍다며 다시 다투고 있어요.",
+     "vi": "Các lãnh đạo thoát cảnh ngồi tù (án treo), nhưng công tố cho là án nhẹ nên kháng cáo.",
+     "facts": [
+      "f51",
+      "f54",
+      "f76"
+     ]
+    },
+    {
+     "id": "s05-19",
+     "text": "과징금 액수와 벌의 무게는, 아직 최종 결론이 안 났습니다.",
+     "vi": "Mức tiền phạt và mức án thì vẫn chưa có kết luận cuối cùng.",
+     "facts": []
+    },
+    {
+     "id": "s05-20",
+     "text": "결론이 어떻게 나든 부엌에서 할 일은 있어요. 끝에서 꼭 챙겨 드릴게요.",
+     "vi": "Dù kết luận ra sao, trong bếp vẫn có việc ta làm được. Cuối video tôi nhất định sẽ nói.",
+     "facts": []
+    },
+    {
+     "id": "s05-21",
+     "text": "권정자 할머니는 이 뉴스를 보며 혀를 찼대요.",
+     "vi": "Bà Kwon xem tin này mà tặc lưỡi.",
+     "facts": []
+    },
+    {
+     "id": "s05-22",
+     "text": "\"세 집이 짜고 치면, 우리 같은 사람이 우예 알겠노.\"",
+     "vi": "\"Ba nhà mà bắt tay nhau thì người như mình biết sao được.\"",
+     "facts": []
+    },
+    {
+     "id": "s05-23",
+     "text": "그 답답함, 충분히 이해가 갑니다. 다만 회사가 셋뿐인 것 자체가 잘못은 아니에요.",
+     "vi": "Nỗi bức bối ấy hoàn toàn dễ hiểu. Nhưng việc chỉ có ba công ty tự nó không phải là sai.",
+     "facts": []
+    },
+    {
+     "id": "s05-24",
+     "text": "설탕 공장엔 큰 설비가 필요해, 새 회사가 생기기 어려운 면도 있습니다.",
+     "vi": "Nhà máy đường cần thiết bị quy mô lớn, nên công ty mới khó ra đời.",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s05-25",
+     "text": "그렇다면 네 번째 집은 왜 바깥에서도 들어오지 못할까요?",
+     "vi": "Vậy sao nhà thứ tư từ bên ngoài cũng không vào được?",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "point",
+   "chapter": "둘째, 높은 세금 담",
+   "lines": [
+    {
+     "id": "s06-01",
+     "text": "둘째, 바깥 설탕이 들어오는 길에 높은 담이 있습니다.",
+     "vi": "Thứ hai, trên đường đường ngoại vào có một bức tường cao.",
+     "facts": []
+    },
+    {
+     "id": "s06-02",
+     "text": "바로 관세, 나라 문턱에서 내는 세금이에요.",
+     "vi": "Đó là thuế quan, thứ thuế nộp ở ngưỡng cửa quốc gia.",
+     "facts": []
+    },
+    {
+     "id": "s06-03",
+     "text": "원당을 들여올 땐 백 원어치에 3원꼴이 붙습니다.",
+     "tts": "원당을 들여올 땐 백 원어치에 삼 원꼴이 붙습니다.",
+     "vi": "Nhập đường thô thì cứ 100 won hàng chịu khoảng 3 won thuế.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s06-04",
+     "text": "다 만든 하얀 설탕을 들여오면 30원이 붙어요.",
+     "tts": "다 만든 하얀 설탕을 들여오면 삼십 원이 붙어요.",
+     "vi": "Nhập đường trắng thành phẩm thì chịu 30 won.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s06-05",
+     "text": "완성품에 붙는 세금이 원료보다 열 배나 무겁습니다.",
+     "vi": "Thuế đánh vào thành phẩm nặng gấp 10 lần nguyên liệu.",
+     "facts": []
+    },
+    {
+     "id": "s06-06",
+     "text": "그러니 하얀 설탕을 사 오기보다, 원당을 사다 국내 공장에서 만듭니다.",
+     "vi": "Vì thế thay vì mua đường trắng, người ta mua đường thô về tinh luyện trong nước.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s06-07",
+     "text": "공정위원장도 설탕을 두고 이렇게 말했어요.",
+     "vi": "Chủ tịch Ủy ban Thương mại Công bằng cũng nói về đường thế này.",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s06-08",
+     "text": "높은 관세 때문에 수입이 자유롭지 않아, 들어오기 어려운 시장이라고요.",
+     "vi": "Vì thuế cao nên nhập khẩu không tự do, đây là thị trường khó gia nhập.",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s06-09",
+     "text": "방앗간으로 치면, 고갯길 통행료가 비싼 셈입니다.",
+     "vi": "Nói theo chuyện nhà xay thì là phí qua đèo đắt.",
+     "facts": []
+    },
+    {
+     "id": "s06-10",
+     "text": "고개 너머 떡이 아무리 싸도, 통행료를 내고 나면 이 마을 떡값과 비슷해지니까요.",
+     "vi": "Bánh bên kia đèo rẻ mấy, trả phí qua đèo xong cũng gần bằng giá bánh làng này.",
+     "facts": []
+    },
+    {
+     "id": "s06-11",
+     "text": "할머니도 같은 생각을 했대요. \"외국서 싼 설탕 사다 팔면 될 거 아이가.\"",
+     "vi": "Bà cũng nghĩ vậy: \"Mua đường rẻ ở nước ngoài về bán là được chứ gì.\"",
+     "facts": []
+    },
+    {
+     "id": "s06-12",
+     "text": "작년 가을엔 대통령도 국무회의에서 비슷한 말을 했습니다.",
+     "vi": "Mùa thu năm ngoái, Tổng thống cũng nói điều tương tự trong cuộc họp nội các.",
+     "facts": [
+      "f70"
+     ]
+    },
+    {
+     "id": "s06-13",
+     "text": "정부는 낮은 세금으로 들여오는 몫을 정해 두고 있어요.",
+     "vi": "Chính phủ có quy định một phần hạn ngạch được nhập với thuế thấp.",
+     "facts": [
+      "f36"
+     ]
+    },
+    {
+     "id": "s06-14",
+     "text": "이 몫엔 30원 대신 5원만 붙습니다.",
+     "tts": "이 몫엔 삼십 원 대신 오 원만 붙습니다.",
+     "vi": "Phần này chỉ chịu 5 won thay vì 30 won.",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s06-15",
+     "text": "내년엔 그 양을 조금 더 늘리기로 했고요.",
+     "vi": "Năm sau sẽ tăng lượng đó thêm một chút.",
+     "facts": [
+      "f36"
+     ]
+    },
+    {
+     "id": "s06-16",
+     "text": "그래도 우리가 쓰는 설탕 여섯 봉지 중 한 봉지꼴입니다.",
+     "vi": "Dù vậy cũng chỉ cỡ 1 trong 6 túi đường ta dùng.",
+     "facts": [
+      "f40",
+      "f39"
+     ]
+    },
+    {
+     "id": "s06-17",
+     "text": "그렇다면 이미 싼 세금으로 들어온 수입 설탕은, 값을 끌어내렸을까요?",
+     "vi": "Vậy đường nhập với thuế thấp đã vào rồi, có kéo giá xuống không?",
+     "facts": []
+    },
+    {
+     "id": "s06-18",
+     "text": "나라 연구원의 보고서를 보면,",
+     "vi": "Theo báo cáo của viện nghiên cứu nhà nước (KIPF),",
+     "facts": [
+      "f41"
+     ]
+    },
+    {
+     "id": "s06-19",
+     "text": "수입 설탕값은 재작년 봄 꼭대기보다 넷에 하나쯤 내렸는데도,",
+     "vi": "giá đường nhập khẩu đã giảm khoảng 1/4 so với đỉnh mùa xuân năm kia,",
+     "facts": [
+      "f41"
+     ]
+    },
+    {
+     "id": "s06-20",
+     "text": "소비자 값을 내리는 효과는 크지 않았답니다.",
+     "vi": "nhưng tác dụng hạ giá cho người tiêu dùng không lớn.",
+     "facts": [
+      "f41"
+     ]
+    },
+    {
+     "id": "s06-21",
+     "text": "담이 높으니 네 번째 집이 들어서기 어렵고,",
+     "vi": "Tường cao nên nhà thứ tư khó mọc lên,",
+     "facts": []
+    },
+    {
+     "id": "s06-22",
+     "text": "세 집 눈치는 그만큼 오래갑니다.",
+     "vi": "và 'dò ý ba nhà' kéo dài bấy lâu.",
+     "facts": []
+    },
+    {
+     "id": "s06-23",
+     "text": "할머니는 고개를 끄덕였대요. \"담이 이래 높았구나.\"",
+     "vi": "Bà gật gù: \"Hóa ra bức tường cao đến thế.\"",
+     "facts": []
+    },
+    {
+     "id": "s06-24",
+     "text": "그럼 회사들 말은 어떨까요? 셋째는 회사들이 내세우는 이유입니다.",
+     "vi": "Còn lời của các công ty thì sao? Lý do thứ ba là lý do họ đưa ra.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "point",
+   "chapter": "셋째, 환율과 시차",
+   "lines": [
+    {
+     "id": "s07-01",
+     "text": "셋째, 환율과 시차입니다. 회사들이 가장 많이 내세우는 이유죠.",
+     "vi": "Thứ ba, tỷ giá và độ trễ. Đây là lý do các công ty hay đưa ra nhất.",
+     "facts": [
+      "f15"
+     ]
+    },
+    {
+     "id": "s07-02",
+     "text": "원당은 외국에서 사 오니, 환율을 탑니다.",
+     "vi": "Đường thô mua từ nước ngoài nên chịu ảnh hưởng tỷ giá.",
+     "facts": [
+      "f15"
+     ]
+    },
+    {
+     "id": "s07-03",
+     "text": "달러값이 오르면, 같은 원당도 우리 돈으론 비싸지죠.",
+     "vi": "Đô la lên giá thì cùng một lượng đường thô, tính ra tiền won lại đắt hơn.",
+     "facts": []
+    },
+    {
+     "id": "s07-04",
+     "text": "작년 한 해 평균 환율은 1달러에 약 1,422원.",
+     "tts": "작년 한 해 평균 환율은 일 달러에 약 천사백이십이 원.",
+     "vi": "Tỷ giá bình quân năm ngoái khoảng 1.422 won đổi 1 đô la.",
+     "facts": [
+      "f43"
+     ]
+    },
+    {
+     "id": "s07-05",
+     "text": "역대 가장 높았고, 외환위기 때보다도 높았습니다.",
+     "vi": "Cao nhất lịch sử, còn cao hơn cả thời khủng hoảng tiền tệ.",
+     "facts": [
+      "f43",
+      "f44"
+     ]
+    },
+    {
+     "id": "s07-06",
+     "text": "원료값이 떨어진 몫을 환율이 깎아 먹었다는 게 업계 설명이에요.",
+     "vi": "Phía doanh nghiệp giải thích: tỷ giá đã ăn bớt phần nguyên liệu giảm giá.",
+     "facts": [
+      "f15"
+     ]
+    },
+    {
+     "id": "s07-07",
+     "text": "또 회사들은 원당을 미리 계약해서 사 둡니다.",
+     "vi": "Ngoài ra các công ty mua đường thô trước theo hợp đồng.",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s07-08",
+     "text": "그래서 국제 값이 바뀌어도, 공장 원가엔 시간을 두고 들어온다는 거예요.",
+     "vi": "Nên giá quốc tế có đổi thì cũng phải một thời gian sau mới vào giá vốn nhà máy.",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s07-09",
+     "text": "떡집을 한 할머니는 이 말이 금방 이해됐대요.",
+     "vi": "Bà từng mở tiệm bánh gạo nên hiểu ngay chuyện này.",
+     "facts": []
+    },
+    {
+     "id": "s07-10",
+     "text": "쌀을 몇 가마씩 미리 들여 놓으면, 다음 달 쌀값이 내려도 이미 비싸게 산 거니까요.",
+     "vi": "Trữ sẵn mấy bao gạo thì tháng sau gạo có rẻ đi, mình cũng đã mua đắt rồi.",
+     "facts": []
+    },
+    {
+     "id": "s07-11",
+     "text": "실제로 올해, 한 회사가 공장에서 파는 설탕값은 내려왔습니다.",
+     "vi": "Thực tế năm nay giá đường xuất xưởng của một công ty đã giảm.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s07-12",
+     "text": "삼양사가 올해 아홉 달 동안 판 설탕 평균값은,",
+     "vi": "Giá bán đường bình quân của Samyang trong 9 tháng năm nay,",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s07-13",
+     "text": "작년보다 열에 하나 남짓 낮았어요.",
+     "vi": "thấp hơn năm ngoái hơn 1 phần 10 một chút.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s07-14",
+     "text": "올봄엔 마트 설탕 물가도 1년 전보다 조금 내렸고요.",
+     "tts": "올봄엔 마트 설탕 물가도 일 년 전보다 조금 내렸고요.",
+     "vi": "Mùa xuân năm nay, giá tiêu dùng của đường cũng giảm nhẹ so với một năm trước.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s07-15",
+     "text": "첫 재판의 판사는 값을 맞춘 걸 유죄로 보면서도, 이런 점을 짚었어요.",
+     "vi": "Thẩm phán phiên đầu tuy xử có tội việc thỏa thuận giá, vẫn nêu điểm này.",
+     "facts": [
+      "f53",
+      "f51"
+     ]
+    },
+    {
+     "id": "s07-16",
+     "text": "원당 시세가 공개되고, 큰 거래처들이 값을 흥정하는 데다 환율까지 보면,",
+     "vi": "Giá đường thô được công bố, khách hàng lớn có sức mặc cả, cộng thêm tỷ giá,",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s07-17",
+     "text": "두 회사가 폭리를 취했다고 보이진 않는다고요.",
+     "vi": "thì không thấy hai công ty đã thu lợi quá mức.",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s07-18",
+     "text": "다만 고개를 갸웃하게 되는 대목도 있습니다.",
+     "vi": "Tuy vậy vẫn có chỗ khiến người ta nghiêng đầu thắc mắc.",
+     "facts": []
+    },
+    {
+     "id": "s07-19",
+     "text": "할머니 떡집엔 반대인 달도 있었대요. 쌀값이 올라도, 싸게 사 둔 쌀로 버티던 달이요.",
+     "vi": "Tiệm bà cũng có tháng ngược lại: gạo lên giá mà vẫn gồng được nhờ gạo đã trữ lúc rẻ.",
+     "facts": []
+    },
+    {
+     "id": "s07-20",
+     "text": "시차가 정말 이유라면, 값을 올릴 때도 시차가 있어야 하죠.",
+     "vi": "Nếu độ trễ thật là lý do, thì khi tăng giá cũng phải có độ trễ.",
+     "facts": []
+    },
+    {
+     "id": "s07-21",
+     "text": "공정위는 회사들이 값을 올리려 할 땐 한 번도 실패하지 않았다고 봤습니다.",
+     "vi": "Ủy ban cho rằng mỗi khi các công ty muốn tăng giá thì chưa lần nào thất bại.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s07-22",
+     "text": "내릴 땐 덜, 늦게. 올릴 땐 어김없이.",
+     "vi": "Hạ thì ít và chậm. Tăng thì không trượt lần nào.",
+     "facts": [
+      "f24",
+      "f25"
+     ]
+    },
+    {
+     "id": "s07-23",
+     "text": "파는 집이 셋뿐이니, 이 기울어짐을 바로잡을 네 번째 집도 없었습니다.",
+     "vi": "Chỉ có 3 nhà bán nên cũng chẳng có nhà thứ tư nắn lại độ lệch này.",
+     "facts": []
+    },
+    {
+     "id": "s07-24",
+     "text": "할머니가 신문을 접으며 그러셨대요. \"환율 탓도 있겠제.\"",
+     "vi": "Bà gấp tờ báo lại: \"Chắc cũng tại tỷ giá.\"",
+     "facts": []
+    },
+    {
+     "id": "s07-25",
+     "text": "\"그래도 오를 때처럼 내릴 때도 빨랐으면 좋겠니더.\"",
+     "vi": "\"Nhưng mong lúc giảm cũng nhanh như lúc tăng.\"",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "fair",
+   "chapter": "공정하게 짚을 것들",
+   "lines": [
+    {
+     "id": "s08-01",
+     "text": "한쪽 얘기만 하면 안 되니, 자주 듣는 말씀 몇 가지를 짚겠습니다.",
+     "vi": "Không thể chỉ nghe một phía, nên xin điểm lại vài điều hay được nói.",
+     "facts": []
+    },
+    {
+     "id": "s08-02",
+     "text": "먼저, \"10조 벌고 과징금 몇천억이면 남는 장사\"라는 말씀.",
+     "tts": "먼저, \"십조 벌고 과징금 몇천억이면 남는 장사\"라는 말씀.",
+     "vi": "Trước hết, câu \"kiếm 10 nghìn tỷ mà phạt vài trăm tỷ thì vẫn lời\".",
+     "facts": [
+      "f68"
+     ]
+    },
+    {
+     "id": "s08-03",
+     "text": "화나실 만합니다. 같은 세 회사가 2007년에도 담합으로 과징금을 냈거든요.",
+     "tts": "화나실 만합니다. 같은 세 회사가 이천칠 년에도 담합으로 과징금을 냈거든요.",
+     "vi": "Bực là phải. Vì chính ba công ty này năm 2007 cũng từng bị phạt vì thông đồng.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s08-04",
+     "text": "게다가 조사에 협조했다고, 과징금은 다섯에 하나씩 깎였어요.",
+     "vi": "Lại còn được giảm 1/5 tiền phạt vì hợp tác điều tra.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s08-05",
+     "text": "다만 숫자 하나는 바로잡을게요.",
+     "vi": "Nhưng xin sửa lại một con số.",
+     "facts": []
+    },
+    {
+     "id": "s08-06",
+     "text": "그 10조는, 밀가루와 설탕을 합쳐 판 돈 9조 원 남짓을 두고 나온 말로 보여요.",
+     "tts": "그 십조는, 밀가루와 설탕을 합쳐 판 돈 구 조 원 남짓을 두고 나온 말로 보여요.",
+     "vi": "Con số 10 nghìn tỷ có lẽ nói về hơn 9 nghìn tỷ won tiền bán bột mì và đường cộng lại.",
+     "facts": [
+      "f68",
+      "f67"
+     ]
+    },
+    {
+     "id": "s08-07",
+     "text": "판 돈이지, 남긴 이익과는 다릅니다.",
+     "vi": "Đó là tiền bán hàng, khác với lợi nhuận giữ lại.",
+     "facts": []
+    },
+    {
+     "id": "s08-08",
+     "text": "다음, \"설탕값 내려도 빵값은 안 내린다\"는 말씀.",
+     "vi": "Tiếp theo, câu \"đường giảm giá mà bánh mì vẫn không giảm\".",
+     "facts": []
+    },
+    {
+     "id": "s08-09",
+     "text": "실제로 값을 내렸던 빵 회사들이 몇 달 만에 다시 올리기도 했습니다.",
+     "vi": "Thực tế các hãng bánh mì từng hạ giá đã tăng lại chỉ sau vài tháng.",
+     "facts": [
+      "f62"
+     ]
+    },
+    {
+     "id": "s08-10",
+     "text": "소비자단체는 밀가루와 설탕이 원가의 열에 둘에서 셋쯤이라고 봅니다.",
+     "vi": "Tổ chức người tiêu dùng cho rằng bột mì và đường chiếm khoảng 2-3 phần 10 giá thành.",
+     "facts": [
+      "f64"
+     ]
+    },
+    {
+     "id": "s08-11",
+     "text": "나머지는 다른 비용이라, 설탕만으로 빵값이 다 움직이진 않는 거죠.",
+     "vi": "Phần còn lại là chi phí khác, nên giá bánh không chỉ chạy theo đường.",
+     "facts": []
+    },
+    {
+     "id": "s08-12",
+     "text": "끝으로, \"올릴 땐 바로, 내릴 땐 핑계\"라는 말씀.",
+     "vi": "Cuối cùng, câu \"tăng thì ngay, giảm thì viện cớ\".",
+     "facts": []
+    },
+    {
+     "id": "s08-13",
+     "text": "공정위 판단대로라면, 여러분 짐작이 상당 부분 맞았던 셈이죠.",
+     "vi": "Theo kết luận của KFTC thì phỏng đoán của quý vị phần lớn là đúng.",
+     "facts": [
+      "f24",
+      "f25"
+     ]
+    },
+    {
+     "id": "s08-14",
+     "text": "수입하면 되지 않느냐는 말씀은, 둘째 이유에서 함께 보셨고요.",
+     "vi": "Còn câu 'nhập khẩu là xong' thì ta đã xem ở lý do thứ hai.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "worry",
+   "chapter": "다시 오르는 원당",
+   "lines": [
+    {
+     "id": "s09-01",
+     "text": "이제 오늘 이야기에서 남은 걱정을 보겠습니다.",
+     "vi": "Giờ hãy xem nỗi lo còn lại trong câu chuyện hôm nay.",
+     "facts": []
+    },
+    {
+     "id": "s09-02",
+     "text": "국제 설탕값이 1년 전보다 다시 비싸졌어요.",
+     "tts": "국제 설탕값이 일 년 전보다 다시 비싸졌어요.",
+     "vi": "Giá đường thế giới lại đắt hơn một năm trước.",
+     "facts": [
+      "f57",
+      "f60"
+     ]
+    },
+    {
+     "id": "s09-03",
+     "text": "올가을 원당값은 열에 하나 넘게 올랐습니다.",
+     "vi": "Mùa thu này giá đường thô tăng hơn 1 phần 10.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s09-04",
+     "text": "인도의 설탕 생산이 줄 거라는 전망도 나와요.",
+     "vi": "Còn có dự báo sản lượng đường của Ấn Độ sẽ giảm.",
+     "facts": [
+      "f61"
+     ]
+    },
+    {
+     "id": "s09-05",
+     "text": "세계 곳곳의 작황이, 결국 우리 부엌 설탕 봉지까지 이어집니다.",
+     "vi": "Mùa vụ khắp thế giới rốt cuộc nối tới túi đường trong bếp nhà ta.",
+     "facts": []
+    },
+    {
+     "id": "s09-06",
+     "text": "원료를 미리 사 두는 만큼 시차가 있다면,",
+     "vi": "Nếu mua nguyên liệu trước nên có độ trễ,",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s09-07",
+     "text": "이번엔 오른 값이 시간을 두고 들어올 차례일 수 있습니다.",
+     "vi": "thì lần này có thể đến lượt giá tăng từ từ ngấm vào.",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s09-08",
+     "text": "권정자 할머니가 유자청 걱정을 하던 것도 이 때문이었죠.",
+     "vi": "Bà Kwon lo chuyện ngâm 유자청 cũng vì thế.",
+     "facts": []
+    },
+    {
+     "id": "s09-09",
+     "text": "이게 왜 우리 일이냐면요,",
+     "vi": "Vì sao đây là chuyện của chúng ta?",
+     "facts": []
+    },
+    {
+     "id": "s09-10",
+     "text": "세 회사가 값을 맞추던 동안엔,",
+     "vi": "Trong thời gian 3 công ty thỏa thuận giá,",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s09-11",
+     "text": "올릴 때 한 번도 실패하지 않았다는 게 공정위 판단이었으니까요.",
+     "vi": "KFTC kết luận họ chưa lần nào tăng giá thất bại.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s09-12",
+     "text": "그나마 달라진 것도 있습니다.",
+     "vi": "Dù sao cũng có điều đã thay đổi.",
+     "facts": []
+    },
+    {
+     "id": "s09-13",
+     "text": "세 회사는 앞으로 3년 동안,",
+     "tts": "세 회사는 앞으로 삼 년 동안,",
+     "vi": "Trong 3 năm tới, ba công ty",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s09-14",
+     "text": "설탕값을 어떻게 바꿨는지 한 해 두 번씩 공정위에 알려야 합니다.",
+     "vi": "phải báo cáo với Ủy ban mỗi năm 2 lần về việc thay đổi giá đường.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s09-15",
+     "text": "값을 언제, 얼마나 바꿨는지 기록이 남는다는 뜻이에요.",
+     "vi": "Nghĩa là việc đổi giá lúc nào, bao nhiêu đều để lại hồ sơ.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s09-16",
+     "text": "지켜보는 눈이 하나 생겼어요.",
+     "vi": "Đã có thêm một con mắt dõi theo.",
+     "facts": []
+    },
+    {
+     "id": "s09-17",
+     "text": "그래도 우리 장바구니를 지키는 건, 결국 우리 눈입니다.",
+     "vi": "Nhưng giữ giỏ đi chợ của mình, rốt cuộc vẫn là mắt của chính ta.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "tips",
+   "chapter": "이번 겨울 설탕 사는 법",
+   "lines": [
+    {
+     "id": "s10-01",
+     "text": "그럼 아까 말씀드린 부엌에서 할 일, 설탕 사실 때 해 볼 세 가지입니다.",
+     "vi": "Vậy, việc làm trong bếp đã hứa lúc nãy: ba điều nên làm khi mua đường.",
+     "facts": []
+    },
+    {
+     "id": "s10-02",
+     "text": "하나, 이름보다 '100g당' 값을 보세요.",
+     "tts": "하나, 이름보다 '백 그램당' 값을 보세요.",
+     "vi": "Một, hãy nhìn giá 'mỗi 100g' hơn là nhìn tên hãng.",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s10-03",
+     "text": "봉지 크기가 달라도, 100g 값으로 맞추면 한눈에 견줄 수 있어요.",
+     "tts": "봉지 크기가 달라도, 백 그램 값으로 맞추면 한눈에 견줄 수 있어요.",
+     "vi": "Túi to nhỏ khác nhau, quy về giá 100g là so được ngay.",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s10-04",
+     "text": "1kg 봉지라면, 봉지 값을 열로 나누면 됩니다.",
+     "tts": "일 킬로그램 봉지라면, 봉지 값을 열로 나누면 됩니다.",
+     "vi": "Nếu là túi 1kg thì lấy giá túi chia cho mười.",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s10-05",
+     "text": "한 온라인 장터에선 이달 하얀 설탕이 100g에 228원이었어요.",
+     "tts": "한 온라인 장터에선 이달 하얀 설탕이 백 그램에 이백이십팔 원이었어요.",
+     "vi": "Một chợ trực tuyến tháng này bán đường trắng 228 won mỗi 100g.",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s10-06",
+     "text": "230원 안팎을 기준 삼아, 그보다 많이 비싸면 한 번 더 둘러보세요.",
+     "tts": "이백삼십 원 안팎을 기준 삼아, 그보다 많이 비싸면 한 번 더 둘러보세요.",
+     "vi": "Lấy mốc khoảng 230 won, đắt hơn nhiều thì hãy đi xem thêm một vòng.",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s10-07",
+     "text": "휴대전화 계산기를 켜고, 봉지 앞에서 한 번만 눌러 보시면 됩니다.",
+     "vi": "Chỉ cần bật máy tính trên điện thoại, bấm một lần ngay trước túi đường.",
+     "facts": []
+    },
+    {
+     "id": "s10-08",
+     "text": "둘, 같은 하얀 설탕이라도 회사마다 값이 다릅니다.",
+     "vi": "Hai, cùng là đường trắng nhưng mỗi hãng một giá.",
+     "facts": []
+    },
+    {
+     "id": "s10-09",
+     "text": "원당값이 내리던 작년, 한 회사는 값을 꽤 내렸어요.",
+     "vi": "Năm ngoái khi đường thô giảm, có hãng đã hạ giá khá nhiều.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s10-10",
+     "text": "다른 회사는 거의 그대로였고요.",
+     "vi": "Hãng khác thì gần như giữ nguyên.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s10-11",
+     "text": "작년 늦가을엔 같은 1kg인데 486원이 차이 났습니다.",
+     "tts": "작년 늦가을엔 같은 일 킬로그램인데 사백팔십육 원이 차이 났습니다.",
+     "vi": "Cuối thu năm ngoái, cùng 1kg mà chênh nhau 486 won.",
+     "facts": [
+      "f14"
+     ]
+    },
+    {
+     "id": "s10-12",
+     "text": "그때 값으로 치면, 청 담글 열 봉지에 4,860원이에요.",
+     "tts": "그때 값으로 치면, 청 담글 열 봉지에 사천팔백육십 원이에요.",
+     "vi": "Tính theo giá lúc đó, mười túi để ngâm 청 là chênh 4.860 won.",
+     "facts": [
+      "f72"
+     ]
+    },
+    {
+     "id": "s10-13",
+     "text": "이름표보다 그날 값표를 먼저 보시면 됩니다.",
+     "vi": "Cứ nhìn bảng giá hôm đó trước khi nhìn nhãn hiệu.",
+     "facts": []
+    },
+    {
+     "id": "s10-14",
+     "text": "행사 딱지가 붙은 날엔 순서가 또 바뀌기도 하니까요.",
+     "vi": "Vì những hôm có nhãn khuyến mãi, thứ tự rẻ đắt lại có thể đổi.",
+     "facts": []
+    },
+    {
+     "id": "s10-15",
+     "text": "셋, 값의 흐름은 '참가격'에서 확인해 보세요.",
+     "vi": "Ba, hãy xem diễn biến giá trên trang '참가격'.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s10-16",
+     "text": "한국소비자원이 마트 상품의 평균값을 모아 보여 주는 곳입니다.",
+     "vi": "Đó là nơi Cục Người tiêu dùng Hàn Quốc tổng hợp giá trung bình hàng hóa ở siêu thị.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s10-17",
+     "text": "휴대전화가 어려우시면, 자녀나 손주에게 한번 찾아 달라고 해 보세요.",
+     "vi": "Nếu khó dùng điện thoại, hãy nhờ con cháu tìm giúp một lần.",
+     "facts": []
+    },
+    {
+     "id": "s10-18",
+     "text": "값이 오른다는 뉴스가 나오면, 참가격 값과 동네 마트 가격표를 나란히 보세요.",
+     "vi": "Khi có tin giá tăng, hãy đặt giá trên 참가격 cạnh bảng giá siêu thị gần nhà mà so.",
+     "facts": [
+      "f10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "ending",
+   "chapter": "다시, 할머니의 설탕 봉지",
+   "lines": [
+    {
+     "id": "s11-01",
+     "text": "다시 안동, 권정자 할머니 이야기로 돌아가 볼까요.",
+     "vi": "Quay lại Andong, với câu chuyện của bà Kwon Jeong-ja.",
+     "facts": []
+    },
+    {
+     "id": "s11-02",
+     "text": "할머니는 유자청 담글 설탕을 사러 마트에 갔습니다.",
+     "vi": "Bà ra siêu thị mua đường để ngâm 유자청.",
+     "facts": []
+    },
+    {
+     "id": "s11-03",
+     "text": "늘 사던 이름 앞에서 손이 멈췄어요.",
+     "vi": "Đến trước nhãn hiệu quen thuộc, tay bà khựng lại.",
+     "facts": []
+    },
+    {
+     "id": "s11-04",
+     "text": "봉지 값을 열로 나눠, 100g 값을 셈해 봤대요.",
+     "tts": "봉지 값을 열로 나눠, 백 그램 값을 셈해 봤대요.",
+     "vi": "Bà lấy giá túi chia mười, nhẩm ra giá 100g.",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s11-05",
+     "text": "옆 칸 봉지가 조금 더 쌌답니다.",
+     "vi": "Túi ở ngăn bên cạnh rẻ hơn một chút.",
+     "facts": []
+    },
+    {
+     "id": "s11-06",
+     "text": "떡집 할 때 쌀 한 가마 값을 따지던 그 셈법 그대로였어요.",
+     "vi": "Đúng cách tính giá từng bao gạo hồi còn mở tiệm bánh.",
+     "facts": []
+    },
+    {
+     "id": "s11-07",
+     "text": "할머니는 옆 칸 봉지를 카트에 담았어요.",
+     "vi": "Bà bỏ túi đường ở ngăn bên cạnh vào xe đẩy.",
+     "facts": []
+    },
+    {
+     "id": "s11-08",
+     "text": "값이 또 오른다는 뉴스에도, 몇 달 치를 한꺼번에 쟁이진 않았어요.",
+     "vi": "Dù có tin giá lại tăng, bà không tích trữ một lúc cho mấy tháng.",
+     "facts": []
+    },
+    {
+     "id": "s11-09",
+     "text": "올겨울 유자청 담글 만큼만이에요.",
+     "vi": "Chỉ đủ để ngâm 유자청 mùa đông này.",
+     "facts": []
+    },
+    {
+     "id": "s11-10",
+     "text": "봉지를 들자, 손안에서 설탕이 사각사각 움직였습니다.",
+     "vi": "Nhấc túi lên, hạt đường lạo xạo chuyển động trong tay.",
+     "facts": []
+    },
+    {
+     "id": "s11-11",
+     "text": "할머니가 웃으며 그러셨대요. \"설탕은 이름 말고 값 보고 사니더.\"",
+     "vi": "Bà cười nói: \"Đường thì nhìn giá mà mua, chứ không nhìn tên.\"",
+     "facts": []
+    },
+    {
+     "id": "s11-12",
+     "text": "집에 오는 길, 마음이 조금 가벼웠대요.",
+     "vi": "Trên đường về, lòng bà nhẹ đi đôi chút.",
+     "facts": []
+    },
+    {
+     "id": "s11-13",
+     "text": "그날 밤, 영감님과 마주 앉아 노란 유자를 썰었답니다.",
+     "vi": "Tối hôm đó, bà ngồi cùng ông nhà thái những quả thanh yên vàng.",
+     "facts": []
+    },
+    {
+     "id": "s11-14",
+     "text": "유자 껍질의 쌉싸름한 향 위로, 하얀 설탕이 사르르 덮였어요.",
+     "vi": "Đường trắng phủ nhẹ lên mùi thơm hơi đắng của vỏ thanh yên.",
+     "facts": []
+    },
+    {
+     "id": "s11-15",
+     "text": "다음 달 손주들이 오면, 이 병에서 뜨거운 유자차가 나올 겁니다.",
+     "vi": "Tháng sau các cháu về, từ hũ này sẽ có những cốc trà thanh yên nóng.",
+     "facts": []
+    },
+    {
+     "id": "s11-16",
+     "text": "내년 유월 매실청 담글 때도, 할머니는 100g 값부터 보시겠죠.",
+     "tts": "내년 유월 매실청 담글 때도, 할머니는 백 그램 값부터 보시겠죠.",
+     "vi": "Tháng 6 năm sau ngâm 매실청, chắc bà cũng sẽ xem giá 100g trước tiên.",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s11-17",
+     "text": "설탕값은 세 집 눈치 속에서 움직여 왔습니다.",
+     "vi": "Giá đường vẫn luôn chuyển động trong 'ánh mắt dè chừng của ba nhà'.",
+     "facts": []
+    },
+    {
+     "id": "s11-18",
+     "text": "파는 집이 셋뿐이고 담이 높으면, 먼저 내리는 집이 좀처럼 나오지 않죠.",
+     "vi": "Chỉ ba nhà bán, tường lại cao, thì hiếm nhà nào hạ giá trước.",
+     "facts": []
+    },
+    {
+     "id": "s11-19",
+     "text": "그 눈치 사이에서, 값을 따져 보는 우리 눈이 가장 든든한 저울입니다.",
+     "vi": "Giữa những lần dò ý ấy, đôi mắt biết so giá của ta là cái cân đáng tin nhất.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "kind": "cta",
+   "chapter": "여러분의 선택은",
+   "lines": [
+    {
+     "id": "s12-01",
+     "text": "마지막으로 여러분께 여쭤보겠습니다.",
+     "vi": "Cuối cùng xin hỏi quý vị.",
+     "facts": []
+    },
+    {
+     "id": "s12-02",
+     "text": "설탕, 여러분은 어떻게 고르세요?",
+     "vi": "Đường, quý vị chọn thế nào?",
+     "facts": []
+    },
+    {
+     "id": "s12-03",
+     "text": "A, 늘 쓰던 이름 그대로.",
+     "vi": "A, vẫn nhãn quen dùng.",
+     "facts": []
+    },
+    {
+     "id": "s12-04",
+     "text": "B, 100g당 값을 보고 그날 싼 걸로.",
+     "tts": "B, 백 그램당 값을 보고 그날 싼 걸로.",
+     "vi": "B, xem giá mỗi 100g rồi chọn loại rẻ hôm đó.",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s12-05",
+     "text": "댓글로 A 또는 B를 남겨 주세요.",
+     "vi": "Hãy để lại A hoặc B ở phần bình luận.",
+     "facts": []
+    },
+    {
+     "id": "s12-06",
+     "text": "오늘 이야기가 도움이 되셨다면 구독과 좋아요 부탁드립니다.",
+     "vi": "Nếu câu chuyện hôm nay có ích, xin hãy đăng ký và bấm thích.",
+     "facts": []
+    },
+    {
+     "id": "s12-07",
+     "text": "오늘도 끝까지 함께해 주셔서 고맙습니다.",
+     "vi": "Cảm ơn quý vị đã đồng hành đến cuối hôm nay.",
+     "facts": []
+    },
+    {
+     "id": "s12-08",
+     "text": "다음 이야기에서 또 뵙겠습니다.",
+     "vi": "Hẹn gặp lại ở câu chuyện sau.",
+     "facts": []
+    }
+   ]
+  }
+ ],
+ "ab_question": {
+  "q": "설탕, 여러분은 어떻게 고르세요?",
+  "a": "늘 쓰던 이름 그대로",
+  "b": "100g당 값을 보고 그날 싼 걸로"
+ }
+}

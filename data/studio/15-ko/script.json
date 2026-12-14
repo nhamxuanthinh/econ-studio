@@ -1,0 +1,1757 @@
+{
+ "format": "single",
+ "coined_term": "양파 차비",
+ "characters": [
+  {
+   "id": "deokman",
+   "name": "최덕만 씨",
+   "fictional": true,
+   "age": 66,
+   "look": "đồ vẽ: ông Hàn 66 tuổi ở Gwangju, đầu bếp quán ăn Trung Hoa (중국집) 30 năm vừa nghỉ hưu; tóc muối tiêu cắt ngắn, lông mày rậm, cánh tay rắn chắc, áo khoác gió màu nâu đất ngoài áo thun xám, quần kaki, tay xách túi lưới đỏ đựng ba củ hành tây và cầm điện thoại mở máy tính"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s01",
+   "kind": "hook",
+   "chapter": "밭은 갈아엎는데 마트는?",
+   "lines": [
+    {
+     "id": "s01-01",
+     "text": "올봄 마트 채소 코너, 양파 1kg 한 망에 1,900원쯤 찍혔습니다.",
+     "vi": "Mùa xuân này, ở quầy rau siêu thị, một túi lưới hành 1kg có giá khoảng 1.900 won.",
+     "facts": [
+      "f02"
+     ],
+     "tts": "올봄 마트 채소 코너, 양파 일 킬로그램 한 망에 천구백 원쯤 찍혔습니다."
+    },
+    {
+     "id": "s01-02",
+     "text": "붉은 망을 들면 껍질이 바스락, 매운 냄새가 코끝을 톡 쏘죠.",
+     "vi": "Nhấc túi lưới đỏ lên, vỏ hành sột soạt, mùi hăng xộc lên mũi.",
+     "facts": []
+    },
+    {
+     "id": "s01-03",
+     "text": "같은 무렵 뉴스에선 트랙터가 양파밭을 갈아엎고 있었습니다.",
+     "vi": "Cùng lúc đó, trên thời sự, máy cày đang cày nát ruộng hành.",
+     "facts": [
+      "f08"
+     ]
+    },
+    {
+     "id": "s01-04",
+     "text": "여러분도 그 장면, 한 번쯤 보셨을 겁니다.",
+     "vi": "Chắc quý vị cũng từng thấy cảnh đó.",
+     "facts": []
+    },
+    {
+     "id": "s01-05",
+     "text": "도매시장 양파값은 작년 봄의 절반도 안 됐어요.",
+     "vi": "Giá hành ở chợ đầu mối chưa bằng một nửa mùa xuân năm ngoái.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s01-06",
+     "text": "한데 마트 양파는 왜 그만큼 싸지지 않았을까요?",
+     "vi": "Vậy sao hành ở siêu thị không rẻ đi tương ứng?",
+     "facts": []
+    },
+    {
+     "id": "s01-07",
+     "text": "\"양파 풍년이라더니, 마트 가 보면 그대로던데요?\"",
+     "vi": "\"Bảo hành được mùa, mà ra siêu thị thấy giá vẫn vậy?\"",
+     "facts": [
+      "f72"
+     ]
+    },
+    {
+     "id": "s01-08",
+     "text": "장 보고 오신 분들 말씀이 대개 이랬습니다.",
+     "vi": "Người đi chợ về phần lớn đều nói vậy.",
+     "facts": []
+    },
+    {
+     "id": "s01-09",
+     "text": "중간 상인이 다 떼먹어서일까요?",
+     "vi": "Có phải vì thương lái trung gian ăn hết?",
+     "facts": []
+    },
+    {
+     "id": "s01-10",
+     "text": "그렇게만 보기는 어렵습니다.",
+     "vi": "Khó mà chỉ nhìn như vậy.",
+     "facts": []
+    },
+    {
+     "id": "s01-11",
+     "text": "마트값이 안 내렸다는 말씀, 맞는 말이에요.",
+     "vi": "Nói giá siêu thị không giảm, cũng đúng.",
+     "facts": []
+    },
+    {
+     "id": "s01-12",
+     "text": "그런데 절반만 맞습니다.",
+     "vi": "Nhưng chỉ đúng một nửa.",
+     "facts": []
+    },
+    {
+     "id": "s01-13",
+     "text": "마트값도 내리긴 했거든요. 다섯에 하나 남짓이요.",
+     "vi": "Vì giá siêu thị cũng có giảm. Hơn một phần năm một chút.",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s01-14",
+     "text": "처마 밑에 양파 망 주렁주렁 걸어 두던 시골집, 기억하시죠?",
+     "vi": "Quý vị còn nhớ ngôi nhà quê treo lủng lẳng túi hành dưới mái hiên chứ?",
+     "facts": []
+    },
+    {
+     "id": "s01-15",
+     "text": "오늘은 도매값이 반으로 떨어져도 마트값이 버티는 까닭,",
+     "vi": "Hôm nay: vì sao giá sỉ rơi một nửa mà giá siêu thị vẫn trụ,",
+     "facts": []
+    },
+    {
+     "id": "s01-16",
+     "text": "양파 한 알이 밭에서 부엌까지 몇 손을 거쳐 오는지,",
+     "vi": "một củ hành đi qua bao nhiêu bàn tay từ ruộng tới bếp,",
+     "facts": []
+    },
+    {
+     "id": "s01-17",
+     "text": "그리고 댁에 있는 양파 한 망으로 그 값을 셈해 보는 법까지,",
+     "vi": "và cả cách tự tính giá đó bằng túi hành đang có ở nhà,",
+     "facts": []
+    },
+    {
+     "id": "s01-18",
+     "text": "하나씩 짚어보겠습니다.",
+     "vi": "chúng ta sẽ lần lượt xem.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "context",
+   "chapter": "갈아엎은 양파밭",
+   "lines": [
+    {
+     "id": "s02-01",
+     "text": "먼저 올봄 양파밭에서 무슨 일이 있었는지 보시죠.",
+     "vi": "Trước hết, hãy xem mùa xuân này ở ruộng hành đã xảy ra chuyện gì.",
+     "facts": []
+    },
+    {
+     "id": "s02-02",
+     "text": "전남 무안, 함평, 영광, 신안. 우리 양파 주산지들입니다.",
+     "vi": "Muan, Hampyeong, Yeonggwang, Sinan ở Nam Jeolla. Vùng hành chính của ta.",
+     "facts": []
+    },
+    {
+     "id": "s02-03",
+     "text": "초여름까지 이곳에서만 양파밭이 축구장 300개 넘게 갈아엎어졌어요.",
+     "vi": "Tới đầu hè, riêng ở đây đã có hơn 300 sân bóng ruộng hành bị cày bỏ.",
+     "facts": [
+      "f09",
+      "f67"
+     ],
+     "tts": "초여름까지 이곳에서만 양파밭이 축구장 삼백 개 넘게 갈아엎어졌어요."
+    },
+    {
+     "id": "s02-04",
+     "text": "다 자란 양파가 흙 속으로 도로 들어간 겁니다.",
+     "vi": "Hành đã lớn hết lại bị vùi trở lại vào đất.",
+     "facts": []
+    },
+    {
+     "id": "s02-05",
+     "text": "트랙터 바퀴가 지나가면 하얀 속살이 터지고,",
+     "vi": "Bánh máy cày đi qua, ruột hành trắng vỡ tung,",
+     "facts": []
+    },
+    {
+     "id": "s02-06",
+     "text": "들판 가득 매운 냄새가 퍼졌다고 합니다.",
+     "vi": "mùi hăng lan khắp cánh đồng.",
+     "facts": []
+    },
+    {
+     "id": "s02-07",
+     "text": "한 해 농사를 제 손으로 묻는 농민의 마음, 짐작이 가시죠.",
+     "vi": "Lòng người nông dân tự tay chôn cả một năm làm lụng, quý vị hình dung được.",
+     "facts": []
+    },
+    {
+     "id": "s02-08",
+     "text": "정부는 남는 양파가 아예 시장에 나오지 않게 막기도 했습니다.",
+     "vi": "Chính phủ còn chặn không cho hành dư ra chợ.",
+     "facts": [
+      "f49"
+     ]
+    },
+    {
+     "id": "s02-09",
+     "text": "그 양이 큰 덤프트럭이 줄줄이 실어 나를 만큼이었어요.",
+     "vi": "Lượng đó nhiều tới mức xe ben lớn chở nối đuôi nhau.",
+     "facts": [
+      "f69"
+     ]
+    },
+    {
+     "id": "s02-10",
+     "text": "이런 일이 올해 처음은 아닙니다.",
+     "vi": "Chuyện này không phải lần đầu.",
+     "facts": []
+    },
+    {
+     "id": "s02-11",
+     "text": "양파 농사를 오래 지은 분들은 이런 봄을 여러 번 겪었다고 말합니다.",
+     "vi": "Người trồng hành lâu năm nói đã trải qua nhiều mùa xuân như thế.",
+     "facts": []
+    },
+    {
+     "id": "s02-12",
+     "text": "양파값은 해마다 널을 뜁니다.",
+     "vi": "Giá hành năm nào cũng nhảy bập bênh.",
+     "facts": []
+    },
+    {
+     "id": "s02-13",
+     "text": "몇 해 전 겨울엔 도매값이 1년 새 다섯 토막에 한 토막만 남았고,",
+     "vi": "Mùa đông mấy năm trước, giá sỉ chỉ còn một phần năm so với một năm trước,",
+     "facts": [
+      "f44"
+     ],
+     "tts": "몇 해 전 겨울엔 도매값이 일 년 새 다섯 토막에 한 토막만 남았고,"
+    },
+    {
+     "id": "s02-14",
+     "text": "작년 오뉴월에도 풍년이라 도매값이 크게 내렸습니다.",
+     "vi": "Tháng 5-6 năm ngoái cũng được mùa, giá sỉ giảm mạnh.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s02-15",
+     "text": "그리고 올봄엔 반토막이 났죠.",
+     "vi": "Và xuân này thì giảm một nửa.",
+     "facts": []
+    },
+    {
+     "id": "s02-16",
+     "text": "오를 땐 금양파, 내릴 땐 밭에 묻히는 양파. 같은 양파의 두 얼굴입니다.",
+     "vi": "Lúc lên là 'hành vàng', lúc xuống là hành bị chôn ngoài ruộng. Hai gương mặt của cùng một củ hành.",
+     "facts": []
+    },
+    {
+     "id": "s02-17",
+     "text": "값이 이렇게 출렁일 때, 그 충격은 누가 가장 먼저 받을까요?",
+     "vi": "Khi giá chao đảo như vậy, ai hứng cú sốc đầu tiên?",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "character",
+   "chapter": "중국집 주방장 최덕만 씨",
+   "lines": [
+    {
+     "id": "s03-01",
+     "text": "이쯤에서 한 분을 소개해 드릴게요.",
+     "vi": "Đến đây, xin giới thiệu một người.",
+     "facts": []
+    },
+    {
+     "id": "s03-02",
+     "text": "광주에 사는 예순여섯 살 최덕만 씨입니다.",
+     "vi": "Ông Choi Deok-man, 66 tuổi, sống ở Gwangju.",
+     "facts": []
+    },
+    {
+     "id": "s03-03",
+     "text": "여러 사례를 모아 만든 가상의 인물이에요.",
+     "vi": "Là nhân vật hư cấu, ghép từ nhiều trường hợp.",
+     "facts": []
+    },
+    {
+     "id": "s03-04",
+     "text": "중국집 주방에서 서른 해 동안 짜장을 볶다 얼마 전 은퇴했어요.",
+     "vi": "Ông xào jjajang 30 năm trong bếp quán Trung Hoa, vừa nghỉ hưu.",
+     "facts": []
+    },
+    {
+     "id": "s03-05",
+     "text": "양파는 아침마다 20kg 망째로 들어왔대요.",
+     "vi": "Sáng nào hành cũng về nguyên bao lưới 20kg.",
+     "facts": [
+      "f07"
+     ],
+     "tts": "양파는 아침마다 이십 킬로그램 망째로 들어왔대요."
+    },
+    {
+     "id": "s03-06",
+     "text": "눈물 콧물 흘리며 한 망을 다 까야 짜장 한 솥이 나왔죠.",
+     "vi": "Phải vừa khóc vừa bóc hết một bao mới ra được một nồi jjajang.",
+     "facts": []
+    },
+    {
+     "id": "s03-07",
+     "text": "센 불에 양파가 볶이며 풍기는 달큰한 냄새,",
+     "vi": "Mùi ngọt dịu khi hành xào trên lửa lớn,",
+     "facts": []
+    },
+    {
+     "id": "s03-08",
+     "text": "그게 덕만 씨의 아침이었습니다.",
+     "vi": "đó là buổi sáng của ông Deok-man.",
+     "facts": []
+    },
+    {
+     "id": "s03-09",
+     "text": "주방 뒷문 앞엔 양파 망이 탑처럼 쌓여 있었죠.",
+     "vi": "Trước cửa sau nhà bếp, bao hành chất như tháp.",
+     "facts": []
+    },
+    {
+     "id": "s03-10",
+     "text": "고향은 전남 무안, 붉은 황토밭 동네입니다.",
+     "vi": "Quê ông ở Muan, Nam Jeolla, vùng đất đỏ.",
+     "facts": []
+    },
+    {
+     "id": "s03-11",
+     "text": "어릴 적 초여름이면 온 동네가 양파를 캤대요.",
+     "vi": "Hồi nhỏ, cứ đầu hè là cả làng nhổ hành.",
+     "facts": []
+    },
+    {
+     "id": "s03-12",
+     "text": "양파를 쑥 뽑으면 흙이 툭툭 떨어지고,",
+     "vi": "Nhổ củ hành lên, đất rơi lộp độp,",
+     "facts": []
+    },
+    {
+     "id": "s03-13",
+     "text": "밭둑엔 붉은 망이 산처럼 쌓였답니다.",
+     "vi": "bờ ruộng chất bao lưới đỏ như núi.",
+     "facts": []
+    },
+    {
+     "id": "s03-14",
+     "text": "어머니는 그 망을 처마 밑에 줄줄이 걸어 두셨고요.",
+     "vi": "Mẹ ông treo từng dãy bao dưới mái hiên.",
+     "facts": []
+    },
+    {
+     "id": "s03-15",
+     "text": "겨우내 된장찌개에도, 김장 양념에도 그 양파가 들어갔죠.",
+     "vi": "Cả mùa đông, hành ấy vào canh tương, vào gia vị kimchi.",
+     "facts": []
+    },
+    {
+     "id": "s03-16",
+     "text": "지금 무안에선 동생 최덕수 씨가 양파 농사를 짓습니다.",
+     "vi": "Giờ ở Muan, em trai ông là Choi Deok-su trồng hành.",
+     "facts": []
+    },
+    {
+     "id": "s03-17",
+     "text": "덕수 씨 역시 여러 사례로 그린 가상의 인물입니다.",
+     "vi": "Ông Deok-su cũng là nhân vật hư cấu ghép từ nhiều trường hợp.",
+     "facts": []
+    },
+    {
+     "id": "s03-18",
+     "text": "올봄, 동생에게서 전화가 왔어요.",
+     "vi": "Xuân này, em trai gọi điện.",
+     "facts": []
+    },
+    {
+     "id": "s03-19",
+     "text": "\"형님, 올해는 밭을 갈아엎기로 했소.\"",
+     "vi": "\"Anh ơi, năm nay em quyết cày bỏ ruộng rồi.\"",
+     "facts": []
+    },
+    {
+     "id": "s03-20",
+     "text": "무안 햇양파 값이 생산비의 절반 수준까지 떨어졌대요.",
+     "vi": "Giá hành mới ở Muan rơi xuống khoảng một nửa chi phí sản xuất.",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s03-21",
+     "text": "전화를 끊고 덕만 씨는 동네 마트에 갔습니다.",
+     "vi": "Cúp máy, ông Deok-man ra siêu thị gần nhà.",
+     "facts": []
+    },
+    {
+     "id": "s03-22",
+     "text": "작은 양파 망을 들었다가 고개를 갸웃했대요.",
+     "vi": "Cầm túi hành nhỏ lên, ông nghiêng đầu thắc mắc.",
+     "facts": []
+    },
+    {
+     "id": "s03-23",
+     "text": "\"밭에선 똥값이라는데, 여긴 왜 이리 안 싸?\"",
+     "vi": "\"Ngoài ruộng bảo rẻ như bèo, sao ở đây chẳng rẻ?\"",
+     "facts": []
+    },
+    {
+     "id": "s03-24",
+     "text": "서른 해 동안 주방 장부에 양파값을 적던 눈에도 이상했던 겁니다.",
+     "vi": "Với con mắt 30 năm ghi giá hành vào sổ bếp, ông vẫn thấy lạ.",
+     "facts": []
+    },
+    {
+     "id": "s03-25",
+     "text": "덕만 씨의 물음은 이겁니다. 그 값 차이는 다 어디로 가는 걸까?",
+     "vi": "Câu hỏi của ông: khoản chênh đó đi đâu hết?",
+     "facts": []
+    },
+    {
+     "id": "s03-26",
+     "text": "그 답은 덕만 씨가 고향 갈 때 끊던 차표 한 장에 있었습니다.",
+     "vi": "Câu trả lời nằm ở tấm vé xe ông mua mỗi lần về quê.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "term",
+   "chapter": "양파 차비",
+   "lines": [
+    {
+     "id": "s04-01",
+     "text": "여기서 꼭 짚을 게 하나 있습니다.",
+     "vi": "Đến đây có một điều nhất định phải làm rõ.",
+     "facts": []
+    },
+    {
+     "id": "s04-02",
+     "text": "올봄 같은 무렵, 같은 양파 1kg을 놓고 보시죠.",
+     "vi": "Cùng thời điểm mùa xuân này, cùng 1kg hành, quý vị xem.",
+     "facts": [
+      "f01"
+     ],
+     "tts": "올봄 같은 무렵, 같은 양파 일 킬로그램을 놓고 보시죠."
+    },
+    {
+     "id": "s04-03",
+     "text": "도매시장에서 상인들끼리 사고판 값은요,",
+     "vi": "Giá thương lái mua bán với nhau ở chợ đầu mối,",
+     "facts": []
+    },
+    {
+     "id": "s04-04",
+     "text": "500원쯤이었습니다.",
+     "vi": "khoảng 500 won.",
+     "facts": [
+      "f01"
+     ],
+     "tts": "오백 원쯤이었습니다."
+    },
+    {
+     "id": "s04-05",
+     "text": "같은 때 마트와 시장에서 우리가 낸 값은요,",
+     "vi": "Cùng lúc, giá chúng ta trả ở siêu thị và chợ,",
+     "facts": []
+    },
+    {
+     "id": "s04-06",
+     "text": "아까 그 1,900원쯤이었고요.",
+     "vi": "là khoảng 1.900 won như vừa nói.",
+     "facts": [
+      "f02"
+     ],
+     "tts": "아까 그 천구백 원쯤이었고요."
+    },
+    {
+     "id": "s04-07",
+     "text": "그 사이에 1kg마다 1,400원쯤이 붙은 겁니다.",
+     "vi": "Ở giữa, mỗi kg bị cộng thêm khoảng 1.400 won.",
+     "facts": [
+      "f39"
+     ],
+     "tts": "그 사이에 일 킬로그램마다 천사백 원쯤이 붙은 겁니다."
+    },
+    {
+     "id": "s04-08",
+     "text": "오늘은 이 돈을 '양파 차비'라고 부르겠습니다.",
+     "vi": "Hôm nay ta gọi khoản này là 'tiền vé xe của hành'.",
+     "facts": []
+    },
+    {
+     "id": "s04-09",
+     "text": "도매시장을 떠난 양파가 우리 장바구니까지 오며 내는 차비예요.",
+     "vi": "Là tiền vé hành phải trả từ lúc rời chợ đầu mối tới giỏ đi chợ của ta.",
+     "facts": []
+    },
+    {
+     "id": "s04-10",
+     "text": "시외버스 차표를 떠올려 보세요.",
+     "vi": "Hãy nghĩ tới vé xe buýt liên tỉnh.",
+     "facts": []
+    },
+    {
+     "id": "s04-11",
+     "text": "덕만 씨가 광주에서 무안 고향에 갈 때 끊는 차표 말이에요.",
+     "vi": "Vé ông Deok-man mua khi từ Gwangju về quê Muan.",
+     "facts": []
+    },
+    {
+     "id": "s04-12",
+     "text": "양파 한 보따리를 들고 타든, 빈손으로 타든 표 값은 같죠.",
+     "vi": "Xách một bọc hành hay đi tay không, giá vé như nhau.",
+     "facts": []
+    },
+    {
+     "id": "s04-13",
+     "text": "짐 보따리가 비싸든 싸든, 차표 값은 같습니다.",
+     "vi": "Bọc hàng đắt hay rẻ, giá vé vẫn vậy.",
+     "facts": []
+    },
+    {
+     "id": "s04-14",
+     "text": "양파 차비도 비슷해요. 양파가 싸졌다고 덜 붙지 않습니다.",
+     "vi": "Tiền vé của hành cũng thế. Hành rẻ đi không có nghĩa bị cộng ít đi.",
+     "facts": []
+    },
+    {
+     "id": "s04-15",
+     "text": "실제로 작년 봄에도 이 차이는 1,400원쯤이었어요.",
+     "vi": "Thực tế mùa xuân năm ngoái, khoản chênh này cũng khoảng 1.400 won.",
+     "facts": [
+      "f77"
+     ],
+     "tts": "실제로 작년 봄에도 이 차이는 천사백 원쯤이었어요."
+    },
+    {
+     "id": "s04-16",
+     "text": "값이 반토막 난 해에도, 아닌 해에도 거의 그대로였던 거죠.",
+     "vi": "Năm giá giảm một nửa hay không, nó gần như giữ nguyên.",
+     "facts": []
+    },
+    {
+     "id": "s04-17",
+     "text": "최덕만 씨 말로는 이렇습니다.",
+     "vi": "Theo lời ông Choi Deok-man thì:",
+     "facts": []
+    },
+    {
+     "id": "s04-18",
+     "text": "\"차표 값은 그대로인데, 보따리 값만 싸진 거구먼.\"",
+     "vi": "\"Giá vé vẫn vậy, chỉ có bọc hàng là rẻ đi.\"",
+     "facts": []
+    },
+    {
+     "id": "s04-19",
+     "text": "그럼 양파 차비는 왜 줄지 않을까요?",
+     "vi": "Vậy sao tiền vé của hành không giảm?",
+     "facts": []
+    },
+    {
+     "id": "s04-20",
+     "text": "밭, 길, 가게. 세 길목에서 하나씩 보시죠.",
+     "vi": "Ruộng, đường đi, cửa hàng. Xem lần lượt ba chặng.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "point",
+   "chapter": "첫째, 기다려 주지 않는 양파",
+   "lines": [
+    {
+     "id": "s05-01",
+     "text": "첫째, 값이 무너지는 자리는 맨 앞, 밭입니다.",
+     "vi": "Thứ nhất, nơi giá sụp trước tiên là ruộng.",
+     "facts": []
+    },
+    {
+     "id": "s05-02",
+     "text": "이른 봄부터 오월 초까지 나오는 양파를 조생양파라고 해요.",
+     "vi": "Hành ra từ đầu xuân đến đầu tháng 5 gọi là hành sớm.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s05-03",
+     "text": "물기가 많아 아삭하지만, 오래 두기가 어렵습니다.",
+     "vi": "Nhiều nước nên giòn, nhưng khó để lâu.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s05-04",
+     "text": "그러니 캐는 대로 바로 시장에 풀리죠.",
+     "vi": "Nên nhổ tới đâu là tung ra chợ tới đó.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s05-05",
+     "text": "덕만 씨도 전화로 물었대요. \"창고에 좀 넣어 두면 안 되나?\"",
+     "vi": "Ông Deok-man cũng hỏi qua điện thoại: \"Cho vào kho một thời gian không được à?\"",
+     "facts": []
+    },
+    {
+     "id": "s05-06",
+     "text": "\"형님, 햇양파는 창고에서 금방 물러요.\"",
+     "vi": "\"Anh ơi, hành mới cho vào kho là mềm nhũn ngay.\"",
+     "facts": []
+    },
+    {
+     "id": "s05-07",
+     "text": "올해는 봄 날씨마저 평년보다 따뜻했어요.",
+     "vi": "Năm nay thời tiết mùa xuân lại ấm hơn mọi năm.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s05-08",
+     "text": "양파가 쑥쑥 잘 자랐습니다.",
+     "vi": "Hành lớn vùn vụt.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s05-09",
+     "text": "창고엔 작년 양파도 아직 많이 남아 있었고요.",
+     "vi": "Trong kho, hành năm ngoái vẫn còn nhiều.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s05-10",
+     "text": "우리가 먹는 양도 줄었습니다.",
+     "vi": "Lượng chúng ta ăn cũng giảm.",
+     "facts": []
+    },
+    {
+     "id": "s05-11",
+     "text": "한 사람이 한 해 먹는 양파가 몇 해 새 약 5kg 줄었어요.",
+     "vi": "Lượng hành mỗi người ăn một năm giảm khoảng 5kg trong vài năm.",
+     "facts": [
+      "f29"
+     ],
+     "tts": "한 사람이 한 해 먹는 양파가 몇 해 새 약 오 킬로그램 줄었어요."
+    },
+    {
+     "id": "s05-12",
+     "text": "양파는 쏟아지는데, 기다려 줄 창고도 사 줄 입도 모자랐던 거죠.",
+     "vi": "Hành ồ ạt ra, mà kho để chờ lẫn miệng ăn đều thiếu.",
+     "facts": []
+    },
+    {
+     "id": "s05-13",
+     "text": "밭 가장자리에 쌓인 붉은 망들이, 실어 갈 트럭을 하염없이 기다립니다.",
+     "vi": "Những bao lưới đỏ chất ở mép ruộng mỏi mòn chờ xe tới chở.",
+     "facts": []
+    },
+    {
+     "id": "s05-14",
+     "text": "경북 김천 농가가 받은 양파 20kg 한 망 값은요,",
+     "vi": "Giá một bao hành 20kg nông dân ở Gimcheon, Bắc Gyeongsang nhận được,",
+     "facts": [
+      "f07"
+     ],
+     "tts": "경북 김천 농가가 받은 양파 이십 킬로그램 한 망 값은요,"
+    },
+    {
+     "id": "s05-15",
+     "text": "작년 평균이 2만 원이었는데,",
+     "vi": "năm ngoái trung bình 20.000 won,",
+     "facts": [
+      "f07"
+     ],
+     "tts": "작년 평균이 이만 원이었는데,"
+    },
+    {
+     "id": "s05-16",
+     "text": "올해 햇양파는 8천 원이었습니다.",
+     "vi": "năm nay hành mới chỉ 8.000 won.",
+     "facts": [
+      "f07"
+     ],
+     "tts": "올해 햇양파는 팔천 원이었습니다."
+    },
+    {
+     "id": "s05-17",
+     "text": "덕수 씨 같은 농가는 버틸 수가 없습니다.",
+     "vi": "Nông hộ như ông Deok-su không trụ nổi.",
+     "facts": []
+    },
+    {
+     "id": "s05-18",
+     "text": "양파가 물러지기 전에 팔아야 하니까요.",
+     "vi": "Vì phải bán trước khi hành mềm nhũn.",
+     "facts": []
+    },
+    {
+     "id": "s05-19",
+     "text": "덕수 씨는 밭떼기로 넘기려 해도 사겠다는 상인이 드물었대요.",
+     "vi": "Ông Deok-su muốn bán cả ruộng mà hiếm thương lái chịu mua.",
+     "facts": []
+    },
+    {
+     "id": "s05-20",
+     "text": "밭이 기다릴 수 없으니, 값은 밭에서 먼저 무너집니다.",
+     "vi": "Ruộng không thể chờ, nên giá sụp ở ruộng trước.",
+     "facts": []
+    },
+    {
+     "id": "s05-21",
+     "text": "그럼 밭을 떠난 양파는 어떤 길을 지나 우리 부엌에 올까요?",
+     "vi": "Vậy hành rời ruộng đi qua con đường nào để tới bếp ta?",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "point",
+   "chapter": "둘째, 양파가 걷는 길",
+   "lines": [
+    {
+     "id": "s06-01",
+     "text": "둘째, 양파가 부엌까지 오는 길이 길고, 길목마다 손이 갑니다.",
+     "vi": "Thứ hai, đường hành tới bếp dài, chặng nào cũng cần bàn tay người.",
+     "facts": []
+    },
+    {
+     "id": "s06-02",
+     "text": "덕수 씨 밭에서 캔 양파 한 망을 따라가 볼까요.",
+     "vi": "Hãy đi theo một bao hành nhổ từ ruộng ông Deok-su.",
+     "facts": []
+    },
+    {
+     "id": "s06-03",
+     "text": "손가락을 하나씩 접어 보시죠.",
+     "vi": "Quý vị gập từng ngón tay theo nhé.",
+     "facts": []
+    },
+    {
+     "id": "s06-04",
+     "text": "밭에서 망째 사 가는 산지 상인. 하나.",
+     "vi": "Thương lái tại vùng trồng mua nguyên bao ngoài ruộng. Một.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s06-05",
+     "text": "트럭 타고 가락시장에 오면, 경매를 붙이는 도매 법인. 둘.",
+     "vi": "Lên xe tải về chợ Garak, công ty bán sỉ tổ chức đấu giá. Hai.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s06-06",
+     "text": "경매에서 양파를 사 가는 중간 도매상, 중도매인. 셋.",
+     "vi": "Người mua hành ở phiên đấu giá, tức thương lái sỉ trung gian. Ba.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s06-07",
+     "text": "그걸 받아 파는 동네 가게나 마트. 넷.",
+     "vi": "Cửa hàng hay siêu thị nhận về bán lại. Bốn.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s06-08",
+     "text": "뉴스에 나오는 도매값은 바로 이 경매에서 정해지는 값이에요.",
+     "vi": "Giá sỉ trên thời sự chính là giá chốt ở phiên đấu giá này.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s06-09",
+     "text": "양파 차비는 그 뒤, 세 번째 네 번째 손가락이 받는 몫입니다.",
+     "vi": "Tiền vé của hành là phần sau đó, của ngón thứ ba và thứ tư.",
+     "facts": []
+    },
+    {
+     "id": "s06-10",
+     "text": "그 전에, 경매까지 오는 동안 농가 쪽에서 빠지는 돈부터 보죠.",
+     "vi": "Trước đó, hãy xem khoản bị trừ phía nông dân trên đường tới phiên đấu giá.",
+     "facts": []
+    },
+    {
+     "id": "s06-11",
+     "text": "캐자마자 등급부터 받는데, 몇 해 전 보도로는 열에 둘이 탈락이래요.",
+     "vi": "Vừa nhổ lên đã bị xếp hạng; theo báo mấy năm trước, cứ 10 củ thì 2 củ bị loại.",
+     "facts": [
+      "f62"
+     ]
+    },
+    {
+     "id": "s06-12",
+     "text": "한 농민은 상인 대신 직접 경매에 냈대요.",
+     "vi": "Một nông dân không bán cho thương lái mà tự gửi hành đi đấu giá.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s06-13",
+     "text": "수수료, 하역비 떼고 나니 1kg에 240원쯤 남았답니다.",
+     "vi": "Trừ phí hoa hồng, phí bốc dỡ, còn khoảng 240 won/kg.",
+     "facts": [
+      "f18",
+      "f19"
+     ],
+     "tts": "수수료, 하역비 떼고 나니 일 킬로그램에 이백사십 원쯤 남았답니다."
+    },
+    {
+     "id": "s06-14",
+     "text": "밭에서 상인에게 통째로 넘긴 값의 절반도 안 됐답니다.",
+     "vi": "Chưa bằng nửa giá bán nguyên ruộng cho thương lái.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s06-15",
+     "text": "경매가 끝나면, 이제부터 양파 차비가 붙습니다.",
+     "vi": "Phiên đấu giá xong, từ đây tiền vé của hành bắt đầu cộng vào.",
+     "facts": []
+    },
+    {
+     "id": "s06-16",
+     "text": "덕만 씨 주방엔 20kg 망째 들어오던 양파가,",
+     "vi": "Hành từng về bếp ông Deok-man nguyên bao 20kg,",
+     "facts": [
+      "f07"
+     ],
+     "tts": "덕만 씨 주방엔 이십 킬로그램 망째 들어오던 양파가,"
+    },
+    {
+     "id": "s06-17",
+     "text": "마트에선 서너 알씩 작은 망에 다시 담깁니다.",
+     "vi": "ở siêu thị lại được chia ba bốn củ vào túi nhỏ.",
+     "facts": []
+    },
+    {
+     "id": "s06-18",
+     "text": "그 작은 망 하나하나에 사람 손이 한 번씩 더 갑니다.",
+     "vi": "Mỗi túi nhỏ ấy lại thêm một lần bàn tay người.",
+     "facts": []
+    },
+    {
+     "id": "s06-19",
+     "text": "실어 나르고, 진열하고, 무른 건 골라내고, 가게 세도 내야 하죠.",
+     "vi": "Chở đi, bày lên kệ, nhặt củ hỏng, còn phải trả tiền thuê cửa hàng.",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s06-20",
+     "text": "양파가 싸졌다고 트럭 기름값이나 일손이 싸지진 않으니까요.",
+     "vi": "Hành rẻ đi không làm xăng xe hay công lao động rẻ đi.",
+     "facts": []
+    },
+    {
+     "id": "s06-21",
+     "text": "덕만 씨가 무릎을 쳤습니다.",
+     "vi": "Ông Deok-man vỗ đùi.",
+     "facts": []
+    },
+    {
+     "id": "s06-22",
+     "text": "\"주방 양파도 망째 오면 싸고, 까서 오면 비쌌지. 다 손값이야.\"",
+     "vi": "\"Hành về bếp nguyên bao thì rẻ, bóc sẵn thì đắt. Toàn là tiền công tay cả.\"",
+     "facts": []
+    },
+    {
+     "id": "s06-23",
+     "text": "차비보다 더 넓게, 밭에서부터 따진 2023년 조사도 있어요.",
+     "vi": "Có cả khảo sát năm 2023 tính rộng hơn, từ tận ruộng.",
+     "facts": [
+      "f12"
+     ],
+     "tts": "차비보다 더 넓게, 밭에서부터 따진 이천이십삼 년 조사도 있어요."
+    },
+    {
+     "id": "s06-24",
+     "text": "우리가 낸 양파값 열에 일곱 남짓이, 밭을 떠난 뒤 붙은 돈이었어요.",
+     "vi": "Hơn 7/10 giá hành ta trả là tiền cộng vào sau khi hành rời ruộng.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s06-25",
+     "text": "그 돈이 다 누군가의 이익은 아닙니다. 그 얘기는 뒤에 따로 짚겠습니다.",
+     "vi": "Số tiền đó không phải đều là lợi nhuận của ai. Chuyện này lát nữa sẽ bàn riêng.",
+     "facts": []
+    },
+    {
+     "id": "s06-26",
+     "text": "그럼 마트값은 정말 찔끔만 내렸을까요? 원으로 따져 보면 다릅니다.",
+     "vi": "Vậy giá siêu thị có thật chỉ giảm chút xíu? Tính bằng won thì khác.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "point",
+   "chapter": "셋째, 똑같이 내린 500원",
+   "lines": [
+    {
+     "id": "s07-01",
+     "text": "셋째, 마트값도 사실 내렸습니다. 원으로 따지면 꽤 많이요.",
+     "vi": "Thứ ba, giá siêu thị thật ra có giảm. Tính bằng won thì khá nhiều.",
+     "facts": []
+    },
+    {
+     "id": "s07-02",
+     "text": "작년 봄 천 원 남짓 하던 도매값이, 올봄엔 반값이 됐죠.",
+     "vi": "Giá sỉ xuân năm ngoái hơn 1.000 won một chút, xuân này còn một nửa.",
+     "facts": [
+      "f73",
+      "f01"
+     ]
+    },
+    {
+     "id": "s07-03",
+     "text": "1kg에 500원쯤 빠진 겁니다.",
+     "vi": "Tức mỗi kg giảm khoảng 500 won.",
+     "facts": [
+      "f76"
+     ],
+     "tts": "일 킬로그램에 오백 원쯤 빠진 겁니다."
+    },
+    {
+     "id": "s07-04",
+     "text": "마트값은요? 여기서도 500원쯤 빠졌습니다. 거의 똑같이요.",
+     "vi": "Còn giá siêu thị? Cũng giảm khoảng 500 won. Gần y như vậy.",
+     "facts": [
+      "f75"
+     ],
+     "tts": "마트값은요? 여기서도 오백 원쯤 빠졌습니다. 거의 똑같이요."
+    },
+    {
+     "id": "s07-05",
+     "text": "덕만 씨도 영수증을 다시 들여다봤대요. \"허, 정말 내리긴 내렸네.\"",
+     "vi": "Ông Deok-man xem lại hóa đơn: \"Ồ, đúng là có giảm thật.\"",
+     "facts": []
+    },
+    {
+     "id": "s07-06",
+     "text": "그럼 왜 찔끔 내린 것처럼 보일까요?",
+     "vi": "Vậy sao trông như chỉ giảm chút xíu?",
+     "facts": []
+    },
+    {
+     "id": "s07-07",
+     "text": "아까 그 양파 차비가 그대로 얹혀 있어서입니다.",
+     "vi": "Vì tiền vé của hành vừa nói vẫn nằm nguyên trên đó.",
+     "facts": []
+    },
+    {
+     "id": "s07-08",
+     "text": "천 원 남짓한 값에서 500원이 빠지면, 절반이 사라집니다.",
+     "vi": "Từ giá hơn 1.000 won bớt 500 won thì mất một nửa.",
+     "facts": [
+      "f73",
+      "f76"
+     ],
+     "tts": "천 원 남짓한 값에서 오백 원이 빠지면, 절반이 사라집니다."
+    },
+    {
+     "id": "s07-09",
+     "text": "2,400원쯤 하던 마트값에서 500원이 빠지면, 다섯에 하나 남짓이죠.",
+     "vi": "Từ giá siêu thị khoảng 2.400 won bớt 500 won thì chỉ hơn một phần năm.",
+     "facts": [
+      "f74",
+      "f75",
+      "f02"
+     ],
+     "tts": "이천사백 원쯤 하던 마트값에서 오백 원이 빠지면, 다섯에 하나 남짓이죠."
+    },
+    {
+     "id": "s07-10",
+     "text": "보따리 값은 줄었는데 차표 값은 그대로.",
+     "vi": "Bọc hàng rẻ đi mà giá vé vẫn vậy.",
+     "facts": []
+    },
+    {
+     "id": "s07-11",
+     "text": "그래서 가격표에선 덜 내린 걸로 보입니다.",
+     "vi": "Nên trên bảng giá trông như giảm ít.",
+     "facts": []
+    },
+    {
+     "id": "s07-12",
+     "text": "올해 초 값이 내릴 때도 똑같았습니다.",
+     "vi": "Đầu năm nay khi giá giảm cũng y như vậy.",
+     "facts": [
+      "f42",
+      "f43"
+     ]
+    },
+    {
+     "id": "s07-13",
+     "text": "원으로는 비슷하게 내렸는데, 가격표로는 찔끔 내린 것처럼 보였죠.",
+     "vi": "Tính bằng won giảm gần bằng nhau, nhưng trên bảng giá trông như chỉ nhích xuống.",
+     "facts": [
+      "f80",
+      "f81",
+      "f42",
+      "f43"
+     ]
+    },
+    {
+     "id": "s07-14",
+     "text": "대통령도 국무회의에서 이렇게 말했습니다.",
+     "vi": "Tổng thống cũng nói tại cuộc họp nội các:",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s07-15",
+     "text": "\"생산지 가격은 널뛰는데 소비 가격은 계속 올라가기만 한다.\"",
+     "vi": "\"Giá ở nơi sản xuất nhảy múa, còn giá tiêu dùng chỉ tăng mãi.\"",
+     "facts": [
+      "f23"
+     ]
+    },
+    {
+     "id": "s07-16",
+     "text": "여러분 느낌이 틀리지 않았다는 얘기죠.",
+     "vi": "Tức là cảm nhận của quý vị không sai.",
+     "facts": []
+    },
+    {
+     "id": "s07-17",
+     "text": "다만 오늘 숫자로 보면, 누가 몰래 챙겼다기보다",
+     "vi": "Chỉ có điều, nhìn bằng con số hôm nay, thay vì ai đó lén ăn chặn,",
+     "facts": []
+    },
+    {
+     "id": "s07-18",
+     "text": "줄지 않는 차비 쪽에 더 가깝습니다.",
+     "vi": "nó gần với khoản tiền vé không chịu giảm hơn.",
+     "facts": []
+    },
+    {
+     "id": "s07-19",
+     "text": "덕만 씨는 동생에게 다시 전화해 이 얘기를 했대요.",
+     "vi": "Ông Deok-man gọi lại cho em kể chuyện này.",
+     "facts": []
+    },
+    {
+     "id": "s07-20",
+     "text": "덕수 씨가 웃었답니다. \"형님, 올겨울엔 거꾸로 보일 거요.\"",
+     "vi": "Ông Deok-su cười: \"Anh à, mùa đông này sẽ thấy ngược lại đấy.\"",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "twist",
+   "chapter": "12월, 거꾸로 선 양파값",
+   "lines": [
+    {
+     "id": "s08-01",
+     "text": "그런데 여기서 이야기가 뒤집힙니다.",
+     "vi": "Nhưng đến đây câu chuyện lật ngược.",
+     "facts": []
+    },
+    {
+     "id": "s08-02",
+     "text": "지금은 12월입니다.",
+     "vi": "Bây giờ là tháng 12.",
+     "facts": [
+      "f37"
+     ],
+     "tts": "지금은 십이월입니다."
+    },
+    {
+     "id": "s08-03",
+     "text": "김장철 시장 좌판에도 양파 망이 높이 쌓였지만,",
+     "vi": "Mùa muối kimchi, sạp chợ chất bao hành cao,",
+     "facts": []
+    },
+    {
+     "id": "s08-04",
+     "text": "가격표 숫자는 봄과 사뭇 다릅니다.",
+     "vi": "nhưng con số trên bảng giá khác hẳn mùa xuân.",
+     "facts": []
+    },
+    {
+     "id": "s08-05",
+     "text": "봄에 밭에 묻힌 양파를 떠올리면, 마음이 복잡해지는 대목이죠.",
+     "vi": "Nghĩ tới hành bị chôn ngoài ruộng hồi xuân, lòng thấy rối bời.",
+     "facts": []
+    },
+    {
+     "id": "s08-06",
+     "text": "이달 초 마트 양파 1kg 값은요,",
+     "vi": "Đầu tháng này, giá 1kg hành ở siêu thị,",
+     "facts": [
+      "f38"
+     ],
+     "tts": "이달 초 마트 양파 일 킬로그램 값은요,"
+    },
+    {
+     "id": "s08-07",
+     "text": "2,500원쯤이었습니다.",
+     "vi": "khoảng 2.500 won.",
+     "facts": [
+      "f38"
+     ],
+     "tts": "이천오백 원쯤이었습니다."
+    },
+    {
+     "id": "s08-08",
+     "text": "한 달 새 껑충 뛰었고, 작년 이맘때보다도 비쌉니다.",
+     "vi": "Tăng vọt trong một tháng, đắt hơn cả cùng kỳ năm ngoái.",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s08-09",
+     "text": "이달 첫 주 도매값도 평년보다 높았어요.",
+     "vi": "Giá sỉ tuần đầu tháng này cũng cao hơn bình niên.",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s08-10",
+     "text": "창고에 남은 양파가 작년보다 적어지자 값이 오른 겁니다.",
+     "vi": "Hành còn trong kho ít hơn năm ngoái nên giá lên.",
+     "facts": [
+      "f36"
+     ]
+    },
+    {
+     "id": "s08-11",
+     "text": "봄엔 밭을 갈아엎었는데, 겨울엔 양파가 귀해진 거죠.",
+     "vi": "Xuân thì cày bỏ ruộng, đông thì hành thành hiếm.",
+     "facts": []
+    },
+    {
+     "id": "s08-12",
+     "text": "덕만 씨도 김장 양념 거리를 사다 깜짝 놀랐대요.",
+     "vi": "Ông Deok-man đi mua đồ làm gia vị kimchi cũng giật mình.",
+     "facts": []
+    },
+    {
+     "id": "s08-13",
+     "text": "시세가 높다 보니, 일부 저장업체는 출하를 늦추고 있다고 해요.",
+     "vi": "Giá cao nên một số công ty kho đang hoãn xuất hàng.",
+     "facts": [
+      "f54"
+     ]
+    },
+    {
+     "id": "s08-14",
+     "text": "봄의 덕수 씨는 기다릴 수 없었지만, 창고는 기다릴 수 있습니다.",
+     "vi": "Ông Deok-su hồi xuân không thể chờ, nhưng kho thì chờ được.",
+     "facts": []
+    },
+    {
+     "id": "s08-15",
+     "text": "기다릴 수 있는 쪽과 없는 쪽, 값이 출렁일 때 그 차이가 드러납니다.",
+     "vi": "Bên chờ được và bên không chờ được, khi giá chao đảo thì khác biệt lộ ra.",
+     "facts": []
+    },
+    {
+     "id": "s08-16",
+     "text": "그럼 차비는요? 이달 초에도 1kg에 약 1,200원이었습니다.",
+     "vi": "Còn tiền vé? Đầu tháng này cũng khoảng 1.200 won/kg.",
+     "facts": [
+      "f40"
+     ],
+     "tts": "그럼 차비는요? 이달 초에도 일 킬로그램에 약 천이백 원이었습니다."
+    },
+    {
+     "id": "s08-17",
+     "text": "봄과 크게 다르지 않죠.",
+     "vi": "Không khác mùa xuân là mấy.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s08-18",
+     "text": "양파 차비는 값이 오를 때도 내릴 때도 거의 그 자리에 있습니다.",
+     "vi": "Tiền vé của hành, giá lên hay xuống, gần như đứng yên một chỗ.",
+     "facts": []
+    },
+    {
+     "id": "s08-19",
+     "text": "그러니 지금 가격표는 봄과 다릅니다.",
+     "vi": "Nên bảng giá bây giờ khác mùa xuân.",
+     "facts": []
+    },
+    {
+     "id": "s08-20",
+     "text": "오늘 얘기는 올봄 이야기, 지금은 거꾸로 선 계절이에요.",
+     "vi": "Chuyện hôm nay là chuyện mùa xuân; giờ là mùa ngược lại.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "fair",
+   "chapter": "중간 상인 탓? 수입 탓?",
+   "lines": [
+    {
+     "id": "s09-01",
+     "text": "한쪽 얘기만 하면 안 되니, 많이 듣는 말씀 세 가지를 짚겠습니다.",
+     "vi": "Không thể chỉ nghe một phía, xin xem ba điều hay được nói.",
+     "facts": []
+    },
+    {
+     "id": "s09-02",
+     "text": "하나, 중간 상인이 폭리를 취한다?",
+     "vi": "Một, thương lái trung gian ăn lãi cắt cổ?",
+     "facts": []
+    },
+    {
+     "id": "s09-03",
+     "text": "가락시장 법인들은 몇 해 동안 수수료 수입의 넷에 하나 가까이를 남겼어요.",
+     "vi": "Các công ty đấu giá ở chợ Garak mấy năm qua giữ lại gần 1/4 thu nhập hoa hồng làm lãi.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s09-04",
+     "text": "2018년엔 수수료를 짜고 정한 일로,",
+     "vi": "Năm 2018, vì thông đồng ấn định phí hoa hồng,",
+     "facts": [
+      "f21"
+     ],
+     "tts": "이천십팔 년엔 수수료를 짜고 정한 일로,"
+    },
+    {
+     "id": "s09-05",
+     "text": "과징금 116억 원을 물었고, 그 처분은 최종 확정됐습니다.",
+     "vi": "họ bị phạt 11,6 tỷ won, và quyết định đó đã được xác nhận cuối cùng.",
+     "facts": [
+      "f21"
+     ],
+     "tts": "과징금 백십육억 원을 물었고, 그 처분은 최종 확정됐습니다."
+    },
+    {
+     "id": "s09-06",
+     "text": "작년 한 신문은 법인 편에서 이렇게 반박했어요. \"착시 효과다.\"",
+     "vi": "Năm ngoái một tờ báo đứng về phía các công ty đã phản bác: \"Đó là ảo giác.\"",
+     "facts": [
+      "f78"
+     ]
+    },
+    {
+     "id": "s09-07",
+     "text": "수수료가 매출로 잡혀서 이익률이 높아 보일 뿐,",
+     "vi": "Chỉ vì hoa hồng được tính là doanh thu nên biên lãi trông cao,",
+     "facts": [
+      "f78"
+     ]
+    },
+    {
+     "id": "s09-08",
+     "text": "거래액으로 치면 백 원어치 팔아 1원도 안 남는다는 거죠.",
+     "vi": "tính trên giá trị giao dịch thì bán 100 won chưa lãi nổi 1 won.",
+     "facts": [
+      "f79"
+     ],
+     "tts": "거래액으로 치면 백 원어치 팔아 일 원도 안 남는다는 거죠."
+    },
+    {
+     "id": "s09-09",
+     "text": "양파만이 아니라 농산물 전체로 보면, 우리가 낸 값의 절반쯤이 유통비용이에요.",
+     "vi": "Không chỉ hành, tính chung nông sản thì khoảng một nửa giá ta trả là chi phí lưu thông.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s09-10",
+     "text": "그중 이윤은 셋에 하나도 안 되고, 나머지는 싣고 담고 파는 비용이에요.",
+     "vi": "Trong đó lợi nhuận chưa tới 1/3, phần còn lại là chi phí chở, đóng gói, bán.",
+     "facts": [
+      "f82",
+      "f16"
+     ]
+    },
+    {
+     "id": "s09-11",
+     "text": "둘, 중국산 수입 때문이다?",
+     "vi": "Hai, do nhập khẩu từ Trung Quốc?",
+     "facts": []
+    },
+    {
+     "id": "s09-12",
+     "text": "작년에 싸게 들어온 수입 양파가 올해 초 값을 눌렀다는 분석은 있어요.",
+     "vi": "Có phân tích cho rằng hành nhập giá rẻ năm ngoái đã đè giá đầu năm nay.",
+     "facts": [
+      "f32"
+     ]
+    },
+    {
+     "id": "s09-13",
+     "text": "하지만 초여름 수확철엔 국산이 더 쌌고, 신선 양파 수입도 크게 줄었어요.",
+     "vi": "Nhưng mùa thu hoạch đầu hè hành nội rẻ hơn, nhập hành tươi cũng giảm mạnh.",
+     "facts": [
+      "f30",
+      "f31"
+     ]
+    },
+    {
+     "id": "s09-14",
+     "text": "셋, 세금으로 갈아엎느니 그냥 나눠 주지?",
+     "vi": "Ba, sao không phát không mà lại lấy tiền thuế đi cày bỏ?",
+     "facts": []
+    },
+    {
+     "id": "s09-15",
+     "text": "지원금의 다섯에 하나는 농가가 제 주머니에서 냅니다.",
+     "vi": "Một phần năm tiền hỗ trợ là nông dân tự bỏ túi ra.",
+     "facts": [
+      "f10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "worry",
+   "chapter": "내년 봄 양파는?",
+   "lines": [
+    {
+     "id": "s10-01",
+     "text": "이게 왜 우리 일이냐면요.",
+     "vi": "Vì sao đây là chuyện của chúng ta?",
+     "facts": []
+    },
+    {
+     "id": "s10-02",
+     "text": "덕수 씨는 내년엔 양파밭 일부를 다른 작물로 돌릴까 고민 중이랍니다.",
+     "vi": "Ông Deok-su đang tính năm sau chuyển một phần ruộng hành sang cây khác.",
+     "facts": []
+    },
+    {
+     "id": "s10-03",
+     "text": "올여름 조사에서도, 내년에 양파를 심겠다는 밭이 올해보다 줄었습니다.",
+     "vi": "Khảo sát hè này cũng cho thấy diện tích định trồng hành năm sau giảm so với năm nay.",
+     "facts": [
+      "f51"
+     ]
+    },
+    {
+     "id": "s10-04",
+     "text": "평년과 견주면 열에 하나 넘게 적어요.",
+     "vi": "So với bình niên thì ít hơn trên một phần mười.",
+     "facts": [
+      "f51"
+     ]
+    },
+    {
+     "id": "s10-05",
+     "text": "양파가 덜 나면, 내년 봄엔 거꾸로 비싸질 수도 있습니다.",
+     "vi": "Hành ít đi thì xuân sau có thể ngược lại, đắt lên.",
+     "facts": []
+    },
+    {
+     "id": "s10-06",
+     "text": "올해 갈아엎은 밭이, 내년 우리 밥상 값으로 돌아올 수도 있다는 얘기죠.",
+     "vi": "Ruộng cày bỏ năm nay có thể quay lại thành giá mâm cơm của ta năm sau.",
+     "facts": []
+    },
+    {
+     "id": "s10-07",
+     "text": "겨울 들면서 수입 양파도 다시 늘고 있어요.",
+     "vi": "Vào đông, hành nhập khẩu cũng đang tăng lại.",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s10-08",
+     "text": "봄엔 밭을 갈아엎고, 겨울엔 수입이 늘고. 시소가 되풀이되는 셈이죠.",
+     "vi": "Xuân cày bỏ ruộng, đông nhập khẩu tăng. Chiếc bập bênh cứ lặp lại.",
+     "facts": []
+    },
+    {
+     "id": "s10-09",
+     "text": "정부도 온라인 도매로 차비를 줄이겠다고 했습니다.",
+     "vi": "Chính phủ cũng nói sẽ giảm tiền vé bằng chợ sỉ trực tuyến.",
+     "facts": [
+      "f59"
+     ]
+    },
+    {
+     "id": "s10-10",
+     "text": "하지만 지원받은 온라인 거래의 절반 넘게가 허위·이상 거래로 분류됐어요.",
+     "vi": "Nhưng hơn một nửa giao dịch trực tuyến được hỗ trợ bị xếp là giả mạo hoặc bất thường.",
+     "facts": [
+      "f60"
+     ]
+    },
+    {
+     "id": "s10-11",
+     "text": "아직 갈 길이 멉니다.",
+     "vi": "Đường còn dài.",
+     "facts": []
+    },
+    {
+     "id": "s10-12",
+     "text": "값이 출렁일 때마다 맨 앞의 농가와 맨 끝의 우리가 흔들립니다.",
+     "vi": "Mỗi lần giá chao đảo, nông dân ở đầu và chúng ta ở cuối đều chao theo.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "tips",
+   "chapter": "양파 똑똑하게 사는 법",
+   "lines": [
+    {
+     "id": "s11-01",
+     "text": "그럼 우리 부엌에선 무엇을 할 수 있을까요? 세 가지입니다.",
+     "vi": "Vậy trong bếp nhà mình có thể làm gì? Ba việc.",
+     "facts": []
+    },
+    {
+     "id": "s11-02",
+     "text": "하나, 양파밭 갈아엎는 뉴스가 나오면 장 볼 때입니다.",
+     "vi": "Một, khi thời sự chiếu cảnh cày bỏ ruộng hành là lúc đi chợ.",
+     "facts": []
+    },
+    {
+     "id": "s11-03",
+     "text": "올해도 작년에도, 봄 햇양파 철에 도매값이 크게 내렸습니다.",
+     "vi": "Năm nay lẫn năm ngoái, mùa hành mới giá sỉ đều giảm mạnh.",
+     "facts": [
+      "f01",
+      "f47"
+     ]
+    },
+    {
+     "id": "s11-04",
+     "text": "값이 무너진 올봄엔 정부가 마트와 시장 할인 행사도 지원했어요.",
+     "vi": "Xuân nay giá sụp, chính phủ còn hỗ trợ đợt giảm giá ở siêu thị và chợ.",
+     "facts": [
+      "f61"
+     ]
+    },
+    {
+     "id": "s11-05",
+     "text": "많게는 열에 넷까지 깎아 줬습니다.",
+     "vi": "Giảm tới 4/10.",
+     "facts": [
+      "f61"
+     ]
+    },
+    {
+     "id": "s11-06",
+     "text": "다만 봄 햇양파는 금방 무르니, 드실 만큼만 사세요.",
+     "vi": "Có điều hành mới mùa xuân mau mềm, chỉ mua vừa đủ ăn.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s11-07",
+     "text": "오래 두실 양파는 6월 이후 나오는 늦은 양파를 기다리시고요.",
+     "vi": "Hành muốn để lâu thì đợi hành muộn ra từ tháng 6.",
+     "facts": [
+      "f83"
+     ],
+     "tts": "오래 두실 양파는 유월 이후 나오는 늦은 양파를 기다리시고요."
+    },
+    {
+     "id": "s11-08",
+     "text": "둘, 모양이 고르지 않은 양파도 눈여겨보세요.",
+     "vi": "Hai, để ý cả những củ hành không đều.",
+     "facts": []
+    },
+    {
+     "id": "s11-09",
+     "text": "크기가 작거나 모양이 삐뚤어 등급을 못 받은 양파들이에요.",
+     "vi": "Là hành nhỏ hoặc méo, không được xếp hạng.",
+     "facts": [
+      "f62"
+     ]
+    },
+    {
+     "id": "s11-10",
+     "text": "혹시 이런 못난이 양파가 보이면, 찌개나 볶음용으론 충분합니다.",
+     "vi": "Nếu thấy loại hành xấu mã này, dùng nấu canh hay xào là đủ.",
+     "facts": []
+    },
+    {
+     "id": "s11-11",
+     "text": "덕만 씨 주방에서도, 짜장에 들어갈 양파는 생김새를 따지지 않았답니다.",
+     "vi": "Trong bếp ông Deok-man, hành cho jjajang chẳng ai xét hình dáng.",
+     "facts": []
+    },
+    {
+     "id": "s11-12",
+     "text": "셋, 산 양파는 서늘하고 바람 잘 통하는 곳에 두세요.",
+     "vi": "Ba, hành mua về để nơi mát, thoáng gió.",
+     "facts": []
+    },
+    {
+     "id": "s11-13",
+     "text": "차갑게보다 건조하게, 꽉 막기보다 바람 통하게가 먼저랍니다.",
+     "vi": "Khô quan trọng hơn lạnh, thoáng quan trọng hơn kín.",
+     "facts": [
+      "f63"
+     ]
+    },
+    {
+     "id": "s11-14",
+     "text": "습한 곳은 피하세요. 습도가 아주 높으면 썩기 쉽습니다.",
+     "vi": "Tránh chỗ ẩm. Độ ẩm quá cao dễ thối.",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s11-15",
+     "text": "감자와는 따로 두세요.",
+     "vi": "Để riêng với khoai tây.",
+     "facts": []
+    },
+    {
+     "id": "s11-16",
+     "text": "부엌 싱크대 아래 감자 바구니 옆, 많이들 그렇게 두시죠.",
+     "vi": "Dưới bồn rửa, cạnh rổ khoai tây, nhiều nhà vẫn để vậy.",
+     "facts": []
+    },
+    {
+     "id": "s11-17",
+     "text": "같이 두면 양파는 무르고 감자는 싹이 빨리 날 수 있어요.",
+     "vi": "Để chung thì hành mềm, khoai tây mau mọc mầm.",
+     "facts": [
+      "f64"
+     ]
+    },
+    {
+     "id": "s11-18",
+     "text": "망째 처마 밑에 걸던 어머니들 방식이, 정답에 가까웠던 셈이죠.",
+     "vi": "Cách các bà mẹ treo nguyên bao dưới mái hiên hóa ra gần đúng nhất.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "kind": "ending",
+   "chapter": "덕만 씨의 셈법",
+   "lines": [
+    {
+     "id": "s12-01",
+     "text": "다시 최덕만 씨 이야기로 돌아가 볼까요.",
+     "vi": "Quay lại câu chuyện ông Choi Deok-man.",
+     "facts": []
+    },
+    {
+     "id": "s12-02",
+     "text": "지난주 덕만 씨는 마트에서 양파 한 망을 들고 휴대폰 계산기를 켰습니다.",
+     "vi": "Tuần trước, ông cầm một túi hành ở siêu thị và mở máy tính trên điện thoại.",
+     "facts": []
+    },
+    {
+     "id": "s12-03",
+     "text": "망에 붙은 값을 무게로 나눠, 1kg 값을 내 봤대요.",
+     "vi": "Lấy giá trên túi chia cho khối lượng, ra giá 1kg.",
+     "facts": [
+      "f38"
+     ],
+     "tts": "망에 붙은 값을 무게로 나눠, 일 킬로그램 값을 내 봤대요."
+    },
+    {
+     "id": "s12-04",
+     "text": "거기서 아까 그 차비, 1,200원쯤을 빼 보면,",
+     "vi": "Trừ đi khoản tiền vé vừa nói, khoảng 1.200 won,",
+     "facts": [
+      "f40"
+     ],
+     "tts": "거기서 아까 그 차비, 천이백 원쯤을 빼 보면,"
+    },
+    {
+     "id": "s12-05",
+     "text": "남는 게, 대략 경매에서 정해진 도매값이에요.",
+     "vi": "Phần còn lại đại khái là giá sỉ chốt ở phiên đấu giá.",
+     "facts": []
+    },
+    {
+     "id": "s12-06",
+     "text": "마트 1kg 값이 봄처럼 1,900원쯤까지 내려오면,",
+     "vi": "Khi giá 1kg ở siêu thị xuống khoảng 1.900 won như hồi xuân,",
+     "facts": [
+      "f02"
+     ],
+     "tts": "마트 일 킬로그램 값이 봄처럼 천구백 원쯤까지 내려오면,"
+    },
+    {
+     "id": "s12-07",
+     "text": "밭에선 양파가 헐값이란 뜻입니다. 그때가 장 볼 때고요.",
+     "vi": "tức là ngoài ruộng hành đang rẻ mạt. Đó là lúc đi chợ.",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s12-08",
+     "text": "여러분 댁 양파 망으로도 지금 바로 해 보실 수 있어요.",
+     "vi": "Quý vị cũng có thể thử ngay với túi hành ở nhà.",
+     "facts": []
+    },
+    {
+     "id": "s12-09",
+     "text": "망에 적힌 무게와 값, 두 숫자만 있으면 됩니다.",
+     "vi": "Chỉ cần hai con số ghi trên túi: khối lượng và giá.",
+     "facts": []
+    },
+    {
+     "id": "s12-10",
+     "text": "덕만 씨는 이번엔 작은 망 하나만 샀습니다.",
+     "vi": "Lần này ông chỉ mua một túi nhỏ.",
+     "facts": []
+    },
+    {
+     "id": "s12-11",
+     "text": "김장 양념에 넣을 만큼만요. 쟁여 둘 때는 아니라고 보신 거죠.",
+     "vi": "Vừa đủ làm gia vị kimchi. Ông thấy chưa phải lúc tích trữ.",
+     "facts": []
+    },
+    {
+     "id": "s12-12",
+     "text": "그리고 동생에게 문자를 보냈대요.",
+     "vi": "Rồi ông nhắn tin cho em trai.",
+     "facts": []
+    },
+    {
+     "id": "s12-13",
+     "text": "\"내년 오뉴월엔 내가 내려가마. 양파 차비는 형이 낸다.\"",
+     "vi": "\"Tháng 5-6 năm sau anh về. Tiền vé cho hành anh trả.\"",
+     "facts": []
+    },
+    {
+     "id": "s12-14",
+     "text": "그리고 혼잣말처럼 덧붙이셨답니다.",
+     "vi": "Rồi ông nói thêm như tự nhủ.",
+     "facts": []
+    },
+    {
+     "id": "s12-15",
+     "text": "\"차비 아까운 건 참아도, 밭에 묻히는 양파는 못 참겠더라.\"",
+     "vi": "\"Tiếc tiền vé thì nhịn được, chứ hành bị chôn ngoài ruộng thì không chịu nổi.\"",
+     "facts": []
+    },
+    {
+     "id": "s12-16",
+     "text": "도매값이 반토막 나도 마트값이 찔끔인 건, 양파 차비가 그대로라서입니다.",
+     "vi": "Giá sỉ giảm một nửa mà giá siêu thị chỉ nhích xuống, là vì tiền vé của hành vẫn vậy.",
+     "facts": []
+    },
+    {
+     "id": "s12-17",
+     "text": "그 차비를 아는 분은, 값이 출렁여도 장바구니가 덜 흔들립니다.",
+     "vi": "Ai biết khoản tiền vé đó thì giá có chao đảo, giỏ đi chợ cũng ít lung lay hơn.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "kind": "cta",
+   "chapter": "여러분의 선택은",
+   "lines": [
+    {
+     "id": "s13-01",
+     "text": "마지막으로 여러분께 여쭤보겠습니다.",
+     "vi": "Cuối cùng, xin hỏi quý vị.",
+     "facts": []
+    },
+    {
+     "id": "s13-02",
+     "text": "양파, 여러분은 어떻게 사세요?",
+     "vi": "Hành tây, quý vị mua thế nào?",
+     "facts": []
+    },
+    {
+     "id": "s13-03",
+     "text": "A, 쌀 때 한 번에 넉넉히 사 둔다.",
+     "vi": "A, mua nhiều một lần khi rẻ.",
+     "facts": []
+    },
+    {
+     "id": "s13-04",
+     "text": "B, 그때그때 필요한 만큼만 산다.",
+     "vi": "B, cần bao nhiêu mua bấy nhiêu.",
+     "facts": []
+    },
+    {
+     "id": "s13-05",
+     "text": "댓글로 A 또는 B를 남겨 주세요.",
+     "vi": "Xin để lại A hoặc B trong bình luận.",
+     "facts": []
+    },
+    {
+     "id": "s13-06",
+     "text": "오늘 이야기가 도움이 되셨다면 구독과 좋아요 부탁드립니다.",
+     "vi": "Nếu câu chuyện hôm nay có ích, xin đăng ký và bấm thích.",
+     "facts": []
+    },
+    {
+     "id": "s13-07",
+     "text": "오늘도 끝까지 함께해 주셔서 고맙습니다.",
+     "vi": "Cảm ơn quý vị đã ở lại đến cuối.",
+     "facts": []
+    },
+    {
+     "id": "s13-08",
+     "text": "다음 이야기에서 또 뵙겠습니다.",
+     "vi": "Hẹn gặp lại ở câu chuyện sau.",
+     "facts": []
+    }
+   ]
+  }
+ ],
+ "ab_question": {
+  "q": "양파, 여러분은 어떻게 사세요?",
+  "a": "쌀 때 한 번에 넉넉히 사 둔다",
+  "b": "그때그때 필요한 만큼만 산다"
+ }
+}

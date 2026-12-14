@@ -33,6 +33,10 @@ def _headers() -> dict:
     return {S.ai33_auth_header: S.ai33_api_key}
 
 
+class QueueFull(RuntimeError):
+    """ai33 báo hàng đợi đầy (tối đa N task đang chạy): chờ task cũ xong rồi gửi tiếp."""
+
+
 def _req(method: str, url: str, **kw) -> httpx.Response:
     delay = 3.0
     for _ in range(8):
@@ -42,6 +46,8 @@ def _req(method: str, url: str, **kw) -> httpx.Response:
             time.sleep(delay)
             delay = min(delay * 2, 60)
             continue
+        if r.status_code == 429 and "queue_limit" in r.text:
+            raise QueueFull(r.text[:200])
         if r.status_code in (429, 503):
             time.sleep(float(r.headers.get("Retry-After") or delay))
             delay = min(delay * 2, 120)
@@ -183,7 +189,11 @@ def submit(slug: str) -> int:
     for sec, text, key in _sections(slug, False):
         if (adir / f"{sec['id']}.{key}.wav").is_file() or key in tasks:
             continue
-        tasks[key] = {"task_id": _create(text, lang.voice_id, lang.code), "section": sec["id"], "created": time.time()}
+        try:
+            tid = _create(text, lang.voice_id, lang.code)
+        except QueueFull:
+            break                            # hàng đợi ai33 đầy: gửi phần còn lại sau khi task cũ xong
+        tasks[key] = {"task_id": tid, "section": sec["id"], "created": time.time()}
         tasks_f.write_text(json.dumps(tasks, indent=1), encoding="utf-8")
         n += 1
     return n
@@ -241,12 +251,20 @@ def synthesize(slug: str, dry: bool = False, workers: int = 6) -> dict:
             if not wav.is_file():
                 _silence(wav, sum(_weight(line_tts(ln)) for ln in sec["lines"]) / (lang.cpm / 60))
     else:
-        submit(slug)
-        todo = [x for x in secs if not (adir / f"{x[0]['id']}.{x[2]}.wav").is_file()]
         lock = threading.Lock()
-        with ThreadPoolExecutor(max_workers=workers) as ex:
-            for f in [ex.submit(_fetch, slug, sec, text, key, lock) for sec, text, key in todo]:
-                f.result()
+        while True:                          # hàng đợi ai33 có hạn: gửi tối đa được, lấy về, gửi tiếp
+            submit(slug)
+            tasks_f = adir / "tasks.json"
+            sent = json.loads(tasks_f.read_text(encoding="utf-8")) if tasks_f.is_file() else {}
+            todo = [x for x in secs if not (adir / f"{x[0]['id']}.{x[2]}.wav").is_file()]
+            if not todo:
+                break
+            ready = [x for x in todo if x[2] in sent]
+            if not ready:
+                raise RuntimeError("ai33: hàng đợi đầy mà không có task nào của video này đang chạy")
+            with ThreadPoolExecutor(max_workers=workers) as ex:
+                for f in [ex.submit(_fetch, slug, sec, text, key, lock) for sec, text, key in ready]:
+                    f.result()
     tasks_f = adir / "tasks.json"
     tasks = json.loads(tasks_f.read_text(encoding="utf-8")) if tasks_f.is_file() else {}
     gap = adir / "gap.wav"

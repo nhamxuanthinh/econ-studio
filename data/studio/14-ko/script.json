@@ -1,0 +1,1642 @@
+{
+ "format": "single",
+ "coined_term": "받침 소주",
+ "characters": [
+  {
+   "id": "misuk",
+   "name": "배미숙 씨",
+   "fictional": true,
+   "age": 65,
+   "look": "đồ vẽ: bà Hàn 65 tuổi ở Yeongdo, Busan, từng gần 30 năm làm kế toán (경리) ở xưởng giày; tóc ngắn uốn nhẹ màu nâu sẫm lấm tấm sợi bạc, kính gọng mảnh, gương mặt hiền, nụ cười tươi; áo khoác phao màu đỏ mận, khăn quàng len xám; tay cầm sổ thu chi và tờ hoá đơn quán thịt nướng"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s01",
+   "kind": "hook",
+   "chapter": "세금은 내렸는데 6천 원",
+   "lines": [
+    {
+     "id": "s01-01",
+     "text": "삼겹살 지글거리는 서울 번화가 고깃집, 소주 한 병은 6천 원 안팎입니다.",
+     "tts": "삼겹살 지글거리는 서울 번화가 고깃집, 소주 한 병은 육천 원 안팎입니다.",
+     "vi": "Quán thịt nướng ba chỉ xèo xèo ở khu sầm uất Seoul, một chai soju khoảng 6.000 won.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s01-02",
+     "text": "초록 병 뚜껑이 '따닥' 돌아가는 소리, 귀에 익으시죠?",
+     "vi": "Tiếng nắp chai xanh vặn 'tách tách', quý vị quen tai chứ?",
+     "facts": []
+    },
+    {
+     "id": "s01-03",
+     "text": "그런데 소주 세금은 재작년에 이미 깎였습니다.",
+     "vi": "Thế nhưng thuế soju đã được giảm từ năm kia.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s01-04",
+     "text": "공장 출고가도 한 병에 132원 내렸어요.",
+     "tts": "공장 출고가도 한 병에 백삼십이 원 내렸어요.",
+     "vi": "Giá xuất xưởng cũng giảm 132 won một chai.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s01-05",
+     "text": "식당 소주값은 내리기는커녕 오히려 올랐습니다.",
+     "vi": "Giá soju ở quán chẳng những không giảm mà còn tăng.",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s01-06",
+     "text": "왜 식당 소주만 거꾸로 갔을까요?",
+     "vi": "Sao riêng soju ở quán lại đi ngược?",
+     "facts": []
+    },
+    {
+     "id": "s01-07",
+     "text": "\"세금 깎아 줬다더니, 내 계산서는 왜 그대로야?\"",
+     "vi": "\"Nghe nói giảm thuế rồi, sao hoá đơn của tôi vẫn y nguyên?\"",
+     "facts": []
+    },
+    {
+     "id": "s01-08",
+     "text": "송년회 자리마다 한 번쯤 나오는 말이죠.",
+     "vi": "Câu này buổi tất niên nào cũng nghe một lần.",
+     "facts": []
+    },
+    {
+     "id": "s01-09",
+     "text": "식당 주인 욕심 탓일까요? 그렇게만 보기는 어렵습니다.",
+     "vi": "Có phải do chủ quán tham? Khó mà chỉ nhìn như vậy.",
+     "facts": []
+    },
+    {
+     "id": "s01-10",
+     "text": "식당이 병마다 꽤 남기는 건 맞아요. 다만 그건 절반의 이야기입니다.",
+     "vi": "Quán lãi khá nhiều trên mỗi chai, điều đó đúng. Nhưng đó mới là một nửa câu chuyện.",
+     "facts": []
+    },
+    {
+     "id": "s01-11",
+     "text": "식당 소주가 2천 원 하던 시절, 기억하시죠?",
+     "tts": "식당 소주가 이천 원 하던 시절, 기억하시죠?",
+     "vi": "Quý vị còn nhớ thời soju ở quán ăn chỉ 2.000 won chứ?",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s01-12",
+     "text": "그 값이 어쩌다 여기까지 왔을까요?",
+     "vi": "Giá ấy sao lại đi tới tận mức này?",
+     "facts": []
+    },
+    {
+     "id": "s01-13",
+     "text": "오늘은 식당 소줏값이 왜 천 원씩 뛰는지,",
+     "vi": "Hôm nay ta sẽ xem vì sao giá soju ở quán nhảy từng nghìn won một,",
+     "facts": []
+    },
+    {
+     "id": "s01-14",
+     "text": "다음 달 또 깎겠다는 세금이 왜 식탁까지 못 오는지,",
+     "vi": "vì sao khoản thuế định giảm tiếp vào tháng sau không tới được bàn ăn,",
+     "facts": []
+    },
+    {
+     "id": "s01-15",
+     "text": "그리고 댁의 계산서로 한 병에 얹힌 '받침' 몫을 셈하는 법까지 짚어보겠습니다.",
+     "vi": "và cả cách dùng hoá đơn nhà mình để tính phần 'chống đỡ' đè lên mỗi chai.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "context",
+   "chapter": "같은 병, 다른 값",
+   "lines": [
+    {
+     "id": "s02-01",
+     "text": "재작년 1월, 정부가 소주 한 병에 붙는 세금을 조금 덜 걷기로 했습니다.",
+     "tts": "재작년 일월, 정부가 소주 한 병에 붙는 세금을 조금 덜 걷기로 했습니다.",
+     "vi": "Tháng 1 năm kia, chính phủ quyết định thu bớt một chút thuế đánh trên mỗi chai soju.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s02-02",
+     "text": "회사가 마음먹고 값을 내린 게 아니라, 세금이 줄어든 거예요.",
+     "vi": "Không phải hãng tự ý giảm giá, mà là thuế giảm.",
+     "facts": []
+    },
+    {
+     "id": "s02-03",
+     "text": "마트와 편의점 소주값은 실제로 내려갔습니다.",
+     "vi": "Giá soju ở mart và cửa hàng tiện lợi thực sự đã giảm.",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s02-04",
+     "text": "그달 이마트에선 한 병에 150원이 내렸고,",
+     "tts": "그달 이마트에선 한 병에 백오십 원이 내렸고,",
+     "vi": "Tháng đó ở Emart giảm 150 won một chai,",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s02-05",
+     "text": "편의점에선 그보다 조금 더 내렸어요.",
+     "vi": "ở cửa hàng tiện lợi còn giảm nhiều hơn một chút.",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s02-06",
+     "text": "반면 같은 달, 식당 소주값은 1년 전보다 오히려 올랐습니다.",
+     "tts": "반면 같은 달, 식당 소주값은 일 년 전보다 오히려 올랐습니다.",
+     "vi": "Ngược lại cùng tháng đó, giá soju ở quán còn cao hơn một năm trước.",
+     "facts": [
+      "f03"
+     ]
+    },
+    {
+     "id": "s02-07",
+     "text": "같은 병인데, 가게 문턱을 넘자 거꾸로 간 겁니다.",
+     "vi": "Cùng một chai, bước qua ngưỡng cửa quán là đi ngược chiều.",
+     "facts": []
+    },
+    {
+     "id": "s02-08",
+     "text": "그럼 요즘 서울 식당 소주는 얼마일까요?",
+     "vi": "Vậy dạo này soju ở quán ăn Seoul giá bao nhiêu?",
+     "facts": []
+    },
+    {
+     "id": "s02-09",
+     "text": "이번 달 기사로 보면 서울 큰 상권은 6천 원 안팎, 강남 일부는 그보다 더 받습니다.",
+     "tts": "이번 달 기사로 보면 서울 큰 상권은 육천 원 안팎, 강남 일부는 그보다 더 받습니다.",
+     "vi": "Theo báo tháng này, ở các khu sầm uất Seoul giá khoảng 6.000 won, một số quán ở Gangnam còn thu cao hơn.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s02-10",
+     "text": "올봄 대형마트에선 한 병에 1,400원 안팎이었고요.",
+     "tts": "올봄 대형마트에선 한 병에 천사백 원 안팎이었고요.",
+     "vi": "Còn mùa xuân năm nay ở đại siêu thị, một chai khoảng 1.400 won.",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s02-11",
+     "text": "식당 한 병 값이면 마트 소주를 네 병 넘게 사는 셈이죠.",
+     "vi": "Tiền một chai ở quán mua được hơn bốn chai ở mart.",
+     "facts": [
+      "f50"
+     ]
+    },
+    {
+     "id": "s02-12",
+     "text": "세금은 그 뒤로도 또 줄었고, 이번 달 초엔 세 번째 인하안까지 나왔습니다.",
+     "vi": "Sau đó thuế lại giảm thêm, và đầu tháng này còn có cả dự thảo giảm lần thứ ba.",
+     "facts": [
+      "f07",
+      "f08"
+     ]
+    },
+    {
+     "id": "s02-13",
+     "text": "아직 의견을 듣는 단계지만, 그대로 되면 한 병에 47원쯤 세금이 줄어요.",
+     "tts": "아직 의견을 듣는 단계지만, 그대로 되면 한 병에 사십칠 원쯤 세금이 줄어요.",
+     "vi": "Vẫn đang lấy ý kiến, nhưng nếu thông qua thì thuế giảm khoảng 47 won một chai.",
+     "facts": [
+      "f08",
+      "f48"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "character",
+   "chapter": "미숙 씨의 송년회",
+   "lines": [
+    {
+     "id": "s03-01",
+     "text": "이쯤에서 한 분을 소개해 드릴게요.",
+     "vi": "Đến đây xin giới thiệu một người.",
+     "facts": []
+    },
+    {
+     "id": "s03-02",
+     "text": "부산 영도에 사는 예순다섯 살 배미숙 씨입니다.",
+     "vi": "Bà Bae Mi-suk, 65 tuổi, sống ở Yeongdo, Busan.",
+     "facts": []
+    },
+    {
+     "id": "s03-03",
+     "text": "여러 사례를 모아 만든 가상의 인물이에요.",
+     "vi": "Đây là nhân vật hư cấu, ghép từ nhiều trường hợp.",
+     "facts": []
+    },
+    {
+     "id": "s03-04",
+     "text": "미숙 씨는 신발 공장 경리실에서 서른 해 가까이 장부를 맞췄습니다.",
+     "vi": "Bà Mi-suk gần ba mươi năm cân sổ sách ở phòng kế toán một xưởng giày.",
+     "facts": []
+    },
+    {
+     "id": "s03-05",
+     "text": "주판알 튕기는 소리로 경리실의 하루가 열리고 닫혔어요.",
+     "vi": "Mỗi ngày ở phòng kế toán mở ra và khép lại bằng tiếng lạch cạch bàn tính.",
+     "facts": []
+    },
+    {
+     "id": "s03-06",
+     "text": "월급봉투를 다 나눠 주고 나면, 손끝에 지폐 냄새가 뱄대요.",
+     "vi": "Phát hết phong bì lương xong, mùi tiền giấy thấm cả vào đầu ngón tay.",
+     "facts": []
+    },
+    {
+     "id": "s03-07",
+     "text": "공장 앞 포장마차에선 연탄불에 꼼장어가 타닥타닥 익었고요.",
+     "vi": "Ở quán lều trước cổng xưởng, lươn biển kêu lách tách trên bếp than tổ ong.",
+     "facts": []
+    },
+    {
+     "id": "s03-08",
+     "text": "미싱 언니들과 둘러앉아 초록 병 하나를 따면, 그제야 한 달이 끝났답니다.",
+     "vi": "Ngồi quây quần với các chị thợ may, mở một chai xanh, lúc ấy một tháng mới thật sự khép lại.",
+     "facts": []
+    },
+    {
+     "id": "s03-09",
+     "text": "팔토시를 벗어 주머니에 꽂고, 젓가락으로 꼼장어를 집던 손.",
+     "vi": "Bàn tay tháo ống tay áo nhét vào túi, rồi cầm đũa gắp miếng lươn.",
+     "facts": []
+    },
+    {
+     "id": "s03-10",
+     "text": "그 시절 소주는 주머니 가벼운 사람들의 술이었죠.",
+     "vi": "Thời đó soju là rượu của người túi tiền mỏng.",
+     "facts": []
+    },
+    {
+     "id": "s03-11",
+     "text": "그날만큼은 미숙 씨가 한 병 더 시키고, 언니들이 박수를 쳤대요.",
+     "vi": "Riêng hôm ấy, bà Mi-suk gọi thêm một chai, và các chị vỗ tay.",
+     "facts": []
+    },
+    {
+     "id": "s03-12",
+     "text": "집에 가면 남편이 \"또 꼼장어 냄새\" 하며 웃었고요.",
+     "vi": "Về nhà, chồng bà lại cười: \"Lại mùi lươn nướng.\"",
+     "facts": []
+    },
+    {
+     "id": "s03-13",
+     "text": "공장이 문을 닫은 지 오래, 그 포장마차 자리엔 이제 편의점이 들어섰대요.",
+     "vi": "Xưởng đóng cửa đã lâu, chỗ quán lều ấy giờ là một cửa hàng tiện lợi.",
+     "facts": []
+    },
+    {
+     "id": "s03-14",
+     "text": "이제 미숙 씨는 공장 동기 모임의 총무예요. 장부라면 평생 맞춰 온 솜씨죠.",
+     "vi": "Giờ bà Mi-suk là thủ quỹ hội bạn cũ ở xưởng. Sổ sách thì bà đã cân cả đời.",
+     "facts": []
+    },
+    {
+     "id": "s03-15",
+     "text": "해마다 연말이면 동네 고깃집에서 송년회를 엽니다.",
+     "vi": "Cuối năm nào cũng tổ chức tiệc tất niên ở quán thịt nướng trong xóm.",
+     "facts": []
+    },
+    {
+     "id": "s03-16",
+     "text": "회비를 걷고, 계산서를 받아 드는 것도 미숙 씨 몫이죠.",
+     "vi": "Thu hội phí và cầm hoá đơn cũng là phần việc của bà Mi-suk.",
+     "facts": []
+    },
+    {
+     "id": "s03-17",
+     "text": "작년 계산서를 다시 펴 보니, 술값 줄이 고기값 못지않았대요.",
+     "vi": "Mở lại hoá đơn năm ngoái, dòng tiền rượu chẳng kém tiền thịt.",
+     "facts": []
+    },
+    {
+     "id": "s03-18",
+     "text": "동기들 대부분이 연금으로 사는 처지라, 회비 몇 푼도 가볍지 않습니다.",
+     "vi": "Phần lớn hội viên sống bằng lương hưu, vài đồng hội phí cũng chẳng nhẹ.",
+     "facts": []
+    },
+    {
+     "id": "s03-19",
+     "text": "요즘 뉴스에선 이런 말이 들립니다.",
+     "vi": "Dạo này trên thời sự nghe câu thế này.",
+     "facts": []
+    },
+    {
+     "id": "s03-20",
+     "text": "'새해부터 소주 세금이 또 내린다.'",
+     "vi": "'Từ năm mới thuế soju lại giảm.'",
+     "facts": []
+    },
+    {
+     "id": "s03-21",
+     "text": "총무로서는 반가운 소식이었죠. 술값이 줄면 회비도 덜 걷을 테니까요.",
+     "vi": "Với thủ quỹ đó là tin vui. Tiền rượu giảm thì hội phí cũng thu ít đi.",
+     "facts": []
+    },
+    {
+     "id": "s03-22",
+     "text": "동기 한 명이 단톡방에 물었어요.",
+     "vi": "Một người trong hội hỏi trong nhóm chat.",
+     "facts": []
+    },
+    {
+     "id": "s03-23",
+     "text": "\"모임을 새해로 미루면, 소주값 좀 싸지는 거 아이가?\"",
+     "vi": "\"Dời họp mặt sang năm mới thì soju có rẻ hơn không?\"",
+     "facts": []
+    },
+    {
+     "id": "s03-24",
+     "text": "단톡방엔 '기다리자', '그냥 하자' 말이 엇갈렸어요.",
+     "vi": "Trong nhóm chat, người bảo 'chờ đi', người bảo 'cứ làm thôi'.",
+     "facts": []
+    },
+    {
+     "id": "s03-25",
+     "text": "누구는 \"식당 소주는 이제 안 시켜요\" 하고 손을 내저었대요.",
+     "vi": "Có người xua tay: \"Soju ở quán thì tôi không gọi nữa đâu.\"",
+     "facts": []
+    },
+    {
+     "id": "s03-26",
+     "text": "미숙 씨도 궁금해졌습니다. 정말 기다리면 싸질까요?",
+     "vi": "Bà Mi-suk cũng thắc mắc. Chờ thật thì có rẻ hơn không?",
+     "facts": []
+    },
+    {
+     "id": "s03-27",
+     "text": "미숙 씨가 어떤 선택을 했는지는, 끝에서 말씀드릴게요.",
+     "vi": "Bà Mi-suk đã chọn thế nào, tôi sẽ kể ở cuối.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "term",
+   "chapter": "받침 소주",
+   "lines": [
+    {
+     "id": "s04-01",
+     "text": "여기서 꼭 짚을 게 하나 있습니다.",
+     "vi": "Ở đây có một điều phải nói rõ.",
+     "facts": []
+    },
+    {
+     "id": "s04-02",
+     "text": "소주 한 병에는 값이 세 개 붙습니다.",
+     "vi": "Một chai soju có ba mức giá.",
+     "facts": []
+    },
+    {
+     "id": "s04-03",
+     "text": "공장 문을 나설 때의 '출고가',",
+     "vi": "'Giá xuất xưởng' lúc ra khỏi cổng nhà máy,",
+     "facts": []
+    },
+    {
+     "id": "s04-04",
+     "text": "식당이 도매상에게 주는 '들여오는 값',",
+     "vi": "'giá nhập' quán trả cho nhà bán buôn,",
+     "facts": []
+    },
+    {
+     "id": "s04-05",
+     "text": "그리고 우리가 메뉴판에서 보는 값이죠.",
+     "vi": "và giá ta thấy trên thực đơn.",
+     "facts": []
+    },
+    {
+     "id": "s04-06",
+     "text": "뉴스에서 내렸다는 건 첫 번째 값, 출고가입니다.",
+     "vi": "Thứ thời sự bảo giảm là giá thứ nhất, giá xuất xưởng.",
+     "facts": []
+    },
+    {
+     "id": "s04-07",
+     "text": "그럼 식당은 소주를 얼마에 들여올까요?",
+     "vi": "Vậy quán nhập soju với giá bao nhiêu?",
+     "facts": []
+    },
+    {
+     "id": "s04-08",
+     "text": "소주 회사는 법에 따라 식당에 직접 팔 수 없어서, 도매상을 거칩니다.",
+     "vi": "Theo luật hãng soju không được bán thẳng cho quán, nên phải qua nhà bán buôn.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s04-09",
+     "text": "식당이 들여오는 값은 지역마다 다릅니다.",
+     "vi": "Giá quán nhập vào khác nhau tùy vùng.",
+     "facts": [
+      "f13",
+      "f14"
+     ]
+    },
+    {
+     "id": "s04-10",
+     "text": "넉넉하게, 올가을 광주 업계 사람이 말한 1,900원으로 셈해 볼게요.",
+     "tts": "넉넉하게, 올가을 광주 업계 사람이 말한 천구백 원으로 셈해 볼게요.",
+     "vi": "Tính rộng tay theo mức 1.900 won mà một người trong ngành ở Gwangju nói mùa thu này.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s04-11",
+     "text": "6천 원 받는 집이라면, 한 병에 4,100원이 남습니다.",
+     "tts": "육천 원 받는 집이라면, 한 병에 사천백 원이 남습니다.",
+     "vi": "Quán nào bán 6.000 won thì mỗi chai còn lại 4.100 won.",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s04-12",
+     "text": "물론 가겟세와 사람 쓰는 값을 빼기 전 돈이에요.",
+     "vi": "Tất nhiên đó là tiền trước khi trừ tiền thuê mặt bằng và nhân công.",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s04-13",
+     "text": "그래도 한 병에서 남는 돈치고는 꽤 크죠.",
+     "vi": "Dù vậy, với một chai thì phần chênh đó khá lớn.",
+     "facts": []
+    },
+    {
+     "id": "s04-14",
+     "text": "한 주류 업계 사람은 이렇게 말했습니다.",
+     "vi": "Một người trong ngành rượu từng nói thế này.",
+     "facts": [
+      "f56"
+     ]
+    },
+    {
+     "id": "s04-15",
+     "text": "식당 이윤은 대부분 술 매출에서 나온다고요.",
+     "vi": "Lợi nhuận của quán phần lớn đến từ doanh thu rượu.",
+     "facts": [
+      "f56"
+     ]
+    },
+    {
+     "id": "s04-16",
+     "text": "고기와 밥에서 덜 남는 몫을, 소주가 받쳐 주는 셈이라는 얘기죠.",
+     "vi": "Nghĩa là soju đỡ phần lãi mỏng từ thịt và cơm.",
+     "facts": []
+    },
+    {
+     "id": "s04-17",
+     "text": "오늘은 이걸 '받침 소주'라고 부르겠습니다.",
+     "vi": "Hôm nay ta gọi đó là 'soju đỡ quán' (받침 소주).",
+     "facts": []
+    },
+    {
+     "id": "s04-18",
+     "text": "밥상 다리 밑에 괴어 놓은 받침처럼, 가게 살림을 떠받치는 소주라는 뜻이에요.",
+     "vi": "Như miếng kê dưới chân bàn, đó là chai soju đỡ cả cơ nghiệp của quán.",
+     "facts": []
+    },
+    {
+     "id": "s04-19",
+     "text": "받침을 빼면 상이 기우뚱하겠죠.",
+     "vi": "Rút miếng kê ra thì bàn sẽ chênh vênh.",
+     "facts": []
+    },
+    {
+     "id": "s04-20",
+     "text": "물론 집집마다 사정은 다릅니다. 받침이 얇은 집도, 두꺼운 집도 있어요.",
+     "vi": "Tất nhiên mỗi quán mỗi khác. Có quán miếng kê mỏng, có quán dày.",
+     "facts": []
+    },
+    {
+     "id": "s04-21",
+     "text": "그래서 받침 소주는 세금이 조금 줄어도 쉽게 움직이지 않습니다.",
+     "vi": "Vì thế soju đỡ quán không dễ nhúc nhích dù thuế giảm chút ít.",
+     "facts": []
+    },
+    {
+     "id": "s04-22",
+     "text": "왜 그런지, 세 가지로 나눠 보시죠.",
+     "vi": "Vì sao vậy, ta chia làm ba ý.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "point",
+   "chapter": "첫째, 천 원씩 뛰는 메뉴판",
+   "lines": [
+    {
+     "id": "s05-01",
+     "text": "첫째, 식당 소줏값은 메뉴판에서 대개 천 원 단위로 움직입니다.",
+     "vi": "Thứ nhất, giá soju ở quán trên thực đơn thường dịch chuyển theo đơn vị nghìn won.",
+     "facts": []
+    },
+    {
+     "id": "s05-02",
+     "text": "메뉴판을 떠올려 보세요. 오천 원, 육천 원, 딱 떨어지죠.",
+     "vi": "Hãy nhớ lại tờ thực đơn. Năm nghìn, sáu nghìn, tròn trịa.",
+     "facts": []
+    },
+    {
+     "id": "s05-03",
+     "text": "오천구백 원짜리 소주는 거의 못 보셨을 거예요.",
+     "vi": "Chắc quý vị hầu như chưa thấy soju giá 5.900 won.",
+     "facts": []
+    },
+    {
+     "id": "s05-04",
+     "text": "값이 바뀌면 숫자 위에 새 스티커를 덧붙인 메뉴판도 흔하죠.",
+     "vi": "Khi đổi giá, thực đơn dán đè miếng sticker số mới cũng thường thấy.",
+     "facts": []
+    },
+    {
+     "id": "s05-05",
+     "text": "그 스티커가 붙을 때마다, 소주값은 천 원 눈금을 한 칸씩 옮겨 갑니다.",
+     "vi": "Mỗi lần dán nhãn mới, giá soju lại dịch thêm một nấc trên vạch nghìn won.",
+     "facts": []
+    },
+    {
+     "id": "s05-06",
+     "text": "2022년 초, 공장 출고가가 한 병에 85원쯤 올랐습니다.",
+     "tts": "이천이십이 년 초, 공장 출고가가 한 병에 팔십오 원쯤 올랐습니다.",
+     "vi": "Đầu năm 2022, giá xuất xưởng tăng chừng 85 won một chai.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s05-07",
+     "text": "그러자 많은 식당이 소줏값을 천 원씩, 혹은 그 이상 올렸어요.",
+     "vi": "Thế là nhiều quán tăng giá soju một nghìn won, hoặc hơn thế.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s05-08",
+     "text": "공장에서 붙은 동전 몇 개가, 메뉴판에선 천 원짜리 한 장이 된 겁니다.",
+     "vi": "Vài đồng xu tăng ở nhà máy thành nguyên tờ 1.000 won trên thực đơn.",
+     "facts": []
+    },
+    {
+     "id": "s05-09",
+     "text": "내릴 땐요? 재작년엔 아까 그 132원이 내렸죠.",
+     "tts": "내릴 땐요? 재작년엔 아까 그 백삼십이 원이 내렸죠.",
+     "vi": "Còn lúc giảm? Năm kia giảm 132 won như đã nói.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s05-10",
+     "text": "그때 한 식당 주인은 이렇게 말했습니다.",
+     "vi": "Lúc đó một chủ quán đã nói thế này.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s05-11",
+     "text": "\"출고가가 100원 정도 떨어지는 건데,\"",
+     "tts": "\"출고가가 백 원 정도 떨어지는 건데,\"",
+     "vi": "\"Giá xuất xưởng chỉ giảm chừng 100 won,\"",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s05-12",
+     "text": "\"소줏값을 내리려면 1,000원을 떨어뜨려야 한다.\"",
+     "tts": "\"소줏값을 내리려면 천 원을 떨어뜨려야 한다.\"",
+     "vi": "\"mà muốn giảm giá soju thì phải giảm 1.000 won.\"",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s05-13",
+     "text": "오를 땐 천 원이 한 번에 붙고, 내릴 땐 천 원이 한 번에 빠져야 하는 거예요.",
+     "vi": "Lúc tăng thì 1.000 won dính vào một lần, lúc giảm thì phải rút một lần 1.000 won.",
+     "facts": []
+    },
+    {
+     "id": "s05-14",
+     "text": "그럼 다음 달 줄어든다는 47원은 어떨까요?",
+     "tts": "그럼 다음 달 줄어든다는 사십칠 원은 어떨까요?",
+     "vi": "Vậy 47 won nghe nói sẽ giảm tháng sau thì sao?",
+     "facts": [
+      "f48"
+     ]
+    },
+    {
+     "id": "s05-15",
+     "text": "식당 소주 한 병 값의 백분의 일도 안 됩니다.",
+     "vi": "Chưa bằng một phần trăm giá một chai ở quán.",
+     "facts": [
+      "f49"
+     ]
+    },
+    {
+     "id": "s05-16",
+     "text": "식당 소주는 이미 그 눈금을 몇 칸이나 올라, 6천 원 시대에 와 있는데요.",
+     "tts": "식당 소주는 이미 그 눈금을 몇 칸이나 올라, 육천 원 시대에 와 있는데요.",
+     "vi": "Trong khi soju ở quán đã leo mấy nấc vạch ấy, tới thời 6.000 won rồi.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s05-17",
+     "text": "미숙 씨도 그 천 원을 기억합니다.",
+     "vi": "Bà Mi-suk cũng nhớ cái nghìn won ấy.",
+     "facts": []
+    },
+    {
+     "id": "s05-18",
+     "text": "단골 돼지국밥집 소주값이 어느 날 천 원 올라 있었대요.",
+     "vi": "Một ngày nọ giá soju ở quán canh xương heo quen đã tăng 1.000 won.",
+     "facts": []
+    },
+    {
+     "id": "s05-19",
+     "text": "뽀얀 국물 김 너머로, 가격표의 숫자만 새것이었답니다.",
+     "vi": "Sau làn hơi nồi canh trắng đục, chỉ có con số trên bảng giá là mới.",
+     "facts": []
+    },
+    {
+     "id": "s05-20",
+     "text": "주인 아주머니는 미안한 얼굴로 \"다 올라서예\" 하셨고요.",
+     "vi": "Bà chủ áy náy nói: \"Cái gì cũng lên giá cả.\"",
+     "facts": []
+    },
+    {
+     "id": "s05-21",
+     "text": "그 뒤로 그 값은 한 번도 내려온 적이 없답니다.",
+     "vi": "Từ đó giá ấy chưa một lần hạ xuống.",
+     "facts": []
+    },
+    {
+     "id": "s05-22",
+     "text": "그럼 식당은 왜 그 천 원을 쉽게 못 내릴까요? 다음은 가게 살림 이야기입니다.",
+     "vi": "Vậy sao quán khó bỏ nấc 1.000 won đó? Tiếp theo là chuyện chi tiêu của quán.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "point",
+   "chapter": "둘째, 빠듯한 가게 살림",
+   "lines": [
+    {
+     "id": "s06-01",
+     "text": "둘째, 소주를 파는 식당 살림이 해마다 빠듯해지고 있습니다.",
+     "vi": "Thứ hai, chi tiêu của các quán bán soju năm nào cũng eo hẹp hơn.",
+     "facts": []
+    },
+    {
+     "id": "s06-02",
+     "text": "식당이 버는 돈에서 먼저 나가는 게 재료비와 인건비죠.",
+     "vi": "Từ tiền quán thu về, trước hết phải chi nguyên liệu và nhân công.",
+     "facts": []
+    },
+    {
+     "id": "s06-03",
+     "text": "재작년엔 이 둘이 처음으로 매출의 열에 일곱을 넘었습니다.",
+     "vi": "Năm kia lần đầu hai khoản này vượt 7/10 doanh thu.",
+     "facts": [
+      "f18"
+     ]
+    },
+    {
+     "id": "s06-04",
+     "text": "남는 이익도 줄었어요.",
+     "vi": "Lợi nhuận còn lại cũng giảm.",
+     "facts": []
+    },
+    {
+     "id": "s06-05",
+     "text": "2022년엔 백 원어치 팔면 열두 원 가까이 남았는데,",
+     "tts": "이천이십이 년엔 백 원어치 팔면 열두 원 가까이 남았는데,",
+     "vi": "Năm 2022, bán 100 won hàng thì lãi gần 12 won,",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s06-06",
+     "text": "재작년엔 아홉 원이 채 안 남았습니다.",
+     "vi": "năm kia chưa tới 9 won.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s06-07",
+     "text": "가겟세, 전기요금, 사람 쓰는 값이 다 올랐다는 게 주인들 얘기예요.",
+     "vi": "Chủ quán nói tiền thuê, tiền điện, tiền công đều tăng.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s06-08",
+     "text": "식당 주인들은 이렇게도 말합니다.",
+     "vi": "Các chủ quán còn nói thế này.",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s06-09",
+     "text": "\"매출에서 술이 차지하는 몫이 커서, 값을 내리기가 쉽지 않다.\"",
+     "vi": "\"Rượu chiếm phần lớn doanh thu nên khó giảm giá.\"",
+     "facts": [
+      "f57"
+     ]
+    },
+    {
+     "id": "s06-10",
+     "text": "소주 한 병이 상에 오르기까지를 떠올려 보세요.",
+     "vi": "Hãy hình dung đường đi của một chai soju lên bàn.",
+     "facts": []
+    },
+    {
+     "id": "s06-11",
+     "text": "냉장고는 밤새 돌고, 잔은 씻어 말리고, 빈 병 상자는 누군가 날라야 하죠.",
+     "vi": "Tủ lạnh chạy suốt đêm, ly phải rửa phơi, két chai rỗng phải có người khiêng.",
+     "facts": []
+    },
+    {
+     "id": "s06-12",
+     "text": "이런 품이 메뉴판 소주값 안에 함께 들어 있는 겁니다.",
+     "vi": "Những công sức đó nằm luôn trong giá soju trên thực đơn.",
+     "facts": []
+    },
+    {
+     "id": "s06-13",
+     "text": "받침을 빼면 상이 기운다는 말, 바로 이겁니다.",
+     "vi": "Rút miếng kê là bàn nghiêng, chính là vậy.",
+     "facts": []
+    },
+    {
+     "id": "s06-14",
+     "text": "미숙 씨 조카도 동래에서 작은 고깃집을 해요.",
+     "vi": "Cháu của bà Mi-suk cũng mở một quán thịt nướng nhỏ ở Dongnae.",
+     "facts": []
+    },
+    {
+     "id": "s06-15",
+     "text": "명절에 만나면 늘 하는 말이 있답니다.",
+     "vi": "Gặp nhau dịp lễ, cậu ấy luôn nói một câu.",
+     "facts": []
+    },
+    {
+     "id": "s06-16",
+     "text": "\"이모, 고기는 남는 게 별로 없어예. 술이 받쳐 줘야 문을 열지예.\"",
+     "vi": "\"Dì ơi, thịt thì chẳng lãi mấy. Phải có rượu đỡ thì mới mở cửa nổi.\"",
+     "facts": []
+    },
+    {
+     "id": "s06-17",
+     "text": "미숙 씨는 그 말을 듣고 받침 소주를 다시 보게 됐대요.",
+     "vi": "Nghe vậy, bà Mi-suk nhìn 'soju kê chân' bằng con mắt khác.",
+     "facts": []
+    },
+    {
+     "id": "s06-18",
+     "text": "바다 건너 미국 LA 한인타운 식당들도, 들여온 값의 서너 배를 받는다고 해요.",
+     "vi": "Bên kia đại dương, các quán ở khu Hàn kiều LA cũng thu gấp ba bốn lần giá nhập.",
+     "facts": [
+      "f35",
+      "f36"
+     ],
+     "tts": "바다 건너 미국 엘에이 한인타운 식당들도, 들여온 값의 서너 배를 받는다고 해요."
+    },
+    {
+     "id": "s06-19",
+     "text": "우리 식당도 아까 그 1,900원으로 치면 세 배 남짓이에요.",
+     "tts": "우리 식당도 아까 그 천구백 원으로 치면 세 배 남짓이에요.",
+     "vi": "Quán ở Hàn tính theo 1.900 won lúc nãy cũng hơn ba lần.",
+     "facts": [
+      "f54"
+     ]
+    },
+    {
+     "id": "s06-20",
+     "text": "어디서나 식당 술값은 비슷한 셈법으로 매겨지는 거죠.",
+     "vi": "Ở đâu thì giá rượu trong quán cũng được tính theo cách tương tự.",
+     "facts": []
+    },
+    {
+     "id": "s06-21",
+     "text": "식당 주인 한 사람의 욕심만으로 보기 어려운 이유입니다.",
+     "vi": "Đó là lý do khó quy hết cho lòng tham của một chủ quán.",
+     "facts": []
+    },
+    {
+     "id": "s06-22",
+     "text": "그렇다면 깎아 준 세금은 다 어디로 갔을까요?",
+     "vi": "Vậy phần thuế được giảm đã đi đâu?",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "point",
+   "chapter": "셋째, 세금이 오는 먼 길",
+   "lines": [
+    {
+     "id": "s07-01",
+     "text": "셋째, 공장에서 깎인 세금이 우리 식탁까지 오는 길이 깁니다.",
+     "vi": "Thứ ba, con đường để phần thuế giảm ở nhà máy tới bàn ăn của ta rất dài.",
+     "facts": []
+    },
+    {
+     "id": "s07-02",
+     "text": "소주는 공장에서 도매상을 거쳐 식당으로 갑니다.",
+     "vi": "Soju đi từ nhà máy qua nhà bán buôn rồi tới quán.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s07-03",
+     "text": "공장을 나선 초록 병은 트럭에 실려 도매 창고에 쌓였다가,",
+     "vi": "Chai xanh rời nhà máy lên xe tải, chất trong kho bán buôn,",
+     "facts": []
+    },
+    {
+     "id": "s07-04",
+     "text": "다시 상자째 고깃집 뒷문으로 들어옵니다.",
+     "vi": "rồi cả két được đưa vào cửa sau quán thịt.",
+     "facts": []
+    },
+    {
+     "id": "s07-05",
+     "text": "빈 병 상자는 다시 그 길을 거꾸로 돌아가고요.",
+     "vi": "Còn két vỏ chai thì lại đi ngược con đường ấy trở về.",
+     "facts": []
+    },
+    {
+     "id": "s07-06",
+     "text": "길목을 하나 지날 때마다, 거기서 일하는 사람들 몫도 붙지요.",
+     "vi": "Qua mỗi chặng, phần của người làm ở chặng đó cũng được cộng vào.",
+     "facts": []
+    },
+    {
+     "id": "s07-07",
+     "text": "도매상은 보통 넷에 하나 가까이를 얹는다고 해요.",
+     "vi": "Nhà bán buôn thường cộng thêm gần 1/4.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s07-08",
+     "text": "강남의 한 식당 주인은, 출고가가 내려도 도매상이 값을 안 내린다고 했습니다.",
+     "vi": "Một chủ quán ở Gangnam nói giá xuất xưởng giảm nhưng bán buôn không giảm.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s07-09",
+     "text": "다만 이 말을 숫자로 확인해 준 자료는 아직 찾기 어렵습니다.",
+     "vi": "Có điều, khó tìm được tài liệu xác nhận lời này bằng con số.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s07-10",
+     "text": "이번엔 회사 쪽을 보죠.",
+     "vi": "Giờ nhìn sang phía hãng.",
+     "facts": []
+    },
+    {
+     "id": "s07-11",
+     "text": "세금이 깎이기 두 달 전, 하이트진로는 출고가를 한 번 올렸습니다.",
+     "vi": "Hai tháng trước khi thuế giảm, Hite Jinro đã tăng giá xuất xưởng một lần.",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s07-12",
+     "text": "그러니 올리기 전과 견주면, 실제로 내린 건 51원이었어요.",
+     "tts": "그러니 올리기 전과 견주면, 실제로 내린 건 오십일 원이었어요.",
+     "vi": "Vậy so với trước lúc tăng, thực tế chỉ giảm 51 won.",
+     "facts": [
+      "f58",
+      "f21",
+      "f01"
+     ]
+    },
+    {
+     "id": "s07-13",
+     "text": "올해 두 번째 인하 때는 아예 값을 그대로 뒀고,",
+     "vi": "Lần giảm thuế thứ hai năm nay thì giữ nguyên giá,",
+     "facts": [
+      "f07"
+     ]
+    },
+    {
+     "id": "s07-14",
+     "text": "이번 세 번째에도 하이트진로는 출고가를 묶겠다고 했습니다.",
+     "vi": "Lần thứ ba này HiteJinro cũng tuyên bố đóng băng giá xuất xưởng.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s07-15",
+     "text": "회사는 원료값 외에도 빈 병과 물류비로만 한 해 600억 원 넘게 더 든대요.",
+     "tts": "회사는 원료값 외에도 빈 병과 물류비로만 한 해 육백억 원 넘게 더 든대요.",
+     "vi": "Công ty nói ngoài giá nguyên liệu, riêng vỏ chai và chi phí vận chuyển đã tốn thêm hơn 60 tỷ won mỗi năm.",
+     "facts": [
+      "f22",
+      "f10"
+     ]
+    },
+    {
+     "id": "s07-16",
+     "text": "한편 올가을 나온 실적을 보면, 소주 매출은 줄어도 이익은 늘었다는 분석이 있어요.",
+     "vi": "Mặt khác, theo kết quả kinh doanh công bố mùa thu này, có phân tích rằng doanh thu soju giảm mà lợi nhuận lại tăng.",
+     "facts": [
+      "f30",
+      "f31"
+     ]
+    },
+    {
+     "id": "s07-17",
+     "text": "세금을 깎아 준 정부도, 원가를 걱정하는 회사도 저마다 사정이 있죠.",
+     "vi": "Chính phủ giảm thuế hay hãng lo chi phí, ai cũng có lý do riêng.",
+     "facts": []
+    },
+    {
+     "id": "s07-18",
+     "text": "다만 그 길목들을 지나는 사이, 식탁에 닿는 몫은 아주 얇아집니다.",
+     "vi": "Chỉ là qua từng chặng ấy, phần tới được bàn ăn trở nên rất mỏng.",
+     "facts": []
+    },
+    {
+     "id": "s07-19",
+     "text": "미숙 씨는 신문을 접으며 혼잣말을 했대요.",
+     "vi": "Bà Mi-suk gấp tờ báo lại và lẩm bẩm.",
+     "facts": []
+    },
+    {
+     "id": "s07-20",
+     "text": "\"47원이 우리 고깃집까지 오기는 어렵겠네.\"",
+     "tts": "\"사십칠 원이 우리 고깃집까지 오기는 어렵겠네.\"",
+     "vi": "\"47 won thì khó mà tới được quán thịt nướng của mình.\"",
+     "facts": [
+      "f48"
+     ]
+    },
+    {
+     "id": "s07-21",
+     "text": "그럼 식당 소주는 늘 오르기만 했을까요? 꼭 그렇지는 않습니다.",
+     "vi": "Vậy soju ở quán có phải lúc nào cũng chỉ tăng? Không hẳn.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s075",
+   "kind": "twist",
+   "chapter": "990원 소주의 반전",
+   "lines": [
+    {
+     "id": "s075-01",
+     "text": "그런데 여기서 이야기가 한 번 뒤집힙니다.",
+     "vi": "Nhưng đến đây câu chuyện lật lại một lần.",
+     "facts": []
+    },
+    {
+     "id": "s075-02",
+     "text": "요즘 우리나라엔 술이 오히려 덜 팔리고 있어요.",
+     "vi": "Dạo này ở nước ta rượu thậm chí đang bán chậm đi.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s075-03",
+     "text": "작년 우리나라 술 출고량은 27년 만에 가장 적었습니다.",
+     "tts": "작년 우리나라 술 출고량은 이십칠 년 만에 가장 적었습니다.",
+     "vi": "Năm ngoái lượng rượu xuất xưởng ở Hàn Quốc thấp nhất trong 27 năm.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s075-04",
+     "text": "소주도 한 해 전보다 덜 나갔고요.",
+     "vi": "Soju cũng xuất ít hơn năm trước.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s075-05",
+     "text": "덜 팔리는데도, 식당 소주값은 내려가지 않았습니다.",
+     "vi": "Bán ít đi mà giá soju ở quán vẫn không giảm.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s075-06",
+     "text": "한편 동네 슈퍼에선 정반대 일이 벌어졌어요.",
+     "vi": "Trong khi đó ở siêu thị khu phố lại xảy ra chuyện ngược hẳn.",
+     "facts": []
+    },
+    {
+     "id": "s075-07",
+     "text": "올봄 한 지역 소주 회사가 한 병 990원짜리 소주를 내놨습니다.",
+     "tts": "올봄 한 지역 소주 회사가 한 병 구백구십 원짜리 소주를 내놨습니다.",
+     "vi": "Mùa xuân năm nay một hãng soju địa phương tung ra soju 990 won một chai.",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s075-08",
+     "text": "동네 슈퍼마켓에만 풀었죠.",
+     "vi": "Chỉ tung ra ở các siêu thị nhỏ trong khu phố.",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s075-09",
+     "text": "동네 슈퍼 진열대에 그 초록 병이 줄지어 섰을 때, 반가우셨던 분도 계실 겁니다.",
+     "vi": "Khi những chai xanh ấy xếp hàng trên kệ siêu thị khu phố, hẳn có vị đã mừng.",
+     "facts": []
+    },
+    {
+     "id": "s075-10",
+     "text": "식당에 되팔면 몇 배는 남겠다는 계산도 나왔지만,",
+     "vi": "Cũng có người tính rằng bán lại cho quán ăn thì lãi gấp mấy lần,",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s075-11",
+     "text": "이 소주는 처음부터 식당에선 팔 수 없게 돼 있습니다.",
+     "vi": "nhưng loại soju này ngay từ đầu đã không được bán ở quán ăn.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s075-12",
+     "text": "같은 소주라도 어디서 파느냐에 따라 값이 이렇게 갈립니다.",
+     "vi": "Cùng là soju mà giá phân hẳn theo nơi bán.",
+     "facts": []
+    },
+    {
+     "id": "s075-13",
+     "text": "결국 식당 소주값을 정하는 건 세금보다 '파는 자리'에 가깝다는 얘기죠.",
+     "vi": "Rốt cuộc thứ quyết định giá soju ở quán gần với 'chỗ bán' hơn là thuế.",
+     "facts": []
+    },
+    {
+     "id": "s075-14",
+     "text": "미숙 씨는 이 얘기를 듣고 무릎을 쳤대요. \"병보다 자리가 값을 매기는구나.\"",
+     "vi": "Nghe chuyện này, bà Mi-suk vỗ đùi: \"Hoá ra cái chỗ ngồi định giá, chứ không phải cái chai.\"",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "fair",
+   "chapter": "공정하게 짚을 것들",
+   "lines": [
+    {
+     "id": "s08-01",
+     "text": "한쪽 얘기만 하면 안 되니, 공정하게 짚을 게 있습니다.",
+     "vi": "Không thể chỉ nói một phía, nên có mấy điều cần nói cho công bằng.",
+     "facts": []
+    },
+    {
+     "id": "s08-02",
+     "text": "식당 소줏값이 내려간 때도 분명 있었어요.",
+     "vi": "Đã từng có lúc giá soju ở quán giảm thật.",
+     "facts": []
+    },
+    {
+     "id": "s08-03",
+     "text": "재작년 가을부터 아홉 달 동안,",
+     "vi": "Từ mùa thu năm kia, suốt chín tháng,",
+     "facts": [
+      "f43"
+     ]
+    },
+    {
+     "id": "s08-04",
+     "text": "식당 소주 물가는 1년 전보다 내려 있었습니다.",
+     "tts": "식당 소주 물가는 일 년 전보다 내려 있었습니다.",
+     "vi": "chỉ số giá soju ở quán thấp hơn cùng kỳ năm trước.",
+     "facts": [
+      "f43"
+     ]
+    },
+    {
+     "id": "s08-05",
+     "text": "손님을 끌려고 술값을 깎아 준 행사가 꽤 길게 이어진 겁니다.",
+     "vi": "Đợt khuyến mãi giảm giá rượu để kéo khách đã kéo dài khá lâu.",
+     "facts": [
+      "f60"
+     ]
+    },
+    {
+     "id": "s08-06",
+     "text": "정부도 재작년부터, 식당이 산 값보다 싸게 팔아도 된다고 길을 열어 뒀고요.",
+     "vi": "Từ năm kia chính phủ cũng mở đường cho quán bán rẻ hơn giá nhập.",
+     "facts": [
+      "f41"
+     ]
+    },
+    {
+     "id": "s08-07",
+     "text": "올가을 광주엔 소주를 1,800원에 파는 집도 있었습니다.",
+     "tts": "올가을 광주엔 소주를 천팔백 원에 파는 집도 있었습니다.",
+     "vi": "Mùa thu này ở Gwangju có quán bán soju 1.800 won.",
+     "facts": [
+      "f15"
+     ]
+    },
+    {
+     "id": "s08-08",
+     "text": "창원의 한 갈비집은 손님이 냉장고에서 직접 꺼내면 1,500원,",
+     "tts": "창원의 한 갈비집은 손님이 냉장고에서 직접 꺼내면 천오백 원,",
+     "vi": "Một quán sườn ở Changwon: khách tự lấy từ tủ lạnh thì 1.500 won,",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s08-09",
+     "text": "직원이 가져다주면 5천 원을 받아요.",
+     "tts": "직원이 가져다주면 오천 원을 받아요.",
+     "vi": "nhân viên mang ra thì 5.000 won.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s08-10",
+     "text": "'식당이 폭리를 취한다'는 말씀도 많습니다.",
+     "vi": "Nhiều người nói 'quán ăn lời quá đáng'.",
+     "facts": []
+    },
+    {
+     "id": "s08-11",
+     "text": "세 해 전 겨울 전화 설문에선, 열에 여덟이 4천 원대 이하가 적당하다고 했어요.",
+     "tts": "세 해 전 겨울 전화 설문에선, 열에 여덟이 사천 원대 이하가 적당하다고 했어요.",
+     "vi": "Khảo sát qua điện thoại mùa đông ba năm trước: 8/10 người cho rằng dưới mức 4.000 won là hợp lý.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s08-12",
+     "text": "공장 출고가가 지난 십여 년 동안 200원가량 오르는 데 그쳤으니,",
+     "vi": "Giá xuất xưởng trong hơn mười năm qua chỉ tăng chừng 200 won,",
+     "facts": [
+      "f24"
+     ],
+     "tts": "공장 출고가가 지난 십여 년 동안 이백 원가량 오르는 데 그쳤으니,"
+    },
+    {
+     "id": "s08-13",
+     "text": "그런 말이 나올 만도 하죠.",
+     "vi": "nên có những lời ấy cũng dễ hiểu.",
+     "facts": []
+    },
+    {
+     "id": "s08-14",
+     "text": "가장 큰 몫은 식당 메뉴판에서 붙는 게 맞습니다.",
+     "vi": "Phần lớn nhất đúng là được cộng vào trên thực đơn của quán.",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s08-15",
+     "text": "다만 그 차액 안엔, 아까 보신 가겟세와 사람 쓰는 값이 들어 있습니다.",
+     "vi": "Có điều, trong khoản chênh ấy có cả tiền thuê mặt bằng và tiền công mà ta vừa thấy.",
+     "facts": [
+      "f57"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "worry",
+   "chapter": "남은 걱정",
+   "lines": [
+    {
+     "id": "s09-01",
+     "text": "그럼 남은 걱정은 무엇일까요?",
+     "vi": "Vậy điều còn đáng lo là gì?",
+     "facts": []
+    },
+    {
+     "id": "s09-02",
+     "text": "하나는, 식당 소줏값이 다른 물가보다 빨리 오른다는 겁니다.",
+     "vi": "Một là giá soju ở quán tăng nhanh hơn giá cả khác.",
+     "facts": []
+    },
+    {
+     "id": "s09-03",
+     "text": "지난달에도 1년 전보다 올라, 전체 물가 오름폭을 웃돌았어요.",
+     "tts": "지난달에도 일 년 전보다 올라, 전체 물가 오름폭을 웃돌았어요.",
+     "vi": "Tháng trước cũng tăng so với cùng kỳ, vượt mức tăng giá chung.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s09-04",
+     "text": "외식 물가 전체보다도 빨랐고요.",
+     "vi": "Nhanh hơn cả giá ăn ngoài nói chung.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s09-05",
+     "text": "동네 단골집 형편도 걱정입니다.",
+     "vi": "Hoàn cảnh các quán quen trong xóm cũng đáng lo.",
+     "facts": []
+    },
+    {
+     "id": "s09-06",
+     "text": "퇴근길에 들르던 골목 호프집 간판도 하나둘 꺼졌죠.",
+     "vi": "Biển hiệu những quán bia trong hẻm, nơi ghé lúc tan ca, cũng lần lượt tắt.",
+     "facts": []
+    },
+    {
+     "id": "s09-07",
+     "text": "재작년 봄에서 작년 봄 사이, 전국 호프집은 열두 곳에 한 곳꼴로 줄었어요.",
+     "vi": "Từ mùa xuân năm kia tới mùa xuân năm ngoái, số quán bia cả nước giảm khoảng 1/12.",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s09-08",
+     "text": "값을 내리기도, 올리기도 어려운 가게들이 늘고 있다는 뜻이죠.",
+     "vi": "Nghĩa là ngày càng nhiều quán khó giảm giá mà cũng khó tăng giá.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "tips",
+   "chapter": "계산서로 하는 셈",
+   "lines": [
+    {
+     "id": "s10-01",
+     "text": "그럼 이번 연말 모임에서 해 볼 세 가지입니다.",
+     "vi": "Vậy đây là ba việc có thể làm trong buổi họp mặt cuối năm này.",
+     "facts": []
+    },
+    {
+     "id": "s10-02",
+     "text": "하나, 모임 장소를 고를 때 메뉴판 술값 칸부터 보세요.",
+     "vi": "Một, khi chọn chỗ hãy xem ô giá rượu trên thực đơn trước.",
+     "facts": []
+    },
+    {
+     "id": "s10-03",
+     "text": "광주에선 같은 소주가 1,800원부터 7천 원까지, 집마다 달랐어요.",
+     "tts": "광주에선 같은 소주가 천팔백 원부터 칠천 원까지, 집마다 달랐어요.",
+     "vi": "Ở Gwangju, cùng một chai soju mà từ 1.800 đến 7.000 won, mỗi quán một khác.",
+     "facts": [
+      "f15"
+     ]
+    },
+    {
+     "id": "s10-04",
+     "text": "음식 맛이 비슷하다면, 술값 칸이 낮은 집이 총무 편이죠.",
+     "vi": "Nếu đồ ăn ngon tương đương, quán có giá rượu thấp là đồng minh của thủ quỹ.",
+     "facts": []
+    },
+    {
+     "id": "s10-05",
+     "text": "지나다 메뉴판 사진을 찍어 두셨다가 견줘 보셔도 좋아요.",
+     "vi": "Đi ngang chụp lại thực đơn rồi so sánh cũng được.",
+     "facts": []
+    },
+    {
+     "id": "s10-06",
+     "text": "둘, 손님이 직접 꺼내 가는 '셀프 냉장고'가 있는 집을 찾아보세요.",
+     "vi": "Hai, hãy tìm quán có 'tủ lạnh tự phục vụ' cho khách tự lấy.",
+     "facts": []
+    },
+    {
+     "id": "s10-07",
+     "text": "아까 그 창원 갈비집처럼 나르는 품이 빠지면 값이 확 내려갑니다.",
+     "vi": "Như quán sườn ở Changwon, bỏ công mang ra thì giá giảm hẳn.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s10-08",
+     "text": "가게는 일손을 덜고, 손님은 값을 더는 셈이죠.",
+     "vi": "Quán bớt được nhân công, khách bớt được tiền.",
+     "facts": []
+    },
+    {
+     "id": "s10-09",
+     "text": "셋, 다음 달 예고된 세금 인하를 기다리며 모임을 미루지 마세요.",
+     "vi": "Ba, đừng hoãn buổi họp mặt để chờ đợt giảm thuế dự kiến tháng sau.",
+     "facts": []
+    },
+    {
+     "id": "s10-10",
+     "text": "47원으로는 메뉴판의 천 원 눈금이 움직이기 어렵습니다.",
+     "tts": "사십칠 원으로는 메뉴판의 천 원 눈금이 움직이기 어렵습니다.",
+     "vi": "47 won khó làm nấc 1.000 won trên thực đơn nhúc nhích.",
+     "facts": [
+      "f48",
+      "f19"
+     ]
+    },
+    {
+     "id": "s10-11",
+     "text": "물론 한 병 덜 시키는 게 가장 확실한 절약이고요.",
+     "vi": "Tất nhiên gọi bớt một chai là cách tiết kiệm chắc chắn nhất.",
+     "facts": []
+    },
+    {
+     "id": "s10-12",
+     "text": "그리고 댁에서 해 보실 셈법이 하나 있습니다.",
+     "vi": "Và có một phép tính quý vị có thể làm ở nhà.",
+     "facts": []
+    },
+    {
+     "id": "s10-13",
+     "text": "계산서의 소주값 합계를 병 수로 나눠 보세요.",
+     "vi": "Lấy tổng tiền soju trên hoá đơn chia cho số chai.",
+     "facts": []
+    },
+    {
+     "id": "s10-14",
+     "text": "거기서 마트 값 1,400원을 빼면, 한 병에 낸 자릿값이 나옵니다.",
+     "tts": "거기서 마트 값 천사백 원을 빼면, 한 병에 낸 자릿값이 나옵니다.",
+     "vi": "Trừ đi giá mart 1.400 won, ra tiền chỗ ngồi đã trả cho mỗi chai.",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s10-15",
+     "text": "6천 원짜리라면 4,600원이 자릿값이에요.",
+     "tts": "육천 원짜리라면 사천육백 원이 자릿값이에요.",
+     "vi": "Nếu chai 6.000 won thì 4.600 won là tiền chỗ ngồi.",
+     "facts": [
+      "f59"
+     ]
+    },
+    {
+     "id": "s10-16",
+     "text": "자리와 손길, 가게 살림까지 다 들어 있는 값이죠.",
+     "vi": "Đó là giá gồm chỗ ngồi, công phục vụ, cả chi phí của quán.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "ending",
+   "chapter": "다시, 미숙 씨의 송년회",
+   "lines": [
+    {
+     "id": "s11-01",
+     "text": "다시 미숙 씨 이야기로 돌아가 볼까요.",
+     "vi": "Ta quay lại câu chuyện của bà Mi-suk nhé.",
+     "facts": []
+    },
+    {
+     "id": "s11-02",
+     "text": "미숙 씨는 송년회를 새해로 미루지 않았습니다.",
+     "vi": "Bà Mi-suk không dời tiệc cuối năm sang năm mới.",
+     "facts": []
+    },
+    {
+     "id": "s11-03",
+     "text": "대신 동기들과 가던 동네 고깃집 몇 곳의 메뉴판을 미리 둘러봤어요.",
+     "vi": "Thay vào đó ông xem trước thực đơn vài quán thịt trong xóm hội hay đi.",
+     "facts": []
+    },
+    {
+     "id": "s11-04",
+     "text": "단톡방엔 가게 이름 옆에 '셀프 냉장고 있음'이라고 적어 올렸고요.",
+     "vi": "Trong nhóm chat, bà ghi kèm tên quán dòng chữ 'có tủ lạnh tự lấy'.",
+     "facts": []
+    },
+    {
+     "id": "s11-05",
+     "text": "동기들 표가 그 집으로 모였죠.",
+     "vi": "Phiếu của các bạn cũ dồn về quán ấy.",
+     "facts": []
+    },
+    {
+     "id": "s11-06",
+     "text": "그날 밤, 불판 위 삼겹살이 지글거리고 초록 병 뚜껑이 '따닥' 돌아갔습니다.",
+     "vi": "Tối hôm đó, ba chỉ xèo xèo trên vỉ, nắp chai xanh vặn 'tách tách'.",
+     "facts": []
+    },
+    {
+     "id": "s11-07",
+     "text": "동기들은 냉장고 문을 직접 열며 \"옛날 공장 앞 포차 같네\" 하고 웃었대요.",
+     "vi": "Các bạn cũ tự mở cửa tủ lạnh rồi cười: \"Giống quán lều trước xưởng ngày xưa ghê.\"",
+     "facts": []
+    },
+    {
+     "id": "s11-08",
+     "text": "식당 소주는 안 시킨다던 동기도, 그날은 직접 한 병을 꺼내 왔고요.",
+     "vi": "Cả người bạn từng nói không gọi soju ở quán nữa, hôm ấy cũng tự lấy ra một chai.",
+     "facts": []
+    },
+    {
+     "id": "s11-09",
+     "text": "꼼장어 대신 삼겹살이었지만, 둘러앉은 얼굴들은 그대로였습니다.",
+     "vi": "Thay lươn nướng bằng ba chỉ, nhưng những gương mặt quây quần vẫn vậy.",
+     "facts": []
+    },
+    {
+     "id": "s11-10",
+     "text": "계산서를 받아 든 미숙 씨는 소주값을 병 수로 나눠 보고 빙그레 웃었대요.",
+     "vi": "Cầm hoá đơn, bà Mi-suk chia tiền soju cho số chai rồi mỉm cười.",
+     "facts": []
+    },
+    {
+     "id": "s11-11",
+     "text": "동기 하나가 \"우리 총무, 소주 박사 다 됐네\" 하며 어깨를 두드렸고요.",
+     "vi": "Một người trong hội vỗ vai: \"Thủ quỹ nhà mình thành tiến sĩ soju rồi.\"",
+     "facts": []
+    },
+    {
+     "id": "s11-12",
+     "text": "단톡방엔 이렇게 남겼답니다.",
+     "vi": "Ông nhắn lên nhóm chat thế này.",
+     "facts": []
+    },
+    {
+     "id": "s11-13",
+     "text": "\"소주는 가게를 받치는 받침 소주라, 세금 47원으로는 안 움직이더라.\"",
+     "tts": "\"소주는 가게를 받치는 받침 소주라, 세금 사십칠 원으로는 안 움직이더라.\"",
+     "vi": "\"Soju là chai đỡ cả quán, 47 won tiền thuế chẳng làm nó nhúc nhích.\"",
+     "facts": [
+      "f48"
+     ]
+    },
+    {
+     "id": "s11-14",
+     "text": "\"기다릴 일이 아니고, 고를 일이더라.\"",
+     "vi": "\"Không phải chuyện chờ, mà là chuyện chọn.\"",
+     "facts": []
+    },
+    {
+     "id": "s11-15",
+     "text": "미숙 씨가 고른 건 싼 술이 아니라, 알고 내는 값이었습니다.",
+     "vi": "Thứ bà Mi-suk chọn không phải rượu rẻ, mà là cái giá mình trả khi đã hiểu.",
+     "facts": []
+    },
+    {
+     "id": "s11-16",
+     "text": "여러분도 다음 계산서에서, 소주값을 병 수로 나누고 1,400원을 빼 보세요.",
+     "tts": "여러분도 다음 계산서에서, 소주값을 병 수로 나누고 천사백 원을 빼 보세요.",
+     "vi": "Quý vị cũng thử với hoá đơn lần tới: chia tiền soju cho số chai rồi trừ 1.400 won.",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s11-17",
+     "text": "그 숫자가 한 병에 얹힌 받침 소주의 몫입니다.",
+     "vi": "Con số đó là phần 'soju đỡ quán' đặt lên mỗi chai.",
+     "facts": []
+    },
+    {
+     "id": "s11-18",
+     "text": "알고 내는 돈과 모르고 내는 돈은, 같은 액수라도 무게가 다르니까요.",
+     "vi": "Tiền trả khi biết và khi không biết, cùng số tiền mà sức nặng khác nhau.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "kind": "cta",
+   "chapter": "여러분의 선택은",
+   "lines": [
+    {
+     "id": "s12-01",
+     "text": "마지막으로 여러분께 여쭤보겠습니다.",
+     "vi": "Cuối cùng xin hỏi quý vị.",
+     "facts": []
+    },
+    {
+     "id": "s12-02",
+     "text": "연말 모임 소주, 여러분은 어떻게 하세요?",
+     "vi": "Soju trong buổi họp mặt cuối năm, quý vị làm thế nào?",
+     "facts": []
+    },
+    {
+     "id": "s12-03",
+     "text": "A, 모임 자리면 값은 따지지 않고 시킨다.",
+     "vi": "A, đã họp mặt thì gọi, không tính giá.",
+     "facts": []
+    },
+    {
+     "id": "s12-04",
+     "text": "B, 술값 싼 집을 골라서 간다.",
+     "vi": "B, chọn quán có giá rượu rẻ.",
+     "facts": []
+    },
+    {
+     "id": "s12-05",
+     "text": "댓글로 A 또는 B를 남겨 주세요.",
+     "vi": "Hãy để lại A hoặc B trong bình luận.",
+     "facts": []
+    },
+    {
+     "id": "s12-06",
+     "text": "오늘 이야기가 도움이 되셨다면 구독과 좋아요 부탁드립니다.",
+     "vi": "Nếu câu chuyện hôm nay hữu ích, xin hãy đăng ký và bấm thích.",
+     "facts": []
+    },
+    {
+     "id": "s12-07",
+     "text": "오늘도 끝까지 함께해 주셔서 고맙습니다.",
+     "vi": "Cảm ơn quý vị đã theo dõi đến cuối.",
+     "facts": []
+    },
+    {
+     "id": "s12-08",
+     "text": "다음 이야기에서 또 뵙겠습니다.",
+     "vi": "Hẹn gặp lại ở câu chuyện sau.",
+     "facts": []
+    }
+   ]
+  }
+ ],
+ "ab_question": {
+  "q": "연말 모임 소주, 여러분은 어떻게 하세요?",
+  "a": "모임 자리면 값은 따지지 않고 시킨다",
+  "b": "술값 싼 집을 골라서 간다"
+ }
+}

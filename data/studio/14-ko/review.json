@@ -1,0 +1,284 @@
+{
+ "round": 2,
+ "scores": {
+  "hook": 8,
+  "structure": 8,
+  "accuracy": 8,
+  "fairness": 8,
+  "language": 8,
+  "packaging": 8,
+  "policy": 9
+ },
+ "verdict": "pass",
+ "checked_sources": [
+  "f01",
+  "f02",
+  "f03",
+  "f04",
+  "f05",
+  "f06",
+  "f07",
+  "f08",
+  "f09",
+  "f10",
+  "f11",
+  "f12",
+  "f13",
+  "f14",
+  "f15",
+  "f16",
+  "f17",
+  "f18",
+  "f19",
+  "f20",
+  "f21",
+  "f22",
+  "f24",
+  "f25",
+  "f26",
+  "f27",
+  "f29",
+  "f30",
+  "f31",
+  "f32",
+  "f33",
+  "f34",
+  "f35",
+  "f36",
+  "f37",
+  "f38",
+  "f39",
+  "f40",
+  "f41",
+  "f42",
+  "f43",
+  "f45",
+  "f56",
+  "f57",
+  "f60"
+ ],
+ "rules": {
+  "Ti1": 1,
+  "Ti2": 1,
+  "Ti3": 1,
+  "Ti4": 1,
+  "Ti5": 1,
+  "Th1": 1,
+  "Th2": 1,
+  "Th3": 1,
+  "Th4": 1,
+  "Th5": 1,
+  "H1": 1,
+  "H2": 1,
+  "H3": 1,
+  "H4": 1,
+  "H5": 1
+ },
+ "evidence": {
+  "hook": "H 5/5: s01-01 SENSE + 6천 원 (서울 번화가, 안팎); nghịch lý xong ở s01-05 (~114 ký tự, 2 số); câu hỏi s01-06; lời người xem s01-07; EASY-ANSWER s01-09, HALF-RIGHT s01-10; ký ức s01-11 (식당 2천 원, đúng f25); PROMISE s01-13..15 ba ý, dự thảo 2027 nói là '깎겠다는', kết bằng phép tính trên hoá đơn của người xem (H5).",
+  "structure": "Độ dài 5,116 ký tự = 15.7 phút (trong 15.5-19.5 của rubric; ghi chú đợt chấp nhận 15.5-16 thay cho thêm số). Context 13, point 22/22/23, fair 14 dòng; nhân vật quay lại cả 3 point; ≈58 số đọc ra. Vị trí fair ~71% và tips ~81-88% (ending 88-97%): sớm hơn bảng tỷ lệ 4-7 điểm vì ending dài 18 dòng toàn cảnh khép vòng (셀프 냉장고, người 'không gọi soju' tự lấy chai) — đúng điều ghi chú khuyến khích dùng thời gian dôi ra; fair 71% vẫn sát '~75%'. Không cần sửa. Một thuật ngữ chính 받침 소주 (6 lần); '자릿값' chỉ còn là lời thường trong tips.",
+  "accuracy": "Đã đối chiếu lại mọi dòng mới/sửa với nguồn đã mở ở vòng 1: s02-12 (f07 + taxtimes 2025-12-02: 23.2% áp dụng 2026; f08), s07-11..13 (f21 11/2023, f22, f58 51원), s07-16 (f51/f26: 529/1,115 ≈ 47%, có '추산'), s07-18 (f30 Q3 2026, công bố mùa thu), s075-10/11 (nate f39), s06-18 (f36 3-4배), s08-13/14 (f53, f57). Không còn lỗi gán nguồn hay nhân quả; 4 warn nhỏ về nhãn/làm tròn/từ ngữ còn mở.",
+  "fairness": "Fair 14 dòng: 9 tháng giá quán giảm (f43/f60), 유권해석 (f41), quán 1,800/1,500 won, 폭리 + khảo sát, rồi nói thẳng phần lớn chênh lệch ở menu nhưng gồm chi phí quán (s08-13/14). Phản bác của hãng (f22, f10) nằm ngay trong point 3; 51원 thực giảm nói rõ; không quy tội chủ quán.",
+  "language": "Tự nhiên, câu ngắn, phương ngữ Busan nhẹ ('이모, … 없어예'), cảnh giác quan mới (주판알, 지폐 냄새, 팔토시). TTS đúng ở mọi dòng có số.",
+  "packaging": "Ti 5/5, Th 5/5 (theo brief ảnh). Quote tiêu đề giờ được thân bài giữ (s03-25, s11-08). Story đã đổi sang 배미숙 (가상 인물), số khớp facts; disclaimer nói rõ 6천 원 là giá báo chí và 2027 là dự thảo. arrow_at chấp nhận đặt sau khi chọn ảnh (quy tắc pipeline).",
+  "policy": "Nhân vật công bố 가상 (s03-03, story); không nêu tên người thật riêng tư; 하이트진로 chỉ được nói qua số liệu báo chí và có lời giải thích của công ty, s07-20 có rào '분석이 나옵니다'; không khuyến khích uống (s10-11, disclaimer '음주를 권하지 않습니다')."
+ },
+ "issues": [
+  {
+   "severity": "error",
+   "line": "s05-20",
+   "problem": "Gán sai nguồn: theo mdmorenews (f25), nhận định 'giá quán lên 6천 원 không phải do hãng tăng giá xuất xưởng' là 판단 của phía 업계 (hãng rượu), không phải phân tích độc lập của bài báo. Câu hiện tại biến lời tự bào chữa của nhà sản xuất thành kết luận khách quan.",
+   "fix": "Đổi thành: \"소주 업계는 이걸 출고가 탓이 아니라고 말합니다.\" (hoặc bỏ dòng; s05-18/19 đã đủ ý).",
+   "status": "resolved",
+   "resolution": "Đã bỏ câu gán nhận định của 업계 cho bài báo."
+  },
+  {
+   "severity": "error",
+   "line": "s08-15",
+   "problem": "Kết luận trái dữ kiện: '길목마다 조금씩 얹힌 결과' — theo f01/f13/f14/f53, từ 출고가 1,115 tới 들여오는 값 1,300-1,900 chỉ vài trăm won, còn từ 들여오는 값 tới 6천 원 là ~4,100 won; phần lớn khoảng cách nằm ở giá quán (controversy 'đồ uống gánh lãi của quán' trong facts.json cũng nói vậy). Câu này làm mờ đúng cơ chế mà video dựng thuật ngữ 받침 소주.",
+   "fix": "Đổi thành: \"가장 큰 몫은 식당 메뉴판에서 붙습니다. 다만 그 안엔 가게 살림이 함께 들어 있죠.\" (một ý, không số).",
+   "status": "resolved",
+   "resolution": "Thay bằng s08-13/14: '가장 큰 몫은 식당 메뉴판에서 붙는 게 맞습니다' + chi phí quán (f53, f57)."
+  },
+  {
+   "severity": "error",
+   "line": "s075-11",
+   "problem": "Suy diễn động cơ không có nguồn: nguồn (nate/한국경제TV, f39) nói giới hạn bán ở 동네 슈퍼 là vì 골목상권 활성화; việc '되팔이족' chỉ là phóng viên nêu khả năng, và bài nói chính việc cấm bán ở quán khiến bán lại cho quán khó xảy ra. Câu 'đã lo có người mua rẻ bán lại nên mới…' đảo quan hệ nhân quả (vi phạm sổ nhân quả).",
+   "fix": "Gộp s075-10/11: \"식당에 되팔면 다섯 배는 남는다는 계산도 나왔지만, 이 소주는 처음부터 식당에선 팔 수 없게 돼 있습니다.\"",
+   "status": "resolved",
+   "resolution": "s075-10/11 giờ nói: tính ra bán lại có lãi, nhưng loại soju này vốn không được bán ở quán — đúng nguồn."
+  },
+  {
+   "severity": "error",
+   "line": "s075-02",
+   "problem": "Đổi thước đo: f33/f34 là 출고량 (lượng rượu xuất xưởng), không phải số người uống. 'Người uống soju đang giảm' không có fact nào nói.",
+   "fix": "Đổi thành: \"소주가 오히려 덜 팔리고 있어요.\"",
+   "status": "resolved",
+   "resolution": "Đã đổi thành '소주가 오히려 덜 팔리고 있어요'."
+  },
+  {
+   "severity": "error",
+   "line": "s03-04",
+   "problem": "Vi phạm ghi chú đợt (mục 6): nhân vật 박영철, 67, cựu tài xế xe buýt nội thành trùng nghề và mẫu tên '○영철/○병철' với 10-ko (한병철, 68, 시내버스 기사). Ghi chú cấm dùng lại nghề 버스 기사 và ưu tiên nhân vật nữ.",
+   "fix": "Đổi nhân vật (giới, nghề, tên) trong toàn bộ s03, s05-21..24, s06-14..17, s07-23/24, s075-14, s11, story và look; ví dụ: 부산 자갈치 시장에서 30년 건어물 가게를 한 정순자 씨 (66), 시장 상인회 송년회 총무 — giữ nguyên cảnh 포장마차/꼼장어, câu hỏi 'chờ sang năm có rẻ hơn không' và kết ở quán 셀프 냉장고.",
+   "status": "resolved",
+   "resolution": "Nhân vật mới 배미숙, 65, nữ, 부산 영도, kế toán (경리) xưởng giày — không trùng nghề/tên/giới với 09-16; story và look đã đổi theo; _notes mục 6 đã cập nhật."
+  },
+  {
+   "severity": "warn",
+   "line": "structure",
+   "problem": "Ngân sách số: ~71 số được đọc ra (writer báo 57 chữ số + ~14 số bằng chữ) vượt 50-60 của ghi chú đợt. s05 có >8 số mới (2022, 85원, 1,000원, 100원, 백분의 일, 10년, 200원, 오천/육천/오천구백), s06 cũng >8 (열에 일곱, 2022, 열한 원, 아홉 원, 100곳, 14달러, 4달러, 서너 배, 세 배). Nhiều dòng mang 2 số: s02-14, s05-07, s05-18, s06-05, s06-21, s10-03, s10-15.",
+   "fix": "Cắt khối LA s06-19..22 còn một dòng không số (\"미국 한인타운 식당들도 들여온 값의 서너 배를 받습니다\") và đưa 13.94달러/4달러 lên card; bỏ s05-18 (ý đã có ở s08-14) hoặc chuyển 10년/200원 lên card; s02-14 bỏ '강남 8천 원' sang card; s06-05/06 chỉ giữ một mốc (\"백 원어치 팔면 아홉 원도 안 남습니다\"). Mục tiêu ≤60 số, mỗi point ≤8.",
+   "status": "resolved",
+   "resolution": "Còn 42 số viết bằng chữ số + ~16 số đọc bằng chữ ≈ 58 (trong ngân sách 50-60); khối LA còn 1 dòng không số; s02 còn 13 dòng."
+  },
+  {
+   "severity": "warn",
+   "line": "s01-13",
+   "problem": "Đợt cắt thuế 2027 mới là 행정예고 (nhận ý kiến tới 27/12, f08), nhưng hook nói '다음 달 또 깎일 세금' như đã chắc chắn. s02-19/20 nói đúng là dự thảo; s01-13 và s10-09 thì không.",
+   "fix": "s01-13: \"다음 달 또 깎겠다는 세금이 왜 식탁까지 못 오는지,\"; s10-09: \"셋, 다음 달 예고된 세금 인하를 기다리며 모임을 미루지 마세요.\"",
+   "status": "resolved",
+   "resolution": "s01-14 '다음 달 또 깎겠다는 세금', s10-09 '다음 달 예고된 세금 인하'."
+  },
+  {
+   "severity": "warn",
+   "line": "s05-01",
+   "problem": "Khẳng định tuyệt đối '천 원 단위로만 움직입니다' trái với chính các fact trong bài (quán bán 1,800 won f15, 1,500 won f16) và với f56 (nói về '500원 단위'). Đây là cơ chế chính nên phải đúng mức.",
+   "fix": "\"첫째, 식당 소줏값은 메뉴판에서 대개 천 원 단위로 움직입니다.\"",
+   "status": "resolved",
+   "resolution": "Đã thêm '대개'."
+  },
+  {
+   "severity": "warn",
+   "line": "s05-15",
+   "problem": "Một 주류 업계 관계자 ẩn danh (f56) bị nói thành '업계에서도' (ghi chú: một người/một bài ≠ 업계). Ngoài ra quote gốc nói '500원 단위로 내리는 곳은 없을 것'.",
+   "fix": "\"한 업계 관계자도, 출고가 몇십 원 내렸다고 값을 내릴 집은 없을 거라고 했습니다.\"",
+   "status": "resolved",
+   "resolution": "Đã bỏ dòng."
+  },
+  {
+   "severity": "warn",
+   "line": "s06-05",
+   "problem": "11.6% đọc thành '열한 원 남짓' lệch 5.5% (>5% cho phép); 남짓 phải là 'hơi hơn' một mốc gần.",
+   "fix": "\"2022년엔 백 원어치 팔면 열두 원 가까이 남았는데,\" (11.6/12 lệch 3%).",
+   "status": "resolved",
+   "resolution": "'열두 원 가까이'."
+  },
+  {
+   "severity": "warn",
+   "line": "s06-08",
+   "problem": "f57: hai câu '언감생심' và '주류 매출 비율' được etoday gán cho '업주들' chung, không nêu nơi; script nói '강남의 한 업주'.",
+   "fix": "\"식당 주인들은 이렇게도 말합니다.\"",
+   "status": "resolved",
+   "resolution": "'식당 주인들은 이렇게도 말합니다'."
+  },
+  {
+   "severity": "warn",
+   "line": "s05-08",
+   "problem": "f20 nói '1000원 이상' (gồm đúng 1,000), script nói '1,000원 넘게' (hơn 1,000) — đổi nghĩa; phần lớn quán tăng đúng một bậc 1,000 won.",
+   "fix": "\"그러자 많은 식당이 소줏값을 천 원씩, 혹은 그 이상 올렸어요.\" (tts tương ứng).",
+   "status": "resolved",
+   "resolution": "s05-07 '천 원씩, 혹은 그 이상'."
+  },
+  {
+   "severity": "warn",
+   "line": "s07-08",
+   "problem": "'도매값을 모은 공식 자료가 없어서' không có trong quote nào (chỉ là note của researcher); f14 lại có bảng 납품가 của một nền tảng.",
+   "fix": "\"다만 이 말을 숫자로 확인해 준 자료는 아직 찾기 어렵습니다.\"",
+   "status": "resolved",
+   "resolution": "s07-09 '이 말을 숫자로 확인해 준 자료는 아직 찾기 어렵습니다'."
+  },
+  {
+   "severity": "warn",
+   "line": "s01-11",
+   "problem": "f25 nói 'giá soju ở 식당 từng ~2,000 won', script đổi thành 포장마차 (khác tầng/nơi bán).",
+   "fix": "\"식당 소주가 2천 원 하던 시절, 기억하시죠?\" (cảnh 포장마차 giữ ở s03-06).",
+   "status": "resolved",
+   "resolution": "'식당 소주가 2천 원 하던 시절'."
+  },
+  {
+   "severity": "warn",
+   "line": "s05-06",
+   "problem": "Dùng công thức TERM-COIN lần hai ('오늘은 이걸 … 이라고 해 두죠') cho '천 원 눈금', cộng với '자릿값' ở hook/twist/tips: ba thuật ngữ cạnh tranh với '받침 소주' (rubric: coin ONE term). Hook PROMISE (s01-14) hứa '자릿값' chứ không phải thuật ngữ chính.",
+   "fix": "s05-06 → \"메뉴판엔 천 원짜리 눈금이 그어져 있는 셈이죠.\" (không đặt tên); s01-14 → \"…댁의 계산서로 한 병에 얹힌 '받침' 몫을 셈하는 법까지…\"; giữ '자릿값' chỉ như lời thường trong tips.",
+   "status": "resolved",
+   "resolution": "Bỏ công thức đặt tên thứ hai; PROMISE s01-15 dùng '받침' 몫."
+  },
+  {
+   "severity": "warn",
+   "line": "s04-12",
+   "problem": "Cặp so sánh khác vùng: giá menu 6천 원 là Seoul (f12), giá nhập 1,900 là ước tính một người ở Gwangju (f13); ở Gwangju giá menu dao động 1,800-7,000.",
+   "fix": "\"6천 원 받는 집이라면, 한 병에 4,100원이 남습니다.\" và ghi trên card: 'Seoul 6.000 (báo chí 12/2026) − Gwangju 1.900 (ước tính 10/2026)'.",
+   "status": "resolved",
+   "resolution": "s04-11 '6천 원 받는 집이라면'."
+  },
+  {
+   "severity": "warn",
+   "line": "s07-01",
+   "problem": "Hàng 14 trong ghi chú đợt: 'thuế chỉ 1 câu'; script dành cho thuế s02-01..05, s02-17..20 và gần nửa point 3. Facts.json (angle_note: hãng giữ phần thuế giảm) cho lý do giữ point 3, nhưng chưa ghi lại lý do lệch bảng.",
+   "fix": "Rút s02-17..20 còn 2 dòng (đợt 2026 giữ giá + dự thảo 2027 47원, nói 'dự thảo'), giữ point 3 nhưng thêm vào _notes một dòng lý do (facts cho thấy hãng giữ phần thuế giảm là cơ chế thứ ba).",
+   "status": "resolved",
+   "resolution": "Bài giảng thuế ở s02 rút từ 20 xuống 13 dòng; point 3 giữ vì facts cho thấy hãng giữ phần thuế giảm (newsspace: '세금 감소분은 회사 몫으로 남는다')."
+  },
+  {
+   "severity": "warn",
+   "line": "s07-11",
+   "problem": "Ghi chú: lời phản bác của công ty đặt ngay trong point nhắc tới họ. Lý do hãng đưa ra cho lần tăng 81원 (주정 +10%, 병 +20%, f22) nằm ở fair s08-12, xa point.",
+   "fix": "Sau s07-11 thêm: \"회사는 주정과 병값이 올랐다고 설명했고요.\" và bỏ s08-12 (fair còn 14 dòng).",
+   "status": "resolved",
+   "resolution": "Lời giải thích của hãng (s07-12, f22) đã vào ngay trong point 3."
+  },
+  {
+   "severity": "warn",
+   "line": "title",
+   "problem": "Quote tiêu đề '식당 소주는 이제 안 시켜요' không được thân bài giữ: không nhân vật/người xem nào nói ngừng gọi soju ở quán; nhân vật vẫn gọi ở quán 셀프.",
+   "fix": "Cho câu đó vào thân bài, ví dụ s03-23: \"단톡방엔 '기다리자', '그냥 하자', '난 식당 소주는 이제 안 시킨다' 말이 엇갈렸어요.\" — hoặc đổi title sang ứng viên 2 nếu giữ nguyên thân bài.",
+   "status": "resolved",
+   "resolution": "s03-25 có câu '식당 소주는 이제 안 시켜요' và s11-08 khép lại nó."
+  },
+  {
+   "severity": "warn",
+   "line": "thumbnail",
+   "problem": "Style photo nhưng thiếu arrow_at (packaging.md yêu cầu toạ độ mũi tên chỉ vào chai).",
+   "fix": "Thêm \"arrow_at\": [0.62, 0.70] (chỉnh theo ảnh thật khi footage agent chọn ảnh).",
+   "status": "resolved",
+   "resolution": "Chấp nhận theo quy tắc pipeline: arrow_at đặt sau khi chọn ảnh."
+  },
+  {
+   "severity": "warn",
+   "line": "s08-05",
+   "problem": "'꽤 오래 버틴 겁니다' — giảm giá mà 'cầm cự' nghe ngược nghĩa; nguồn f60 nói đợt khuyến mãi 'kéo dài khá lâu'.",
+   "fix": "\"손님을 끌려고 술값을 깎아 준 행사가 꽤 길게 이어진 겁니다.\"",
+   "status": "resolved",
+   "resolution": "'행사가 꽤 길게 이어진 겁니다'."
+  },
+  {
+   "severity": "warn",
+   "line": "s02-09",
+   "status": "open",
+   "problem": "Sau khi cắt, nhãn 'giá báo chí' chỉ còn gắn với '강남 8천 원'; con số chính 6천 원 chỉ xuất hiện ở hook (có 서울 번화가 + 안팎) mà lời đọc không nói đó là giá báo chí khảo sát (disclaimer có nói).",
+   "fix": "\"이번 달 기사로 보면 서울 큰 상권은 6천 원 안팎, 강남 일부는 그보다 더 받습니다.\" (6천 là số nhắc lại, 8천 lên card)."
+  },
+  {
+   "severity": "warn",
+   "line": "s02-10",
+   "status": "open",
+   "problem": "f37 nói mart bán 1,300-1,400 won; '1,400원이 채 안 됐고요' loại mất mức 1,400, trong khi tip s10-14/s11-16 lại trừ đúng 1,400 làm 'giá mart'.",
+   "fix": "\"올봄 대형마트에선 한 병에 1,400원 안팎이었고요.\""
+  },
+  {
+   "severity": "warn",
+   "line": "s08-12",
+   "status": "open",
+   "problem": "Số cũ (2012→2022, f24) không có mốc thời gian, và '-으니까요' nối nó như lý do của câu trả lời khảo sát s08-11 — nguồn khảo sát không nói lý do đó.",
+   "fix": "\"공장 출고가가 지난 십여 년 동안 200원가량 오르는 데 그쳤으니, 그런 말이 나올 만도 하죠.\""
+  },
+  {
+   "severity": "warn",
+   "line": "s07-11",
+   "status": "open",
+   "problem": "'출고가를 먼저 한 번 올려 두었습니다' ngụ ý tính toán trước; nguồn (아주경제 f21) chỉ ghi việc tăng 81원 hai tháng trước.",
+   "fix": "\"세금이 깎이기 두 달 전, 하이트진로는 출고가를 한 번 올렸습니다.\""
+  }
+ ]
+}

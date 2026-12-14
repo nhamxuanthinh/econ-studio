@@ -1,0 +1,260 @@
+{
+ "round": 2,
+ "scores": {
+  "hook": 9,
+  "structure": 9,
+  "accuracy": 9,
+  "fairness": 8,
+  "language": 9,
+  "packaging": 8,
+  "policy": 9
+ },
+ "verdict": "pass",
+ "checked_sources": [
+  "f01",
+  "f05",
+  "f08",
+  "f09",
+  "f10",
+  "f11",
+  "f12",
+  "f17",
+  "f18",
+  "f19",
+  "f20",
+  "f21",
+  "f22",
+  "f23",
+  "f24",
+  "f28",
+  "f29",
+  "f31",
+  "f33",
+  "f34",
+  "f35",
+  "f39",
+  "f40",
+  "f41",
+  "f42",
+  "f45",
+  "f46",
+  "f47",
+  "f48",
+  "f50",
+  "f51",
+  "f52",
+  "f53",
+  "f54",
+  "f59",
+  "f60",
+  "f62",
+  "f63",
+  "f64",
+  "f65",
+  "f66",
+  "f67",
+  "f75",
+  "f78",
+  "f80",
+  "f81",
+  "f82",
+  "f83",
+  "f84",
+  "f85"
+ ],
+ "rules": {
+  "Ti1": 1,
+  "Ti2": 1,
+  "Ti3": 1,
+  "Ti4": 1,
+  "Ti5": 1,
+  "Th1": 1,
+  "Th2": 1,
+  "Th3": 1,
+  "Th4": 1,
+  "Th5": 1,
+  "H1": 1,
+  "H2": 1,
+  "H3": 1,
+  "H4": 1,
+  "H5": 1
+ },
+ "evidence": {
+  "hook": "H1 s01-01 바스락 + 1,000원; H2 nghịch lý xong s01-06 (~151 ký tự), chỉ 2 con số trong 160 ký tự đầu (1,000원, 41개); H3 s01-06; H4 냄비 뚜껑 s01-13 (~300 ký tự ≈ 0:55); H5 s01-16 (~372 ≈ 1:09). HALF-RIGHT viết lại (s01-11/12) vẫn giữ nhịp.",
+  "structure": "Context 17, character 26, mỗi point 25 dòng có nhân vật quay lại, mọi point có bridge (s05-25, s06-25, s08-25); fair ~72% (3729/5184), 15 dòng; ~5184 ký tự ≈ 16 phút (trong 15.5-19.5; notes cho phép 15.5-16). Ending quay về 냄비 뚜껑, không liệt kê lại nguyên nhân.",
+  "accuracy": "Round 2: các dòng mới/sửa của writer và story editor đều đối chiếu lại: s02-07 (f10), s05-14/15 (f39, f31), s05-17/18 (f33), s07-04..06 (f46), s07-09 (f48 47%), s09-06/07 (f83-f85, quote khớp trang lưu), s10-02 (f34), s11-06 (f67). Không còn sai lệch số, thước đo hay người nói.",
+  "fairness": "Lời của hãng xay bột (xin lỗi, hứa không tái phạm) và giai đoạn pháp lý (đã 고발, chờ 검찰) đã có; câu hỏi 수출 được trả lời; f77 bỏ. Phản bác của Samyang/Nongshim nằm trong point 2.",
+  "language": "해요체 tự nhiên, '그런데' 3, 'A가 아니라/아닌 B' 1, tts đúng; một dòng 46 ký tự (s05-03).",
+  "packaging": "Ti 5/5, Th 5/5 (tag hỏi về món của người xem). Title giữ lời hứa (thân bài giải thích vì sao 1,000원 giữ nguyên; A/B mời đổi sang món đã giảm). arrow_at đặt sau khi chọn ảnh theo quy tắc pipeline.",
+  "policy": "Nhân vật công bố là 가상 (s03-03); không lời khuyên y tế/tài chính; 담합 nói theo kết luận của 공정위 ('짰다고 보고'); Tổng thống là nhân vật công chúng, trích đúng nguồn."
+ },
+ "issues": [
+  {
+   "severity": "error",
+   "line": "s07-04",
+   "problem": "Nguồn f46: '참가격에 공시된 전국 판매점 평균 기준 신라면 1묶음(5개입) 가격 … 1개당 환산 약 914원' — đây là giá niêm yết của lốc 5 gói chia cho 5, không phải 'giá thực bán ở mọi cửa hàng, gộp cả lốc'.",
+   "fix": "Đổi thành: \"전국 가게의 다섯 개 묶음값을 평균 내서 한 봉지로 나눠 보면요,\"",
+   "status": "resolved",
+   "resolution": "s07-04 nay: 다섯 개 묶음값을 평균 내서 한 봉지로 — đúng f46."
+  },
+  {
+   "severity": "error",
+   "line": "s07-06",
+   "problem": "Câu nhân quả sai cơ chế: 914원 rẻ hơn vì đó CHỈ là giá lốc 5 gói, không phải vì 'gộp thêm' lốc vào giá lẻ.",
+   "fix": "Đổi thành: \"동네 가게 낱개 가격표보다 싼 건, 다섯 개 묶음값이라서예요.\"",
+   "status": "resolved",
+   "resolution": "s07-06 nay: 다섯 개 묶음값이라서예요 — đúng cơ chế."
+  },
+  {
+   "severity": "error",
+   "line": "s05-18",
+   "problem": "Sai người nói: mt.co.kr 20/4/2026 ghi câu '환율이 10원만 올라도 … 수억 원의 손해' là của một 유통기업 관계자 (một công ty phân phối), không phải '식품업계'. Một công ty ≠ cả ngành (notes §3).",
+   "fix": "Đổi thành: \"환율이 10원만 올라도 수억 원 손해라는 유통 회사도 있습니다.\" (tts: 십 원) hoặc bỏ dòng; s10-03 bỏ f35 khỏi facts.",
+   "status": "resolved",
+   "resolution": "Câu 10원/수억 원 đã bỏ; s10-03 không còn f35."
+  },
+  {
+   "severity": "error",
+   "line": "s09-05",
+   "problem": "Phần 담합 thiếu lời của phía bị nói tới và giai đoạn pháp lý (notes §3 coi là error). Có nguồn: mt.co.kr 20/5/2026 (https://www.mt.co.kr/article/2026052013551040436) — CJ제일제당 '국민 여러분께 심려를 끼쳐드린 점에 대해 깊이 사과', 삼양사 '미흡한 부분이 있었다는 점을 무겁게 받아들이고'; ZDNet f52/f53: 1/2026 đã 고발 7 pháp nhân và 14 nhân viên theo yêu cầu 검찰. Writer ghi 'không có phản bác' — đúng là không có phản bác, nhưng có phản hồi.",
+   "fix": "Thêm fact f83 (quote CJ/삼양사 ở trên) và sau s09-05 thêm 2 dòng: \"밀가루 회사들은 고개 숙여 사과하고, 다시는 없게 하겠다고 했어요.\" / \"검찰 쪽 판단은 아직 남아 있습니다.\" (không dùng từ tòa án); giữ fair ≤ 15 dòng bằng cách gộp s09-09/s09-10 thành một dòng.",
+   "status": "resolved",
+   "resolution": "Đã thêm s09-06 (f83/f84, quote khớp trang đã lưu b02ce1c4be6d3db9.txt) và s09-07 (f85, đã 고발, không dùng từ tòa án). Fair 15 dòng."
+  },
+  {
+   "severity": "warn",
+   "line": "s06-12",
+   "problem": "f81/f82 (writer flag): 6,2%/4,7% là biên lãi kinh doanh TOÀN CÔNG TY Nongshim (hợp nhất: snack, nước, nước ngoài), tính trên giá xuất xưởng. Cả video đã gắn '천 원' = một gói 신라면 nên người nghe dễ hiểu thành 'mỗi gói 신라면 lãi 62원'.",
+   "fix": "Đổi thành: \"과자, 해외 장사까지 다 합쳐, 농심이 천 원어치 팔면 남긴 돈을 보면요,\" và thêm nhãn card 'nhập kết toàn công ty, 영업이익률'.",
+   "status": "resolved",
+   "resolution": "Nay nói rõ 과자, 해외 장사까지 다 합쳐."
+  },
+  {
+   "severity": "warn",
+   "line": "s06-11",
+   "problem": "'회사들은 … 톡톡히 겪었습니다' khái quát từ số liệu một công ty (Nongshim, f40).",
+   "fix": "Đổi thành: \"농심은 2023년에 값을 내렸다가 그걸 톡톡히 겪었습니다.\"",
+   "status": "resolved",
+   "resolution": "Nay là câu hỏi dẫn, không còn khái quát 회사들."
+  },
+  {
+   "severity": "warn",
+   "line": "s06-09",
+   "problem": "f42 là ước tính của một nhà phân tích Yuanta, không phải 'cả 증권가'. Tương tự s08-02 '업계 사람들' chỉ là một 업계 관계자 (f29).",
+   "fix": "s06-09: \"한 증권사 연구원은 신라면이 농심 국내 라면 매출의 열에 넷쯤이라고 봅니다.\"; s08-02: \"업계의 한 사람은 솔직하게 말합니다.\"",
+   "status": "resolved",
+   "resolution": "한 증권사 연구원; s08-02 업계의 한 사람."
+  },
+  {
+   "severity": "warn",
+   "line": "s09-13",
+   "problem": "Nêu câu hỏi '수출로 버는데 왜 안 내리나' nhưng không trả lời ngay; người nghe bị bỏ lửng với hàm ý tiêu cực.",
+   "fix": "Tách: \"수출로 버는데 왜 안 내리나 하시는 분도 있죠. 불닭 사정과 일본 값은 앞에서 본 그대로입니다.\" rồi một dòng 분식집 + s09-14.",
+   "status": "resolved",
+   "resolution": "Câu 수출 nay có trả lời (s09-12/13)."
+  },
+  {
+   "severity": "warn",
+   "line": "s09-10",
+   "problem": "f77 là bài diễn đàn confidence low (ghi chú: do AI viết) — yếu làm chứng cứ dư luận; đã có f75/f78 từ báo.",
+   "fix": "Bỏ s09-10 (cũng nhường chỗ cho 2 dòng phản hồi ở s09-05).",
+   "status": "resolved",
+   "resolution": "f77 đã bỏ; s09-10/11 dựa trên f78."
+  },
+  {
+   "severity": "warn",
+   "line": "s11-06",
+   "problem": "Gắn f66 (2023: 1,000/800/740원 → chênh tới 260원) nhưng lời nói '몇십 원씩'; số liệu 2023 không có mốc thời gian.",
+   "fix": "Đổi facts sang f67 (1,000−914 = 86원, 2026) và giữ '몇십 원씩', hoặc nói \"재작년 조사로는 백 원 넘게 차이 나기도 했어요\" với f66.",
+   "status": "resolved",
+   "resolution": "Nay dùng f67 (86원)."
+  },
+  {
+   "severity": "warn",
+   "line": "s10-09",
+   "problem": "'한 해 치를 모으면 작은 돈이 아닙니다' phóng đại: theo f72, 50원 × 79 gói ≈ 4천 원/năm.",
+   "fix": "Đổi thành: \"한 봉지 50원이면 한 해 4천 원쯤, 라면 네 봉지 값이에요.\" (facts f72; tts 오십 원, 사천 원).",
+   "status": "resolved",
+   "resolution": "Nay: 그만큼 자주 내는 돈이에요 — không phóng đại."
+  },
+  {
+   "severity": "warn",
+   "line": "s10-07",
+   "problem": "Số 79,2 gói là năm 2024 (WINA) nhưng nói thì hiện tại không mốc thời gian (notes §2: số cũ > 6 tháng phải nói mốc).",
+   "fix": "Đổi thành: \"재작년 기준, 우리나라 사람은 한 해에 라면을 79개쯤 먹었습니다.\"",
+   "status": "resolved",
+   "resolution": "Nay có 재작년 기준."
+  },
+  {
+   "severity": "warn",
+   "line": "s02-19",
+   "problem": "'신라면 봉지만 비켜 간' nói quá: 4/2026 진라면, 불닭 cũng bị loại; 8/2026 toàn bộ 봉지라면 Nongshim được giữ giá.",
+   "fix": "Đổi thành: \"내릴 때도, 오를 때도 신라면 봉지는 두 번 다 비켜 간 셈이죠.\"",
+   "status": "resolved",
+   "resolution": "Dòng đã bỏ."
+  },
+  {
+   "severity": "warn",
+   "line": "s05-14",
+   "problem": "'기름값' với người 60+ dễ nghe thành giá xăng; nguồn f39 là '팜유 등 국제 유지 가격'.",
+   "fix": "Đổi thành: \"정부는 팜유 같은 기름값이 꼭대기 때보다 열에 셋 넘게 싸다고 봅니다.\"",
+   "status": "resolved",
+   "resolution": "Nay: 팜유 같은 기름값; s05-15 khớp f31 (876→962→1059$)."
+  },
+  {
+   "severity": "warn",
+   "line": "s01-04",
+   "problem": "Notes §2: 160 ký tự đầu chỉ 2 con số; hook có 1,000원, '네 곳', 41개.",
+   "fix": "Đổi thành: \"실제로 라면 회사들이 41개 제품 값을 내렸습니다.\" ('네 곳' để trên card).",
+   "status": "resolved",
+   "resolution": "Nay: 라면 회사들이 41개."
+  },
+  {
+   "severity": "warn",
+   "line": "s06-25",
+   "problem": "Point 2 kết thúc không có BRIDGE sang phần tiếp theo (rubric structure).",
+   "fix": "Thêm sau s06-25: \"그런데 값을 안 내린 라면, 정말 비싸기만 한 걸까요?\" (vẫn ≤ 6 lần '그런데'), giữ point ≤ 25 dòng bằng cách gộp s06-24/25.",
+   "status": "resolved",
+   "resolution": "Có bridge mới s06-25."
+  },
+  {
+   "severity": "warn",
+   "line": "s12-12",
+   "problem": "Notes §4: kết không liệt kê lại nguyên nhân; s12-10..12 nhắc lại nguyên nhân 1 và 2 thành ba câu.",
+   "fix": "Bỏ s12-12; giữ s12-10/11 làm câu nói lại trong bữa cơm.",
+   "status": "resolved",
+   "resolution": "Ending còn 2 câu của ông (s12-11/12), không liệt kê nguyên nhân thứ hai."
+  },
+  {
+   "severity": "warn",
+   "line": "structure",
+   "problem": "Thuật ngữ '밀가루 한 조각' có 6 âm tiết; script-format yêu cầu 2-5.",
+   "fix": "Có thể giữ cụm đầy đủ khi coin (s04-13) nhưng lặp lại dạng ngắn '한 조각' (3 âm tiết) như đã làm ở s04-14, s09-08; hoặc coin '밀가루 조각' (5 âm tiết).",
+   "status": "resolved",
+   "resolution": "Coin đủ ở s04-11, lặp dạng ngắn 한 조각 (s04-12, s04-16, s09-09) — chấp nhận."
+  },
+  {
+   "severity": "warn",
+   "line": "title",
+   "problem": "Ti1=0: '라면값 내렸다더니 그대로네' là lời phàn nàn về tin tức, không phải phán quyết về món đồ. '신라면만 1,000원' nói quá (진라면, 불닭 cũng không giảm).",
+   "fix": "\"이제 딴 라면 사요\" 신라면은 1,000원 그대로인 진짜 이유 (≤ 40 ký tự, 1 con số).",
+   "status": "resolved",
+   "resolution": "Title mới: \"이제 딴 라면 사요\" 신라면 1,000원 그대로인 진짜 이유 (34 ký tự, Ti1 đạt, bỏ '만')."
+  },
+  {
+   "severity": "warn",
+   "line": "thumbnail",
+   "problem": "Th3=0: tag '밀가루값 내렸다는데?!' không có số tiền/số lượng của món và không hỏi về món của người xem; line2 '1,000원 그대로인 이유' 14 ký tự > 12; style photo nhưng thiếu arrow_at.",
+   "fix": "tag: \"우리 집 신라면도?!\"; line2: \"[1,000원] 그대로\" (≤ 12); thêm \"arrow_at\": [0.5, 0.72] trỏ vào nồi mì.",
+   "status": "resolved",
+   "resolution": "tag 우리 집 신라면도?!, line2 [1,000원] 그대로 (10 ký tự). arrow_at: chấp nhận quy tắc pipeline — đặt sau khi chọn ảnh."
+  },
+  {
+   "severity": "warn",
+   "line": "s05-03",
+   "status": "open",
+   "problem": "Dòng mới của story editor dài 46 ký tự (notes §4: ~40) và gộp hai mệnh đề trước con số.",
+   "fix": "Tách: \"밀가루값이 가장 많이 내린 곳 기준으로 셈하면,\" / \"아까 그 200원 조각에서 줄어드는 돈은요,\" (không chặn pass)."
+  }
+ ]
+}

@@ -1,0 +1,1568 @@
+{
+ "paradox": {
+  "statement": "밀가루값이 내려 라면값도 내렸다는데, 신라면 한 봉지는 1000원 그대로입니다",
+  "confirmed": true,
+  "evidence": [
+   "f01",
+   "f02",
+   "f03",
+   "f04",
+   "f05",
+   "f06"
+  ],
+  "note": "Đề bài gốc ('bột mì giảm mà giá mì gói vẫn y nguyên') chỉ đúng một nửa: tháng 4/2026 bốn hãng ĐÃ giảm giá 41 sản phẩm (tối đa 14,6%), nhưng loại trừ đúng các món bán chạy nhất (신라면, 짜파게티, 진라면, 불닭). Nghịch lý đứng vững ở cấp MỘT món: 신라면 봉지 vẫn 1.000 won (giá lẻ, 소매점 기준) từ 17/3/2025, không vào đợt giảm 4/2026, rồi tháng 8/2026 Nongshim tăng giá mì ly (gồm 신라면컵) nhưng vẫn giữ nguyên 봉지라면. Lưu ý thước đo: 1.000 won là giá bán lẻ khuyến nghị ở cửa hàng tiện lợi; 914 won/gói là giá trung bình bán thực tế toàn quốc theo 참가격 (gói 5 cái 4.572 won, 2/2026). Các % giảm của hãng là giá xuất xưởng (출고가), không phải giá lẻ. Chưa tìm thấy tin nào sau 7/2026 về việc đổi giá 신라면 봉지 - coi là vẫn 1.000 won tới 12/2026 (suy ra, không có nguồn tháng 12)."
+ },
+ "angle_note": "Kể quanh MỘT gói 신라면 trong tủ bếp: chính phủ ép, bột mì giảm, các hãng tuyên bố giảm giá mì - nhưng gói người 60+ mua nhiều nhất lại không giảm. Giải thích 3 lý do (bột mì chỉ ~20% giá vốn còn dầu cọ/tỷ giá/bao bì tăng; 'món đầu đàn' là nơi hãng giữ lợi nhuận - giảm năm 2023 làm biên lãi tụt rồi 2025 tăng lại; giá mì 'lên dễ xuống khó' vì hợp đồng bột mì trả trước và vòng lặp ép giá - hồi giá), rồi chỉ cách mua khôn (mua gói 5, chọn món đã giảm như 안성탕면/삼양라면, săn khuyến mãi, so giá trên 참가격). Người xem được vindicate: 'cảm giác giá chẳng giảm' của họ là đúng.",
+ "topic_fit": {
+  "scores": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "T4": 1,
+   "T5": 1,
+   "T6": 1,
+   "T7": 1
+  },
+  "angle": "Một vật: gói 신라면 1.000 won (봉지라면). Nghịch lý < 25 chữ: '라면값 내렸다는데 신라면은 그대로' (17 chữ). Khung: người mua tỉnh táo - 'bột mì rẻ đi sao mì không rẻ' đúng một nửa; nửa còn lại là các hãng giảm món phụ, giữ món đầu đàn, vì giá vốn khác (dầu cọ, tỷ giá 1.500 won/USD, bao bì) và vì bài học năm 2023. Kết bằng mẹo mua mì rẻ hơn ngay tuần này. Đổi từ khung gốc 'giá mì đứng yên' (sai một phần vì đã có đợt giảm 4/2026) sang khung 'giảm giá trừ đúng món bạn mua'.",
+  "verdict_quote": "이제 신라면 말고 딴 거 사요",
+  "why": "Không có điểm 0. T6=1: kênh chưa có video mì gói; lưu ý 09-ko (bò Hanwoo), 14-ko (soju), 16-ko (đường) cùng kiểu nghịch lý 'giá đầu vào giảm, giá lẻ không giảm' - nên xếp lịch xen kẽ để không lặp khung liên tiếp. Tổng 8/8."
+ },
+ "facts": [
+  {
+   "id": "f01",
+   "claim": "제분업계는 2026년 1분기 밀가루 출고가를 최대 8.2% 내렸다",
+   "claim_vi": "Các hãng xay bột hạ giá xuất xưởng bột mì tối đa 8,2% trong quý 1/2026.",
+   "value": "8.2",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "밀가루 담합 잡자 출고가 최대 8.2% 인하…빵·라면값도 내려갔다",
+    "url": "https://zdnet.co.kr/view/?no=20260521011144",
+    "published": "2026-05-21",
+    "quote": "조사와 심의 과정에서 제분업계는 올해 1분기 밀가루 출고가를 최대 8.2% 인하했다."
+   },
+   "confidence": "high",
+   "note": "giá xuất xưởng (출고가), số liệu của 공정위."
+  },
+  {
+   "id": "f02",
+   "claim": "2026년 2월 CJ제일제당은 소비자용 밀가루를 평균 5.5%, 대한제분은 4.6%, 사조동아원은 5.9% 내렸다",
+   "claim_vi": "Tháng 2/2026 CJ hạ giá bột mì bán lẻ trung bình 5,5%, Daehan 4,6%, Sajo Dongaone 5,9%.",
+   "value": "5.5",
+   "unit": "%",
+   "as_of": "2026-02",
+   "source": {
+    "outlet": "뉴스1 (네이트)",
+    "title": "대통령 지적에 밀가루값 내렸지만…라면·빵값 '요지부동'",
+    "url": "https://news.nate.com/view/20260206n24521",
+    "published": "2026-02-06",
+    "quote": "CJ제일제당은 소비자용 밀가루 가격을 평균 5.5% 내렸고, 대한제분(평균 4.6%)과 사조동아원(5.9%), 삼양사(평균 4~6%)도 동참했다."
+   },
+   "confidence": "high",
+   "note": "bột mì bán lẻ cho người tiêu dùng (B2C), không phải giá bán cho hãng mì."
+  },
+  {
+   "id": "f03",
+   "claim": "농심은 라면과 과자 등 16개 제품 가격을 평균 7% 내렸다",
+   "claim_vi": "Nongshim hạ giá 16 sản phẩm (mì và snack) trung bình 7%, áp dụng từ 1/4/2026.",
+   "value": "7",
+   "unit": "%",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "매일경제 (네이트)",
+    "title": "안성탕면·삼양라면 가격 내려간다…라면·식용유값, 4월부터 인하",
+    "url": "https://m.news.nate.com/view/20260312n29766",
+    "published": "2026-03-12",
+    "quote": "농심은 라면과 과자 등 16개 제품 가격을 평균 7% 내린다고 밝혔다."
+   },
+   "confidence": "high",
+   "note": "giá xuất xưởng; 12 loại mì gói + 4 thương hiệu snack 쫄병."
+  },
+  {
+   "id": "f04",
+   "claim": "신라면과 새우깡은 이번 인하 대상에 포함되지 않았다",
+   "claim_vi": "Shin Ramyun và Saeukkang không nằm trong đợt giảm giá 4/2026.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "매일경제 (네이트)",
+    "title": "안성탕면·삼양라면 가격 내려간다…라면·식용유값, 4월부터 인하",
+    "url": "https://m.news.nate.com/view/20260312n29766",
+    "published": "2026-03-12",
+    "quote": "다만 신라면과 새우깡은 이번 인하 대상에 포함되지 않았다. 농심 측은 이와 관련 “내수 판매 비중이 높은 제품들로 선정했다”며"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f05",
+   "claim": "신라면 한 봉지 값은 소매점 기준 950원에서 1000원으로 올랐다",
+   "claim_vi": "Giá một gói Shin Ramyun (giá lẻ cửa hàng) tăng từ 950 lên 1.000 won từ 17/3/2025.",
+   "value": "1000",
+   "unit": "원",
+   "as_of": "2025-03",
+   "source": {
+    "outlet": "주간경향",
+    "title": "국민간식마저···신라면 50원·새우깡 100원 오른다",
+    "url": "https://weekly.khan.co.kr/article/202503061025001",
+    "published": "2025-03-06",
+    "quote": "이에 따라 신라면 가격은 소매점 기준 950원에서 1000원으로, 새우깡은 1400원에서 1500원으로 각각 오른다."
+   },
+   "confidence": "high",
+   "note": "giá lẻ khuyến nghị (tiệm tạp hóa/cửa hàng tiện lợi); đại siêu thị bán theo gói 5 rẻ hơn."
+  },
+  {
+   "id": "f06",
+   "claim": "농심은 용기면·스낵·음료 43개 브랜드 출고가를 평균 5.8% 올리면서도 신라면을 포함한 봉지라면은 모두 제외했다",
+   "claim_vi": "Từ 1/8/2026 Nongshim tăng giá xuất xưởng 43 thương hiệu (mì ly, snack, nước) trung bình 5,8% nhưng giữ nguyên toàn bộ mì gói, kể cả Shin Ramyun.",
+   "value": "5.8",
+   "unit": "%",
+   "as_of": "2026-08",
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "컵라면 올려도 신라면은 뺐다…식품업계 가격 인상 ‘눈치게임’",
+    "url": "https://zdnet.co.kr/view/?no=20260727163700",
+    "published": "2026-07-27",
+    "quote": "농심은 다음 달 1일부터 용기면과 스낵, 음료 등 43개 브랜드의 출고가격을 평균 5.8% 인상한다. 그러나 신라면을 포함한 봉지라면 전 제품은 이번 가격 조정 대상에서 제외했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f07",
+   "claim": "봉지라면은 농심 전체 라면 매출의 63%를 차지한다",
+   "claim_vi": "Mì gói chiếm 63% doanh thu mì của Nongshim.",
+   "value": "63",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "컵라면 올려도 신라면은 뺐다…식품업계 가격 인상 ‘눈치게임’",
+    "url": "https://zdnet.co.kr/view/?no=20260727163700",
+    "published": "2026-07-27",
+    "quote": "봉지라면은 농심 전체 라면 매출의 63%를 차지한다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f08",
+   "claim": "육개장사발면은 소매점 기준 1100원에서 1200원으로 100원 올랐다",
+   "claim_vi": "Mì ly Yukgaejang Sabalmyeon tăng 100 won, từ 1.100 lên 1.200 won (giá lẻ), từ 8/2026.",
+   "value": "1200",
+   "unit": "원",
+   "as_of": "2026-08",
+   "source": {
+    "outlet": "Daum (아시아경제 등)",
+    "title": "신라면컵에 육개장사발면도 가격 오른다",
+    "url": "https://v.daum.net/v/20260724104327407?f=p",
+    "published": "2026-07-24",
+    "quote": "육개장사발면은 소매점 기준 기존 1100원에서 1200원으로 100원 인상되며, 새우깡(90g)은 1500원에서 1600원에 판매될 것으로 예상된다"
+   },
+   "confidence": "high",
+   "note": "giá lẻ dự kiến, thực tế khác nhau theo kênh bán."
+  },
+  {
+   "id": "f09",
+   "claim": "8월 1일부터 신라면컵 등 농심 용기라면 출고가는 평균 6% 올랐다",
+   "claim_vi": "Từ 1/8/2026 giá xuất xưởng mì ly Nongshim (gồm Shin Ramyun ly) tăng trung bình 6%.",
+   "value": "6",
+   "unit": "%",
+   "as_of": "2026-08",
+   "source": {
+    "outlet": "뉴스트리",
+    "title": "신라면컵도 가격 오른다...농심, 8월부터 43개 품목 5.8% 인상",
+    "url": "https://www.newstree.kr/newsView/ntr202607240007",
+    "published": "2026-07-24",
+    "quote": "농심은 오는 8월 1일부터 주요 용기라면의 출고가격을 평균 6%, 스낵은 5.5%, 음료는 7.7% 인상한다고 24일 밝혔다. 가격이 인상되는 제품은 육개장사발면과 신라면컵 등 용기면 18개 품목과"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f10",
+   "claim": "2023년 7월 1일 농심은 신라면 출고가를 4.5%, 새우깡을 6.9% 내렸다",
+   "claim_vi": "Ngày 1/7/2023 Nongshim hạ giá xuất xưởng Shin Ramyun 4,5% và Saeukkang 6,9%.",
+   "value": "4.5",
+   "unit": "%",
+   "as_of": "2023-07",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "정부 압박에 결국 농심·삼양식품 '백기'…라면가격 줄줄이 인하",
+    "url": "https://www.newsis.com/view/NISX20230627_0002354731",
+    "published": "2023-06-27",
+    "quote": "농심은 7월 1일부로 신라면과 새우깡의 출고가를 각각 4.5%, 6.9%내린다고 27일 밝혔다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f11",
+   "claim": "당시 추경호 경제부총리는 '국제 밀 가격이 내렸으니 라면 가격도 내렸으면 좋겠다'고 말했다",
+   "claim_vi": "Khi đó Phó Thủ tướng kinh tế Choo Kyung-ho nói: 'giá lúa mì quốc tế đã giảm, mong giá mì gói cũng giảm'.",
+   "value": "",
+   "unit": "",
+   "as_of": "2023-06",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "정부 압박에 결국 농심·삼양식품 '백기'…라면가격 줄줄이 인하",
+    "url": "https://www.newsis.com/view/NISX20230627_0002354731",
+    "published": "2023-06-27",
+    "quote": "국제 밀 가격이 내렸으니 라면 가격도 내렸으면 좋겠다"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f12",
+   "claim": "2023년 신라면은 소매점 기준 1000원에서 950원으로 내려갔다",
+   "claim_vi": "Năm 2023 giá lẻ Shin Ramyun giảm từ 1.000 xuống 950 won.",
+   "value": "950",
+   "unit": "원",
+   "as_of": "2023-07",
+   "source": {
+    "outlet": "세계일보 (Daum)",
+    "title": "‘정부 으름장’에 라면값 내렸다지만…분식집은 ‘요지부동’ 왜?",
+    "url": "https://v.daum.net/v/20230704115948131",
+    "published": "2023-07-04",
+    "quote": "농심은 대표 제품인 신라면 봉지면의 가격을 4.5% 내려 소매점 기준 신라면은 1000원에서 950원으로 인하됐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f13",
+   "claim": "2023년 라면 '빅4'는 13년 만에 가격을 내렸다",
+   "claim_vi": "Năm 2023 'Big 4' hãng mì giảm giá lần đầu sau 13 năm.",
+   "value": "13",
+   "unit": "년",
+   "as_of": "2023",
+   "source": {
+    "outlet": "세계일보 (Daum)",
+    "title": "‘정부 으름장’에 라면값 내렸다지만…분식집은 ‘요지부동’ 왜?",
+    "url": "https://v.daum.net/v/20230704115948131",
+    "published": "2023-07-04",
+    "quote": "‘정부 압박’ 농심·삼양식품·오뚜기·팔도 라면 ‘빅4’ 13년만에 가격 내려"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f14",
+   "claim": "2023년 밀가루값 인하로 농심이 아낀 돈은 연간 약 80억원, 라면값 인하로 소비자에게 돌아간 혜택은 연간 200억원 이상으로 추산됐다",
+   "claim_vi": "Năm 2023: bột mì rẻ đi giúp Nongshim tiết kiệm ~8 tỷ won/năm, nhưng việc hạ giá mì trả lại người mua hơn 20 tỷ won/năm (ước tính ngành).",
+   "value": "80",
+   "unit": "억원",
+   "as_of": "2023",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "정부 압박에 결국 농심·삼양식품 '백기'…라면가격 줄줄이 인하",
+    "url": "https://www.newsis.com/view/NISX20230627_0002354731",
+    "published": "2023-06-27",
+    "quote": "농심이 얻게 되는 비용 절감액은 연간 약 80억원 수준이다. 이번 가격 인하로 연간 200억원 이상의 혜택이 소비자에게 돌아갈 것으로 업계는 예상하고 있다."
+   },
+   "confidence": "medium",
+   "note": "ước tính ngành (업계 추산)."
+  },
+  {
+   "id": "f15",
+   "claim": "2025년 3월 17일 농심은 17개 브랜드 출고가를 평균 7.2% 올렸고 신라면 출고가는 5.3% 올랐다",
+   "claim_vi": "17/3/2025 Nongshim tăng giá xuất xưởng 17 thương hiệu trung bình 7,2%; Shin Ramyun tăng 5,3%.",
+   "value": "7.2",
+   "unit": "%",
+   "as_of": "2025-03",
+   "source": {
+    "outlet": "아시아경제",
+    "title": "17일부터 17개 브랜드 출고가 평균 7.2% 인상",
+    "url": "https://view.asiae.co.kr/article/2025031710210718855",
+    "published": "2025-03-17",
+    "quote": "17일 업계에 따르면 농심은 이날부터 총 56개 라면과 스낵 브랜드 중 17개 브랜드의 출고가를 평균 7.2% 인상한다. 이번 가격 인상은 2022년 9월 이후 2년 6개월 만이다. 인상되는 품목은 라면 31개 브랜드 중 14개, 스낵 25개 중 3개 브랜드다. 주요 제품의 인상 폭은 출고가격 기준으로 신라면 5.3%"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f16",
+   "claim": "라면업계는 2022년 9월 가격을 올렸다가 2023년 7월 정부 요구로 내렸고, 2025년 인상은 인하 전 가격으로 돌아간 것이었다",
+   "claim_vi": "Các hãng tăng giá 9/2022, giảm 7/2023 theo yêu cầu chính phủ; đợt tăng 2025 chỉ là quay về mức trước khi giảm.",
+   "value": "2022",
+   "unit": "",
+   "as_of": "2025",
+   "source": {
+    "outlet": "비즈워치",
+    "title": "밀가루 가격 내렸는데…'신라면·진라면'은 왜 올랐나",
+    "url": "https://news.bizwatch.co.kr/article/consumer/2025/03/25/0035",
+    "published": "2025-03-25",
+    "quote": "가격을 대폭 올린 게 아닌, 2023년의 가격 인하 이전 가격으로 돌아간 상황이기 때문이다. 라면업계는 원재료 가격 폭등이 한창이던 2022년 9월 주요 제품 가격을 인상했다가 이듬해인 2023년 7월 가격을 인하했다. 정부의 가격 인하 요구 때문이었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f17",
+   "claim": "2026년 라면업체들은 2023년 6월 이후 약 2년 9개월 만에 가격을 내렸다",
+   "claim_vi": "Năm 2026 các hãng mì giảm giá lần đầu sau khoảng 2 năm 9 tháng (kể từ 6/2023).",
+   "value": "9",
+   "unit": "개월",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "MBC 뉴스투데이",
+    "title": "[와글와글 플러스] 4월부터 라면 값 인하‥주력 상품은 제외",
+    "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6807105_37012.html",
+    "published": "2026-03-13",
+    "quote": "라면 업체들이 2023년 6월 이후 약 2년 9개월 만에 가격 인하에 나섭니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f18",
+   "claim": "4개 라면업체는 총 41개 제품의 출고가를 약 40원에서 100원까지 내렸다",
+   "claim_vi": "4 hãng mì hạ giá xuất xưởng tổng cộng 41 sản phẩm, mỗi gói khoảng 40-100 won.",
+   "value": "41",
+   "unit": "개",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "CNews",
+    "title": "농심·오뚜기 등 정부 압박에 라면값 내리지만 속쓰린다",
+    "url": "https://www.thecommoditiesnews.com/news/articleView.html?idxno=10812",
+    "published": "2026-03-12",
+    "quote": "이들 4개 업체는 총 41개 제품에 대해 출고가를 약 40원에서 100원까지 내릴 예정이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f19",
+   "claim": "안성탕면은 5.3%, 무파마탕면은 7.2% 내렸다",
+   "claim_vi": "Ansungtangmyun giảm 5,3%, Mupama giảm 7,2% (giá xuất xưởng).",
+   "value": "5.3",
+   "unit": "%",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "CNews",
+    "title": "농심·오뚜기 등 정부 압박에 라면값 내리지만 속쓰린다",
+    "url": "https://www.thecommoditiesnews.com/news/articleView.html?idxno=10812",
+    "published": "2026-03-12",
+    "quote": "안성탕면은 5.3%, 무파마탕면은 7.2% 내린다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f20",
+   "claim": "삼양식품은 오리지널 삼양라면을 평균 14.6% 내렸지만 주력 제품 불닭볶음면은 빠졌다",
+   "claim_vi": "Samyang giảm giá Samyang Ramen bản gốc trung bình 14,6% nhưng loại trừ Buldak.",
+   "value": "14.6",
+   "unit": "%",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "매일경제 (네이트)",
+    "title": "안성탕면·삼양라면 가격 내려간다…라면·식용유값, 4월부터 인하",
+    "url": "https://m.news.nate.com/view/20260312n29766",
+    "published": "2026-03-12",
+    "quote": "삼양식품은 오리지널 삼양라면 봉지면과 용기면 가격을 평균 14.6% 내릴 예정이다. 주력 제품인 불닭볶음면은 인하 대상에 포함되지 않았다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f21",
+   "claim": "오뚜기도 대표 브랜드 진라면과 참깨라면은 인하 대상에 넣지 않았다",
+   "claim_vi": "Ottogi cũng không giảm giá Jin Ramen và Chamkkae Ramen - hai thương hiệu chủ lực.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "\"라면값 내렸습니다\"...신라면·불닭·진라면 빼고",
+    "url": "https://zdnet.co.kr/view/?no=20260312174651",
+    "published": "2026-03-12",
+    "quote": "오뚜기 역시 진짬뽕, 짜슐랭, 진짜장, 진쫄면, 열라면 계열 일부 제품 가격은 조정했지만, 대표 브랜드인 진라면과 참깨라면은 이번 인하 대상에 넣지 않았다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f22",
+   "claim": "농심 '톱 5' 라면 가운데 값이 가장 싼 안성탕면만 내렸고 나머지 4종은 빠졌다",
+   "claim_vi": "Trong 'top 5' mì Nongshim, chỉ Ansungtangmyun (rẻ nhất) được giảm; 4 món còn lại bị loại.",
+   "value": "4",
+   "unit": "종",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "비즈워치",
+    "title": "신라면·진라면·불닭 빠진 '맹탕' 가격인하",
+    "url": "https://news.bizwatch.co.kr/article/consumer/2026/03/13/0033",
+    "published": "2026-03-13",
+    "quote": "'톱 5' 라면인 신라면·짜파게티·육개장사발면·너구리·안성탕면 중 가장 가격이 저렴한 안성탕면만 가격 인하 품목에 포함됐고 나머지 4종은 제외됐습니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f23",
+   "claim": "업계 추정 라면 원가 구조는 밀가루 20%, 팜유 20%, 마케팅·물류·판촉비 20~25%, 기타 재료 10~15%, 포장재 20~25%다",
+   "claim_vi": "Ước tính ngành: giá vốn mì gói gồm bột mì 20%, dầu cọ 20%, marketing-vận chuyển-khuyến mãi 20-25%, nguyên liệu khác 10-15%, bao bì 20-25%.",
+   "value": "20",
+   "unit": "%",
+   "as_of": "2023",
+   "source": {
+    "outlet": "파이낸셜뉴스",
+    "title": "\"밀가루값 내렸다고 라면값 내려라? 원가구조 살펴야\"",
+    "url": "https://www.fnnews.com/news/202306271827284388",
+    "published": "2023-06-27",
+    "quote": "업계가 추정한 라면 원가 구조는 밀가루 20%, 팜유 20%, 마케팅·물류·판촉활동비 20~25%, 야채스프 등 기타 재료 10~15%, 포장재 20~25% 수준이다."
+   },
+   "confidence": "medium",
+   "note": "ước tính ngành, cơ cấu riêng của từng hãng là bí mật; script phải nói '업계 추산'."
+  },
+  {
+   "id": "f24",
+   "claim": "2026년에도 업계는 라면 원가 중 밀가루 비중을 15~20%로 본다",
+   "claim_vi": "Năm 2026 ngành vẫn ước bột mì chỉ chiếm 15-20% giá vốn mì gói.",
+   "value": "15~20",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "IB토마토",
+    "title": "삼양식품, 밀가루값 인하 수혜…이익률 더 뛸까",
+    "url": "https://www.ibtomato.com/View.aspx?no=17429&type=1",
+    "published": "2026-02-10",
+    "quote": "실제 식품업계 및 증권사 등에 따르면 라면 원가 구조는 포장재 20~25%, 밀가루 15~20%, 야채스프 등 기타 식재료 10~15%, 팜유 20% 마케팅·물류·판촉활동비 20~25% 등으로 구성된다."
+   },
+   "confidence": "medium",
+   "note": "ước tính ngành; ngày đăng suy từ nội dung ('10일', đầu tháng 2/2026), chưa thấy ngày in trên trang."
+  },
+  {
+   "id": "f25",
+   "claim": "밀가루값이 8.2% 내려도 원가 전체로는 약 1.6% 줄어드는 셈이다 (밀가루 비중 20% 업계 추정 기준)",
+   "claim_vi": "Bột mì giảm 8,2% thì tổng giá vốn chỉ giảm khoảng 1,6% (nếu bột mì chiếm 20%).",
+   "value": "1.64",
+   "unit": "%",
+   "derived": {
+    "from": [
+     "f01",
+     "f23"
+    ],
+    "calc": "8.2*20/100"
+   },
+   "confidence": "medium",
+   "note": "phép tính minh họa, dùng mức giảm TỐI ĐA 8,2%; thực tế thấp hơn.",
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "밀가루 담합 잡자 출고가 최대 8.2% 인하…빵·라면값도 내려갔다",
+    "url": "https://zdnet.co.kr/view/?no=20260521011144",
+    "published": "2026-05-21"
+   }
+  },
+  {
+   "id": "f26",
+   "claim": "1000원짜리 신라면에 대면 많아야 16원 정도다",
+   "claim_vi": "Áp vào gói Shin Ramyun 1.000 won thì nhiều nhất khoảng 16 won.",
+   "value": "16.4",
+   "unit": "원",
+   "derived": {
+    "from": [
+     "f05",
+     "f01",
+     "f23"
+    ],
+    "calc": "1000*8.2*20/100/100"
+   },
+   "confidence": "medium",
+   "note": "cận trên: coi cả 1.000 won là giá vốn; thực tế giá vốn < giá lẻ (hãng giao cho siêu thị ~60-70% giá lẻ, f27) nên con số thật còn nhỏ hơn.",
+   "source": {
+    "outlet": "주간경향",
+    "title": "국민간식마저···신라면 50원·새우깡 100원 오른다",
+    "url": "https://weekly.khan.co.kr/article/202503061025001",
+    "published": "2025-03-06"
+   }
+  },
+  {
+   "id": "f27",
+   "claim": "라면 회사는 원가에 보통 10~15%의 마진을 붙이고, 대형마트 납품가는 소비자 값의 60~70% 선이다",
+   "claim_vi": "Hãng mì thường cộng biên 10-15% trên giá vốn; giá giao cho đại siêu thị khoảng 60-70% giá bán lẻ.",
+   "value": "60~70",
+   "unit": "%",
+   "as_of": "2021",
+   "source": {
+    "outlet": "아이뉴스24",
+    "title": "[초점] 라면업계, 가격 인상 임박했나…\"40% 라면 원재료 가격, 8년만에 최고\"",
+    "url": "https://www.inews24.com/view/1372151",
+    "published": "2021-06-01",
+    "quote": "이 원가에 라면 회사는 보통 10∼15%의 마진을 덧붙여 대형 마트 등 유통업체에 납품한다. 대형 마트에 납품되는 가격은 소비자 값의 60~70% 선이다."
+   },
+   "confidence": "low",
+   "note": "bài 2021, ước tính ngành; chỉ dùng kèm hedge '업계 추산'. Ngày đăng suy từ nội dung (số liệu 30/4/2021)."
+  },
+  {
+   "id": "f28",
+   "claim": "개당 50원 인하는 매일 1개씩 먹어도 한 달에 1500원을 아끼는 정도다",
+   "claim_vi": "Giảm 50 won/gói: ăn mỗi ngày một gói thì một tháng chỉ tiết kiệm 1.500 won.",
+   "value": "1500",
+   "unit": "원",
+   "as_of": "2023",
+   "source": {
+    "outlet": "파이낸셜뉴스",
+    "title": "\"밀가루값 내렸다고 라면값 내려라? 원가구조 살펴야\"",
+    "url": "https://www.fnnews.com/news/202306271827284388",
+    "published": "2023-06-27",
+    "quote": "매일 라면을 1개씩 먹는다고 가정하면 개당 50원 인하로 한 달에 1500원을 아낄 수 있는데"
+   },
+   "confidence": "high",
+   "note": "câu của người trong ngành, quy đổi đời thường."
+  },
+  {
+   "id": "f29",
+   "claim": "업계는 밀가루가 5% 정도 내리면 라면값 인상은 막아도 인하는 어렵다고 말한다; 식품회사는 밀가루를 미리 정한 값에 사들인다",
+   "claim_vi": "Ngành nói: bột mì giảm khoảng 5% thì đủ để không tăng giá mì, chứ không đủ để giảm; hãng mì mua bột theo giá chốt trước.",
+   "value": "5",
+   "unit": "%",
+   "as_of": "2026-02",
+   "source": {
+    "outlet": "뉴스1 (네이트)",
+    "title": "대통령 지적에 밀가루값 내렸지만…라면·빵값 '요지부동'",
+    "url": "https://news.nate.com/view/20260206n24521",
+    "published": "2026-02-06",
+    "quote": "5% 정도 밀가루 가격이 하락했다면 라면 가격 인상은 막을 수 있겠지만 인하까지는 어려울 것\"이라며 \"식품회사가 사용하는 밀가루는 사전에 제분회사와 가격을 정해 구입하는 만큼 소매가에 즉각 반영되기 어려운 측면이 있다"
+   },
+   "confidence": "medium",
+   "note": "phát ngôn của doanh nghiệp, không phải số đo."
+  },
+  {
+   "id": "f30",
+   "claim": "삼양식품이 사들인 밀가루(맥분)는 kg당 2023년 887원에서 2025년 3분기 741원으로 3년 새 16.46% 내렸다",
+   "claim_vi": "Giá bột mì Samyang mua: 887 won/kg (2023) xuống 741 won/kg (quý 3/2025), giảm 16,46%.",
+   "value": "741",
+   "unit": "원/kg",
+   "as_of": "2025-09",
+   "source": {
+    "outlet": "IB토마토",
+    "title": "삼양식품, 밀가루값 인하 수혜…이익률 더 뛸까",
+    "url": "https://www.ibtomato.com/View.aspx?no=17429&type=1",
+    "published": "2026-02-10",
+    "quote": "키로당 2023년 887원, 2024년 782원, 2025년 3분기 741원을 기록해 3년새 16.46%가 하락했다."
+   },
+   "confidence": "high",
+   "note": "giá mua đầu vào theo báo cáo doanh nghiệp."
+  },
+  {
+   "id": "f31",
+   "claim": "농심이 사들인 팜유는 톤당 2023년 876달러, 2024년 962달러, 2025년 3분기 1059달러로 20.89% 뛰었다",
+   "claim_vi": "Giá dầu cọ Nongshim mua: 876 USD/tấn (2023), 962 (2024), 1.059 (quý 3/2025) - tăng 20,89%.",
+   "value": "1059",
+   "unit": "달러/톤",
+   "as_of": "2025-09",
+   "source": {
+    "outlet": "IB토마토",
+    "title": "삼양식품, 밀가루값 인하 수혜…이익률 더 뛸까",
+    "url": "https://www.ibtomato.com/View.aspx?no=17429&type=1",
+    "published": "2026-02-10",
+    "quote": "농심(004370)의 지난해 3분기 팜유 가격은 MT당 2023년 876$, 2024년 962$, 2025년 3분기 1059$로 3년 간 20.89%가 뛰었다."
+   },
+   "confidence": "high",
+   "note": "giá mua đầu vào theo báo cáo doanh nghiệp, bằng USD."
+  },
+  {
+   "id": "f32",
+   "claim": "2026년 5월 팜유 평균 거래가격은 톤당 1002달러로 전년 동기보다 17.3% 올랐다",
+   "claim_vi": "Tháng 5/2026 giá dầu cọ (sàn Malaysia) trung bình 1.002 USD/tấn, tăng 17,3% so với cùng kỳ.",
+   "value": "1002",
+   "unit": "달러/톤",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "강달러에 원가 폭등…식품·패션업계 수익성 '비상'",
+    "url": "https://www.newsis.com/view/NISX20260612_0003667430",
+    "published": "2026-06-13",
+    "quote": "지난달 말레이시아선물거래소 팜유 평균 거래가격은 톤 당 1002달러로 전년 동기 대비 17.3% 올랐다."
+   },
+   "confidence": "high",
+   "note": "giá kỳ hạn quốc tế. Lưu ý: tháng 3/2026 Bộ Nông nghiệp nói dầu béo 'thấp hơn đỉnh trên 30%' (f39) - cả hai đúng: thấp hơn đỉnh 2022 nhưng đang tăng lại."
+  },
+  {
+   "id": "f33",
+   "claim": "2026년 3월 원달러 환율은 장중 1500원을 넘었는데, 2009년 이후 처음이다",
+   "claim_vi": "Tháng 3/2026 tỷ giá vượt 1.500 won/USD trong phiên, lần đầu kể từ 2009.",
+   "value": "1500",
+   "unit": "원",
+   "as_of": "2026-03",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "1500원 찍은 고환율에 식품업계 희비…수출은 '기대' 내수는 '한숨'",
+    "url": "https://www.newsis.com/view/NISX20260316_0003549827?pc_view=1",
+    "published": "2026-03-16",
+    "quote": "환율이 주간거래에서 장중 1500원을 넘어선 것은 금융위기 당시인 2009년 이후 처음이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f34",
+   "claim": "2026년 6월 환율은 1561.5원까지 올라 17년 만에 1560원선을 넘었다",
+   "claim_vi": "Tháng 6/2026 tỷ giá lên 1.561,5 won/USD, vượt 1.560 lần đầu sau 17 năm.",
+   "value": "1561.5",
+   "unit": "원",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "강달러에 원가 폭등…식품·패션업계 수익성 '비상'",
+    "url": "https://www.newsis.com/view/NISX20260612_0003667430",
+    "published": "2026-06-13",
+    "quote": "지난 6일 오전 서울 외환시장 야간 거래에서 원·달러 환율은 1561.5원을 기록하며 17년 만에 장중 달러당 1560원선을 돌파했다."
+   },
+   "confidence": "high",
+   "note": "giao dịch đêm, mức cao trong phiên."
+  },
+  {
+   "id": "f35",
+   "claim": "식품업계는 환율이 10원만 올라도 앉은 자리에서 수억 원을 손해 본다고 말한다",
+   "claim_vi": "Doanh nghiệp thực phẩm nói tỷ giá chỉ tăng 10 won là mất vài trăm triệu won.",
+   "value": "10",
+   "unit": "원",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "고환율에 수억 손해… 고물가에 인상 불가… 식품업계 \"먹고살기 힘들다\"",
+    "url": "https://www.mt.co.kr/industry/2026/04/20/2026041919480698185",
+    "published": "2026-04-20",
+    "quote": "환율이 10원만 올라도 앉은 자리에서 수억 원의 손해를 본다"
+   },
+   "confidence": "medium",
+   "note": "phát ngôn của một doanh nghiệp bán lẻ/thực phẩm, không riêng hãng mì."
+  },
+  {
+   "id": "f36",
+   "claim": "연평균 원달러 환율은 2022년 1291.95원, 2023년 1305.41원, 2024년 1364.1원으로 올랐다",
+   "claim_vi": "Tỷ giá bình quân năm: 1.291,95 (2022), 1.305,41 (2023), 1.364,1 (2024) won/USD.",
+   "value": "1364.1",
+   "unit": "원",
+   "as_of": "2024",
+   "source": {
+    "outlet": "비즈워치",
+    "title": "밀가루 가격 내렸는데…'신라면·진라면'은 왜 올랐나",
+    "url": "https://news.bizwatch.co.kr/article/consumer/2025/03/25/0035",
+    "published": "2025-03-25",
+    "quote": "2022년 1291.95원이었던 연평균 원달러 환율은 2023년 1305.41원, 지난해 1364.1원으로 크게 올랐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f37",
+   "claim": "국제 밀 선물가격은 톤당 191.19달러로 전년 대비 2.31% 내렸고, 2022년 이후 줄곧 하락세다",
+   "claim_vi": "Giá lúa mì kỳ hạn quốc tế 191,19 USD/tấn, giảm 2,31% so với năm trước, đi xuống liên tục từ 2022.",
+   "value": "191.19",
+   "unit": "달러/톤",
+   "as_of": "2026-02",
+   "source": {
+    "outlet": "뉴스1 (네이트)",
+    "title": "대통령 지적에 밀가루값 내렸지만…라면·빵값 '요지부동'",
+    "url": "https://news.nate.com/view/20260206n24521",
+    "published": "2026-02-06",
+    "quote": "국제 밀(소맥) 선물가격은 톤당 191.19달러로 전년 대비 4.52달러(2.31%) 하락했다. 밀 가격은 2022년 이후 줄곧 하락 추세다."
+   },
+   "confidence": "high",
+   "note": "giá kỳ hạn quốc tế (USD), chưa quy đổi tỷ giá - tính bằng won thì mức giảm nhỏ hơn vì won yếu."
+  },
+  {
+   "id": "f38",
+   "claim": "농심이 수입한 소맥 가격은 2024년 톤당 210달러로 전년 236달러보다 11% 내렸다",
+   "claim_vi": "Giá lúa mì nhập khẩu của Nongshim năm 2024: 210 USD/tấn, giảm 11% so với 236 USD năm 2023.",
+   "value": "210",
+   "unit": "달러/톤",
+   "as_of": "2024",
+   "source": {
+    "outlet": "비즈워치",
+    "title": "밀가루 가격 내렸는데…'신라면·진라면'은 왜 올랐나",
+    "url": "https://news.bizwatch.co.kr/article/consumer/2025/03/25/0035",
+    "published": "2025-03-25",
+    "quote": "농심의 2024년 사업보고서에 따르면 지난해 수입산 소맥 가격은 톤당 210달러로 전년 236달러 대비 11% 내렸다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f39",
+   "claim": "농식품부는 2026년 3월 팜유 등 국제 유지 가격이 고점보다 30% 이상 낮다고 밝혔다",
+   "claim_vi": "Tháng 3/2026 Bộ Nông nghiệp nói giá dầu béo quốc tế (dầu cọ...) thấp hơn đỉnh trên 30%.",
+   "value": "30",
+   "unit": "%",
+   "as_of": "2026-03",
+   "source": {
+    "outlet": "머니투데이 (뉴스1)",
+    "title": "다음달부터 라면값 최대 14.6% 인하…식용유 최대 6%↓",
+    "url": "https://www.mt.co.kr/economy/2026/03/12/2026031216015844910",
+    "published": "2026-03-12",
+    "quote": "농식품부에 따르면 팜유 등 국제 유지 가격은 고점 대비 30% 이상 낮은 수준을 유지하고 있다."
+   },
+   "confidence": "high",
+   "note": "đỉnh = 2022. Đi kèm f31/f32: so với đỉnh thì thấp, so với 2023-2025 thì cao hơn."
+  },
+  {
+   "id": "f40",
+   "claim": "농심 영업이익률은 2023년 6.2%였다가 그해 가격 인하 여파로 2024년 4.7%로 떨어졌다",
+   "claim_vi": "Biên lợi nhuận hoạt động của Nongshim 6,2% (2023) tụt xuống 4,7% (2024) sau đợt giảm giá.",
+   "value": "4.7",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "CNews",
+    "title": "농심·오뚜기 등 정부 압박에 라면값 내리지만 속쓰린다",
+    "url": "https://www.thecommoditiesnews.com/news/articleView.html?idxno=10812",
+    "published": "2026-03-12",
+    "quote": "농심은 영업이익률이 2023년 6.2%를 기록했으나 그해 하반기 가격을 내린 향으로 2024년에는 4.7%로 떨어졌다."
+   },
+   "confidence": "high",
+   "note": "toàn công ty (hợp nhất)."
+  },
+  {
+   "id": "f41",
+   "claim": "2025년 가격 인상 뒤 농심 한국 법인 영업이익은 814억원에서 1374억원으로 68.8% 늘었다",
+   "claim_vi": "Sau đợt tăng giá 2025, lợi nhuận hoạt động của pháp nhân Hàn Quốc của Nongshim tăng 68,8%: 81,4 tỷ lên 137,4 tỷ won.",
+   "value": "68.8",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "미디어펜",
+    "title": "농심, 라면값 내리면서 '신라면' 제외…수익성 방어 포석",
+    "url": "https://www.mediapen.com/news/view/1086852",
+    "published": "2026-03-13",
+    "quote": "반면 같은 기간 한국 법인 영업이익은 814억 원에서 1374억 원으로 68.8% 증가했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f42",
+   "claim": "신라면은 농심 내수 라면 매출의 약 40%, 전체 매출의 약 18%를 차지한다",
+   "claim_vi": "Shin Ramyun chiếm ~40% doanh thu mì nội địa và ~18% tổng doanh thu Nongshim (ước tính chứng khoán).",
+   "value": "40",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "아시아경제",
+    "title": "17일부터 17개 브랜드 출고가 평균 7.2% 인상",
+    "url": "https://view.asiae.co.kr/article/2025031710210718855",
+    "published": "2025-03-17",
+    "quote": "내수 라면 매출 중 신라면이 차지하는 비중이 약 40%(전체 매출의 약 18%) 수준이므로"
+   },
+   "confidence": "medium",
+   "note": "ước tính của chuyên viên phân tích Yuanta."
+  },
+  {
+   "id": "f43",
+   "claim": "농심은 내수 라면시장에서 50%가 넘는 점유율을 갖고 있다",
+   "claim_vi": "Nongshim nắm hơn 50% thị phần mì gói nội địa.",
+   "value": "50",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "아시아경제",
+    "title": "17일부터 17개 브랜드 출고가 평균 7.2% 인상",
+    "url": "https://view.asiae.co.kr/article/2025031710210718855",
+    "published": "2025-03-17",
+    "quote": "농심이 내수 라면시장에서 50%가 넘는 압도적인 시장점유율을 보유하고 있다는 점이"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f44",
+   "claim": "라면은 가격 탄력성이 낮은 필수 소비재라 값을 내려도 구매량이 크게 늘지 않는다",
+   "claim_vi": "Mì gói là hàng thiết yếu co giãn giá thấp: giảm giá cũng không làm lượng mua tăng mạnh.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-03",
+   "source": {
+    "outlet": "한국경제TV",
+    "title": "신라면·불닭 왜 가격 안 내렸나…\"주력 제품은 사수\"",
+    "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202603130353",
+    "published": "2026-03-13",
+    "quote": "특히 라면은 가격 탄력성이 낮은 대표적인 필수 소비재이기 때문에 가격을 낮춘다고 해서 소비자들의 구매량이 평소보다 크게 늘어나지 않는다는 특성이 있습니다."
+   },
+   "confidence": "medium",
+   "note": "nhận định của phóng viên."
+  },
+  {
+   "id": "f45",
+   "claim": "삼양식품은 불닭볶음면 해외 수출 비중이 80% 이상이라 국내 값을 내리면 해외에서도 인하 요청이 올 수 있다고 설명했다",
+   "claim_vi": "Samyang giải thích: Buldak xuất khẩu trên 80%, giảm giá trong nước thì đối tác nước ngoài cũng đòi giảm.",
+   "value": "80",
+   "unit": "%",
+   "as_of": "2026-03",
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "\"라면값 내렸습니다\"...신라면·불닭·진라면 빼고",
+    "url": "https://zdnet.co.kr/view/?no=20260312174651",
+    "published": "2026-03-12",
+    "quote": "불닭볶음면은 해외 수출 비중이 80% 이상인 만큼, 국내 가격을 섵불리 낮췄다가 해외 쪽에서도 인하해 달라는 요청이 오면 기업 입장에선 난감해진다"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f46",
+   "claim": "참가격 기준 신라면 5개 묶음 평균값은 4572원, 1개당 약 914원이다",
+   "claim_vi": "Theo 참가격 (Cơ quan Người tiêu dùng), gói 5 Shin Ramyun trung bình 4.572 won, khoảng 914 won/gói (2/2026).",
+   "value": "914",
+   "unit": "원",
+   "as_of": "2026-02",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "\"라면값 2000원 진짜냐\"…정부 가격 인하 압박에 라면업계 '고심'",
+    "url": "https://www.mt.co.kr/living/2026/03/05/2026030513561084773",
+    "published": "2026-03-05",
+    "quote": "한국소비자원 참가격에 공시된 전국 판매점 평균 기준 '신라면' 1묶음(5개입) 가격은 지난달 기준 4572원으로 1개당 가격으로 환산하면 약 914원이다."
+   },
+   "confidence": "high",
+   "note": "giá bán thực tế trung bình toàn quốc (mọi kênh), khác giá lẻ khuyến nghị 1.000 won."
+  },
+  {
+   "id": "f47",
+   "claim": "신라면 1봉지 값은 2020년 728원에서 2026년 914원으로 6년 새 약 26% 올랐다",
+   "claim_vi": "Giá 1 gói Shin Ramyun (참가격) từ 728 won (2020) lên 914 won (2026), tăng ~26% trong 6 năm.",
+   "value": "26",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "\"라면값 2000원 진짜냐\"…정부 가격 인하 압박에 라면업계 '고심'",
+    "url": "https://www.mt.co.kr/living/2026/03/05/2026030513561084773",
+    "published": "2026-03-05",
+    "quote": "농심 신라면 1봉지 가격은 2020년 728원에서 올해 914원으로 6년 새 약 26% 상승했다. 2022년 895원까지 오른 뒤 2023년 정부의 물가 안정 압박 이후 라면값을 내리면서 840원 수준으로 하락했다가 지난해 다시 올랐다."
+   },
+   "confidence": "high",
+   "note": "giá thực tế trung bình theo 참가격."
+  },
+  {
+   "id": "f48",
+   "claim": "같은 기간 자장면은 47%, 김밥은 51% 올랐다",
+   "claim_vi": "Cùng 6 năm đó, jajangmyeon tăng 47%, kimbap tăng 51%.",
+   "value": "51",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "\"라면값 2000원 진짜냐\"…정부 가격 인하 압박에 라면업계 '고심'",
+    "url": "https://www.mt.co.kr/living/2026/03/05/2026030513561084773",
+    "published": "2026-03-05",
+    "quote": "외식 메뉴인 자장면은 47%, 김밥은 51% 상승했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f49",
+   "claim": "2026년 1월 라면 소비자물가는 8.2% 올랐다 (가공식품 전체 2.8%)",
+   "claim_vi": "Tháng 1/2026 chỉ số giá tiêu dùng mì gói tăng 8,2% so với cùng kỳ.",
+   "value": "8.2",
+   "unit": "%",
+   "as_of": "2026-01",
+   "source": {
+    "outlet": "머니투데이 (뉴스1)",
+    "title": "다음달부터 라면값 최대 14.6% 인하…식용유 최대 6%↓",
+    "url": "https://www.mt.co.kr/economy/2026/03/12/2026031216015844910",
+    "published": "2026-03-12",
+    "quote": "반면 가공식품 물가는 2.8% 올라 지난해 12월 2.5%에서 상승 폭을 키웠다. 특히 라면(8.2%)·빵(3.3%) 등이 큰 오름세를 보였다."
+   },
+   "confidence": "high",
+   "note": "CPI so với cùng kỳ; phần lớn là hiệu ứng đợt tăng giá 3-4/2025."
+  },
+  {
+   "id": "f50",
+   "claim": "2026년 11월 가공식품 물가는 3.2% 올라 1년 만에 가장 높았다",
+   "claim_vi": "Tháng 11/2026 giá thực phẩm chế biến tăng 3,2%, cao nhất trong một năm.",
+   "value": "3.2",
+   "unit": "%",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "뉴스1",
+    "title": "11월 물가 2.7%↑, 가공식품·석유류 상승…근원물가 2.9%로 더 올라",
+    "url": "https://www.news1.kr/economy/trend/6373025",
+    "published": "2026-12-02",
+    "quote": "가공식품은 3.2% 올라 1년 만에 가장 높은 상승률을 기록했고, 외식 물가 상승률도 3.0%로 높아졌다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f51",
+   "claim": "이재명 대통령은 취임 직후 '라면 1개에 2000원 한다는데 진짜냐'고 물었다",
+   "claim_vi": "Tổng thống Lee Jae-myung sau khi nhậm chức hỏi: 'nghe nói một gói mì 2.000 won, thật không?'",
+   "value": "2000",
+   "unit": "원",
+   "as_of": "2025",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "\"라면값 2000원 진짜냐\"…정부 가격 인하 압박에 라면업계 '고심'",
+    "url": "https://www.mt.co.kr/living/2026/03/05/2026030513561084773",
+    "published": "2026-03-05",
+    "quote": "특히 이재명 대통령이 지난해 취임 직후 \"라면 1개에 2000원 한다는데 진짜냐\"고 했던 발언이 다시 거론되면서"
+   },
+   "confidence": "high",
+   "note": "thực tế ~1.000 won/gói (f46)."
+  },
+  {
+   "id": "f52",
+   "claim": "7개 제분사는 2019년 11월부터 2025년 10월까지 밀가루 공급가격과 물량을 담합했다",
+   "claim_vi": "Ủy ban Thương mại Công bằng phạt 7 hãng xay bột 671 tỷ won vì thông đồng giá bột mì từ 11/2019 đến 10/2025.",
+   "value": "7",
+   "unit": "개 제분사",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "밀가루 담합 잡자 출고가 최대 8.2% 인하…빵·라면값도 내려갔다",
+    "url": "https://zdnet.co.kr/view/?no=20260521011144",
+    "published": "2026-05-21",
+    "quote": "7개 제분사는 2019년 11월부터 2025년 10월까지 밀가루 공급가격과 물량 등을 담합한 것으로 조사됐다."
+   },
+   "confidence": "high",
+   "note": "con số 6710 nằm ở câu khác cùng bài - xem f53."
+  },
+  {
+   "id": "f53",
+   "claim": "7개 제분사 과징금은 6710억원이다",
+   "claim_vi": "Tổng tiền phạt 7 hãng xay bột: 671 tỷ won.",
+   "value": "6710",
+   "unit": "억원",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "밀가루 담합 잡자 출고가 최대 8.2% 인하…빵·라면값도 내려갔다",
+    "url": "https://zdnet.co.kr/view/?no=20260521011144",
+    "published": "2026-05-21",
+    "quote": "공정위는 대선, 대한, 사조, 삼양사, 삼화, CJ제일제당, 한탑 등 7개 제분사에 시정명령과 과징금 6710억원을 부과했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f54",
+   "claim": "담합 기간 중력분 평균 공급가격은 kg당 507원에서 820원으로 61.6% 올랐다",
+   "claim_vi": "Trong thời gian thông đồng, giá bột mì đa dụng giao cho doanh nghiệp tăng 61,6%: 507 lên 820 won/kg (12/2019 - 9/2022).",
+   "value": "61.6",
+   "unit": "%",
+   "as_of": "2022-09",
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "밀가루 담합 잡자 출고가 최대 8.2% 인하…빵·라면값도 내려갔다",
+    "url": "https://zdnet.co.kr/view/?no=20260521011144",
+    "published": "2026-05-21",
+    "quote": "담합 기간 중력분 기준 평균 공급가격은 2019년 12월 kg당 507원에서 2022년 9월 kg당 820원으로 61.6% 올랐다."
+   },
+   "confidence": "high",
+   "note": "giá B2B bột đa dụng."
+  },
+  {
+   "id": "f55",
+   "claim": "밀가루 인하 뒤 빵은 최대 6%, 과자는 최대 6.7%, 라면은 최대 14.6% 내려갔다",
+   "claim_vi": "Sau khi bột mì giảm: bánh mì giảm tối đa 6%, bánh kẹo 6,7%, mì gói 14,6%.",
+   "value": "14.6",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "밀가루 담합 잡자 출고가 최대 8.2% 인하…빵·라면값도 내려갔다",
+    "url": "https://zdnet.co.kr/view/?no=20260521011144",
+    "published": "2026-05-21",
+    "quote": "이후 빵 가격은 최대 6%, 과자는 최대 6.7%, 라면은 최대 14.6% 내려갔다."
+   },
+   "confidence": "high",
+   "note": "'tối đa' = Samyang Ramen gốc; món phổ biến nhất không giảm."
+  },
+  {
+   "id": "f56",
+   "claim": "2025년 라면 수출은 15억2140만 달러로 처음 15억 달러를 넘었고 21.9% 늘었다",
+   "claim_vi": "Năm 2025 xuất khẩu mì gói đạt 1,5214 tỷ USD, lần đầu vượt 1,5 tỷ, tăng 21,9%.",
+   "value": "15억2140만",
+   "unit": "달러",
+   "as_of": "2025",
+   "source": {
+    "outlet": "이투데이",
+    "title": "K-푸드+ 수출, 136억 달러로 역대 최대…라면·소스·농기계까지 ‘전방위 성장’",
+    "url": "https://www.etoday.co.kr/news/view/2544640",
+    "published": "2026-01-12",
+    "quote": "단일 품목 기준 처음으로 15억 달러를 넘어선 15억2140만 달러를 기록하며 전년 대비 21.9% 성장했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f57",
+   "claim": "2026년 상반기 라면 수출은 9억4000만 달러로 27.9% 늘었고, 올해 20억 달러 돌파가 점쳐진다",
+   "claim_vi": "Nửa đầu 2026 xuất khẩu mì gói 940 triệu USD (+27,9%); dự báo cả năm vượt 2 tỷ USD.",
+   "value": "9억4000만",
+   "unit": "달러",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "'신라면·불닭' 투톱 내세운 K라면...\"올해 수출 사상 첫 20억달러 도전\"",
+    "url": "https://www.mt.co.kr/living/2026/07/06/2026070614020163512",
+    "published": "2026-07-06",
+    "quote": "6일 관세청에 따르면 올해 상반기 라면 수출액은 전년 동기 대비 27.9% 증가한 9억4000만달러로 집계됐다. 업계에선 이처럼 가파른 성장세에 따라 이달 중순쯤 수출액 10억 달러를 넘어설 것으로 본다. 수출 호조 분위기가 계속 이어지면 올해 연간 라면 수출액은 사상 첫 20억달러 고지를 밟을 것으로 내다보고 있다."
+   },
+   "confidence": "medium",
+   "note": "20 tỷ là dự báo ngành; chưa có số cả năm 2026."
+  },
+  {
+   "id": "f58",
+   "claim": "삼양식품은 2026년 1분기 해외 매출 비중이 82%다",
+   "claim_vi": "Quý 1/2026, 82% doanh thu Samyang đến từ nước ngoài.",
+   "value": "82",
+   "unit": "%",
+   "as_of": "2026-03",
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "컵라면 올려도 신라면은 뺐다…식품업계 가격 인상 ‘눈치게임’",
+    "url": "https://zdnet.co.kr/view/?no=20260727163700",
+    "published": "2026-07-27",
+    "quote": "회사는 올해 1분기 해외 매출 비중이 82%에 달해 국내 가격 인상 대신 해외 매출 확대를 통해 수익성을 확보할 수 있다는 점도"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f59",
+   "claim": "일본에서는 2026년 8월부터 신라면 봉지면이 212엔에서 236엔으로 11.3% 올랐다",
+   "claim_vi": "Ở Nhật, từ 8/2026 Shin Ramyun gói tăng từ 212 lên 236 yên (+11,3%).",
+   "value": "11.3",
+   "unit": "%",
+   "as_of": "2026-08",
+   "source": {
+    "outlet": "뉴데일리",
+    "title": "[단독] 日 매운맛 잡은 농심 … 신라면·너구리 가격 11.3% 인상",
+    "url": "https://biz.newdaily.co.kr/site/data/html/2026/04/27/2026042700031.html",
+    "published": "2026-04-27",
+    "quote": "세부적으로는 신라면, 너구리, 너구리순한맛, 안성탕면 봉지면은 212엔에서 236엔으로 11.3% 오르며"
+   },
+   "confidence": "high",
+   "note": "giá lẻ ở Nhật (yên). So sánh: ở Hàn cùng lúc 신라면 봉지 giữ nguyên."
+  },
+  {
+   "id": "f60",
+   "claim": "한국인은 2024년 1인당 라면 79.2개를 먹었다; 닷새에 한 번꼴이다",
+   "claim_vi": "Năm 2024 mỗi người Hàn ăn 79,2 gói mì, khoảng 5 ngày một gói.",
+   "value": "79.2",
+   "unit": "개",
+   "as_of": "2024",
+   "source": {
+    "outlet": "서울신문",
+    "title": "“후루룩 짭짭” 한국인 라면소비 세계 2위…1위는 어디?",
+    "url": "https://m.seoul.co.kr/news/2025/10/09/20251009500043",
+    "published": "2025-10-09",
+    "quote": "지난해 우리나라 총인구는 5175만명이었으므로 1인당 79.2개를 소비한 셈이다. 닷새에 한 번꼴로 라면을 먹은 것이다."
+   },
+   "confidence": "high",
+   "note": "số WINA, năm 2024 (bản mới nhất tìm được)."
+  },
+  {
+   "id": "f61",
+   "claim": "베트남은 1인당 81개로 한국보다 많이 먹는다",
+   "claim_vi": "Tiêu thụ mì gói theo đầu người: Việt Nam 81 gói (nhất), Hàn Quốc nhì, Nhật 47 gói.",
+   "value": "81",
+   "unit": "개",
+   "as_of": "2024",
+   "source": {
+    "outlet": "서울신문",
+    "title": "“후루룩 짭짭” 한국인 라면소비 세계 2위…1위는 어디?",
+    "url": "https://m.seoul.co.kr/news/2025/10/09/20251009500043",
+    "published": "2025-10-09",
+    "quote": "베트남은 지난해 인구 1억명이 81억 4000만개(세계 4위)를 소비해 1인당 81개의 라면을 먹었다."
+   },
+   "confidence": "high",
+   "note": "Nhật 47 gói/người nằm ở câu khác cùng bài ('일본(47개)'); Hàn Quốc hạng 2."
+  },
+  {
+   "id": "f62",
+   "claim": "2023년 정부 요청으로 내린 라면값은 채 2년이 안 돼 2025년 3월 다시 올랐다",
+   "claim_vi": "Giá mì giảm năm 2023 theo yêu cầu chính phủ đã tăng trở lại chưa đầy 2 năm sau (3/2025).",
+   "value": "2",
+   "unit": "년",
+   "as_of": "2025-03",
+   "source": {
+    "outlet": "비즈워치",
+    "title": "신라면·진라면·불닭 빠진 '맹탕' 가격인하",
+    "url": "https://news.bizwatch.co.kr/article/consumer/2026/03/13/0033",
+    "published": "2026-03-13",
+    "quote": "라면업계는 지난 2023년 6월에도 가격을 내린 바 있습니다. 이때도 정부의 요청이 있었죠. 그리고 채 2년이 지나지 않은 지난해 3월 다시 가격을 올립니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f63",
+   "claim": "식품업계는 6·3 지방선거 이후 미뤄온 가격 인상을 본격적으로 반영하는 분위기다",
+   "claim_vi": "Sau bầu cử địa phương 3/6/2026, ngành thực phẩm bắt đầu đồng loạt tăng giá đã hoãn.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-07",
+   "source": {
+    "outlet": "세계일보",
+    "title": "라면·햇반·빵 가격 릴레이 인상… 장바구니 물가 ‘빨간불’",
+    "url": "https://segye.com/newsView/20260726508189",
+    "published": "2026-07-26",
+    "quote": "그간 식음료업계는 정부의 물가 안정 기조를 의식해 가격 인상 시점을 미뤄왔으나, 6·3 지방선거 이후 관련 부담을 본격적으로 제품 가격에 반영하는 분위기다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f64",
+   "claim": "원재료 국제 가격이 오르면 국내 수입단가는 2~3개월 뒤부터 영향을 받는다",
+   "claim_vi": "Giá nguyên liệu quốc tế tăng thì giá nhập trong nước chịu ảnh hưởng sau 2-3 tháng (khi dùng hết hàng đặt trước).",
+   "value": "2~3",
+   "unit": "개월",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "고환율에 수억 손해… 고물가에 인상 불가… 식품업계 \"먹고살기 힘들다\"",
+    "url": "https://www.mt.co.kr/industry/2026/04/20/2026041919480698185",
+    "published": "2026-04-20",
+    "quote": "밀가루를 비롯한 각종 원재료의 글로벌 가격이 오르면 국내 수입단가는 선주문 물량을 소진하는 2~3개월 뒤부터 영향을 받는다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f65",
+   "claim": "농심은 봉지라면 가격을 묶는 대신 대형마트·편의점·이커머스에서 할인·증정 행사를 늘리겠다고 했다",
+   "claim_vi": "Nongshim giữ giá mì gói và nói sẽ tăng khuyến mãi, tặng kèm ở đại siêu thị, cửa hàng tiện lợi, thương mại điện tử.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-08",
+   "source": {
+    "outlet": "허프포스트코리아",
+    "title": "농심이 새우깡을 포함한 43개 브랜드 가격을 8월부터 올린다",
+    "url": "https://www.huffingtonpost.kr/article/258970",
+    "published": "2026-07-24",
+    "quote": "농심은 물가 안정과 소비자 부담을 고려한 결정이라며, 대형마트와 편의점, 이커머스 등을 중심으로 할인 및 증정 행사도 확대할 계획이라고 설명했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f66",
+   "claim": "2023년 편의점 신라면은 1000원, 대형마트 묶음은 개당 800원, 이커머스는 740원 정도였다",
+   "claim_vi": "Năm 2023: Shin Ramyun ở cửa hàng tiện lợi 1.000 won, gói lốc ở đại siêu thị ~800 won/gói, mua online ~740 won.",
+   "value": "740",
+   "unit": "원",
+   "as_of": "2023-06",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "[광화문]라면값 인하보다 아픈 낙인 효과",
+    "url": "https://www.mt.co.kr/opinion/2023/06/30/2023062913402448497",
+    "published": "2023-06-30",
+    "quote": "집 앞 편의점에서 신라면 봉지 가격은 1000원, 진라면과 삼양라면이 950원이다. 인터넷으로 검색해 보니 묶음으로 판매하는 대형마트에선 신라면이 개당 800원, 쿠팡 같은 e커머스에선 740원 정도였다."
+   },
+   "confidence": "medium",
+   "note": "số 2023, chỉ để minh họa chênh lệch kênh bán; số 2026 là f46 (914 won trung bình)."
+  },
+  {
+   "id": "f67",
+   "claim": "편의점 1000원보다 묶음 평균값으로 사면 한 봉지에 86원 싸다",
+   "claim_vi": "Mua theo lốc (giá trung bình 914 won) rẻ hơn giá lẻ 1.000 won là 86 won mỗi gói.",
+   "value": "86",
+   "unit": "원",
+   "derived": {
+    "from": [
+     "f05",
+     "f46"
+    ],
+    "calc": "1000-914"
+   },
+   "confidence": "high",
+   "note": "giá lẻ khuyến nghị vs giá trung bình thực tế; hai thước đo khác nhau, nói 'khoảng'.",
+   "source": {
+    "outlet": "주간경향",
+    "title": "국민간식마저···신라면 50원·새우깡 100원 오른다",
+    "url": "https://weekly.khan.co.kr/article/202503061025001",
+    "published": "2025-03-06"
+   }
+  },
+  {
+   "id": "f68",
+   "claim": "신라면 봉지(1000원)와 육개장사발면(1200원)은 200원 차이다",
+   "claim_vi": "Mì gói Shin (1.000 won) và mì ly Yukgaejang (1.200 won) chênh 200 won.",
+   "value": "200",
+   "unit": "원",
+   "derived": {
+    "from": [
+     "f05",
+     "f08"
+    ],
+    "calc": "1200-1000"
+   },
+   "confidence": "high",
+   "source": {
+    "outlet": "주간경향",
+    "title": "국민간식마저···신라면 50원·새우깡 100원 오른다",
+    "url": "https://weekly.khan.co.kr/article/202503061025001",
+    "published": "2025-03-06"
+   }
+  },
+  {
+   "id": "f69",
+   "claim": "분식집 기본 라면은 2023년 인하 발표 뒤에도 4000원 안팎 그대로였다",
+   "claim_vi": "Mì ở quán ăn bình dân vẫn khoảng 4.000 won sau khi các hãng giảm giá năm 2023.",
+   "value": "4000",
+   "unit": "원",
+   "as_of": "2023-07",
+   "source": {
+    "outlet": "세계일보 (Daum)",
+    "title": "‘정부 으름장’에 라면값 내렸다지만…분식집은 ‘요지부동’ 왜?",
+    "url": "https://v.daum.net/v/20230704115948131",
+    "published": "2023-07-04",
+    "quote": "가격 인하 계획이 발표된 뒤에도 용산구 분식집의 기본 라면 가격은 대부분 4000원 안팎으로 변화가 없었다."
+   },
+   "confidence": "medium",
+   "note": "khảo sát thực địa một khu (Yongsan, Seoul) năm 2023."
+  },
+  {
+   "id": "f70",
+   "claim": "분식집 라면 한 그릇이면 신라면 4봉지 값이다",
+   "claim_vi": "Một bát mì ở quán bằng tiền 4 gói Shin Ramyun.",
+   "value": "4",
+   "unit": "배",
+   "derived": {
+    "from": [
+     "f69",
+     "f05"
+    ],
+    "calc": "4000/1000"
+   },
+   "confidence": "medium",
+   "source": {
+    "outlet": "세계일보 (Daum)",
+    "title": "‘정부 으름장’에 라면값 내렸다지만…분식집은 ‘요지부동’ 왜?",
+    "url": "https://v.daum.net/v/20230704115948131",
+    "published": "2023-07-04"
+   }
+  },
+  {
+   "id": "f71",
+   "claim": "1인당 1년 79.2개를 1개 914원에 사면 1년 라면값은 약 7만2천원이다",
+   "claim_vi": "79,2 gói/năm × 914 won ≈ 72.400 won mỗi người mỗi năm.",
+   "value": "72388.8",
+   "unit": "원",
+   "derived": {
+    "from": [
+     "f60",
+     "f46"
+    ],
+    "calc": "79.2*914"
+   },
+   "confidence": "medium",
+   "note": "giả định mọi gói đều giá Shin Ramyun trung bình.",
+   "source": {
+    "outlet": "서울신문",
+    "title": "“후루룩 짭짭” 한국인 라면소비 세계 2위…1위는 어디?",
+    "url": "https://m.seoul.co.kr/news/2025/10/09/20251009500043",
+    "published": "2025-10-09"
+   }
+  },
+  {
+   "id": "f72",
+   "claim": "2025년 50원 인상은 1인당 1년에 약 4천원 더 쓰는 셈이다",
+   "claim_vi": "Đợt tăng 50 won năm 2025 ≈ mỗi người tiêu thêm ~4.000 won/năm.",
+   "value": "3960",
+   "unit": "원",
+   "derived": {
+    "from": [
+     "f05",
+     "f60"
+    ],
+    "calc": "(1000-950)*79.2"
+   },
+   "confidence": "medium",
+   "note": "giả định mọi gói tăng đúng 50 won.",
+   "source": {
+    "outlet": "주간경향",
+    "title": "국민간식마저···신라면 50원·새우깡 100원 오른다",
+    "url": "https://weekly.khan.co.kr/article/202503061025001",
+    "published": "2025-03-06"
+   }
+  },
+  {
+   "id": "f73",
+   "claim": "매일 한 봉지씩 1년 먹으면 50원 차이가 18250원이 된다",
+   "claim_vi": "Ăn mỗi ngày một gói, chênh 50 won thành 18.250 won một năm.",
+   "value": "18250",
+   "unit": "원",
+   "derived": {
+    "from": [
+     "f28"
+    ],
+    "calc": "50*365"
+   },
+   "confidence": "high",
+   "source": {
+    "outlet": "파이낸셜뉴스",
+    "title": "\"밀가루값 내렸다고 라면값 내려라? 원가구조 살펴야\"",
+    "url": "https://www.fnnews.com/news/202306271827284388",
+    "published": "2023-06-27"
+   }
+  },
+  {
+   "id": "f74",
+   "claim": "2023년 5월 라면 물가 상승률은 13.1%로 14년 만에 가장 높았고, 국제 밀값은 작년 인상 때보다 50% 내렸다는 설명이 나왔다",
+   "claim_vi": "Tháng 5/2023 giá mì gói tăng 13,1%, cao nhất 14 năm; chính phủ nói giá lúa mì quốc tế đã giảm 50% so với lúc tăng giá 2022.",
+   "value": "13.1",
+   "unit": "%",
+   "as_of": "2023-05",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "[광화문]라면값 인하보다 아픈 낙인 효과",
+    "url": "https://www.mt.co.kr/opinion/2023/06/30/2023062913402448497",
+    "published": "2023-06-30",
+    "quote": "같은 기간 라면 가격 상승률은 13.1%로 14년만에 가장 높았다. 숫자로 보면 라면값 상승률은 지나치다. 국제 밀값이 작년 라면값 인상 당시보다 50% 내렸다는 설명(추경호 경제부총리)이 곁들여지면 기업의 욕심에 화가 난다."
+   },
+   "confidence": "high",
+   "note": "2022 trong claim = 'năm ngoái' của bài 2023; số 50% là lời Phó Thủ tướng, giá USD."
+  },
+  {
+   "id": "f75",
+   "claim": "2023년 라면값 인하 기사 댓글은 대부분 '겨우 50원이냐'는 반응이었다",
+   "claim_vi": "Năm 2023 bình luận dưới các bài báo về giảm giá mì phần lớn là: 'chỉ 50 won thôi à?'",
+   "value": "50",
+   "unit": "원",
+   "as_of": "2023-06",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "[광화문]라면값 인하보다 아픈 낙인 효과",
+    "url": "https://www.mt.co.kr/opinion/2023/06/30/2023062913402448497",
+    "published": "2023-06-30",
+    "quote": "라면값 인하를 전하는 기사의 댓글은 대체로 험악하다. '겨우 50원이냐'는 반응이 대부분이다."
+   },
+   "confidence": "medium",
+   "note": "phóng viên tóm tắt bình luận, không phải đếm."
+  },
+  {
+   "id": "f76",
+   "claim": "2023년 제분업체는 밀가루 공급가를 낮춘 게 아니라 판매장려금을 높여 인하 '효과'를 냈다는 지적이 있었다",
+   "claim_vi": "Năm 2023 có chỉ trích: hãng xay bột không hạ giá bột mà tăng 'tiền khuyến khích bán hàng' cho hãng mì để tạo 'hiệu ứng' giảm giá.",
+   "value": "",
+   "unit": "",
+   "as_of": "2023-06",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "[광화문]라면값 인하보다 아픈 낙인 효과",
+    "url": "https://www.mt.co.kr/opinion/2023/06/30/2023062913402448497",
+    "published": "2023-06-30",
+    "quote": "밀가루 공급가격을 낮춘게 아니라 라면업체에 제공하는 판매장려금을 높여서 인하 '효과'를 만들어 냈기 때문이다."
+   },
+   "confidence": "medium",
+   "note": "bài bình luận (칼럼)."
+  },
+  {
+   "id": "f77",
+   "claim": "온라인 커뮤니티에는 '가격 인하가 아니라 가격 인하 쇼'라는 글이 올라왔다",
+   "claim_vi": "Trên diễn đàn mạng có bài viết: 'đây không phải giảm giá mà là show giảm giá'.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-03",
+   "source": {
+    "outlet": "다모앙 (커뮤니티)",
+    "title": "[반박] \"농심·삼양·오뚜기 라면값 인하...주력 제품은 빠져?\"",
+    "url": "https://damoang.net/free/5940234",
+    "published": "2026-03-12",
+    "quote": "이것은 가격 인하가 아니라 가격 인하 쇼다."
+   },
+   "confidence": "low",
+   "note": "bài diễn đàn (do AI viết theo chính bài đăng), chỉ minh họa cảm xúc người xem; không trích như số liệu."
+  },
+  {
+   "id": "f78",
+   "claim": "이번 인하에 대해 소비자가 가장 많이 찾는 제품이 빠져 체감 효과가 떨어진다는 지적이 나왔다",
+   "claim_vi": "Báo chí: các món được mua nhiều nhất bị loại nên người mua khó cảm thấy giá giảm.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-03",
+   "source": {
+    "outlet": "SBS Biz",
+    "title": "농심 가격인하?…신라면·새우깡 쏙 빠졌다",
+    "url": "https://biz.sbs.co.kr/amp/article/20000297246",
+    "published": "2026-03-12",
+    "quote": "하지만 소비자들이 가장 많이 찾는 제품들이 인하 품목에서 빠지면서 물가인하 체감 효과가 떨어진다는 지적이 나옵니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f79",
+   "claim": "2025년 농심이 값을 올릴 때 팜유는 876달러에서 962달러로 9.8% 올랐지만 소맥은 내렸다",
+   "claim_vi": "Khi Nongshim tăng giá 2025: lúa mì nhập giảm 11%, dầu cọ tăng 9,8% - bị chê là 'tăng giá mánh khóe'.",
+   "value": "9.8",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "비즈워치",
+    "title": "밀가루 가격 내렸는데…'신라면·진라면'은 왜 올랐나",
+    "url": "https://news.bizwatch.co.kr/article/consumer/2025/03/25/0035",
+    "published": "2025-03-25",
+    "quote": "같은 기간 팜유 가격은 876달러에서 962달러로 9.8% 올랐다."
+   },
+   "confidence": "high",
+   "note": "chữ 'kkomsu' có ở đoạn mở bài cùng nguồn; 11% ở f38."
+  },
+  {
+   "id": "f80",
+   "claim": "1000원짜리 신라면 한 봉지를 통째로 원가라고 넉넉히 쳐도, 밀가루 몫은 많아야 약 200원이다 (업계 추산 밀가루 비중 15~20% 중 상한 기준)",
+   "claim_vi": "Coi cả gói Shin 1.000 won là giá vốn (cận trên), phần bột mì nhiều nhất khoảng 200 won (tỷ trọng bột mì 15-20% theo ước tính ngành, lấy mức trên).",
+   "value": "200",
+   "unit": "원",
+   "derived": {
+    "from": [
+     "f05",
+     "f24"
+    ],
+    "calc": "1000*20/100"
+   },
+   "confidence": "medium",
+   "note": "cận trên: giá vốn thật < giá lẻ 1.000 won; tỷ trọng là 업계 추산. Đơn vị bếp: 1 봉지.",
+   "source": {
+    "outlet": "IB토마토",
+    "title": "삼양식품, 밀가루값 인하 수혜…이익률 더 뛸까",
+    "url": "https://www.ibtomato.com/View.aspx?no=17429&type=1",
+    "published": "2026-02-10"
+   }
+  },
+  {
+   "id": "f81",
+   "claim": "농심이 2023년 물건을 1000원어치 팔아 남긴 영업이익은 약 62원이다 (영업이익률 6.2%)",
+   "claim_vi": "Năm 2023 Nongshim bán 1.000 won hàng thì lãi kinh doanh khoảng 62 won (biên 6,2%).",
+   "value": "62",
+   "unit": "원",
+   "derived": {
+    "from": [
+     "f40"
+    ],
+    "calc": "1000*6.2/100"
+   },
+   "confidence": "high",
+   "note": "toàn công ty (hợp nhất), không riêng 신라면; quy về 1.000 won doanh thu.",
+   "source": {
+    "outlet": "CNews",
+    "title": "농심·오뚜기 등 정부 압박에 라면값 내리지만 속쓰린다",
+    "url": "https://www.thecommoditiesnews.com/news/articleView.html?idxno=10812",
+    "published": "2026-03-12"
+   }
+  },
+  {
+   "id": "f82",
+   "claim": "가격 인하 이듬해인 2024년 농심이 1000원어치 팔아 남긴 영업이익은 약 47원으로 줄었다 (영업이익률 4.7%)",
+   "claim_vi": "Năm 2024, sau đợt giảm giá, Nongshim bán 1.000 won hàng chỉ còn lãi kinh doanh khoảng 47 won (biên 4,7%).",
+   "value": "47",
+   "unit": "원",
+   "derived": {
+    "from": [
+     "f40"
+    ],
+    "calc": "1000*4.7/100"
+   },
+   "confidence": "high",
+   "note": "toàn công ty (hợp nhất), không riêng 신라면.",
+   "source": {
+    "outlet": "CNews",
+    "title": "농심·오뚜기 등 정부 압박에 라면값 내리지만 속쓰린다",
+    "url": "https://www.thecommoditiesnews.com/news/articleView.html?idxno=10812",
+    "published": "2026-03-12"
+   }
+  },
+  {
+   "id": "f83",
+   "claim": "공정위 제재 뒤 제분업계는 일제히 사과했다 (CJ제일제당: 국민께 심려를 끼쳐 깊이 사과)",
+   "claim_vi": "Sau án phạt của 공정위, các hãng xay bột đồng loạt xin lỗi (CJ제일제당: xin lỗi sâu sắc vì đã khiến người dân lo lắng).",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "역대급 '6710억' 과징금에 구조적 조치 만지작…고개 숙인 제분업계 긴장",
+    "url": "https://www.mt.co.kr/article/2026052013551040436",
+    "published": "2026-05-20",
+    "quote": "제분업계가 일제히 사과하며 준법 체계 강화 조치에 나섰다"
+   },
+   "confidence": "high",
+   "note": "CJ: '국민 여러분께 심려를 끼쳐드린 점에 대해 깊이 사과 드린다'; 삼양사: '미흡한 부분이 있었다는 점을 무겁게 받아들이고 있다'. Phản hồi của bên bị nói tới (không phản bác)."
+  },
+  {
+   "id": "f84",
+   "claim": "적발된 제분사들은 내부 관리가 미흡했음을 인정하고 재발 방지를 약속했다",
+   "claim_vi": "Các hãng xay bột bị phát hiện thừa nhận quản lý nội bộ yếu kém và hứa không tái phạm.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "역대급 '6710억' 과징금에 구조적 조치 만지작…고개 숙인 제분업계 긴장",
+    "url": "https://www.mt.co.kr/article/2026052013551040436",
+    "published": "2026-05-20",
+    "quote": "적발된 기업들은 내부 시스템 관리가 미흡했음을 인정하고 재발 방지를 약속했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f85",
+   "claim": "2026년 1월 검찰 요청에 따라 7개 제분 법인과 임직원 14명이 고발됐다 (형사 절차는 별도)",
+   "claim_vi": "Tháng 1/2026, theo yêu cầu của viện kiểm sát, 7 pháp nhân xay bột và 14 nhân viên đã bị tố giác (phần hình sự đi riêng).",
+   "value": "14",
+   "unit": "명",
+   "as_of": "2026-01",
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "밀가루 담합 잡자 출고가 최대 8.2% 인하…빵·라면값도 내려갔다",
+    "url": "https://zdnet.co.kr/view/?no=20260521011144",
+    "published": "2026-05-21",
+    "quote": "올해 1월에는 검찰 요청에 따라 7개 법인과 임직원 14명에 대한 고발도 이미 이뤄졌다"
+   },
+   "confidence": "high",
+   "note": "giai đoạn pháp lý theo ngày nguồn (5/2026): đã 고발, chưa thấy kết quả hình sự; lời đọc chỉ nói 'đã tố giác, phán đoán của 검찰 còn để xem'."
+  }
+ ],
+ "controversies": [
+  {
+   "topic": "주력 제품 뺀 '생색·꼼수' 인하",
+   "what_viewers_believe": "Giảm giá chỉ là trò diễn: hãng giảm món ít ai mua, giữ nguyên 신라면/진라면/불닭 mà mình mua.",
+   "fact_ids": [
+    "f04",
+    "f20",
+    "f21",
+    "f22",
+    "f77",
+    "f78"
+   ],
+   "handle": "Đây chính là trục video: xác nhận cảm giác của người xem bằng số (top 5 chỉ 1 món giảm), rồi nói lý do của hãng (biên lãi, xuất khẩu Buldak 80%) một cách công bằng."
+  },
+  {
+   "topic": "정부 압박(관치)으로 내린 값은 결국 다시 오른다",
+   "what_viewers_believe": "Chính phủ ép giảm thì vài năm sau hãng lại tăng; giảm giá chỉ là màn trình diễn chính trị.",
+   "fact_ids": [
+    "f10",
+    "f11",
+    "f16",
+    "f40",
+    "f41",
+    "f62",
+    "f63"
+   ],
+   "handle": "Kể chu kỳ 2022 tăng - 2023 giảm - 2025 tăng lại - 2026 giảm món phụ; nói thẳng: biên lãi Nongshim tụt 6,2% → 4,7% sau 2023 rồi hồi khi tăng giá. Không phán ai đúng ai sai (아무도 잘못하지 않았는데)."
+  },
+  {
+   "topic": "밀가루 담합",
+   "what_viewers_believe": "Bột mì đắt vì các hãng xay bột thông đồng, nên giá mì cũng bị thổi lên.",
+   "fact_ids": [
+    "f52",
+    "f53",
+    "f54",
+    "f01",
+    "f76"
+   ],
+   "handle": "Đúng một phần: có thông đồng thật, bị phạt 671 tỷ won, giá bột B2B từng tăng 61,6%. Nhưng bột mì chỉ ~20% giá vốn mì nên kể cả giảm hết phần thông đồng thì gói mì cũng chỉ rẻ đi vài chục won."
+  },
+  {
+   "topic": "라면 한 봉지 2000원?",
+   "what_viewers_believe": "Mì gói đã đắt khủng khiếp (lời Tổng thống 'nghe nói 2.000 won').",
+   "fact_ids": [
+    "f51",
+    "f46",
+    "f47",
+    "f48"
+   ],
+   "handle": "Đính chính nhẹ: giá trung bình thực tế ~914 won/gói; tăng 26% trong 6 năm, ít hơn kimbap (51%) và jajangmyeon (47%)."
+  },
+  {
+   "topic": "해외에선 잘 팔고 국내는 안 내린다",
+   "what_viewers_believe": "Hãng mì kiếm bộn nhờ xuất khẩu (Buldak, K-ramen) mà vẫn không giảm giá trong nước.",
+   "fact_ids": [
+    "f45",
+    "f56",
+    "f57",
+    "f58",
+    "f59"
+   ],
+   "handle": "Nói công bằng: xuất khẩu kỷ lục là thật, nhưng ở Nhật Nongshim còn TĂNG giá Shin 11,3% trong khi ở Hàn giữ nguyên; Samyang lấy lý do giá xuất khẩu."
+  },
+  {
+   "topic": "분식집 라면은 왜 안 내리나",
+   "what_viewers_believe": "Hãng giảm giá mà quán vẫn bán mì 4.000 won.",
+   "fact_ids": [
+    "f69",
+    "f70"
+   ],
+   "handle": "Một câu: giá bát mì ở quán chủ yếu là tiền công, ga, điện, mặt bằng - gói mì chỉ là phần nhỏ."
+  }
+ ],
+ "seasonal_hook": "Tháng 12: mùa lạnh là mùa mì gói (nấu ở nhà, tích trữ cuối năm); ngày 2/12/2026 số CPI tháng 11 cho thấy thực phẩm chế biến tăng 3,2%, cao nhất 1 năm, trong khi tỷ giá vẫn quanh 1.500 won - người xem đang đi chợ cuối năm và thấy giá không giảm dù năm nay báo chí liên tục nói 'mì đã giảm giá'. Năm 2026 cũng là năm xuất khẩu mì dự kiến lần đầu vượt 2 tỷ USD."
+}

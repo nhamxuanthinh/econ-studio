@@ -1,0 +1,1457 @@
+{
+ "paradox": {
+  "statement": "홍삼은 창고에 1년 매출보다 더 쌓였는데, 홍삼정 값은 3년 만에 또 올랐습니다",
+  "confirmed": true,
+  "evidence": [
+   "f01",
+   "f02",
+   "f47",
+   "f03",
+   "f04",
+   "f08",
+   "f09",
+   "f10"
+  ],
+  "note": "Nghịch lý đứng vững với số liệu công bố: tồn kho KGC인삼공사 cuối 2025 là 1조3610억 won (tăng 1329억 trong 1 năm), lớn hơn cả doanh thu cả năm 1조300억 (≈ 15,9 tháng bán hàng), thị trường hồng sâm thu hẹp từ 1조4710억 (2021) còn 9536억 (2025) — vậy mà tháng 10/2025 giá 홍삼정 lại tăng 4,7% (lần trước 2022: 19만8000 → 21만1000 won). Lớp thứ hai (lịch sử): 10 năm tới 2024 giá sâm tươi 10 củ giảm từ hơn 4만 còn 2만6000 won (gần -40%), mà giá 홍삼정 240g chưa bao giờ giảm (18만5000 năm 2012 → 21만1000 năm 2022 → ≈22만 sau 2025). CẢNH BÁO bắt buộc nói trong kịch bản: năm 2026 giá sâm tươi ở vùng trồng đã bật lại (+41,2%, 3만2931 won/750g) vì diện tích và sản lượng giảm mạnh — tức là 'sâm thô ở ruộng giờ thiếu, nhưng hàng hồng sâm thành phẩm trong kho vẫn ứ'. Đừng nói 'giá sâm ở ruộng đang rớt' như hiện tại; nói 'mười năm rớt, năm nay mới bật lại'. Thước đo: 4만→2만6000 là giá 수삼 10 củ/채 (750g) theo lời ban khẩn cấp nông dân (기고, 2024); 3만2931 là giá trung bình 수삼 750g năm 2026 (매일신문); 3만2750 là giá sỉ 원삼 tại 금산수삼센터 ngày 16/10/2026. Giá 홍삼정 22만 là giá ĐỀ XUẤT tính suy (21만1000 × 1,047), không phải giá niêm yết đã đọc được; giá bán thực tế online dao động 17만~22만. Tồn kho 1조3610억 là toàn bộ 재고자산 của KGC (gồm cả nguyên liệu sâm, bán thành phẩm), không chỉ hũ 홍삼정."
+ },
+ "angle_note": "Kể quanh một hũ 정관장 홍삼정 240g — món quà biếu Tết/Chuseok mà người 60+ mua hoặc nhận gần như năm nào cũng có. Khung 'người mua tỉnh táo': bạn nghĩ 'hồng sâm đắt vì sâm 6 năm quý' là đúng một nửa; nửa còn lại là nguyên liệu chỉ chiếm phần nhỏ trong giá, phần lớn là thương hiệu - quảng cáo - kênh bán, và hàng ứ không làm giá giảm vì hồng sâm để được lâu, hãng chọn mua ít sâm của nông dân hơn là hạ giá. Kết bằng mẹo: so giá theo gram, xem hàm lượng 진세노사이드 trên nhãn, đừng mua sát lễ ở kênh giá niêm yết.",
+ "topic_fit": {
+  "scores": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "T4": 1,
+   "T5": 1,
+   "T6": 1,
+   "T7": 1
+  },
+  "angle": "Một vật: hũ 홍삼정 240g (khoảng 22만 won, ăn 3g/ngày = 80 ngày). Nghịch lý < 25 chữ: '창고엔 쌓였는데 홍삼정은 또 올랐다'. Người xem là người mua/biếu, khung 'biết rồi thì mua khôn': không phải 'bị lừa', mà là hiểu giá gồm những gì và cách trả ít hơn cho cùng hàm lượng. Không đổi góc: điểm 8/8 >= 6. Lưu ý T6: 09-ko (한우) cùng kiểu 'giá gốc rớt, giá bán lẻ giữ', nhưng khác vật nên vẫn 1.",
+  "verdict_quote": "이제 홍삼은 안 사요",
+  "why": "Không có điểm 0."
+ },
+ "facts": [
+  {
+   "id": "f01",
+   "claim": "KGC인삼공사 재고자산은 2025년 말 1조3610억원으로 1년 새 1329억원 늘었다",
+   "claim_vi": "Tồn kho (tài sản tồn kho) của KGC cuối 2025 là 1조3610억 won, tăng 1329억 won trong một năm",
+   "value": "1조3610억",
+   "unit": "원",
+   "as_of": "2025",
+   "source": {
+    "outlet": "소셜밸류",
+    "title": "[SV 리포트] KGC, 매출 줄었지만 이익 개선…8년 만에 배당 실시",
+    "url": "https://www.socialvalue.kr/news/view/1065617415451882",
+    "published": "2026-05-21",
+    "quote": "2025년 말 인삼공사의 재고자산은 1조3610억원으로 전년 1조2281억원보다 1329억원 늘었다."
+   },
+   "confidence": "high",
+   "note": "재고자산 toàn công ty (nguyên liệu + bán thành phẩm + thành phẩm), theo 감사보고서 (별도). Không chỉ là hũ 홍삼정. Cùng bài báo ghi chú: '홍삼 사업 특성상 장기 보관 재고가 불가피' (f79) — nói kèm điều này khi đặt tồn kho cạnh doanh thu."
+  },
+  {
+   "id": "f02",
+   "claim": "연간 매출 1조300억원보다도 많은 재고를 안고 있다",
+   "claim_vi": "Tồn kho còn lớn hơn cả doanh thu cả năm 1조300억 won",
+   "value": "1조300억",
+   "unit": "원",
+   "as_of": "2025",
+   "source": {
+    "outlet": "소셜밸류",
+    "title": "[SV 리포트] KGC, 매출 줄었지만 이익 개선…8년 만에 배당 실시",
+    "url": "https://www.socialvalue.kr/news/view/1065617415451882",
+    "published": "2026-05-21",
+    "quote": "연간 매출 1조300억원보다도 많은 재고를 안고 있는 셈이다."
+   },
+   "confidence": "high",
+   "note": "Doanh thu riêng lẻ (별도). CEO스코어데일리 ghi 1조1370억 (-12,6%) — có lẽ số hợp nhất/khác cơ sở; đừng trộn hai số."
+  },
+  {
+   "id": "f03",
+   "claim": "2025년 정관장 홍삼정 가격이 4.7% 올랐다",
+   "claim_vi": "Năm 2025 giá 홍삼정 của 정관장 tăng 4,7%",
+   "value": "4.7",
+   "unit": "%",
+   "as_of": "2025-10",
+   "source": {
+    "outlet": "뉴스1",
+    "title": "[단독] \"뿌리삼 수급 부족에\"…정관장, 추석 후 3년 만에 가격 인상",
+    "url": "https://www.news1.kr/industry/distribution/5928750",
+    "published": "2025-09-30",
+    "quote": "제품별로는 뿌리삼은 7.5%, 홍삼정은 4.7%, 에브리타임은 4.9%씩 가격을 올린다."
+   },
+   "confidence": "high",
+   "note": "Áp dụng từ 13/10/2025, sau Chuseok. Lý do hãng nêu: 뿌리삼 thiếu do khí hậu, chi phí sản xuất tăng. 매일일보 ghi 7% cho 홍삼정 — đa số báo ghi 4,7%."
+  },
+  {
+   "id": "f04",
+   "claim": "정관장 가격 조정은 2022년 8월 이후 3년 만이다",
+   "claim_vi": "Lần tăng giá này cách lần trước (8/2022) 3 năm",
+   "value": "3",
+   "unit": "년",
+   "as_of": "2025",
+   "source": {
+    "outlet": "이투데이",
+    "title": "정관장, 3년 만에 가격 인상...KGC인삼공사 “뿌리삼 수급 부족”",
+    "url": "https://www.etoday.co.kr/news/view/2511771",
+    "published": "2025-09-30",
+    "quote": "KGC인삼공사의 가격 조정은 2022년 8월 이후 3년 만이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f05",
+   "claim": "홍삼정 240g 권장소비자가격은 19만8000원에서 21만1000원으로 6.6% 올랐다",
+   "claim_vi": "Giá đề xuất 홍삼정 240g tăng từ 198.000 lên 211.000 won (+6,6%) năm 2022",
+   "value": "21만1000",
+   "unit": "원",
+   "as_of": "2022",
+   "source": {
+    "outlet": "아시아경제 (네이트 뉴스)",
+    "title": "\"홍삼도 오른다\" 정관장, 11년 만에 가격 인상",
+    "url": "https://news.nate.com/view/20220723n02955",
+    "published": "2022-07-23",
+    "quote": "이에 따라 정관장 홍삼정 240g의 권장 소비자가격은 기존 19만8000원에서 21만1000원으로, 에브리타임은 9만6000원에서 10만2000원으로 각각 6.6%, 6.3% 비싸진다."
+   },
+   "confidence": "high",
+   "note": "Giá đề xuất (권장소비자가격), không phải giá bán thực tế online."
+  },
+  {
+   "id": "f06",
+   "claim": "2022년 인상은 2011년 이후 11년 만이었다",
+   "claim_vi": "Lần tăng 2022 là lần đầu sau 11 năm (kể từ 2011)",
+   "value": "11",
+   "unit": "년",
+   "as_of": "2022",
+   "source": {
+    "outlet": "아시아경제 (네이트 뉴스)",
+    "title": "\"홍삼도 오른다\" 정관장, 11년 만에 가격 인상",
+    "url": "https://news.nate.com/view/20220723n02955",
+    "published": "2022-07-23",
+    "quote": "정관장 제품의 가격 인상은 2011년 이후 11년 만이다."
+   },
+   "confidence": "high",
+   "note": "Tức là suốt 2011-2022 giá không giảm dù giá sâm tươi rớt."
+  },
+  {
+   "id": "f07",
+   "claim": "2012년 정관장 홍삼정 240g은 18만 5,000원이었다",
+   "claim_vi": "Năm 2012 hũ 홍삼정 240g giá 185.000 won",
+   "value": "18만 5,000",
+   "unit": "원",
+   "as_of": "2012",
+   "source": {
+    "outlet": "노컷뉴스",
+    "title": "정관장 홍삼정 플러스 '가격 꼼수 인상' 논란",
+    "url": "https://nocutnews.co.kr/news/4234378",
+    "published": "2012-01-10",
+    "quote": "설 연휴 대목을 앞두고 '정관장 홍삼정'(240ｇ·18만 5,000원)이 가격 꼼수 인상 논란에 빠졌다."
+   },
+   "confidence": "medium",
+   "note": "Cùng thời có bản 'plus' 19만8000 thay dần bản cũ; giá 19만8000 năm 2022 trước tăng chính là giá bản plus. So sánh 18만5000 → 22만 phải nói 'nhãn hàng thay đổi'."
+  },
+  {
+   "id": "f08",
+   "claim": "2025년 인상 뒤 홍삼정 240g 권장가는 약 22만 원으로 추정된다",
+   "claim_vi": "Sau đợt tăng 2025, giá đề xuất hũ 240g ước khoảng 220.917 won (~22만)",
+   "value": "220917",
+   "unit": "원",
+   "derived": {
+    "from": [
+     "f05",
+     "f03"
+    ],
+    "calc": "211000*(100+4.7)/100"
+   },
+   "confidence": "medium",
+   "note": "Số suy ra từ 2022 + 4,7%. Đã có giá niêm yết trực tiếp 220.000 won (f75) — dùng f75 cho lời đọc; f08 chỉ để đối chiếu.",
+   "source": {
+    "outlet": "아시아경제 (네이트 뉴스)",
+    "title": "\"홍삼도 오른다\" 정관장, 11년 만에 가격 인상",
+    "url": "https://news.nate.com/view/20220723n02955",
+    "published": "2022-07-23"
+   }
+  },
+  {
+   "id": "f09",
+   "claim": "10년 전 4만 원이 웃돌던 수삼 10뿌리 한 채가 지금은 2만 6,000원에 불과하다",
+   "claim_vi": "10 năm trước 1 '채' sâm tươi 10 củ hơn 40.000 won, nay (đầu 2024) chỉ 26.000 won",
+   "value": "2만 6,000",
+   "unit": "원/채(750g)",
+   "as_of": "2024",
+   "source": {
+    "outlet": "농업인신문 (기고)",
+    "title": "지금이 인삼산업의 붕괴를 막을 골든타임",
+    "url": "https://www.nongupin.co.kr/news/articleView.html?idxno=100980",
+    "published": "2024-02-02",
+    "quote": "소비가 위축되면서 10년 전 4만 원이 웃돌았던 수삼 10뿌리 한 채의 가격이 지금은 2만 6,000원에 불과하다."
+   },
+   "confidence": "medium",
+   "note": "Bài viết của 이홍철, chủ tịch ban khẩn cấp nông dân trồng sâm (một phía). Giá sỉ sâm tươi ở vùng trồng."
+  },
+  {
+   "id": "f10",
+   "claim": "모든 물가가 오르는 동안 인삼은 거의 40% 하락했다",
+   "claim_vi": "Trong khi mọi giá cả tăng, giá sâm giảm gần 40%",
+   "value": "40",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "농업인신문 (기고)",
+    "title": "지금이 인삼산업의 붕괴를 막을 골든타임",
+    "url": "https://www.nongupin.co.kr/news/articleView.html?idxno=100980",
+    "published": "2024-02-02",
+    "quote": "모든 물가가 오르는 동안 인삼은 거의 40% 하락했는데, 지난 10여년간 소비자물가상승률이 매년 평균 2% 가량이 상승한 것을 감안하면 사실상 60% 이상 떨어진 셈이다."
+   },
+   "confidence": "medium",
+   "note": "Danh nghĩa ~-40%, thực (trừ lạm phát) >-60% theo tác giả."
+  },
+  {
+   "id": "f11",
+   "claim": "인삼 생산액은 2012년 1조 831억원에서 2022년 7,709억원으로 30% 가량 떨어졌다",
+   "claim_vi": "Giá trị sản xuất sâm giảm từ 1조831억 (2012) còn 7.709억 won (2022), khoảng -30%",
+   "value": "7,709억",
+   "unit": "원",
+   "as_of": "2022",
+   "source": {
+    "outlet": "농업인신문 (기고)",
+    "title": "지금이 인삼산업의 붕괴를 막을 골든타임",
+    "url": "https://www.nongupin.co.kr/news/articleView.html?idxno=100980",
+    "published": "2024-02-02",
+    "quote": "2012년 1조 831억원이었던 인삼 생산액도 2022년에는 7,709억원으로 30% 가량 떨어지면서 인삼농사를 포기하는 농가도 늘어나고 있다."
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f12",
+   "claim": "KGC인삼공사와 인삼농협 등의 민간 수매량은 전체 생산량의 30%에 못 미친다",
+   "claim_vi": "Lượng thu mua của KGC và các hợp tác xã sâm chưa tới 30% tổng sản lượng",
+   "value": "30",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "농업인신문 (기고)",
+    "title": "지금이 인삼산업의 붕괴를 막을 골든타임",
+    "url": "https://www.nongupin.co.kr/news/articleView.html?idxno=100980",
+    "published": "2024-02-02",
+    "quote": "하지만 KGC인삼공사와 인삼농협 등의 민간 수매량은 전체 생산량의 30%에 못 미친다."
+   },
+   "confidence": "medium",
+   "note": "Sâm không nằm trong diện chính phủ thu mua như gạo, cải thảo."
+  },
+  {
+   "id": "f13",
+   "claim": "2022년 인삼 수매가격은 전년 대비 7.1% 인상하는 데 그쳤다 (농가 요구 18%)",
+   "claim_vi": "Năm 2022 giá thu mua sâm chỉ tăng 7,1%, trong khi nông dân đòi 18%",
+   "value": "7.1",
+   "unit": "%",
+   "as_of": "2022",
+   "source": {
+    "outlet": "농업인신문 (기고)",
+    "title": "지금이 인삼산업의 붕괴를 막을 골든타임",
+    "url": "https://www.nongupin.co.kr/news/articleView.html?idxno=100980",
+    "published": "2024-02-02",
+    "quote": "2022년 KGC인삼공사와 인삼 농가는 인삼 수매가격을 두고 논의했지만 전년 대비 7.1% 인상하는데 그쳤다. 당시 인삼 농가들은 18%를 요구했지만 50% 수준에 그친 것이다."
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f14",
+   "claim": "농협과 인삼공사의 수매 비중은 2016년 48%에서 2020년 30%로 줄었다",
+   "claim_vi": "Tỷ lệ sản lượng được NH và KGC thu mua giảm từ 48% (2016) xuống 30% (2020)",
+   "value": "30",
+   "unit": "%",
+   "as_of": "2020",
+   "source": {
+    "outlet": "팜인사이트",
+    "title": "인삼 공급 증가, 소비 부진 겹쳐 가격 폭락",
+    "url": "https://www.farminsight.net/news/articleView.html?idxno=8130",
+    "published": "2021-10",
+    "quote": "농협과 인삼공사는 2016년 1만256톤을 수매해 전체 생산량의 48%를 수매했으나, 2018년에는 8,885톤으로 전체 물량의 32%로 수매량과 비중 모두 감소했고, 지난해에는 6,988톤으로 전체 물량의 30%로 급감했다."
+   },
+   "confidence": "high",
+   "note": "'지난해' = 2020 (bài 2021, dựa trên thông cáo 농식품부 về vụ thu hoạch 2021)."
+  },
+  {
+   "id": "f15",
+   "claim": "2021년 12월 인삼류 재고액은 모두 합치면 1조9000억원에 육박한다 (KGC인삼공사 1조1818억원)",
+   "claim_vi": "Tháng 12/2021 tổng tồn kho các loại sâm gần 1조9000억 won (riêng KGC 1조1818억)",
+   "value": "1조9000억",
+   "unit": "원",
+   "as_of": "2021-12",
+   "source": {
+    "outlet": "농민신문",
+    "title": "재고만 1.9조원 육박…인삼종주국 ‘뿌리’가 흔들린다",
+    "url": "https://www.nongmin.com/news/NEWS/ECO/CMS/354360/view",
+    "published": "2022-04-20",
+    "quote": "고려인삼연합회에 따르면 지난해 12월 기준 인삼류 재고액은 KGC인삼공사가 1조1818억원, 11개 인삼농협과 농협홍삼이 2972억원, 일반 인삼 기업체와 농가가 4000억원 등 모두 합치면 1조9000억원에 육박한다."
+   },
+   "confidence": "high",
+   "note": "Số cũ (2021) cho phần lịch sử; số KGC mới nhất là f01."
+  },
+  {
+   "id": "f16",
+   "claim": "가공용 파삼값은 20년 전 1채당 1만8000원이었는데 2021년엔 8000∼9000원으로 떨어졌다",
+   "claim_vi": "Sâm vụn dùng để chế biến: 20 năm trước 18.000 won/채, năm 2021 chỉ 8.000-9.000 won",
+   "value": "1만8000",
+   "unit": "원/채(750g)",
+   "as_of": "2021",
+   "source": {
+    "outlet": "농민신문",
+    "title": "재고만 1.9조원 육박…인삼종주국 ‘뿌리’가 흔들린다",
+    "url": "https://www.nongmin.com/news/NEWS/ECO/CMS/354360/view",
+    "published": "2022-04-20",
+    "quote": "가공용 등의 원료로 사용되는 파삼값은 20년 전에도 1채(750ｇ)당 1만8000원이 나갔는데 지난해에는 8000∼9000원으로 떨어지는 등 인삼값만 오히려 물가에 역행하고 있다"
+   },
+   "confidence": "high",
+   "note": "파삼 = sâm gãy/vụn, nguyên liệu chế biến (gần với nguyên liệu hồng sâm cô đặc)."
+  },
+  {
+   "id": "f17",
+   "claim": "750g 기준 수삼 평균가격은 2만3천326원에서 올해 3만2천931원으로 41.2% 올랐다",
+   "claim_vi": "Năm 2026 giá trung bình sâm tươi 750g tăng từ 23.326 lên 32.931 won (+41,2%)",
+   "value": "3만2천931",
+   "unit": "원/750g",
+   "as_of": "2026",
+   "source": {
+    "outlet": "매일신문",
+    "title": "인삼 생산량 1년 새 18.7% 급감…수삼값 지난해 보다 41.18% 급등",
+    "url": "https://www.imaeil.com/page/view/2026083012172124676",
+    "published": "2026-09-01",
+    "quote": "750g 기준 수삼 평균가격은 2024년과 2025년 2만3천326원에서 올해 3만2천931원으로 41.2% 올랐다."
+   },
+   "confidence": "high",
+   "note": "TWIST 2026: giá sâm tươi bật lại vì thiếu hàng. Không còn 'giá sâm đang rớt'."
+  },
+  {
+   "id": "f18",
+   "claim": "2024년 전국 인삼 생산량은 1만8천272톤으로 18.7% 감소했다",
+   "claim_vi": "Sản lượng sâm 2024: 18.272 tấn, giảm 18,7% so với 2023",
+   "value": "1만8천272",
+   "unit": "톤",
+   "as_of": "2024",
+   "source": {
+    "outlet": "매일신문",
+    "title": "인삼 생산량 1년 새 18.7% 급감…수삼값 지난해 보다 41.18% 급등",
+    "url": "https://www.imaeil.com/page/view/2026083012172124676",
+    "published": "2026-09-01",
+    "quote": "농림축산식품부의 '2024년 인삼 통계자료집'에 따르면 지난해 전국 인삼 생산량은 1만8천272톤(t)으로, 2023년 2만2천471t보다 4천199t(18.7%) 감소했다."
+   },
+   "confidence": "high",
+   "note": "Số thống kê chính thức mới nhất tìm được (2024); chưa thấy bản 2025."
+  },
+  {
+   "id": "f19",
+   "claim": "인삼 재배면적은 1만1천745㏊에서 1만585㏊로 9.9% 줄었다",
+   "claim_vi": "Diện tích trồng sâm giảm từ 11.745 ha (2023) xuống 10.585 ha (2024), -9,9%",
+   "value": "1만585",
+   "unit": "ha",
+   "as_of": "2024",
+   "source": {
+    "outlet": "매일신문",
+    "title": "인삼 생산량 1년 새 18.7% 급감…수삼값 지난해 보다 41.18% 급등",
+    "url": "https://www.imaeil.com/page/view/2026083012172124676",
+    "published": "2026-09-01",
+    "quote": "같은 기간 전국 인삼 재배면적은 1만1천745㏊에서 1만585㏊로 9.9%, 재배농가는 1만7천662호에서 1만5천877호로 각각 10.1% 줄었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f20",
+   "claim": "신규 재배면적은 2008년 5천263㏊에서 1천667㏊로 16년 사이 68.3% 줄었다",
+   "claim_vi": "Diện tích trồng mới giảm từ 5.263 ha (2008) còn 1.667 ha (2024), -68,3% trong 16 năm",
+   "value": "68.3",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "매일신문",
+    "title": "인삼 생산량 1년 새 18.7% 급감…수삼값 지난해 보다 41.18% 급등",
+    "url": "https://www.imaeil.com/page/view/2026083012172124676",
+    "published": "2026-09-01",
+    "quote": "2008년 5천263㏊였던 전국 신규 재배면적은 지난해 1천667㏊로 16년 사이 68.3% 줄었다."
+   },
+   "confidence": "high",
+   "note": "Nỗi lo tương lai: sâm 4-6 năm mới thu, diện tích trồng mới quyết định nguồn cung 2028-2030."
+  },
+  {
+   "id": "f21",
+   "claim": "금산수삼센터 원삼 도매가격은 1채(750g)당 3만2750원으로 지난해 10월보다 35.3% 높았다",
+   "claim_vi": "Giá sỉ sâm tươi tại chợ 금산 ngày 16/10/2026: 32.750 won/채 (750g), cao hơn 35,3% so với tháng 10 năm trước",
+   "value": "3만2750",
+   "unit": "원/채(750g)",
+   "as_of": "2026-10",
+   "source": {
+    "outlet": "농민신문",
+    "title": "“‘인삼’ 작황은 예년 수준, 농가수는 감소”…논산·금산 수확현장 가보니",
+    "url": "https://www.nongmin.com/article/20261019500754",
+    "published": "2026-10-19",
+    "quote": "금산수삼센터에 따르면 16일 ‘원삼’ 도매가격은 1채(750g)당 3만2750원으로, 지난해 10월 평균(2만4200원)보다 35.3% 높았다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f22",
+   "claim": "인삼 재배면적은 2022년 1만4734㏊에서 2024년 1만585㏊로 연속해서 줄었다",
+   "claim_vi": "Diện tích trồng sâm giảm liên tục: 14.734 ha (2022) → 10.585 ha (2024)",
+   "value": "1만4734",
+   "unit": "ha",
+   "as_of": "2022",
+   "source": {
+    "outlet": "농민신문",
+    "title": "“‘인삼’ 작황은 예년 수준, 농가수는 감소”…논산·금산 수확현장 가보니",
+    "url": "https://www.nongmin.com/article/20261019500754",
+    "published": "2026-10-19",
+    "quote": "인삼 재배면적은 2022년 1만4734㏊에서 2023년 1만1745㏊, 2024년 1만585㏊로 연속해서 줄었다."
+   },
+   "confidence": "high",
+   "note": "Nguồn gốc: 농식품부 '2025 농림축산식품 주요통계'."
+  },
+  {
+   "id": "f23",
+   "claim": "홍삼 시장 규모는 2021년 1조4710억원에서 2024년 9509억원으로 하락했다",
+   "claim_vi": "Thị trường hồng sâm (TPCN) giảm từ 1조4710억 (2021) xuống 9.509억 won (2024)",
+   "value": "9509억",
+   "unit": "원",
+   "as_of": "2024",
+   "source": {
+    "outlet": "CEO스코어데일리",
+    "title": "KGC, CI 변경하며 사업포트폴리오 강화",
+    "url": "https://ceoscoredaily.com/page/view/2026033114495220878",
+    "published": "2026-04-01",
+    "quote": "한국건강기능식품협회에 따르면 2021년 1조4710억원이던 홍삼 시장 규모는 2024년 9509억원으로 하락했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f24",
+   "claim": "홍삼 시장은 2025년 9536억원으로 소폭 올랐지만 5년간 약 5000억원이 증발했다",
+   "claim_vi": "2025 thị trường hồng sâm nhích lên 9.536억 won nhưng 5 năm đã bốc hơi khoảng 5.000억",
+   "value": "9536억",
+   "unit": "원",
+   "as_of": "2025",
+   "source": {
+    "outlet": "CEO스코어데일리",
+    "title": "KGC, CI 변경하며 사업포트폴리오 강화",
+    "url": "https://ceoscoredaily.com/page/view/2026033114495220878",
+    "published": "2026-04-01",
+    "quote": "이후 2025년 9536억원으로 소폭 상승 했지만 5년간 약 5000억원이 증발했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f25",
+   "claim": "KGC인삼공사 국내 매출은 2019년 1조2704억원에서 지난해 8000억원대까지 줄었다",
+   "claim_vi": "Doanh thu nội địa của KGC giảm từ 1조2704억 (2019) xuống mức 8.000억 won (2025)",
+   "value": "1조2704억",
+   "unit": "원",
+   "as_of": "2025",
+   "source": {
+    "outlet": "CEO스코어데일리",
+    "title": "KGC, CI 변경하며 사업포트폴리오 강화",
+    "url": "https://ceoscoredaily.com/page/view/2026033114495220878",
+    "published": "2026-04-01",
+    "quote": "국내 매출은 2019년 1조2704억원에서 지난해 8000억원대까지 줄어들며 홍삼 시장 축소 영향을 직격탄으로 맞았다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f26",
+   "claim": "홍삼 수출액은 2022년 7172만달러에서 2025년 4094만달러로 줄었다",
+   "claim_vi": "Xuất khẩu hồng sâm giảm từ 71,72 triệu USD (2022) xuống 40,94 triệu USD (2025)",
+   "value": "4094만",
+   "unit": "달러",
+   "as_of": "2025",
+   "source": {
+    "outlet": "파이낸셜뉴스",
+    "title": "인삼 생산비용 오르는데 소비는 줄어… 농가·업계 커지는 한숨",
+    "url": "https://www.fnnews.com/news/202610191829261720",
+    "published": "2026-10-19",
+    "quote": "2022년 7172만달러에 달했던 홍삼 수출액은 2023년 6267만달러, 2024년 5816만달러, 2025년 4094만달러로 줄었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f27",
+   "claim": "올 상반기 인삼 수출액은 6170만달러로 전년동기대비 33.2% 급감했다",
+   "claim_vi": "6 tháng đầu 2026 xuất khẩu sâm 61,7 triệu USD, giảm 33,2%",
+   "value": "33.2",
+   "unit": "%",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "파이낸셜뉴스",
+    "title": "인삼 생산비용 오르는데 소비는 줄어… 농가·업계 커지는 한숨",
+    "url": "https://www.fnnews.com/news/202610191829261720",
+    "published": "2026-10-19",
+    "quote": "19일 농식품수출정보(KATI)와 업계에 따르면 올 상반기까지 국내 인삼 수출액은 6170만달러로 전년동기대비 33.2% 급감했다."
+   },
+   "confidence": "high",
+   "note": "Hàng không xuất được cũng là một lý do kho đầy."
+  },
+  {
+   "id": "f28",
+   "claim": "홍삼정 평균 제조원가는 5만 2790원으로 판매가격의 31.3%로 추정됐다",
+   "claim_vi": "Giá thành sản xuất bình quân hũ 240g ước 52.790 won, chỉ 31,3% giá bán",
+   "value": "31.3",
+   "unit": "%",
+   "as_of": "2018",
+   "source": {
+    "outlet": "부산일보",
+    "title": "홍삼 제조원가, 판매가의 31%에 불과",
+    "url": "https://www.busan.com/view/busan/view.php?code=20180219000222",
+    "published": "2018-02-19",
+    "quote": "소비자단체협의회는 원재료비, 노무비, 경비 등을 합산해 원가를 추정한 결과 홍삼정의 평균 제조원가는 5만 2790원으로 판매가격의 31.3%에 불과한 것으로 분석됐다."
+   },
+   "confidence": "medium",
+   "note": "Ước tính của 한국소비자단체협의회 dùng tỷ lệ cơ cấu chi phí bình quân ngành thực phẩm, không phải số kế toán thật của hãng. Dùng kèm '소비자단체 추정'. Số cũ (2018)."
+  },
+  {
+   "id": "f29",
+   "claim": "수삼가격이 2014~2016년 6%나 하락했지만 홍삼 판매가격에는 영향을 미치지 못했다",
+   "claim_vi": "Giá sâm tươi 2014-2016 giảm 6% nhưng giá bán hồng sâm không đổi",
+   "value": "6",
+   "unit": "%",
+   "as_of": "2016",
+   "source": {
+    "outlet": "부산일보",
+    "title": "홍삼 제조원가, 판매가의 31%에 불과",
+    "url": "https://www.busan.com/view/busan/view.php?code=20180219000222",
+    "published": "2018-02-19",
+    "quote": "특히 수삼가격이 2014~2016년 6%나 하락했음에도 홍삼 판매가격에는 영향을 미치지 못했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f30",
+   "claim": "일반 식품제조업체의 매출 원가율이 78%인데 한국인삼공사는 46%에 그쳤다",
+   "claim_vi": "Tỷ lệ giá vốn/doanh thu: ngành thực phẩm 78%, KGC chỉ 46%",
+   "value": "46",
+   "unit": "%",
+   "as_of": "2016",
+   "source": {
+    "outlet": "부산일보",
+    "title": "홍삼 제조원가, 판매가의 31%에 불과",
+    "url": "https://www.busan.com/view/busan/view.php?code=20180219000222",
+    "published": "2018-02-19",
+    "quote": "특히 일반 식품제조업체의 매출 원가율이 78%인데 비해 한국인삼공사는 46%에 그쳐 동종업계 매출 원가율보다 크게 낮은 것으로 나타났다."
+   },
+   "confidence": "medium",
+   "note": "Số 2016-2018; chưa có số mới tương đương."
+  },
+  {
+   "id": "f31",
+   "claim": "한국인삼공사는 2016년 매출액 대비 광고선전비 비율이 11.3%로 식품제조업계 평균 1.89%보다 높았다",
+   "claim_vi": "2016 KGC chi quảng cáo 11,3% doanh thu, ngành thực phẩm trung bình 1,89%",
+   "value": "11.3",
+   "unit": "%",
+   "as_of": "2016",
+   "source": {
+    "outlet": "부산일보",
+    "title": "홍삼 제조원가, 판매가의 31%에 불과",
+    "url": "https://www.busan.com/view/busan/view.php?code=20180219000222",
+    "published": "2018-02-19",
+    "quote": "금융감독원의 감사보고서를 보면 한국인삼공사는 2016년 매출액 대비 광고선전비 비율이 11.3%로, 식품제조업계 평균인 1.89%보다 크게 높은 것으로 나타났다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f32",
+   "claim": "인삼공사 판매비와관리비는 2024년 5021억원에서 2025년 4568억원으로 줄었다",
+   "claim_vi": "Chi phí bán hàng và quản lý của KGC: 5.021억 (2024) → 4.568억 won (2025)",
+   "value": "4568억",
+   "unit": "원",
+   "as_of": "2025",
+   "source": {
+    "outlet": "소셜밸류",
+    "title": "[SV 리포트] KGC, 매출 줄었지만 이익 개선…8년 만에 배당 실시",
+    "url": "https://www.socialvalue.kr/news/view/1065617415451882",
+    "published": "2026-05-21",
+    "quote": "실제로 인삼공사의 ▲판매비와관리비는 2024년 5021억원에서 2025년 4568억원으로 약 454억원 줄었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f33",
+   "claim": "인삼공사 광고선전비는 1456억원에서 1091억원으로 365억원 감소했다",
+   "claim_vi": "Chi quảng cáo của KGC giảm từ 1.456억 (2024) xuống 1.091억 won (2025)",
+   "value": "1091억",
+   "unit": "원",
+   "as_of": "2025",
+   "source": {
+    "outlet": "소셜밸류",
+    "title": "[SV 리포트] KGC, 매출 줄었지만 이익 개선…8년 만에 배당 실시",
+    "url": "https://www.socialvalue.kr/news/view/1065617415451882",
+    "published": "2026-05-21",
+    "quote": "▲광고선전비는 1456억원에서 1091억원으로 365억원 감소했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f34",
+   "claim": "2025년 판매비와관리비는 매출의 약 44%였다",
+   "claim_vi": "Năm 2025 chi phí bán hàng-quản lý ≈ 44,3% doanh thu (cứ 100 won bán ra thì ~44 won là bán hàng/quảng cáo/quản lý)",
+   "value": "44.3",
+   "unit": "%",
+   "derived": {
+    "from": [
+     "f32",
+     "f02"
+    ],
+    "calc": "456800000000/1030000000000*100"
+   },
+   "confidence": "high",
+   "note": "Cả hai số cùng từ báo cáo kiểm toán riêng lẻ 2025.",
+   "source": {
+    "outlet": "소셜밸류",
+    "title": "[SV 리포트] KGC, 매출 줄었지만 이익 개선…8년 만에 배당 실시",
+    "url": "https://www.socialvalue.kr/news/view/1065617415451882",
+    "published": "2026-05-21"
+   }
+  },
+  {
+   "id": "f35",
+   "claim": "2025년 광고선전비는 매출의 약 10.6%였다",
+   "claim_vi": "Năm 2025 chi quảng cáo ≈ 10,6% doanh thu (ngành thực phẩm trung bình 1,89% theo số 2016)",
+   "value": "10.6",
+   "unit": "%",
+   "derived": {
+    "from": [
+     "f33",
+     "f02"
+    ],
+    "calc": "109100000000/1030000000000*100"
+   },
+   "confidence": "high",
+   "source": {
+    "outlet": "소셜밸류",
+    "title": "[SV 리포트] KGC, 매출 줄었지만 이익 개선…8년 만에 배당 실시",
+    "url": "https://www.socialvalue.kr/news/view/1065617415451882",
+    "published": "2026-05-21"
+   }
+  },
+  {
+   "id": "f36",
+   "claim": "인삼공사 영업이익은 989억1774만원으로 48.2% 증가했다",
+   "claim_vi": "Lợi nhuận hoạt động 2025 của KGC 989억 won, tăng 48,2%",
+   "value": "48.2",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "소셜밸류",
+    "title": "[SV 리포트] KGC, 매출 줄었지만 이익 개선…8년 만에 배당 실시",
+    "url": "https://www.socialvalue.kr/news/view/1065617415451882",
+    "published": "2026-05-21",
+    "quote": "반면 영업이익은 989억1774만원으로 전년 667억4418만원 대비 48.2% 증가했다."
+   },
+   "confidence": "high",
+   "note": "'Bên ổn': doanh thu giảm nhưng lãi tăng nhờ cắt quảng cáo, chi phí — và giá tăng."
+  },
+  {
+   "id": "f37",
+   "claim": "KGC인삼공사가 지난해 모회사 KT&G에 499억원을 배당했다",
+   "claim_vi": "Năm 2025 KGC trả cổ tức 499억 won cho công ty mẹ KT&G",
+   "value": "499억",
+   "unit": "원",
+   "as_of": "2025",
+   "source": {
+    "outlet": "소셜밸류",
+    "title": "[SV 리포트] KGC, 매출 줄었지만 이익 개선…8년 만에 배당 실시",
+    "url": "https://www.socialvalue.kr/news/view/1065617415451882",
+    "published": "2026-05-21",
+    "quote": "KGC인삼공사(이하 인삼공사)가 지난해 모회사 KT&G에 499억원을 배당했다."
+   },
+   "confidence": "high",
+   "note": "Lần đầu sau khoảng 8 năm. Bối cảnh: dòng tiền hoạt động âm 301억."
+  },
+  {
+   "id": "f38",
+   "claim": "홍삼정 240g 1g당 가격은 정관장 825원, 이마트 홍삼나라 325원으로 최대 2.8배 차이였다",
+   "claim_vi": "Giá theo gram của hũ 240g: 정관장 825 won/g, hàng nhãn riêng E-mart 325 won/g, chênh tối đa 2,8 lần",
+   "value": "825",
+   "unit": "원/g",
+   "as_of": "2018",
+   "source": {
+    "outlet": "우먼컨슈머",
+    "title": "\"홍삼정, 가격인하 필요\" 평균가격 168,500원, 재료원가 52,790원 추정",
+    "url": "http://www.womancs.co.kr/news/articleView.html?idxno=43256",
+    "published": "2018-02-05",
+    "quote": "홍삼정 240g 가격은 직영몰 판매가격 기준으로 한국인삼공사 정관장은 1g당 825원, 농협 홍삼 한삼인은 1g당 742원, 지씨바이오 참다한 홍삼은 1g당 917원, 이마트 홍삼나라는 1g당 325원으로 최대 2.8배 차이를 보였다."
+   },
+   "confidence": "medium",
+   "note": "Số 2018 (giá cũ). Dùng cho mẹo 'so giá theo gram', không làm số giá hiện tại."
+  },
+  {
+   "id": "f39",
+   "claim": "식약처 기준 진세노사이드 하루 섭취량은 3~80mg으로 브랜드 간 함량은 유사했다",
+   "claim_vi": "Chuẩn chức năng của Bộ An toàn thực phẩm: ginsenoside 3-80mg/ngày; hàm lượng giữa các hãng tương tự nhau",
+   "value": "3",
+   "unit": "mg",
+   "as_of": "2018",
+   "source": {
+    "outlet": "우먼컨슈머",
+    "title": "\"홍삼정, 가격인하 필요\" 평균가격 168,500원, 재료원가 52,790원 추정",
+    "url": "http://www.womancs.co.kr/news/articleView.html?idxno=43256",
+    "published": "2018-02-05",
+    "quote": "식품의약품안전처의 홍삼 기능 평가 기준인 사포닌 함량은(진세노사이드 Rg1, Rb1, Rg3 : 하루 섭취량인 3~80mg)은 유사해 소비자가 함량을 기준으로 가격을 비교하기는 어려웠다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f40",
+   "claim": "스틱형 홍삼 1포당 진세노사이드 함량은 평균 11.4mg으로 제품 간 최대 11배 차이가 있었다",
+   "claim_vi": "Hồng sâm dạng gói (stick): ginsenoside trung bình 11,4mg/gói, chênh tối đa 11 lần giữa các sản phẩm",
+   "value": "11",
+   "unit": "배",
+   "as_of": "2021",
+   "source": {
+    "outlet": "한국소비자원",
+    "title": "스틱형 홍삼 건강기능식품 비교 (소비자시대 웹진)",
+    "url": "https://www.kca.go.kr/webzine/board/view?menuId=MENU00307&linkId=352&div=kca_2110",
+    "published": "2021-10",
+    "quote": "1포당 진세노사이드 함량은 평균 11.4mg으로 제품 간 최대 11배 차이가 있었고, 당류는 평균 0.9g으로 최대 36배 차이가 있었습니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f41",
+   "claim": "홍삼정 에브리타임 1포당 진세노이드 함량은 24㎎인데 가격은 3200원으로 가장 비쌌다",
+   "claim_vi": "Everytime của 정관장: 24mg/gói nhưng giá 3.200 won/gói — đắt nhất trong nhóm so sánh",
+   "value": "3200",
+   "unit": "원/포",
+   "as_of": "2021",
+   "source": {
+    "outlet": "우먼타임스",
+    "title": "정관장 홍삼스틱, ‘비싼 가격에 유효함량은 낮아’",
+    "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=53829",
+    "published": "2021-09-08",
+    "quote": "‘홍삼정 에브리타임’ 1포당 진세노이드 함량은 24㎎이지만, 가격은 3200원으로 비교 제품 중 가장 비쌌다."
+   },
+   "confidence": "high",
+   "note": "KGC phản bác: hàm lượng hồng sâm cô đặc cao hơn, trồng theo hợp đồng và quản lý chất lượng nên giá cao. Quote phản bác: xem f78."
+  },
+  {
+   "id": "f42",
+   "claim": "대상라이프 홍삼스틱은 비슷한 23㎎을 함유했지만 가격은 절반에 가까운 1633원이었다",
+   "claim_vi": "Một sản phẩm khác có 23mg/gói mà giá chỉ 1.633 won — gần một nửa",
+   "value": "1633",
+   "unit": "원/포",
+   "as_of": "2021",
+   "source": {
+    "outlet": "우먼타임스",
+    "title": "정관장 홍삼스틱, ‘비싼 가격에 유효함량은 낮아’",
+    "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=53829",
+    "published": "2021-09-08",
+    "quote": "대상라이프 ‘진생 에브리데이’ 홍삼스틱은 이와 비슷한 23㎎을 함유했지만 가격이 절반에 가까운 1633원이었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f43",
+   "claim": "홍삼 농축액 17개 제품은 유통채널에 따라 할인율이 5∼58%로 천차만별이었다",
+   "claim_vi": "Cùng sản phẩm hồng sâm cô đặc, mức giảm giá theo kênh bán chênh từ 5% đến 58%",
+   "value": "58",
+   "unit": "%",
+   "as_of": "2015",
+   "source": {
+    "outlet": "이투데이",
+    "title": "홍삼 농축액, 기능 비슷한 데 가격은 최대 7배 차이",
+    "url": "https://www.etoday.co.kr/news/view/1068038",
+    "published": "2015-02-04",
+    "quote": "한편 온·오프라인 판매 가격이 같은 대형마트 PB(자체상표) 제품 3개를 제외한 17개 제품은 유통채널에 따라 할인율이 5∼58%로 천차만별이었다."
+   },
+   "confidence": "medium",
+   "note": "Số cũ (2015, 소비자시민모임). Dùng cho mẹo 'đừng mua theo giá niêm yết', hedge."
+  },
+  {
+   "id": "f44",
+   "claim": "정관장 홍삼정은 성인 1일 1회 3g을 섭취한다",
+   "claim_vi": "Liều dùng 홍삼정: người lớn 3g mỗi ngày, 1 lần",
+   "value": "3",
+   "unit": "g",
+   "as_of": "2026",
+   "source": {
+    "outlet": "정관장 (KGC 공식몰)",
+    "title": "홍삼정 제품 정보",
+    "url": "https://www.jungkwanjang.co.kr/products/view.do?ref_id=342&id=416",
+    "published": "2026",
+    "quote": "성인 1일 1회 3 g을 온수 또는 냉수에 타거나 직접 섭취하십시오."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f45",
+   "claim": "240g 한 병은 하루 3g씩 80일분이다",
+   "claim_vi": "Một hũ 240g dùng 3g/ngày được 80 ngày",
+   "value": "80",
+   "unit": "일",
+   "derived": {
+    "from": [
+     "f05",
+     "f44"
+    ],
+    "calc": "240/3"
+   },
+   "confidence": "high",
+   "source": {
+    "outlet": "아시아경제 (네이트 뉴스)",
+    "title": "\"홍삼도 오른다\" 정관장, 11년 만에 가격 인상",
+    "url": "https://news.nate.com/view/20220723n02955",
+    "published": "2022-07-23"
+   }
+  },
+  {
+   "id": "f46",
+   "claim": "약 22만 원짜리 한 병이면 하루 약 2,761원꼴이다",
+   "claim_vi": "Hũ ~22만 won chia 80 ngày ≈ 2.761 won/ngày",
+   "value": "2761",
+   "unit": "원/일",
+   "derived": {
+    "from": [
+     "f08",
+     "f45"
+    ],
+    "calc": "220917/80"
+   },
+   "confidence": "medium",
+   "note": "Dựa trên giá đề xuất suy ra (f08).",
+   "source": {
+    "outlet": "아시아경제 (네이트 뉴스)",
+    "title": "\"홍삼도 오른다\" 정관장, 11년 만에 가격 인상",
+    "url": "https://news.nate.com/view/20220723n02955",
+    "published": "2022-07-23"
+   }
+  },
+  {
+   "id": "f47",
+   "claim": "재고가 1년 매출의 약 15.9개월치다",
+   "claim_vi": "Tồn kho bằng khoảng 15,9 tháng doanh thu (hơn 1 năm 3 tháng bán hàng)",
+   "value": "15.9",
+   "unit": "개월",
+   "derived": {
+    "from": [
+     "f01",
+     "f02"
+    ],
+    "calc": "1361000000000/1030000000000*12"
+   },
+   "confidence": "medium",
+   "note": "Ước so sánh thô: tồn kho tính theo giá vốn, doanh thu theo giá bán; thực tế còn 'lâu hơn' nếu quy đổi cùng giá. Nói '1년 넘게 팔 물량' là an toàn.",
+   "source": {
+    "outlet": "소셜밸류",
+    "title": "[SV 리포트] KGC, 매출 줄었지만 이익 개선…8년 만에 배당 실시",
+    "url": "https://www.socialvalue.kr/news/view/1065617415451882",
+    "published": "2026-05-21"
+   }
+  },
+  {
+   "id": "f48",
+   "claim": "홍삼정 한 병 값이면 수삼 한 채(750g, 10뿌리)를 6.75채 살 수 있다",
+   "claim_vi": "Tiền một hũ 홍삼정 (~22만) mua được khoảng 6,75 '채' sâm tươi (mỗi채 750g, 10 củ) giá sỉ 금산 tháng 10/2026",
+   "value": "6.75",
+   "unit": "채",
+   "derived": {
+    "from": [
+     "f08",
+     "f21"
+    ],
+    "calc": "220917/32750"
+   },
+   "confidence": "medium",
+   "note": "Giá sỉ sâm tươi tháng 10/2026 (đã bật tăng) vs giá đề xuất suy ra của 홍삼정; không phải giá vốn. Nói '여섯 채 넘게'.",
+   "source": {
+    "outlet": "아시아경제 (네이트 뉴스)",
+    "title": "\"홍삼도 오른다\" 정관장, 11년 만에 가격 인상",
+    "url": "https://news.nate.com/view/20220723n02955",
+    "published": "2022-07-23"
+   }
+  },
+  {
+   "id": "f49",
+   "claim": "홍삼 시장은 2021년보다 2025년에 약 35.2% 작아졌다",
+   "claim_vi": "Thị trường hồng sâm 2025 nhỏ hơn 2021 khoảng 35,2% (gần 3 phần thì mất 1)",
+   "value": "35.2",
+   "unit": "%",
+   "derived": {
+    "from": [
+     "f23",
+     "f24"
+    ],
+    "calc": "(1471000000000-953600000000)/1471000000000*100"
+   },
+   "confidence": "high",
+   "source": {
+    "outlet": "CEO스코어데일리",
+    "title": "KGC, CI 변경하며 사업포트폴리오 강화",
+    "url": "https://ceoscoredaily.com/page/view/2026033114495220878",
+    "published": "2026-04-01"
+   }
+  },
+  {
+   "id": "f50",
+   "claim": "㎏당 수매가격은 S등급 4만8100원, A등급 3만1400원으로 1만6700원 차이가 난다",
+   "claim_vi": "Giá thu mua theo kg (hợp đồng KGC, 2026): hạng S 48.100 won, hạng A 31.400 won",
+   "value": "4만8100",
+   "unit": "원/kg",
+   "as_of": "2026",
+   "source": {
+    "outlet": "농민신문",
+    "title": "폭설·폭염에 흔들리는 6년 농사…이천 인삼농가 시름",
+    "url": "https://www.nongmin.com/article/20261104500536",
+    "published": "2026-11-09",
+    "quote": "㎏당 수매가격은 S등급 4만8100원, A등급 3만1400원으로 1만6700원 차이가 난다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f51",
+   "claim": "평소 70% 수준이던 S등급 비중이 올해는 50% 정도로 떨어질 전망이다",
+   "claim_vi": "Tỷ lệ sâm hạng S của một hộ ở 이천 dự kiến giảm từ 70% xuống ~50% năm 2026 (tuyết và nắng nóng)",
+   "value": "50",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "농민신문",
+    "title": "폭설·폭염에 흔들리는 6년 농사…이천 인삼농가 시름",
+    "url": "https://www.nongmin.com/article/20261104500536",
+    "published": "2026-11-09",
+    "quote": "한국인삼공사와 계약재배하는 이 대표는 평소 70% 수준이던 S등급 비중이 올해는 50% 정도로 떨어질 것으로 내다봤다."
+   },
+   "confidence": "medium",
+   "note": "Một hộ, không phải số toàn quốc."
+  },
+  {
+   "id": "f52",
+   "claim": "폭설 피해 전 기대했던 평당 4㎏보다 37.5% 적은 양이다",
+   "claim_vi": "Năng suất 2026 của hộ này chỉ ~2,5kg/평, ít hơn 37,5% so với 4kg dự kiến",
+   "value": "37.5",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "농민신문",
+    "title": "폭설·폭염에 흔들리는 6년 농사…이천 인삼농가 시름",
+    "url": "https://www.nongmin.com/article/20261104500536",
+    "published": "2026-11-09",
+    "quote": "폭설 피해 전 기대했던 평당 4㎏보다 37.5% 적은 양이다."
+   },
+   "confidence": "medium",
+   "note": "Một hộ ở 이천."
+  },
+  {
+   "id": "f53",
+   "claim": "올해는 국제 정세의 여파로 자재가격이 10%가량 상승했다",
+   "claim_vi": "Năm 2026 giá vật tư (cọc, lưới che nắng) tăng khoảng 10%",
+   "value": "10",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "농민신문",
+    "title": "폭설·폭염에 흔들리는 6년 농사…이천 인삼농가 시름",
+    "url": "https://www.nongmin.com/article/20261104500536",
+    "published": "2026-11-09",
+    "quote": "특히 올해는 국제 정세의 여파로 자재가격이 10%가량 상승했다."
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f54",
+   "claim": "전체 인삼 소비량 중 약 18.4%는 수삼, 81.6%는 홍삼·백삼 등 인삼류 형태로 소비된다",
+   "claim_vi": "Năm 2023: chỉ 18,4% sâm được tiêu thụ dạng tươi, 81,6% dạng chế biến (hồng sâm, bạch sâm...)",
+   "value": "81.6",
+   "unit": "%",
+   "as_of": "2023",
+   "source": {
+    "outlet": "원예산업신문",
+    "title": "2025년 인삼산업 현황 및 정책방향",
+    "url": "http://www.wonyesanup.co.kr/news/articleView.html?idxno=60627",
+    "published": "2025-02-18",
+    "quote": "2023년 인삼의 소비 형태를 살펴보면 전체 소비량 중 약 18.4%는 수삼 형태, 81.6%는 홍삼·백삼 등 인삼류 형태로 소비되는 것으로 추정하고 있다."
+   },
+   "confidence": "medium",
+   "note": "Ước tính (추정)."
+  },
+  {
+   "id": "f55",
+   "claim": "인삼류 중 홍삼이 77.3%이며 그중 가공제품이 65.7%다",
+   "claim_vi": "Trong sâm chế biến, hồng sâm chiếm 77,3% (riêng sản phẩm chế biến như cô đặc 65,7%)",
+   "value": "77.3",
+   "unit": "%",
+   "as_of": "2023",
+   "source": {
+    "outlet": "원예산업신문",
+    "title": "2025년 인삼산업 현황 및 정책방향",
+    "url": "http://www.wonyesanup.co.kr/news/articleView.html?idxno=60627",
+    "published": "2025-02-18",
+    "quote": "인삼류에서도 특히 홍삼(총 77.3%, 뿌리삼 11.6%/가공제품 65.7%) 중심의 소비가 두드러지고 있다."
+   },
+   "confidence": "medium",
+   "note": "Cùng bài nêu nguyên nhân tiêu thụ chững: TPCN đa dạng, xu hướng đồ uống, người tiêu dùng chính già đi (주 소비층의 고령화)."
+  },
+  {
+   "id": "f56",
+   "claim": "중국산과 국산 인삼을 7대 3으로 섞어 100% 국내산처럼 속여 49억 원어치를 판매했다",
+   "claim_vi": "2024: 3 doanh nghiệp trộn sâm Trung Quốc với sâm Hàn tỷ lệ 7:3, ghi 100% nội địa, bán 49억 won",
+   "value": "49억",
+   "unit": "원",
+   "as_of": "2024",
+   "source": {
+    "outlet": "YTN",
+    "title": "중국산 인삼 섞어 '100% 국내산' 둔갑...업체 3곳 적발",
+    "url": "https://www.ytn.co.kr/_ln/0115_202406121229395815",
+    "published": "2024-06-12",
+    "quote": "이들은 지난해 1월부터 10달에 걸쳐 중국산과 국산 인삼을 7대 3 비율로 혼합하고 발효한 뒤 원산지가 100% 국내산인 것처럼 속여 49억 원어치를 판매한 혐의입니다."
+   },
+   "confidence": "high",
+   "note": "Sản phẩm là thực phẩm chế biến lên men (bột sâm), không phải 정관장."
+  },
+  {
+   "id": "f57",
+   "claim": "홍삼은 관세율이 750%가 넘는데 인삼 분말은 20%에 불과하다",
+   "claim_vi": "Thuế nhập khẩu: hồng sâm trên 750%, bạch sâm nguyên củ trên 220%, nhưng bột sâm chỉ 20% — kẽ hở để trộn",
+   "value": "750",
+   "unit": "%",
+   "as_of": "2024",
+   "source": {
+    "outlet": "목포MBC",
+    "title": "값싼 중국 인삼 가루, 국내산으로 둔갑",
+    "url": "https://www.mpmbc.co.kr/NewsArticle/298389",
+    "published": "2024-06-13",
+    "quote": "백삼 원물은 관세율이 220%가 넘고, 홍삼의 경우 750%가 넘는데 인삼 분말은 관세율이 20%에 불과합니다."
+   },
+   "confidence": "high",
+   "note": "Giải thích vì sao sâm Trung Quốc rẻ không 'tràn vào' làm giá hồng sâm giảm: thuế rất cao với sâm nguyên củ và hồng sâm."
+  },
+  {
+   "id": "f58",
+   "claim": "중국산 인삼 농축액으로 원산지를 국산으로 둔갑시킨 42억 원 상당의 홍삼 제품이 적발됐다",
+   "claim_vi": "2016: kiểm sát truy tố vụ dùng cao sâm Trung Quốc làm 'hồng sâm Hàn 100%', trị giá 42억 won; cả chủ tịch hiệp hội sản phẩm sâm bị bắt",
+   "value": "42억",
+   "unit": "원",
+   "as_of": "2016",
+   "source": {
+    "outlet": "전자신문",
+    "title": "‘가짜 홍삼’ 제조업체 적발…중국산 인삼농축액과 물엿 등 섞어 국내산으로 둔갑",
+    "url": "https://m.etnews.com/20161229000320",
+    "published": "2016-12-29",
+    "quote": "검찰 조사 결과 이들은 저가의 중국산 인삼 농축액으로 홍삼 제품의 원산지를 국산으로 둔갑시켜 42억 원 상당의 제품을 면세점‧대기업‧제약회사 등에 유통하거나 해외에 판매한 혐의를 받고 있다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f59",
+   "claim": "1978년 세계 인삼 생산량 중 우리나라 비중은 73.2%였다",
+   "claim_vi": "Năm 1978 Hàn Quốc chiếm 73,2% sản lượng sâm thế giới",
+   "value": "73.2",
+   "unit": "%",
+   "as_of": "1978",
+   "source": {
+    "outlet": "주간경향",
+    "title": "고려인삼 명성을 회복하자",
+    "url": "https://weekly.khan.co.kr/article/19149",
+    "published": "2009-01-20",
+    "quote": "1978년 세계 인삼 생산량 중에서 우리나라가 차지하는 비중이 73.2%일 만큼 당시 고려인삼은 세계시장을 석권했다."
+   },
+   "confidence": "medium",
+   "note": "Báo tuần, số lịch sử."
+  },
+  {
+   "id": "f60",
+   "claim": "홍콩 인삼 수입은 미국·캐나다가 92%를 차지했다",
+   "claim_vi": "Cuối 2004, 92% sâm nhập vào Hồng Kông là từ Mỹ và Canada (sâm Hoa Kỳ 화기삼)",
+   "value": "92",
+   "unit": "%",
+   "as_of": "2004",
+   "source": {
+    "outlet": "주간경향",
+    "title": "고려인삼 명성을 회복하자",
+    "url": "https://weekly.khan.co.kr/article/19149",
+    "published": "2009-01-20",
+    "quote": "홍콩이 수입한 국별 동향(2004년 말 기준)을 보면 미국, 캐나다가 92%(3352t)를 차지했다."
+   },
+   "confidence": "low",
+   "note": "Số cũ 2004; chỉ dùng có hedge cho phần so sánh nước ngoài."
+  },
+  {
+   "id": "f61",
+   "claim": "고려인삼은 화기삼의 5~7배, 중국 인삼보다 12배 정도 비싼 가격에 유통된다",
+   "claim_vi": "Sâm Hàn bán đắt gấp 5-7 lần sâm Mỹ/Canada và khoảng 12 lần sâm Trung Quốc",
+   "value": "12",
+   "unit": "배",
+   "as_of": "2009",
+   "source": {
+    "outlet": "주간경향",
+    "title": "고려인삼 명성을 회복하자",
+    "url": "https://weekly.khan.co.kr/article/19149",
+    "published": "2009-01-20",
+    "quote": "고려인삼은 화기삼의 5~7배, 중국 인삼보다 12배 정도 비싼 가격에 유통된다."
+   },
+   "confidence": "low",
+   "note": "Số 2009, không có số mới để kiểm; chỉ nói kèm '한때' / '업계 추산'."
+  },
+  {
+   "id": "f62",
+   "claim": "파삼값은 코로나19 이전 750g당 1만7000원선이었지만 6000원대로 추락했다",
+   "claim_vi": "Đầu 2023, sâm vụn (nguyên liệu chế biến) rớt từ 17.000 won/750g trước Covid xuống mức 6.000 won",
+   "value": "6000",
+   "unit": "원/750g",
+   "as_of": "2023",
+   "source": {
+    "outlet": "농민신문",
+    "title": "“무값만도 못한 인삼값”…수익은커녕 ‘빚더미’ 줄파산 위기",
+    "url": "https://www.nongmin.com/article/20230215500490",
+    "published": "2023-02-15",
+    "quote": "파삼값은 코로나19 이전 750g당 1만7000원선이었지만 최근 6000원대로 추락했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f63",
+   "claim": "전국 11개 인삼농협의 인삼 재고액은 2237억원에 달한다",
+   "claim_vi": "Năm 2022 tồn kho sâm của 11 hợp tác xã sâm là 2.237억 won (tăng 3 năm liền)",
+   "value": "2237억",
+   "unit": "원",
+   "as_of": "2022",
+   "source": {
+    "outlet": "농민신문",
+    "title": "“무값만도 못한 인삼값”…수익은커녕 ‘빚더미’ 줄파산 위기",
+    "url": "https://www.nongmin.com/article/20230215500490",
+    "published": "2023-02-15",
+    "quote": "농협경제지주에 따르면 지난해 기준 전국 11개 인삼농협의 인삼 재고액은 2237억원에 달한다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f64",
+   "claim": "4년근 10뿌리 도매가격은 2019년 5월 4만 4,000원에서 2021년 5월 2만 8,000원으로 2년 만에 36% 하락했다",
+   "claim_vi": "Sâm 4 năm 10 củ (750g) giá sỉ giảm từ 44.000 won (5/2019) xuống 28.000 won (5/2021), -36%",
+   "value": "36",
+   "unit": "%",
+   "as_of": "2021",
+   "source": {
+    "outlet": "한국마케팅신문",
+    "title": "코로나로 덕 본다? 오히려 떨어진 홍삼 점유율",
+    "url": "https://www.mknews.kr/view?no=34193",
+    "published": "2021-08-27",
+    "quote": "충청남도와 금산수삼센터에 따르면 4년근 10뿌리(750g 기준) 도매가격은 2019년 5월 4만 4,000원에서 지난해 5월 3만 4,100원, 올해 5월에는 2만 8,000원으로 2년 만에 36%나 하락했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f65",
+   "claim": "홍삼의 건강기능식품 시장 점유율은 2018년 44%에서 2020년 31.9%로 떨어졌다",
+   "claim_vi": "Thị phần hồng sâm trong thị trường TPCN giảm từ 44% (2018) xuống 31,9% (2020)",
+   "value": "31.9",
+   "unit": "%",
+   "as_of": "2020",
+   "source": {
+    "outlet": "한국마케팅신문",
+    "title": "코로나로 덕 본다? 오히려 떨어진 홍삼 점유율",
+    "url": "https://www.mknews.kr/view?no=34193",
+    "published": "2021-08-27",
+    "quote": "그러나 홍삼의 시장 점유율은 2018년 44%, 2019년 35.9%, 2020년 31.9%로 매년 하락하고 있다."
+   },
+   "confidence": "high",
+   "note": "Đối thủ: men vi sinh, vitamin, sản phẩm chức năng riêng."
+  },
+  {
+   "id": "f66",
+   "claim": "KGC인삼공사는 2019년 1조4000억원대 매출을 달성했다",
+   "claim_vi": "Doanh thu KGC năm 2019 đạt mức 1조4000억 won",
+   "value": "1조4000억",
+   "unit": "원",
+   "as_of": "2019",
+   "source": {
+    "outlet": "CEO스코어데일리",
+    "title": "KGC, CI 변경하며 사업포트폴리오 강화",
+    "url": "https://ceoscoredaily.com/page/view/2026033114495220878",
+    "published": "2026-04-01",
+    "quote": "회사는 2019년 1조4000억원대의 매출을 달성하기도 했으나, 코로나19 이후 성장세가 꺾인 상태다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f67",
+   "claim": "KGC의 지난해 해외 매출은 2521억원으로 33% 감소했다",
+   "claim_vi": "Doanh thu nước ngoài 2025 của KGC 2.521억 won, giảm 33%",
+   "value": "2521억",
+   "unit": "원",
+   "as_of": "2025",
+   "source": {
+    "outlet": "CEO스코어데일리",
+    "title": "KGC, CI 변경하며 사업포트폴리오 강화",
+    "url": "https://ceoscoredaily.com/page/view/2026033114495220878",
+    "published": "2026-04-01",
+    "quote": "KGC의 지난해 해외 매출은 2521억원으로 전년 대비 33% 감소했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f68",
+   "claim": "농가 인건비가 3년간 40% 이상 올라 수삼구매가격이 7.1% 올랐다는 것이 회사 설명이다",
+   "claim_vi": "Lý do KGC nêu khi tăng giá 2022: công lao động nông trại tăng hơn 40% trong 3 năm, giá mua sâm tươi tăng 7,1%",
+   "value": "7.1",
+   "unit": "%",
+   "as_of": "2022",
+   "source": {
+    "outlet": "아시아경제 (네이트 뉴스)",
+    "title": "\"홍삼도 오른다\" 정관장, 11년 만에 가격 인상",
+    "url": "https://news.nate.com/view/20220723n02955",
+    "published": "2022-07-23",
+    "quote": "코로나19 이후 농가 인건비가 최근 3년간 40% 이상 상승해 올해 수삼구매가격이 전년 대비 7.1% 올랐다"
+   },
+   "confidence": "high",
+   "note": "Phía công ty. Đặt cạnh f13 (cùng 7,1%, nông dân nói 'chỉ được' 7,1%)."
+  },
+  {
+   "id": "f69",
+   "claim": "인삼은 한 번 옮겨심으면 최소 3년, 길게는 6년까지 같은 장소에서 재배한다",
+   "claim_vi": "Sâm trồng ít nhất 3 năm, thường tới 6 năm trên cùng một mảnh — cung không thể điều chỉnh nhanh",
+   "value": "6",
+   "unit": "년",
+   "as_of": "2020",
+   "source": {
+    "outlet": "농촌진흥청 웹진",
+    "title": "인삼 품종 이야기",
+    "url": "https://www.rda.go.kr/webzine/2020/08/sub1-2.html",
+    "published": "2020-08",
+    "quote": "한 번 인삼 묘종을 밭에 옮겨심고 나면 최소 3년간, 길게는 6년까지 같은 장소에서 재배하기 때문에 토양 조건을 잘 관리해야 하고, 들이는 정성도 적지 않다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f70",
+   "claim": "인삼농가 1,000명이 국회 앞에 모여 생산비 보존 촉구 결의대회를 열었다",
+   "claim_vi": "Đầu 2023, 1.000 nông dân trồng sâm biểu tình trước Quốc hội đòi bù chi phí sản xuất",
+   "value": "1,000",
+   "unit": "명",
+   "as_of": "2023",
+   "source": {
+    "outlet": "농업인신문 (기고)",
+    "title": "지금이 인삼산업의 붕괴를 막을 골든타임",
+    "url": "https://www.nongupin.co.kr/news/articleView.html?idxno=100980",
+    "published": "2024-02-02",
+    "quote": "우리 인삼농가들은 꼭 1년전 서울 국회의사당 앞에서 1,000명이 모여‘인삼 농가 생산비보존 촉구 결의대회’를 열고"
+   },
+   "confidence": "medium",
+   "note": "Bài 2/2024 nói 'đúng 1 năm trước' → 2/2023 (khớp bài 농민신문 15/2/2023 về cuộc tập hợp ngày 13)."
+  },
+  {
+   "id": "f71",
+   "claim": "정관장 홍삼정은 명절 선물 1위를 놓치지 않는 인기 상품이다",
+   "claim_vi": "홍삼정 luôn giữ hạng 1 quà biếu dịp Tết/Chuseok ở kênh bách hóa",
+   "value": "1",
+   "unit": "위",
+   "as_of": "2012",
+   "source": {
+    "outlet": "노컷뉴스",
+    "title": "정관장 홍삼정 플러스 '가격 꼼수 인상' 논란",
+    "url": "https://nocutnews.co.kr/news/4234378",
+    "published": "2012-01-10",
+    "quote": "'정관장 홍삼정'은 백화점 업계 등에서 설과 추석 등 '명절 선물 1위'를 놓치지 않는 인기 상품이다."
+   },
+   "confidence": "medium",
+   "note": "Số 2012; nói 'đã từng/오랫동안'."
+  },
+  {
+   "id": "f72",
+   "claim": "인삼은 수확까지 6∼8년 농사를 짓는다는 농가도 있다",
+   "claim_vi": "Có nông dân nói phải canh tác 6-8 năm mới thu hoạch",
+   "value": "8",
+   "unit": "년",
+   "as_of": "2023",
+   "source": {
+    "outlet": "농민신문",
+    "title": "“무값만도 못한 인삼값”…수익은커녕 ‘빚더미’ 줄파산 위기",
+    "url": "https://www.nongmin.com/article/20230215500490",
+    "published": "2023-02-15",
+    "quote": "수확까지 6∼8년 농사를 지으며 인삼만 바라보고 사는데 값이 말도 안되게 떨어져 소득은커녕 빚만 쌓인다"
+   },
+   "confidence": "medium",
+   "note": "Lời một nông dân 78 tuổi ở 무주 (bao gồm thời gian ươm cây con)."
+  },
+  {
+   "id": "f73",
+   "claim": "공식몰 22만 원짜리 240g 한 병이면 1g에 약 917원꼴이다",
+   "claim_vi": "Hũ 240g giá 220.000 won (cửa hàng chính hãng) thì mỗi gram khoảng 917 won",
+   "value": "916.7",
+   "unit": "원/g",
+   "derived": {
+    "from": [
+     "f75",
+     "f05"
+    ],
+    "calc": "220000/240"
+   },
+   "source": {
+    "outlet": "정관장 (KGC 공식몰)",
+    "title": "홍삼정 제품 정보",
+    "url": "https://www.jungkwanjang.co.kr/products/view.do?ref_id=342&id=416",
+    "published": "2026"
+   },
+   "confidence": "high",
+   "note": "Dựa trên giá niêm yết trực tiếp ở cửa hàng chính hãng (f75); nói \"900원 남짓\" làm mốc tròn cho mẹo chia giá theo gram."
+  },
+  {
+   "id": "f74",
+   "claim": "2016년 인삼공사 광고비 비율은 식품제조업계 평균의 약 6배였다",
+   "claim_vi": "Năm 2016 tỷ lệ chi quảng cáo/doanh thu của KGC gấp khoảng 6 lần bình quân ngành thực phẩm (11,3% / 1,89%)",
+   "value": "5.98",
+   "unit": "배",
+   "derived": {
+    "from": [
+     "f31"
+    ],
+    "calc": "11.3/1.89"
+   },
+   "confidence": "high",
+   "source": {
+    "outlet": "부산일보",
+    "title": "홍삼 제조원가, 판매가의 31%에 불과",
+    "url": "https://www.busan.com/view/busan/view.php?code=20180219000222",
+    "published": "2018-02-19"
+   },
+   "note": "Chỉ dùng trên card (số 2016)."
+  },
+  {
+   "id": "f75",
+   "claim": "정관장 공식몰 홍삼정 가격은 220,000원이다",
+   "claim_vi": "Cửa hàng chính hãng 정관장 niêm yết hũ 홍삼정 240g giá 220.000 won",
+   "value": "220000",
+   "unit": "원",
+   "as_of": "2026-12",
+   "source": {
+    "outlet": "정관장 (KGC 공식몰)",
+    "title": "홍삼정 | 홍삼정 | 제품 | 정관장",
+    "url": "https://www.jungkwanjang.co.kr/products/view.do?ref_id=342&id=416",
+    "published": "2026",
+    "quote": "220000 원"
+   },
+   "confidence": "high",
+   "note": "Trang sản phẩm ghi 용량240g ngay bên dưới giá. Giá niêm yết của hãng; giá ở bách hóa có thể khác nên câu mở đầu vẫn nói '안팎'."
+  },
+  {
+   "id": "f76",
+   "claim": "KGC인삼공사는 기후변화로 뿌리삼 생출률이 줄고 제조원가가 늘어 가격을 올린다고 설명했다",
+   "claim_vi": "KGC giải thích lý do tăng giá 2025: biến đổi khí hậu làm tỷ lệ ra sâm nguyên củ giảm, mất cân đối cung cầu, chi phí sản xuất tăng",
+   "value": "",
+   "unit": "",
+   "as_of": "2025-09",
+   "source": {
+    "outlet": "이투데이",
+    "title": "정관장, 3년 만에 가격 인상...KGC인삼공사 “뿌리삼 수급 부족”",
+    "url": "https://www.etoday.co.kr/news/view/2511771",
+    "published": "2025-09-30",
+    "quote": "그러나 기후변화에 민감한 뿌리삼 생출률이 감소하며 수급 불균형이 발생하고, 전반적으로 제조원가가 늘어나는 상황이 지속해 3가지 품목에 한해 가격 인상을 진행하게 됐다."
+   },
+   "confidence": "high",
+   "note": "Phía công ty (lý do tăng giá 10/2025)."
+  },
+  {
+   "id": "f77",
+   "claim": "인삼공사는 수삼 가격이 계속 오르면서 수급 불균형이 심화했고, 인상 폭을 최소화했다고 밝혔다",
+   "claim_vi": "Theo KGC, giá sâm tươi liên tục tăng làm mất cân đối cung cầu; hãng nói đã giữ mức tăng ở mức tối thiểu",
+   "value": "",
+   "unit": "",
+   "as_of": "2025-09",
+   "source": {
+    "outlet": "뉴스1",
+    "title": "[단독] \"뿌리삼 수급 부족에\"…정관장, 추석 후 3년 만에 가격 인상",
+    "url": "https://www.news1.kr/industry/distribution/5928750",
+    "published": "2025-09-30",
+    "quote": "그러나 최근 기후변화 여파로 뿌리삼 생출률이 줄어들고 수삼 가격이 계속 오르면서 수급 불균형이 심화했다."
+   },
+   "confidence": "high",
+   "note": "Cùng bài: KGC인삼공사는 \"누적된 비용 증가로 불가피하게 가격조정하지만, 인상 폭을 최소화했다\"며 ... Mâu thuẫn bề ngoài với f17 (giá bình quân năm 2024 = 2025): f17 là bình quân mọi hạng 750g; công ty nói về sâm đủ chuẩn làm 뿌리삼."
+  },
+  {
+   "id": "f78",
+   "claim": "KGC인삼공사 관계자는 계약재배와 엄격한 품질관리 비용이 가격에 포함되고 홍삼 함량이 평균 제품보다 많다고 말했다",
+   "claim_vi": "KGC phản bác so sánh gói thanh 2021: hàm lượng hồng sâm nhiều hơn (tối đa hơn 2 lần mức bình quân), trồng theo hợp đồng và quản lý chất lượng chặt nên giá cao",
+   "value": "",
+   "unit": "",
+   "as_of": "2021-09",
+   "source": {
+    "outlet": "우먼타임스",
+    "title": "정관장 홍삼스틱, ‘비싼 가격에 유효함량은 낮아’",
+    "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=53829",
+    "published": "2021-09-08",
+    "quote": "“자사는 각 농민들과 계약재배를 하고 있고, 품질관리를 엄격하게 하고 있어 이 역시 가격에 포함된다”고 말했다."
+   },
+   "confidence": "high",
+   "note": "Cùng đoạn: \"자사 제품은 이보다 최대 2배 이상 많은 3㎎의 홍삼이 들어가 있다. 규격이 아닌 홍삼의 함량을 봐야 한다\"."
+  },
+  {
+   "id": "f79",
+   "claim": "홍삼 사업 특성상 장기 보관 재고가 불가피하다",
+   "claim_vi": "Do đặc thù ngành hồng sâm, tồn kho lưu giữ dài hạn là điều không tránh khỏi (nhà báo 소셜밸류 ghi chú)",
+   "value": "",
+   "unit": "",
+   "as_of": "2025",
+   "source": {
+    "outlet": "소셜밸류",
+    "title": "[SV 리포트] KGC, 매출 줄었지만 이익 개선…8년 만에 배당 실시",
+    "url": "https://www.socialvalue.kr/news/view/1065617415451882",
+    "published": "2026-05-21",
+    "quote": "홍삼 사업 특성상 장기 보관 재고가 불가피하다는 점을 감안하더라도, 매출이 줄어든 해에 재고가 더 쌓였다는 사실은 가볍지 않다."
+   },
+   "confidence": "high"
+  }
+ ],
+ "controversies": [
+  {
+   "topic": "중국산 인삼 혼입·가짜 홍삼",
+   "what_viewers_believe": "\"듣보잡브랜드는 뭘 섞는지 알수있나요?\" \"그래도 정관장이면 믿을수 있지 않나요?\" (82cook '정관장 홍삼이 다른 홍삼보다 비싼이유가..' 댓글) — 싼 홍삼엔 중국산이 섞였을 거라 믿고, 그래서 비싼 브랜드를 산다.",
+   "fact_ids": [
+    "f56",
+    "f57",
+    "f58"
+   ],
+   "handle": "Nói ngắn ở đoạn FAIR: vụ trộn có thật (2016: 42억, 2024: 49억, sâm TQ trộn 7:3) — kẽ hở là thuế bột sâm chỉ 20% so với hồng sâm >750%. Nhưng các vụ là thực phẩm chế biến/cô đặc của doanh nghiệp nhỏ; cách tự bảo vệ là xem nhãn xuất xứ và chứng nhận, không nhất thiết trả gấp 2,5 lần mỗi gram. Không nêu tên thương hiệu nhỏ bị nghi ngờ."
+  },
+  {
+   "topic": "브랜드값·광고비 (정관장이 비싼 건 이름값)",
+   "what_viewers_believe": "\"효능이 뛰어나서일까요? 아니면 브랜드 값??\" \"정관장이 얼마나 이미지관리를 잘했는지 대단하네요\" (82cook 댓글); 소비자단체: '인하 여력이 있다'.",
+   "fact_ids": [
+    "f28",
+    "f30",
+    "f31",
+    "f33",
+    "f35",
+    "f38",
+    "f41",
+    "f42"
+   ],
+   "handle": "Đúng một phần: giá vốn ước chỉ ~31% giá bán (소비자단체 추정, 2018), chi quảng cáo ~10,6% doanh thu 2025. FAIR: KGC nói họ trồng theo hợp đồng 6 năm, kiểm tra thuốc trừ sâu, tồn kho nhiều năm có chi phí; và năm 2026 nguyên liệu thật sự đắt lên (+41%). Đừng dùng khung 'bị lừa' (T5)."
+  },
+  {
+   "topic": "효과는 다 거기서 거기 / 함량",
+   "what_viewers_believe": "\"정관장이나 유명 브랜드 제품 다 성분은 거기서 거기\" (커뮤니티 댓글 요약); 비싼 게 더 효과 있다는 믿음과 반대 믿음이 공존.",
+   "fact_ids": [
+    "f39",
+    "f40",
+    "f41",
+    "f42"
+   ],
+   "handle": "Nói: chuẩn chức năng là ginsenoside 3-80mg/ngày và các sản phẩm đạt chuẩn đều trong khoảng đó; giá không tỷ lệ với hàm lượng (24mg = 3.200 won vs 23mg = 1.633 won). Không phán xét hiệu quả y học; mẹo là đọc con số mg trên nhãn."
+  },
+  {
+   "topic": "농민은 남는 게 없다 / 회사만 번다",
+   "what_viewers_believe": "\"인삼값이 무값만도 못하게 됐다\" (농가 집회 현장, 농민신문 2023) — 농민은 망하는데 홍삼 회사는 값만 올린다.",
+   "fact_ids": [
+    "f09",
+    "f12",
+    "f13",
+    "f14",
+    "f36",
+    "f37",
+    "f17"
+   ],
+   "handle": "Có cơ sở cho 2016-2024: thu mua chỉ <30% sản lượng, giá sâm tươi -40% trong 10 năm, KGC lãi hoạt động 2025 +48% và chia cổ tức 499억 cho KT&G. Nhưng phải nói TWIST 2026: giá sâm tươi đã bật +41% vì thiếu hàng — năm nay nông dân trồng được thì 'đỡ', dù tuyết/nắng nóng làm mất mùa ở 이천."
+  },
+  {
+   "topic": "인삼은 혈압을 올린다 / 열 많은 사람은 못 먹는다",
+   "what_viewers_believe": "'고려인삼은 혈압을 높인다'는 소문 (주간경향은 '근거 없는 악성 소문'이라 기술).",
+   "fact_ids": [
+    "f59"
+   ],
+   "handle": "Không đi vào y học; nếu nhắc thì 1 câu 'người đang dùng thuốc nên hỏi bác sĩ' và chuyển tiếp. Không đưa số liệu y tế (không có fact kiểm chứng)."
+  }
+ ],
+ "seasonal_hook": "Giữa tháng 12: mùa quà cuối năm và sắp mua quà Tết âm lịch (설) — 홍삼정 là quà biếu kinh điển. Tin mới trong quý 4/2026: giá sâm tươi vụ thu hoạch bật tăng 35-41% (농민신문 10/2026, 매일신문 9/2026), xuất khẩu sâm 6 tháng đầu năm -33,2% (파이낸셜뉴스 10/2026), và đợt tăng giá 홍삼정 4,7% từ 10/2025 nay đã qua một mùa quà Tết. Người xem đang cân nhắc có nên mua hũ 22만 won làm quà không."
+}

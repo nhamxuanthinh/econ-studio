@@ -1,0 +1,1700 @@
+{
+  "format": "single",
+  "coined_term": "불 꺼진 바다",
+  "characters": [
+    {
+      "id": "malsun",
+      "name": "이말순 할머니",
+      "fictional": true,
+      "age": 71,
+      "look": "đồ vẽ: bà cụ Hàn 71 tuổi sống ở Seoul, quê làng cảng Sokcho (Gangwon), từng mở tiệm uốn tóc (미용실) trong hẻm hơn 40 năm; tóc uốn xoăn gọn gàng nhuộm nâu sẫm, mặt tròn hiền, má hơi đỏ; áo khoác phao ngắn màu đỏ đô, khăn len kẻ caro xám quàng cổ, quần đen; tay cầm giỏ đi chợ có hai con mực đông lạnh"
+    }
+  ],
+  "sections": [
+    {
+      "id": "s01",
+      "kind": "hook",
+      "chapter": "더 잡았는데 더 비싼 오징어",
+      "lines": [
+        {
+          "id": "s01-01",
+          "text": "마트 냉동 칸, 우리 바다에서 잡은 큰 오징어 한 마리에 6,408원이 찍힙니다.",
+          "tts": "마트 냉동 칸, 우리 바다에서 잡은 큰 오징어 한 마리에 육천사백팔 원이 찍힙니다.",
+          "vi": "Ngăn đông siêu thị, một con mực to đánh ở biển nhà mình ghi giá 6,408 won.",
+          "facts": [
+            "f06"
+          ]
+        },
+        {
+          "id": "s01-02",
+          "text": "꽁꽁 언 몸통을 집으면, 찬 기운이 손끝까지 올라오죠.",
+          "vi": "Cầm thân mực đông cứng lên, hơi lạnh chạy tới tận đầu ngón tay.",
+          "facts": []
+        },
+        {
+          "id": "s01-03",
+          "text": "가격표 앞에서 잠깐 멈칫하신 적, 여러분도 있으실 겁니다.",
+          "vi": "Chắc quý vị cũng từng khựng lại trước tấm thẻ giá.",
+          "facts": []
+        },
+        {
+          "id": "s01-04",
+          "text": "작년 우리 바다 오징어는 그 전해보다 두 배 넘게 잡혔습니다.",
+          "vi": "Năm ngoái mực biển nhà mình bắt được gấp hơn hai lần năm trước đó.",
+          "facts": [
+            "f01"
+          ]
+        },
+        {
+          "id": "s01-05",
+          "text": "수입하는 데 쓴 돈도 역대 가장 많았고요.",
+          "vi": "Tiền nhập mực từ nước ngoài cũng nhiều nhất từ trước tới nay.",
+          "facts": [
+            "f02"
+          ]
+        },
+        {
+          "id": "s01-06",
+          "text": "하지만 작년 연말 오징어값은 오히려 더 올랐습니다.",
+          "vi": "Vậy mà cuối năm ngoái giá mực lại còn tăng.",
+          "facts": [
+            "f04"
+          ]
+        },
+        {
+          "id": "s01-07",
+          "text": "우리 바다에선 더 잡고, 밖에서도 더 들여왔는데, 왜 값은 또 올랐을까요?",
+          "vi": "Biển nhà mình bắt nhiều hơn, bên ngoài cũng nhập nhiều hơn, sao giá vẫn lên?",
+          "facts": [
+            "f01",
+            "f03"
+          ]
+        },
+        {
+          "id": "s01-08",
+          "text": "\"이게 오징어야, 금징어지. 볶음 한 번 하기도 겁나.\"",
+          "vi": "\"Đây là mực hay là mực vàng vậy. Xào một bữa cũng thấy sợ.\"",
+          "facts": []
+        },
+        {
+          "id": "s01-09",
+          "text": "중국 배들이 싹 쓸어 가서일까요? 그것만으론 설명이 안 됩니다.",
+          "vi": "Có phải vì tàu Trung Quốc vét sạch? Chỉ thế thì không giải thích được.",
+          "facts": []
+        },
+        {
+          "id": "s01-10",
+          "text": "바다가 더워져서라는 말씀도 맞아요. 다만 절반만 맞습니다.",
+          "vi": "Nói là do biển nóng lên cũng đúng. Nhưng chỉ đúng một nửa.",
+          "facts": []
+        },
+        {
+          "id": "s01-11",
+          "text": "나머지 절반은 '어떤 오징어냐'에 숨어 있습니다.",
+          "vi": "Nửa còn lại nằm ở câu hỏi 'đó là con mực nào'.",
+          "facts": []
+        },
+        {
+          "id": "s01-12",
+          "text": "연탄불에 마른오징어 구워 쭉쭉 찢어 먹던 겨울밤, 기억하시죠?",
+          "vi": "Những đêm đông nướng mực khô trên bếp than tổ ong rồi xé từng sợi ăn, quý vị còn nhớ chứ?",
+          "facts": []
+        },
+        {
+          "id": "s01-13",
+          "text": "오늘은 많이 잡힌 해에도 값이 오른 까닭,",
+          "vi": "Hôm nay ta sẽ xem vì sao năm bắt nhiều giá vẫn lên,",
+          "facts": []
+        },
+        {
+          "id": "s01-14",
+          "text": "들여온 오징어가 우리 오징어 자리를 못 채우는 이유,",
+          "vi": "vì sao mực nhập không lấp được chỗ của mực nhà mình,",
+          "facts": []
+        },
+        {
+          "id": "s01-15",
+          "text": "그리고 댁의 마른오징어 값이 적당한지 셈해 보는 법까지 짚어보겠습니다.",
+          "vi": "và cả cách tự tính xem mực khô nhà mình mua có đắt không.",
+          "facts": []
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "kind": "context",
+      "chapter": "오징어는 세 바다에서 온다",
+      "lines": [
+        {
+          "id": "s02-01",
+          "text": "먼저 우리 밥상 오징어가 어디서 오는지부터 보시죠.",
+          "vi": "Trước hết hãy xem mực trên mâm cơm nhà mình đến từ đâu.",
+          "facts": []
+        },
+        {
+          "id": "s02-02",
+          "text": "크게 세 갈래입니다.",
+          "vi": "Có ba ngả chính.",
+          "facts": []
+        },
+        {
+          "id": "s02-03",
+          "text": "하나는 우리 가까운 바다에서 잡는 오징어예요.",
+          "vi": "Một là mực đánh ở vùng biển gần nhà mình.",
+          "facts": []
+        },
+        {
+          "id": "s02-04",
+          "text": "뉴스에선 '연근해산'이라고 하는데, 오늘은 '가까운 바다 오징어'라 부를게요.",
+          "vi": "Báo chí gọi là 'mực gần bờ', hôm nay mình gọi là 'mực biển gần'.",
+          "facts": []
+        },
+        {
+          "id": "s02-05",
+          "text": "대부분 살오징어라는 종류로, 우리가 오래 먹어 온 그 오징어입니다.",
+          "vi": "Phần lớn là loài 살오징어 (mực ống Thái Bình Dương), con mực mình ăn từ xưa.",
+          "facts": [
+            "f09"
+          ]
+        },
+        {
+          "id": "s02-06",
+          "text": "두 번째는 우리 배가 지구 반대편까지 가서 잡아 오는 '먼 바다 오징어'예요.",
+          "vi": "Thứ hai là 'mực biển xa' do tàu nhà mình đi tận bên kia địa cầu đánh về.",
+          "facts": [
+            "f11",
+            "f33"
+          ]
+        },
+        {
+          "id": "s02-07",
+          "text": "포장엔 '원양산'이라고 적혀 있죠.",
+          "vi": "Trên bao bì ghi là 'hàng viễn dương'.",
+          "facts": []
+        },
+        {
+          "id": "s02-08",
+          "text": "세 번째는 외국에서 사 오는 '들여온 오징어'입니다.",
+          "vi": "Thứ ba là 'mực nhập về', mua từ nước ngoài.",
+          "facts": [
+            "f07"
+          ]
+        },
+        {
+          "id": "s02-09",
+          "text": "작년엔 들여온 오징어가, 가까운 바다와 먼 바다에서 잡은 걸 다 합친 것보다 많았어요.",
+          "vi": "Năm ngoái mực nhập về còn nhiều hơn cả mực biển gần và mực biển xa cộng lại.",
+          "facts": [
+            "f07",
+            "f59"
+          ]
+        },
+        {
+          "id": "s02-10",
+          "text": "동해 오징어가 가장 많이 잡힌 해는 1999년이었습니다.",
+          "tts": "동해 오징어가 가장 많이 잡힌 해는 천구백구십구 년이었습니다.",
+          "vi": "Năm mực Đông Hải được mùa nhất là 1999.",
+          "facts": [
+            "f08"
+          ]
+        },
+        {
+          "id": "s02-11",
+          "text": "요 몇 해는 그때의 열에 하나에도 못 미쳤어요.",
+          "vi": "Mấy năm gần đây chưa tới một phần mười hồi đó.",
+          "facts": [
+            "f08"
+          ]
+        },
+        {
+          "id": "s02-12",
+          "text": "값은 반대로 움직였습니다.",
+          "vi": "Còn giá thì đi theo chiều ngược lại.",
+          "facts": []
+        },
+        {
+          "id": "s02-13",
+          "text": "마트에서 파는 냉동 오징어 1킬로그램 값은요,",
+          "tts": "마트에서 파는 냉동 오징어 일 킬로그램 값은요,",
+          "vi": "Giá bán lẻ một ký mực đông lạnh,",
+          "facts": [
+            "f64"
+          ]
+        },
+        {
+          "id": "s02-14",
+          "text": "십여 년 새 세 배 가까이로 뛰었습니다.",
+          "vi": "Trong hơn mười năm đã nhảy lên gần gấp ba.",
+          "facts": [
+            "f64",
+            "f14"
+          ]
+        },
+        {
+          "id": "s02-15",
+          "text": "국민 반찬이 '금징어'가 됐다는 말, 괜히 나온 게 아니죠.",
+          "vi": "Câu 'món ăn quốc dân thành mực vàng' không phải tự nhiên mà có.",
+          "facts": []
+        },
+        {
+          "id": "s02-16",
+          "text": "장바구니에 오징어 두어 마리 넣는 일이, 이젠 큰맘 먹어야 하는 일이 됐습니다.",
+          "vi": "Bỏ vài con mực vào giỏ đi chợ giờ đã thành chuyện phải đắn đo.",
+          "facts": []
+        },
+        {
+          "id": "s02-17",
+          "text": "그럼 이 오징어를 평생 곁에 두고 산 한 분을 만나 볼까요.",
+          "vi": "Giờ hãy gặp một người cả đời gắn với con mực.",
+          "facts": []
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "kind": "character",
+      "chapter": "말순 할머니의 오징어 덕장",
+      "lines": [
+        {
+          "id": "s03-01",
+          "text": "서울 사는 일흔한 살 이말순 할머니입니다.",
+          "vi": "Đây là bà Lee Mal-sun, 71 tuổi, sống ở Seoul.",
+          "facts": []
+        },
+        {
+          "id": "s03-02",
+          "text": "여러 사례를 모아 만든 가상의 인물이에요.",
+          "vi": "Đây là nhân vật hư cấu, ghép từ nhiều trường hợp.",
+          "facts": []
+        },
+        {
+          "id": "s03-03",
+          "text": "할머니 고향은 강원도 속초, 오징어배가 드나들던 항구 마을이죠.",
+          "vi": "Quê bà là Sokcho, Gangwon, làng cảng nơi tàu câu mực ra vào.",
+          "facts": []
+        },
+        {
+          "id": "s03-04",
+          "text": "가을 항구 앞 덕장, 오징어가 빨래처럼 줄줄이 걸려 있습니다.",
+          "vi": "Mùa thu, giàn phơi trước cảng, mực treo thành hàng như phơi quần áo.",
+          "facts": []
+        },
+        {
+          "id": "s03-05",
+          "text": "바닷바람에 꾸덕꾸덕 마르는 냄새가 온 동네에 배어 있죠.",
+          "vi": "Mùi mực se lại trong gió biển thấm khắp xóm.",
+          "facts": []
+        },
+        {
+          "id": "s03-06",
+          "text": "어머니는 새벽부터 손이 빨갛게 얼도록 오징어 배를 가릅니다.",
+          "vi": "Mẹ bà từ tờ mờ sáng đã mổ bụng mực tới đỏ cóng cả tay.",
+          "facts": []
+        },
+        {
+          "id": "s03-07",
+          "text": "저녁엔 연탄불에 마른오징어를 구워, 결대로 쭉쭉 찢어 주시고요.",
+          "vi": "Tối đến mẹ nướng mực khô trên bếp than, xé dọc thớ từng sợi cho con.",
+          "facts": []
+        },
+        {
+          "id": "s03-08",
+          "text": "그 짭조름하고 고소한 맛이 할머니에겐 고향의 맛입니다.",
+          "vi": "Vị mằn mặn, thơm bùi ấy là vị quê của bà.",
+          "facts": []
+        },
+        {
+          "id": "s03-09",
+          "text": "스무 살에 서울로 올라와, 동네 골목에 작은 미용실을 냈어요.",
+          "vi": "Hai mươi tuổi bà lên Seoul, mở một tiệm uốn tóc nhỏ trong hẻm.",
+          "facts": []
+        },
+        {
+          "id": "s03-10",
+          "text": "겨울이면 미용실 난로 위에 마른오징어를 올려 뒀죠.",
+          "vi": "Mùa đông, bà đặt mực khô lên lò sưởi trong tiệm.",
+          "facts": []
+        },
+        {
+          "id": "s03-11",
+          "text": "파마 기다리는 손님들이 한 가닥씩 찢어 먹으며 수다를 떨었고요.",
+          "vi": "Khách chờ uốn tóc xé từng sợi ăn và trò chuyện.",
+          "facts": []
+        },
+        {
+          "id": "s03-12",
+          "text": "\"파마약 냄새에 구운 오징어 냄새가 섞이면, 그게 우리 가게 냄새였어요.\"",
+          "vi": "\"Mùi thuốc uốn tóc trộn với mùi mực nướng, đó là mùi của tiệm tôi.\"",
+          "facts": []
+        },
+        {
+          "id": "s03-13",
+          "text": "점심 도시락 반찬은 늘 진미채볶음이었습니다.",
+          "vi": "Món trong hộp cơm trưa lúc nào cũng là mực sợi xào.",
+          "facts": []
+        },
+        {
+          "id": "s03-14",
+          "text": "지금은 가위를 내려놓고, 딸네 손주 둘을 봐 줍니다.",
+          "vi": "Giờ bà đã gác kéo, trông hai cháu nhà con gái.",
+          "facts": []
+        },
+        {
+          "id": "s03-15",
+          "text": "손자는 할머니 오징어볶음을 세상에서 제일 좋아하고요.",
+          "vi": "Cháu trai thích món mực xào của bà nhất trên đời.",
+          "facts": []
+        },
+        {
+          "id": "s03-16",
+          "text": "올겨울, 할머니는 마트 냉동 칸 앞에서 한참 서 있었습니다.",
+          "vi": "Mùa đông này, bà đứng mãi trước ngăn đông siêu thị.",
+          "facts": []
+        },
+        {
+          "id": "s03-17",
+          "text": "작년엔 고향 바다에 오징어가 돌아왔다는 뉴스를 봤거든요.",
+          "vi": "Năm ngoái bà xem tin mực đã quay về biển quê.",
+          "facts": [
+            "f01"
+          ]
+        },
+        {
+          "id": "s03-18",
+          "text": "그런데 값은 내리기는커녕 더 올라 있었어요.",
+          "vi": "Vậy mà giá không giảm, lại còn cao hơn.",
+          "facts": []
+        },
+        {
+          "id": "s03-19",
+          "text": "\"오징어가 돌아왔다더니, 왜 더 비싸?\"",
+          "vi": "\"Bảo mực về rồi, sao còn đắt hơn?\"",
+          "facts": []
+        },
+        {
+          "id": "s03-20",
+          "text": "미용실 단골이던 동네 친구는 요즘 이렇게 말합니다.",
+          "vi": "Bà bạn hàng xóm, khách quen của tiệm ngày trước, dạo này nói thế này.",
+          "facts": []
+        },
+        {
+          "id": "s03-21",
+          "text": "\"오징어 대신 어묵 볶아요. 값이 무서워서.\"",
+          "vi": "\"Tôi xào chả cá thay cho mực. Giá đáng sợ quá.\"",
+          "facts": []
+        },
+        {
+          "id": "s03-22",
+          "text": "설에 식구들 모이면 구워 낼 마른오징어도 한 묶음 사야 하는데 말이죠.",
+          "vi": "Tết cả nhà tụ họp, bà còn phải mua một xâu mực khô để nướng.",
+          "facts": []
+        },
+        {
+          "id": "s03-23",
+          "text": "오징어 냄새 맡으며 자란 할머니도 요즘 오징어값은 영 모르겠답니다.",
+          "vi": "Lớn lên giữa mùi mực mà giờ bà cũng chẳng hiểu nổi giá mực.",
+          "facts": []
+        },
+        {
+          "id": "s03-24",
+          "text": "어떤 오징어를, 언제, 어디서 사야 할까요?",
+          "vi": "Nên mua con mực nào, lúc nào, ở đâu?",
+          "facts": []
+        },
+        {
+          "id": "s03-25",
+          "text": "할머니의 장바구니는 이야기 끝에서 다시 열어 보겠습니다.",
+          "vi": "Giỏ đi chợ của bà, ta sẽ mở lại ở cuối câu chuyện.",
+          "facts": []
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "kind": "term",
+      "chapter": "불 꺼진 바다",
+      "lines": [
+        {
+          "id": "s04-01",
+          "text": "여기서 꼭 짚을 게 하나 있습니다.",
+          "vi": "Có một điều phải nói rõ ở đây.",
+          "facts": []
+        },
+        {
+          "id": "s04-02",
+          "text": "오징어는 밝은 빛을 따라 모여드는 습성이 있어요.",
+          "vi": "Mực có tập tính tụ lại theo ánh sáng.",
+          "facts": []
+        },
+        {
+          "id": "s04-03",
+          "text": "그래서 오징어배는 밤바다에 큰 전구를 줄줄이 켭니다.",
+          "vi": "Nên tàu câu mực bật cả dãy bóng đèn lớn trên biển đêm.",
+          "facts": []
+        },
+        {
+          "id": "s04-04",
+          "text": "물고기를 모으는 등, 집어등이죠.",
+          "vi": "Gọi là đèn dụ cá.",
+          "facts": []
+        },
+        {
+          "id": "s04-05",
+          "text": "수평선 끝까지 불빛이 이어져, 바다 위에 마을이 떠 있는 것 같았죠.",
+          "vi": "Ánh đèn nối tới tận chân trời, như có một ngôi làng nổi trên biển.",
+          "facts": []
+        },
+        {
+          "id": "s04-06",
+          "text": "한때는 그 불빛이 동해의 밤 풍경 그 자체였습니다.",
+          "vi": "Có thời ánh đèn ấy chính là cảnh đêm của biển Đông.",
+          "facts": []
+        },
+        {
+          "id": "s04-07",
+          "text": "말순 할머니가 어릴 적 밤바다에서 보던 그 불빛이죠.",
+          "vi": "Chính là ánh đèn bà Mal-sun thấy trên biển đêm hồi nhỏ.",
+          "facts": []
+        },
+        {
+          "id": "s04-08",
+          "text": "그 불이 하나둘 꺼지고 있습니다.",
+          "vi": "Những ngọn đèn ấy đang tắt dần từng chiếc.",
+          "facts": []
+        },
+        {
+          "id": "s04-09",
+          "text": "속초 친구 말로는, 항구에 불 꺼진 채 묶여 있는 배가 늘었대요.",
+          "vi": "Bạn ở Sokcho kể, ở cảng tàu tắt đèn nằm neo một chỗ nhiều lên.",
+          "facts": []
+        },
+        {
+          "id": "s04-10",
+          "text": "강원도 오징어잡이 배 열 척 중 세 척이,",
+          "vi": "Cứ mười tàu câu mực ở Gangwon thì ba chiếc,",
+          "facts": [
+            "f49"
+          ]
+        },
+        {
+          "id": "s04-11",
+          "text": "재작년 초, 아예 배를 접겠다고 나라에 신청했습니다.",
+          "vi": "đầu năm kia đã nộp đơn xin nhà nước cho bỏ nghề, giải bản tàu luôn.",
+          "facts": [
+            "f49"
+          ]
+        },
+        {
+          "id": "s04-12",
+          "text": "잡을 오징어가 없으니, 불을 켤 까닭도 줄어든 겁니다.",
+          "vi": "Không còn mực để bắt thì cũng ít lý do để bật đèn.",
+          "facts": [
+            "f49"
+          ]
+        },
+        {
+          "id": "s04-13",
+          "text": "오늘은 이걸 '불 꺼진 바다'라고 부르겠습니다.",
+          "vi": "Hôm nay ta gọi chuyện này là 'biển tắt đèn'.",
+          "facts": []
+        },
+        {
+          "id": "s04-14",
+          "text": "누가 일부러 끈 불이 아닙니다.",
+          "vi": "Không ai cố ý tắt ngọn đèn đó.",
+          "facts": []
+        },
+        {
+          "id": "s04-15",
+          "text": "어민이 게을러서도, 상인이 값을 부풀려서도 아니에요.",
+          "vi": "Không phải vì ngư dân lười, cũng không phải vì tiểu thương thổi giá.",
+          "facts": []
+        },
+        {
+          "id": "s04-16",
+          "text": "누구 한 사람 탓이라기보다, 오징어가 정말로 귀해진 겁니다.",
+          "vi": "Không hẳn là lỗi của riêng ai, mà mực thật sự đã trở nên hiếm.",
+          "facts": []
+        },
+        {
+          "id": "s04-17",
+          "text": "값을 붙잡는 건 누군가의 손이 아닙니다.",
+          "vi": "Thứ giữ giá lại không phải bàn tay của ai cả.",
+          "facts": []
+        },
+        {
+          "id": "s04-18",
+          "text": "텅 빈 바다, 그리고 아무 오징어로나 메우기 어려운 그 빈자리죠.",
+          "vi": "Mà là vùng biển trống trơn, và chỗ trống khó lấp bằng bất kỳ loại mực nào.",
+          "facts": []
+        },
+        {
+          "id": "s04-19",
+          "text": "그렇다면 작년엔 두 배나 잡혔는데도 왜 값이 올랐을까요?",
+          "vi": "Vậy sao năm ngoái bắt gấp đôi mà giá vẫn lên?",
+          "facts": [
+            "f01"
+          ]
+        },
+        {
+          "id": "s04-20",
+          "text": "불 꺼진 바다 뒤에 숨은 사정, 세 가지로 보시죠.",
+          "vi": "Hãy xem ba điều ẩn sau vùng biển tắt đèn.",
+          "facts": []
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "kind": "point",
+      "chapter": "첫째, 바닥에서 튄 두 배",
+      "lines": [
+        {
+          "id": "s05-01",
+          "text": "첫째, 작년의 '두 배'는 바닥에서 튀어 오른 숫자였습니다.",
+          "vi": "Thứ nhất, con số 'gấp đôi' năm ngoái là bật lên từ đáy.",
+          "facts": [
+            "f01"
+          ]
+        },
+        {
+          "id": "s05-02",
+          "text": "재작년 가까운 바다 오징어는 통계를 낸 뒤 가장 적게 잡혔거든요.",
+          "vi": "Vì năm kia mực biển gần bắt được ít nhất kể từ khi có thống kê.",
+          "facts": [
+            "f10"
+          ]
+        },
+        {
+          "id": "s05-03",
+          "text": "가장 낮은 바닥에서 두 배가 됐으니, 많아 보였던 거죠.",
+          "vi": "Từ cái đáy thấp nhất mà gấp đôi, nên trông có vẻ nhiều.",
+          "facts": [
+            "f01",
+            "f10",
+            "f11"
+          ]
+        },
+        {
+          "id": "s05-04",
+          "text": "더 길게 보면, 우리 바다 살오징어 열네 마리 잡히던 자리에,",
+          "vi": "Nhìn xa hơn, chỗ từng bắt được mười bốn con mực ống biển nhà mình,",
+          "facts": [
+            "f09",
+            "f61"
+          ]
+        },
+        {
+          "id": "s05-05",
+          "text": "재작년엔 한 마리꼴만 잡혔습니다.",
+          "vi": "năm kia chỉ còn khoảng một con.",
+          "facts": [
+            "f61"
+          ]
+        },
+        {
+          "id": "s05-06",
+          "text": "왜 이렇게 됐을까요? 오징어는 찬물을 좋아합니다.",
+          "vi": "Vì sao vậy? Mực thích nước lạnh.",
+          "facts": [
+            "f18"
+          ]
+        },
+        {
+          "id": "s05-07",
+          "text": "살기 좋은 물은 18도를 넘지 않는 찬물로 알려져 있어요.",
+          "tts": "살기 좋은 물은 십팔 도를 넘지 않는 찬물로 알려져 있어요.",
+          "vi": "Nước dễ sống với mực được biết là nước lạnh không quá 18 độ.",
+          "facts": [
+            "f18"
+          ]
+        },
+        {
+          "id": "s05-08",
+          "text": "재작년엔 우리 바다 물이 한 해 평균으로도 그보다 따뜻했어요.",
+          "vi": "Năm kia nước biển nhà mình, tính trung bình cả năm, còn ấm hơn mức đó.",
+          "facts": [
+            "f18"
+          ]
+        },
+        {
+          "id": "s05-09",
+          "text": "관측을 시작한 뒤로 가장 뜨거운 바다였어요.",
+          "vi": "Biển nóng nhất kể từ khi bắt đầu quan trắc.",
+          "facts": [
+            "f18"
+          ]
+        },
+        {
+          "id": "s05-10",
+          "text": "말순 할머니 어릴 적 동해는, 한여름에도 발 담그면 시릴 만큼 찼대요.",
+          "vi": "Biển Đông hồi bà Mal-sun còn nhỏ, giữa mùa hè nhúng chân vào vẫn buốt lạnh.",
+          "facts": []
+        },
+        {
+          "id": "s05-11",
+          "text": "오징어가 알 낳기 좋은 물도 해마다 조금씩 북쪽으로 비켜 가고 있습니다.",
+          "vi": "Vùng nước hợp cho mực đẻ trứng cũng mỗi năm dịch dần lên phía bắc.",
+          "facts": [
+            "f19"
+          ]
+        },
+        {
+          "id": "s05-12",
+          "text": "말순 할머니의 속초 친구도 전화로 그러더군요.",
+          "vi": "Người bạn ở Sokcho của bà Mal-sun cũng nói qua điện thoại.",
+          "facts": []
+        },
+        {
+          "id": "s05-13",
+          "text": "\"올해는 항구에서 오징어 구경하기가 힘들다.\"",
+          "vi": "\"Năm nay ở cảng khó mà thấy được con mực.\"",
+          "facts": []
+        },
+        {
+          "id": "s05-14",
+          "text": "\"덕장엔 오징어 대신 빈 줄만 바람에 흔들린다.\"",
+          "vi": "\"Giàn phơi giờ không có mực, chỉ còn dây không đung đưa trong gió.\"",
+          "facts": []
+        },
+        {
+          "id": "s05-15",
+          "text": "할머니는 전화를 끊고 한참 창밖만 바라봤습니다.",
+          "vi": "Cúp máy, bà ngồi nhìn ra cửa sổ hồi lâu.",
+          "facts": []
+        },
+        {
+          "id": "s05-16",
+          "text": "실제로 올해는 다시 줄었습니다.",
+          "vi": "Thực tế năm nay lại giảm.",
+          "facts": [
+            "f17"
+          ]
+        },
+        {
+          "id": "s05-17",
+          "text": "올가을까지 강원 동해안에서 잡힌 오징어는,",
+          "vi": "Mực đánh được ở bờ Đông Gangwon tính tới mùa thu năm nay,",
+          "facts": [
+            "f17"
+          ]
+        },
+        {
+          "id": "s05-18",
+          "text": "작년 같은 기간의 열에 넷이 채 안 됐어요.",
+          "vi": "chưa tới bốn phần mười cùng kỳ năm ngoái.",
+          "facts": [
+            "f17"
+          ]
+        },
+        {
+          "id": "s05-19",
+          "text": "재작년엔 바닥, 작년엔 반짝, 올해는 다시 뚝. 이게 요즘 우리 바다 오징어입니다.",
+          "vi": "Năm kia chạm đáy, năm ngoái lóe lên, năm nay lại tụt. Mực biển nhà mình dạo này là vậy.",
+          "facts": [
+            "f10",
+            "f01",
+            "f17",
+            "f22"
+          ]
+        },
+        {
+          "id": "s05-20",
+          "text": "마른오징어로 이름난 울릉도는 잡히는 양이 거의 바닥났습니다.",
+          "vi": "Ulleung, hòn đảo nổi tiếng mực khô, sản lượng gần như chạm đáy.",
+          "facts": [
+            "f16",
+            "f62"
+          ]
+        },
+        {
+          "id": "s05-21",
+          "text": "중국 배나 다른 원인을 함께 꼽는 분석도 있습니다.",
+          "vi": "Cũng có phân tích kể thêm tàu Trung Quốc và nguyên nhân khác.",
+          "facts": [
+            "f40"
+          ]
+        },
+        {
+          "id": "s05-22",
+          "text": "다만 바다가 가장 뜨거웠던 해에 가장 적게 잡혔다는 건 기록으로 남아 있죠.",
+          "vi": "Nhưng năm biển nóng nhất cũng là năm bắt ít nhất, điều đó đã được ghi lại.",
+          "facts": [
+            "f10",
+            "f18"
+          ]
+        },
+        {
+          "id": "s05-23",
+          "text": "우리 바다가 이렇게 비었다면, 외국에서 들여오면 되지 않을까요?",
+          "vi": "Biển nhà mình trống như vậy thì nhập từ nước ngoài về là được chứ?",
+          "facts": []
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "kind": "point",
+      "chapter": "둘째, 들여온 건 다른 오징어",
+      "lines": [
+        {
+          "id": "s06-01",
+          "text": "둘째, 많이 들여온 오징어는 우리 살오징어와 다른 종류였습니다.",
+          "vi": "Thứ hai, mực nhập về nhiều là loại khác với mực ống của mình.",
+          "facts": [
+            "f25"
+          ]
+        },
+        {
+          "id": "s06-02",
+          "text": "대표적인 게 남미 페루 앞바다의 대왕오징어예요.",
+          "vi": "Tiêu biểu là mực khổng lồ ngoài khơi Peru, Nam Mỹ.",
+          "facts": [
+            "f24",
+            "f25"
+          ]
+        },
+        {
+          "id": "s06-03",
+          "text": "이름 그대로 몸집이 아주 큰 오징어죠.",
+          "vi": "Đúng như tên, là loài mực rất to.",
+          "facts": []
+        },
+        {
+          "id": "s06-04",
+          "text": "살오징어는 한 손에 쥐어지지만, 대왕오징어는 몸통을 토막 내 팔 정도예요.",
+          "vi": "Mực ống cầm gọn một tay, còn mực khổng lồ thì phải cắt khúc thân ra bán.",
+          "facts": []
+        },
+        {
+          "id": "s06-05",
+          "text": "작년 페루산 오징어 수입은 크게 늘었습니다.",
+          "vi": "Năm ngoái lượng mực nhập từ Peru tăng mạnh.",
+          "facts": [
+            "f24"
+          ]
+        },
+        {
+          "id": "s06-06",
+          "text": "이 오징어는 주로 짬뽕이나 볶음 같은 식당 메뉴에 쓰입니다.",
+          "vi": "Loại này chủ yếu dùng cho món ở quán như mì hải sản cay, món xào.",
+          "facts": [
+            "f25"
+          ]
+        },
+        {
+          "id": "s06-07",
+          "text": "중국집 짬뽕 속 큼직한 오징어 조각, 떠올려 보세요.",
+          "vi": "Hãy nhớ những miếng mực to trong bát mì 짬뽕 ở quán Hoa.",
+          "facts": []
+        },
+        {
+          "id": "s06-08",
+          "text": "쓰임새가 이렇게 다르다 보니,",
+          "vi": "Công dụng khác nhau như vậy,",
+          "facts": [
+            "f25"
+          ]
+        },
+        {
+          "id": "s06-09",
+          "text": "집에서 볶아 먹던 살오징어 자리까지 다 채우긴 어려워 보입니다.",
+          "vi": "nên có vẻ khó lấp hết chỗ của mực ống vẫn xào ăn ở nhà.",
+          "facts": [
+            "f25"
+          ]
+        },
+        {
+          "id": "s06-10",
+          "text": "말하자면 대타 선수인 셈이에요.",
+          "vi": "Nói cho dễ hiểu, nó là cầu thủ đánh thay.",
+          "facts": []
+        },
+        {
+          "id": "s06-11",
+          "text": "급할 땐 큰 도움이 되지만, 같은 선수는 아니죠.",
+          "vi": "Lúc gấp thì giúp được nhiều, nhưng không phải cùng một cầu thủ.",
+          "facts": []
+        },
+        {
+          "id": "s06-12",
+          "text": "게다가 대타의 몸값도 올랐습니다.",
+          "vi": "Hơn nữa, giá của cầu thủ thay người cũng tăng.",
+          "facts": [
+            "f27"
+          ]
+        },
+        {
+          "id": "s06-13",
+          "text": "페루 바다에선 작년 대왕오징어가 아주 많이 잡혔대요.",
+          "vi": "Nghe nói năm ngoái biển Peru đánh được rất nhiều mực khổng lồ.",
+          "facts": [
+            "f29"
+          ]
+        },
+        {
+          "id": "s06-14",
+          "text": "그렇게 많이 잡혔어도,",
+          "vi": "Dù bắt được nhiều như vậy,",
+          "facts": []
+        },
+        {
+          "id": "s06-15",
+          "text": "페루산 냉동 오징어의 수입 단가는 오히려 올랐습니다.",
+          "vi": "đơn giá nhập mực đông lạnh Peru lại còn tăng.",
+          "facts": [
+            "f27",
+            "f28"
+          ]
+        },
+        {
+          "id": "s06-16",
+          "text": "오징어로 만든 주전부리 값도 올랐죠.",
+          "vi": "Đồ ăn vặt làm từ mực cũng lên giá.",
+          "facts": [
+            "f55"
+          ]
+        },
+        {
+          "id": "s06-17",
+          "text": "편의점 숏다리는 몇 해 전 2,100원이었는데요,",
+          "tts": "편의점 숏다리는 몇 해 전 이천백 원이었는데요,",
+          "vi": "Mực chân ngắn ở cửa hàng tiện lợi vài năm trước 2,100 won,",
+          "facts": [
+            "f55"
+          ]
+        },
+        {
+          "id": "s06-18",
+          "text": "작년엔 2,900원이 됐습니다.",
+          "tts": "작년엔 이천구백 원이 됐습니다.",
+          "vi": "năm ngoái thành 2,900 won.",
+          "facts": [
+            "f55"
+          ]
+        },
+        {
+          "id": "s06-19",
+          "text": "말순 할머니는 도시락 반찬으로 진미채를 수없이 볶았어요.",
+          "vi": "Bà Mal-sun đã xào mực sợi làm món ăn kèm hộp cơm không biết bao nhiêu lần.",
+          "facts": []
+        },
+        {
+          "id": "s06-20",
+          "text": "그 진미채가 어느 바다에서 왔는지는, 그땐 생각해 본 적이 없었죠.",
+          "vi": "Mực sợi ấy từ biển nào tới, hồi đó bà chưa từng nghĩ.",
+          "facts": []
+        },
+        {
+          "id": "s06-21",
+          "text": "그날 저녁, 할머니는 냉장고 속 진미채 봉지를 꺼내 돋보기를 썼습니다.",
+          "vi": "Tối hôm đó, bà lấy gói mực sợi trong tủ lạnh ra rồi đeo kính lão.",
+          "facts": []
+        },
+        {
+          "id": "s06-22",
+          "text": "뒷면 깨알 같은 글씨, 원산지 칸을 손가락으로 짚어 가며 읽었죠.",
+          "vi": "Dò từng dòng chữ li ti ở mặt sau, lấy ngón tay chỉ vào ô xuất xứ mà đọc.",
+          "facts": []
+        },
+        {
+          "id": "s06-23",
+          "text": "\"아이고, 이것도 바다 건너온 거네.\"",
+          "vi": "\"Ôi trời, cái này cũng từ bên kia biển về.\"",
+          "facts": [
+            "f26"
+          ]
+        },
+        {
+          "id": "s06-24",
+          "text": "그럼 먼 바다 오징어는 어떨까요?",
+          "vi": "Vậy còn mực biển xa thì sao?",
+          "facts": []
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "kind": "point",
+      "chapter": "셋째, 먼 바다도 줄었다",
+      "lines": [
+        {
+          "id": "s07-01",
+          "text": "셋째, 먼 바다 오징어도 줄었습니다.",
+          "vi": "Thứ ba, mực biển xa cũng giảm.",
+          "facts": [
+            "f11"
+          ]
+        },
+        {
+          "id": "s07-02",
+          "text": "우리 배는 지구 반대편, 남서대서양까지 가서 오징어를 잡아요.",
+          "vi": "Tàu nhà mình đi tận bên kia địa cầu, vùng Tây Nam Đại Tây Dương, để đánh mực.",
+          "facts": [
+            "f33"
+          ]
+        },
+        {
+          "id": "s07-03",
+          "text": "부산 배들이 정부 허가를 받아, 몇 달씩 집을 떠나 그 바다에서 일해 왔죠.",
+          "vi": "Tàu Busan được nhà nước cấp phép, rời nhà hàng mấy tháng trời để làm việc ở vùng biển đó.",
+          "facts": [
+            "f33"
+          ]
+        },
+        {
+          "id": "s07-04",
+          "text": "2021년과 견주면,",
+          "tts": "이천이십일 년과 견주면,",
+          "vi": "So với năm 2021,",
+          "facts": [
+            "f11"
+          ]
+        },
+        {
+          "id": "s07-05",
+          "text": "작년 먼 바다 오징어는 열에 셋 가까이 줄었습니다.",
+          "vi": "năm ngoái mực biển xa giảm gần ba phần mười.",
+          "facts": [
+            "f11"
+          ]
+        },
+        {
+          "id": "s07-06",
+          "text": "해양수산부도 이렇게 설명합니다.",
+          "vi": "Bộ Hải dương và Thủy sản cũng giải thích thế này.",
+          "facts": [
+            "f26"
+          ]
+        },
+        {
+          "id": "s07-07",
+          "text": "진미채나 튀김에 쓰는 먼 바다 오징어가 크게 줄어, 수입이 늘었다고요.",
+          "vi": "Mực biển xa dùng làm mực sợi, đồ chiên giảm mạnh nên nhập khẩu tăng.",
+          "facts": [
+            "f26"
+          ]
+        },
+        {
+          "id": "s07-08",
+          "text": "가까운 바다에서 더 잡힌 그해, 먼 바다 쪽은 크게 줄어든 거죠.",
+          "vi": "Đúng năm biển gần bắt được nhiều hơn, phía biển xa lại giảm mạnh.",
+          "facts": [
+            "f01",
+            "f26"
+          ]
+        },
+        {
+          "id": "s07-09",
+          "text": "아까 그 대타가 바로 이 빈자리를 메우러 들어온 겁니다.",
+          "vi": "Cầu thủ thay người lúc nãy chính là vào để lấp chỗ trống này.",
+          "facts": [
+            "f26"
+          ]
+        },
+        {
+          "id": "s07-10",
+          "text": "올해도 사정은 나아지지 않았습니다.",
+          "vi": "Năm nay tình hình cũng không khá hơn.",
+          "facts": [
+            "f35"
+          ]
+        },
+        {
+          "id": "s07-11",
+          "text": "지난 10월 들어온 먼 바다 오징어는,",
+          "tts": "지난 시월 들어온 먼 바다 오징어는,",
+          "vi": "Mực biển xa về cảng trong tháng 10 vừa rồi,",
+          "facts": [
+            "f35"
+          ]
+        },
+        {
+          "id": "s07-12",
+          "text": "1년 전보다 다섯에 하나쯤 줄었어요.",
+          "tts": "일 년 전보다 다섯에 하나쯤 줄었어요.",
+          "vi": "giảm khoảng một phần năm so với một năm trước.",
+          "facts": [
+            "f35"
+          ]
+        },
+        {
+          "id": "s07-13",
+          "text": "그 먼 바다엔 경쟁자도 많습니다.",
+          "vi": "Ở vùng biển xa ấy còn nhiều đối thủ.",
+          "facts": []
+        },
+        {
+          "id": "s07-14",
+          "text": "중국 배가 500여 척 몰려 있어요.",
+          "tts": "중국 배가 오백여 척 몰려 있어요.",
+          "vi": "Hơn 500 tàu Trung Quốc tụ ở đó.",
+          "facts": [
+            "f31"
+          ]
+        },
+        {
+          "id": "s07-15",
+          "text": "우리 배는 다 합쳐 40척이고요.",
+          "tts": "우리 배는 다 합쳐 사십 척이고요.",
+          "vi": "Tàu mình cộng hết là 40 chiếc.",
+          "facts": [
+            "f68"
+          ]
+        },
+        {
+          "id": "s07-16",
+          "text": "해수부 관계자 말로는, 중국 배가 그 바다에서 잡은 오징어가",
+          "vi": "Theo một quan chức Bộ, mực tàu Trung Quốc đánh ở vùng biển đó",
+          "facts": [
+            "f32"
+          ]
+        },
+        {
+          "id": "s07-17",
+          "text": "해마다 우리나라로 많이 들어온다고 해요.",
+          "vi": "mỗi năm nhập vào Hàn Quốc rất nhiều.",
+          "facts": [
+            "f32"
+          ]
+        },
+        {
+          "id": "s07-18",
+          "text": "같은 바다에서 잡아도, 우리 배가 잡으면 '원양산',",
+          "vi": "Cùng một vùng biển, tàu mình đánh thì là 'hàng viễn dương',",
+          "facts": [
+            "f32"
+          ]
+        },
+        {
+          "id": "s07-19",
+          "text": "중국 배가 잡으면 '수입산'이 되는 거죠.",
+          "vi": "tàu Trung Quốc đánh thì thành 'hàng nhập khẩu'.",
+          "facts": [
+            "f32"
+          ]
+        },
+        {
+          "id": "s07-20",
+          "text": "지구 반대편까지 가서 잡아 와도, 우리 식탁엔 모자란 셈입니다.",
+          "vi": "Đi tận bên kia địa cầu đánh về mà vẫn thiếu cho mâm cơm mình.",
+          "facts": []
+        },
+        {
+          "id": "s07-21",
+          "text": "뉴스로 이 얘기를 본 말순 할머니는 혀를 찼습니다.",
+          "vi": "Xem tin này, bà Mal-sun tặc lưỡi.",
+          "facts": []
+        },
+        {
+          "id": "s07-22",
+          "text": "\"먼 바다라고 오징어가 넉넉한 것도 아니구먼.\"",
+          "vi": "\"Biển xa cũng đâu có dư mực.\"",
+          "facts": []
+        },
+        {
+          "id": "s07-23",
+          "text": "가까운 바다도, 먼 바다도 점점 불 꺼진 바다가 되어 가는 겁니다.",
+          "vi": "Biển gần hay biển xa đều dần thành biển tắt đèn.",
+          "facts": []
+        },
+        {
+          "id": "s07-24",
+          "text": "그럼 텅 빈 우리 바다엔 이제 아무것도 없을까요?",
+          "vi": "Vậy biển nhà mình trống trơn rồi thì không còn gì nữa sao?",
+          "facts": []
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "kind": "twist",
+      "chapter": "동해의 새 손님",
+      "lines": [
+        {
+          "id": "s08-01",
+          "text": "그런데 여기서 이야기가 뒤집힙니다.",
+          "vi": "Nhưng tới đây câu chuyện đảo chiều.",
+          "facts": []
+        },
+        {
+          "id": "s08-02",
+          "text": "우리 바다가 텅 빈 건 아닙니다. 다른 손님들이 찾아왔어요.",
+          "vi": "Biển nhà mình không trống trơn. Có những vị khách khác đã tới.",
+          "facts": []
+        },
+        {
+          "id": "s08-03",
+          "text": "따뜻한 물을 좋아하는 방어가 대표적이죠.",
+          "vi": "Tiêu biểu là cá cam, loài ưa nước ấm.",
+          "facts": [
+            "f20"
+          ]
+        },
+        {
+          "id": "s08-04",
+          "text": "방어는 2023년까지 몇 해 사이 훨씬 많이 잡히게 됐습니다.",
+          "tts": "방어는 이천이십삼 년까지 몇 해 사이 훨씬 많이 잡히게 됐습니다.",
+          "vi": "Cá cam, tính tới năm 2023, trong vài năm đã được đánh bắt nhiều hơn hẳn.",
+          "facts": [
+            "f20"
+          ]
+        },
+        {
+          "id": "s08-05",
+          "text": "강원 동해안에선 참다랑어도 크게 늘었어요.",
+          "vi": "Ở bờ Đông Gangwon, cá ngừ vây xanh cũng tăng mạnh.",
+          "facts": [
+            "f44"
+          ]
+        },
+        {
+          "id": "s08-06",
+          "text": "올해는 상반기에만, 다섯 해 전 한 해치의 열 배 넘게 잡혀,",
+          "vi": "Năm nay chỉ nửa đầu năm đã đánh được hơn mười lần cả năm của năm năm trước,",
+          "facts": [
+            "f44"
+          ]
+        },
+        {
+          "id": "s08-07",
+          "text": "잡을 수 있는 한도까지 다 찼습니다.",
+          "vi": "chạm kín hạn ngạch được phép đánh.",
+          "facts": [
+            "f44"
+          ]
+        },
+        {
+          "id": "s08-08",
+          "text": "바다가 바뀌니, 그물에 드는 생선도 바뀌는 겁니다.",
+          "vi": "Biển đổi thì cá vào lưới cũng đổi.",
+          "facts": []
+        },
+        {
+          "id": "s08-09",
+          "text": "속초 친구는 요즘 어판장에서 오징어보다 방어, 참치를 더 자주 본대요.",
+          "vi": "Bạn ở Sokcho kể dạo này ở chợ cá cảng thấy cá cam, cá ngừ nhiều hơn mực.",
+          "facts": [
+            "f20",
+            "f44"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "kind": "fair",
+      "chapter": "공정하게 짚을 것",
+      "lines": [
+        {
+          "id": "s09-01",
+          "text": "한쪽 얘기만 하면 안 되니, 공정하게 짚을 게 있습니다.",
+          "vi": "Không thể chỉ nói một phía, nên có mấy điều cần nói công bằng.",
+          "facts": []
+        },
+        {
+          "id": "s09-02",
+          "text": "먼저 '한번 오른 오징어값은 절대 안 내린다'는 말씀.",
+          "vi": "Trước hết là câu 'giá mực đã lên thì không bao giờ xuống'.",
+          "facts": []
+        },
+        {
+          "id": "s09-03",
+          "text": "작년 여름 동해에 오징어가 반짝 몰렸을 땐 달랐습니다.",
+          "vi": "Hè năm ngoái, khi mực về biển Đông một đợt, chuyện đã khác.",
+          "facts": [
+            "f15"
+          ]
+        },
+        {
+          "id": "s09-04",
+          "text": "어민이 넘기는 물오징어 값이 한 달 새 셋에 하나 넘게 떨어졌거든요.",
+          "vi": "Giá mực tươi ngư dân bán ra giảm hơn một phần ba chỉ trong một tháng.",
+          "facts": [
+            "f15"
+          ]
+        },
+        {
+          "id": "s09-05",
+          "text": "오징어가 다시 귀해진 올해, 값도 다시 뛴 거고요.",
+          "vi": "Năm nay mực lại hiếm thì giá cũng lại vọt lên.",
+          "facts": [
+            "f06",
+            "f22"
+          ]
+        },
+        {
+          "id": "s09-06",
+          "text": "다음, '중국 배가 싹쓸이해서'라는 말씀. 댓글에서 가장 많이 보이죠.",
+          "vi": "Tiếp theo là câu 'tàu Trung Quốc vét sạch'. Câu này thấy nhiều nhất trong bình luận.",
+          "facts": []
+        },
+        {
+          "id": "s09-07",
+          "text": "나라 단속 기관 집계로 보면, 북한 쪽 동해의 중국 배는요,",
+          "vi": "Theo số đếm của cơ quan kiểm soát nhà nước, tàu Trung Quốc ở vùng biển Đông phía Triều Tiên,",
+          "facts": [
+            "f38"
+          ]
+        },
+        {
+          "id": "s09-08",
+          "text": "한때 2,400척 가까이 됐는데요,",
+          "tts": "한때 이천사백 척 가까이 됐는데요,",
+          "vi": "có lúc gần 2,400 chiếc,",
+          "facts": [
+            "f38"
+          ]
+        },
+        {
+          "id": "s09-09",
+          "text": "2022년엔 33척까지 줄었어요.",
+          "tts": "이천이십이 년엔 삼십삼 척까지 줄었어요.",
+          "vi": "tới năm 2022 giảm còn 33 chiếc.",
+          "facts": [
+            "f38"
+          ]
+        },
+        {
+          "id": "s09-10",
+          "text": "그사이 강원 동해안 오징어는 오히려 더 줄었고요.",
+          "vi": "Trong khi đó mực bờ Đông Gangwon lại còn giảm thêm.",
+          "facts": [
+            "f39"
+          ]
+        },
+        {
+          "id": "s09-11",
+          "text": "국립수산과학원 연구자는 중국 배와 따뜻해진 바다, 둘 다를 꼽습니다.",
+          "vi": "Nhà nghiên cứu Viện Khoa học Thủy sản quốc gia kể cả hai: tàu Trung Quốc và biển ấm lên.",
+          "facts": [
+            "f40"
+          ]
+        },
+        {
+          "id": "s09-12",
+          "text": "우리 배들의 불법 공조 조업, 어린 총알오징어 남획도 기록에 있습니다.",
+          "vi": "Tàu Hàn đánh bắt phối hợp trái phép, bắt mực non 'mực viên đạn' cũng có trong hồ sơ.",
+          "facts": [
+            "f41",
+            "f42"
+          ]
+        },
+        {
+          "id": "s09-13",
+          "text": "수협 공판장에서 수입 수산물 비중이 늘었다는 국감 지적도 나왔고요.",
+          "vi": "Quốc hội cũng chỉ ra tỷ trọng hải sản nhập khẩu ở sàn đấu giá Suhyup đã tăng.",
+          "facts": [
+            "f45"
+          ]
+        },
+        {
+          "id": "s09-14",
+          "text": "누구 한쪽만 탓하기엔, 바다가 너무 많이 변했습니다.",
+          "vi": "Để đổ lỗi cho một phía thì biển đã đổi quá nhiều.",
+          "facts": []
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "kind": "worry",
+      "chapter": "남은 걱정",
+      "lines": [
+        {
+          "id": "s10-01",
+          "text": "그럼 남은 걱정은 무엇일까요? 두 가지입니다.",
+          "vi": "Vậy còn nỗi lo nào? Có hai điều.",
+          "facts": []
+        },
+        {
+          "id": "s10-02",
+          "text": "하나는 먼 앞날입니다.",
+          "vi": "Một là tương lai xa.",
+          "facts": []
+        },
+        {
+          "id": "s10-03",
+          "text": "한 연구가 기후 변화만 따져 동해 오징어를 내다봤는데요,",
+          "vi": "Một nghiên cứu chỉ tính biến đổi khí hậu để dự báo mực biển Đông,",
+          "facts": [
+            "f47"
+          ]
+        },
+        {
+          "id": "s10-04",
+          "text": "빠르면 2043년엔 아예 안 잡힐 수 있다는 전망이 나왔어요.",
+          "tts": "빠르면 이천사십삼 년엔 아예 안 잡힐 수 있다는 전망이 나왔어요.",
+          "vi": "dự báo sớm nhất năm 2043 có thể không bắt được con nào.",
+          "facts": [
+            "f47"
+          ]
+        },
+        {
+          "id": "s10-05",
+          "text": "자원 관리나 오징어의 이동은 빼고 계산한 거라, 정해진 미래는 아닙니다.",
+          "vi": "Tính toán bỏ qua quản lý nguồn lợi và di cư của mực, nên không phải tương lai đã định.",
+          "facts": [
+            "f47"
+          ]
+        },
+        {
+          "id": "s10-06",
+          "text": "오징어 새끼가 보이는 곳도, 조사를 시작한 지 몇 해 안 되지만 요즘이 가장 적습니다.",
+          "vi": "Số điểm thấy mực con cũng vậy: khảo sát mới bắt đầu được vài năm, nhưng dạo này là ít nhất.",
+          "facts": [
+            "f48"
+          ]
+        },
+        {
+          "id": "s10-07",
+          "text": "또 하나는 먼 바다를 둘러싼 다툼입니다.",
+          "vi": "Điều nữa là tranh cãi quanh vùng biển xa.",
+          "facts": [
+            "f34"
+          ]
+        },
+        {
+          "id": "s10-08",
+          "text": "정부는 큰 트롤선을 더 보내, 오징어값을 열에 하나쯤 낮춰 보겠다고 합니다.",
+          "vi": "Chính phủ muốn đưa thêm tàu kéo lớn, mong hạ giá mực khoảng một phần mười.",
+          "facts": [
+            "f34"
+          ]
+        },
+        {
+          "id": "s10-09",
+          "text": "작은 업체들과 환경 단체는 반대하고 있고요.",
+          "vi": "Doanh nghiệp nhỏ và các nhóm môi trường thì phản đối.",
+          "facts": [
+            "f34"
+          ]
+        },
+        {
+          "id": "s10-10",
+          "text": "이게 왜 우리 일이냐면요,",
+          "vi": "Vì sao đây là chuyện của chúng ta?",
+          "facts": []
+        },
+        {
+          "id": "s10-11",
+          "text": "우리 집 오징어볶음 한 접시가 바다 온도와 먼 바다 사정에 달렸으니까요.",
+          "vi": "Vì đĩa mực xào nhà mình phụ thuộc vào nhiệt độ biển và chuyện ở biển xa.",
+          "facts": []
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "kind": "tips",
+      "chapter": "오징어 똑똑하게 사는 법",
+      "lines": [
+        {
+          "id": "s11-01",
+          "text": "그럼 이번 겨울 오징어 장보기, 세 가지만 기억해 주세요.",
+          "vi": "Vậy đi chợ mua mực mùa đông này, xin nhớ ba điều.",
+          "facts": []
+        },
+        {
+          "id": "s11-02",
+          "text": "하나, 요리에 맞는 오징어를 고르세요.",
+          "vi": "Một, chọn con mực hợp với món.",
+          "facts": []
+        },
+        {
+          "id": "s11-03",
+          "text": "볶음이나 찌개라면 포장에 '원양산'이라 적힌 냉동 오징어로도 넉넉합니다.",
+          "vi": "Nếu để xào hay nấu canh, mực đông lạnh ghi 'hàng viễn dương' trên bao bì là đủ ngon.",
+          "facts": []
+        },
+        {
+          "id": "s11-04",
+          "text": "지난달 말 마트 값으로 보면, 먼 바다 오징어는 한 치수 작은 중간 크기였는데요,",
+          "vi": "Theo giá siêu thị cuối tháng trước, mực biển xa là cỡ vừa, nhỏ hơn một cỡ,",
+          "facts": [
+            "f36"
+          ]
+        },
+        {
+          "id": "s11-05",
+          "text": "가까운 바다 오징어 큰 것보다 한 마리에 1,000원쯤 쌌습니다.",
+          "vi": "rẻ hơn con mực biển gần cỡ lớn khoảng 1,000 won mỗi con.",
+          "facts": [
+            "f65"
+          ],
+          "tts": "가까운 바다 오징어 큰 것보다 한 마리에 천 원쯤 쌌습니다."
+        },
+        {
+          "id": "s11-06",
+          "text": "둘, 제철과 할인 행사를 노리세요.",
+          "vi": "Hai, canh đúng mùa và đợt giảm giá.",
+          "facts": []
+        },
+        {
+          "id": "s11-07",
+          "text": "우리 바다 살오징어는 대체로 4월과 5월이 잡지 못하는 금어기예요.",
+          "vi": "Mực ống biển nhà mình thường bị cấm đánh vào tháng 4 và tháng 5.",
+          "facts": [
+            "f53"
+          ],
+          "tts": "우리 바다 살오징어는 대체로 사월과 오월이 잡지 못하는 금어기예요."
+        },
+        {
+          "id": "s11-08",
+          "text": "금어기가 풀린 뒤 오징어가 몰리면 값이 내려갑니다.",
+          "vi": "Hết mùa cấm, mực về nhiều thì giá xuống.",
+          "facts": [
+            "f15"
+          ]
+        },
+        {
+          "id": "s11-09",
+          "text": "나라에서 여는 수산대전 같은 할인 행사도 오징어를 할인 품목에 넣어 왔고요.",
+          "vi": "Các đợt giảm giá của nhà nước như hội chợ thủy sản cũng hay đưa mực vào danh mục giảm.",
+          "facts": [
+            "f56"
+          ]
+        },
+        {
+          "id": "s11-10",
+          "text": "몸통이 손바닥보다 작은 '총알오징어'는 다 자라지 못한 새끼예요.",
+          "vi": "'Mực viên đạn' thân nhỏ hơn bàn tay là mực non chưa lớn hết.",
+          "facts": [
+            "f42"
+          ]
+        },
+        {
+          "id": "s11-11",
+          "text": "작은 오징어 묶음이 싸게 쌓인 걸 보고, 말순 할머니도 처음엔 '횡재다' 했답니다.",
+          "vi": "Thấy những bó mực nhỏ chất đống giá rẻ, bà Mal-sun lúc đầu cũng tưởng 'trúng mánh rồi'.",
+          "facts": []
+        },
+        {
+          "id": "s11-12",
+          "text": "싸다고 집기보다, 내년 오징어를 생각해 한 번 지나쳐 주세요.",
+          "vi": "Đừng vì rẻ mà nhặt, hãy nghĩ cho mực năm sau mà bỏ qua.",
+          "facts": []
+        },
+        {
+          "id": "s11-13",
+          "text": "셋, 마른오징어는 한 마리 값으로 나눠 보세요.",
+          "vi": "Ba, với mực khô, hãy chia ra giá một con.",
+          "facts": []
+        },
+        {
+          "id": "s11-14",
+          "text": "10마리 한 묶음 값을 열로 나누면 됩니다.",
+          "tts": "열 마리 한 묶음 값을 열로 나누면 됩니다.",
+          "vi": "Lấy giá xâu 10 con chia cho mười.",
+          "facts": [
+            "f50"
+          ]
+        },
+        {
+          "id": "s11-15",
+          "text": "작년 여름 기준으로, 중품 한 마리가 7,800원쯤이었어요.",
+          "tts": "작년 여름 기준으로, 중품 한 마리가 칠천팔백 원쯤이었어요.",
+          "vi": "Theo giá hè năm ngoái, một con loại vừa khoảng 7,800 won.",
+          "facts": [
+            "f63"
+          ]
+        },
+        {
+          "id": "s11-16",
+          "text": "이보다 한참 비싸다면, 어디서 사셨는지 한번 돌아보세요.",
+          "vi": "Nếu đắt hơn nhiều, hãy xem lại mình mua ở đâu.",
+          "facts": []
+        },
+        {
+          "id": "s11-17",
+          "text": "올봄 울릉도 기념품점에선 마른오징어 17만 원이 논란이 됐는데요,",
+          "tts": "올봄 울릉도 기념품점에선 마른오징어 십칠만 원이 논란이 됐는데요,",
+          "vi": "Mùa xuân này, mực khô 170,000 won ở tiệm lưu niệm Ulleung gây tranh cãi,",
+          "facts": [
+            "f51"
+          ]
+        },
+        {
+          "id": "s11-18",
+          "text": "같은 포장이 온라인에선 그 절반에도 한참 못 미쳤습니다.",
+          "vi": "cùng bao bì đó trên mạng còn chưa tới một nửa giá.",
+          "facts": [
+            "f52",
+            "f66"
+          ]
+        },
+        {
+          "id": "s11-19",
+          "text": "물론 울릉도 오징어가 워낙 귀해지긴 했습니다.",
+          "vi": "Tất nhiên mực Ulleung đúng là đã hiếm đi nhiều.",
+          "facts": []
+        },
+        {
+          "id": "s11-20",
+          "text": "25년 새 백 마리에 한 마리꼴만 남았거든요.",
+          "tts": "이십오 년 새 백 마리에 한 마리꼴만 남았거든요.",
+          "vi": "Trong 25 năm, cứ trăm con chỉ còn khoảng một.",
+          "facts": [
+            "f62",
+            "f16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "kind": "ending",
+      "chapter": "다시, 말순 할머니 장바구니",
+      "lines": [
+        {
+          "id": "s12-01",
+          "text": "할머니는 이번엔 냉동 칸 앞에서 오래 머뭇거리지 않았습니다.",
+          "vi": "Lần này bà không còn đứng tần ngần lâu trước ngăn đông.",
+          "facts": []
+        },
+        {
+          "id": "s12-02",
+          "text": "포장 뒷면부터 뒤집어 '원양산' 글자를 확인했죠.",
+          "vi": "Bà lật mặt sau bao bì, xem chữ 'viễn dương' trước.",
+          "facts": []
+        },
+        {
+          "id": "s12-03",
+          "text": "손자 오징어볶음엔 먼 바다 오징어 두 마리를 담았어요.",
+          "vi": "Cho món mực xào của cháu, bà bỏ vào giỏ hai con mực biển xa.",
+          "facts": []
+        },
+        {
+          "id": "s12-04",
+          "text": "싸게 쌓인 총알오징어 묶음은 그냥 지나쳤고요.",
+          "vi": "Mấy xâu mực viên đạn chất đống giá rẻ thì bà đi qua.",
+          "facts": []
+        },
+        {
+          "id": "s12-05",
+          "text": "마른오징어는 묶음 값을 열로 나눠 보고 골랐습니다.",
+          "vi": "Mực khô thì bà chia giá cả bó cho mười rồi mới chọn.",
+          "facts": []
+        },
+        {
+          "id": "s12-06",
+          "text": "도시락 진미채가 어느 바다에서 왔는지도, 이제야 알게 됐죠.",
+          "vi": "Mực sợi trong hộp cơm đến từ biển nào, giờ bà mới biết.",
+          "facts": []
+        },
+        {
+          "id": "s12-07",
+          "text": "통화하던 속초 친구에게 할머니가 웃으며 말했답니다.",
+          "vi": "Bà cười nói với người bạn quê đang gọi điện.",
+          "facts": []
+        },
+        {
+          "id": "s12-08",
+          "text": "\"바다가 변한 걸 누굴 탓해. 여름에 오징어 오면 그때 실컷 먹자.\"",
+          "vi": "\"Biển đổi thì trách ai. Hè mực về thì ăn cho đã.\"",
+          "facts": []
+        },
+        {
+          "id": "s12-09",
+          "text": "그날 저녁 손자는 오징어볶음을 두 그릇이나 비웠고요.",
+          "vi": "Tối đó cháu trai ăn hết những hai bát mực xào.",
+          "facts": []
+        },
+        {
+          "id": "s12-10",
+          "text": "요즘 할머니는 냉동 칸 앞에서 이렇게 혼잣말을 한답니다. \"이건 어느 바다 오징어지?\"",
+          "vi": "Giờ đứng trước ngăn đông bà hay tự hỏi: \"Con này của biển nào đây?\"",
+          "facts": []
+        },
+        {
+          "id": "s12-11",
+          "text": "바다가 뜨거워지고, 한때 너무 많이 잡기도 해서 우리 바다 오징어가 줄었습니다.",
+          "vi": "Biển nóng lên, lại có thời đánh bắt quá nhiều, nên mực biển nhà mình đã giảm.",
+          "facts": [
+            "f10",
+            "f40",
+            "f41"
+          ]
+        },
+        {
+          "id": "s12-12",
+          "text": "불 꺼진 바다, 그게 오징어값의 진짜 사정입니다.",
+          "vi": "Biển tắt đèn, đó là lý do thật của giá mực.",
+          "facts": []
+        },
+        {
+          "id": "s12-13",
+          "text": "저녁 밥상에선 이 한마디면 됩니다.",
+          "vi": "Bên mâm cơm tối, chỉ cần một câu này.",
+          "facts": []
+        },
+        {
+          "id": "s12-14",
+          "text": "\"바다 불이 꺼졌는데, 들여온 오징어로는 그 자리가 다 안 채워져서 비싼 거래.\"",
+          "vi": "\"Đèn trên biển đã tắt, mà mực nhập về không lấp hết chỗ trống, nên mới đắt.\"",
+          "facts": []
+        },
+        {
+          "id": "s12-15",
+          "text": "언젠가 동해 밤바다에 그 불빛이 다시 켜지길 바라 봅니다.",
+          "vi": "Mong một ngày đèn tàu lại sáng trên biển Đông về đêm.",
+          "facts": []
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "kind": "cta",
+      "chapter": "여러분의 선택은",
+      "lines": [
+        {
+          "id": "s13-01",
+          "text": "오징어, 여러분은 어떻게 사세요?",
+          "vi": "Mực, quý vị mua thế nào?",
+          "facts": []
+        },
+        {
+          "id": "s13-02",
+          "text": "A, 비싸도 가까운 바다 오징어.",
+          "vi": "A, đắt mấy cũng mua mực biển gần.",
+          "facts": []
+        },
+        {
+          "id": "s13-03",
+          "text": "B, 요리에 맞춰 먼 바다나 들여온 오징어도 괜찮다.",
+          "vi": "B, tùy món, mực biển xa hay mực nhập về cũng được.",
+          "facts": []
+        },
+        {
+          "id": "s13-04",
+          "text": "댓글로 A 또는 B를 남겨 주세요.",
+          "vi": "Xin để lại A hoặc B ở phần bình luận.",
+          "facts": []
+        },
+        {
+          "id": "s13-05",
+          "text": "오늘 이야기가 도움이 되셨다면 구독과 좋아요 부탁드립니다.",
+          "vi": "Nếu câu chuyện hữu ích, xin đăng ký kênh và bấm thích.",
+          "facts": []
+        },
+        {
+          "id": "s13-06",
+          "text": "오늘도 끝까지 함께해 주셔서 고맙습니다.",
+          "vi": "Cảm ơn quý vị đã xem đến cuối.",
+          "facts": []
+        },
+        {
+          "id": "s13-07",
+          "text": "다음 이야기에서 또 뵙겠습니다.",
+          "vi": "Hẹn gặp lại ở câu chuyện sau.",
+          "facts": []
+        }
+      ]
+    }
+  ],
+  "ab_question": {
+    "q": "오징어, 여러분은 어떻게 사세요?",
+    "a": "비싸도 가까운 바다 오징어",
+    "b": "요리에 맞춰 먼 바다나 들여온 오징어도 괜찮다"
+  }
+}

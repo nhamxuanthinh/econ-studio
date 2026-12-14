@@ -1,0 +1,1780 @@
+{
+ "format": "single",
+ "coined_term": "빨간 보자기",
+ "characters": [
+  {
+   "id": "hyeonsu",
+   "name": "조현수 씨",
+   "fictional": true,
+   "age": 63,
+   "look": "đồ vẽ: ông Jo Hyeon-su 63 tuổi ở Seongnam (Gyeonggi), cựu nhân viên ngân hàng; tóc muối tiêu chải gọn, kính gọng kim loại mảnh, áo khoác dạ màu xám than, áo len cổ lọ màu kem, khăn quàng len đỏ đô, tay cầm cuốn sổ tay nhỏ và một hộp quà đỏ"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s01",
+   "kind": "hook",
+   "chapter": "남아도는데 또 오른 홍삼",
+   "lines": [
+    {
+     "id": "s01-01",
+     "text": "백화점 선물 코너, 홍삼정 한 병에 22만 원 안팎이 붙어 있습니다.",
+     "tts": "백화점 선물 코너, 홍삼정 한 병에 이십이만 원 안팎이 붙어 있습니다.",
+     "vi": "Quầy quà tặng ở trung tâm thương mại, một hũ cao hồng sâm dán giá quanh 220 nghìn won.",
+     "facts": [
+      "f75"
+     ]
+    },
+    {
+     "id": "s01-02",
+     "text": "상자를 들면 묵직하고, 시식대에선 쌉싸름한 홍삼 냄새가 올라오죠.",
+     "vi": "Nhấc hộp lên thấy nằng nặng, ở quầy nếm thử mùi hồng sâm đăng đắng bốc lên.",
+     "facts": []
+    },
+    {
+     "id": "s01-03",
+     "text": "설을 앞두고 이 빨간 상자 앞에서 한참 망설이신 적, 있으실 겁니다.",
+     "vi": "Trước Tết, hẳn quý vị từng đứng lưỡng lự rất lâu trước chiếc hộp đỏ này.",
+     "facts": []
+    },
+    {
+     "id": "s01-04",
+     "text": "그런데 홍삼 회사 창고엔 재고가 잔뜩 쌓여 있습니다.",
+     "vi": "Thế nhưng trong kho của công ty hồng sâm, hàng tồn chất đống.",
+     "facts": []
+    },
+    {
+     "id": "s01-05",
+     "text": "작년 말 재고가 1년 매출보다도 많았어요.",
+     "tts": "작년 말 재고가 일 년 매출보다도 많았어요.",
+     "vi": "Cuối năm ngoái, hàng tồn kho còn nhiều hơn cả doanh thu một năm.",
+     "facts": [
+      "f01",
+      "f02"
+     ]
+    },
+    {
+     "id": "s01-06",
+     "text": "그 와중에 작년 가을, 값은 또 올랐습니다.",
+     "vi": "Vậy mà mùa thu năm ngoái, giá lại tăng thêm lần nữa.",
+     "facts": [
+      "f03"
+     ]
+    },
+    {
+     "id": "s01-07",
+     "text": "창고엔 남는다는데, 왜 우리가 내는 값은 오를까요?",
+     "vi": "Trong kho thì thừa, sao giá chúng ta trả lại tăng?",
+     "facts": []
+    },
+    {
+     "id": "s01-08",
+     "text": "이런 말씀, 많이들 하십니다.",
+     "vi": "Nhiều người nói thế này.",
+     "facts": []
+    },
+    {
+     "id": "s01-09",
+     "text": "\"남아돈다면서, 선물 사는 우리만 더 내는 거 아니에요?\"",
+     "vi": "\"Bảo là thừa, vậy chẳng phải chỉ người mua quà như chúng tôi phải trả thêm sao?\"",
+     "facts": []
+    },
+    {
+     "id": "s01-10",
+     "text": "흔히들 인삼이 귀해서 그렇다고 하시죠.",
+     "vi": "Người ta thường bảo là vì sâm quý.",
+     "facts": []
+    },
+    {
+     "id": "s01-11",
+     "text": "길게는 6년을 한자리에서 키우는 뿌리니까요.",
+     "tts": "길게는 육 년을 한자리에서 키우는 뿌리니까요.",
+     "vi": "Vì đó là thứ rễ có khi phải trồng ở một chỗ tới 6 năm.",
+     "facts": [
+      "f69"
+     ]
+    },
+    {
+     "id": "s01-12",
+     "text": "틀린 말은 아니에요. 하지만 그건 절반의 답입니다.",
+     "vi": "Không sai. Nhưng đó mới là một nửa câu trả lời.",
+     "facts": []
+    },
+    {
+     "id": "s01-13",
+     "text": "농가 대표 말로는 인삼값이 10년 내리막이었는데, 병값은 올라왔거든요.",
+     "tts": "농가 대표 말로는 인삼값이 십 년 내리막이었는데, 병값은 올라왔거든요.",
+     "vi": "Theo lời một đại diện nông dân, giá sâm đi xuống suốt 10 năm, còn giá hũ thì lại đi lên.",
+     "facts": [
+      "f09"
+     ]
+    },
+    {
+     "id": "s01-14",
+     "text": "명절이면 빨간 상자 하나 들고 큰집 가던 기억, 있으시죠?",
+     "vi": "Quý vị còn nhớ những dịp lễ xách một hộp đỏ đến nhà bác cả chứ?",
+     "facts": []
+    },
+    {
+     "id": "s01-15",
+     "text": "오늘은 한 병 값 가운데 만드는 데 드는 돈이 얼마쯤인지,",
+     "vi": "Hôm nay ta sẽ xem trong giá một hũ, tiền làm ra nó là bao nhiêu,",
+     "facts": []
+    },
+    {
+     "id": "s01-16",
+     "text": "창고가 차도 값표가 내려오지 않는 까닭,",
+     "vi": "vì sao kho đầy mà bảng giá vẫn không xuống,",
+     "facts": []
+    },
+    {
+     "id": "s01-17",
+     "text": "그리고 댁의 홍삼이 제값인지 그램으로 따져 보는 법까지 짚어보겠습니다.",
+     "vi": "và cả cách tự tính theo gram xem hồng sâm nhà mình có đúng giá không.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "context",
+   "chapter": "세계를 휘어잡던 고려인삼",
+   "lines": [
+    {
+     "id": "s02-01",
+     "text": "먼저 시계를 조금 돌려 보죠.",
+     "vi": "Trước hết, hãy quay ngược đồng hồ một chút.",
+     "facts": []
+    },
+    {
+     "id": "s02-02",
+     "text": "한때는 세계 인삼 넷 중 셋 가까이가 우리 땅에서 났습니다.",
+     "vi": "Từng có thời gần 3 trên 4 củ sâm của thế giới mọc trên đất Hàn Quốc.",
+     "facts": [
+      "f59"
+     ]
+    },
+    {
+     "id": "s02-03",
+     "text": "고려인삼이라는 이름 하나로 세계 시장을 휘어잡던 시절이죠.",
+     "vi": "Đó là thời cái tên sâm Cao Ly làm chủ thị trường thế giới.",
+     "facts": [
+      "f59"
+     ]
+    },
+    {
+     "id": "s02-04",
+     "text": "기억하시는 분이 많을 겁니다.",
+     "vi": "Hẳn nhiều quý vị còn nhớ.",
+     "facts": []
+    },
+    {
+     "id": "s02-05",
+     "text": "외국 손님이 오면 인삼 상자부터 챙겨 드리던 때를요.",
+     "vi": "Cái thời hễ có khách nước ngoài là trước tiên chuẩn bị hộp sâm biếu.",
+     "facts": []
+    },
+    {
+     "id": "s02-06",
+     "text": "요즘 그 인삼은 대부분 홍삼 같은 가공품이 되어 우리 손에 옵니다.",
+     "vi": "Ngày nay phần lớn sâm đến tay ta dưới dạng chế biến như hồng sâm.",
+     "facts": [
+      "f54"
+     ]
+    },
+    {
+     "id": "s02-07",
+     "text": "흙 묻은 수삼 그대로 사 가는 분은 많지 않아요.",
+     "vi": "Người mua sâm tươi còn dính đất không nhiều.",
+     "facts": [
+      "f54"
+     ]
+    },
+    {
+     "id": "s02-08",
+     "text": "그 홍삼 시장이 요 몇 년 빠르게 줄었습니다.",
+     "vi": "Thị trường hồng sâm ấy vài năm nay co lại nhanh.",
+     "facts": [
+      "f23",
+      "f24"
+     ]
+    },
+    {
+     "id": "s02-09",
+     "text": "몇 해 사이 시장의 셋 중 하나가 넘게 사라졌어요.",
+     "vi": "Chỉ trong vài năm, hơn một phần ba thị trường đã biến mất.",
+     "facts": [
+      "f49"
+     ]
+    },
+    {
+     "id": "s02-10",
+     "text": "나라 밖으로 파는 홍삼도 해마다 줄었고요.",
+     "vi": "Hồng sâm bán ra nước ngoài cũng giảm qua từng năm.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s02-11",
+     "text": "손님이 줄면, 창고는 어떻게 될까요?",
+     "vi": "Khách ít đi thì kho sẽ ra sao?",
+     "facts": []
+    },
+    {
+     "id": "s02-12",
+     "text": "정관장을 만드는 KGC인삼공사의 장부를 펼쳐 보죠.",
+     "vi": "Hãy mở sổ sách của KGC, công ty làm ra thương hiệu Jeonggwanjang.",
+     "facts": [],
+     "tts": "정관장을 만드는 케이지씨인삼공사의 장부를 펼쳐 보죠."
+    },
+    {
+     "id": "s02-13",
+     "text": "작년 말 재고가 1조 3,610억 원이었습니다.",
+     "tts": "작년 말 재고가 일조 삼천육백십억 원이었습니다.",
+     "vi": "Tồn kho cuối năm ngoái là 1.361 nghìn tỷ won.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s02-14",
+     "text": "한 해 동안 판 물건 값을 다 합친 것보다도 많아요.",
+     "vi": "Nhiều hơn cả tổng tiền hàng bán ra trong một năm.",
+     "facts": [
+      "f02"
+     ]
+    },
+    {
+     "id": "s02-15",
+     "text": "이 재고엔 완제품뿐 아니라 원료 인삼까지 다 들어 있어요.",
+     "vi": "Tồn kho này gồm cả sâm nguyên liệu chứ không riêng thành phẩm.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s02-16",
+     "text": "홍삼은 원료를 오래 두고 쓰는 사업이라,",
+     "vi": "Hồng sâm là ngành phải trữ nguyên liệu lâu,",
+     "facts": [
+      "f79"
+     ]
+    },
+    {
+     "id": "s02-17",
+     "text": "재고가 원래 큰 편이긴 합니다.",
+     "vi": "nên tồn kho vốn dĩ đã lớn.",
+     "facts": [
+      "f79"
+     ]
+    },
+    {
+     "id": "s02-18",
+     "text": "그래도 한 해 넘게 팔 물량이 창고에서 기다리고 있는 거죠.",
+     "vi": "Dù vậy, lượng hàng đủ bán hơn một năm vẫn đang nằm chờ trong kho.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s02-19",
+     "text": "그럼 값은 어땠을까요?",
+     "vi": "Vậy giá thì sao?",
+     "facts": []
+    },
+    {
+     "id": "s02-20",
+     "text": "2022년, 홍삼정 값이 오랜만에 올랐어요.",
+     "tts": "이천이십이 년, 홍삼정 값이 오랜만에 올랐어요.",
+     "vi": "Năm 2022, giá cao hồng sâm tăng lần đầu sau một thời gian dài.",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s02-21",
+     "text": "그리고 작년 가을, 또 한 번 올렸습니다.",
+     "vi": "Rồi mùa thu năm ngoái lại tăng thêm một lần.",
+     "facts": [
+      "f03",
+      "f04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "character",
+   "chapter": "현수 씨의 빨간 상자",
+   "lines": [
+    {
+     "id": "s03-01",
+     "text": "여기서 한 분을 소개하겠습니다.",
+     "vi": "Xin giới thiệu một người.",
+     "facts": []
+    },
+    {
+     "id": "s03-02",
+     "text": "경기도 성남에 사는 예순세 살 조현수 씨입니다.",
+     "vi": "Ông Jo Hyeon-su, 63 tuổi, sống ở Seongnam, tỉnh Gyeonggi.",
+     "facts": []
+    },
+    {
+     "id": "s03-03",
+     "text": "여러 사례를 모아 만든 가상의 인물이에요.",
+     "vi": "Đây là nhân vật hư cấu, ghép từ nhiều trường hợp.",
+     "facts": []
+    },
+    {
+     "id": "s03-04",
+     "text": "현수 씨는 은행 창구에서 서른 해 넘게 돈을 세다 은퇴했습니다.",
+     "vi": "Ông đếm tiền ở quầy ngân hàng hơn 30 năm rồi nghỉ hưu.",
+     "facts": []
+    },
+    {
+     "id": "s03-05",
+     "text": "설 대목이면 상여금 봉투를 들고 와서,",
+     "vi": "Mỗi dịp Tết, khách cầm phong bì tiền thưởng đến,",
+     "facts": []
+    },
+    {
+     "id": "s03-06",
+     "text": "홍삼 사러 간다며 돈을 찾아 가는 손님이 줄을 섰습니다.",
+     "vi": "xếp hàng rút tiền, bảo là để đi mua hồng sâm.",
+     "facts": []
+    },
+    {
+     "id": "s03-07",
+     "text": "현수 씨 외가는 인삼 고장, 금산이었어요.",
+     "vi": "Quê ngoại ông là Geumsan, xứ sâm.",
+     "facts": []
+    },
+    {
+     "id": "s03-08",
+     "text": "어릴 적 장날이면 외할머니 손을 잡고 인삼 시장에 갔죠.",
+     "vi": "Hồi nhỏ, cứ phiên chợ là ông nắm tay bà ngoại đi chợ sâm.",
+     "facts": []
+    },
+    {
+     "id": "s03-09",
+     "text": "흙 묻은 뿌리가 소쿠리마다 수북했고,",
+     "vi": "Rễ sâm còn dính đất chất đầy từng chiếc thúng,",
+     "facts": []
+    },
+    {
+     "id": "s03-10",
+     "text": "코끝엔 흙냄새와 쌉싸름한 인삼 냄새가 섞여 올라왔습니다.",
+     "vi": "mùi đất lẫn mùi sâm đăng đắng xộc lên mũi.",
+     "facts": []
+    },
+    {
+     "id": "s03-11",
+     "text": "외할머니는 잔뿌리를 꿀에 재워 겨우내 아껴 두셨어요.",
+     "vi": "Bà ngoại ngâm rễ con vào mật ong, để dành cả mùa đông.",
+     "facts": []
+    },
+    {
+     "id": "s03-12",
+     "text": "겨울밤 꿀 묻은 인삼 한 조각을 입에 넣어 주던 손이 아직 생생합니다.",
+     "vi": "Bàn tay đút cho ông một lát sâm dính mật trong đêm đông, ông vẫn còn nhớ rõ.",
+     "facts": []
+    },
+    {
+     "id": "s03-13",
+     "text": "첫 월급을 받던 해, 현수 씨는 빨간 홍삼 상자를 샀습니다.",
+     "vi": "Năm nhận tháng lương đầu tiên, ông mua một hộp hồng sâm đỏ.",
+     "facts": []
+    },
+    {
+     "id": "s03-14",
+     "text": "아버지께 설 선물로 내밀었더니,",
+     "vi": "Khi ông đưa cho bố làm quà Tết,",
+     "facts": []
+    },
+    {
+     "id": "s03-15",
+     "text": "아버지는 말없이 한참 상자만 쓰다듬으셨습니다.",
+     "vi": "bố ông lặng im vuốt ve chiếc hộp một lúc lâu.",
+     "facts": []
+    },
+    {
+     "id": "s03-16",
+     "text": "다 드신 뒤에도 그 상자는 안 버리고 도장 넣는 상자로 쓰셨습니다.",
+     "vi": "Dùng hết rồi ông cụ vẫn không bỏ hộp, giữ làm hộp đựng con dấu.",
+     "facts": []
+    },
+    {
+     "id": "s03-17",
+     "text": "올가을 현수 씨 딸이 시집을 갔어요.",
+     "vi": "Mùa thu năm nay con gái ông đi lấy chồng.",
+     "facts": []
+    },
+    {
+     "id": "s03-18",
+     "text": "그래서 올 설엔 처음으로 사돈댁 선물을 골라야 합니다.",
+     "vi": "Vì thế Tết này lần đầu ông phải chọn quà cho nhà thông gia.",
+     "facts": []
+    },
+    {
+     "id": "s03-19",
+     "text": "사돈댁 선물이니 아무거나 할 수는 없죠.",
+     "vi": "Quà cho thông gia thì không thể qua loa.",
+     "facts": []
+    },
+    {
+     "id": "s03-20",
+     "text": "백화점 점원은 설 선물로 제일 많이 나간다며 빨간 상자를 내밀었습니다.",
+     "vi": "Nhân viên trung tâm thương mại đẩy chiếc hộp đỏ ra, bảo đó là quà Tết bán chạy nhất.",
+     "facts": []
+    },
+    {
+     "id": "s03-21",
+     "text": "딸은 전화로 아빠, 그냥 인터넷으로 사, 하는데,",
+     "vi": "Con gái gọi điện bảo: bố cứ mua trên mạng đi,",
+     "facts": []
+    },
+    {
+     "id": "s03-22",
+     "text": "현수 씨는 어쩐지 백화점 상자가 더 예의 같았습니다.",
+     "vi": "nhưng ông vẫn thấy hộp ở trung tâm thương mại mới là phải phép.",
+     "facts": []
+    },
+    {
+     "id": "s03-23",
+     "text": "그런데 값을 보고는 멈칫했어요. 연금 살림엔 만만치 않은 값이니까요.",
+     "vi": "Nhưng nhìn giá thì ông khựng lại. Với đồng lương hưu, đó không phải cái giá nhỏ.",
+     "facts": []
+    },
+    {
+     "id": "s03-24",
+     "text": "평생 남의 돈을 세 온 사람이라, 셈이 먼저 떠올랐습니다.",
+     "vi": "Cả đời đếm tiền cho người khác, nên phép tính hiện lên trước tiên.",
+     "facts": []
+    },
+    {
+     "id": "s03-25",
+     "text": "뉴스에선 홍삼이 창고에 남아돈다던데,",
+     "vi": "Tin tức bảo hồng sâm thừa trong kho,",
+     "facts": []
+    },
+    {
+     "id": "s03-26",
+     "text": "왜 내가 살 때는 또 올라 있는 걸까.",
+     "vi": "sao đến lượt mình mua thì giá lại lên?",
+     "facts": []
+    },
+    {
+     "id": "s03-27",
+     "text": "현수 씨의 이 물음을 따라가 보겠습니다.",
+     "vi": "Hãy đi theo câu hỏi đó của ông.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "term",
+   "chapter": "빨간 보자기",
+   "lines": [
+    {
+     "id": "s04-01",
+     "text": "설날 아침, 선물 보자기 매듭을 푸는 장면을 떠올려 보세요.",
+     "vi": "Hãy hình dung sáng mùng Một, cảnh tháo nút tấm khăn gói quà.",
+     "facts": []
+    },
+    {
+     "id": "s04-02",
+     "text": "반짝이는 보자기, 금박 두른 상자, 그 안의 유리병.",
+     "vi": "Tấm khăn lấp lánh, chiếc hộp viền nhũ vàng, cái lọ thủy tinh bên trong.",
+     "facts": []
+    },
+    {
+     "id": "s04-03",
+     "text": "맨 안쪽에야 까만 홍삼 농축액이 들어 있죠.",
+     "vi": "Tận cùng bên trong mới là cao hồng sâm đen sánh.",
+     "facts": []
+    },
+    {
+     "id": "s04-04",
+     "text": "그 속의 인삼은, 말하자면 한 줌입니다.",
+     "vi": "Phần sâm trong đó, nói nôm na, chỉ là một nắm.",
+     "facts": []
+    },
+    {
+     "id": "s04-05",
+     "text": "우리가 내는 값엔 그 겉의 보자기도 함께 들어 있어요.",
+     "vi": "Cái giá ta trả có cả lớp khăn bên ngoài ấy.",
+     "facts": []
+    },
+    {
+     "id": "s04-06",
+     "text": "이름을 알리는 광고, 백화점 진열대, 명절용 상자,",
+     "vi": "Quảng cáo cho thương hiệu, quầy trưng bày, hộp quà lễ Tết,",
+     "facts": []
+    },
+    {
+     "id": "s04-07",
+     "text": "그리고 창고에서 기다리는 시간까지요.",
+     "vi": "và cả thời gian nằm chờ trong kho.",
+     "facts": []
+    },
+    {
+     "id": "s04-08",
+     "text": "이런 값은 가격표에 따로 적혀 있지 않아요.",
+     "vi": "Những khoản này không ghi riêng trên nhãn giá.",
+     "facts": []
+    },
+    {
+     "id": "s04-09",
+     "text": "한 줄 숫자 안에 다 녹아 있죠.",
+     "vi": "Tất cả tan vào trong một con số.",
+     "facts": []
+    },
+    {
+     "id": "s04-10",
+     "text": "그 한 줄을 하나씩 풀어서 읽어 보죠.",
+     "vi": "Ta thử gỡ từng phần con số ấy ra mà đọc.",
+     "facts": []
+    },
+    {
+     "id": "s04-11",
+     "text": "오늘은 이걸 '빨간 보자기'라고 부르겠습니다.",
+     "vi": "Hôm nay, ta gọi phần này là 'tấm khăn đỏ'.",
+     "facts": []
+    },
+    {
+     "id": "s04-12",
+     "text": "보자기가 나쁜 건 아닙니다.",
+     "vi": "Tấm khăn không có gì xấu.",
+     "facts": []
+    },
+    {
+     "id": "s04-13",
+     "text": "선물은 마음이고, 마음엔 모양도 필요하니까요.",
+     "vi": "Quà là tấm lòng, mà tấm lòng cũng cần hình thức.",
+     "facts": []
+    },
+    {
+     "id": "s04-14",
+     "text": "누가 잘못해서 생긴 것도 아니에요.",
+     "vi": "Cũng chẳng phải do ai làm sai mà có.",
+     "facts": []
+    },
+    {
+     "id": "s04-15",
+     "text": "회사도, 농가도, 선물을 고르는 우리도 마찬가지고요.",
+     "vi": "Công ty, nông hộ, hay chúng ta người chọn quà cũng vậy.",
+     "facts": []
+    },
+    {
+     "id": "s04-16",
+     "text": "현수 씨가 백화점에서 망설인 것도, 결국 이 보자기 값 때문입니다.",
+     "vi": "Điều khiến ông Hyeon-su lưỡng lự ở trung tâm thương mại rốt cuộc cũng là giá của tấm khăn này.",
+     "facts": []
+    },
+    {
+     "id": "s04-17",
+     "text": "다만 인삼은 한 줌 그대로인데, 빨간 보자기만 두꺼워진다면,",
+     "vi": "Chỉ là nếu nắm sâm vẫn thế mà tấm khăn đỏ cứ dày lên,",
+     "facts": []
+    },
+    {
+     "id": "s04-18",
+     "text": "그 차이는 고스란히 사는 사람 몫이 됩니다.",
+     "vi": "thì phần chênh lệch đó người mua gánh trọn.",
+     "facts": []
+    },
+    {
+     "id": "s04-19",
+     "text": "이 보자기가 얼마나 두꺼운지, 세 갈래로 풀어 보겠습니다.",
+     "vi": "Tấm khăn này dày đến đâu, ta gỡ ra theo ba hướng.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "point",
+   "chapter": "첫째, 한 병 속 인삼 한 줌",
+   "lines": [
+    {
+     "id": "s05-01",
+     "text": "첫째, 한 병 값에서 만드는 데 드는 돈은 생각보다 작습니다.",
+     "vi": "Thứ nhất, trong giá một hũ, tiền làm ra nó nhỏ hơn ta nghĩ.",
+     "facts": []
+    },
+    {
+     "id": "s05-02",
+     "text": "2018년, 소비자단체가 홍삼정 원가를 어림해 본 적이 있어요.",
+     "tts": "이천십팔 년, 소비자단체가 홍삼정 원가를 어림해 본 적이 있어요.",
+     "vi": "Năm 2018, một liên hiệp hội người tiêu dùng từng ước tính giá vốn cao hồng sâm.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s05-03",
+     "text": "인삼값에 일하는 사람 품삯, 공장 경비까지 다 더해서요.",
+     "vi": "Cộng cả tiền sâm, tiền công và chi phí nhà máy.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s05-04",
+     "text": "만 원짜리 열 장을 내고 한 병을 산다고 해 보죠.",
+     "vi": "Giả sử ta trả mười tờ 10 nghìn won để mua một hũ.",
+     "facts": []
+    },
+    {
+     "id": "s05-05",
+     "text": "그중 만드는 데 들어간 건 석 장 남짓이었습니다.",
+     "vi": "Trong đó phần để làm ra nó chỉ hơn ba tờ.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s05-06",
+     "text": "인삼값은 그 석 장 안에서도 한 부분일 뿐이고요.",
+     "vi": "Mà tiền sâm cũng chỉ là một phần trong ba tờ ấy.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s05-07",
+     "text": "현수 씨 말로 하면, 영수증 한 장이 여러 통장으로 나뉘는 거죠.",
+     "vi": "Theo cách nói của ông Hyeon-su, một tờ hóa đơn được chia vào nhiều sổ tài khoản.",
+     "facts": []
+    },
+    {
+     "id": "s05-08",
+     "text": "회사 장부가 아니라 업계 평균 비율로 어림한 숫자라,",
+     "vi": "Đây là số ước theo tỷ lệ bình quân ngành, không phải sổ sách công ty,",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s05-09",
+     "text": "오래된 참고 숫자로만 들어 주세요.",
+     "vi": "xin chỉ nghe như một con số tham khảo đã cũ.",
+     "facts": []
+    },
+    {
+     "id": "s05-10",
+     "text": "그럼 나머지 장들은 어디로 갈까요?",
+     "vi": "Vậy những tờ còn lại đi đâu?",
+     "facts": []
+    },
+    {
+     "id": "s05-11",
+     "text": "큰 몫 하나가 광고입니다.",
+     "vi": "Một phần lớn là quảng cáo.",
+     "facts": []
+    },
+    {
+     "id": "s05-12",
+     "text": "명절마다 텔레비전에서 홍삼 광고, 참 많이 보셨죠.",
+     "vi": "Mỗi dịp lễ, quảng cáo hồng sâm trên TV quý vị hẳn đã thấy rất nhiều.",
+     "facts": []
+    },
+    {
+     "id": "s05-13",
+     "text": "이름난 배우가 부모님께 빨간 상자를 건네며 웃는 장면 말이에요.",
+     "vi": "Cảnh diễn viên nổi tiếng mỉm cười trao hộp đỏ cho cha mẹ ấy.",
+     "facts": []
+    },
+    {
+     "id": "s05-14",
+     "text": "그 장면 값도 결국 병값 안에 조금씩 나뉘어 들어 있습니다.",
+     "vi": "Chi phí cho cảnh đó rốt cuộc cũng được chia nhỏ vào giá từng hũ.",
+     "facts": []
+    },
+    {
+     "id": "s05-15",
+     "text": "광고를 크게 줄인 작년에도,",
+     "vi": "Ngay cả năm ngoái khi đã cắt mạnh quảng cáo,",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s05-16",
+     "text": "만 원짜리 열 장 중 한 장 남짓은 광고비였어요.",
+     "vi": "trong mười tờ 10 nghìn won vẫn có hơn một tờ là tiền quảng cáo.",
+     "facts": [
+      "f35"
+     ]
+    },
+    {
+     "id": "s05-17",
+     "text": "여기에 매장 자리, 판매원, 물류비까지 붙습니다.",
+     "vi": "Cộng thêm chỗ đặt quầy, nhân viên bán hàng, chi phí vận chuyển.",
+     "facts": [
+      "f34"
+     ]
+    },
+    {
+     "id": "s05-18",
+     "text": "그러니 원가와 값의 차이가 다 이익은 아닙니다.",
+     "vi": "Vì thế chênh lệch giữa giá vốn và giá bán không phải toàn bộ là lãi.",
+     "facts": []
+    },
+    {
+     "id": "s05-19",
+     "text": "남는 이익 이야기는 셋째에서 다시 하겠습니다.",
+     "vi": "Chuyện lợi nhuận còn lại, ta sẽ nói ở phần thứ ba.",
+     "facts": []
+    },
+    {
+     "id": "s05-20",
+     "text": "현수 씨 아버지가 쓰다듬던 그 빨간 상자를 떠올려 보세요.",
+     "vi": "Hãy nhớ lại chiếc hộp đỏ mà bố ông Hyeon-su từng vuốt ve.",
+     "facts": []
+    },
+    {
+     "id": "s05-21",
+     "text": "그 무게엔 인삼 말고도 많은 게 실려 있었습니다.",
+     "vi": "Sức nặng ấy chở theo nhiều thứ ngoài sâm.",
+     "facts": []
+    },
+    {
+     "id": "s05-22",
+     "text": "다음은, 인삼값이 내려갈 때 병값은 왜 따라오지 않았는지입니다.",
+     "vi": "Tiếp theo: khi giá sâm xuống, vì sao giá hũ không theo xuống.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "point",
+   "chapter": "둘째, 따라 내려오지 않는 값",
+   "lines": [
+    {
+     "id": "s06-01",
+     "text": "둘째, 인삼값은 내려가도 병값은 따라 내려오지 않았습니다.",
+     "vi": "Thứ hai, giá sâm có xuống thì giá hũ cũng không xuống theo.",
+     "facts": []
+    },
+    {
+     "id": "s06-02",
+     "text": "수삼 한 채는 750그램, 뿌리로 치면 열 개쯤 되는 양이에요.",
+     "tts": "수삼 한 채는 칠백오십 그램, 뿌리로 치면 열 개쯤 되는 양이에요.",
+     "vi": "Một 'chae' sâm tươi là 750 gram, tính theo củ thì khoảng mười củ.",
+     "facts": [
+      "f09",
+      "f64"
+     ]
+    },
+    {
+     "id": "s06-03",
+     "text": "현수 씨가 금산 장날 좌판에서 보던, 끈으로 묶은 바로 그 묶음이죠.",
+     "vi": "Chính là bó buộc dây mà ông Hyeon-su từng thấy trên sạp phiên chợ Geumsan.",
+     "facts": []
+    },
+    {
+     "id": "s06-04",
+     "text": "재작년, 인삼 농가 비상대책위원장이 신문에 글을 하나 썼어요.",
+     "vi": "Năm kia, chủ tịch ủy ban khẩn cấp của nông dân trồng sâm viết một bài báo.",
+     "facts": [
+      "f09"
+     ]
+    },
+    {
+     "id": "s06-05",
+     "text": "10년 전 4만 원이 넘던 수삼 한 채가,",
+     "tts": "십 년 전 사만 원이 넘던 수삼 한 채가,",
+     "vi": "Một 'chae' sâm tươi 10 năm trước hơn 40 nghìn won,",
+     "facts": [
+      "f09"
+     ]
+    },
+    {
+     "id": "s06-06",
+     "text": "이젠 2만 6천 원밖에 안 한다고요.",
+     "tts": "이젠 이만 육천 원밖에 안 한다고요.",
+     "vi": "giờ chỉ còn 26 nghìn won.",
+     "facts": [
+      "f09"
+     ]
+    },
+    {
+     "id": "s06-07",
+     "text": "몇 해를 그늘막 아래서 키운 뿌리가, 그렇게 헐값이 된 겁니다.",
+     "vi": "Những củ rễ nuôi mấy năm dưới lưới che, giờ thành giá rẻ mạt như thế.",
+     "facts": [
+      "f09"
+     ]
+    },
+    {
+     "id": "s06-08",
+     "text": "같은 시절, 홍삼정 값은 내려가기는커녕 올라왔습니다.",
+     "vi": "Cùng thời đó, giá cao hồng sâm không giảm mà còn tăng.",
+     "facts": [
+      "f05",
+      "f06"
+     ]
+    },
+    {
+     "id": "s06-09",
+     "text": "현수 씨라면 여기서 이렇게 물었을 겁니다.",
+     "vi": "Nếu là ông Hyeon-su, tới đây ông sẽ hỏi thế này.",
+     "facts": []
+    },
+    {
+     "id": "s06-10",
+     "text": "\"그럼 내려간 인삼값만큼의 차이는, 다 어디로 갔을까?\"",
+     "vi": "\"Vậy phần chênh lệch do giá sâm giảm đã đi đâu hết?\"",
+     "facts": []
+    },
+    {
+     "id": "s06-11",
+     "text": "현수 씨는 금산에서 인삼 농사를 짓는 외사촌 형에게 전화를 걸었습니다.",
+     "vi": "Ông Hyeon-su gọi điện cho người anh họ bên ngoại đang trồng sâm ở Geumsan.",
+     "facts": []
+    },
+    {
+     "id": "s06-12",
+     "text": "형 말이, 회사랑 농협이 사 주는 양이 자꾸 준다는 거예요.",
+     "vi": "Anh ấy bảo lượng sâm công ty và Nonghyup thu mua cứ giảm dần.",
+     "facts": [
+      "f14"
+     ]
+    },
+    {
+     "id": "s06-13",
+     "text": "2020년엔 전체 수확의 열에 셋까지 내려왔습니다.",
+     "tts": "이천이십 년엔 전체 수확의 열에 셋까지 내려왔습니다.",
+     "vi": "Năm 2020 chỉ còn 3 phần 10 tổng sản lượng.",
+     "facts": [
+      "f14"
+     ]
+    },
+    {
+     "id": "s06-14",
+     "text": "나머지는 형이 직접 팔 곳을 찾아야 하고요.",
+     "vi": "Phần còn lại anh ấy phải tự tìm chỗ bán.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s06-15",
+     "text": "2022년, 회사가 농가에서 사 들이는 값을 정할 때도,",
+     "tts": "이천이십이 년, 회사가 농가에서 사 들이는 값을 정할 때도,",
+     "vi": "Năm 2022, khi công ty định giá mua sâm của nông hộ,",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s06-16",
+     "text": "농가 대표는 오른 폭이 바란 것의 절반쯤이었다고 썼어요.",
+     "vi": "đại diện nông dân viết rằng mức tăng chỉ khoảng một nửa mong muốn.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s06-17",
+     "text": "회사 쪽 설명도 들어 봐야죠.",
+     "vi": "Cũng phải nghe phía công ty giải thích.",
+     "facts": []
+    },
+    {
+     "id": "s06-18",
+     "text": "회사는 그해 농가 품삯이 크게 올라,",
+     "vi": "Công ty nói năm đó tiền công nông hộ tăng mạnh,",
+     "facts": [
+      "f68"
+     ]
+    },
+    {
+     "id": "s06-19",
+     "text": "수삼 사는 값을 올려 줬다고 말합니다.",
+     "vi": "nên đã nâng giá mua sâm tươi.",
+     "facts": [
+      "f68"
+     ]
+    },
+    {
+     "id": "s06-20",
+     "text": "어느 쪽 말이 틀렸다기보다, 서 있는 자리가 다른 거겠죠.",
+     "vi": "Không hẳn bên nào sai, chỉ là mỗi bên đứng ở một chỗ khác.",
+     "facts": []
+    },
+    {
+     "id": "s06-21",
+     "text": "몇 해 전 겨울엔 농민들이 국회 앞에 모였습니다.",
+     "vi": "Mùa đông mấy năm trước, nông dân tụ họp trước Quốc hội.",
+     "facts": [
+      "f70"
+     ]
+    },
+    {
+     "id": "s06-22",
+     "text": "생산비라도 건지게 해 달라는 외침이었죠.",
+     "vi": "Họ kêu gọi ít nhất cũng được bù chi phí sản xuất.",
+     "facts": [
+      "f70"
+     ]
+    },
+    {
+     "id": "s06-23",
+     "text": "현수 씨 외할머니가 보셨다면, 한숨부터 쉬셨을 풍경이죠.",
+     "vi": "Cảnh mà nếu bà ngoại ông Hyeon-su thấy, hẳn sẽ thở dài trước tiên.",
+     "facts": []
+    },
+    {
+     "id": "s06-24",
+     "text": "다음은, 손님이 줄어든 회사의 장부입니다.",
+     "vi": "Tiếp theo là sổ sách của một công ty đang mất khách.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "point",
+   "chapter": "셋째, 덜 팔려도 지킨 값표",
+   "lines": [
+    {
+     "id": "s07-01",
+     "text": "셋째, 덜 팔리는데도 값표는 지켜졌습니다.",
+     "vi": "Thứ ba, bán ít đi mà bảng giá vẫn được giữ.",
+     "facts": []
+    },
+    {
+     "id": "s07-02",
+     "text": "현수 씨가 창구에서 늘 보던 장부, 이번엔 회사 장부를 넘겨 보죠.",
+     "vi": "Cuốn sổ ông Hyeon-su ngày nào cũng thấy ở quầy, lần này ta lật sổ sách công ty.",
+     "facts": []
+    },
+    {
+     "id": "s07-03",
+     "text": "KGC인삼공사 국내 매출은 2019년보다 크게 줄었어요.",
+     "tts": "케이지씨인삼공사 국내 매출은 이천십구 년보다 크게 줄었어요.",
+     "vi": "Doanh thu nội địa của KGC giảm mạnh so với năm 2019.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s07-04",
+     "text": "작년엔 8천억 원대까지 내려왔습니다.",
+     "tts": "작년엔 팔천억 원대까지 내려왔습니다.",
+     "vi": "Năm ngoái tụt xuống còn mức 800 tỷ won.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s07-05",
+     "text": "값을 내리는 대신, 장부는 다른 길을 갔습니다.",
+     "vi": "Thay vì hạ giá, sổ sách đi một con đường khác.",
+     "facts": []
+    },
+    {
+     "id": "s07-06",
+     "text": "광고비를 한 해 사이 365억 원 줄였고,",
+     "tts": "광고비를 한 해 사이 삼백육십오억 원 줄였고,",
+     "vi": "Họ cắt 36,5 tỷ won chi quảng cáo trong một năm,",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s07-07",
+     "text": "작년 가을엔 홍삼정 값을 다시 올렸어요.",
+     "vi": "mùa thu năm ngoái lại tăng giá cao hồng sâm.",
+     "facts": [
+      "f03"
+     ]
+    },
+    {
+     "id": "s07-08",
+     "text": "회사는 날씨 탓에 상품으로 쓸 좋은 뿌리가 덜 나오고,",
+     "vi": "Công ty giải thích: vì thời tiết, củ sâm đủ tốt để làm sản phẩm ra ít hơn,",
+     "facts": [
+      "f76"
+     ]
+    },
+    {
+     "id": "s07-09",
+     "text": "수삼값과 원가도 올라, 올린 폭은 최소로 줄였다고 설명합니다.",
+     "vi": "giá sâm tươi và giá thành cũng tăng, và họ đã giữ mức tăng ở mức thấp nhất.",
+     "facts": [
+      "f76",
+      "f77"
+     ]
+    },
+    {
+     "id": "s07-10",
+     "text": "통계로 보면, 작년 수삼 평균값은 재작년과 같은 수준이었어요.",
+     "vi": "Theo thống kê, giá sâm tươi trung bình năm ngoái ngang năm kia.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s07-11",
+     "text": "값을 올릴 때 원료값이 정말 올랐는지는, 보는 자료마다 말이 다릅니다.",
+     "vi": "Lúc tăng giá, giá nguyên liệu có thật sự tăng không thì mỗi nguồn số liệu nói một khác.",
+     "facts": []
+    },
+    {
+     "id": "s07-12",
+     "text": "매출은 줄었는데, 이익은 989억 원 남짓으로 오히려 늘었습니다.",
+     "tts": "매출은 줄었는데, 이익은 구백팔십구억 원 남짓으로 오히려 늘었습니다.",
+     "vi": "Doanh thu giảm mà lợi nhuận lại tăng, lên hơn 98,9 tỷ won.",
+     "facts": [
+      "f36"
+     ]
+    },
+    {
+     "id": "s07-13",
+     "text": "한 해 전보다 절반 가까이요.",
+     "vi": "Gần gấp rưỡi năm trước.",
+     "facts": [
+      "f36"
+     ]
+    },
+    {
+     "id": "s07-14",
+     "text": "그리고 오랜만에 배당이란 걸 했어요.",
+     "vi": "Và lâu lắm mới chia cổ tức.",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s07-15",
+     "text": "현수 씨 식으로 말하면, 주인 회사에 499억 원을 나눠 준 거예요.",
+     "tts": "현수 씨 식으로 말하면, 주인 회사에 사백구십구억 원을 나눠 준 거예요.",
+     "vi": "Nói theo kiểu ông Hyeon-su: chia 49,9 tỷ won lợi nhuận cho công ty chủ.",
+     "facts": [
+      "f37"
+     ]
+    },
+    {
+     "id": "s07-16",
+     "text": "이익을 내는 게 잘못은 아닙니다.",
+     "vi": "Có lãi không phải là sai.",
+     "facts": []
+    },
+    {
+     "id": "s07-17",
+     "text": "회사도 계약한 농가에 값을 치르고, 직원들 월급을 줘야 하니까요.",
+     "vi": "Công ty cũng phải trả tiền cho nông hộ ký hợp đồng và trả lương nhân viên.",
+     "facts": [
+      "f51"
+     ]
+    },
+    {
+     "id": "s07-18",
+     "text": "다만 창고가 차는 동안 값표가 내려오지 않은 건 분명합니다.",
+     "vi": "Chỉ là rõ ràng trong lúc kho đầy lên, bảng giá không hề xuống.",
+     "facts": [
+      "f01",
+      "f03"
+     ]
+    },
+    {
+     "id": "s07-19",
+     "text": "여기서 선물 이야기를 빼놓을 수 없어요.",
+     "vi": "Tới đây không thể bỏ qua chuyện quà biếu.",
+     "facts": []
+    },
+    {
+     "id": "s07-20",
+     "text": "홍삼정은 한때 백화점 명절 선물 1위를 놓치지 않던 상품입니다.",
+     "tts": "홍삼정은 한때 백화점 명절 선물 일 위를 놓치지 않던 상품입니다.",
+     "vi": "Cao hồng sâm từng là món quà lễ Tết số 1 ở các trung tâm thương mại.",
+     "facts": [
+      "f71"
+     ]
+    },
+    {
+     "id": "s07-21",
+     "text": "선물은 받는 분 앞에 내미는 물건이라, 값을 따지기가 왠지 쑥스럽죠.",
+     "vi": "Quà là thứ trao tận tay người nhận, nên cân đo giá cả cứ thấy ngại ngại.",
+     "facts": []
+    },
+    {
+     "id": "s07-22",
+     "text": "창고가 차도 값표가 버틸 수 있는 자리, 바로 명절 선물 코너입니다.",
+     "vi": "Nơi bảng giá trụ được dù kho có đầy, chính là quầy quà lễ Tết.",
+     "facts": []
+    },
+    {
+     "id": "s07-23",
+     "text": "권장가 그대로 사시면, 보자기 값을 제일 많이 내시는 거고요.",
+     "vi": "Mua đúng giá đề xuất là trả tiền khăn nhiều nhất.",
+     "facts": []
+    },
+    {
+     "id": "s07-24",
+     "text": "현수 씨도 해마다 같은 백화점, 같은 매장에서 샀습니다.",
+     "vi": "Ông Hyeon-su cũng năm nào cũng mua ở cùng một trung tâm thương mại, cùng một quầy.",
+     "facts": []
+    },
+    {
+     "id": "s07-25",
+     "text": "가장 편한 곳이 가장 비싼 곳이었을지도 모릅니다.",
+     "vi": "Nơi tiện nhất có khi lại là nơi đắt nhất.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "twist",
+   "chapter": "올해는 거꾸로, 밭이 모자랍니다",
+   "lines": [
+    {
+     "id": "s08-01",
+     "text": "그런데 여기서 이야기가 한 번 뒤집힙니다.",
+     "vi": "Nhưng tới đây câu chuyện lật lại một lần.",
+     "facts": []
+    },
+    {
+     "id": "s08-02",
+     "text": "농가 말로는 10년 내리막이었는데, 올해는 수삼값이 반등했어요.",
+     "tts": "농가 말로는 십 년 내리막이었는데, 올해는 수삼값이 반등했어요.",
+     "vi": "Theo phía nông dân thì giá đi xuống suốt 10 năm, nhưng năm nay giá sâm tươi bật lên.",
+     "facts": [
+      "f09",
+      "f17"
+     ]
+    },
+    {
+     "id": "s08-03",
+     "text": "한 채 평균값이 3만 3천 원 가까이 됐어요.",
+     "tts": "한 채 평균값이 삼만 삼천 원 가까이 됐어요.",
+     "vi": "Giá trung bình một chae gần 33 nghìn won.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s08-04",
+     "text": "작년보다 열에 넷 넘게 오른 값입니다.",
+     "vi": "Cao hơn năm ngoái hơn 4 phần 10.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s08-05",
+     "text": "올해 시장에서 수삼을 사 보신 분들은 벌써 느끼셨을 거예요.",
+     "vi": "Ai năm nay mua sâm tươi ngoài chợ chắc đã cảm nhận được.",
+     "facts": []
+    },
+    {
+     "id": "s08-06",
+     "text": "좌판 위 한 채 값이 몇 해 전과는 확실히 다르니까요.",
+     "vi": "Giá một chae trên sạp đã khác hẳn mấy năm trước.",
+     "facts": []
+    },
+    {
+     "id": "s08-07",
+     "text": "몇 해째 인삼밭도, 수확도 줄어든 탓이라는 분석이 나옵니다.",
+     "vi": "Có phân tích cho rằng đó là do mấy năm liền ruộng sâm và sản lượng đều giảm.",
+     "facts": [
+      "f18",
+      "f19",
+      "f22"
+     ]
+    },
+    {
+     "id": "s08-08",
+     "text": "창고엔 재고가 많고, 밭에선 인삼이 모자라는 셈이죠.",
+     "vi": "Trong kho thì tồn nhiều, ngoài ruộng thì thiếu sâm.",
+     "facts": []
+    },
+    {
+     "id": "s08-09",
+     "text": "농가로선 오랜만에 숨통이 트이는 소식이지만,",
+     "vi": "Với nông hộ, đây là tin lâu lắm mới thấy dễ thở,",
+     "facts": []
+    },
+    {
+     "id": "s08-10",
+     "text": "밭마다 사정이 다 같지는 않습니다.",
+     "vi": "nhưng không phải ruộng nào cũng như nhau.",
+     "facts": []
+    },
+    {
+     "id": "s08-11",
+     "text": "날씨 한 번에 몇 해 농사가 흔들리는 게 인삼이니까요.",
+     "vi": "Vì sâm là thứ chỉ một trận thời tiết cũng làm lung lay mấy năm trồng.",
+     "facts": []
+    },
+    {
+     "id": "s08-12",
+     "text": "이천에서 인삼공사와 계약 재배하는 한 농가 이야기도 있어요.",
+     "vi": "Có câu chuyện của một nông hộ ở Icheon trồng theo hợp đồng với KGC.",
+     "facts": [
+      "f51"
+     ]
+    },
+    {
+     "id": "s08-13",
+     "text": "평소엔 열에 일곱이 최상품 등급이었는데,",
+     "vi": "Bình thường 7 phần 10 là hàng loại tốt nhất,",
+     "facts": [
+      "f51"
+     ]
+    },
+    {
+     "id": "s08-14",
+     "text": "올해는 절반쯤에 그칠 거라고 내다봤습니다.",
+     "vi": "năm nay ông dự đoán chỉ còn khoảng một nửa.",
+     "facts": [
+      "f51"
+     ]
+    },
+    {
+     "id": "s08-15",
+     "text": "현수 씨가 기억하는 금산 장의 수북한 소쿠리도, 올해는 좀 홀쭉하겠죠.",
+     "vi": "Những chiếc thúng đầy ở chợ Geumsan trong ký ức ông Hyeon-su, năm nay chắc sẽ vơi đi.",
+     "facts": []
+    },
+    {
+     "id": "s08-16",
+     "text": "공정하게 말하면, 올해는 원료값 부담이 진짜로 커졌습니다.",
+     "vi": "Nói cho công bằng, năm nay gánh nặng giá nguyên liệu thật sự đã lớn hơn.",
+     "facts": [
+      "f17"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "fair",
+   "chapter": "공정하게 짚을 것들",
+   "lines": [
+    {
+     "id": "s09-01",
+     "text": "한쪽 얘기만 하면 안 되니, 많이들 하시는 말씀도 짚어 보죠.",
+     "vi": "Không thể chỉ nói một phía, nên hãy xem cả những điều nhiều người hay nói.",
+     "facts": []
+    },
+    {
+     "id": "s09-02",
+     "text": "\"싼 홍삼엔 중국산이 섞였을 거다.\" 실제로 그런 일이 있었습니다.",
+     "vi": "\"Hồng sâm rẻ chắc trộn sâm Trung Quốc.\" Thực tế đã có chuyện như vậy.",
+     "facts": [
+      "f56",
+      "f58"
+     ]
+    },
+    {
+     "id": "s09-03",
+     "text": "2024년엔 인삼 가공식품 업체 세 곳이 적발됐어요.",
+     "tts": "이천이십사 년엔 인삼 가공식품 업체 세 곳이 적발됐어요.",
+     "vi": "Năm 2024, ba doanh nghiệp thực phẩm chế biến từ sâm bị phát hiện.",
+     "facts": [
+      "f56"
+     ]
+    },
+    {
+     "id": "s09-04",
+     "text": "중국산과 국산을 7대 3으로 섞어, 국산처럼 팔았다는 혐의였습니다.",
+     "tts": "중국산과 국산을 칠 대 삼으로 섞어, 국산처럼 팔았다는 혐의였습니다.",
+     "vi": "Bị nghi trộn sâm Trung Quốc với sâm Hàn tỷ lệ 7:3 rồi bán như hàng nội.",
+     "facts": [
+      "f56"
+     ]
+    },
+    {
+     "id": "s09-05",
+     "text": "\"홍삼은 다 거기서 거기다.\" 이것도 절반은 맞습니다.",
+     "vi": "\"Hồng sâm loại nào cũng như nhau.\" Câu này cũng đúng một nửa.",
+     "facts": []
+    },
+    {
+     "id": "s09-06",
+     "text": "홍삼 상자엔 사포닌, 곧 진세노사이드 숫자가 적혀 있어요.",
+     "vi": "Trên hộp hồng sâm có ghi con số saponin, tức ginsenoside.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s09-07",
+     "text": "2018년 조사에선 브랜드끼리 그 숫자가 비슷했어요.",
+     "tts": "이천십팔 년 조사에선 브랜드끼리 그 숫자가 비슷했어요.",
+     "vi": "Khảo sát năm 2018 cho thấy con số đó giữa các thương hiệu tương tự nhau.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s09-08",
+     "text": "2021년 비교에선, 성분이 거의 같은 스틱 두 제품 가운데",
+     "tts": "이천이십일 년 비교에선, 성분이 거의 같은 스틱 두 제품 가운데",
+     "vi": "So sánh năm 2021: trong hai loại gói thanh có hàm lượng gần như nhau,",
+     "facts": [
+      "f41",
+      "f42"
+     ]
+    },
+    {
+     "id": "s09-09",
+     "text": "한쪽은 한 포에 3,200원,",
+     "tts": "한쪽은 한 포에 삼천이백 원,",
+     "vi": "một loại 3.200 won một gói,",
+     "facts": [
+      "f41"
+     ]
+    },
+    {
+     "id": "s09-10",
+     "text": "다른 쪽은 절반 가까운 1,633원이었어요.",
+     "tts": "다른 쪽은 절반 가까운 천육백삼십삼 원이었어요.",
+     "vi": "loại kia gần một nửa, 1.633 won.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s09-11",
+     "text": "비싼 쪽 회사는 계약재배와 품질 관리 비용이 값에 들어 있다고 말합니다.",
+     "vi": "Công ty bán đắt nói chi phí trồng theo hợp đồng và quản lý chất lượng nằm trong giá.",
+     "facts": [
+      "f78"
+     ]
+    },
+    {
+     "id": "s09-12",
+     "text": "홍삼 원료도 남보다 더 많이 넣었다고 하고요.",
+     "vi": "Họ cũng nói cho nhiều nguyên liệu hồng sâm hơn sản phẩm khác.",
+     "facts": [
+      "f78"
+     ]
+    },
+    {
+     "id": "s09-13",
+     "text": "\"농민만 손해 본다.\" 그동안 농가 사정이 정말 어려웠던 건 맞습니다.",
+     "vi": "\"Chỉ nông dân chịu thiệt.\" Đúng là bấy lâu nông hộ thật sự khó khăn.",
+     "facts": [
+      "f09",
+      "f10"
+     ]
+    },
+    {
+     "id": "s09-14",
+     "text": "올해도 앞의 이천 농가는 폭설과 폭염에 수확이 크게 줄 것 같답니다.",
+     "vi": "Năm nay nông hộ ở Icheon kể trên cũng dự kiến thu hoạch giảm mạnh vì tuyết lớn và nắng nóng.",
+     "facts": [
+      "f51",
+      "f52"
+     ]
+    },
+    {
+     "id": "s09-15",
+     "text": "건강 이야기는 다루지 않으니, 드시는 약이 있으면 의사와 상의하세요.",
+     "vi": "Chúng tôi không bàn chuyện sức khỏe; nếu đang dùng thuốc, xin hỏi ý kiến bác sĩ.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "worry",
+   "chapter": "남은 걱정",
+   "lines": [
+    {
+     "id": "s10-01",
+     "text": "남은 걱정이 하나 있습니다. 이게 왜 우리 일이냐면요,",
+     "vi": "Còn một nỗi lo. Vì sao đây là chuyện của chúng ta?",
+     "facts": []
+    },
+    {
+     "id": "s10-02",
+     "text": "검은 그늘막 아래 새로 인삼을 심는 밭이 빠르게 줄고 있거든요.",
+     "vi": "Vì ruộng trồng sâm mới dưới những tấm lưới che đen đang giảm nhanh.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s10-03",
+     "text": "16년 새, 새로 심는 밭이 셋에 하나도 안 남았습니다.",
+     "tts": "십육 년 새, 새로 심는 밭이 셋에 하나도 안 남았습니다.",
+     "vi": "Trong 16 năm, ruộng trồng mới còn chưa tới một phần ba.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s10-04",
+     "text": "인삼은 심고 나서 길게는 6년을 기다려야 캡니다.",
+     "tts": "인삼은 심고 나서 길게는 육 년을 기다려야 캡니다.",
+     "vi": "Sâm trồng xong có khi phải chờ 6 năm mới thu.",
+     "facts": [
+      "f69"
+     ]
+    },
+    {
+     "id": "s10-05",
+     "text": "오늘 안 심은 밭은, 몇 해 뒤 빈자리로 돌아옵니다.",
+     "vi": "Ruộng hôm nay không trồng sẽ thành chỗ trống vài năm sau.",
+     "facts": []
+    },
+    {
+     "id": "s10-06",
+     "text": "금산 들녘의 검은 그늘막도,",
+     "vi": "Cả những tấm lưới che đen trên đồng Geumsan,",
+     "facts": []
+    },
+    {
+     "id": "s10-07",
+     "text": "해마다 듬성듬성해질 수 있습니다.",
+     "vi": "cũng có thể thưa dần mỗi năm.",
+     "facts": []
+    },
+    {
+     "id": "s10-08",
+     "text": "그때는 빨간 보자기뿐 아니라, 인삼 한 줌도 비싸질 수 있어요.",
+     "vi": "Lúc đó không chỉ tấm khăn đỏ, mà cả nắm sâm cũng có thể đắt lên.",
+     "facts": []
+    },
+    {
+     "id": "s10-09",
+     "text": "현수 씨 외할머니가 걷던 장터 길에도, 빈 밭이 늘어날지 모르고요.",
+     "vi": "Ngay trên con đường chợ bà ngoại ông Hyeon-su từng đi, ruộng bỏ trống có thể nhiều thêm.",
+     "facts": []
+    },
+    {
+     "id": "s10-10",
+     "text": "나라 밖 판로도 좁아졌습니다.",
+     "vi": "Đầu ra nước ngoài cũng hẹp lại.",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s10-11",
+     "text": "올 상반기 인삼 수출이 셋에 하나꼴로 줄었어요.",
+     "vi": "Nửa đầu năm nay xuất khẩu sâm giảm khoảng một phần ba.",
+     "facts": [
+      "f27"
+     ]
+    },
+    {
+     "id": "s10-12",
+     "text": "금산 같은 인삼 고장이 버틸 수 있을지, 지켜볼 일입니다.",
+     "vi": "Những xứ sâm như Geumsan có trụ nổi không, còn phải chờ xem.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "tips",
+   "chapter": "이번 설, 홍삼 고르는 법",
+   "lines": [
+    {
+     "id": "s11-01",
+     "text": "그럼 이번 설, 홍삼 고르실 때 해 볼 세 가지입니다.",
+     "vi": "Vậy Tết này, khi chọn hồng sâm hãy thử ba việc.",
+     "facts": []
+    },
+    {
+     "id": "s11-02",
+     "text": "하나, 병값을 그램 수로 나눠 보세요.",
+     "vi": "Một, lấy giá hũ chia cho số gram.",
+     "facts": []
+    },
+    {
+     "id": "s11-03",
+     "text": "휴대전화 계산기면 충분합니다. 상자에 적힌 무게만 보시면 돼요.",
+     "vi": "Máy tính trên điện thoại là đủ. Chỉ cần nhìn trọng lượng ghi trên hộp.",
+     "facts": []
+    },
+    {
+     "id": "s11-04",
+     "text": "회사 공식몰에선 240g 한 병이 22만 원이니,",
+     "tts": "회사 공식몰에선 이백사십 그램 한 병이 이십이만 원이니,",
+     "vi": "Trên cửa hàng chính hãng, hũ 240g giá 220 nghìn won,",
+     "facts": [
+      "f75",
+      "f05"
+     ]
+    },
+    {
+     "id": "s11-05",
+     "text": "1g에 900원 남짓입니다.",
+     "tts": "일 그램에 구백 원 남짓입니다.",
+     "vi": "thì mỗi gram hơn 900 won.",
+     "facts": [
+      "f73"
+     ]
+    },
+    {
+     "id": "s11-06",
+     "text": "2018년 조사에선, 같은 크기 병인데도",
+     "tts": "이천십팔 년 조사에선, 같은 크기 병인데도",
+     "vi": "Khảo sát năm 2018: cùng cỡ hũ như vậy,",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s11-07",
+     "text": "1g에 325원인 제품이 있었어요.",
+     "tts": "일 그램에 삼백이십오 원인 제품이 있었어요.",
+     "vi": "có sản phẩm chỉ 325 won mỗi gram.",
+     "facts": [
+      "f38"
+     ]
+    },
+    {
+     "id": "s11-08",
+     "text": "이 900원 남짓을 잣대로, 다른 상자도 그램당 값을 적어 보세요.",
+     "tts": "이 구백 원 남짓을 잣대로, 다른 상자도 그램당 값을 적어 보세요.",
+     "vi": "Lấy mốc hơn 900 won này làm thước, ghi giá theo gram của các hộp khác.",
+     "facts": [
+      "f73"
+     ]
+    },
+    {
+     "id": "s11-09",
+     "text": "같은 농축액끼리, 그램당 값이 낮을수록 보자기를 덜 내시는 겁니다.",
+     "vi": "Giữa các loại cao cùng dạng, giá theo gram càng thấp thì càng trả ít tiền khăn.",
+     "facts": []
+    },
+    {
+     "id": "s11-10",
+     "text": "둘, 아까 그 진세노사이드 숫자를 상자끼리 견줘 보세요.",
+     "vi": "Hai, so con số ginsenoside nói lúc nãy giữa các hộp.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s11-11",
+     "text": "숫자가 비슷한데 더 싸게 파는 제품이 있다면,",
+     "vi": "Nếu có sản phẩm con số tương đương mà bán rẻ hơn,",
+     "facts": [
+      "f41",
+      "f42"
+     ]
+    },
+    {
+     "id": "s11-12",
+     "text": "그 차액이 바로 빨간 보자기입니다.",
+     "vi": "thì phần chênh lệch chính là tấm khăn đỏ.",
+     "facts": []
+    },
+    {
+     "id": "s11-13",
+     "text": "숫자를 견주는 거지, 효과를 따지는 건 아닙니다.",
+     "vi": "Đây là so con số, không phải đánh giá công dụng.",
+     "facts": []
+    },
+    {
+     "id": "s11-14",
+     "text": "셋, 파는 곳을 두세 군데 견줘 보세요.",
+     "vi": "Ba, so giá ở hai ba nơi bán.",
+     "facts": []
+    },
+    {
+     "id": "s11-15",
+     "text": "2015년 한 소비자단체 조사에선, 홍삼 농축액 할인 폭이",
+     "tts": "이천십오 년 한 소비자단체 조사에선, 홍삼 농축액 할인 폭이",
+     "vi": "Khảo sát của hội người tiêu dùng năm 2015 cho thấy mức giảm giá cao hồng sâm",
+     "facts": [
+      "f43"
+     ]
+    },
+    {
+     "id": "s11-16",
+     "text": "거의 없는 곳부터 절반 넘게 깎아 주는 곳까지 있었어요.",
+     "vi": "có nơi gần như không giảm, có nơi giảm hơn một nửa.",
+     "facts": [
+      "f43"
+     ]
+    },
+    {
+     "id": "s11-17",
+     "text": "설 바로 앞, 늘 가던 한 곳에서만 보지 마시고요.",
+     "vi": "Đừng chỉ xem ở một chỗ quen ngay sát Tết.",
+     "facts": []
+    },
+    {
+     "id": "s11-18",
+     "text": "백화점, 마트, 직영몰, 농협 매장 값이 서로 다를 수 있습니다.",
+     "vi": "Giá ở trung tâm thương mại, siêu thị, cửa hàng chính hãng, cửa hàng Nonghyup có thể khác nhau.",
+     "facts": [
+      "f43"
+     ]
+    },
+    {
+     "id": "s11-19",
+     "text": "선물이 꼭 큰 병일 필요도 없어요.",
+     "vi": "Quà cũng không nhất thiết phải là hũ to.",
+     "facts": []
+    },
+    {
+     "id": "s11-20",
+     "text": "흙 묻은 수삼 한 채도 정성이 담긴 선물입니다.",
+     "vi": "Một chae sâm tươi còn dính đất cũng là món quà đầy tấm lòng.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "kind": "ending",
+   "chapter": "다시, 현수 씨의 빨간 상자",
+   "lines": [
+    {
+     "id": "s12-01",
+     "text": "다시 현수 씨 이야기로 돌아가 볼까요.",
+     "vi": "Quay lại câu chuyện ông Hyeon-su.",
+     "facts": []
+    },
+    {
+     "id": "s12-02",
+     "text": "설을 앞두고 현수 씨는 수첩을 들고 매장 세 곳을 돌았습니다.",
+     "vi": "Trước Tết, ông cầm sổ tay đi ba cửa hàng.",
+     "facts": []
+    },
+    {
+     "id": "s12-03",
+     "text": "은행 창구에서 하던 대로, 값을 그램으로 나눠 또박또박 적었어요.",
+     "vi": "Như hồi ở quầy ngân hàng, ông chia giá theo gram và ghi cẩn thận.",
+     "facts": []
+    },
+    {
+     "id": "s12-04",
+     "text": "상자 옆 숫자도 하나하나 견줘 봤고요.",
+     "vi": "Ông cũng so từng con số bên hộp.",
+     "facts": []
+    },
+    {
+     "id": "s12-05",
+     "text": "사돈댁 선물은 숫자가 비슷한, 수수한 상자의 홍삼으로 골랐습니다.",
+     "vi": "Quà cho thông gia, ông chọn loại hồng sâm hộp giản dị có con số tương đương.",
+     "facts": []
+    },
+    {
+     "id": "s12-06",
+     "text": "남은 돈으로는 금산 장에서 수삼 한 채를 샀습니다.",
+     "vi": "Tiền dư ông mua một chae sâm tươi ở chợ Geumsan.",
+     "facts": []
+    },
+    {
+     "id": "s12-07",
+     "text": "외할머니가 하시던 대로 꿀에 재워서, 같이 들고 갈 생각입니다.",
+     "vi": "Ông định ngâm mật ong như bà ngoại từng làm rồi mang theo cùng.",
+     "facts": []
+    },
+    {
+     "id": "s12-08",
+     "text": "부엌에 꿀 냄새가 번지자, 어릴 적 금산 장날이 코끝에 와 닿았습니다.",
+     "vi": "Mùi mật lan khắp bếp, phiên chợ Geumsan thuở nhỏ lại về nơi đầu mũi.",
+     "facts": []
+    },
+    {
+     "id": "s12-09",
+     "text": "현수 씨가 딸에게 웃으며 말했습니다.",
+     "vi": "Ông cười nói với con gái.",
+     "facts": []
+    },
+    {
+     "id": "s12-10",
+     "text": "\"상자는 수수해도, 손수 재운 인삼이면 사돈어른도 마음은 아실 거다.\"",
+     "vi": "\"Hộp có giản dị, nhưng sâm tự tay ngâm thì thông gia cũng hiểu tấm lòng.\"",
+     "facts": []
+    },
+    {
+     "id": "s12-11",
+     "text": "홍삼 한 병엔 인삼 한 줌과 빨간 보자기가 같이 들어 있습니다.",
+     "vi": "Trong một hũ hồng sâm có một nắm sâm và một tấm khăn đỏ.",
+     "facts": []
+    },
+    {
+     "id": "s12-12",
+     "text": "창고가 차도 값이 버티는 자리, 그게 그 보자기예요.",
+     "vi": "Chỗ giữ giá dù kho có đầy, chính là tấm khăn ấy.",
+     "facts": []
+    },
+    {
+     "id": "s12-13",
+     "text": "보자기째 사셔도 괜찮습니다. 얼마짜리 보자기인지만 알고 사시면 됩니다.",
+     "vi": "Mua cả tấm khăn cũng được. Chỉ cần biết tấm khăn ấy giá bao nhiêu.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "kind": "cta",
+   "chapter": "여러분의 선택은",
+   "lines": [
+    {
+     "id": "s13-01",
+     "text": "끝으로 여러분께 하나 여쭤보겠습니다.",
+     "vi": "Cuối cùng, xin hỏi quý vị một điều.",
+     "facts": []
+    },
+    {
+     "id": "s13-02",
+     "text": "홍삼 선물, 여러분은 어떻게 고르세요?",
+     "vi": "Quà hồng sâm, quý vị chọn thế nào?",
+     "facts": []
+    },
+    {
+     "id": "s13-03",
+     "text": "A, 그래도 이름 있는 빨간 상자.",
+     "vi": "A, dù sao vẫn là hộp đỏ có thương hiệu.",
+     "facts": []
+    },
+    {
+     "id": "s13-04",
+     "text": "B, 그램당 값을 따져 알뜰하게.",
+     "vi": "B, tính giá theo gram cho tiết kiệm.",
+     "facts": []
+    },
+    {
+     "id": "s13-05",
+     "text": "댓글로 A 또는 B를 남겨 주세요.",
+     "vi": "Hãy để lại A hoặc B trong phần bình luận.",
+     "facts": []
+    },
+    {
+     "id": "s13-06",
+     "text": "오늘 이야기가 도움이 되셨다면 구독과 좋아요 부탁드립니다.",
+     "vi": "Nếu câu chuyện hôm nay có ích, xin hãy đăng ký và bấm thích.",
+     "facts": []
+    },
+    {
+     "id": "s13-07",
+     "text": "오늘도 끝까지 함께해 주셔서 고맙습니다.",
+     "vi": "Cảm ơn quý vị đã đồng hành đến cuối.",
+     "facts": []
+    },
+    {
+     "id": "s13-08",
+     "text": "다음 이야기에서 또 뵙겠습니다.",
+     "vi": "Hẹn gặp lại ở câu chuyện sau.",
+     "facts": []
+    }
+   ]
+  }
+ ],
+ "ab_question": {
+  "q": "홍삼 선물, 여러분은 어떻게 고르세요?",
+  "a": "그래도 이름 있는 빨간 상자",
+  "b": "그램당 값을 따져 알뜰하게"
+ }
+}

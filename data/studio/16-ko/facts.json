@@ -1,0 +1,1419 @@
+{
+ "paradox": {
+  "statement": "국제 설탕값은 2023년 고점의 반토막이 됐는데, 우리 설탕값은 2024년과 2025년에도 올랐습니다",
+  "confirmed": true,
+  "evidence": [
+   "f01",
+   "f02",
+   "f03",
+   "f04",
+   "f05",
+   "f10",
+   "f11"
+  ],
+  "note": "Nghịch lý đứng vững cho giai đoạn 2024-2025 (đường thô quốc tế giảm từ ~27 cent 10/2023 xuống 14,97 cent 12/2025 và <14 cent 2/2026; CPI đường trong nước vẫn +12,0% năm 2024, +0,9% năm 2025; Baeksul 1kg cả năm 2025 chỉ giảm 20 won). Hạ giá đầu 2026 chỉ ~5% (CPI 3/2026 -3,1%). CẢNH BÁO thời điểm: từ giữa 2026 đường thô quốc tế lại TĂNG (9/2026 +14,2% y/y; FAO 10/2026 cao nhất từ 12/2024; 11/2026 vẫn +23,6% y/y). Kịch bản phải kể ở thì quá khứ gần ('작년까지') + chuyển thành cảnh báo 'lên thì nhanh như thang máy, xuống thì chậm như cầu thang - giờ giá thế giới đang lên lại'. Không chia số CPI cho giá kỳ hạn: hai thước đo khác nhau. Thiếu: CPI đường tháng 10-11/2026 (chưa tìm được nguồn mở)."
+ },
+ "angle_note": "Kể quanh MỘT túi đường trắng 1kg trên kệ siêu thị (2.200-2.600 won): giá thế giới giảm một nửa mà túi đường gần như đứng yên, rồi khi giá thế giới tăng lại thì tăng rất nhanh. Người 60+ mua đường mỗi năm (làm kim chi, ngâm mơ/chanh 청, nấu ăn) - video giúp họ hiểu 3 nguyên nhân (3 hãng chiếm 90% + thông đồng được 공정위 xác nhận; tường thuế 30%; tỷ giá kỷ lục và độ trễ hợp đồng) và mẹo mua: so sánh nhãn theo giá 100g, xem 참가격, mua trước mùa làm 청.",
+ "topic_fit": {
+  "scores": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "T4": 1,
+   "T5": 1,
+   "T6": 1,
+   "T7": 1
+  },
+  "angle": "Một vật: túi đường trắng 1kg. Nghịch lý < 25 chữ: '국제 설탕값 반토막인데 설탕 봉지는 그대로'. Khung người xem tỉnh táo: 'lên thì thang máy, xuống thì cầu thang' - bạn nghi ngờ đúng một nửa (공정위 đã xác nhận cách hạ giá chậm và ít), nửa còn lại là tường thuế và tỷ giá; giờ giá thế giới lại lên nên biết cách mua để giữ tiền. Không dùng khung 'chúng ta bị lừa'.",
+  "verdict_quote": "설탕은 이제 이름 안 보고 사요",
+  "why": "Không có điểm 0. T3=1: giá 1kg (2.280-2.591 won) và mức hạ ~143 won/túi là số cấp hộ gia đình. T6=1: kênh chưa có video đường trong 60 ngày; LƯU Ý trùng một phần với 10-ko (라면/밀가루, cùng chuỗi vụ thông đồng bột mì) - hai video nên tách: 16-ko chỉ nói đường, nhắc bột mì 1 câu. Tổng 8/8."
+ },
+ "facts": [
+  {
+   "id": "f01",
+   "claim": "국제 원당값은 2023년 10월 파운드당 27센트대로 정점을 찍었다",
+   "claim_vi": "Giá đường thô quốc tế đỉnh ~27 cent/pound tháng 10/2023",
+   "value": "27",
+   "unit": "센트/파운드",
+   "as_of": "2023-10",
+   "source": {
+    "outlet": "한국경제(다음)",
+    "title": "국제 설탕값 5년 만에 최저인데…마트 설탕값 '요지부동'",
+    "url": "https://v.daum.net/v/20251203151947569",
+    "published": "2025-12-03",
+    "quote": "설탕 가격은 러시아·우크라이나 전쟁 발발 이후 급등하며 2023년 10월 파운드당 27센트대로 정점을 찍었다."
+   },
+   "confidence": "high",
+   "note": "Giá kỳ hạn đường thô ICE New York (quốc tế), không phải giá bán lẻ."
+  },
+  {
+   "id": "f02",
+   "claim": "2025년 12월 2일 뉴욕 원당 선물은 파운드당 14.97센트에 거래됐다",
+   "claim_vi": "Ngày 2/12/2025 đường thô NY còn 14,97 cent/pound",
+   "value": "14.97",
+   "unit": "센트/파운드",
+   "as_of": "2025-12-02",
+   "source": {
+    "outlet": "한국경제(다음)",
+    "title": "국제 설탕값 5년 만에 최저인데…마트 설탕값 '요지부동'",
+    "url": "https://v.daum.net/v/20251203151947569",
+    "published": "2025-12-03",
+    "quote": "2일(현지시간) 미국 뉴욕 ICE 선물거래소에서 원당(설탕의 원료)은 파운드당 14.97센트에 거래됐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f03",
+   "claim": "2023년 10월 고점보다 약 45% 떨어진 셈이다",
+   "claim_vi": "Tức là giảm ~45% so với đỉnh 10/2023",
+   "value": "44.6",
+   "unit": "%",
+   "as_of": "2025-12",
+   "derived": {
+    "from": [
+     "f01",
+     "f02"
+    ],
+    "calc": "(27-14.97)/27*100"
+   },
+   "source": {
+    "outlet": "한국경제(다음)",
+    "title": "국제 설탕값 5년 만에 최저인데…마트 설탕값 '요지부동'",
+    "url": "https://v.daum.net/v/20251203151947569",
+    "published": "2025-12-03"
+   },
+   "confidence": "high",
+   "note": "27 là '27센트대' (xấp xỉ) -> nói '절반 가까이' hoặc '약 45%'."
+  },
+  {
+   "id": "f04",
+   "claim": "2026년 2월 원당 선물은 파운드당 14센트 밑으로 떨어져 2023년 말의 반토막이 됐다",
+   "claim_vi": "2/2026 đường thô < 14 cent, còn một nửa so với cuối 2023",
+   "value": "14",
+   "unit": "센트/파운드",
+   "as_of": "2026-02-11",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "위고비가 쏘아올린 달콤한 추락…설탕 가격, 5년 만의 최저",
+    "url": "https://www.mt.co.kr/world/2026/02/12/2026021215491251349",
+    "published": "2026-02-12",
+    "quote": "11일(현지시간) 파이낸셜타임스(FT)에 따르면 설탕 원료인 원당의 뉴욕 선물 가격은 파운드당 14센트 밑으로 떨어져 2020년 10월 이후 최저를 기록했다. 2023년 말에 비하면 가격이 반토막 났다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f05",
+   "claim": "국제 설탕값이 2023년 정점 뒤 급락했지만 국내 설탕 가격은 2024년 12.0%, 2025년 0.9% 계속 올랐다",
+   "claim_vi": "Giá quốc tế lao dốc sau đỉnh 2023 nhưng giá đường trong nước vẫn tăng 12,0% (2024) và 0,9% (2025)",
+   "value": "12.0",
+   "unit": "%",
+   "as_of": "2024-2025",
+   "source": {
+    "outlet": "뉴시스(네이트)",
+    "title": "'담합 의혹' 5년간 가격 상승률 보니…밀가루 36%↑설탕 48%↑",
+    "url": "https://m.news.nate.com/view/20260207n04467",
+    "published": "2026-02-07",
+    "quote": "국제 설탕 가격은 2023년 정점을 찍고 그 이후에는 급락했다. 하지만 국내 가격은 2024년(12.0%)과 2025년(0.9%)에도 지속적으로 올랐다."
+   },
+   "confidence": "high",
+   "note": "Số trong nước là chỉ số giá tiêu dùng (CPI, KOSIS) mặt hàng 설탕, tăng theo năm; số quốc tế là giá đường thô. Hai thước đo khác nhau: chỉ so HƯỚNG, không chia cho nhau."
+  },
+  {
+   "id": "f06",
+   "claim": "2020~2025년 5년간 국내 설탕 가격(소비자물가)은 47.6% 올랐다",
+   "claim_vi": "5 năm 2020-2025 giá đường (CPI) tăng 47,6%",
+   "value": "47.6",
+   "unit": "%",
+   "as_of": "2020-2025",
+   "source": {
+    "outlet": "뉴시스(네이트)",
+    "title": "'담합 의혹' 5년간 가격 상승률 보니…밀가루 36%↑설탕 48%↑",
+    "url": "https://m.news.nate.com/view/20260207n04467",
+    "published": "2026-02-07",
+    "quote": "7일 국가데이터처의 국가통계포털(KOSIS)을 보면 지난 2020년부터 2025년까지 5년간 밀가루 가격은 35.6%, 설탕 가격은 47.6%씩 급등했다."
+   },
+   "confidence": "high",
+   "note": "CPI mặt hàng đường (bán lẻ)."
+  },
+  {
+   "id": "f07",
+   "claim": "같은 5년 동안 국제 원당 가격은 31.2% 가량 올랐다",
+   "claim_vi": "Cùng 5 năm giá đường thô quốc tế tăng ~31,2%",
+   "value": "31.2",
+   "unit": "%",
+   "as_of": "2020-2025",
+   "source": {
+    "outlet": "뉴시스(네이트)",
+    "title": "'담합 의혹' 5년간 가격 상승률 보니…밀가루 36%↑설탕 48%↑",
+    "url": "https://m.news.nate.com/view/20260207n04467",
+    "published": "2026-02-07",
+    "quote": "국제 설탕(원당) 가격은 5년 동안 31.2% 가량 올랐는데 국내 가격은 47.6%나 뛰었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f08",
+   "claim": "같은 기간 전체 소비자물가는 16.6%, 가공식품은 24.0% 올랐다",
+   "claim_vi": "Cùng kỳ CPI chung +16,6%, thực phẩm chế biến +24,0%",
+   "value": "16.6",
+   "unit": "%",
+   "as_of": "2020-2025",
+   "source": {
+    "outlet": "뉴시스(네이트)",
+    "title": "'담합 의혹' 5년간 가격 상승률 보니…밀가루 36%↑설탕 48%↑",
+    "url": "https://m.news.nate.com/view/20260207n04467",
+    "published": "2026-02-07",
+    "quote": "2개 품목의 가격 상승폭은 같은 기간 소비자물가(16.6%)는 물론 전체 가공식품 상승률(24.0%)을 크게 상회했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f09",
+   "claim": "설탕값은 5년간 전체 물가보다 약 2.9배 빨리 올랐다",
+   "claim_vi": "Đường tăng nhanh gấp ~2,9 lần mặt bằng giá chung trong 5 năm",
+   "value": "2.9",
+   "unit": "배",
+   "as_of": "2020-2025",
+   "derived": {
+    "from": [
+     "f06",
+     "f08"
+    ],
+    "calc": "47.6/16.6"
+   },
+   "source": {
+    "outlet": "뉴시스(네이트)",
+    "title": "'담합 의혹' 5년간 가격 상승률 보니…밀가루 36%↑설탕 48%↑",
+    "url": "https://m.news.nate.com/view/20260207n04467",
+    "published": "2026-02-07"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f10",
+   "claim": "백설 하얀설탕 1㎏ 평균 소매가는 2025년 1월 2611원에서 11월 2591원으로 거의 떨어지지 않았다",
+   "claim_vi": "Đường trắng Baeksul 1kg: 2.611 won (1/2025) -> 2.591 won (11/2025), gần như không giảm",
+   "value": "2591",
+   "unit": "원",
+   "as_of": "2025-11",
+   "source": {
+    "outlet": "한국경제(다음)",
+    "title": "국제 설탕값 5년 만에 최저인데…마트 설탕값 '요지부동'",
+    "url": "https://v.daum.net/v/20251203151947569",
+    "published": "2025-12-03",
+    "quote": "한국소비자원 참가격에 따르면 CJ제일제당 브랜드인 백설 하얀설탕 1㎏ 평균 소매 가격은 올해 1월 2611원에서 11월 2591원으로 거의 떨어지지 않았다."
+   },
+   "confidence": "high",
+   "note": "Giá bán lẻ trung bình (참가격, 한국소비자원)."
+  },
+  {
+   "id": "f11",
+   "claim": "같은 기간 원당 가격은 30% 넘게 떨어졌다",
+   "claim_vi": "Cùng kỳ giá đường thô giảm hơn 30%",
+   "value": "30",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "한국경제(다음)",
+    "title": "국제 설탕값 5년 만에 최저인데…마트 설탕값 '요지부동'",
+    "url": "https://v.daum.net/v/20251203151947569",
+    "published": "2025-12-03",
+    "quote": "같은 기간 원당 가격이 30% 넘게 떨어졌음에도 실제 소비자들이 느끼는 설탕값은 변화가 거의 없었단 의미다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f12",
+   "claim": "1년 동안 백설 1㎏ 값은 20원 내렸다",
+   "claim_vi": "Cả năm giá Baeksul 1kg chỉ giảm 20 won",
+   "value": "20",
+   "unit": "원",
+   "as_of": "2025",
+   "derived": {
+    "from": [
+     "f10"
+    ],
+    "calc": "2611-2591"
+   },
+   "source": {
+    "outlet": "한국경제(다음)",
+    "title": "국제 설탕값 5년 만에 최저인데…마트 설탕값 '요지부동'",
+    "url": "https://v.daum.net/v/20251203151947569",
+    "published": "2025-12-03"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f13",
+   "claim": "삼양사 큐원 1㎏ 설탕은 1월 2741원에서 11월 2105원으로 23%가량 떨어졌다",
+   "claim_vi": "Đường Q-one (Samyang) 1kg: 2.741 -> 2.105 won, giảm ~23%",
+   "value": "2105",
+   "unit": "원",
+   "as_of": "2025-11",
+   "source": {
+    "outlet": "한국경제(다음)",
+    "title": "국제 설탕값 5년 만에 최저인데…마트 설탕값 '요지부동'",
+    "url": "https://v.daum.net/v/20251203151947569",
+    "published": "2025-12-03",
+    "quote": "하지만 삼양사의 큐원 1㎏ 설탕 가격은 1월 2741원에서 11월 2105원으로 23%가량 떨어졌다."
+   },
+   "confidence": "high",
+   "note": "Cùng nguồn 참가격. Cho thấy giữa các hãng có chênh lệch: mẹo so sánh nhãn."
+  },
+  {
+   "id": "f14",
+   "claim": "2025년 11월 같은 1㎏인데 백설이 큐원보다 486원 비쌌다",
+   "claim_vi": "11/2025 cùng 1kg, Baeksul đắt hơn Q-one 486 won",
+   "value": "486",
+   "unit": "원",
+   "as_of": "2025-11",
+   "derived": {
+    "from": [
+     "f10",
+     "f13"
+    ],
+    "calc": "2591-2105"
+   },
+   "source": {
+    "outlet": "한국경제(다음)",
+    "title": "국제 설탕값 5년 만에 최저인데…마트 설탕값 '요지부동'",
+    "url": "https://v.daum.net/v/20251203151947569",
+    "published": "2025-12-03"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f15",
+   "claim": "업계는 \"가격 변동성과 환율 상승 등으로 원당값이 떨어져도 가격을 쉽게 내리지 못한다\"고 설명한다",
+   "claim_vi": "Phía doanh nghiệp: biến động giá và tỷ giá tăng khiến khó hạ giá dù đường thô giảm",
+   "value": "",
+   "unit": "",
+   "as_of": "2025-12",
+   "source": {
+    "outlet": "한국경제(다음)",
+    "title": "국제 설탕값 5년 만에 최저인데…마트 설탕값 '요지부동'",
+    "url": "https://v.daum.net/v/20251203151947569",
+    "published": "2025-12-03",
+    "quote": "식품업계 관계자는 “가격 변동성과 환율 상승 등으로 원당값이 떨어져도 가격을 쉽게 내리지 못한다”고 설명했다."
+   },
+   "confidence": "high",
+   "note": "Lời giải thích của doanh nghiệp (FAIR)."
+  },
+  {
+   "id": "f16",
+   "claim": "CJ제일제당은 2026년 2월 소비자용 설탕 15개 품목을 최대 6%, 평균 5% 내렸다",
+   "claim_vi": "2/2026 CJ hạ 15 loại đường bán lẻ tối đa 6%, trung bình 5%",
+   "value": "5",
+   "unit": "%",
+   "as_of": "2026-02",
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "CJ·삼양·대한제분, 설탕·밀가루 가격인하...얼마나?",
+    "url": "https://zdnet.co.kr/view/?no=20260205172237",
+    "published": "2026-02-05",
+    "quote": "CJ제일제당의 경우, 설탕은 하얀설탕과 갈색설탕 등 15개 품목을 최대 6%, 평균 5% 내릴 예정이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f17",
+   "claim": "CJ더마켓에서 흰 설탕 1kg은 2380원에 팔리고 있었다",
+   "claim_vi": "Lúc đó CJ The Market bán đường trắng 1kg giá 2.380 won",
+   "value": "2380",
+   "unit": "원",
+   "as_of": "2026-02",
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "CJ·삼양·대한제분, 설탕·밀가루 가격인하...얼마나?",
+    "url": "https://zdnet.co.kr/view/?no=20260205172237",
+    "published": "2026-02-05",
+    "quote": "현재 CJ제일제당의 공식 판매처인 CJ더마켓에서는 흰색 설탕 1kg를 2380원에 판매 중에 있다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f18",
+   "claim": "6%를 내려도 한 봉지에 약 143원 내려간 2237원 수준이다",
+   "claim_vi": "Giảm tối đa 6% thì 1 túi 1kg chỉ rẻ ~143 won, còn 2.237 won",
+   "value": "143",
+   "unit": "원",
+   "as_of": "2026-02",
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "CJ·삼양·대한제분, 설탕·밀가루 가격인하...얼마나?",
+    "url": "https://zdnet.co.kr/view/?no=20260205172237",
+    "published": "2026-02-05",
+    "quote": "해당 제품이 최대폭인 6% 인하한다고 가정할 때 가격은 약 143원 내려간 2237원 수준에 판매될 전망이다."
+   },
+   "confidence": "high",
+   "note": "Ước tính của ZDNet, không phải giá niêm yết chính thức."
+  },
+  {
+   "id": "f19",
+   "claim": "2026년 3월 설탕 소비자물가는 전년 같은 달보다 3.1% 내렸다(출고가 인하 반영)",
+   "claim_vi": "CPI đường 3/2026 giảm 3,1% so với cùng kỳ (do hạ giá xuất xưởng)",
+   "value": "3.1",
+   "unit": "%",
+   "as_of": "2026-03",
+   "source": {
+    "outlet": "국가데이터처(정책브리핑)",
+    "title": "2026년 3월 소비자물가동향 브리핑",
+    "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156752471",
+    "published": "2026-04-02",
+    "quote": "그래서 이번 달 같은 경우 밀가루 같은 경우는 전년동월비 -2.3%, 그다음에 설탕은 -3.1% 하락했습니다."
+   },
+   "confidence": "high",
+   "note": "Lời của 국가데이터처 trong buổi họp báo CPI tháng 3/2026 (công bố 2/4/2026)."
+  },
+  {
+   "id": "f20",
+   "claim": "삼양사의 2026년 1~3분기 평균 설탕 판매가격은 t당 95만5000원으로 지난해(107만원)보다 10.7% 낮아졌다",
+   "claim_vi": "Giá bán đường bình quân của Samyang 9 tháng 2026: 955.000 won/tấn, thấp hơn 10,7% so với 2025",
+   "value": "10.7",
+   "unit": "%",
+   "as_of": "2026-09",
+   "source": {
+    "outlet": "아이뉴스24",
+    "title": "'싼 설탕' 늘리면 끝?…거래망에 막힌 과점 깨기",
+    "url": "https://m.inews24.com/v/2035241",
+    "published": "2026-12-09",
+    "quote": "금융감독원 전자공시시스템에 따르면 삼양사의 올해 1~3분기 평균 설탕 판매가격은 t당 95만5000원으로 지난해(107만원)보다 10.7% 낮아졌다."
+   },
+   "confidence": "high",
+   "note": "Giá bán bình quân của nhà máy (chủ yếu B2B), không phải giá bán lẻ."
+  },
+  {
+   "id": "f21",
+   "claim": "설탕 시장은 CJ제일제당·삼양사·대한제당 3개 기업 점유율이 90%를 넘는다",
+   "claim_vi": "3 hãng CJ, Samyang, Daehan nắm hơn 90% thị trường đường",
+   "value": "90",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "뉴시스(네이트)",
+    "title": "'담합 의혹' 5년간 가격 상승률 보니…밀가루 36%↑설탕 48%↑",
+    "url": "https://m.news.nate.com/view/20260207n04467",
+    "published": "2026-02-07",
+    "quote": "설탕시장의 경우 CJ제일제당, 삼양사, 대한제당 3개 기업의 점유율이 90%를 넘고, 밀가루 시장도 CJ제일제당, 대한제분, 삼양사의 점유율이 70%를 상회한다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f22",
+   "claim": "마트 설탕 열 봉지 중 아홉 봉지가 이 세 회사 제품인 셈이다",
+   "claim_vi": "Cứ 10 túi đường thì 9 túi là của 3 hãng này",
+   "value": "0.9",
+   "unit": "비율(열 중 아홉)",
+   "as_of": "2026",
+   "derived": {
+    "from": [
+     "f21"
+    ],
+    "calc": "90/100"
+   },
+   "source": {
+    "outlet": "뉴시스(네이트)",
+    "title": "'담합 의혹' 5년간 가격 상승률 보니…밀가루 36%↑설탕 48%↑",
+    "url": "https://m.news.nate.com/view/20260207n04467",
+    "published": "2026-02-07"
+   },
+   "confidence": "high",
+   "note": "Quy đổi đời thường; thị phần tính cho cả thị trường (B2B+B2C), không riêng kệ siêu thị -> nói '셈'."
+  },
+  {
+   "id": "f23",
+   "claim": "공정위는 제당 3사가 2021년 2월부터 2025년 4월까지 총 8차례(인상 6차례, 인하 2차례) 설탕 판매가격 변경 폭과 시기를 담합했다고 밝혔다",
+   "claim_vi": "KFTC kết luận 3 hãng thông đồng 8 lần (6 lần tăng, 2 lần giảm) về mức và thời điểm đổi giá, 2/2021-4/2025",
+   "value": "8",
+   "unit": "차례",
+   "as_of": "2021-02~2025-04",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "'설탕 담합' CJ제일제당 등 제당 3사, 4000억대 과징금 '철퇴'",
+    "url": "https://www.mt.co.kr/living/2026/02/12/2026021208592329879",
+    "published": "2026-02-12",
+    "quote": "공정위에 따르면 제당 3사는 2021년 2월부터 2025년 4월까지 총 8차례(인상 6차례, 인하 2차례)에 걸쳐 설탕 판매가격 변경 폭과 시기 등을 담합했다."
+   },
+   "confidence": "high",
+   "note": "Kết luận của 공정위 ngày 12/2/2026 (đối với giao dịch B2B). Các hãng đã kiện hành chính, chưa có phán quyết cuối cùng."
+  },
+  {
+   "id": "f24",
+   "claim": "공정위에 따르면 원당값이 내릴 때는 원당 하락 폭보다 설탕 가격을 더 적게 내리고 인하 시기를 늦췄다",
+   "claim_vi": "Theo KFTC: khi đường thô giảm, họ hạ giá đường ít hơn mức giảm của đường thô và hoãn thời điểm giảm",
+   "value": "",
+   "unit": "",
+   "as_of": "2021-2025",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "2021년~작년까지 '설탕 담합'…8차례 합의",
+    "url": "https://www.newsis.com/view/NISX20260212_0003513116",
+    "published": "2026-02-12",
+    "quote": "원당 가격이 하락하는 시기에는 원가하락분을 더 늦게 가격에 반영하기 위해 원당 가격 하락 폭보다 설탕 가격을 더 적게 인하하고 인하 시기를 지연시켰다."
+   },
+   "confidence": "high",
+   "note": "Phát hiện của 공정위 (12/2/2026)."
+  },
+  {
+   "id": "f25",
+   "claim": "공정위는 제당사들이 가격 인상이 필요하다고 판단했을 때 한 번도 실패하지 않고 가격을 올렸다고 판단했다",
+   "claim_vi": "KFTC: hễ muốn tăng giá là tăng được, chưa lần nào thất bại",
+   "value": "",
+   "unit": "",
+   "as_of": "2021-2025",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "2021년~작년까지 '설탕 담합'…8차례 합의",
+    "url": "https://www.newsis.com/view/NISX20260212_0003513116",
+    "published": "2026-02-12",
+    "quote": "공정위는 제당사들이 원당 가격 인상 등을 이유로 가격 인상이 필요하다고 판단했을 때에는 한 번도 실패하지 않고 가격을 인상했고, 반대로 원당 가격 인하로 가격 인하 요인이 발생했음에도 가격을 인하하지 않거나 인하 폭을 최소화할 수 있었다고 판단했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f26",
+   "claim": "공정위는 2026년 2월 12일 제당 3사에 총 4083억원(잠정)의 과징금 부과를 결정했다고 밝혔다",
+   "claim_vi": "12/2/2026 KFTC quyết định phạt tổng 408,3 tỷ won (tạm tính)",
+   "value": "4083",
+   "unit": "억원",
+   "as_of": "2026-02-12",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "'설탕 담합' CJ제일제당 등 제당 3사, 4000억대 과징금 '철퇴'",
+    "url": "https://www.mt.co.kr/living/2026/02/12/2026021208592329879",
+    "published": "2026-02-12",
+    "quote": "공정위는 제당 3사의 이같은 부당 공동행위(담합)에 대해 시정명령과 함께 총 4083억원(잠정)의 과징금 부과를 결정했다고 12일 밝혔다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f27",
+   "claim": "공정위가 산정한 관련 매출액은 3조2884억원, 부과기준율은 15%였다",
+   "claim_vi": "Doanh thu liên quan 3.288,4 tỷ won, tỷ lệ phạt chuẩn 15%",
+   "value": "3조2884억",
+   "unit": "원",
+   "as_of": "2026-02-12",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "2021년~작년까지 '설탕 담합'…8차례 합의",
+    "url": "https://www.newsis.com/view/NISX20260212_0003513116",
+    "published": "2026-02-12",
+    "quote": "관련 매출액은 3조2884억원으로 산정했고, 부과기준율은 15%였다."
+   },
+   "confidence": "high",
+   "note": "관련 매출액 là doanh thu bán đường liên quan, KHÔNG phải lợi nhuận."
+  },
+  {
+   "id": "f28",
+   "claim": "의결서에서 과징금은 조사 협조를 이유로 각각 20%씩 감액됐다",
+   "claim_vi": "Quyết định chính thức: mỗi hãng được giảm 20% vì hợp tác điều tra",
+   "value": "20",
+   "unit": "%",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "공정위, 제일제당·삼양사·대한제당 설탕 담합 과징금 감경…\"조사 협조 반영\"",
+    "url": "https://zdnet.co.kr/view/?no=20260506104900",
+    "published": "2026-05-06",
+    "quote": "공정위 의결서에 따르면 제당 3사 과징금은 1차 조정 산정기준에서 각각 20%씩 감액됐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f29",
+   "claim": "감경 후 과징금은 CJ제일제당 1383억여원, 삼양사 1302억여원, 대한제당 1273억여원이다",
+   "claim_vi": "Sau giảm: CJ 138,3 tỷ, Samyang 130,2 tỷ, Daehan 127,3 tỷ won",
+   "value": "1383",
+   "unit": "억원",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "공정위, 제일제당·삼양사·대한제당 설탕 담합 과징금 감경…\"조사 협조 반영\"",
+    "url": "https://zdnet.co.kr/view/?no=20260506104900",
+    "published": "2026-05-06",
+    "quote": "이에 따라 CJ제일제당은 1729억여원에서 1383억여원으로, 삼양사는 1628억여원에서 1302억여원으로, 대한제당은 1592억여원에서 1273억여원으로 줄었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f30",
+   "claim": "감경 후 3사 과징금 합계는 약 3958억원이다",
+   "claim_vi": "Tổng phạt sau giảm ~395,8 tỷ won",
+   "value": "3958",
+   "unit": "억원",
+   "as_of": "2026-05",
+   "derived": {
+    "from": [
+     "f29"
+    ],
+    "calc": "1383+1302+1273"
+   },
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "공정위, 제일제당·삼양사·대한제당 설탕 담합 과징금 감경…\"조사 협조 반영\"",
+    "url": "https://zdnet.co.kr/view/?no=20260506104900",
+    "published": "2026-05-06"
+   },
+   "confidence": "high",
+   "note": "Báo chí làm tròn thành '약 3960억원'."
+  },
+  {
+   "id": "f31",
+   "claim": "공정위는 설탕 가격을 내리라는 '가격 재결정 명령'은 적용하지 않았다",
+   "claim_vi": "KFTC KHÔNG ra lệnh định lại giá (vì điều kiện vi phạm kéo dài chưa thỏa)",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-02-12",
+   "source": {
+    "outlet": "경향신문",
+    "title": "'올릴 때는 확, 내릴 때는 찔끔' 설탕가격 짬짜미한 제일제당 등 3사 과징금 4000억원 '철퇴'",
+    "url": "https://www.khan.co.kr/article/202602121200021/",
+    "published": "2026-02-12",
+    "quote": "공정위는 다만 설탕 가격을 인하라는 ‘가격 재결정 명령’을 적용하지 않았다."
+   },
+   "confidence": "high",
+   "note": "Lý do: các hãng đã tự hạ giá 7/2025, 11/2025, 1/2026 trong lúc bị điều tra. Một bài 아시아경제 (9/11/2026) viết khác (có lệnh định lại giá và tòa tạm đình chỉ) -> mâu thuẫn, không dùng."
+  },
+  {
+   "id": "f32",
+   "claim": "대신 앞으로 3년간 설탕 가격 변경 현황을 연 2회 공정위에 서면 보고하도록 했다",
+   "claim_vi": "Thay vào đó buộc báo cáo thay đổi giá 2 lần/năm trong 3 năm",
+   "value": "3",
+   "unit": "년",
+   "as_of": "2026-02-12",
+   "source": {
+    "outlet": "머니투데이",
+    "title": "'설탕 담합' CJ제일제당 등 제당 3사, 4000억대 과징금 '철퇴'",
+    "url": "https://www.mt.co.kr/living/2026/02/12/2026021208592329879",
+    "published": "2026-02-12",
+    "quote": "대신 제당 3사로 하여금 앞으로 3년간 설탕 가격의 변경 현황을 연 2회 공정위에 서면 보고토록 했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f33",
+   "claim": "제당 세 회사는 2007년에도 15년 동안 담합한 혐의로 과징금 511억을 부과받은 바 있다",
+   "claim_vi": "Năm 2007 ba hãng từng bị phạt 51,1 tỷ won vì thông đồng 15 năm",
+   "value": "511",
+   "unit": "억원",
+   "as_of": "2007",
+   "source": {
+    "outlet": "경향신문",
+    "title": "'올릴 때는 확, 내릴 때는 찔끔' 설탕가격 짬짜미한 제일제당 등 3사 과징금 4000억원 '철퇴'",
+    "url": "https://www.khan.co.kr/article/202602121200021/",
+    "published": "2026-02-12",
+    "quote": "2007년에도 15년 동안 담합을 벌인 혐의로 공정위에 과징금 511억을 부과받은 바 있다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f34",
+   "claim": "원당은 관세율이 3%인데 정제당은 30%라, 국내 설탕은 대부분 원당을 들여와 국내에서 가공한다",
+   "claim_vi": "Thuế đường thô 3%, đường tinh luyện 30% -> gần như chỉ nhập đường thô rồi tinh luyện trong nước",
+   "value": "30",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "한겨레(다음)",
+    "title": "이 대통령 \"설탕값 바가지\" 지적에…정부, 설탕 할당관세 세율 낮출 듯",
+    "url": "https://v.daum.net/v/20251119174115766",
+    "published": "2025-11-19",
+    "quote": "원당은 관세율이 3%인데 정제당은 관세율이 30%로 차이가 크기 때문이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f35",
+   "claim": "공정위원장은 설탕이 고율의 관세로 수입이 자유롭지 않아 진입장벽이 높은 시장이라고 밝혔다",
+   "claim_vi": "Chủ tịch KFTC: thuế cao khiến nhập khẩu không tự do, rào cản gia nhập cao",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-02-12",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "2021년~작년까지 '설탕 담합'…8차례 합의",
+    "url": "https://www.newsis.com/view/NISX20260212_0003513116",
+    "published": "2026-02-12",
+    "quote": "주 위원장은 \"설탕은 제조에 대규모 장치가 필요하고 고율의 관세가 부과되는 품목으로 수입이 자유롭지 않아 진입장벽이 높은 시장\"이라며"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f36",
+   "claim": "정부는 2027년 설탕 할당관세 물량을 연간 12만t에서 15만t으로 늘리기로 했다",
+   "claim_vi": "Chính phủ nâng hạn ngạch thuế thấp cho đường 2027 từ 12 vạn lên 15 vạn tấn",
+   "value": "15만",
+   "unit": "t",
+   "as_of": "2027",
+   "source": {
+    "outlet": "아이뉴스24",
+    "title": "'싼 설탕' 늘리면 끝?…거래망에 막힌 과점 깨기",
+    "url": "https://m.inews24.com/v/2035241",
+    "published": "2026-12-09",
+    "quote": "9일 식품업계에 따르면 정부는 '2027년 정기 탄력관세 운용계획'을 통해 내년 설탕 할당관세 적용 물량을 기존 연간 12만t에서 15만t으로 확대하기로 했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f37",
+   "claim": "할당 물량에는 기본 관세율 30% 대신 5%의 저율관세가 적용된다",
+   "claim_vi": "Trong hạn ngạch: thuế 5% thay vì 30%",
+   "value": "5",
+   "unit": "%",
+   "as_of": "2027",
+   "source": {
+    "outlet": "아이뉴스24",
+    "title": "'싼 설탕' 늘리면 끝?…거래망에 막힌 과점 깨기",
+    "url": "https://m.inews24.com/v/2035241",
+    "published": "2026-12-09",
+    "quote": "해당 물량에는 기본 관세율인 30% 대신 5%의 저율관세가 적용된다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f38",
+   "claim": "지난해 국내 설탕류 생산량은 약 123만t, 국내 판매량은 약 89만t이다",
+   "claim_vi": "2025: sản xuất ~123 vạn tấn, bán trong nước ~89 vạn tấn",
+   "value": "89만",
+   "unit": "t",
+   "as_of": "2025",
+   "source": {
+    "outlet": "아이뉴스24",
+    "title": "'싼 설탕' 늘리면 끝?…거래망에 막힌 과점 깨기",
+    "url": "https://m.inews24.com/v/2035241",
+    "published": "2026-12-09",
+    "quote": "식품의약품안전처에 따르면 지난해 국내 설탕류 생산량은 약 123만t, 국내 판매량은 약 89만t이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f39",
+   "claim": "15만t은 국내 판매량의 16.9%에 해당한다",
+   "claim_vi": "15 vạn tấn = 16,9% lượng bán trong nước",
+   "value": "16.9",
+   "unit": "%",
+   "as_of": "2027",
+   "source": {
+    "outlet": "아이뉴스24",
+    "title": "'싼 설탕' 늘리면 끝?…거래망에 막힌 과점 깨기",
+    "url": "https://m.inews24.com/v/2035241",
+    "published": "2026-12-09",
+    "quote": "내년 할당관세 적용 물량인 15만t은 국내 판매량의 16.9%에 해당한다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f40",
+   "claim": "싼 관세로 들어올 수 있는 설탕은 여섯 봉지 중 한 봉지꼴이다",
+   "claim_vi": "Đường thuế thấp chỉ khoảng 1/6 thị trường",
+   "value": "5.9",
+   "unit": "봉지 중 한 봉지",
+   "as_of": "2027",
+   "derived": {
+    "from": [
+     "f39"
+    ],
+    "calc": "100/16.9"
+   },
+   "source": {
+    "outlet": "아이뉴스24",
+    "title": "'싼 설탕' 늘리면 끝?…거래망에 막힌 과점 깨기",
+    "url": "https://m.inews24.com/v/2035241",
+    "published": "2026-12-09"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f41",
+   "claim": "조세재정연구원에 따르면 설탕 수입가격은 2024년 5월 고점 대비 약 24% 내렸지만 소비자가격 인하 효과는 제한적이었다",
+   "claim_vi": "KIPF: giá nhập khẩu đường giảm ~24% từ đỉnh 5/2024 nhưng giá tiêu dùng giảm hạn chế",
+   "value": "24",
+   "unit": "%",
+   "as_of": "2025",
+   "source": {
+    "outlet": "아이뉴스24",
+    "title": "'싼 설탕' 늘리면 끝?…거래망에 막힌 과점 깨기",
+    "url": "https://m.inews24.com/v/2035241",
+    "published": "2026-12-09",
+    "quote": "한국조세재정연구원의 '2025년 할당관세 지원실적 및 효과분석' 보고서에 따르면 설탕 수입가격은 2024년 5월 고점 대비 약 24% 하락했으나 소비자가격 인하 효과는 제한적이었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f42",
+   "claim": "설탕은 B2C보다 제과·제빵·음료 제조사에 공급하는 B2B 비중이 높은 품목이다",
+   "claim_vi": "Đường chủ yếu bán B2B cho hãng bánh kẹo, đồ uống, không phải cho hộ gia đình",
+   "value": "",
+   "unit": "",
+   "as_of": "2026",
+   "source": {
+    "outlet": "아이뉴스24",
+    "title": "'싼 설탕' 늘리면 끝?…거래망에 막힌 과점 깨기",
+    "url": "https://m.inews24.com/v/2035241",
+    "published": "2026-12-09",
+    "quote": "설탕은 일반 소비자가 마트 등에서 구매하는 기업과 소비자 간 거래(B2C)보다 제과·제빵·음료 제조사 등에 공급하는 기업 간 거래(B2B) 비중이 높은 품목이다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f43",
+   "claim": "2025년 원/달러 평균 환율은 1421.97원으로 역대 최고였다",
+   "claim_vi": "Tỷ giá bình quân 2025: 1.421,97 won/USD, cao nhất lịch sử",
+   "value": "1421.97",
+   "unit": "원",
+   "as_of": "2025",
+   "source": {
+    "outlet": "헤럴드경제 미주판",
+    "title": "올해 평균 환율 1421.97원 역대 최고…외환·금융위기 모두 넘어",
+    "url": "https://www.heraldk.com/article/2025123000252262406",
+    "published": "2025-12-30",
+    "quote": "30일 한국은행·서울외국환중개 등에 따르면, 올해 원/달러 평균 환율은 주간 거래 종가 기준으로 1421.97원을 기록했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f44",
+   "claim": "이는 1998년 외환위기 때 평균(1394.97원)보다 높다",
+   "claim_vi": "Cao hơn cả bình quân năm khủng hoảng 1998 (1.394,97 won)",
+   "value": "1394.97",
+   "unit": "원",
+   "as_of": "1998",
+   "source": {
+    "outlet": "헤럴드경제 미주판",
+    "title": "올해 평균 환율 1421.97원 역대 최고…외환·금융위기 모두 넘어",
+    "url": "https://www.heraldk.com/article/2025123000252262406",
+    "published": "2025-12-30",
+    "quote": "이는 1998년 외환위기 당시 평균치(1394.97원)과 글로벌 금융위기 직후인 2009년(1276.35원)보다 높은 수치다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f45",
+   "claim": "업체들은 장기 계약이나 선구매로 원재료를 사들이기 때문에 국제 시세가 시차를 두고 원가에 반영된다",
+   "claim_vi": "Doanh nghiệp mua đường thô theo hợp đồng dài hạn/mua trước -> giá quốc tế vào giá vốn có độ trễ",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-09",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "밀·설탕값 '고공행진'…빵·과자 또 오르나",
+    "url": "https://biz.heraldcorp.com/article/10887356",
+    "published": "2026-09-29",
+    "quote": "국제 선물가격 상승이 제품 원가에 곧바로 반영되는 것은 아니지만, 업체들이 장기 계약이나 선구매를 통해 원재료를 확보하는 만큼 국제 시세 변동이 시차를 두고 원가에 반영될 수 있어서다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f46",
+   "claim": "서울중앙지검 공정거래조사부는 2025년 9월 공정위 고발 없이 자체적으로 제당 3곳 수사에 나섰다",
+   "claim_vi": "9/2025 Viện kiểm sát Seoul tự mở điều tra 3 hãng (không chờ KFTC tố giác)",
+   "value": "9",
+   "unit": "월",
+   "as_of": "2025-09",
+   "source": {
+    "outlet": "한겨레(다음)",
+    "title": "이 대통령 \"설탕값 바가지\" 지적에…정부, 설탕 할당관세 세율 낮출 듯",
+    "url": "https://v.daum.net/v/20251119174115766",
+    "published": "2025-11-19",
+    "quote": "서울중앙지검 공정거래조사부(부장 나희석)는 지난 9월 공정위 고발 없이 자체로 3곳을 상대로 수사에 나섰고, 이후 공정위에 고발요청권을 행사해 고발장을 접수했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f47",
+   "claim": "서울중앙지법은 2025년 11월 19일 삼양사 대표와 CJ제일제당 전직 임원에 대해 구속영장을 발부했다",
+   "claim_vi": "19/11/2025 tòa Seoul phát lệnh bắt tạm giam CEO Samyang và cựu lãnh đạo CJ",
+   "value": "19",
+   "unit": "일",
+   "as_of": "2025-11-19",
+   "source": {
+    "outlet": "한겨레(다음)",
+    "title": "이 대통령 \"설탕값 바가지\" 지적에…정부, 설탕 할당관세 세율 낮출 듯",
+    "url": "https://v.daum.net/v/20251119174115766",
+    "published": "2025-11-19",
+    "quote": "서울중앙지법은 19일 공정거래법 위반 혐의를 받는 최낙현 삼양사 대표와 씨제이제일제당 전직 임원에 대해 구속영장을 발부했다."
+   },
+   "confidence": "high",
+   "note": "Lệnh tạm giam trong giai đoạn điều tra, không phải bản án."
+  },
+  {
+   "id": "f48",
+   "claim": "검찰은 담합 규모를 3조2715억원으로 파악했다",
+   "claim_vi": "Viện kiểm sát: quy mô thông đồng (doanh thu liên quan) 3.271,5 tỷ won",
+   "value": "3조2715억",
+   "unit": "원",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "검찰, '3조 원 설탕 가격 담합' 1심 집행유예 판결에 항소",
+    "url": "https://www.newsis.com/view/NISX20260429_0003611255",
+    "published": "2026-04-29",
+    "quote": "조사 결과, 담합 규모는 3조2715억원에 이르는 것으로 파악됐다."
+   },
+   "confidence": "high",
+   "note": "Con số của công tố (doanh thu liên quan), khác 관련매출 3조2884억 của 공정위 do phạm vi/ thời kỳ khác (cáo trạng tới 4/2024 theo một số báo)."
+  },
+  {
+   "id": "f49",
+   "claim": "검찰은 담합으로 설탕 가격이 최대 66.7%까지 인상됐다고 보고 있다",
+   "claim_vi": "Công tố cho rằng giá đường bị đẩy lên tối đa 66,7%",
+   "value": "66.7",
+   "unit": "%",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "법률신문",
+    "title": "3조 원대 설탕 담합, CJ제일제당·삼양사 임직원 징역형 집행유예",
+    "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=219833",
+    "published": "2026-04-23",
+    "quote": "검찰은 담합 행위로 인해 설탕 가격이 최대 66.7%까지 인상됐다고 보고 있다."
+   },
+   "confidence": "medium",
+   "note": "Quan điểm của công tố (cáo buộc), phải nói '검찰은 ~고 봤습니다'."
+  },
+  {
+   "id": "f50",
+   "claim": "범행 기간 설탕 가격 상승률은 59.7%로 같은 기간 소비자 물가 14.18%보다 훨씬 높았다",
+   "claim_vi": "Trong thời kỳ bị buộc tội, giá đường +59,7% so với CPI +14,18%",
+   "value": "59.7",
+   "unit": "%",
+   "as_of": "2021-02~2024-04",
+   "source": {
+    "outlet": "쿠키뉴스",
+    "title": "'3조원대 설탕 담합' CJ제일제당·삼양 전현직 경영진 1심서 집유",
+    "url": "https://www.kukinews.com/article/view/kuk202604230114",
+    "published": "2026-04-23",
+    "quote": "이들의 범행 기간 설탕 가격 상승률은 59.7% 수준으로 같은 기간 물가지수 상승 폭(소비자 물가 14.18%, 식료품 등 물가 22.87%)보다 압도적으로 높았던 것으로 나타났다."
+   },
+   "confidence": "medium",
+   "note": "Số trong hồ sơ vụ án do báo đưa; thời kỳ 2/2021-4/2024 theo bài này."
+  },
+  {
+   "id": "f51",
+   "claim": "서울중앙지법은 2026년 4월 23일 CJ제일제당 김 모 총괄과 삼양사 최 모 대표에게 징역 2년 6월, 집행유예 3년을 선고했다",
+   "claim_vi": "23/4/2026 sơ thẩm: 2 năm 6 tháng tù, treo 3 năm cho 2 lãnh đạo",
+   "value": "3",
+   "unit": "년(집행유예)",
+   "as_of": "2026-04-23",
+   "source": {
+    "outlet": "법률신문",
+    "title": "3조 원대 설탕 담합, CJ제일제당·삼양사 임직원 징역형 집행유예",
+    "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=219833",
+    "published": "2026-04-23",
+    "quote": "서울중앙지법 형사5단독 류지미 판사는 4월 23일 독점규제 및 공정거래에 관한 법률 위반 혐의로 기소된 CJ제일제당 식품한국총괄 김 모 씨와 삼양사 대표이사 최 모 씨에게 각각 징역 2년 6월에 집행유예 3년을 선고했다."
+   },
+   "confidence": "high",
+   "note": "Sơ thẩm, chưa chung thẩm (công tố đã kháng cáo). Đại Hàn제당 không bị xét xử trong vụ hình sự này theo các bài đã đọc."
+  },
+  {
+   "id": "f52",
+   "claim": "CJ제일제당과 삼양사 법인에는 각각 벌금 2억 원이 선고됐다",
+   "claim_vi": "Pháp nhân CJ và Samyang mỗi bên phạt 200 triệu won",
+   "value": "2억",
+   "unit": "원",
+   "as_of": "2026-04-23",
+   "source": {
+    "outlet": "법률신문",
+    "title": "3조 원대 설탕 담합, CJ제일제당·삼양사 임직원 징역형 집행유예",
+    "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=219833",
+    "published": "2026-04-23",
+    "quote": "다른 직원 2명에게는 벌금 1,000만 원이 내려졌으며, CJ제일제당과 삼양사 법인에는 각각 벌금 2억 원이 선고됐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f53",
+   "claim": "재판부는 국제원당가격이 공시되고 대형 실수요 업체의 협상력이 있어 두 회사가 폭리를 취할 수 있었다고 보이진 않는다고 했다",
+   "claim_vi": "Tòa sơ thẩm: giá đường thô công khai, khách lớn có sức mặc cả -> không thấy họ thu lời quá mức",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-04-23",
+   "source": {
+    "outlet": "쿠키뉴스",
+    "title": "'3조원대 설탕 담합' CJ제일제당·삼양 전현직 경영진 1심서 집유",
+    "url": "https://www.kukinews.com/article/view/kuk202604230114",
+    "published": "2026-04-23",
+    "quote": "류 판사는 “국제원당가격이 한국무역협회에 공시되는 점과 대형 실수요 업체의 가격협상력, 원당가격추이와 환율 등을 고려했을 때 씨제이제일제당과 삼양사가 폭리를 취할 수 있었다고 보이진 않는다”면서"
+   },
+   "confidence": "high",
+   "note": "FAIR: phán quyết sơ thẩm, công nhận thông đồng nhưng không thấy 폭리."
+  },
+  {
+   "id": "f54",
+   "claim": "검찰은 2026년 4월 27일 첫 재판 판결에 불복해 항소장을 냈다",
+   "claim_vi": "27/4/2026 công tố nộp đơn kháng cáo",
+   "value": "27",
+   "unit": "일",
+   "as_of": "2026-04-27",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "검찰, '3조 원 설탕 가격 담합' 1심 집행유예 판결에 항소",
+    "url": "https://www.newsis.com/view/NISX20260429_0003611255",
+    "published": "2026-04-29",
+    "quote": "29일 법조계에 따르면 서울중앙지검 공정거래조사부(나희석 부장검사)는 지난 27일 독점규제및공정거래에관한법률 위반 혐의로 기소된 CJ제일제당과 삼양사 전현직 임직원 등에 대한 항소장을 법원에 제출했다."
+   },
+   "confidence": "high",
+   "note": "Tới 13/12/2026 chưa tìm thấy kết quả phúc thẩm."
+  },
+  {
+   "id": "f55",
+   "claim": "세 제당사는 과징금을 감경받은 직후 공정위 처분에 불복해 행정소송을 제기했다",
+   "claim_vi": "Ba hãng kiện hành chính KFTC ngay sau khi được giảm phạt",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "공정위, 제일제당·삼양사·대한제당 설탕 담합 과징금 감경…\"조사 협조 반영\"",
+    "url": "https://zdnet.co.kr/view/?no=20260506104900",
+    "published": "2026-05-06",
+    "quote": "이들은 공정위로부터 조사에 협조해 과징금을 인하받은 직후 행정소송을 제기했다."
+   },
+   "confidence": "high",
+   "note": "Vụ kiện đang diễn ra; số tiền phạt chưa chung cuộc."
+  },
+  {
+   "id": "f56",
+   "claim": "2026년 10월 7일 국정감사에서 CJ제일제당·삼양사 대표가 증인으로 나와 밀가루·설탕 담합에 공식 사과했다",
+   "claim_vi": "7/10/2026 tại 국감, CEO CJ và Samyang xin lỗi chính thức",
+   "value": "7",
+   "unit": "일",
+   "as_of": "2026-10-07",
+   "source": {
+    "outlet": "뉴스웍스",
+    "title": "[2026 국감] CJ제일제당·삼양사 \"담합 사죄…경쟁사 접촉 차단\"",
+    "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=855895",
+    "published": "2026-10-07",
+    "quote": "7일 국회 농림축산식품해양수산위원회의 농림축산식품부 국정감사에서 김찬호 CJ제일제당 대표와 이운익 삼양사 대표가 증인으로 출석해 밀가루·설탕 가격 담합과 관련해 공식 사과했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f57",
+   "claim": "2026년 9월 원당 평균 가격은 톤당 396.61달러로 전년 같은 달보다 14.2% 올랐다",
+   "claim_vi": "9/2026 đường thô bình quân 396,61 USD/tấn, +14,2% so với cùng kỳ",
+   "value": "14.2",
+   "unit": "%",
+   "as_of": "2026-09",
+   "source": {
+    "outlet": "시사저널e",
+    "title": "담합 논란에 가격 내리더니···밀가루·설탕값 급등에 식품값 다시 꿈틀",
+    "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=424010",
+    "published": "2026-09-29",
+    "quote": "설탕 원료인 원당의 이달 평균 가격은 톤당 396.61달러로 전년 동월 대비 14.2% 올랐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f58",
+   "claim": "2026년 10월 FAO 설탕 가격지수는 121.3으로 2024년 12월 이후 최고였다",
+   "claim_vi": "10/2026 chỉ số giá đường FAO 121,3 - cao nhất kể từ 12/2024",
+   "value": "121.3",
+   "unit": "포인트",
+   "as_of": "2026-10",
+   "source": {
+    "outlet": "아주경제",
+    "title": "세계식량가격지수 하락 전환…설탕은 6.6% 급등",
+    "url": "https://www.ajunews.com/view/20261107160106932",
+    "published": "2026-11-07",
+    "quote": "설탕 가격지수는 전달보다 6.6% 오른 121.3으로, 2024년 12월 이후 최고치를 기록했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f59",
+   "claim": "2026년 11월 FAO 설탕 지수는 109.5로 한 달 새 9.7% 내렸다",
+   "claim_vi": "11/2026 chỉ số đường FAO 109,5, giảm 9,7% trong tháng",
+   "value": "109.5",
+   "unit": "포인트",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "FAM타임스",
+    "title": "세계 식량가격 11월 132.0…설탕 9.7%↓, 유제품 1.4%↑",
+    "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=706231",
+    "published": "2026-12-06",
+    "quote": "설탕 지수는 109.5로 10월보다 11.8포인트(9.7%) 내렸다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f60",
+   "claim": "그래도 1년 전보다는 23.6% 높다",
+   "claim_vi": "Nhưng vẫn cao hơn 23,6% so với 1 năm trước",
+   "value": "23.6",
+   "unit": "%",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "FAM타임스",
+    "title": "세계 식량가격 11월 132.0…설탕 9.7%↓, 유제품 1.4%↑",
+    "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=706231",
+    "published": "2026-12-06",
+    "quote": "그래도 1년 전과 견주면 설탕 지수는 20.9포인트(23.6%) 높다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f61",
+   "claim": "인도의 2026/27 시즌 생산량이 줄 것이라는 전망이 나와 세계 공급 우려가 커졌다",
+   "claim_vi": "Dự báo sản lượng Ấn Độ niên vụ 2026/27 giảm -> lo nguồn cung",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "FAM타임스",
+    "title": "세계 식량가격 11월 132.0…설탕 9.7%↓, 유제품 1.4%↑",
+    "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=706231",
+    "published": "2026-12-06",
+    "quote": "다만 달 후반 인도의 2026/27 시즌 생산량이 전년보다 줄 것이라는 전망이 나오면서 이미 빡빡한 세계 공급에 대한 우려가 하락 폭을 제한했다고 설명했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f62",
+   "claim": "담합 조사 뒤 값을 내렸던 제빵업계는 몇 달 만에 다시 올려, 삼립은 빵 59종을 평균 9.4% 올렸다",
+   "claim_vi": "Ngành bánh mì hạ giá xong vài tháng lại tăng: SPC Samlip tăng 59 loại bánh trung bình 9,4%",
+   "value": "9.4",
+   "unit": "%",
+   "as_of": "2026-09",
+   "source": {
+    "outlet": "헤럴드경제",
+    "title": "밀·설탕값 '고공행진'…빵·과자 또 오르나",
+    "url": "https://biz.heraldcorp.com/article/10887356",
+    "published": "2026-09-29",
+    "quote": "삼립은 이달 1일부터 빵 59종의 가격을 평균 9.4% 올렸다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f63",
+   "claim": "설탕·밀가루가 들어가는 잼은 같은 기간 67.2%, 초콜릿은 56.3% 올랐다",
+   "claim_vi": "5 năm: mứt +67,2%, sô-cô-la +56,3%",
+   "value": "67.2",
+   "unit": "%",
+   "as_of": "2020-2025",
+   "source": {
+    "outlet": "뉴시스(네이트)",
+    "title": "'담합 의혹' 5년간 가격 상승률 보니…밀가루 36%↑설탕 48%↑",
+    "url": "https://m.news.nate.com/view/20260207n04467",
+    "published": "2026-02-07",
+    "quote": "또 밀가루와 설탕을 원재료로 사용하는 국수(51.6%), 라면(23.8%), 케이크(31.1%), 빵(38.0%), 초콜릿(56.3%), 비스킷(33.6%), 잼(67.2%) 등의 가격도 치솟았다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f64",
+   "claim": "소비자단체협의회는 밀가루와 설탕이 가공식품 제조원가의 20~30%를 차지한다고 주장했다",
+   "claim_vi": "Hội đồng các tổ chức người tiêu dùng: bột mì + đường chiếm 20-30% giá thành thực phẩm chế biến",
+   "value": "30",
+   "unit": "%",
+   "as_of": "2026-02",
+   "source": {
+    "outlet": "디지털데일리",
+    "title": "공정위 '가격 재산정' 초강수… 밀가루·설탕發 식품가 인하 이어질까",
+    "url": "https://m.ddaily.co.kr/page/view/2026022315544995588",
+    "published": "2026-02-23",
+    "quote": "한국소비자단체협의회는 \"밀가루와 설탕은 가공식품 제조원가의 20~30%를 차지하는 핵심 원재료\"라며"
+   },
+   "confidence": "medium",
+   "note": "Con số của tổ chức người tiêu dùng (lập trường vận động), nói kèm '소비자단체는 ~라고 봅니다'."
+  },
+  {
+   "id": "f65",
+   "claim": "마켓컬리의 백설 하얀설탕은 100g당 228원이다",
+   "claim_vi": "Trên Kurly, Baeksul trắng giá 228 won/100g (tức 2.280 won/kg)",
+   "value": "228",
+   "unit": "원/100g",
+   "as_of": "2026-12",
+   "source": {
+    "outlet": "마켓컬리",
+    "title": "[백설] 하얀설탕 1kg",
+    "url": "https://www.kurly.com/goods/1001539821",
+    "published": "2026-12-13",
+    "quote": "100g 당 228원"
+   },
+   "confidence": "high",
+   "note": "Giá niêm yết online ngày truy cập 13/12/2026; giá thay đổi theo khuyến mãi."
+  },
+  {
+   "id": "f66",
+   "claim": "2023년 6월 기준 한국 설탕 1kg은 1.49달러로 조사국 중 39위, 평균은 1.45달러였다",
+   "claim_vi": "6/2023: đường 1kg ở Hàn 1,49 USD, hạng 39/~80 nước, bình quân 1,45 USD",
+   "value": "1.49",
+   "unit": "달러",
+   "as_of": "2023-06",
+   "source": {
+    "outlet": "소비라이프",
+    "title": "글로벌 가격비교- 한국 식품 가격 11개가 10위 이내",
+    "url": "http://www.sobilife.com/news/articleView.html?idxno=36286",
+    "published": "2023-07-17",
+    "quote": "설탕 1kg는 1.49 USD로 39위를 차지했고 평균가격은 1.45 USD다."
+   },
+   "confidence": "low",
+   "note": "Nguồn tổng hợp GLOBAL PRODUCT PRICES (dữ liệu tự khai, cũ 2023). Chỉ dùng kèm hedge: '해외와 비교하면 유난히 비싼 편은 아니었다는 집계도 있습니다'."
+  },
+  {
+   "id": "f67",
+   "claim": "검찰이 파악한 담합 규모는 밀가루 5조9913억원, 설탕 3조2715억원이다",
+   "claim_vi": "Quy mô theo công tố: bột mì 5.991,3 tỷ, đường 3.271,5 tỷ won",
+   "value": "3조2715억",
+   "unit": "원",
+   "as_of": "2026-02",
+   "source": {
+    "outlet": "뉴시스(네이트)",
+    "title": "'담합 의혹' 5년간 가격 상승률 보니…밀가루 36%↑설탕 48%↑",
+    "url": "https://m.news.nate.com/view/20260207n04467",
+    "published": "2026-02-07",
+    "quote": "검찰은 이 기간 중 제분·제당 업체들이 제품 가격 변동 여부, 변동 폭, 시기 등을 합의를 통해 결정하는 방식으로 시장 질서를 교란했다고 보고 있다. 담합 규모는 밀가루가 5조9913억원, 설탕이 3조2715억원에 이르는 것으로 추정했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f68",
+   "claim": "밀가루와 설탕을 합친 담합 규모는 약 9조2628억원으로, 댓글의 '10조'는 이익이 아니라 매출 규모다",
+   "claim_vi": "Gộp bột mì + đường ~9.262,8 tỷ won; con số '10조' trong bình luận là doanh thu liên quan, không phải lợi nhuận",
+   "value": "92628",
+   "unit": "억원",
+   "as_of": "2026-02",
+   "derived": {
+    "from": [
+     "f67"
+    ],
+    "calc": "5*10000+9913+3*10000+2715"
+   },
+   "source": {
+    "outlet": "뉴시스(네이트)",
+    "title": "'담합 의혹' 5년간 가격 상승률 보니…밀가루 36%↑설탕 48%↑",
+    "url": "https://m.news.nate.com/view/20260207n04467",
+    "published": "2026-02-07"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f69",
+   "claim": "이재명 대통령은 2026년 2월 5일 \"담합해서 가격을 올렸으면 가격을 내려야지\"라며 가격 조정 명령 활용을 지시했다",
+   "claim_vi": "5/2/2026 Tổng thống: đã thông đồng tăng giá thì phải hạ giá",
+   "value": "5",
+   "unit": "일",
+   "as_of": "2026-02-05",
+   "source": {
+    "outlet": "뉴시스(네이트)",
+    "title": "'담합 의혹' 5년간 가격 상승률 보니…밀가루 36%↑설탕 48%↑",
+    "url": "https://m.news.nate.com/view/20260207n04467",
+    "published": "2026-02-07",
+    "quote": "이와 관련해 이재명 대통령은 지난 5일 수석·보좌관회의에서 \"담합해서 가격을 올렸으면 가격을 내려야지 잠깐 사과하고 할인 행사하고 또 모른 척 넘어간다\"면서"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f70",
+   "claim": "이재명 대통령은 2025년 9월 30일 국무회의에서 원당을 수입해 다른 나라보다 비싸게 판다면 싼 나라에서 사다 팔면 되지 않느냐고 말했다",
+   "claim_vi": "30/9/2025 Tổng thống: nếu bán đắt hơn nước khác thì nhập đường từ nước rẻ về bán",
+   "value": "30",
+   "unit": "일",
+   "as_of": "2025-09-30",
+   "source": {
+    "outlet": "한겨레(다음)",
+    "title": "이 대통령 \"설탕값 바가지\" 지적에…정부, 설탕 할당관세 세율 낮출 듯",
+    "url": "https://v.daum.net/v/20251119174115766",
+    "published": "2025-11-19",
+    "quote": "앞서 지난 9월30일 국무회의에서 이재명 대통령도 “만약에 원당을 수입해 설탕을 만들어서 다른 나라보다 비싸게 판다면 (설탕을) 싸게 생산하는 다른 나라에서 사다가 팔면 되지 않나”라며"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f71",
+   "claim": "청 담글 설탕 1kg 열 봉지를 사면, 가장 많이 내린 경우(봉지당 약 143원)로 쳐도 내린 돈은 모두 1,430원쯤이다",
+   "claim_vi": "Mua 10 túi 1kg để ngâm 청, kể cả với mức giảm tối đa (~143 won/túi) thì tổng tiền được giảm chỉ ~1.430 won",
+   "value": "1430",
+   "unit": "원",
+   "as_of": "2026-02",
+   "derived": {
+    "from": [
+     "f18"
+    ],
+    "calc": "143*1000/100"
+   },
+   "source": {
+    "outlet": "ZDNet Korea",
+    "title": "CJ·삼양·대한제분, 설탕·밀가루 가격인하...얼마나?",
+    "url": "https://zdnet.co.kr/view/?no=20260205172237",
+    "published": "2026-02-05"
+   },
+   "confidence": "high",
+   "note": "Quy đổi đơn vị bếp: 10 túi 1kg (lượng một mẻ 매실청/유자청 của nhân vật, giả định). 1000/100 = 10 túi. Mức 143 won là ước tính của ZDNet khi giảm tối đa 6%."
+  },
+  {
+   "id": "f72",
+   "claim": "작년 11월 값으로 1kg 열 봉지를 사면, 백설과 큐원의 차이는 4,860원이다",
+   "claim_vi": "Theo giá 11/2025, mua 10 túi 1kg thì Baeksul đắt hơn Q-one 4.860 won",
+   "value": "4860",
+   "unit": "원",
+   "as_of": "2025-11",
+   "derived": {
+    "from": [
+     "f14"
+    ],
+    "calc": "486*1000/100"
+   },
+   "source": {
+    "outlet": "한국경제(다음)",
+    "title": "국제 설탕값 5년 만에 최저인데…마트 설탕값 '요지부동'",
+    "url": "https://v.daum.net/v/20251203151947569",
+    "published": "2025-12-03"
+   },
+   "confidence": "high",
+   "note": "Quy đổi đơn vị bếp: 10 túi 1kg (1000/100 = 10). Giá 11/2025, giá nay đã khác -> nói '작년 가을 값으로 치면'."
+  },
+  {
+   "id": "f73",
+   "claim": "첫 재판에서 CJ제일제당·삼양사 피고인들은 범행을 모두 인정하고 반성했다",
+   "claim_vi": "Tại phiên sơ thẩm hình sự 23/4/2026, các bị cáo của CJ và Samyang thừa nhận toàn bộ hành vi và tỏ ra hối lỗi (lý do lượng hình)",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-04-23",
+   "source": {
+    "outlet": "쿠키뉴스",
+    "title": "'3조원대 설탕 담합' CJ제일제당·삼양 전현직 경영진 1심서 집유",
+    "url": "https://www.kukinews.com/article/view/kuk202604230114",
+    "published": "2026-04-23",
+    "quote": "피고인들이 범행을 모두 인정하고 반성하고 있는 점"
+   },
+   "confidence": "high",
+   "note": "Cùng đoạn với f53 (lý do lượng hình của thẩm phán 류지미)."
+  },
+  {
+   "id": "f74",
+   "claim": "식품사들이 공정위와 소송을 벌이는 가장 큰 이유는 과징금 액수가 너무 높게 책정됐다고 보기 때문이다",
+   "claim_vi": "Lý do chính các hãng thực phẩm (gồm 3 hãng đường) kiện KFTC: cho rằng mức phạt bị tính quá cao (tranh cãi cách tính doanh thu liên quan)",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-11-09",
+   "source": {
+    "outlet": "아시아경제",
+    "title": "[단독]\"가격 못 내려\"…'담합 철퇴' 식품 기업, 공정위 명령에 맞불",
+    "url": "https://view.asiae.co.kr/article/2026110214332937439",
+    "published": "2026-11-09",
+    "quote": "승소 확률이 높지 않음에도 식품사들이 공정위와 소송을 벌이는 가장 큰 이유는 부과받은 과징금의 액수가 너무 높게 책정됐다고 판단했기 때문이다."
+   },
+   "confidence": "medium",
+   "note": "Chỉ dùng ý 'mức phạt quá cao'. Bài này nói khác f31 về 가격 재결정 명령 -> không dùng phần đó."
+  },
+  {
+   "id": "f75",
+   "claim": "제당사들은 (2026년 2월 기준) 지난해 7월, 11월과 지난 1월에 걸쳐 설탕 가격을 내렸다",
+   "claim_vi": "Các hãng đường đã tự hạ giá vào 7/2025, 11/2025 và 1/2026 (trong lúc bị điều tra)",
+   "value": "7",
+   "unit": "월",
+   "as_of": "2026-01",
+   "source": {
+    "outlet": "경향신문",
+    "title": "'올릴 때는 확, 내릴 때는 찔끔' 설탕가격 짬짜미한 제일제당 등 3사 과징금 4000억원 '철퇴'",
+    "url": "https://www.khan.co.kr/article/202602121200021/",
+    "published": "2026-02-12",
+    "quote": "제당사들은 지난해 7월, 11월과 지난 1월에 걸쳐 설탕 가격을 인하한 바 있다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f76",
+   "claim": "검찰은 첫 재판의 집행유예 판결이 범행 규모에 비해 공감가지 않는 양형이라며 항소했다",
+   "claim_vi": "Công tố kháng cáo vì cho rằng án treo sơ thẩm là nhẹ so với quy mô vụ việc",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-04-29",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "검찰, '3조 원 설탕 가격 담합' 1심 집행유예 판결에 항소",
+    "url": "https://www.newsis.com/view/NISX20260429_0003611255",
+    "published": "2026-04-29",
+    "quote": "설탕 담합 사건에서 집행유예됐는데 범행의 규모, 악성, 유사 사건 처리 전례를 봤을 땐 공감가지 않는 양형"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f77",
+   "claim": "CJ제일제당과 삼양사는 국내 1·2위 제당업체다",
+   "claim_vi": "CJ và Samyang là hai hãng đường lớn nhất và nhì trong nước (CJ số 1)",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-04-23",
+   "source": {
+    "outlet": "쿠키뉴스",
+    "title": "'3조원대 설탕 담합' CJ제일제당·삼양 전현직 경영진 1심서 집유",
+    "url": "https://www.kukinews.com/article/view/kuk202604230114",
+    "published": "2026-04-23",
+    "quote": "국내 1·2위 제당업체 CJ제일제당과 삼양사"
+   },
+   "confidence": "high",
+   "note": "Dùng để nói 백설 (CJ) là 'hãng lớn nhất' ở s01-05."
+  }
+ ],
+ "controversies": [
+  {
+   "topic": "과징금·처벌이 너무 약하다 ('10조 벌고 4천억')",
+   "what_viewers_believe": "\"10조를 벌었으면 과징금 10조에 벌금 10조 부과해야 맞다\" (좋아요 1.4천), \"10조 벌고 꼴랑 벌금 2억 내면 사기 안치는게 바보\" (SBS 뉴스 '설탕 담합 4천억 과징금' 17만 회; 슈카월드 '걸려도 남는 장사, 반복되는 담합' 58만 회)",
+   "fact_ids": [
+    "f26",
+    "f27",
+    "f28",
+    "f30",
+    "f52",
+    "f54",
+    "f55",
+    "f67",
+    "f68",
+    "f33"
+   ],
+   "handle": "Công nhận cảm giác bức xúc (từng bị phạt 2007 rồi lại tái phạm; còn được giảm 20%). Nhưng sửa số: '10조' là doanh thu liên quan của CẢ bột mì + đường (~9조2628억), riêng đường 3조2715억 (công tố)/3조2884억 (공정위) - là doanh thu, không phải lời. Phạt hành chính ~3.958억 + án treo sơ thẩm; công tố đã kháng cáo, các hãng đang kiện -> chưa chung cuộc. Nói 2 câu ở đoạn FAIR, không phán xét thêm."
+  },
+  {
+   "topic": "올릴 땐 바로, 내릴 땐 핑계",
+   "what_viewers_believe": "\"오를때는 바로 적용해서 올리면서 내릴땐..\" (1.2천), \"오를 때는 설탕 값 때문에 올리고 설탕 값이 내리면 다른 부분이 비싸서 못 내린다 항상 같은 핑계\" (연합뉴스TV '[단독] 설탕값 내렸는데…모르쇠 버티는 식품업계' 12.6만 회)",
+   "fact_ids": [
+    "f23",
+    "f24",
+    "f25",
+    "f15",
+    "f43",
+    "f45"
+   ],
+   "handle": "Đây là phần người xem ĐÚNG và có xác nhận chính thức: 공정위 kết luận họ thỏa thuận hạ ít hơn và chậm hơn mức giảm đường thô, còn tăng thì 'chưa lần nào thất bại'. Công bằng: tỷ giá 2025 kỷ lục 1.421,97 won và hợp đồng mua trước gây độ trễ thật - nhưng độ trễ phải có ở cả hai chiều."
+  },
+  {
+   "topic": "설탕값 내려도 빵·과자값은 안 내린다",
+   "what_viewers_believe": "\"얘네가 내린다고 과연 가게들이 가격을 내릴까? 결국 피해는 소비자들만 봄\", \"과자랑 왜 다 안 내려 아이스크림도\"",
+   "fact_ids": [
+    "f42",
+    "f63",
+    "f64",
+    "f62",
+    "f57"
+   ],
+   "handle": "Đường chủ yếu bán B2B; đường + bột mì chỉ chiếm 20-30% giá thành theo hội tiêu dùng (số của bên vận động), nên giá bánh còn phụ thuộc lương, dầu, bao bì. Thực tế các tiệm bánh đã hạ 3/2026 rồi vài tháng sau tăng lại (Samlip +9,4%). Nói ngắn, dẫn nguồn."
+  },
+  {
+   "topic": "그냥 싼 외국 설탕 수입하면 되지 않나",
+   "what_viewers_believe": "\"싸게 생산하는 다른 나라에서 사다가 팔면 되지 않나\" (대통령 발언 2025.9.30과 같은 맥락의 댓글 다수)",
+   "fact_ids": [
+    "f34",
+    "f35",
+    "f36",
+    "f37",
+    "f39",
+    "f40",
+    "f41",
+    "f70"
+   ],
+   "handle": "Đường tinh luyện chịu thuế 30% (đường thô 3%) - chính 공정위 gọi là rào cản. Chính phủ nới hạn ngạch thuế 5% lên 15 vạn tấn cho 2027, nhưng chỉ ~1/6 lượng bán; báo cáo KIPF: giá nhập giảm 24% mà giá bán lẻ giảm hạn chế. Không hứa 'nhập là rẻ ngay'."
+  },
+  {
+   "topic": "빵값 논란 때 엉뚱한 사람만 욕먹었다 (슈카빵 등)",
+   "what_viewers_believe": "\"빵 싸게 판다고 호들갑 떨던 언론들 지금 뭐하는지\", \"실질적 피해자\" (슈카월드 영상 상위 댓글)",
+   "fact_ids": [
+    "f23",
+    "f49"
+   ],
+   "handle": "Chỉ nhắc 1 câu nếu cần: thủ phạm ở khâu nguyên liệu (B2B) là kết luận của 공정위; không bình luận về cá nhân YouTuber hay hiệp hội bánh."
+  }
+ ],
+ "seasonal_hook": "Tháng 12/2026: chính phủ vừa công bố (9/12) nới hạn ngạch thuế đường cho 2027; FAO 5/12 báo giá đường thế giới vẫn cao hơn năm trước 23,6% dù tháng 11 giảm; mùa làm 유자청·생강청 và kim chi cuối năm - người 60+ đang mua đường bao lớn."
+}

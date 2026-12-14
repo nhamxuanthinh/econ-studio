@@ -1,0 +1,1803 @@
+{
+ "format": "single",
+ "coined_term": "밀가루 한 조각",
+ "characters": [
+  {
+   "id": "han",
+   "name": "한병철 할아버지",
+   "fictional": true,
+   "age": 68,
+   "look": "đồ vẽ: ông cụ Hàn 68 tuổi ở Incheon, tài xế xe buýt nội thành đã nghỉ hưu; tóc muối tiêu cắt ngắn, kính gọng kim loại, áo khoác bông màu xanh than, khăn quàng len xám; tay cầm gói mì Shin đỏ (không vẽ logo rõ) hoặc cái nồi nhôm móp có nắp"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s01",
+   "kind": "hook",
+   "chapter": "천 원 그대로인 신라면",
+   "lines": [
+    {
+     "id": "s01-01",
+     "text": "편의점 선반에서 신라면 한 봉지를 집으면, 바스락, 1,000원.",
+     "tts": "편의점 선반에서 신라면 한 봉지를 집으면, 바스락, 천 원.",
+     "vi": "Nhấc một gói Shin Ramyun trên kệ cửa hàng tiện lợi đầu ngõ, sột soạt, bảng giá ghi 1.000 won.",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s01-02",
+     "text": "손끝에 꼬불꼬불한 면이 만져지는 그 봉지, 여러분도 잘 아실 겁니다.",
+     "vi": "Cái gói mà đầu ngón tay sờ thấy sợi mì xoăn bên trong, chắc quý vị đều quen.",
+     "facts": []
+    },
+    {
+     "id": "s01-03",
+     "text": "올봄 뉴스에선 밀가루값이 내려서 라면값도 내린다고 했죠.",
+     "vi": "Mùa xuân này tin tức nói bột mì giảm giá nên mì gói cũng giảm.",
+     "facts": [
+      "f01",
+      "f03"
+     ]
+    },
+    {
+     "id": "s01-04",
+     "text": "실제로 라면 회사들이 41개 제품 값을 내렸습니다.",
+     "vi": "Thật vậy, các hãng mì đã giảm giá 41 sản phẩm.",
+     "facts": [
+      "f18"
+     ],
+     "tts": "실제로 라면 회사들이 마흔한 개 제품 값을 내렸습니다."
+    },
+    {
+     "id": "s01-05",
+     "text": "하지만 신라면 한 봉지는 작년 봄에 오른 값 그대로였어요.",
+     "vi": "Nhưng một gói Shin Ramyun vẫn giữ nguyên cái giá đã tăng hồi mùa xuân năm ngoái.",
+     "facts": [
+      "f04",
+      "f05"
+     ]
+    },
+    {
+     "id": "s01-06",
+     "text": "밀가루는 싸졌다는데, 왜 내 라면은 그대로일까요?",
+     "vi": "Bột mì nói là rẻ đi, sao gói mì của tôi vẫn y nguyên?",
+     "facts": []
+    },
+    {
+     "id": "s01-07",
+     "text": "이런 말, 주변에서 한 번쯤 들어 보셨을 겁니다.",
+     "vi": "Câu này chắc quý vị đã từng nghe quanh mình.",
+     "facts": []
+    },
+    {
+     "id": "s01-08",
+     "text": "\"라면값 내렸다더니, 내가 사는 라면은 하나도 안 내렸어.\"",
+     "vi": "\"Nói là mì giảm giá, mà gói tôi mua chẳng giảm đồng nào.\"",
+     "facts": []
+    },
+    {
+     "id": "s01-09",
+     "text": "라면 회사들이 욕심을 부려서일까요?",
+     "vi": "Có phải vì các hãng mì tham lam?",
+     "facts": []
+    },
+    {
+     "id": "s01-10",
+     "text": "그렇게만 보기는 어렵습니다.",
+     "vi": "Khó mà chỉ nhìn như vậy.",
+     "facts": []
+    },
+    {
+     "id": "s01-11",
+     "text": "밀가루가 싸지면 라면도 싸져야죠. 틀린 말은 아닙니다.",
+     "vi": "Bột mì rẻ đi thì mì gói cũng phải rẻ đi chứ. Nói vậy không sai.",
+     "facts": []
+    },
+    {
+     "id": "s01-12",
+     "text": "다만 봉지 속을 들여다보면, 그건 이야기의 절반이에요.",
+     "vi": "Nhưng nhìn vào bên trong gói mì thì đó mới là một nửa câu chuyện.",
+     "facts": []
+    },
+    {
+     "id": "s01-13",
+     "text": "추운 밤, 냄비 뚜껑에 덜어 후후 불어 먹던 라면, 기억하시죠?",
+     "vi": "Đêm lạnh, gắp mì ra nắp nồi thổi phù phù mà ăn, quý vị còn nhớ chứ?",
+     "facts": []
+    },
+    {
+     "id": "s01-14",
+     "text": "오늘은 천 원짜리 한 봉지에 밀가루가 몇 원어치 들었는지,",
+     "vi": "Hôm nay ta sẽ xem trong gói nghìn won có bao nhiêu won tiền bột mì,",
+     "facts": []
+    },
+    {
+     "id": "s01-15",
+     "text": "라면값을 내리면서 왜 잘 팔리는 라면만 쏙 뺐는지,",
+     "vi": "vì sao khi giảm giá họ lại chừa ra đúng những gói bán chạy nhất,",
+     "facts": []
+    },
+    {
+     "id": "s01-16",
+     "text": "그리고 댁에 있는 라면이 한 봉지에 얼마꼴인지 따져 보는 법까지,",
+     "vi": "và cả cách tính xem gói mì trong nhà mình rốt cuộc bao nhiêu một gói,",
+     "facts": []
+    },
+    {
+     "id": "s01-17",
+     "text": "차례로 짚어보겠습니다.",
+     "vi": "lần lượt từng điều một.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "kind": "context",
+   "chapter": "올리고 내리고 다시 올리고",
+   "lines": [
+    {
+     "id": "s02-01",
+     "text": "먼저 라면값이 지난 몇 해 어떻게 움직였는지 보시죠.",
+     "vi": "Trước hết hãy xem giá mì mấy năm qua đã đi thế nào.",
+     "facts": []
+    },
+    {
+     "id": "s02-02",
+     "text": "2022년 가을, 라면 회사들은 값을 올렸습니다.",
+     "tts": "이천이십이 년 가을, 라면 회사들은 값을 올렸습니다.",
+     "vi": "Mùa thu 2022, các hãng mì tăng giá.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s02-03",
+     "text": "밀가루며 기름이며, 원재료값이 한창 치솟던 때였어요.",
+     "vi": "Đó là lúc giá nguyên liệu như bột mì, dầu đang tăng vọt.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s02-04",
+     "text": "이듬해 여름, 정부가 나섰습니다.",
+     "vi": "Mùa hè năm sau, chính phủ vào cuộc.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s02-05",
+     "text": "당시 경제부총리가 이렇게 말했죠.",
+     "vi": "Phó thủ tướng kinh tế khi ấy đã nói thế này.",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s02-06",
+     "text": "\"국제 밀 가격이 내렸으니 라면 가격도 내렸으면 좋겠다.\"",
+     "vi": "\"Giá lúa mì thế giới đã giảm thì mong giá mì gói cũng giảm.\"",
+     "facts": [
+      "f11"
+     ]
+    },
+    {
+     "id": "s02-07",
+     "text": "그리고 그 여름, 농심이 신라면값을 내렸습니다.",
+     "vi": "Và mùa hè năm đó, Nongshim đã giảm giá Shin Ramyun.",
+     "facts": [
+      "f10"
+     ]
+    },
+    {
+     "id": "s02-08",
+     "text": "라면 큰 회사 네 곳이 값을 내린 건 13년 만이었어요.",
+     "tts": "라면 큰 회사 네 곳이 값을 내린 건 십삼 년 만이었어요.",
+     "vi": "Bốn hãng mì lớn cùng giảm giá, lần đầu sau 13 năm.",
+     "facts": [
+      "f13"
+     ]
+    },
+    {
+     "id": "s02-09",
+     "text": "동네 가게 신라면 한 봉지는 950원이 됐습니다.",
+     "tts": "동네 가게 신라면 한 봉지는 구백오십 원이 됐습니다.",
+     "vi": "Gói Shin ở tiệm đầu ngõ thành 950 won.",
+     "facts": [
+      "f12"
+     ]
+    },
+    {
+     "id": "s02-10",
+     "text": "그 값은 오래가지 못했습니다.",
+     "vi": "Mức giá đó không giữ được lâu.",
+     "facts": []
+    },
+    {
+     "id": "s02-11",
+     "text": "작년 봄, 신라면은 다시 1,000원이 됐어요.",
+     "tts": "작년 봄, 신라면은 다시 천 원이 됐어요.",
+     "vi": "Mùa xuân năm ngoái, Shin Ramyun lại thành 1.000 won.",
+     "facts": [
+      "f05",
+      "f15"
+     ]
+    },
+    {
+     "id": "s02-12",
+     "text": "내리기 전 값으로 그대로 돌아간 겁니다.",
+     "vi": "Tức là quay về đúng giá trước khi giảm.",
+     "facts": [
+      "f16"
+     ]
+    },
+    {
+     "id": "s02-13",
+     "text": "그리고 올해 초, 밀가루 회사들이 밀가루값을 내렸습니다.",
+     "vi": "Rồi đầu năm nay, các hãng xay bột hạ giá bột mì.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s02-14",
+     "text": "라면 회사들도, 정부가 나섰던 그 여름 뒤로 처음 값을 내렸고요.",
+     "vi": "Các hãng mì cũng lần đầu giảm giá kể từ mùa hè chính phủ ra mặt năm ấy.",
+     "facts": [
+      "f17"
+     ]
+    },
+    {
+     "id": "s02-15",
+     "text": "그런데 그 목록에 신라면은 없었습니다.",
+     "vi": "Nhưng trong danh sách đó không có Shin Ramyun.",
+     "facts": [
+      "f04"
+     ]
+    },
+    {
+     "id": "s02-16",
+     "text": "오뚜기 진라면과 참깨라면도,",
+     "vi": "Jin Ramen và Chamkkae Ramen của Ottogi cũng vậy,",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s02-17",
+     "text": "삼양 불닭볶음면도 빠졌어요.",
+     "vi": "Buldak của Samyang cũng bị chừa ra.",
+     "facts": [
+      "f20"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "character",
+   "chapter": "한병철 할아버지의 양은 냄비",
+   "lines": [
+    {
+     "id": "s03-01",
+     "text": "이쯤에서 한 분을 모셔 보겠습니다.",
+     "vi": "Đến đây xin giới thiệu một người.",
+     "facts": []
+    },
+    {
+     "id": "s03-02",
+     "text": "인천에 사는 예순여덟 살 한병철 할아버지예요.",
+     "vi": "Ông Han Byeong-cheol, 68 tuổi, sống ở Incheon.",
+     "facts": []
+    },
+    {
+     "id": "s03-03",
+     "text": "여러 사례를 모아 만든 가상의 인물입니다.",
+     "vi": "Đây là nhân vật hư cấu ghép từ nhiều trường hợp.",
+     "facts": []
+    },
+    {
+     "id": "s03-04",
+     "text": "할아버지는 서른 해 넘게 시내버스를 몰았습니다.",
+     "vi": "Ông lái xe buýt nội thành hơn ba mươi năm.",
+     "facts": []
+    },
+    {
+     "id": "s03-05",
+     "text": "막차를 차고지에 넣고 나면 늘 자정이 넘었대요.",
+     "vi": "Đưa chuyến cuối vào bãi là lúc nào cũng quá nửa đêm.",
+     "facts": []
+    },
+    {
+     "id": "s03-06",
+     "text": "겨울이면 운전대를 잡던 손이 꽁꽁 얼어 있었고요.",
+     "vi": "Mùa đông, đôi tay cầm vô lăng lạnh cóng.",
+     "facts": []
+    },
+    {
+     "id": "s03-07",
+     "text": "동료들과 석유 곤로에 찌그러진 양은 냄비를 올렸습니다.",
+     "vi": "Ông cùng đồng nghiệp đặt cái nồi nhôm móp méo lên bếp dầu.",
+     "facts": []
+    },
+    {
+     "id": "s03-08",
+     "text": "물이 끓으면 봉지를 북 뜯어 면을 넣고,",
+     "vi": "Nước sôi thì xé roạt gói mì thả vào,",
+     "facts": []
+    },
+    {
+     "id": "s03-09",
+     "text": "스프를 털어 넣는 순간, 매콤한 냄새가 차고지에 확 퍼졌답니다.",
+     "vi": "vừa rắc gói gia vị vào là mùi cay lan khắp bãi xe.",
+     "facts": []
+    },
+    {
+     "id": "s03-10",
+     "text": "그릇이 없으니 냄비 뚜껑에 덜어 먹었고요.",
+     "vi": "Không có bát nên gắp ra nắp nồi mà ăn.",
+     "facts": []
+    },
+    {
+     "id": "s03-11",
+     "text": "김 서린 안경을 닦을 새도 없이 후루룩 들이켰대요.",
+     "vi": "Kính mờ hơi nước mà chẳng kịp lau, cứ thế húp sụp soạp.",
+     "facts": []
+    },
+    {
+     "id": "s03-12",
+     "text": "\"그 국물 한 모금이면 하루 피로가 다 녹았지.\"",
+     "vi": "\"Một ngụm nước dùng ấy là bao mệt mỏi tan hết.\"",
+     "facts": []
+    },
+    {
+     "id": "s03-13",
+     "text": "할아버지 입버릇이에요.",
+     "vi": "Đó là câu cửa miệng của ông.",
+     "facts": []
+    },
+    {
+     "id": "s03-14",
+     "text": "은퇴한 지금도 라면은 할아버지의 밤참이에요.",
+     "vi": "Nghỉ hưu rồi, mì gói vẫn là bữa khuya của ông.",
+     "facts": []
+    },
+    {
+     "id": "s03-15",
+     "text": "냄비도 그 시절처럼 노란 양은 냄비 그대로입니다.",
+     "vi": "Cái nồi vẫn là nồi nhôm vàng như thời ấy.",
+     "facts": []
+    },
+    {
+     "id": "s03-16",
+     "text": "막차 시간이면 괜히 속이 출출해진대요.",
+     "vi": "Cứ đến giờ chuyến xe cuối là ông lại thấy đói bụng.",
+     "facts": []
+    },
+    {
+     "id": "s03-17",
+     "text": "그럴 땐 슬리퍼를 끌고 아파트 아래 편의점에서 빨간 봉지 하나를 집어 오죠.",
+     "vi": "Những lúc ấy ông lê dép xuống cửa hàng tiện lợi dưới chung cư, cầm về một gói đỏ.",
+     "facts": []
+    },
+    {
+     "id": "s03-18",
+     "text": "올봄 그 뉴스를 듣고, 할아버지는 다음 날 편의점에 갔습니다.",
+     "vi": "Mùa xuân này nghe bản tin đó, hôm sau ông ra cửa hàng tiện lợi.",
+     "facts": []
+    },
+    {
+     "id": "s03-19",
+     "text": "신라면 값은 그대로였고, 봉지를 든 채 한참 서 있었답니다.",
+     "vi": "Giá Shin Ramyun vẫn y nguyên, ông cầm gói mì đứng lặng hồi lâu.",
+     "facts": []
+    },
+    {
+     "id": "s03-20",
+     "text": "계산대 앞에서 지갑을 열며 혼잣말을 했대요.",
+     "vi": "Đứng trước quầy thu ngân, mở ví, ông lẩm bẩm.",
+     "facts": []
+    },
+    {
+     "id": "s03-21",
+     "text": "\"오를 땐 금방 오르더니, 내릴 땐 왜 내 것만 빼놔?\"",
+     "vi": "\"Lúc tăng thì tăng ngay, lúc giảm sao lại chừa đúng gói của tôi ra?\"",
+     "facts": []
+    },
+    {
+     "id": "s03-22",
+     "text": "이번 겨울방학엔 손주 둘이 일주일 자고 간대요.",
+     "vi": "Kỳ nghỉ đông này hai đứa cháu sẽ về ngủ lại một tuần.",
+     "facts": []
+    },
+    {
+     "id": "s03-23",
+     "text": "손주들은 할아버지가 끓여 주는 라면을 제일 좋아합니다.",
+     "vi": "Bọn trẻ thích nhất là mì ông nấu.",
+     "facts": []
+    },
+    {
+     "id": "s03-24",
+     "text": "계란 하나 톡 깨 넣고, 파 송송 썰어 올린 할아버지표 라면이요.",
+     "vi": "Mì kiểu ông: đập một quả trứng, rắc hành thái nhỏ.",
+     "facts": []
+    },
+    {
+     "id": "s03-25",
+     "text": "라면을 넉넉히 사 둬야 하는데, 어디서 무얼 사야 할까요?",
+     "vi": "Phải mua mì cho đủ, nhưng mua ở đâu, mua loại nào?",
+     "facts": []
+    },
+    {
+     "id": "s03-26",
+     "text": "할아버지가 어떤 선택을 했는지는, 끝에서 말씀드릴게요.",
+     "vi": "Ông chọn thế nào, cuối video tôi sẽ kể.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "kind": "term",
+   "chapter": "천 원을 다섯 조각으로",
+   "lines": [
+    {
+     "id": "s04-01",
+     "text": "여기서 신라면 한 봉지, 1,000원을 조각내 보겠습니다.",
+     "tts": "여기서 신라면 한 봉지, 천 원을 조각내 보겠습니다.",
+     "vi": "Giờ ta thử cắt gói Shin 1.000 won ra thành từng mảnh.",
+     "facts": [
+      "f05"
+     ]
+    },
+    {
+     "id": "s04-02",
+     "text": "천 원짜리 지폐 한 장을 가위로 잘라 나눈다고 생각해 보세요.",
+     "vi": "Hãy tưởng tượng lấy kéo cắt tờ nghìn won ra chia phần.",
+     "facts": []
+    },
+    {
+     "id": "s04-03",
+     "text": "업계 추산으로 라면 원가는 크게 다섯 조각입니다.",
+     "vi": "Theo ước tính của ngành, giá vốn mì gồm năm mảnh lớn.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s04-04",
+     "text": "밀가루 한 조각, 면을 튀기는 기름 한 조각,",
+     "vi": "Một mảnh bột mì, một mảnh dầu chiên mì,",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s04-05",
+     "text": "봉지와 상자 같은 포장 한 조각,",
+     "vi": "một mảnh bao bì như túi và thùng,",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s04-06",
+     "text": "광고하고 실어 나르고 행사하는 데 드는 돈 한 조각,",
+     "vi": "một mảnh cho quảng cáo, vận chuyển, khuyến mãi,",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s04-07",
+     "text": "그리고 스프 같은 나머지 재료가 작은 조각 하나예요.",
+     "vi": "và một mảnh nhỏ là các nguyên liệu khác như gói gia vị.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s04-08",
+     "text": "밀가루는 이 가운데 많아야 다섯에 하나입니다.",
+     "vi": "Bột mì nhiều nhất là một phần năm trong số đó.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s04-09",
+     "text": "천 원짜리 봉지라면, 넉넉히 쳐도 200원쯤이죠.",
+     "vi": "Với gói mì 1.000 won, tính rộng tay thì khoảng 200 won.",
+     "facts": [
+      "f80"
+     ],
+     "tts": "천 원짜리 봉지라면, 넉넉히 쳐도 이백 원쯤이죠."
+    },
+    {
+     "id": "s04-10",
+     "text": "백 원짜리 동전 두 개, 손바닥에 올려 보면 딱 그만큼이에요.",
+     "vi": "Hai đồng xu trăm won, đặt lên lòng bàn tay là đúng bằng chừng đó.",
+     "facts": [
+      "f80"
+     ]
+    },
+    {
+     "id": "s04-11",
+     "text": "오늘은 이걸 '밀가루 한 조각'이라고 부르겠습니다.",
+     "vi": "Hôm nay ta gọi nó là 'một mảnh bột mì'.",
+     "facts": []
+    },
+    {
+     "id": "s04-12",
+     "text": "밀가루값이 아무리 내려도, 줄어드는 건 이 한 조각뿐이라는 뜻이에요.",
+     "vi": "Nghĩa là bột mì giảm bao nhiêu thì cũng chỉ mảnh này nhỏ lại.",
+     "facts": []
+    },
+    {
+     "id": "s04-13",
+     "text": "나머지 네 조각은 밀가루와 상관없이 제 갈 길을 갑니다.",
+     "vi": "Bốn mảnh còn lại đi đường riêng, chẳng liên quan bột mì.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s04-14",
+     "text": "봉지 비닐값도, 실어 나르는 트럭 기름값도 밀가루와는 따로 움직이죠.",
+     "vi": "Tiền túi nhựa, tiền xăng xe tải chở hàng đều đi riêng với bột mì.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s04-15",
+     "text": "할아버지가 뉴스를 듣고 떠올린 건 봉지 전체였을 거예요.",
+     "vi": "Khi nghe tin, ông chắc đã nghĩ đến cả gói mì.",
+     "facts": []
+    },
+    {
+     "id": "s04-16",
+     "text": "그런데 값이 내린 건, 그 안의 밀가루 한 조각뿐이었고요.",
+     "vi": "Nhưng thứ giảm giá chỉ là mẩu bột mì bên trong thôi.",
+     "facts": []
+    },
+    {
+     "id": "s04-17",
+     "text": "그럼 이 한 조각은 올해 얼마나 줄었을까요?",
+     "vi": "Vậy năm nay mảnh này nhỏ đi bao nhiêu?",
+     "facts": []
+    },
+    {
+     "id": "s04-18",
+     "text": "그리고 회사들은 왜 하필 신라면을 뺐을까요?",
+     "vi": "Và vì sao các hãng lại chừa ra đúng Shin?",
+     "facts": []
+    },
+    {
+     "id": "s04-19",
+     "text": "세 가지 이유를 차례로 보시죠.",
+     "vi": "Ta xem lần lượt ba lý do.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "kind": "point",
+   "chapter": "첫째, 밀가루 한 조각",
+   "lines": [
+    {
+     "id": "s05-01",
+     "text": "첫째, 밀가루값이 내려도 봉지에 닿는 건 몇 원뿐입니다.",
+     "vi": "Thứ nhất, bột mì giảm thì phần chạm tới gói mì chỉ vài won.",
+     "facts": []
+    },
+    {
+     "id": "s05-02",
+     "text": "올해 초 밀가루 회사들은 공장에서 내보내는 값을 내렸습니다.",
+     "vi": "Đầu năm nay các hãng xay bột hạ giá xuất xưởng.",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s05-03",
+     "text": "밀가루값이 가장 많이 내린 곳 기준으로 셈하면,",
+     "vi": "Tính theo hãng giảm giá bột mì nhiều nhất,",
+     "facts": [
+      "f01"
+     ]
+    },
+    {
+     "id": "s05-04",
+     "text": "아까 그 200원 조각에서 줄어드는 돈은요,",
+     "vi": "số tiền giảm đi từ mẩu 200 won lúc nãy là,",
+     "facts": [
+      "f80"
+     ],
+     "tts": "아까 그 이백 원 조각에서 줄어드는 돈은요,"
+    },
+    {
+     "id": "s05-05",
+     "text": "많아야 16원 남짓입니다.",
+     "tts": "많아야 십육 원 남짓입니다.",
+     "vi": "thì nhiều nhất cũng chỉ hơn 16 won.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s05-06",
+     "text": "십 원짜리 동전 두 개도 안 되는 돈이에요.",
+     "vi": "Chưa bằng hai đồng xu mười won.",
+     "facts": []
+    },
+    {
+     "id": "s05-07",
+     "text": "그것도 천 원을 통째로 원가로 친, 아주 넉넉한 셈이고요.",
+     "vi": "Mà đó là phép tính rất rộng tay, coi cả nghìn won là giá vốn.",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s05-08",
+     "text": "그날 밤, 할아버지도 신라면 봉지를 뒤집어 봤습니다.",
+     "vi": "Đêm đó, ông cũng lật mặt sau gói Shin ra xem.",
+     "facts": []
+    },
+    {
+     "id": "s05-09",
+     "text": "깨알 같은 원재료 칸에 밀가루 말고도 팜유, 전분이 줄줄이 적혀 있었죠.",
+     "vi": "Ô thành phần chữ li ti, ngoài bột mì còn ghi dầu cọ, tinh bột...",
+     "facts": []
+    },
+    {
+     "id": "s05-10",
+     "text": "할아버지는 돋보기를 꺼내 한 줄 한 줄 짚어 읽었대요.",
+     "vi": "Ông lấy kính lúp ra dò từng dòng.",
+     "facts": []
+    },
+    {
+     "id": "s05-11",
+     "text": "\"밀가루가 다가 아니었구먼.\"",
+     "vi": "\"Hóa ra bột mì không phải là tất cả.\"",
+     "facts": []
+    },
+    {
+     "id": "s05-12",
+     "text": "라면 면은 팜유에 튀기는데, 이 기름 조각은 밀가루와 거꾸로 갔습니다.",
+     "vi": "Sợi mì được chiên bằng dầu cọ, và mảnh dầu này lại đi ngược với bột mì.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s05-13",
+     "text": "농심이 사들인 팜유값은 2023년부터 작년 가을 무렵까지,",
+     "tts": "농심이 사들인 팜유값은 이천이십삼 년부터 작년 가을 무렵까지,",
+     "vi": "Giá dầu cọ Nongshim mua vào, từ 2023 đến khoảng mùa thu năm ngoái,",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s05-14",
+     "text": "다섯에 하나 남짓 더 비싸졌어요.",
+     "vi": "đã đắt thêm hơn một phần năm.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s05-15",
+     "text": "정부는 팜유 같은 기름값이 한창때보다는 많이 내렸다고 봅니다.",
+     "vi": "Chính phủ cho rằng giá dầu như dầu cọ đã giảm nhiều so với thời đỉnh.",
+     "facts": [
+      "f39"
+     ]
+    },
+    {
+     "id": "s05-16",
+     "text": "다만 농심이 실제로 사 온 값은 해마다 올랐어요.",
+     "vi": "Nhưng giá Nongshim thực mua vào thì năm nào cũng tăng.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s05-17",
+     "text": "게다가 밀도 기름도 바다 건너에서 달러로 사 옵니다.",
+     "vi": "Thêm nữa, cả lúa mì lẫn dầu đều mua từ nước ngoài bằng đô la.",
+     "facts": [
+      "f31",
+      "f38"
+     ]
+    },
+    {
+     "id": "s05-18",
+     "text": "올봄엔 1달러가 1,500원을 넘었습니다.",
+     "vi": "Mùa xuân này 1 đô la đã vượt 1.500 won.",
+     "facts": [
+      "f33"
+     ],
+     "tts": "올봄엔 일 달러가 천오백 원을 넘었습니다."
+    },
+    {
+     "id": "s05-19",
+     "text": "금융위기 뒤로 처음이었죠.",
+     "vi": "Lần đầu kể từ khủng hoảng tài chính.",
+     "facts": [
+      "f33"
+     ]
+    },
+    {
+     "id": "s05-20",
+     "text": "밀가루 한 조각이 가벼워진 사이, 기름 조각은 오히려 무거워진 겁니다.",
+     "vi": "Trong lúc mảnh bột mì nhẹ đi thì mảnh dầu lại nặng thêm.",
+     "facts": [
+      "f31"
+     ]
+    },
+    {
+     "id": "s05-21",
+     "text": "내린 밀가루값이 봉지에 닿기까지는 시간도 걸립니다.",
+     "vi": "Giá bột mì giảm cũng cần thời gian mới chạm tới gói mì.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s05-22",
+     "text": "식품 회사들은 밀가루를 미리 정한 값에 사 두기 때문이에요.",
+     "vi": "Vì các công ty thực phẩm mua bột mì theo giá đã chốt trước.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s05-23",
+     "text": "원료값이 움직여도 수입값에 닿는 건 두세 달 뒤라고 하고요.",
+     "vi": "Nghe nói giá nguyên liệu biến động thì hai ba tháng sau mới chạm tới giá nhập.",
+     "facts": [
+      "f64"
+     ]
+    },
+    {
+     "id": "s05-24",
+     "text": "할아버지는 봉지를 내려놓으며 고개를 갸웃했습니다.",
+     "vi": "Ông đặt gói mì xuống, nghiêng đầu thắc mắc.",
+     "facts": []
+    },
+    {
+     "id": "s05-25",
+     "text": "\"그래도 뉴스에선 라면값 내렸다던데?\"",
+     "vi": "\"Thế mà tin tức bảo mì giảm giá rồi?\"",
+     "facts": []
+    },
+    {
+     "id": "s05-26",
+     "text": "맞습니다. 몇몇 라면은 정말 내렸어요. 그 목록에 수수께끼가 있습니다.",
+     "vi": "Đúng vậy, vài loại mì thật sự đã giảm. Bí ẩn nằm trong danh sách đó.",
+     "facts": [
+      "f18"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "point",
+   "chapter": "둘째, 안 건드린 간판 라면",
+   "lines": [
+    {
+     "id": "s06-01",
+     "text": "둘째, 회사들은 가장 잘 팔리는 간판 라면은 건드리지 않았습니다.",
+     "vi": "Thứ hai, các hãng không động vào những gói mì 'bảng hiệu' bán chạy nhất.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s06-02",
+     "text": "농심에서 많이 팔리는 라면 다섯 가지를 꼽아 보면,",
+     "vi": "Kể năm loại mì bán chạy nhất của Nongshim,",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s06-03",
+     "text": "신라면, 짜파게티, 육개장사발면, 너구리, 안성탕면입니다.",
+     "vi": "là Shin, Chapagetti, Yukgaejang Sabalmyeon, Neoguri, Ansungtangmyun.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s06-04",
+     "text": "이 가운데 값을 내린 건 가장 싼 안성탕면 하나였어요.",
+     "vi": "Trong đó chỉ Ansungtangmyun, loại rẻ nhất, được giảm.",
+     "facts": [
+      "f22"
+     ]
+    },
+    {
+     "id": "s06-05",
+     "text": "오뚜기는 진라면과 참깨라면을 뺐고,",
+     "vi": "Ottogi chừa Jin Ramen và Chamkkae Ramen,",
+     "facts": [
+      "f21"
+     ]
+    },
+    {
+     "id": "s06-06",
+     "text": "삼양은 삼양라면은 내리고, 불닭볶음면은 뺐습니다.",
+     "vi": "Samyang giảm Samyang Ramen nhưng chừa Buldak.",
+     "facts": [
+      "f20"
+     ]
+    },
+    {
+     "id": "s06-07",
+     "text": "가장 많이 찾는 라면이 빠졌으니 내린 게 안 느껴진다는 지적도 나왔죠.",
+     "vi": "Đã có ý kiến rằng vì thiếu đúng loại người ta mua nhiều nhất nên chẳng cảm thấy giảm.",
+     "facts": [
+      "f78"
+     ]
+    },
+    {
+     "id": "s06-08",
+     "text": "왜 하필 간판 라면만 뺐을까요?",
+     "vi": "Sao lại chừa ra đúng các gói 'bảng hiệu'?",
+     "facts": []
+    },
+    {
+     "id": "s06-09",
+     "text": "한 증권사 연구원은 신라면이 농심 국내 라면 매출의 열에 넷쯤이라고 봅니다.",
+     "vi": "Một chuyên viên công ty chứng khoán ước Shin Ramyun chiếm khoảng 4/10 doanh thu mì trong nước của Nongshim.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s06-10",
+     "text": "간판 라면값은 곧 회사 살림이라는 얘기예요.",
+     "vi": "Nghĩa là giá gói 'bảng hiệu' chính là kế sinh nhai của công ty.",
+     "facts": [
+      "f42"
+     ]
+    },
+    {
+     "id": "s06-11",
+     "text": "그럼 값을 내렸던 그때, 회사 주머니 사정은 어땠을까요?",
+     "vi": "Vậy hồi giảm giá ấy, túi tiền của công ty ra sao?",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s06-12",
+     "text": "과자, 해외 장사까지 다 합쳐, 농심이 천 원어치 팔아서 남긴 돈은요,",
+     "vi": "Gộp cả bánh kẹo lẫn kinh doanh ở nước ngoài, Nongshim bán 1.000 won hàng thì giữ lại được,",
+     "facts": [
+      "f81"
+     ]
+    },
+    {
+     "id": "s06-13",
+     "text": "값을 내린 그해엔 62원쯤이었는데,",
+     "tts": "값을 내린 그해엔 육십이 원쯤이었는데,",
+     "vi": "năm giảm giá là khoảng 62 won,",
+     "facts": [
+      "f81"
+     ]
+    },
+    {
+     "id": "s06-14",
+     "text": "이듬해엔 47원쯤으로 줄었습니다.",
+     "tts": "이듬해엔 사십칠 원쯤으로 줄었습니다.",
+     "vi": "năm sau giảm còn khoảng 47 won.",
+     "facts": [
+      "f82"
+     ]
+    },
+    {
+     "id": "s06-15",
+     "text": "작년에 값을 다시 올린 뒤엔, 이번엔 한국 쪽 회사만 봐도 남긴 돈이 크게 늘었고요.",
+     "vi": "Sau khi tăng giá lại năm ngoái, lần này chỉ riêng pháp nhân ở Hàn Quốc thôi, tiền lãi đã tăng mạnh.",
+     "facts": [
+      "f41"
+     ]
+    },
+    {
+     "id": "s06-16",
+     "text": "할아버지도 편의점 진열대를 다시 찬찬히 봤습니다.",
+     "vi": "Ông cũng nhìn lại kệ hàng thật kỹ.",
+     "facts": []
+    },
+    {
+     "id": "s06-17",
+     "text": "옆 칸 안성탕면은 정말 값이 내려 있었대요.",
+     "vi": "Ngăn bên cạnh, Ansungtangmyun đúng là đã giảm giá.",
+     "facts": [
+      "f19"
+     ]
+    },
+    {
+     "id": "s06-18",
+     "text": "\"내가 사는 건 쏙 빠졌네.\" 할아버지는 허허 웃고 말았습니다.",
+     "vi": "\"Đúng cái tôi mua thì bị chừa ra.\" Ông chỉ cười khà.",
+     "facts": []
+    },
+    {
+     "id": "s06-19",
+     "text": "그러고는 결국 늘 먹던 신라면을 집었죠. 입맛은 쉽게 안 바뀌니까요.",
+     "vi": "Rồi rốt cuộc ông vẫn cầm gói Shin quen thuộc. Khẩu vị đâu dễ đổi.",
+     "facts": []
+    },
+    {
+     "id": "s06-20",
+     "text": "회사들 말도 들어 봐야겠죠.",
+     "vi": "Cũng phải nghe các hãng nói gì.",
+     "facts": []
+    },
+    {
+     "id": "s06-21",
+     "text": "삼양은 불닭볶음면을 열에 여덟 넘게 해외에 판다고 합니다.",
+     "vi": "Samyang nói hơn tám phần mười Buldak được bán ra nước ngoài.",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s06-22",
+     "text": "국내 값을 내리면 해외에서도 내려 달라고 할까 봐 난감하다는 설명이에요.",
+     "vi": "Họ giải thích: giảm giá trong nước thì sợ nước ngoài cũng đòi giảm.",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s06-23",
+     "text": "농심은 봉지라면값을 묶어 둔 대신 할인·증정 행사를 늘리겠다고 했습니다.",
+     "vi": "Nongshim nói giữ giá mì gói và thay vào đó tăng khuyến mãi, tặng kèm.",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s06-24",
+     "text": "값을 내려도 더 사 먹진 않는 물건이라, 손댈 이유가 적다는 분석도 있어요.",
+     "vi": "Cũng có phân tích rằng mì gói giảm giá thì người ta cũng không ăn nhiều hơn, nên hãng ít lý do động vào.",
+     "facts": [
+      "f44"
+     ]
+    },
+    {
+     "id": "s06-25",
+     "text": "그럼 값을 안 내린 라면, 정말 비싸기만 한 걸까요?",
+     "vi": "Vậy những gói mì không giảm giá có thật chỉ là đắt không?",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "twist",
+   "chapter": "라면은 덜 오른 편?",
+   "lines": [
+    {
+     "id": "s07-01",
+     "text": "그런데 고개를 갸웃하게 만드는 숫자가 하나 있습니다.",
+     "vi": "Thế nhưng có một con số khiến ta phải nghiêng đầu suy nghĩ.",
+     "facts": []
+    },
+    {
+     "id": "s07-02",
+     "text": "대통령이 취임 직후 이렇게 물은 적이 있죠.",
+     "vi": "Tổng thống ngay sau khi nhậm chức từng hỏi thế này.",
+     "facts": [
+      "f51"
+     ]
+    },
+    {
+     "id": "s07-03",
+     "text": "\"라면 한 개에 2,000원 한다는데 진짜냐.\"",
+     "tts": "\"라면 한 개에 이천 원 한다는데 진짜냐.\"",
+     "vi": "\"Nghe nói một gói mì 2.000 won, có thật không?\"",
+     "facts": [
+      "f51"
+     ]
+    },
+    {
+     "id": "s07-04",
+     "text": "전국 가게의 다섯 개 묶음값을 평균 내서 한 봉지로 나눠 보면요,",
+     "vi": "Lấy giá lốc 5 gói trung bình ở các cửa hàng toàn quốc chia cho một gói thì,",
+     "facts": [
+      "f46"
+     ]
+    },
+    {
+     "id": "s07-05",
+     "text": "올해 초 신라면 한 봉지는 914원쯤, 낱개 가격표보다 싸죠.",
+     "vi": "Đầu năm nay một gói Shin Ramyun khoảng 914 won, rẻ hơn giá lẻ.",
+     "facts": [
+      "f46",
+      "f05"
+     ],
+     "tts": "올해 초 신라면 한 봉지는 구백십사 원쯤, 낱개 가격표보다 싸죠."
+    },
+    {
+     "id": "s07-06",
+     "text": "6년 동안 오른 폭을 견줘 보면 더 놀랍습니다.",
+     "tts": "육 년 동안 오른 폭을 견줘 보면 더 놀랍습니다.",
+     "vi": "So mức tăng trong 6 năm còn bất ngờ hơn.",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s07-07",
+     "text": "신라면은 넷에 하나 남짓 올랐는데,",
+     "vi": "Shin tăng hơn một phần tư,",
+     "facts": [
+      "f47"
+     ]
+    },
+    {
+     "id": "s07-08",
+     "text": "짜장면은 절반 가까이 올랐어요.",
+     "vi": "Mì tương đen thì tăng gần một nửa.",
+     "facts": [
+      "f48"
+     ]
+    },
+    {
+     "id": "s07-09",
+     "text": "짜장면 한 그릇 값을 떠올리면, 라면은 그나마 덜 오른 편이죠.",
+     "vi": "Nghĩ tới giá một bát jajangmyeon đã tăng thế nào, thì mì gói còn là tăng ít.",
+     "facts": [
+      "f47",
+      "f48"
+     ]
+    },
+    {
+     "id": "s07-10",
+     "text": "일본에선 올여름 신라면 봉지값이 올랐는데, 우리나라는 그대로였죠.",
+     "vi": "Ở Nhật hè này giá gói Shin Ramyun tăng, còn ở Hàn vẫn giữ nguyên.",
+     "facts": [
+      "f59",
+      "f06"
+     ]
+    },
+    {
+     "id": "s07-11",
+     "text": "손주가 전화로 이 얘기를 듣더니 그러더래요.",
+     "vi": "Đứa cháu nghe chuyện này qua điện thoại thì nói,",
+     "facts": []
+    },
+    {
+     "id": "s07-12",
+     "text": "\"할아버지, 그래도 우리나라가 싼 편이네요?\"",
+     "vi": "\"Ông ơi, vậy ra ở mình vẫn rẻ đấy chứ?\"",
+     "facts": []
+    },
+    {
+     "id": "s07-13",
+     "text": "할아버지는 수화기를 든 채 고개를 저었습니다.",
+     "vi": "Ông cầm ống nghe, lắc đầu.",
+     "facts": []
+    },
+    {
+     "id": "s07-14",
+     "text": "\"덜 오른 거지, 내린 건 아니잖아.\"",
+     "vi": "\"Là tăng ít thôi, chứ đâu phải giảm.\"",
+     "facts": []
+    },
+    {
+     "id": "s07-15",
+     "text": "맞는 말씀입니다.",
+     "vi": "Ông nói đúng.",
+     "facts": []
+    },
+    {
+     "id": "s07-16",
+     "text": "한번 오른 라면값은 왜 이렇게 잘 안 내려올까요?",
+     "vi": "Vì sao giá mì một khi đã lên lại khó xuống đến thế?",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "kind": "point",
+   "chapter": "셋째, 한번 오른 값",
+   "lines": [
+    {
+     "id": "s08-01",
+     "text": "셋째, 라면값은 한번 오르면 좀처럼 내려오지 않습니다.",
+     "vi": "Thứ ba, giá mì một khi đã lên thì khó mà xuống.",
+     "facts": []
+    },
+    {
+     "id": "s08-02",
+     "text": "업계의 한 사람은 솔직하게 말합니다.",
+     "vi": "Một người trong ngành nói thẳng thắn.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s08-03",
+     "text": "밀가루가 조금 내린 정도로는, 값 올릴 일은 막아도 내리긴 어렵다고요.",
+     "vi": "Bột mì giảm chút ít thì chặn được việc tăng giá, nhưng giảm giá thì khó.",
+     "facts": [
+      "f29"
+     ]
+    },
+    {
+     "id": "s08-04",
+     "text": "밀가루 한 조각이 작으니, 내린 몫도 작을 수밖에요.",
+     "vi": "Mảnh bột mì nhỏ thì phần giảm cũng chỉ nhỏ.",
+     "facts": [
+      "f25"
+     ]
+    },
+    {
+     "id": "s08-05",
+     "text": "값을 내렸던 기억도 회사엔 아픈 기억이었습니다.",
+     "vi": "Ký ức giảm giá cũng là ký ức đau với các hãng.",
+     "facts": [
+      "f40"
+     ]
+    },
+    {
+     "id": "s08-06",
+     "text": "그 여름 신라면이 내린 건 한 봉지에 50원이었죠.",
+     "tts": "그 여름 신라면이 내린 건 한 봉지에 오십 원이었죠.",
+     "vi": "Mùa hè ấy Shin giảm 50 won một gói.",
+     "facts": [
+      "f12",
+      "f28"
+     ]
+    },
+    {
+     "id": "s08-07",
+     "text": "매일 한 봉지씩 먹어도 한 달에 1,500원 아끼는 정도였어요.",
+     "tts": "매일 한 봉지씩 먹어도 한 달에 천오백 원 아끼는 정도였어요.",
+     "vi": "Ăn mỗi ngày một gói thì một tháng cũng chỉ tiết kiệm được 1.500 won.",
+     "facts": [
+      "f28"
+     ]
+    },
+    {
+     "id": "s08-08",
+     "text": "그때 기사 댓글은 '겨우 그거냐'는 반응이 대부분이었습니다.",
+     "vi": "Bình luận dưới các bài báo hồi đó phần lớn là 'chỉ có thế thôi à'.",
+     "facts": [
+      "f75"
+     ]
+    },
+    {
+     "id": "s08-09",
+     "text": "할아버지도 그 여름이 기억납니다.",
+     "vi": "Ông cũng nhớ mùa hè ấy.",
+     "facts": []
+    },
+    {
+     "id": "s08-10",
+     "text": "경로당에서 다 같이 그 뉴스를 봤거든요.",
+     "vi": "Vì hồi đó ông cùng mọi người xem tin ấy ở nhà văn hóa người cao tuổi.",
+     "facts": []
+    },
+    {
+     "id": "s08-11",
+     "text": "\"뉴스에선 내렸다고 난리였는데, 금방 도로 올랐지.\"",
+     "vi": "\"Tin tức rùm beng là giảm, rồi chẳng mấy chốc lại lên.\"",
+     "facts": []
+    },
+    {
+     "id": "s08-12",
+     "text": "정말 그랬습니다.",
+     "vi": "Đúng là như vậy.",
+     "facts": []
+    },
+    {
+     "id": "s08-13",
+     "text": "사는 쪽은 겨우 그거냐 하고, 파는 쪽은 남는 돈이 줄었습니다.",
+     "vi": "Người mua thì chê ít, người bán thì lãi giảm.",
+     "facts": [
+      "f75",
+      "f40"
+     ]
+    },
+    {
+     "id": "s08-14",
+     "text": "내리고 나서 양쪽 다 서운했던 셈이에요.",
+     "vi": "Giảm xong cả hai bên đều không vui.",
+     "facts": []
+    },
+    {
+     "id": "s08-15",
+     "text": "거꾸로, 오를 일은 줄지어 기다리고 있습니다.",
+     "vi": "Ngược lại, chuyện tăng giá thì đang xếp hàng chờ.",
+     "facts": []
+    },
+    {
+     "id": "s08-16",
+     "text": "올여름 지방선거가 끝나자,",
+     "vi": "Hè này bầu cử địa phương vừa xong,",
+     "facts": [
+      "f63"
+     ]
+    },
+    {
+     "id": "s08-17",
+     "text": "식품 회사들이 미뤄 둔 값 올리기를 본격적으로 한다는 보도가 나왔어요.",
+     "vi": "đã có tin các công ty thực phẩm bắt đầu tăng giá đã hoãn lại.",
+     "facts": [
+      "f63"
+     ]
+    },
+    {
+     "id": "s08-18",
+     "text": "농심도 8월부터 컵라면값을 올렸습니다.",
+     "tts": "농심도 팔월부터 컵라면값을 올렸습니다.",
+     "vi": "Nongshim cũng tăng giá mì ly từ tháng 8.",
+     "facts": [
+      "f09"
+     ]
+    },
+    {
+     "id": "s08-19",
+     "text": "육개장사발면은 동네 가게에서 1,200원이 됐고요.",
+     "tts": "육개장사발면은 동네 가게에서 천이백 원이 됐고요.",
+     "vi": "Yukgaejang Sabalmyeon ở tiệm đầu ngõ thành 1.200 won.",
+     "facts": [
+      "f08"
+     ]
+    },
+    {
+     "id": "s08-20",
+     "text": "컵라면을 집으면 봉지보다 백 원짜리 동전 두 개가 더 나가죠.",
+     "vi": "Cầm một ly mì là tốn hơn gói thêm hai đồng xu trăm won.",
+     "facts": [
+      "f68"
+     ]
+    },
+    {
+     "id": "s08-21",
+     "text": "봉지 신라면만은 이때도 그대로였습니다.",
+     "vi": "Chỉ riêng Shin gói lúc đó vẫn giữ nguyên.",
+     "facts": [
+      "f06"
+     ]
+    },
+    {
+     "id": "s08-22",
+     "text": "할아버지는 그 소식에 마음이 급해졌어요.",
+     "vi": "Nghe tin đó, ông thấy sốt ruột.",
+     "facts": []
+    },
+    {
+     "id": "s08-23",
+     "text": "\"봉지값도 오르기 전에 쟁여 둬야 하나?\"",
+     "vi": "\"Có nên tích trữ trước khi giá gói cũng lên không?\"",
+     "facts": []
+    },
+    {
+     "id": "s08-24",
+     "text": "그 마음, 충분히 이해합니다.",
+     "vi": "Tâm trạng đó hoàn toàn dễ hiểu.",
+     "facts": []
+    },
+    {
+     "id": "s08-25",
+     "text": "답은 조금 뒤에 드리고, 그 전에 여러분 말씀부터 짚어 볼게요.",
+     "vi": "Câu trả lời xin để lát nữa, trước đó ta xem qua những điều quý vị hay nói.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "kind": "fair",
+   "chapter": "공정하게 짚을 것들",
+   "lines": [
+    {
+     "id": "s09-01",
+     "text": "먼저, '밀가루 회사들 담합 탓 아니냐'는 말씀부터 짚어 보죠.",
+     "vi": "Trước hết, ý kiến 'chẳng phải tại các hãng bột mì thông đồng sao'.",
+     "facts": []
+    },
+    {
+     "id": "s09-02",
+     "text": "공정거래위원회, 값 담합을 살피는 나라 기관이 올봄 결론을 냈습니다.",
+     "vi": "Ủy ban Thương mại Công bằng, cơ quan nhà nước giám sát thông đồng giá, đã ra kết luận mùa xuân này.",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s09-03",
+     "text": "밀가루 회사 일곱 곳이 값과 물량을 짰다고 보고,",
+     "vi": "Họ xác định bảy hãng xay bột đã thông đồng về giá và sản lượng,",
+     "facts": [
+      "f52",
+      "f53"
+     ]
+    },
+    {
+     "id": "s09-04",
+     "text": "과징금 6,710억 원을 매겼어요.",
+     "tts": "과징금 육천칠백십억 원을 매겼어요.",
+     "vi": "và áp mức phạt 671 tỷ won.",
+     "facts": [
+      "f53"
+     ]
+    },
+    {
+     "id": "s09-05",
+     "text": "그 기간 공장에서 파는 밀가루값이 크게 오른 것도 사실입니다.",
+     "vi": "Trong thời gian đó giá bột mì bán từ nhà máy tăng mạnh cũng là sự thật.",
+     "facts": [
+      "f54"
+     ]
+    },
+    {
+     "id": "s09-06",
+     "text": "밀가루 회사들은 고개 숙여 사과하고, 다시는 없게 하겠다고 했어요.",
+     "vi": "Các hãng bột mì đã cúi đầu xin lỗi và hứa không để tái diễn.",
+     "facts": [
+      "f83",
+      "f84"
+     ]
+    },
+    {
+     "id": "s09-07",
+     "text": "검찰 고발도 돼 있어, 그쪽 결론은 따로 지켜봐야 해요.",
+     "vi": "Cũng đã có tố giác lên viện kiểm sát, kết luận bên đó còn phải chờ xem.",
+     "facts": [
+      "f85"
+     ]
+    },
+    {
+     "id": "s09-08",
+     "text": "다만 이건 라면 회사 얘기가 아닌, 밀가루 회사 얘기예요.",
+     "vi": "Có điều đây là chuyện các hãng bột mì, không phải hãng mì gói.",
+     "facts": [
+      "f52"
+     ]
+    },
+    {
+     "id": "s09-09",
+     "text": "그리고 밀가루는 라면 원가에서 한 조각뿐입니다.",
+     "vi": "Và bột mì chỉ là một mảnh trong giá vốn mì gói.",
+     "facts": [
+      "f24"
+     ]
+    },
+    {
+     "id": "s09-10",
+     "text": "다음은 '라면값 내린 건 쇼 아니냐'는 말씀입니다.",
+     "vi": "Tiếp theo là ý kiến 'giảm giá mì chỉ là màn kịch'.",
+     "facts": [
+      "f78"
+     ]
+    },
+    {
+     "id": "s09-11",
+     "text": "값을 내린 라면도 있지만, 많이 사는 라면이 빠져 쇼처럼 느껴진 거죠.",
+     "vi": "Có mì giảm giá thật, nhưng vì loại mua nhiều nhất bị loại ra nên cảm giác như màn kịch.",
+     "facts": [
+      "f18",
+      "f78"
+     ]
+    },
+    {
+     "id": "s09-12",
+     "text": "수출로 버는데 왜 안 내리나 하시는 분도 있죠.",
+     "vi": "Có người hỏi xuất khẩu kiếm được tiền sao không giảm giá.",
+     "facts": [
+      "f56"
+     ]
+    },
+    {
+     "id": "s09-13",
+     "text": "불닭은 해외에서 많이 팔려, 국내값만 섣불리 못 내린다는 게 회사 설명이었죠.",
+     "vi": "Buldak bán nhiều ở nước ngoài nên công ty giải thích là không thể vội hạ giá trong nước.",
+     "facts": [
+      "f45"
+     ]
+    },
+    {
+     "id": "s09-14",
+     "text": "분식집 라면은 왜 그대로냐는 말씀도 있죠.",
+     "vi": "Cũng có người hỏi sao mì ở quán ăn vặt vẫn giữ giá.",
+     "facts": [
+      "f69"
+     ]
+    },
+    {
+     "id": "s09-15",
+     "text": "분식집 한 그릇엔 봉지값 말고도 사람 손과 가겟세가 들어갑니다.",
+     "vi": "Một bát mì ở quán còn gồm tiền công và tiền thuê mặt bằng, không chỉ giá gói mì.",
+     "facts": [
+      "f69"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "worry",
+   "chapter": "남은 걱정",
+   "lines": [
+    {
+     "id": "s10-01",
+     "text": "그럼 앞으로는 어떨까요? 걱정이 남습니다.",
+     "vi": "Vậy sắp tới thì sao? Vẫn còn nỗi lo.",
+     "facts": []
+    },
+    {
+     "id": "s10-02",
+     "text": "올여름엔 1달러에 1,560원을 넘기도 했습니다.",
+     "vi": "Hè này có lúc 1 đô la vượt 1.560 won.",
+     "facts": [
+      "f34"
+     ],
+     "tts": "올여름엔 일 달러에 천오백육십 원을 넘기도 했습니다."
+    },
+    {
+     "id": "s10-03",
+     "text": "기름도 밀도 달러로 사 오니, 회사엔 그만큼 부담이죠.",
+     "vi": "Dầu và lúa mì đều mua bằng đô la nên công ty chịu gánh nặng tương ứng.",
+     "facts": [
+      "f31",
+      "f38"
+     ]
+    },
+    {
+     "id": "s10-04",
+     "text": "이달 초 물가 통계에선 가공식품값이 1년 만에 가장 많이 올랐고요.",
+     "tts": "이달 초 물가 통계에선 가공식품값이 일 년 만에 가장 많이 올랐고요.",
+     "vi": "Số liệu giá cả công bố đầu tháng này cho thấy thực phẩm chế biến tăng mạnh nhất trong 1 năm.",
+     "facts": [
+      "f50"
+     ]
+    },
+    {
+     "id": "s10-05",
+     "text": "컵라면은 이미 올랐고, 봉지라면이 버티고 있는 모양새입니다.",
+     "vi": "Mì ly đã tăng, mì gói đang cố trụ.",
+     "facts": [
+      "f06",
+      "f09"
+     ]
+    },
+    {
+     "id": "s10-06",
+     "text": "이게 왜 우리 일이냐면요,",
+     "vi": "Chuyện này liên quan đến mình là vì,",
+     "facts": []
+    },
+    {
+     "id": "s10-07",
+     "text": "재작년 기준, 우리나라 사람은 한 해에 라면을 79개쯤 먹었습니다.",
+     "vi": "Tính năm kia, mỗi người Hàn ăn khoảng 79 gói mì một năm.",
+     "facts": [
+      "f60"
+     ],
+     "tts": "재작년 기준, 우리나라 사람은 한 해에 라면을 일흔아홉 개쯤 먹었습니다."
+    },
+    {
+     "id": "s10-08",
+     "text": "닷새에 한 번꼴이죠.",
+     "vi": "Cứ năm ngày một lần.",
+     "facts": [
+      "f60"
+     ]
+    },
+    {
+     "id": "s10-09",
+     "text": "한 봉지에 몇십 원이라도, 그만큼 자주 내는 돈이에요.",
+     "vi": "Mỗi gói dù chỉ vài chục won, đó là khoản tiền ta trả thường xuyên như thế.",
+     "facts": []
+    },
+    {
+     "id": "s10-10",
+     "text": "라면값은 우리가 정할 수 없죠.",
+     "vi": "Giá mì mình không quyết được.",
+     "facts": []
+    },
+    {
+     "id": "s10-11",
+     "text": "하지만 우리 부엌에서 할 수 있는 일은 있습니다.",
+     "vi": "Nhưng trong bếp nhà mình vẫn có việc làm được.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "tips",
+   "chapter": "이번 주 해 볼 세 가지",
+   "lines": [
+    {
+     "id": "s11-01",
+     "text": "이번 주에 해 보실 만한 일, 세 가지입니다.",
+     "vi": "Ba việc quý vị có thể làm ngay tuần này.",
+     "facts": []
+    },
+    {
+     "id": "s11-02",
+     "text": "하나, 묶음으로 사고, 한 봉지 값을 나눠 보세요.",
+     "vi": "Một, mua theo lốc rồi chia ra giá mỗi gói.",
+     "facts": []
+    },
+    {
+     "id": "s11-03",
+     "text": "영수증에 찍힌 묶음값을 봉지 수로 나누면 됩니다.",
+     "vi": "Lấy giá lốc trên hóa đơn chia cho số gói.",
+     "facts": []
+    },
+    {
+     "id": "s11-04",
+     "text": "동네 가게 낱개 값이 1,000원이고요,",
+     "vi": "Giá lẻ ở cửa hàng đầu ngõ là 1.000 won,",
+     "facts": [
+      "f05"
+     ],
+     "tts": "동네 가게 낱개 값이 천 원이고요,"
+    },
+    {
+     "id": "s11-05",
+     "text": "전국 묶음 평균이 914원쯤이니, 그보다 싸면 잘 사신 겁니다.",
+     "vi": "Trung bình giá lốc toàn quốc khoảng 914 won, rẻ hơn mức đó là mua khéo rồi.",
+     "facts": [
+      "f46"
+     ],
+     "tts": "전국 묶음 평균이 구백십사 원쯤이니, 그보다 싸면 잘 사신 겁니다."
+    },
+    {
+     "id": "s11-06",
+     "text": "같은 신라면도 어디서 사느냐에 따라 한 봉지에 몇십 원씩 차이가 납니다.",
+     "vi": "Cùng là Shin Ramyun, tùy mua ở đâu mà mỗi gói chênh vài chục won.",
+     "facts": [
+      "f67"
+     ]
+    },
+    {
+     "id": "s11-07",
+     "text": "둘, 값을 내린 라면을 한번 골라 보세요.",
+     "vi": "Hai, thử chọn các loại mì đã giảm giá.",
+     "facts": []
+    },
+    {
+     "id": "s11-08",
+     "text": "올봄 안성탕면, 삼양라면처럼 값이 내린 라면이 있습니다.",
+     "vi": "Mùa xuân này có những loại đã giảm giá như Ansungtangmyun, Samyang Ramen.",
+     "facts": [
+      "f19",
+      "f20"
+     ]
+    },
+    {
+     "id": "s11-09",
+     "text": "입에 맞는다면, 같은 돈으로 장바구니가 조금 더 넉넉해집니다.",
+     "vi": "Nếu hợp khẩu vị thì cùng số tiền, giỏ hàng sẽ rủng rỉnh hơn chút.",
+     "facts": []
+    },
+    {
+     "id": "s11-10",
+     "text": "셋, 할인과 덤 행사를 노리세요.",
+     "vi": "Ba, canh các đợt giảm giá và tặng kèm.",
+     "facts": []
+    },
+    {
+     "id": "s11-11",
+     "text": "농심은 봉지값을 묶는 대신 마트, 편의점 행사를 늘리겠다고 했죠.",
+     "vi": "Nongshim nói giữ giá gói và thay vào đó tăng khuyến mãi ở siêu thị, cửa hàng tiện lợi.",
+     "facts": [
+      "f65"
+     ]
+    },
+    {
+     "id": "s11-12",
+     "text": "전단지나 진열대에서 '하나 더' 행사 딱지를 챙겨 보세요.",
+     "vi": "Hãy để ý tờ rơi hoặc nhãn 'tặng thêm một' trên kệ.",
+     "facts": []
+    },
+    {
+     "id": "s11-13",
+     "text": "한국소비자원 '참가격'에서는 가게별 라면값도 견줘 볼 수 있어요.",
+     "vi": "Trên 'Chamgagyeok' của Cơ quan Người tiêu dùng Hàn Quốc có thể so giá mì từng cửa hàng.",
+     "facts": [
+      "f46"
+     ]
+    },
+    {
+     "id": "s11-14",
+     "text": "휴대전화가 낯서시면 자녀분께 한번 부탁해 보셔도 좋습니다.",
+     "vi": "Nếu chưa quen điện thoại thì nhờ con cháu xem giúp cũng được.",
+     "facts": []
+    },
+    {
+     "id": "s11-15",
+     "text": "쟁여 두실 땐, 유통기한 안에 드실 만큼만 행사 때 사 두시면 됩니다.",
+     "vi": "Khi tích trữ, chỉ cần mua lúc khuyến mãi vừa đủ lượng ăn được trong hạn sử dụng.",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "kind": "ending",
+   "chapter": "할아버지의 냄비 뚜껑",
+   "lines": [
+    {
+     "id": "s12-01",
+     "text": "다시 한병철 할아버지 이야기입니다.",
+     "vi": "Quay lại chuyện ông Han Byeong-cheol.",
+     "facts": []
+    },
+    {
+     "id": "s12-02",
+     "text": "손주들 오기 전 주말, 할아버지는 버스를 타고 마트에 갔습니다.",
+     "vi": "Cuối tuần trước khi các cháu về, ông đi xe buýt ra siêu thị.",
+     "facts": []
+    },
+    {
+     "id": "s12-03",
+     "text": "신라면 다섯 개 묶음을 사고, 영수증 값을 다섯으로 나눠 봤죠.",
+     "vi": "Mua một lốc năm gói Shin, rồi lấy giá trên hóa đơn chia cho năm.",
+     "facts": []
+    },
+    {
+     "id": "s12-04",
+     "text": "\"편의점 천 원보다 싸네.\" 몇십 원이지만, 괜히 기분이 좋았대요.",
+     "vi": "\"Rẻ hơn nghìn won ở cửa hàng tiện lợi.\" Chỉ vài chục won mà ông thấy vui.",
+     "facts": []
+    },
+    {
+     "id": "s12-05",
+     "text": "옆에 있던 안성탕면도 한 묶음 담았습니다.",
+     "vi": "Ông bỏ thêm một lốc Ansungtangmyun bên cạnh.",
+     "facts": []
+    },
+    {
+     "id": "s12-06",
+     "text": "한꺼번에 쟁이진 않았어요. 손주들 일주일 먹을 만큼만이요.",
+     "vi": "Ông không tích trữ một lúc thật nhiều. Chỉ đủ cho các cháu ăn một tuần.",
+     "facts": []
+    },
+    {
+     "id": "s12-07",
+     "text": "신라면은 손주들 몫, 안성탕면은 할아버지 밤참 몫이에요.",
+     "vi": "Shin là phần của các cháu, Ansungtangmyun là bữa khuya của ông.",
+     "facts": []
+    },
+    {
+     "id": "s12-08",
+     "text": "손주들이 온 첫날 밤, 노란 양은 냄비에 물이 보글보글 끓었습니다.",
+     "vi": "Đêm đầu các cháu về, nước trong nồi nhôm vàng sôi lục bục.",
+     "facts": []
+    },
+    {
+     "id": "s12-09",
+     "text": "매콤한 스프 냄새가 거실에 퍼지자, 손주 둘이 쪼르르 몰려들었죠.",
+     "vi": "Mùi gia vị cay lan khắp phòng khách, hai đứa cháu chạy ùa lại.",
+     "facts": []
+    },
+    {
+     "id": "s12-10",
+     "text": "할아버지는 면을 저으며 손주들에게 말했대요.",
+     "vi": "Vừa khuấy mì, ông vừa nói với các cháu.",
+     "facts": []
+    },
+    {
+     "id": "s12-11",
+     "text": "\"라면 천 원 중에 밀가루는 한 조각뿐이란다.\"",
+     "vi": "\"Trong nghìn won tiền mì, bột mì chỉ là một mảnh thôi.\"",
+     "facts": []
+    },
+    {
+     "id": "s12-12",
+     "text": "\"그래서 밀가루값이 내려도 라면값은 몇 원밖에 안 움직여.\"",
+     "vi": "\"Nên bột mì có giảm thì giá mì cũng chỉ nhúc nhích vài won.\"",
+     "facts": [
+      "f26"
+     ]
+    },
+    {
+     "id": "s12-13",
+     "text": "밀가루 한 조각, 이 말 하나면 라면값 뉴스가 덜 헷갈리실 겁니다.",
+     "vi": "Một mảnh bột mì, nhớ câu này thì tin giá mì sẽ bớt rối.",
+     "facts": []
+    },
+    {
+     "id": "s12-14",
+     "text": "라면값은 회사가 정해도, 어디서 무얼 살지는 우리가 정합니다.",
+     "vi": "Giá mì do công ty định, nhưng mua ở đâu, mua gì là do mình quyết.",
+     "facts": []
+    },
+    {
+     "id": "s12-15",
+     "text": "할아버지는 냄비 뚜껑에 라면을 덜어 손주에게 건넸습니다.",
+     "vi": "Ông gắp mì ra nắp nồi đưa cho cháu.",
+     "facts": []
+    },
+    {
+     "id": "s12-16",
+     "text": "\"차고지에서 먹던 그 맛이다. 후후 불어 먹어라.\"",
+     "vi": "\"Đúng vị hồi ở bãi xe đấy. Thổi phù phù mà ăn.\"",
+     "facts": []
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "kind": "cta",
+   "chapter": "여러분의 선택은",
+   "lines": [
+    {
+     "id": "s13-01",
+     "text": "마지막으로 여러분께 여쭤보겠습니다.",
+     "vi": "Cuối cùng xin hỏi quý vị.",
+     "facts": []
+    },
+    {
+     "id": "s13-02",
+     "text": "라면, 여러분은 어떻게 고르세요?",
+     "vi": "Mì gói, quý vị chọn thế nào?",
+     "facts": []
+    },
+    {
+     "id": "s13-03",
+     "text": "A, 몇십 원 더 줘도 늘 먹던 그 라면.",
+     "vi": "A, đắt hơn vài chục won vẫn ăn gói quen.",
+     "facts": []
+    },
+    {
+     "id": "s13-04",
+     "text": "B, 값을 내린 다른 라면으로 바꿔 본다.",
+     "vi": "B, thử đổi sang loại khác đã giảm giá.",
+     "facts": []
+    },
+    {
+     "id": "s13-05",
+     "text": "댓글로 A 또는 B를 남겨 주세요.",
+     "vi": "Hãy để lại A hoặc B ở phần bình luận.",
+     "facts": []
+    },
+    {
+     "id": "s13-06",
+     "text": "오늘 이야기가 도움이 되셨다면 구독과 좋아요 부탁드립니다.",
+     "vi": "Nếu thấy hữu ích, xin hãy đăng ký và bấm thích.",
+     "facts": []
+    },
+    {
+     "id": "s13-07",
+     "text": "오늘도 끝까지 함께해 주셔서 고맙습니다.",
+     "vi": "Cảm ơn quý vị đã theo dõi đến cuối.",
+     "facts": []
+    },
+    {
+     "id": "s13-08",
+     "text": "다음 이야기에서 또 뵙겠습니다.",
+     "vi": "Hẹn gặp lại ở câu chuyện sau.",
+     "facts": []
+    }
+   ]
+  }
+ ],
+ "ab_question": {
+  "q": "라면, 여러분은 어떻게 고르세요?",
+  "a": "몇십 원 더 줘도 늘 먹던 그 라면",
+  "b": "값을 내린 다른 라면으로 바꿔 본다"
+ }
+}

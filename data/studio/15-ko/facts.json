@@ -1,0 +1,1571 @@
+{
+ "paradox": {
+  "statement": "양파밭은 갈아엎을 만큼 도매값이 반토막 났는데, 마트 양파값은 다섯에 하나 꼴로만 내렸습니다",
+  "confirmed": true,
+  "evidence": [
+   "f01",
+   "f02",
+   "f03",
+   "f05",
+   "f06"
+  ],
+  "note": "Nghịch lý đứng vững với số cùng một nguồn, cùng thời điểm (농식품부 qua 뉴시스, 5월 상순 2026): giá sỉ 가락 hạng 상품 504원/kg (-50,6% so với năm trước), giá bán lẻ 1.887원/kg (-21,1%). Giá tại ruộng còn thấp hơn: 300~400원대 (서울경제/KAMIS), 무안 590원 (프레시안). Mẫu hình lặp lại vào tháng 2/2026 (sỉ -27,6%, lẻ -14,9%) và năm 2020 (산지 500원, lẻ 2.027원). CẢNH BÁO thời điểm: tháng 12/2026 giá đã đảo chiều - sỉ 1.306원 (cao hơn bình niên 16,5%), lẻ 2.469원 (+19,8% so với năm trước). Kịch bản nên dùng điều này làm 'TWIST': khoảng chênh sỉ-lẻ gần như là một số tiền cố định (~1.200-1.400원/kg) nên khi ruộng sập thì siêu thị chỉ giảm chút ít, còn khi kho cạn thì giá lẻ lên ngay. Thước đo: 'giá sỉ' = giá 가락 상품 (aT/KAMIS), 'giá lẻ' = giá bán lẻ 상품 1kg KAMIS, 'giá 산지' = giá nông dân nhận; KHÔNG trộn 산지 với 도매 trong cùng một phép chia."
+ },
+ "angle_note": "Kể quanh một túi (망) hành tây trong bếp: người 60+ thấy tin 'nông dân cày bỏ ruộng hành' nhưng ra siêu thị vẫn thấy không rẻ - họ nói đúng một nửa. Video giải thích ba lý do (chi phí lưu thông ~72% giá lẻ là khoản cố định theo kg; hành sớm không giữ được nên giá ruộng sập nhưng kho và siêu thị không sập theo; nhập khẩu và nhà hàng dùng hành bóc sẵn nhập), rồi cú lật tháng 12: kho cạn, giá lẻ lên lại +20%, năm sau diện tích trồng giảm 6,3%. Kết bằng mẹo mua và trữ hành cho đỡ tốn.",
+ "topic_fit": {
+  "scores": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "T4": 1,
+   "T5": 1,
+   "T6": 1,
+   "T7": 1
+  },
+  "angle": "Một vật: hành tây (một kg / một túi 망 ở siêu thị). Nghịch lý < 25 chữ: '밭은 갈아엎는데 마트 양파는 그대로'. Khung người mua tỉnh táo: 'bạn thấy siêu thị không rẻ là đúng' (số: sỉ -50,6% mà lẻ chỉ -21,1%) + cảnh báo bảo vệ tiền: tháng 12 giá đã lên lại, năm sau có thể đắt vì nông dân bỏ trồng; biết lúc nào mua (tháng 5-6 hành mới), mua loại gì (등급 외/못난이, giảm giá chính phủ tới 40%) và trữ ra sao.",
+  "verdict_quote": "마트는 안 싸던데요",
+  "why": "Không có điểm 0. Lưu ý T6: đối tượng mới (hành), nhưng kiểu nghịch lý 'giá gốc giảm mà giá lẻ đứng' trùng khuôn với video 9 (한우), 10 (라면), 14 (소주) - kịch bản nên dựa vào nét riêng của hành: ruộng bị cày bỏ, hành sớm không trữ được, cú đảo chiều tháng 12 và khoảng chênh cố định theo kg."
+ },
+ "facts": [
+  {
+   "id": "f01",
+   "claim": "5월 상순 양파 도매가격은 ㎏당 504원으로 전년 대비 50.6% 급락했다",
+   "claim_vi": "Đầu tháng 5/2026 giá sỉ hành tây 504 won/kg, giảm 50,6% so với năm trước.",
+   "value": "504",
+   "unit": "원/kg",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "배추·무·양파값 폭락 선제 대응…비축 확대·출하 정지 추진",
+    "url": "https://www.newsis.com/view/NISX20260512_0003625359",
+    "published": "2026-05-12",
+    "quote": "이에 따라 양파 도매가격은 5월 상순 기준 ㎏당 504원으로 전년 대비 50.6%, 평년 대비 47.3% 급락했다."
+   },
+   "confidence": "high",
+   "note": "Giá sỉ (도매) theo số liệu 농식품부; cùng bài với f02 nên so sánh được."
+  },
+  {
+   "id": "f02",
+   "claim": "같은 때 양파 소매가격은 ㎏당 1887원으로 전년 대비 21.1% 낮아지는 데 그쳤다",
+   "claim_vi": "Cùng lúc giá bán lẻ 1.887 won/kg, chỉ giảm 21,1% so với năm trước.",
+   "value": "1887",
+   "unit": "원/kg",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "배추·무·양파값 폭락 선제 대응…비축 확대·출하 정지 추진",
+    "url": "https://www.newsis.com/view/NISX20260512_0003625359",
+    "published": "2026-05-12",
+    "quote": "소매가격 역시 ㎏당 1887원으로 전년 대비 21.1%, 평년 대비 14.6% 낮았다."
+   },
+   "confidence": "high",
+   "note": "Giá bán lẻ (소매) 1kg hạng 상품. 'Chỉ giảm' là cách nói của video; nguồn viết '낮았다'."
+  },
+  {
+   "id": "f03",
+   "claim": "5월 상순 마트 양파값은 도매값의 약 3.7배였다",
+   "claim_vi": "Đầu tháng 5, giá lẻ gấp khoảng 3,7 lần giá sỉ.",
+   "value": "3.74",
+   "unit": "배",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "배추·무·양파값 폭락 선제 대응…비축 확대·출하 정지 추진",
+    "url": "https://www.newsis.com/view/NISX20260512_0003625359",
+    "published": "2026-05-12"
+   },
+   "derived": {
+    "from": [
+     "f01",
+     "f02"
+    ],
+    "calc": "1887/504"
+   },
+   "confidence": "high",
+   "note": "Lẻ/sỉ, cùng nguồn cùng kỳ."
+  },
+  {
+   "id": "f04",
+   "claim": "마트에서 낸 양파값 1,887원 중 도매시장 가격은 약 27%, 열에 셋이 안 된다",
+   "claim_vi": "Trong 1.887 won người mua trả, giá sỉ chỉ chiếm ~27%.",
+   "value": "26.71",
+   "unit": "%",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "배추·무·양파값 폭락 선제 대응…비축 확대·출하 정지 추진",
+    "url": "https://www.newsis.com/view/NISX20260512_0003625359",
+    "published": "2026-05-12"
+   },
+   "derived": {
+    "from": [
+     "f01",
+     "f02"
+    ],
+    "calc": "504/1887*100"
+   },
+   "confidence": "high",
+   "note": "Đây là tỷ lệ giá sỉ/giá lẻ, KHÔNG phải phần nông dân nhận (nông dân nhận còn ít hơn giá sỉ)."
+  },
+  {
+   "id": "f05",
+   "claim": "5월 산지 가격은 300~400원대까지 떨어졌지만 상품 양파 1㎏ 평균 소비자 가격은 1880원이었다",
+   "claim_vi": "Tháng 5 giá tại ruộng rơi xuống 300-400 won/kg, nhưng giá tiêu dùng trung bình vẫn 1.880 won/kg.",
+   "value": "1880",
+   "unit": "원/kg",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "서울경제",
+    "title": "마트 갔더니 '반값' 싸게 팔아 좋았는데…도매가 598원, 농가 결국 터졌다",
+    "url": "https://www.sedaily.com/article/20047647",
+    "published": "2026-05-24",
+    "quote": "이달 기준 상품 양파 1㎏ 평균 소비자 가격은 1880원으로 지난해 같은 기간보다 23.2% 내렸다. 도매가는 ㎏당 598원, 산지 가격은 300~400원대까지 떨어졌다."
+   },
+   "confidence": "high",
+   "note": "Nguồn KAMIS. 산지 = giá nông dân bán tại ruộng; một số vùng."
+  },
+  {
+   "id": "f06",
+   "claim": "무안 조생양파 산지 거래가격은 ㎏당 590원으로 최저생산비의 절반 수준이었다",
+   "claim_vi": "Giá hành sớm tại ruộng ở Muan ~590 won/kg, chỉ bằng một nửa chi phí sản xuất tối thiểu.",
+   "value": "590",
+   "unit": "원/kg",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "프레시안",
+    "title": "무안 양파값 폭락…\"캘수록 손해, 갈아엎어도 소용없다\"",
+    "url": "https://www.pressian.com/pages/articles/2026052021044393885",
+    "published": "2026-05-20",
+    "quote": "조생 양파 산지 거래가격은 ㎏당 590원 수준으로, 최저생산비의 절반 수준에 불과하다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f07",
+   "claim": "김천 양파 20kg 한 망 값은 2025년 2만원에서 2026년 조생종 8천원으로 폭락했다",
+   "claim_vi": "Một bao 20kg hành ở Gimcheon: năm 2025 là 20.000 won, năm 2026 (hành sớm) còn 8.000 won.",
+   "value": "8000",
+   "unit": "원/20kg",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "대구일보",
+    "title": "[현장에서] 김천 양파 산지폐기 농민들 '공정가격 보장' 절규",
+    "url": "https://www.idaegu.com/news/articleView.html?idxno=662242",
+    "published": "2026-05-15",
+    "quote": "2025년도 평균가격이 20kg 한망에 2만원이던 것과 달리 2026년도 조생종 가격은 20kg 한망당 8천원으로 폭락했다"
+   },
+   "confidence": "high",
+   "note": "Giá nông dân nhận (산지)."
+  },
+  {
+   "id": "f08",
+   "claim": "농민들은 양파 최저생산비 1kg 800원 보장을 요구하며 밭을 갈아엎었다",
+   "claim_vi": "Nông dân cày bỏ ruộng để đòi bảo đảm giá tối thiểu 800 won/kg (chi phí sản xuất).",
+   "value": "800",
+   "unit": "원/kg",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "경향신문",
+    "title": "\"인건비도 못 건져\" 갈아엎는 양파밭···수입산보다 싼 국산 양파",
+    "url": "https://www.khan.co.kr/article/202606270600041/",
+    "published": "2026-06-27",
+    "quote": "‘양파 최저생산비(1kg, 800원) 보장을 위한 전국동시다발 양파밭 갈아엎기 투쟁’에 참여한 전국양파생산자협회 소속 농민이 트랙터로 양파밭을 갈아엎고 있다."
+   },
+   "confidence": "high",
+   "note": "800원 là con số của hội nông dân, không phải thống kê chính thức."
+  },
+  {
+   "id": "f09",
+   "claim": "전남 무안·함평·영광·신안 등에서 이미 220ha 규모의 양파밭이 폐기됐다",
+   "claim_vi": "Ở Jeonnam đã có 220 ha ruộng hành bị hủy bỏ.",
+   "value": "220",
+   "unit": "ha",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "서울신문",
+    "title": "중국산보다 싼 국산 양파… 공급과잉에 밭 갈아엎는 농민들",
+    "url": "https://m.go.seoul.co.kr/news/2026/06/23/20260623019001",
+    "published": "2026-06-23",
+    "quote": "무안·함평·영광·신안 등 주요 생산지에서 이미 220ha 규모의 양파밭이 폐기된 것으로 집계됐다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f10",
+   "claim": "정부는 368㏊ 조생양파 산지 폐기를 추진했고, ㎡당 3113원 지원금은 국비 40%, 도비 12%, 군비 28%, 농가 20%가 나눠 낸다",
+   "claim_vi": "Chính phủ hủy 368 ha hành sớm; tiền hỗ trợ 3.113 won/m² do trung ương 40%, tỉnh 12%, huyện 28%, nông hộ 20% chia nhau.",
+   "value": "368",
+   "unit": "ha",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "프레시안",
+    "title": "무안 양파값 폭락…\"캘수록 손해, 갈아엎어도 소용없다\"",
+    "url": "https://www.pressian.com/pages/articles/2026052021044393885",
+    "published": "2026-05-20",
+    "quote": "정부는 전남·제주 지역을 중심으로 368㏊ 규모의 조생양파 산지 폐기를 추진 중이다. 지원 단가는 ㎡당 3113원으로 국비 40%, 도비 12%, 군비 28%, 농가 20%가 분담하는 구조다."
+   },
+   "confidence": "high",
+   "note": "Dùng ở đoạn tranh cãi 'tiền thuế để cày ruộng': nông dân cũng tự gánh 20%."
+  },
+  {
+   "id": "f11",
+   "claim": "김천 농민 송씨는 평당 1만3000원은 나와야 하는데 산지 폐기 지원금으로 평당 8200원을 받는다",
+   "claim_vi": "Một nông dân ở Gimcheon cần 13.000 won/pyeong mới hòa vốn, nhưng tiền hủy ruộng chỉ được 8.200 won/pyeong.",
+   "value": "8200",
+   "unit": "원/평",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "경향신문",
+    "title": "\"인건비도 못 건져\" 갈아엎는 양파밭···수입산보다 싼 국산 양파",
+    "url": "https://www.khan.co.kr/article/202606270600041/",
+    "published": "2026-06-27",
+    "quote": "송씨는 “평당 1만3000원 정도는 나와야 수지타산이 맞는다. 이 중 3000원가량은 인건비”라며 “정부 지원으로 평당 8200원을 받고 산지 폐기에 참여하고 있지만 농민 입장에서는 손해를 감수하는 것”이라고 말했다."
+   },
+   "confidence": "medium",
+   "note": "Một trường hợp cá nhân (평 = 3,3 m²)."
+  },
+  {
+   "id": "f12",
+   "claim": "2023년 양파 유통비용률은 72.4%로, 소비자가격의 70%를 넘었다",
+   "claim_vi": "Năm 2023 chi phí lưu thông chiếm 72,4% giá bán lẻ hành tây.",
+   "value": "72.4",
+   "unit": "%",
+   "as_of": "2023",
+   "source": {
+    "outlet": "세계일보",
+    "title": "농산물가격 유통비가 절반… 무·양파는 70% 넘어",
+    "url": "https://www.segye.com/newsView/20250914508348",
+    "published": "2025-09-14",
+    "quote": "일부 품목의 유통비용률은 70%를 웃돌았다. 월동무의 경우 78.1%로 가장 높았고, 양파(72.4%), 고구마(70.4%)가 뒤를 이었다."
+   },
+   "confidence": "high",
+   "note": "Nguồn gốc: báo cáo aT (유통실태조사), năm 2023. Chi phí lưu thông gồm cả nhân công, đóng gói, vận chuyển, hao hụt, tiền thuê và lợi nhuận - không chỉ 'lãi của con buôn'."
+  },
+  {
+   "id": "f13",
+   "claim": "전체 농산물 유통비용률은 2023년 49.2%로 2013년 45.0%보다 높아졌다",
+   "claim_vi": "Tỷ lệ chi phí lưu thông của nông sản nói chung là 49,2% (2023), tăng từ 45,0% (2013).",
+   "value": "49.2",
+   "unit": "%",
+   "as_of": "2023",
+   "source": {
+    "outlet": "세계일보",
+    "title": "농산물가격 유통비가 절반… 무·양파는 70% 넘어",
+    "url": "https://www.segye.com/newsView/20250914508348",
+    "published": "2025-09-14",
+    "quote": "14일 한국농수산식품유통공사(aT) 보고서에 따르면 농산물 유통비용률은 2023년 기준 49.2%로 10년 전인 2013년(45.0%)보다 4.2%포인트 높아졌다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f14",
+   "claim": "1999년 38.7%였던 농산물 유통비용률은 24년 만에 10%포인트 넘게 높아졌다",
+   "claim_vi": "Năm 1999 chỉ 38,7%; sau 24 năm tăng hơn 10 điểm phần trăm.",
+   "value": "38.7",
+   "unit": "%",
+   "as_of": "1999",
+   "source": {
+    "outlet": "세계일보",
+    "title": "농산물가격 유통비가 절반… 무·양파는 70% 넘어",
+    "url": "https://www.segye.com/newsView/20250914508348",
+    "published": "2025-09-14",
+    "quote": "1999년 38.7%였던 유통비용률은 24년 만에 10%포인트 넘게 높아졌다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f15",
+   "claim": "양파·대파 같은 조미채소류 유통비용률은 60.8%, 쌀이 포함된 식량작물은 35.9%였다",
+   "claim_vi": "Rau gia vị (hành, hành lá) 60,8%; lương thực (gạo) chỉ 35,9%.",
+   "value": "60.8",
+   "unit": "%",
+   "as_of": "2023",
+   "source": {
+    "outlet": "디지털타임스",
+    "title": "농산물값, 절반 이상은 '유통비용'…배추·무는 최대 70% 달해",
+    "url": "https://www.dt.co.kr/article/12017732",
+    "published": "2025-09-14",
+    "quote": "쌀이 포함된 식량작물은 35.9%로 낮았으나 양파, 대파 등 조미채소류는 60.8%, 배추·무(엽근채소류)는 64.3%에 달했다."
+   },
+   "confidence": "high",
+   "note": "Hành nặng, rẻ theo kg, dễ hư -> chi phí theo kg chiếm phần lớn giá."
+  },
+  {
+   "id": "f16",
+   "claim": "유통비용 중 직접비·간접비를 뺀 이윤은 2023년 14.6%로 10년 전보다 1.2%포인트 높아졌다",
+   "claim_vi": "Phần lợi nhuận (sau chi phí trực tiếp, gián tiếp) là 14,6% năm 2023, tăng 1,2 điểm so với 10 năm trước.",
+   "value": "14.6",
+   "unit": "%",
+   "as_of": "2023",
+   "source": {
+    "outlet": "디지털타임스",
+    "title": "농산물값, 절반 이상은 '유통비용'…배추·무는 최대 70% 달해",
+    "url": "https://www.dt.co.kr/article/12017732",
+    "published": "2025-09-14",
+    "quote": "유통비용에서 직접비와 간접비를 제외한 이윤은 지난 2023년 14.6%로 10년 전보다 1.2%포인트 높아졌다."
+   },
+   "confidence": "medium",
+   "note": "Số chung cho mọi nông sản, không riêng hành. Gốc % là giá tiêu dùng: theo KREI/aT, 유통비용률 49,2% = 직접비 17,1 + 간접비 17,5 + 이윤 14,6 (xem f13). Lời đọc: lợi nhuận chưa tới 1/3 của chi phí lưu thông (f82); nói rõ 'không có số riêng cho hành'."
+  },
+  {
+   "id": "f17",
+   "claim": "2020년 8월에도 농민이 받은 양파값은 ㎏당 500원, 소매가격은 2027원으로 유통비용 1527원이 75.3%를 차지했다",
+   "claim_vi": "Tháng 8/2020: nông dân nhận 500 won/kg, giá lẻ 2.027 won, chi phí lưu thông 1.527 won = 75,3%.",
+   "value": "75.3",
+   "unit": "%",
+   "as_of": "2020-08",
+   "source": {
+    "outlet": "서울신문",
+    "title": "10년째 ㎏당 500원… 양파 농민의 한숨",
+    "url": "https://m.seoul.co.kr/news/plan/2020/08/20/20200820001073",
+    "published": "2020-08-20",
+    "quote": "올해 농민들이 받는 양파 산지가격은 ㎏당 500원이다. 하지만 소매가격은 상품 기준 이달 평균 2027원이다. 유통비용과 마진이 덕지덕지 붙어 소매가격에서 유통비용(1527원)이 차지하는 비중이 75.3%에 이른다."
+   },
+   "confidence": "high",
+   "note": "Lịch sử: khoảng chênh ~1.500 won/kg đã có từ 2020."
+  },
+  {
+   "id": "f18",
+   "claim": "한 농민이 양파를 도매시장 경매에 내고 수수료·하역비를 빼니 손에 쥔 돈은 ㎏당 약 240원, 산지 유통업자에게 판 500원의 절반도 안 됐다",
+   "claim_vi": "Một nông dân gửi hành đấu giá ở chợ sỉ, trừ phí còn ~240 won/kg, chưa bằng nửa giá bán thẳng cho thương lái (500 won).",
+   "value": "240",
+   "unit": "원/kg",
+   "as_of": "2026-07",
+   "source": {
+    "outlet": "아시아경제",
+    "title": "[Why&Next]'양파 1㎏' 경매가 240원 vs 산지 직거래 500원",
+    "url": "https://view.asiae.co.kr/article/2026071516465852255",
+    "published": "2026-07-15",
+    "quote": "이를 ㎏당 가격으로 환산하면 약 240원 수준인데, 산지에서 일반 유통업자에게 선별도 하지 않고 판매한 양파 가격인 ㎏당 500원의 절반에도 못 미칩니다."
+   },
+   "confidence": "medium",
+   "note": "Một trường hợp do 박흥식 (hội trồng đậu) kể tại hội thảo Quốc hội; hedge '한 사례'."
+  },
+  {
+   "id": "f19",
+   "claim": "도매시장법인은 경매가와 관계없이 5~7% 수수료를 받아 가격이 떨어져도 손해를 보지 않는다",
+   "claim_vi": "Công ty đấu giá ở chợ sỉ lấy hoa hồng 5-7% dù giá lên hay xuống.",
+   "value": "5~7",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "아시아경제",
+    "title": "[Why&Next]'양파 1㎏' 경매가 240원 vs 산지 직거래 500원",
+    "url": "https://view.asiae.co.kr/article/2026071516465852255",
+    "published": "2026-07-15",
+    "quote": "도매법인은 경매가를 정한 뒤 5~7% 수준의 수수료를 안정적으로 받는 구조여서 농산물 가격이 등락해도 생산자처럼 손해를 보지 않는다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f20",
+   "claim": "가락시장 5개 민간 도매시장법인은 1985년 이후 40년간 독점하며 2019~2023년 연평균 영업이익률 23.87%를 기록했다",
+   "claim_vi": "5 công ty đấu giá tư nhân ở chợ Garak độc quyền 40 năm từ 1985, biên lợi nhuận hoạt động bình quân 23,87% (2019-2023).",
+   "value": "23.87",
+   "unit": "%",
+   "as_of": "2019-2023",
+   "source": {
+    "outlet": "아시아경제",
+    "title": "[Why&Next]'양파 1㎏' 경매가 240원 vs 산지 직거래 500원",
+    "url": "https://view.asiae.co.kr/article/2026071516465852255",
+    "published": "2026-07-15",
+    "quote": "서울청과, 중앙청과, 동화청과, 한국청과, 대아청과 등 가락시장 내 5개 민간 도매시장법인은 1985년 이후 40년간 해당 사업을 독점하면서 2019년부터 2023년까지 연평균 23.87%에 달하는 영업이익률을 기록했다."
+   },
+   "confidence": "high",
+   "note": "Lợi nhuận của toàn công ty (mọi mặt hàng), không riêng hành. Không nêu tên từng công ty trong video."
+  },
+  {
+   "id": "f21",
+   "claim": "공정위는 도매법인들이 16년간 위탁수수료를 담합했다며 2018년 과징금 116억원을 부과했고 2021년 대법원이 확정했다",
+   "claim_vi": "KFTC phạt 11,6 tỷ won (2018) vì các công ty đấu giá thông đồng phí hoa hồng 16 năm; tòa tối cao xác nhận 2021.",
+   "value": "116억",
+   "unit": "원",
+   "as_of": "2018",
+   "source": {
+    "outlet": "아시아경제",
+    "title": "[Why&Next]'양파 1㎏' 경매가 240원 vs 산지 직거래 500원",
+    "url": "https://view.asiae.co.kr/article/2026071516465852255",
+    "published": "2026-07-15",
+    "quote": "앞서 공정거래위원회가 이들 도매법인이 16년간 위탁수수료를 담합했다며 2018년 과징금 116억원을 부과하고, 2021년 대법원이 이를 확정했으나 거래 주체는 여전히 바뀌지 않았다."
+   },
+   "confidence": "high",
+   "note": "Mốc thời gian: phạt 2018, 대법원 xác nhận 2021 (giai đoạn pháp lý đã xong). Lời đọc: '2018년엔 … 그 처분은 최종 확정됐습니다'."
+  },
+  {
+   "id": "f22",
+   "claim": "농산물은 도매시장법인, 중도매인, 소상공인을 거쳐 소비자까지 4~5단계를 지나며 유통비가 붙는다",
+   "claim_vi": "Nông sản qua 4-5 khâu (công ty đấu giá, bán buôn trung gian, tiểu thương, người tiêu dùng).",
+   "value": "4~5",
+   "unit": "단계",
+   "as_of": "2026",
+   "source": {
+    "outlet": "아시아경제",
+    "title": "[Why&Next]'양파 1㎏' 경매가 240원 vs 산지 직거래 500원",
+    "url": "https://view.asiae.co.kr/article/2026071516465852255",
+    "published": "2026-07-15",
+    "quote": "현행 오프라인 농산물 유통시장은 서울 송파구 가락동 농수산물도매시장 등 대형 도매시장의 경매를 통해 기준 가격이 정해지고 도매시장법인과 중도매인, 소상공인, 소비자로 이어지는 4~5단계를 거치면서 유통비가 증가하는 구조다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f23",
+   "claim": "이재명 대통령은 국무회의에서 생산지 가격은 널뛰는데 소비 가격은 계속 올라가기만 한다며 유통 구조 개혁을 주문했다",
+   "claim_vi": "Tổng thống Lee nói ở họp nội các: giá nơi sản xuất lên xuống thất thường mà giá tiêu dùng chỉ đi lên; yêu cầu cải tổ lưu thông.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-07",
+   "source": {
+    "outlet": "아시아경제",
+    "title": "[Why&Next]'양파 1㎏' 경매가 240원 vs 산지 직거래 500원",
+    "url": "https://view.asiae.co.kr/article/2026071516465852255",
+    "published": "2026-07-15",
+    "quote": "이 대통령은 농산물 물가의 경우 농업인에게는 너무 낮은 상태라는 취지의 송미령 농림축산식품부 장관의 언급에 \"시장 가격과 현지 생산지 가격 간에 괴리가 너무 크고, 생산지 가격은 널뛰는 데 소비 가격은 계속 올라가기만 한다\"며 \"유통 구조를 근본적으로 개혁해야 한다\"고 강조했다."
+   },
+   "confidence": "high",
+   "note": "Dùng để chứng minh khán giả không 'tưởng tượng': ngay tổng thống cũng nói vậy. Giữ trung lập chính trị."
+  },
+  {
+   "id": "f24",
+   "claim": "올해 2월 말 저장양파 재고는 약 9만 5000t으로 전년보다 20.3% 많았다",
+   "claim_vi": "Cuối tháng 2/2026 tồn kho hành trữ ~95.000 tấn, nhiều hơn năm trước 20,3%.",
+   "value": "9만 5000",
+   "unit": "t",
+   "as_of": "2026-02",
+   "source": {
+    "outlet": "서울신문",
+    "title": "중국산보다 싼 국산 양파… 공급과잉에 밭 갈아엎는 농민들",
+    "url": "https://m.go.seoul.co.kr/news/2026/06/23/20260623019001",
+    "published": "2026-06-23",
+    "quote": "올해 2월 말 기준 저장 재고량은 약 9만 5000t으로 전년 동기 대비 20.3% 증가했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f25",
+   "claim": "3월부터 5월 초까지 나오는 조생양파는 수분이 많아 저장이 어렵고 바로 시장에 풀린다",
+   "claim_vi": "Hành sớm (tháng 3 - đầu tháng 5) nhiều nước, khó trữ, phải bán ngay.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "서울경제 (네이트 뉴스 전재)",
+    "title": "기후에 출렁이는 농산물값…양파값 급락 부른 봄 풍작[Pick코노미]",
+    "url": "https://m.news.nate.com/view/20260524n07021",
+    "published": "2026-05-24",
+    "quote": "더구나 3월부터 5월 초까지 나오는 조생양파는 수분이 많아 저장이 어렵고 바로 시장에 풀리는 경우가 많다."
+   },
+   "confidence": "high",
+   "note": "Lý do giá ruộng sập dữ dội: nông dân không có quyền 'chờ'; kho và siêu thị thì có."
+  },
+  {
+   "id": "f26",
+   "claim": "3월 기온은 평년보다 1.3도, 4월은 1.7도 높아 양파가 잘 자랐다",
+   "claim_vi": "Tháng 3 ấm hơn bình niên 1,3 độ, tháng 4 ấm hơn 1,7 độ -> hành lớn tốt.",
+   "value": "1.7",
+   "unit": "도",
+   "as_of": "2026-04",
+   "source": {
+    "outlet": "서울경제 (네이트 뉴스 전재)",
+    "title": "기후에 출렁이는 농산물값…양파값 급락 부른 봄 풍작[Pick코노미]",
+    "url": "https://m.news.nate.com/view/20260524n07021",
+    "published": "2026-05-24",
+    "quote": "3월 전국 평균기온은 평년보다 1.3도 높았고 4월 평균기온도 평년보다 1.7도 높은 역대 3위를 기록했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f27",
+   "claim": "2026년산 양파 재배면적은 1만 7609ha로 전년보다 0.4% 줄었는데도 값이 폭락했다",
+   "claim_vi": "Diện tích trồng 2026 là 17.609 ha, giảm 0,4% - vậy mà giá vẫn sập (do năng suất tăng).",
+   "value": "1만 7609",
+   "unit": "ha",
+   "as_of": "2026",
+   "source": {
+    "outlet": "서울경제 (네이트 뉴스 전재)",
+    "title": "기후에 출렁이는 농산물값…양파값 급락 부른 봄 풍작[Pick코노미]",
+    "url": "https://m.news.nate.com/view/20260524n07021",
+    "published": "2026-05-24",
+    "quote": "국가데이터처에 따르면 2026년산 양파 재배면적은 1만 7609ha로 전년보다 0.4% 줄고 평년보다도 1.8% 감소했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f28",
+   "claim": "올해 양파 생산량은 104만8000톤으로 지난해보다 3% 늘었다",
+   "claim_vi": "Sản lượng hành năm nay 1.048.000 tấn, tăng 3% so với năm trước.",
+   "value": "104만8000",
+   "unit": "톤",
+   "as_of": "2026",
+   "source": {
+    "outlet": "이투데이",
+    "title": "양파밭 갈아엎은 농가들…내년엔 마늘로 '재배 쏠림'",
+    "url": "https://www.etoday.co.kr/news/view/2611737",
+    "published": "2026-08-06",
+    "quote": "올해 양파 생산량은 104만8000톤으로 지난해보다 3% 늘었다."
+   },
+   "confidence": "medium",
+   "note": "Có thể chỉ là hành 중만생종 (KREI dự báo 중만생종 108,8 vạn tấn hồi tháng 6; báo 서울신문 ghi tổng 124,9-128,9 vạn tấn). Nếu dùng, nói '백만 톤이 넘는' thay vì số chính xác."
+  },
+  {
+   "id": "f29",
+   "claim": "1인당 연간 양파 소비량은 2019년 30.9㎏에서 2024년 25.8㎏으로 약 5㎏ 줄었다",
+   "claim_vi": "Mỗi người ăn hành 30,9 kg/năm (2019) -> 25,8 kg (2024), giảm ~5 kg.",
+   "value": "25.8",
+   "unit": "kg",
+   "as_of": "2024",
+   "source": {
+    "outlet": "경향신문",
+    "title": "\"인건비도 못 건져\" 갈아엎는 양파밭···수입산보다 싼 국산 양파",
+    "url": "https://www.khan.co.kr/article/202606270600041/",
+    "published": "2026-06-27",
+    "quote": "국가데이터처 자료를 보면 1인당 연간 양파 소비량은 2019년 30.9㎏에서 2024년 25.8㎏으로 약 5㎏ 줄었다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f30",
+   "claim": "지난 25일 가락시장 국산 양파 도매가격은 ㎏당 821원, 같은 날 수입산은 1500원이었다",
+   "claim_vi": "Ngày 25/6/2026 ở Garak: hành nội 821 won/kg, hành nhập 1.500 won/kg - hành nội rẻ hơn hành nhập.",
+   "value": "821",
+   "unit": "원/kg",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "경향신문",
+    "title": "\"인건비도 못 건져\" 갈아엎는 양파밭···수입산보다 싼 국산 양파",
+    "url": "https://www.khan.co.kr/article/202606270600041/",
+    "published": "2026-06-27",
+    "quote": "한국농수산식품유통공사 농산물유통정보를 보면 지난 25일 가락시장 국산 양파(상품) 도매가격은 ㎏당 821원이었다. 같은 날 수입산 양파는 ㎏당 1500원에 거래됐다."
+   },
+   "confidence": "high",
+   "note": "Giá sỉ cả hai. 'Ngày 25' là 25/6/2026."
+  },
+  {
+   "id": "f31",
+   "claim": "올해는 국내산 가격이 낮아 신선양파 수입량이 크게 줄었지만, 일부 외식업체는 편의성 때문에 수입산 깐 양파를 선호한다",
+   "claim_vi": "Năm nay hành tươi nhập giảm mạnh vì hành nội rẻ; nhưng nhiều nhà hàng vẫn thích hành nhập đã bóc sẵn.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "농림축산식품부",
+    "title": "양파 생산자 등 합의를 통한 수급안정 대책 추진으로 가격 회복 중 (설명자료)",
+    "url": "https://www.mafra.go.kr/bbs/home/793/578231/artclView.do",
+    "published": "2026-06-23",
+    "quote": "과거에도 국내산 수확기에는 국내산 양파 가격이 중국산보다 낮게 형성된 사례가 있었으며, 올해는 국내산 가격이 낮아 신선양파 수입량이 크게 감소하였습니다. 다만, 일부 외식업체 등에서는 사용 편의성 측면에서 수입산 깐 양파를 선호하고 있어, 정부는 국내산 양파 전처리 시설 확충 등 국내산 양파 경쟁력 제고 방안을 마련할 계획입니다."
+   },
+   "confidence": "high",
+   "note": "Không có số tấn nhập 2026 trong nguồn."
+  },
+  {
+   "id": "f32",
+   "claim": "2025년 신선 양파 수입량은 8만 2626톤으로 평년과 비슷했지만 수입단가는 톤당 201~271달러로 평년 289~428달러보다 크게 낮았다",
+   "claim_vi": "Năm 2025 nhập 82.626 tấn hành tươi (ngang bình niên) nhưng đơn giá nhập 201-271 USD/tấn, rẻ hơn hẳn mức 289-428 USD.",
+   "value": "8만 2626",
+   "unit": "톤",
+   "as_of": "2025",
+   "source": {
+    "outlet": "쿠키뉴스",
+    "title": "경북도의회, 수확기 앞둔 양파 가격 28% 폭락…정부 대응 촉구",
+    "url": "https://www.kukinews.com/article/view/kuk202603080024",
+    "published": "2026-03-08",
+    "quote": "실제 관세청이 공개한 지난해 신선 양파 수입량은 총 8만 2626톤으로 평년인 8만 5326톤과 비슷한 수준이다. 그러나 수입단가는 톤당 201~271달러로 평년 289~428달러보다 크게 낮아 국내 양파 시장 가격 하락의 요인이 되고 있다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f33",
+   "claim": "일부 중국산 수입 양파에서 잔류농약이 허용 기준치(0.01mg/kg)의 5배 수준으로 검출된 사례가 있었다",
+   "claim_vi": "Có trường hợp hành nhập Trung Quốc tồn dư thuốc trừ sâu gấp 5 lần mức cho phép (0,01 mg/kg).",
+   "value": "5",
+   "unit": "배",
+   "as_of": "2026-03",
+   "source": {
+    "outlet": "쿠키뉴스",
+    "title": "경북도의회, 수확기 앞둔 양파 가격 28% 폭락…정부 대응 촉구",
+    "url": "https://www.kukinews.com/article/view/kuk202603080024",
+    "published": "2026-03-08",
+    "quote": "게다가 일부 중국산 수입 양파에서 잔류농약이 허용 기준치(0.01mg/kg)의 5배에 달하는 수준으로 검출된 사례까지 확인되며 소비자 안전 문제도 함께 제기되고 있다."
+   },
+   "confidence": "medium",
+   "note": "'일부 사례' - nói kèm f34 (식약처 kiểm tra ở cửa khẩu, lô không đạt bị trả về/hủy)."
+  },
+  {
+   "id": "f34",
+   "claim": "식약처는 통관 단계에서 수입 양파 잔류농약을 검사하고 부적합 물량은 전량 반송 또는 폐기한다",
+   "claim_vi": "Hải quan kiểm tra đột xuất 100% hành nhập tháng 2-6; Bộ An toàn thực phẩm trả về/hủy toàn bộ lô không đạt dư lượng thuốc.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-03",
+   "source": {
+    "outlet": "농림축산식품부",
+    "title": "농식품부 식량정책실장, 관계기관과 수입양파 관리 강화 추진상황 점검",
+    "url": "https://www.mafra.go.kr/bbs/home/792/577198/artclView.do",
+    "published": "2026-03-04",
+    "quote": "식품의약품안전처는 통관 단계에서 잔류농약 검사를 철저히 하고 있으며, 부적합 이력 및 위해정보 등을 분석하여 안전관리에 더욱 만전을 기하고 부적합 판정 물량에 대해서는 전량 반송 또는 폐기 조치하고 있는 상황이다."
+   },
+   "confidence": "high",
+   "note": "Câu trước trong cùng trang: 관세청 kiểm tra đột xuất toàn bộ hành nhập (tháng 2-6/2026) về trọng lượng và khai giá thấp."
+  },
+  {
+   "id": "f35",
+   "claim": "가락시장 수입 양파 반입량은 10월 상순 147톤, 11월 상순 174톤에서 12월 1~7일 285톤으로 늘었다",
+   "claim_vi": "Hành nhập vào chợ Garak: 147 tấn (đầu tháng 10) -> 174 tấn (đầu tháng 11) -> 285 tấn chỉ trong 1-7/12.",
+   "value": "285",
+   "unit": "톤",
+   "as_of": "2026-12",
+   "source": {
+    "outlet": "한국농어민신문",
+    "title": "저장 양파 재고 줄자 값 강세…수입 물량 급증 '변수'",
+    "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=409548",
+    "published": "2026-12-08",
+    "quote": "10월 상순(1~10일) 147톤이었던 수입 양파 반입량은 11월 상순 174톤으로 늘어났다. 이달에는 1~7일 일주일 만에 285톤으로 지난달 상순 반입량을 넘어섰다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f36",
+   "claim": "11월 말 올해산 저장양파 재고는 31만톤으로 지난해보다 14.1%, 평년보다 9.7% 적다",
+   "claim_vi": "Cuối tháng 11 tồn kho hành trữ 310.000 tấn, ít hơn năm trước 14,1% và bình niên 9,7%.",
+   "value": "31만",
+   "unit": "톤",
+   "as_of": "2026-11",
+   "source": {
+    "outlet": "한국농어민신문",
+    "title": "저장 양파 재고 줄자 값 강세…수입 물량 급증 '변수'",
+    "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=409548",
+    "published": "2026-12-08",
+    "quote": "한국농촌경제연구원은 11월 말 기준 올해산 저장 양파 재고량을 31만톤으로 추정했다. 지난해와 평년보다 각각 14.1%, 9.7% 적다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f37",
+   "claim": "12월 1~7일 가락시장 양파 평균 도매가격은 1kg 1306원으로 평년 1121원보다 16.5% 높았다",
+   "claim_vi": "1-7/12/2026 giá sỉ Garak 1.306 won/kg, cao hơn bình niên (1.121) 16,5%.",
+   "value": "1306",
+   "unit": "원/kg",
+   "as_of": "2026-12",
+   "source": {
+    "outlet": "한국농어민신문",
+    "title": "저장 양파 재고 줄자 값 강세…수입 물량 급증 '변수'",
+    "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=409548",
+    "published": "2026-12-08",
+    "quote": "이달 1~7일 가락동 농수산물도매시장의 양파 평균 도매가격(1kg, 상품)은 1306원으로 평년 1121원에 비해 16.5% 높았다."
+   },
+   "confidence": "high",
+   "note": "TWIST: giá đã đảo chiều."
+  },
+  {
+   "id": "f38",
+   "claim": "12월 9일 양파 1㎏ 소매가격은 2469원으로 한 달 새 22.05% 올랐고 전년보다 19.8% 높다",
+   "claim_vi": "Ngày 9/12/2026 giá lẻ 2.469 won/kg, tăng 22,05% trong một tháng, cao hơn năm trước 19,8%, cao hơn bình niên 11,72%.",
+   "value": "2469",
+   "unit": "원/kg",
+   "as_of": "2026-12-09",
+   "source": {
+    "outlet": "이투데이 (서플 전재)",
+    "title": "빗물에 썩는 채소, 고수온에 줄어든 어획량…대형마트 산지 확보 비상 [기상이변 덮친 밥상]",
+    "url": "https://supple.kr/news/cmxi1w8wcfphscpr9n9mvswjo",
+    "published": "2026-12-11",
+    "quote": "양파 1㎏ 소매가격도 2469원으로 같은 기간 22.05% 올랐다. 전년과 평년 대비로도 각각 19.8%, 11.72% 높은 수준이다."
+   },
+   "confidence": "high",
+   "note": "KAMIS, giá ngày 9/12 ('전날' của ngày 10). Số mới nhất tìm được."
+  },
+  {
+   "id": "f39",
+   "claim": "5월 상순 마트값과 도매값의 차이는 ㎏당 1,383원이었다",
+   "claim_vi": "Đầu tháng 5: lẻ trừ sỉ = 1.383 won/kg.",
+   "value": "1383",
+   "unit": "원/kg",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "배추·무·양파값 폭락 선제 대응…비축 확대·출하 정지 추진",
+    "url": "https://www.newsis.com/view/NISX20260512_0003625359",
+    "published": "2026-05-12"
+   },
+   "derived": {
+    "from": [
+     "f01",
+     "f02"
+    ],
+    "calc": "1887-504"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f40",
+   "claim": "12월 초 마트값과 도매값의 차이는 ㎏당 약 1,163원으로, 값이 폭락했을 때와 크게 다르지 않았다",
+   "claim_vi": "Đầu tháng 12: lẻ trừ sỉ ~1.163 won/kg - gần giống lúc giá sập; khoảng chênh gần như cố định theo kg.",
+   "value": "1163",
+   "unit": "원/kg",
+   "source": {
+    "outlet": "한국농어민신문 / 이투데이",
+    "title": "저장 양파 재고 줄자 값 강세…수입 물량 급증 '변수'",
+    "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=409548",
+    "published": "2026-12-08"
+   },
+   "derived": {
+    "from": [
+     "f37",
+     "f38"
+    ],
+    "calc": "2469-1306"
+   },
+   "confidence": "medium",
+   "note": "Hai số khác ngày một chút (sỉ: bình quân 1-7/12; lẻ: ngày 9/12) và khác nguồn; nói '약 천이백 원'. Ý chính: phần chênh tính theo won/kg gần như không đổi (1.383 vs 1.163) -> khi giá ruộng chia đôi thì giá lẻ chỉ giảm 1/5."
+  },
+  {
+   "id": "f41",
+   "claim": "12월 소매가는 5월 상순보다 약 31% 비싸다",
+   "claim_vi": "Giá lẻ tháng 12 đắt hơn đầu tháng 5 khoảng 31% -> mẹo: mua hành mới vào mùa (tháng 5-6).",
+   "value": "30.84",
+   "unit": "%",
+   "source": {
+    "outlet": "이투데이 (서플 전재) / 뉴시스",
+    "title": "빗물에 썩는 채소, 고수온에 줄어든 어획량…대형마트 산지 확보 비상",
+    "url": "https://supple.kr/news/cmxi1w8wcfphscpr9n9mvswjo",
+    "published": "2026-12-11"
+   },
+   "derived": {
+    "from": [
+     "f02",
+     "f38"
+    ],
+    "calc": "(2469-1887)/1887*100"
+   },
+   "confidence": "high",
+   "note": "Cùng thước đo: giá lẻ KAMIS 1kg 상품."
+  },
+  {
+   "id": "f42",
+   "claim": "지난달 말 양파 도매가격은 1㎏당 1022원으로 지난해보다 27.6% 떨어졌다",
+   "claim_vi": "Cuối tháng 1/2026 giá sỉ 1.022 won/kg, giảm 27,6% so với năm trước.",
+   "value": "1022",
+   "unit": "원/kg",
+   "as_of": "2026-01",
+   "source": {
+    "outlet": "머니투데이 (뉴스1)",
+    "title": "양파 도매가 전년 대비 27% 급락…저장 물량 8.7% 증가",
+    "url": "https://www.mt.co.kr/economy/2026/02/04/2026020410153775648",
+    "published": "2026-02-04",
+    "quote": "지난달 말 기준 양파 도매가격(상품)은 1㎏당 1022원으로 지난해보다 27.6% 떨어졌다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f43",
+   "claim": "같은 무렵 양파 1㎏ 소매가격은 2343원으로 전년 대비 14.9% 내리는 데 그쳤다",
+   "claim_vi": "Cùng lúc (3/2/2026) giá lẻ 2.343 won/kg, chỉ giảm 14,9% - mẫu hình 'sỉ giảm mạnh, lẻ giảm ít' lặp lại.",
+   "value": "2343",
+   "unit": "원/kg",
+   "as_of": "2026-02",
+   "source": {
+    "outlet": "머니투데이 (뉴스1)",
+    "title": "양파 도매가 전년 대비 27% 급락…저장 물량 8.7% 증가",
+    "url": "https://www.mt.co.kr/economy/2026/02/04/2026020410153775648",
+    "published": "2026-02-04",
+    "quote": "한국농수산식품유통공사(aT)에 따르면 3일 기준 양파 1㎏당 소매가격은 2343원으로 전년 대비 14.9%, 평년 대비 5.4% 각각 하락했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f44",
+   "claim": "2022년 2월 24일 양파 도매가격은 1㎏당 371원으로 1년 전 1872원보다 80% 이상 폭락했다",
+   "claim_vi": "24/2/2022 giá sỉ 371 won/kg, giảm hơn 80% so với 1.872 won một năm trước (đợt cày ruộng thời Covid).",
+   "value": "371",
+   "unit": "원/kg",
+   "as_of": "2022-02",
+   "source": {
+    "outlet": "제주투데이",
+    "title": "멀쩡한 양파밭, 왜 갈아엎나",
+    "url": "https://www.ijejutoday.com/news/articleView.html?idxno=228901",
+    "published": "2022-04-25",
+    "quote": "농산물유통종합정보시스템에 따르면 지난 2월 24일 기준 양파 1㎏당 도매 가격은 371원으로 지난해 2월 22일 도매가격 1872원과 비교해 80% 이상 폭락했다."
+   },
+   "confidence": "high",
+   "note": "Lịch sử: cày ruộng là chuyện lặp lại (2019, 2020, 2022, 2025, 2026)."
+  },
+  {
+   "id": "f45",
+   "claim": "정부는 1995년 법 개정으로 농산물 수급 안정을 위한 산지폐기 제도를 도입했다",
+   "claim_vi": "Chế độ hủy tại ruộng có từ năm 1995 (sửa luật lưu thông nông sản).",
+   "value": "1995",
+   "unit": "년",
+   "as_of": "1995",
+   "source": {
+    "outlet": "제주투데이",
+    "title": "멀쩡한 양파밭, 왜 갈아엎나",
+    "url": "https://www.ijejutoday.com/news/articleView.html?idxno=228901",
+    "published": "2022-04-25",
+    "quote": "정부는 지난 1995년 ‘농수산물 유통 및 가격안정에 관한 법률’ 개정에 따라 농산물 수급 안정 사업 일환으로 산지폐기 제도를 도입, 실시했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f46",
+   "claim": "2022년에는 봄가뭄으로 양파 생산량이 24.2% 줄었다",
+   "claim_vi": "Năm 2022 hạn mùa xuân làm sản lượng hành giảm 24,2% (giá tăng vọt) - ngược với 2026.",
+   "value": "24.2",
+   "unit": "%",
+   "as_of": "2022",
+   "source": {
+    "outlet": "서울경제 (네이트 뉴스 전재)",
+    "title": "기후에 출렁이는 농산물값…양파값 급락 부른 봄 풍작[Pick코노미]",
+    "url": "https://m.news.nate.com/view/20260524n07021",
+    "published": "2026-05-24",
+    "quote": "2022년에는 봄가뭄으로 생산량이 24.2% 줄며 가격 급등 압력이 커졌다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f47",
+   "claim": "2025년에도 5~6월 평균 양파 도매가격은 kg당 790원으로 전년보다 29.9% 낮았다",
+   "claim_vi": "Năm 2025 cũng vậy: giá sỉ bình quân tháng 5-6 là 790 won/kg, thấp hơn năm trước 29,9%.",
+   "value": "790",
+   "unit": "원/kg",
+   "as_of": "2025",
+   "source": {
+    "outlet": "서울경제 (네이트 뉴스 전재)",
+    "title": "기후에 출렁이는 농산물값…양파값 급락 부른 봄 풍작[Pick코노미]",
+    "url": "https://m.news.nate.com/view/20260524n07021",
+    "published": "2026-05-24",
+    "quote": "반대로 2025년에는 기상 여건 호조로 단수가 늘고 출하가 몰리면서 5~6월 평균 상품 도매가격이 kg당 790원으로 전년 같은 기간보다 29.9% 낮았다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f48",
+   "claim": "가락시장 상품 양파 도매가는 5월 평균 ㎏당 570원에서 7월 8일 1,022원으로 회복했다",
+   "claim_vi": "Giá sỉ Garak từ 570 won/kg (bình quân tháng 5) hồi lên 1.022 won (8/7), tăng ~79,3%.",
+   "value": "1,022",
+   "unit": "원/kg",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "Seoul Economic Daily (서울경제 영문판)",
+    "title": "Onion Prices Rebound 80% in Two Months on Supply Controls",
+    "url": "https://en.sedaily.com/finance/2026/07/09/onion-prices-rebound-80-percent-in-two-months-on-supply",
+    "published": "2026-07-09",
+    "quote": "NongHyup said on the 9th that the wholesale price of top-grade onions at Garak Market fell to an average of 570 won per kilogram in May this year but recovered to 1,022 won as of the 8th of this month."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f49",
+   "claim": "정부는 평년 공급량을 초과한 48천톤에 지원금을 주고 시장 출하를 정지시켰다",
+   "claim_vi": "Chính phủ trả tiền để 48 nghìn tấn hành vượt mức bình niên không được đưa ra chợ.",
+   "value": "48000",
+   "unit": "톤",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "농림축산식품부",
+    "title": "양파 생산자 등 합의를 통한 수급안정 대책 추진으로 가격 회복 중 (설명자료)",
+    "url": "https://www.mafra.go.kr/bbs/home/793/578231/artclView.do",
+    "published": "2026-06-23",
+    "quote": "특히 평년 공급량을 초과하는 물량(48천톤)에 대해서는 출하 정지를 희망하는 농가에 대해 정부가 투입된 경영비 이상 수준의 지원금을 지급하여 시장 출하를 정지한 바 있습니다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f50",
+   "claim": "산지 밭떼기 거래가격은 5월 3.3㎡당 8,000원에서 6월 11,000원 내외로 올랐다",
+   "claim_vi": "Giá bán cả ruộng (밭떼기) tăng từ 8.000 won/3,3m² (tháng 5) lên ~11.000 won (tháng 6).",
+   "value": "11,000",
+   "unit": "원/3.3㎡",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "농림축산식품부",
+    "title": "양파 생산자 등 합의를 통한 수급안정 대책 추진으로 가격 회복 중 (설명자료)",
+    "url": "https://www.mafra.go.kr/bbs/home/793/578231/artclView.do",
+    "published": "2026-06-23",
+    "quote": "** 산지 밭떼기 거래가격 : (5월) 8,000원/3.3㎡ → (6월) 11,000원 내외/3.3㎡"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f51",
+   "claim": "2027년산 양파 재배의향면적은 1만5974㏊로 올해보다 6.3%, 평년보다 10.8% 적다",
+   "claim_vi": "Diện tích dự định trồng hành vụ 2027 là 15.974 ha, giảm 6,3% so với năm nay và 10,8% so với bình niên.",
+   "value": "1만5974",
+   "unit": "ha",
+   "as_of": "2026-08",
+   "source": {
+    "outlet": "이투데이",
+    "title": "양파밭 갈아엎은 농가들…내년엔 마늘로 '재배 쏠림'",
+    "url": "https://www.etoday.co.kr/news/view/2611737",
+    "published": "2026-08-06",
+    "quote": "6일 한국농촌경제연구원 농업관측센터의 ‘8월 양념채소 관측’을 보면 2027년산 양파 재배의향면적은 1만5974㏊로 2026년산보다 6.3% 감소할 것으로 조사됐다. 평년 1만7900㏊와 비교하면 10.8% 적다."
+   },
+   "confidence": "medium",
+   "note": "Ý định trồng (khảo sát tháng 8), không phải diện tích thực. Nỗi lo tương lai: năm sau có thể đắt."
+  },
+  {
+   "id": "f52",
+   "claim": "반면 2027년산 마늘 재배의향면적은 2만3082㏊로 0.6% 늘어 양파 농가가 마늘로 갈아타고 있다",
+   "claim_vi": "Ngược lại diện tích dự định trồng tỏi 2027 tăng 0,6% - nông dân chuyển từ hành sang tỏi.",
+   "value": "2만3082",
+   "unit": "ha",
+   "as_of": "2026-08",
+   "source": {
+    "outlet": "이투데이",
+    "title": "양파밭 갈아엎은 농가들…내년엔 마늘로 '재배 쏠림'",
+    "url": "https://www.etoday.co.kr/news/view/2611737",
+    "published": "2026-08-06",
+    "quote": "2027년산 마늘 재배의향면적은 2만3082㏊로 올해보다 0.6% 증가할 전망이다."
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f53",
+   "claim": "전남 고흥에선 내년 극조생 양파 밭떼기 값이 평당 1만2000원에서 1만4000원까지 올랐다",
+   "claim_vi": "Ở Goheung giá bán ruộng hành cực sớm vụ 2027 tăng từ 12.000 lên 14.000 won/pyeong - thương lái tranh mua.",
+   "value": "1만4000",
+   "unit": "원/평",
+   "as_of": "2026-12",
+   "source": {
+    "outlet": "한국농어민신문",
+    "title": "저장 양파 재고 줄자 값 강세…수입 물량 급증 '변수'",
+    "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=409548",
+    "published": "2026-12-08",
+    "quote": "고흥 지역에서 양파 농사를 짓는 김준기 씨는 “초반에 평당(3.3㎡) 1만2000원 정도에 거래되던 시세가 최근에는 1만4000원까지 올랐다”며"
+   },
+   "confidence": "medium",
+   "note": "Ai đang ổn: thương lái/kho tranh mua vì giá đang lên."
+  },
+  {
+   "id": "f54",
+   "claim": "시세가 평년보다 높자 일부 저장업체들은 출하를 늦추고 있다",
+   "claim_vi": "Giá cao hơn bình niên nên một số kho trữ đang giữ hàng chậm xuất.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-12",
+   "source": {
+    "outlet": "한국농어민신문",
+    "title": "저장 양파 재고 줄자 값 강세…수입 물량 급증 '변수'",
+    "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=409548",
+    "published": "2026-12-08",
+    "quote": "이처럼 시세가 평년보다 높게 형성되다 보니 최근에는 일부 저장업체들이 출하를 늦추는 것으로 파악됐다."
+   },
+   "confidence": "high",
+   "note": "Phía 'ai hưởng lợi': chủ kho có quyền chờ, nông dân hành sớm thì không (f25). Nói trung lập, nguồn cũng cảnh báo giữ hàng có thể lỗ nếu hành nhập tăng."
+  },
+  {
+   "id": "f55",
+   "claim": "계약재배 비중을 현행 9%에서 30%까지 늘려야 한다는 요구가 나온다",
+   "claim_vi": "Trồng theo hợp đồng chỉ chiếm 9%; có đề xuất nâng lên 30%.",
+   "value": "9",
+   "unit": "%",
+   "as_of": "2026-06",
+   "source": {
+    "outlet": "경향신문",
+    "title": "\"인건비도 못 건져\" 갈아엎는 양파밭···수입산보다 싼 국산 양파",
+    "url": "https://www.khan.co.kr/article/202606270600041/",
+    "published": "2026-06-27",
+    "quote": "최병근 경북도의원은 “농산물 가격이 오르면 물가 상승의 원인으로 지목되고, 가격이 폭락하면 책임은 농민들이 떠안고 있다”며 “계약재배 비중을 현행 9%에서 30%까지 확대해야 한다”고 말했다."
+   },
+   "confidence": "medium",
+   "note": "Ý kiến của một nghị viên tỉnh."
+  },
+  {
+   "id": "f56",
+   "claim": "미국 소비자가 집에서 먹는 식품에 쓴 돈 가운데 농가 몫은 2025년 달러당 18.9센트였다",
+   "claim_vi": "Ở Mỹ, trong 1 USD chi cho thực phẩm ăn tại nhà, nông dân nhận 18,9 cent (2025).",
+   "value": "18.9",
+   "unit": "센트",
+   "as_of": "2025",
+   "source": {
+    "outlet": "USDA ERS",
+    "title": "Food Dollar Series: Summary Findings",
+    "url": "https://ers.usda.gov/data-products/food-dollar/summary-findings",
+    "published": "2026-11-17",
+    "quote": "The food-at-home farm share increased to 18.9 cents per food dollar in 2025 from 18.5 cents in 2024, while the food-away-from-home farm share remained the same at 7.5 cents."
+   },
+   "confidence": "medium",
+   "note": "So sánh nước ngoài, KHÁC thước đo: số Mỹ gồm cả thực phẩm chế biến, không riêng rau tươi. Chỉ dùng để nói 'ở đâu người nông dân cũng nhận phần nhỏ', không đặt cạnh 27,6% như cùng một chỉ số."
+  },
+  {
+   "id": "f57",
+   "claim": "양파 유통비용률 72.4%를 뒤집어 보면 소비자가격 중 농가 몫은 27.6%다",
+   "claim_vi": "Ngược lại với 72,4% chi phí lưu thông, phần nông dân nhận ~27,6% giá lẻ.",
+   "value": "27.6",
+   "unit": "%",
+   "source": {
+    "outlet": "세계일보",
+    "title": "농산물가격 유통비가 절반… 무·양파는 70% 넘어",
+    "url": "https://www.segye.com/newsView/20250914508348",
+    "published": "2025-09-14"
+   },
+   "derived": {
+    "from": [
+     "f12"
+    ],
+    "calc": "100-72.4"
+   },
+   "confidence": "high",
+   "note": "Năm 2023, theo định nghĩa của aT (100% - tỷ lệ chi phí lưu thông = tỷ lệ nông dân nhận)."
+  },
+  {
+   "id": "f58",
+   "claim": "스페인은 생산비 이하 판매를 금지하고 프랑스·인도는 생산비를 반영해 가격을 정하지만, 우리나라는 직전 5년 평년 가격을 기준으로 삼아 폭락하면 생산비도 보전받지 못한다",
+   "claim_vi": "Tây Ban Nha cấm bán dưới giá thành; Pháp (luật EGalim), Ấn Độ cho tính chi phí sản xuất vào giá; Hàn Quốc dựa vào giá bình niên 5 năm nên khi sập giá nông dân không được bù chi phí.",
+   "value": "5",
+   "unit": "년",
+   "as_of": "2026-07",
+   "source": {
+    "outlet": "아시아경제",
+    "title": "[Why&Next]'양파 1㎏' 경매가 240원 vs 산지 직거래 500원",
+    "url": "https://view.asiae.co.kr/article/2026071516465852255",
+    "published": "2026-07-15",
+    "quote": "프랑스와 인도는 농민이 생산비를 반영해 시장가격을 먼저 제한할 수 있고, 스페인은 생산비 이하로 판매하는 것을 금지하는 반면, 우리나라는 직전 5년 수확기 평년 가격(최고·최저치 제외)을 기준으로 삼아 가격이 폭락하면 생산비도 보전받을 수 없다."
+   },
+   "confidence": "medium",
+   "note": "So sánh nước ngoài (theo trình bày của 전농 tại hội thảo)."
+  },
+  {
+   "id": "f59",
+   "claim": "정부는 현재 전체 도매거래의 6% 수준인 온라인 도매시장 비율을 2030년 50%까지 높이겠다고 했다",
+   "claim_vi": "Chính phủ muốn nâng tỷ trọng chợ sỉ online từ 6% lên 50% vào 2030.",
+   "value": "50",
+   "unit": "%",
+   "as_of": "2026-07",
+   "source": {
+    "outlet": "아시아경제",
+    "title": "[Why&Next]'양파 1㎏' 경매가 240원 vs 산지 직거래 500원",
+    "url": "https://view.asiae.co.kr/article/2026071516465852255",
+    "published": "2026-07-15",
+    "quote": "앞서 농식품부는 가락시장 도매시장법인의 독과점 문제를 개선하고, 유통비 절감을 유도하기 위해 현재 전체 도매거래의 6%(약 1조원) 수준인 온라인 도매시장 비율을 2030년 50%(약 7조원)까지 높이겠다는 목표를 제시했다."
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f60",
+   "claim": "온라인 도매시장 거래 7698억원 가운데 59.6%가 허위·이상 거래로 분류됐다",
+   "claim_vi": "Khảo sát: 59,6% giá trị giao dịch chợ sỉ online (trên 769,8 tỷ won) bị xếp là giao dịch giả/bất thường.",
+   "value": "59.6",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "아시아경제",
+    "title": "[Why&Next]'양파 1㎏' 경매가 240원 vs 산지 직거래 500원",
+    "url": "https://view.asiae.co.kr/article/2026071516465852255",
+    "published": "2026-07-15",
+    "quote": "이후 농식품부의 '정책지원을 받은 업체별 농수산물 온라인도매시장 거래 실태 전수조사' 결과, 조사 대상 총 거래 규모 7698억원 가운데 4584억원이 특수관계인 거래와 배송지 인접, 운송정보 미입력 등 허위·이상 거래로 분류됐다. 이는 전체 거래액의 59.6%, 물량의 61.5%에 해당한다."
+   },
+   "confidence": "medium",
+   "note": "Nỗi lo: cải cách lưu thông chưa chắc làm hành rẻ ngay."
+  },
+  {
+   "id": "f61",
+   "claim": "정부는 대형마트와 전통시장 햇양파 할인행사에 최대 40% 할인을 지원했다",
+   "claim_vi": "Chính phủ hỗ trợ giảm giá hành mới tới 40% ở siêu thị và chợ truyền thống.",
+   "value": "40",
+   "unit": "%",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "배추·무·양파값 폭락 선제 대응…비축 확대·출하 정지 추진",
+    "url": "https://www.newsis.com/view/NISX20260512_0003625359",
+    "published": "2026-05-12",
+    "quote": "대형마트와 전통시장 등을 대상으로 햇양파 할인행사를 진행해 최대 40% 할인 판매를 지원하고"
+   },
+   "confidence": "high",
+   "note": "Mẹo 1: khi tin 'giá sập' xuất hiện, tìm đợt giảm giá do chính phủ hỗ trợ (농할)."
+  },
+  {
+   "id": "f62",
+   "claim": "양파는 지름 6~9㎝의 둥근 모양이어야 등급을 받고, 수확하면 20%는 등급 외가 된다",
+   "claim_vi": "Hành phải tròn, đường kính 6-9 cm mới được xếp hạng; ~20% thu hoạch bị loại (못난이) dù ăn được.",
+   "value": "20",
+   "unit": "%",
+   "as_of": "2020",
+   "source": {
+    "outlet": "서울신문",
+    "title": "10년째 ㎏당 500원… 양파 농민의 한숨",
+    "url": "https://m.seoul.co.kr/news/plan/2020/08/20/20200820001073",
+    "published": "2020-08-20",
+    "quote": "예컨대 양파를 수확하면 20%는 등급 외다. 양파는 둥근 공 모양이면서 지름이 6~9㎝ 사이여야 등급 판정을 받는다."
+   },
+   "confidence": "medium",
+   "note": "Mẹo 2: hành 못난이/등급 외 rẻ hơn mà ăn như nhau. Số năm 2020 (1 APC)."
+  },
+  {
+   "id": "f63",
+   "claim": "양파를 오래 두고 먹으려면 차갑게보다 건조하게, 밀폐보다 통풍이 먼저다",
+   "claim_vi": "Trữ hành lâu: ưu tiên khô và thoáng hơn là lạnh và kín; bỏ túi ni lông.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "코메디닷컴",
+    "title": "\"이러니 금방 상하지\"…햇양파 한 망, 실수로 '이렇게' 보관했다?",
+    "url": "https://kormedi.com/?p=2816985",
+    "published": "2026-05-17",
+    "quote": "양파를 오래 두고 먹으려면 ‘차갑게’보다 ‘건조하게’, ‘밀폐’보다 ‘통풍’이 먼저다."
+   },
+   "confidence": "medium",
+   "note": "Mẹo 3 (trữ một túi hành mua mùa rẻ)."
+  },
+  {
+   "id": "f64",
+   "claim": "양파와 감자를 같이 두면 양파는 물러지고 감자는 싹이 빨리 올라올 수 있다",
+   "claim_vi": "Để hành chung với khoai tây: hành nhũn, khoai mọc mầm nhanh.",
+   "value": "",
+   "unit": "",
+   "as_of": "2026-05",
+   "source": {
+    "outlet": "코메디닷컴",
+    "title": "\"이러니 금방 상하지\"…햇양파 한 망, 실수로 '이렇게' 보관했다?",
+    "url": "https://kormedi.com/?p=2816985",
+    "published": "2026-05-17",
+    "quote": "같이 두면 양파는 물러지고 감자는 싹이 빨리 올라오거나 질감이 나빠질 수 있다."
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "f65",
+   "claim": "양파는 5도 이상에서 싹이 트기 쉽고 습도가 90%를 넘으면 썩을 위험이 커진다",
+   "claim_vi": "Hành dễ nảy mầm trên 5°C, dễ thối khi độ ẩm trên 90% (농촌진흥청).",
+   "value": "90",
+   "unit": "%",
+   "as_of": "2026",
+   "source": {
+    "outlet": "농촌진흥청",
+    "title": "양파 수확 후 건조·저장관리가 품질 좌우",
+    "url": "https://www.rda.go.kr/middlePopOpenPopNongsaroDBView.do?no=2266",
+    "published": "2026-06-01",
+    "quote": "양파는 5도(℃) 이상 환경에 놓이면 싹이 트기 쉽고, 습도가 90%를 넘으면 부패 위험이 커진다."
+   },
+   "confidence": "high",
+   "note": "Tài liệu cho kho trữ của nông dân; áp dụng cho nhà ở mức 'tránh nơi ẩm, nóng'. Ngày đăng trang không ghi rõ - 'published' là ước lượng (mùa thu hoạch 2026)."
+  },
+  {
+   "id": "f66",
+   "claim": "2700ha는 축구장 3800개 규모다",
+   "claim_vi": "Quy đổi chuẩn dùng trong báo Hàn: 2.700 ha = 3.800 sân bóng.",
+   "value": "3800",
+   "unit": "개",
+   "as_of": "2024",
+   "source": {
+    "outlet": "뉴데일리경제",
+    "title": "김 양식장 확대 (축구장 환산 기준)",
+    "url": "https://biz.newdaily.co.kr/site/data/html/2024/10/31/2024103100163.amp.html",
+    "published": "2024-10-31",
+    "quote": "2700ha(축구장 3800개 규모)의 김 양식장을 확대했으며 먼바다에서의 김 양식도 1000ha 규모로 최초로 시도한다."
+   },
+   "confidence": "high",
+   "note": "Chỉ dùng làm hệ số quy đổi ha -> sân bóng (1 sân ≈ 0,71 ha)."
+  },
+  {
+   "id": "f67",
+   "claim": "전남에서 갈아엎은 양파밭 220ha는 축구장 약 310개 넓이다",
+   "claim_vi": "220 ha ruộng hành bị hủy ở Jeonnam ≈ 310 sân bóng đá.",
+   "value": "309.6",
+   "unit": "개",
+   "source": {
+    "outlet": "서울신문",
+    "title": "중국산보다 싼 국산 양파… 공급과잉에 밭 갈아엎는 농민들",
+    "url": "https://m.go.seoul.co.kr/news/2026/06/23/20260623019001",
+    "published": "2026-06-23"
+   },
+   "derived": {
+    "from": [
+     "f09",
+     "f66"
+    ],
+    "calc": "220*3800/2700"
+   },
+   "confidence": "high",
+   "note": "Trên màn hình nói '축구장 300개 넘게'."
+  },
+  {
+   "id": "f68",
+   "claim": "국내 대형 덤프트럭의 주력은 적재중량 25.5톤급이다",
+   "claim_vi": "Xe ben lớn phổ biến ở Hàn chở 25,5 tấn.",
+   "value": "25.5",
+   "unit": "톤",
+   "as_of": "2024",
+   "source": {
+    "outlet": "상용차신문 (보배드림 전재)",
+    "title": "비싸도 25.5톤 덤프는 '수입산'…15톤은 경제성 '국산'",
+    "url": "https://m.bobaedream.co.kr/board/bbs_view/nnews/229142/2/31",
+    "published": "2025-04-29",
+    "quote": "지난해 적재중량 15톤 및 25.5톤급 대형 덤프트럭 시장에서 국산과 수입산(유럽산) 브랜드 간 실거래가 차이가 더욱 벌어진 것으로 나타났다."
+   },
+   "confidence": "high",
+   "note": "Hệ số quy đổi."
+  },
+  {
+   "id": "f69",
+   "claim": "출하를 막은 양파 4만8천 톤은 25톤급 덤프트럭 약 1,900대 분량이다",
+   "claim_vi": "48.000 tấn hành bị chặn không ra chợ ≈ 1.900 xe ben.",
+   "value": "1882",
+   "unit": "대",
+   "source": {
+    "outlet": "농림축산식품부",
+    "title": "양파 생산자 등 합의를 통한 수급안정 대책 추진으로 가격 회복 중 (설명자료)",
+    "url": "https://www.mafra.go.kr/bbs/home/793/578231/artclView.do",
+    "published": "2026-06-23"
+   },
+   "derived": {
+    "from": [
+     "f49",
+     "f68"
+    ],
+    "calc": "48000/25.5"
+   },
+   "confidence": "high",
+   "note": "Nói '덤프트럭 약 천구백 대'."
+  },
+  {
+   "id": "f70",
+   "claim": "1인당 연간 양파 25.8㎏은 하루 약 71g, 중간 크기 양파 반 개 남짓이다",
+   "claim_vi": "25,8 kg/năm ≈ 71 g/ngày mỗi người.",
+   "value": "70.68",
+   "unit": "g/일",
+   "source": {
+    "outlet": "경향신문",
+    "title": "\"인건비도 못 건져\" 갈아엎는 양파밭···수입산보다 싼 국산 양파",
+    "url": "https://www.khan.co.kr/article/202606270600041/",
+    "published": "2026-06-27"
+   },
+   "derived": {
+    "from": [
+     "f29"
+    ],
+    "calc": "25.8*1000/365"
+   },
+   "confidence": "medium",
+   "note": "'반 개 남짓' giả định một củ trung bình ~150 g - không có nguồn; trên màn hình chỉ nói '하루 칠십 그램 정도'."
+  },
+  {
+   "id": "f71",
+   "claim": "1인당 양파 소비는 5년 새 약 16.5% 줄었다",
+   "claim_vi": "Tiêu thụ hành/người giảm ~16,5% trong 5 năm (2019-2024).",
+   "value": "16.5",
+   "unit": "%",
+   "source": {
+    "outlet": "경향신문",
+    "title": "\"인건비도 못 건져\" 갈아엎는 양파밭···수입산보다 싼 국산 양파",
+    "url": "https://www.khan.co.kr/article/202606270600041/",
+    "published": "2026-06-27"
+   },
+   "derived": {
+    "from": [
+     "f29"
+    ],
+    "calc": "(30.9-25.8)/30.9*100"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "f72",
+   "claim": "뉴스에선 양파값이 폭락했다는데 마트 가보면 그렇게 싸지도 않다는 소비자 반응이 나왔다",
+   "claim_vi": "Phản ứng người tiêu dùng (2022): báo nói giá sập mà ra siêu thị thấy không rẻ.",
+   "value": "",
+   "unit": "",
+   "as_of": "2022",
+   "source": {
+    "outlet": "제주투데이",
+    "title": "멀쩡한 양파밭, 왜 갈아엎나",
+    "url": "https://www.ijejutoday.com/news/articleView.html?idxno=228901",
+    "published": "2022-04-25",
+    "quote": "“뉴스에선 양파값이 폭락했다는데…. 마트 가보면 그렇게 싸지도 않아요.”"
+   },
+   "confidence": "high",
+   "note": "Niềm tin khán giả; trùng với top comment YouTube 2026 (xem controversies)."
+  },
+  {
+   "id": "f73",
+   "claim": "작년 5월 상순 양파 도매가격은 ㎏당 약 1,020원이었다",
+   "claim_vi": "Đầu tháng 5/2025 giá sỉ hành ~1.020 won/kg (suy từ 504 won, -50,6%).",
+   "value": "1020.2",
+   "unit": "원/kg",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "배추·무·양파값 폭락 선제 대응…비축 확대·출하 정지 추진",
+    "url": "https://www.newsis.com/view/NISX20260512_0003625359",
+    "published": "2026-05-12"
+   },
+   "derived": {
+    "from": [
+     "f01",
+     "f02"
+    ],
+    "calc": "504*100/(100-50.6)"
+   },
+   "confidence": "high",
+   "note": "So với cùng kỳ năm trước (전년 대비) trong cùng bài; dùng 'tầm/쯤' khi đọc."
+  },
+  {
+   "id": "f74",
+   "claim": "작년 5월 상순 양파 소매가격은 ㎏당 약 2,392원이었다",
+   "claim_vi": "Đầu tháng 5/2025 giá lẻ hành ~2.392 won/kg (suy từ 1.887 won, -21,1%).",
+   "value": "2391.6",
+   "unit": "원/kg",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "배추·무·양파값 폭락 선제 대응…비축 확대·출하 정지 추진",
+    "url": "https://www.newsis.com/view/NISX20260512_0003625359",
+    "published": "2026-05-12"
+   },
+   "derived": {
+    "from": [
+     "f01",
+     "f02"
+    ],
+    "calc": "1887*100/(100-21.1)"
+   },
+   "confidence": "high",
+   "note": "So với cùng kỳ năm trước (전년 대비) trong cùng bài; dùng 'tầm/쯤' khi đọc."
+  },
+  {
+   "id": "f75",
+   "claim": "1년 새 양파 소매가격은 ㎏당 약 505원 내렸다",
+   "claim_vi": "Trong 1 năm giá lẻ giảm ~505 won/kg.",
+   "value": "504.6",
+   "unit": "원/kg",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "배추·무·양파값 폭락 선제 대응…비축 확대·출하 정지 추진",
+    "url": "https://www.newsis.com/view/NISX20260512_0003625359",
+    "published": "2026-05-12"
+   },
+   "derived": {
+    "from": [
+     "f01",
+     "f02"
+    ],
+    "calc": "1887*100/(100-21.1)-1887"
+   },
+   "confidence": "high",
+   "note": "So với cùng kỳ năm trước (전년 대비) trong cùng bài; dùng 'tầm/쯤' khi đọc."
+  },
+  {
+   "id": "f76",
+   "claim": "1년 새 양파 도매가격은 ㎏당 약 516원 내렸다",
+   "claim_vi": "Trong 1 năm giá sỉ giảm ~516 won/kg - gần bằng mức giảm của giá lẻ tính bằng won.",
+   "value": "516.2",
+   "unit": "원/kg",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "배추·무·양파값 폭락 선제 대응…비축 확대·출하 정지 추진",
+    "url": "https://www.newsis.com/view/NISX20260512_0003625359",
+    "published": "2026-05-12"
+   },
+   "derived": {
+    "from": [
+     "f01",
+     "f02"
+    ],
+    "calc": "504*100/(100-50.6)-504"
+   },
+   "confidence": "high",
+   "note": "So với cùng kỳ năm trước (전년 대비) trong cùng bài; dùng 'tầm/쯤' khi đọc."
+  },
+  {
+   "id": "f77",
+   "claim": "작년 5월 상순에도 마트값과 도매값의 차이는 ㎏당 약 1,371원이었다",
+   "claim_vi": "Đầu tháng 5/2025 khoảng chênh lẻ-sỉ ~1.371 won/kg - gần bằng năm 2026 (1.383).",
+   "value": "1371.4",
+   "unit": "원/kg",
+   "source": {
+    "outlet": "뉴시스",
+    "title": "배추·무·양파값 폭락 선제 대응…비축 확대·출하 정지 추진",
+    "url": "https://www.newsis.com/view/NISX20260512_0003625359",
+    "published": "2026-05-12"
+   },
+   "derived": {
+    "from": [
+     "f01",
+     "f02"
+    ],
+    "calc": "1887*100/(100-21.1)-504*100/(100-50.6)"
+   },
+   "confidence": "high",
+   "note": "So với cùng kỳ năm trước (전년 대비) trong cùng bài; dùng 'tầm/쯤' khi đọc."
+  },
+  {
+   "id": "f78",
+   "claim": "한 신문 기사는 도매법인 편에서, 20%대 영업이익률은 위탁수수료가 매출로 잡혀 생기는 착시 효과라고 반박했다",
+   "claim_vi": "Một bài báo đứng về phía các công ty đấu giá phản bác: biên lãi ~20% là ảo giác vì hoa hồng được tính là doanh thu.",
+   "value": "",
+   "unit": "",
+   "as_of": "2025-06",
+   "source": {
+    "outlet": "서울신문 (다음뉴스 전재)",
+    "title": "‘금사과’는 도매법인 탓? 날씨 탓!… “법인·농민은 경제 공동체” [유통 패러다임 바꾼 ‘가락시장 40년’]",
+    "url": "https://v.daum.net/v/20250619050212161",
+    "published": "2025-06-19",
+    "quote": "Q. 가락시장의 5대 도매시장법인(서울·중앙·동화·한국·대아청과)의 영업이익률이 20%대라는데. A. 착시 효과다. 일반 기업들은 거래 금액을 매출로 잡아 영업이익률을 계산하지만, 도매시장법인은 위탁수수료가 매출로 계산되면서 실제보다 높은 이익률이 나는 것처럼 보이는 것이다."
+   },
+   "confidence": "medium",
+   "note": "Q&A của phóng viên 서울신문 (강동용·이영준) trong loạt bài 가락시장 40년, đứng về phía 도매법인; không trích người của công ty. Lời đọc: \"작년 한 신문은 법인 편에서 이렇게 반박했어요.\""
+  },
+  {
+   "id": "f79",
+   "claim": "같은 기사는 도매법인 편에서, 전체 거래액을 기준으로 한 이익률은 0.8~0.9% 수준에 불과하다고 반박했다",
+   "claim_vi": "Cùng bài báo (đứng về phía công ty): tính trên tổng giao dịch, lãi chỉ 0,8-0,9%.",
+   "value": "0.8~0.9",
+   "unit": "%",
+   "as_of": "2025-06",
+   "source": {
+    "outlet": "서울신문 (다음뉴스 전재)",
+    "title": "‘금사과’는 도매법인 탓? 날씨 탓!… “법인·농민은 경제 공동체” [유통 패러다임 바꾼 ‘가락시장 40년’]",
+    "url": "https://v.daum.net/v/20250619050212161",
+    "published": "2025-06-19",
+    "quote": "수수료 기준으론 이익률이 20%처럼 보이지만 전체 거래액을 기준으로 계산한 이익률은 0.8~0.9% 수준에 불과하다."
+   },
+   "confidence": "medium",
+   "note": "Lời đọc: '거래액으로 치면 백 원어치에 1원도 안 남는다' (0,8-0,9원 / 100원). Cùng bài với f78, lập trường của phía doanh nghiệp."
+  },
+  {
+   "id": "f80",
+   "claim": "올해 1월 말 양파 도매가격은 1년 새 ㎏당 약 390원 내렸다",
+   "claim_vi": "Cuối tháng 1/2026 giá sỉ giảm ~390 won/kg so với năm trước (suy từ 1.022 won, -27,6%).",
+   "value": "389.6",
+   "unit": "원/kg",
+   "source": {
+    "outlet": "머니투데이 (뉴스1)",
+    "title": "양파 도매가 전년 대비 27% 급락…저장 물량 8.7% 증가",
+    "url": "https://www.mt.co.kr/economy/2026/02/04/2026020410153775648",
+    "published": "2026-02-04"
+   },
+   "derived": {
+    "from": [
+     "f42"
+    ],
+    "calc": "1022*100/(100-27.6)-1022"
+   },
+   "confidence": "high",
+   "note": "So với f81 (giá lẻ giảm ~410 won): tính bằng won, sỉ và lẻ giảm gần bằng nhau lần thứ hai. Hai mốc cách nhau vài ngày (cuối tháng 1 / ngày 3/2)."
+  },
+  {
+   "id": "f81",
+   "claim": "같은 무렵 양파 소매가격은 1년 새 ㎏당 약 410원 내렸다",
+   "claim_vi": "Cùng lúc (3/2/2026) giá lẻ giảm ~410 won/kg so với năm trước (suy từ 2.343 won, -14,9%).",
+   "value": "410.2",
+   "unit": "원/kg",
+   "source": {
+    "outlet": "머니투데이 (뉴스1)",
+    "title": "양파 도매가 전년 대비 27% 급락…저장 물량 8.7% 증가",
+    "url": "https://www.mt.co.kr/economy/2026/02/04/2026020410153775648",
+    "published": "2026-02-04"
+   },
+   "derived": {
+    "from": [
+     "f43"
+    ],
+    "calc": "2343*100/(100-14.9)-2343"
+   },
+   "confidence": "high",
+   "note": "Lời đọc không nói số: '원으로 따지면 이번에도 비슷한 만큼 내렸습니다'."
+  },
+  {
+   "id": "f82",
+   "claim": "농산물 유통비용 가운데 이윤은 셋에 하나가 안 된다 (14.6 ÷ 49.2 ≈ 30%)",
+   "claim_vi": "Trong chi phí lưu thông nông sản (49,2% giá tiêu dùng), phần lợi nhuận (14,6% giá tiêu dùng) chưa tới 1/3.",
+   "value": "29.67",
+   "unit": "%",
+   "source": {
+    "outlet": "디지털타임스",
+    "title": "농산물값, 절반 이상은 '유통비용'…배추·무는 최대 70% 달해",
+    "url": "https://www.dt.co.kr/article/12017732",
+    "published": "2025-09-14"
+   },
+   "derived": {
+    "from": [
+     "f13",
+     "f16"
+    ],
+    "calc": "14.6*100/49.2"
+   },
+   "confidence": "medium",
+   "note": "Cả hai số đều là % trên giá tiêu dùng của toàn bộ nông sản 2023 (KREI/aT: 직접비 17,1 + 간접비 17,5 + 이윤 14,6 = 49,2). Không có số riêng cho hành."
+  },
+  {
+   "id": "f83",
+   "claim": "3~5월에 나오는 조생종은 수확 즉시 출하되고, 6월 이후 수확·출하하는 중만생종은 출하 후 장기간 저장한다",
+   "claim_vi": "Hành sớm (tháng 3-5) bán ngay khi thu hoạch; hành chính vụ/muộn (중만생종, từ tháng 6) được trữ lâu.",
+   "value": "6",
+   "unit": "월",
+   "as_of": "2023-03",
+   "source": {
+    "outlet": "경인일보",
+    "title": "[新팔도명물] 식탁의 명품조연… 수분 가득 머금은 '제주 양파'",
+    "url": "https://www.kyeongin.com/article/1631170",
+    "published": "2023-03-22",
+    "quote": "올해 제주지역 양파 예상 생산량은 3~5월에 수확·출하하는 조생종이 4만3천480t, 6월 이후 수확·출하하는 중만생종이 6천110t 등 총 4만9천590t의 양파가 수확될 것으로 예상되고 있다. 출하 후 장기간 저장하는 중만생종과는 달리 조생종 양파는 수확되는 즉시 출하가 이뤄진다."
+   },
+   "confidence": "high",
+   "note": "Mẹo 1: hành sớm mua vừa đủ ăn; muốn để dành thì đợi hành 중만생 từ tháng 6."
+  }
+ ],
+ "controversies": [
+  {
+   "topic": "마트는 그대로다 (가격이 안 내려온다)",
+   "what_viewers_believe": "\"풍년 이라며 시장 마트엔 가격이 왜 그런건가요?\" (164 likes), \"마트갔더니 안싸던데..\", \"마트에는 가격이 그대로인데\", \"kg당 800원?? 마트엔 3000원 정도 하는데\" (MBN 뉴스7 '\"제발 양파 좀 사주세요\" 대풍작에 가격 뚝…농민들은 밭 갈아엎어', 2026-05-18, 4.6만 views, YouTube T_78mhWkHck)",
+   "fact_ids": [
+    "f01",
+    "f02",
+    "f03",
+    "f39",
+    "f40",
+    "f43",
+    "f72"
+   ],
+   "handle": "Đây chính là HALF-RIGHT: khán giả đúng một nửa. Giá lẻ có giảm (-21%) nhưng sỉ giảm -51%; khoảng chênh ~1.200-1.400 won/kg gần như cố định nên giá lẻ giảm ít. Sửa nhẹ 'mart 3000원' : số KAMIS trung bình là 1.887원/kg (tùy cửa hàng, loại đóng gói)."
+  },
+  {
+   "topic": "중국산 대량 수입 탓",
+   "what_viewers_believe": "\"정부는 가격조절용이라면서 중국산 양파 대량수입 판매. 이걸 중단해야 우리 농민 살아간다\" (64 likes), \"문제는 정부의 중국산 대량수입\" (51 likes); có người phản bác: \"가격이 안내리는게 문제지 중국산이 문제가 아닐텐데\" (83 likes) (cùng video MBN)",
+   "fact_ids": [
+    "f30",
+    "f31",
+    "f32",
+    "f33",
+    "f34",
+    "f35"
+   ],
+   "handle": "Công bằng: nhập khẩu 2025 là 82.626 tấn (ngang bình niên) nhưng giá nhập rẻ, đè giá đầu năm 2026. Nhưng trong mùa sập giá 2026, hành nội (821원) rẻ hơn hành nhập (1.500원) và nhập tươi giảm mạnh - nên không phải thủ phạm chính của mùa này. Phần còn lại: nhà hàng dùng hành nhập bóc sẵn; hành nhập lại tăng từ tháng 12 (285 tấn/7 ngày). An toàn: có ca tồn dư thuốc gấp 5 lần, lô không đạt bị trả về/hủy. Nói 1-2 câu, không kích động bài Trung Quốc."
+  },
+  {
+   "topic": "중간상인·도매법인 폭리",
+   "what_viewers_believe": "\"이게 도매상 탓이지 뭔 정부탓\", \"저온창고 까지 다 갖추고 있는 능력있는자들의 횡포\" (MBC 뉴스투데이 2022 '양파 가격 80% 폭락' YouTube AXCE4YFySBY); \"유통비용이 71%이면 … 차익도 얻는건데\" (KBS 2019)",
+   "fact_ids": [
+    "f12",
+    "f16",
+    "f18",
+    "f19",
+    "f20",
+    "f21",
+    "f54"
+   ],
+   "handle": "Có phần đúng: 5 công ty đấu giá Garak lãi 23,87%/năm, từng bị phạt 116억 vì thông đồng phí; kho trữ có quyền chờ giá. Nhưng 72,4% chi phí lưu thông chủ yếu là chi phí thật (nhân công, bao bì, vận chuyển, hao hụt, mặt bằng); phần lãi của cả chuỗi nông sản ~14,6%. Không gọi tên ai là 'thủ phạm'."
+  },
+  {
+   "topic": "세금으로 밭 갈아엎기 / 차라리 공짜로 나눠줘라",
+   "what_viewers_believe": "\"서민들 그냥 캐가라 하지, 아깝게 갈아엎고 쑈합니다\", \"내가낸 세금으로 니들 도와주는거 난 반댈세\", \"떨어지면 떨어진대로 서민들도 싸게좀 먹자\" (MBC 2022 video)",
+   "fact_ids": [
+    "f10",
+    "f11",
+    "f45",
+    "f49",
+    "f25"
+   ],
+   "handle": "Giải thích ngắn: hủy tại ruộng là công cụ từ 1995; tiền hỗ trợ nông dân cũng tự gánh 20%, và mức hỗ trợ (8.200원/평) thấp hơn chi phí (13.000원/평). Hành sớm không trữ được; thu hoạch tốn công (thu hoạch/vận chuyển > giá bán) nên cho không cũng tốn tiền. Không phán xét."
+  },
+  {
+   "topic": "매년 반복 (올해 폭락, 내년 폭등)",
+   "what_viewers_believe": "\"올해 양패풍작이라 가격떨어졌으니 내년엔 양파말고 다른작물하겠죠 양파값다시 오르고 … 매년 반복이죠\" (MBC 2022 video)",
+   "fact_ids": [
+    "f44",
+    "f46",
+    "f47",
+    "f51",
+    "f52",
+    "f37",
+    "f38"
+   ],
+   "handle": "Khán giả nói đúng và số liệu xác nhận: 2022 thiếu (-24,2%), 2025 và 2026 dư; 2027 diện tích dự định -6,3%, nông dân chuyển sang tỏi; tháng 12/2026 giá lẻ đã +19,8%. Dùng làm đoạn 'nỗi lo tương lai'."
+  }
+ ],
+ "seasonal_hook": "Giữa tháng 12/2026: kho hành trữ cạn (310 nghìn tấn, -14,1%), giá sỉ cao hơn bình niên 16,5% và giá lẻ 2.469원/kg tăng 22% trong một tháng - người xem vừa thấy 'mùa xuân cày bỏ ruộng' giờ lại thấy hành đắt. Đồng thời diện tích trồng vụ 2027 giảm 6,3% và hành nhập đang tăng: đúng lúc để giải thích vì sao giá hành chỉ 'lên nhanh, xuống chậm' ở siêu thị."
+}
