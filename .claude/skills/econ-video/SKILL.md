@@ -17,9 +17,37 @@ A video's files live in `data/studio/<slug>/`; its deliverable is `data/upload/<
 
 ## 0. Start
 
+0. **Triage every topic before anything is added** (a list, a single topic, or a topic said in
+   chat). Read each one and sort it into exactly one bucket:
+   - `econ`: a money question about one thing the viewer buys, owns or sees priced, with an "A인데 B"
+     paradox (prices, costs, who pays, why a business or product rises or falls). Food prices and
+     food companies are econ.
+   - `cook`: how to cook, prepare, store or pick a dish or ingredient (recipe, kitchen tip).
+   - `unclear`: fits neither niche (pets, gardening, health, history, travel...), or fits only with
+     an angle you would have to invent, or the premise may not hold in the video's country (a
+     Vietnamese reality such as dirt roads in villages may not be true in Korea or Japan).
+
+   `econ` and `cook` topics go on to step 1. **Do not add an `unclear` topic and do not research it.**
+   Ask the owner, in Vietnamese, with AskUserQuestion (several unclear topics → one question each,
+   up to 4 per call; more → ask in rounds), naming the topic in the question. Offer concrete choices
+   you have worked out, for example:
+   - "Làm thành video kinh tế với góc: <a household-money angle you propose, in one line>";
+   - "Làm thành video nấu ăn: <the dish/tip it could become>" (only when one exists);
+   - "Bỏ đề tài này";
+   and the owner can always answer "Other" with their own description. When even the angle is not
+   clear, ask instead for a short description: what the video should explain, who it is for, which
+   country, and what the viewer should take away. Add the topic only after the answer, with the
+   niche and the chosen angle written as a note under it in the list file (`> góc: ...`), so the
+   researcher starts from the owner's angle. A topic the owner drops is left out; say so in the report.
 1. A list file given → `studio add <file> [--lang ja]`. The file may switch language with a line
    `lang: ja` or tag one item `[ja] topic`; `--lang` is only the default (ko). A single topic →
    write it to a one-line .txt in the scratchpad and add that. `studio queue` shows everything.
+   **Niche**: a list may mix economy and cooking topics. `studio add` guesses each topic's niche from
+   its words and prints `[ko/cook (đoán)]`. Before adding, read every topic yourself: a dish, recipe,
+   cooking or kitchen tip is `cook` (`cook-video` skill, Korean only); an economy question is `econ`
+   (a price, company or market topic about food is still econ: "김치 가격이 오른 이유"). Tag topics
+   the guess would miss with `[cook]` / `[econ]` in the file, or fix after adding with
+   `studio set-niche <slug> econ|cook`. Tell the owner which niche each topic got.
 2. `studio doctor`. It must show the AI33 key and a voice id for every language in the queue.
    Missing → tell the user the exact `.env` lines (`AI33_API_KEY=…`, `STUDIO_VOICE_ID_KO=…` /
    `STUDIO_VOICE_ID_JA=…` from `studio voices --lang <code>`, optional `STUDIO_CHANNEL_NAME_KO=…` /

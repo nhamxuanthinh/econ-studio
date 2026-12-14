@@ -13,8 +13,11 @@ this file lists what differs.
 
 ## 0. Start
 
-1. A list file → `studio add <file> --niche cook` (or a line `niche: cook` in the file; it applies to
-   the items below it). One dish → write it to a one-line .txt in the scratchpad and add that.
+1. A list file → `studio add <file>`: each topic's niche is guessed from its words (`(đoán)` in the
+   output); check every guess, and triage unclear topics with the owner before adding them, as in econ-video
+   SKILL.md step 0. Force with `--niche cook`, a line
+   `niche: cook`, a `[cook]` tag on one topic, or afterwards `studio set-niche <slug> cook`. One dish →
+   write it to a one-line .txt in the scratchpad and add that.
 2. `studio doctor`: the AI33 key and the Korean voice must be set. `PEXELS_API_KEY` /
    `PIXABAY_API_KEY` matter more here than for econ: backgrounds are real clips.
 
