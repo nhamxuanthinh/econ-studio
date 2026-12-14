@@ -43,6 +43,9 @@ def repr_term(t: str, code: str = "ko") -> str:
 
 
 def build(slug: str) -> dict:
+    if project.niche(slug) == "cook":
+        from . import cook
+        return cook.build(slug)
     sc = project.load(slug, "script.json")
     fx = {x["id"]: x for x in project.load(slug, "facts.json")["facts"]}
     p = project.load(slug, "package.json")
@@ -140,7 +143,7 @@ def write_script(slug: str) -> None:
     """<slug>_script.txt = đúng chữ đưa vào giọng đọc (tts); <slug>_script_vi.txt = câu gốc + tiếng Việt;
     <slug>_kich_ban_goc.md = kịch bản gốc (script.json) dạng dễ đọc: đoạn, nhân vật, nguồn số liệu từng câu."""
     sc = project.load(slug, "script.json")
-    fx = {x["id"]: x for x in project.load(slug, "facts.json")["facts"]}
+    fx = {x["id"]: x for x in project.load(slug, "facts.json", {"facts": []})["facts"]}   # video cook: không có facts
     p = project.load(slug, "package.json")
     up = project.upload_dir(slug)
     for old in ("script.txt", "script_vi.txt"):
@@ -150,7 +153,8 @@ def write_script(slug: str) -> None:
     voice, vi, last = [], [], None
     md = [f"# Kịch bản gốc · {slug}", "", f"**Tiêu đề:** {p.get('title', '')}", "",
           f"- Video: `{project.video_name(slug)}` · ngôn ngữ: {langs.of(slug).code}",
-          f"- Thuật ngữ tự đặt: {sc.get('coined_term', '')}"]
+          f"- Thuật ngữ tự đặt: {sc.get('coined_term', '')}" if sc.get("coined_term") else
+          f"- Bí quyết giấu ('이것'): {sc.get('hidden_fix', '')} · thói quen bị cấm: {sc.get('ban', '')}"]
     for c in sc.get("characters", []):
         md.append(f"- Nhân vật: {c['name']}" + (f", {c['age']} tuổi" if c.get("age") else "")
                   + (" (hư cấu)" if c.get("fictional") else ""))

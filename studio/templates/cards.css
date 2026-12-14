@@ -178,3 +178,38 @@ body.plate #shade, body.plate #topic, body.plate #logo, body.plate #layer, body.
 .clipcap { position: fixed; left: 96px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
 .clipcap .label { align-self: flex-start; }
 .clipcap .t { font: 64px/1.25 var(--display); color: #fff; text-shadow: 0 4px 14px rgba(0,0,0,.6); word-break: keep-all; white-space: pre-line; }
+
+/* ---------- ngách nấu ăn (body.cook): cảnh nấu rõ nét là nội dung chính ---------- */
+body.cook #bg { inset: 0; }
+body.cook #bg img { filter: none; }
+body.cook #shade { display: none; }
+body.cook #topic { display: none; }
+body.cook #logo { left: 40px; right: auto; top: 28px; font-size: 34px; }
+body.cook #sub { bottom: 56px; }
+body.cook #sub span { background: rgba(40,40,40,.55); color: #fff; font: 74px/1.22 var(--display); padding: 10px 34px 14px;
+  -webkit-text-stroke: 10px #000; paint-order: stroke fill; letter-spacing: 0; border-radius: 6px; }
+.ck-step { position: fixed; right: 52px; top: 44px; background: #ffd43b; color: #1d2a55; font: 46px var(--display);
+  padding: 10px 26px 12px; border: 6px solid #1d2a55; border-radius: 10px; box-shadow: 0 8px 18px rgba(0,0,0,.35); white-space: nowrap; }
+.ck-mark { position: fixed; left: 1200px; top: 250px; width: 300px; height: 300px; filter: drop-shadow(0 8px 12px rgba(0,0,0,.45)); }
+.ck-mark svg { width: 100%; height: 100%; }
+.ck-xo { position: fixed; right: 60px; top: 300px; min-width: 420px; max-width: 640px; background: #fff; border-radius: 12px;
+  border-top: 10px solid #1d2a55; padding: 22px 30px; box-shadow: 0 14px 30px rgba(0,0,0,.4); display: flex; flex-direction: column; gap: 14px; }
+.ck-xo .row { display: flex; align-items: center; gap: 16px; font: 44px var(--body); color: #222; }
+.ck-xo .row .mk { font: 48px var(--display); width: 50px; text-align: center; }
+.ck-xo .row.x .mk { color: #e8231c; } .ck-xo .row.o .mk { color: #19b34a; }
+.ck-xo .row.x .tx { text-decoration: line-through; text-decoration-color: #e8231c; text-decoration-thickness: 5px; color: #555; }
+.ck-meter { position: fixed; right: 60px; top: 150px; width: 520px; background: rgba(20,30,70,.88); border: 5px solid #ffd43b;
+  border-radius: 12px; padding: 14px 24px 22px; }
+.ck-meter .ends { display: flex; justify-content: space-between; font: 36px var(--body); color: #fff; margin-bottom: 26px; }
+.ck-meter .track { position: relative; height: 22px; border-radius: 11px; background: linear-gradient(90deg, #8a7a52, #e9e2cf 55%, #9fe3ff); }
+.ck-meter .arrow { position: absolute; top: -40px; transform: translateX(-50%); font: 40px/1 sans-serif; color: #ffd43b;
+  text-shadow: 0 2px 4px #000; }
+.ck-badge { position: fixed; right: 60px; top: 150px; width: 150px; height: 130px; background: #fff; border-radius: 22px;
+  display: flex; align-items: center; justify-content: center; font: 92px var(--display); color: #1d2a55;
+  box-shadow: 0 10px 22px rgba(0,0,0,.4); }
+.ck-badge.warn { color: #e8231c; }
+.ck-num { position: fixed; right: 90px; top: 250px; text-align: right; }
+.ck-num .s { font: 64px var(--display); color: #fff; -webkit-text-stroke: 10px #000; paint-order: stroke fill; margin-right: 60px; }
+.ck-num .v { font: 230px/1 var(--display); color: #ffd43b; -webkit-text-stroke: 16px #000; paint-order: stroke fill;
+  filter: drop-shadow(0 8px 10px rgba(0,0,0,.5)); }
+.ck-num .v small { font-size: 110px; }

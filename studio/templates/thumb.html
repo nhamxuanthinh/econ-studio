@@ -32,6 +32,16 @@ body.photo #tag { top: auto; bottom: 34px; font-size: 54px; }
 #curve { position: absolute; width: 300px; height: 300px; display: none; }
 #tag { position: absolute; right: 26px; top: 356px; font-family: var(--display); font-size: 46px; color: #b6ff3b;
   -webkit-text-stroke: 7px #0b3d10; paint-order: stroke fill; transform: rotate(-6deg); transform-origin: right center; white-space: nowrap; }
+/* kiểu "cook" (kênh 오천년의 지혜): ảnh món tràn khung, 3-4 dòng chữ to bên trái, mỗi dòng một màu, [từ] trên băng đỏ */
+body.cook #pics { height: 720px; }
+body.cook #pics img { filter: saturate(1.25) contrast(1.08); }
+#cook { position: absolute; left: 0; top: 0; bottom: 0; width: 1280px; display: none; flex-direction: column; justify-content: center;
+  gap: 6px; padding: 18px 30px; background: linear-gradient(90deg, rgba(0,0,0,.72), rgba(0,0,0,.45) 45%, rgba(0,0,0,0) 70%); }
+body.cook #cook { display: flex; }
+body.cook #band, body.cook #tag { display: none; }
+#cook .c { align-self: flex-start; font-family: var(--display); font-size: 120px; line-height: 1.08; white-space: nowrap; letter-spacing: -2px;
+  -webkit-text-stroke: 16px #000; paint-order: stroke fill; }
+#cook .c em { font-style: normal; color: #fff; background: #e8231c; padding: 0 10px; -webkit-text-stroke: 12px #000; }
 </style>
 </head>
 <body>
@@ -43,6 +53,7 @@ body.photo #tag { top: auto; bottom: 34px; font-size: 54px; }
     <path d="M182 160 L 292 230 L 182 296 Z" fill="#ff2a1a" stroke="#000" stroke-width="9" stroke-linejoin="round"/></svg>
   <div id="band"><div id="l1" class="l"></div><div id="l2" class="l"></div></div>
   <div id="tag"></div>
+  <div id="cook"></div>
 </div>
 <script>
 function fit(el, max) { let s = parseFloat(getComputedStyle(el).fontSize); while (el.scrollWidth > max && s > 30) { s -= 2; el.style.fontSize = s + "px"; } }
@@ -52,7 +63,11 @@ window.renderThumb = async function (d) {
   pics.innerHTML = (d.images || []).map(u => `<img src="${u}">`).join("");
   document.getElementById("arrow").style.display = (d.images || []).length === 2 && d.arrow ? "block" : "none";
   const photo = d.style === "photo";
-  document.body.className = photo ? "photo" : "";
+  document.body.className = d.style === "cook" ? "cook" : photo ? "photo" : "";
+  const COOK = ["#ffe600", "#7dff3b", "#ffffff", "#33e0ff"];
+  const cook = document.getElementById("cook");
+  const escC = s => String(s ?? "").replace(/[&<>"]/g, ch => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"})[ch]);
+  cook.innerHTML = (d.lines || []).map((t, i) => `<div class="c" style="color:${(d.colors || [])[i] || COOK[i % 4]}">${escC(t).replace(/\[([^\]]+)\]/g, "<em>$1</em>")}</div>`).join("");
   const l1 = document.getElementById("l1"), l2 = document.getElementById("l2");
   const esc = s => String(s ?? "").replace(/[&<>"]/g, ch => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"})[ch]);
   const hl = s => esc(s).replace(/\[([^\]]+)\]/g, "<em>$1</em>");
@@ -70,6 +85,7 @@ window.renderThumb = async function (d) {
   await document.fonts.ready;
   await Promise.all([...document.images].map(im => im.decode()));
   fit(l1, 1228); fit(l2, 1228);
+  for (const el of document.querySelectorAll("#cook .c")) fit(el, 900);
   return true;
 };
 </script>

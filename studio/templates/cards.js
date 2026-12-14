@@ -86,13 +86,32 @@ const CARDS = {
       ${c.tag ? `<div class="corner tag">${esc(c.tag)}</div>` : ""}</div>
       <div class="clipcap" style="top:${y}px;height:${h}px;width:${x - 150}px">${label(c.label)}
       <div class="t">${esc(c.caption)}</div></div>`; },
+
+  // ---- ngách nấu ăn (kênh mẫu 오천년의 지혜): nền là cảnh nấu rõ nét, thẻ nhỏ ở góc, không che tay/nồi ----
+  // nhãn bước góc trên phải: vàng, viền xanh đậm
+  step: (c) => `<div class="ck-step">${esc(c.text)}</div>`,
+  // ✕ đỏ (cách sai) / ○ xanh (cách đúng) cỡ lớn giữa-phải
+  mark: (c) => `<div class="ck-mark"><svg viewBox="0 0 300 300">${c.mark === "o"
+      ? '<circle cx="150" cy="150" r="112" fill="none" stroke="#fff" stroke-width="62"/><circle cx="150" cy="150" r="112" fill="none" stroke="#19b34a" stroke-width="42"/>'
+      : '<path d="M48 48 L252 252 M252 48 L48 252" stroke="#fff" stroke-width="70" stroke-linecap="round"/><path d="M48 48 L252 252 M252 48 L48 252" stroke="#e8231c" stroke-width="48" stroke-linecap="round"/>'}</svg></div>`,
+  // giấy ghi chú trắng, mỗi dòng ✕ (gạch ngang) hoặc ○
+  xo: (c) => `<div class="ck-xo">${(c.items || []).map(x => `<div class="row ${x.mark === "o" ? "o" : "x"}">
+      <span class="mk">${x.mark === "o" ? "○" : "✕"}</span><span class="tx">${esc(x.text)}</span></div>`).join("")}</div>`,
+  // thanh đo hai đầu (탁함 ↔ 맑음), mũi tên ở value 0-100
+  meter: (c) => { const p = Math.max(0, Math.min(100, +c.value || 0));
+    return `<div class="ck-meter"><div class="ends"><span>${esc(c.left)}</span><span>${esc(c.right)}</span></div>
+      <div class="track"><div class="arrow" style="left:${p}%">▼</div></div></div>`; },
+  // huy hiệu "+1" (thêm nguyên liệu) / "!" (lưu ý)
+  badge: (c) => `<div class="ck-badge ${c.text === "!" ? "warn" : ""}">${esc(c.text)}</div>`,
+  // số to vàng: thời gian / lượng ("딱" nhỏ phía trên)
+  num: (c) => `<div class="ck-num">${c.sub ? `<div class="s">${esc(c.sub)}</div>` : ""}<div class="v">${esc(c.value)}<small>${esc(c.unit)}</small></div></div>`,
 };
 
 window.CARD_TYPES = Object.keys(CARDS);
 
 // Lớp nền (plate) và lớp thẻ (overlay) vẽ riêng; ffmpeg ghép nền video/ảnh với overlay trong suốt.
-window.renderPlate = async function (url) {
-  document.body.className = "plate";
+window.renderPlate = async function (url, niche) {
+  document.body.className = "plate" + (niche === "cook" ? " cook" : "");
   const im = document.getElementById("bgimg");
   im.src = url;
   await im.decode();
@@ -101,7 +120,7 @@ window.renderPlate = async function (url) {
 
 window.renderBeat = async function (b) {
   const overlay = !b.bg;                          // không có nền -> chụp trong suốt
-  document.body.className = overlay ? "overlay" : "";
+  document.body.className = (overlay ? "overlay" : "") + (b.niche === "cook" ? " cook" : "");
   document.documentElement.style.background = overlay ? "transparent" : "";
   document.getElementById("bgimg").src = b.bg || "";
   document.documentElement.lang = b.lang || "ko";

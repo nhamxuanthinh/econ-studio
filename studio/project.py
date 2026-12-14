@@ -86,12 +86,23 @@ def _docx_text(path: Path) -> str:
 LANG_LINE = re.compile(r"(?i)^\s*(lang|language|ngôn ngữ|thị trường)\s*:\s*([a-z]{2})\s*$")
 NOTE = re.compile(r"(?i)^(ghi chú|note|메모|メモ|備考)\s*[:：]\s*")
 LANG_TAG = re.compile(r"(?i)^\[(ko|ja|[a-z]{2})\]\s*")
+NICHE_LINE = re.compile(r"(?i)^\s*(niche|ngách|ngach)\s*:\s*([a-z]+)\s*$")
+NICHES = ("econ", "cook")          # econ: giải thích kinh tế; cook: mẹo nấu ăn (.claude/skills/cook-video)
 
 
-def parse_list(path: Path, lang: str = "ko") -> list[dict]:
+def niche(slug: str) -> str:
+    """Ngách của video (brief.json -> niche), mặc định econ cho các video cũ."""
+    try:
+        return load(slug, "brief.json").get("niche") or "econ"
+    except FileNotFoundError:
+        return "econ"
+
+
+def parse_list(path: Path, lang: str = "ko", niche: str = "econ") -> list[dict]:
     """Mỗi mục là một dòng đề tài (gạch đầu dòng / đánh số / dòng thường).
     Dòng thụt vào hoặc bắt đầu bằng '>' / 'ghi chú:' ngay sau đó = ghi chú cho mục trước.
     Ngôn ngữ: dòng 'lang: ja' đổi mặc định cho các mục bên dưới; '[ja] đề tài' cho riêng một mục.
+    Ngách: dòng 'niche: cook' đổi ngách cho các mục bên dưới (econ | cook).
     Bỏ dòng trống, tiêu đề markdown (#), dòng đã gạch (~~...~~) hoặc '[x]'."""
     text = _docx_text(path) if path.suffix.lower() == ".docx" else path.read_text(encoding="utf-8-sig")
     items: list[dict] = []
@@ -101,6 +112,12 @@ def parse_list(path: Path, lang: str = "ko") -> list[dict]:
         m = LANG_LINE.match(raw)
         if m:
             lang = m.group(2).lower()
+            continue
+        m = NICHE_LINE.match(raw)
+        if m:
+            niche = m.group(2).lower()
+            if niche not in NICHES:
+                raise ValueError(f"ngách '{niche}' chưa hỗ trợ (có: {', '.join(NICHES)})")
             continue
         indented = raw[:1] in (" ", "\t") and items and not re.match(r"\s*([-*+]|\d+[.)])\s", raw)
         line = raw.strip()
@@ -117,7 +134,7 @@ def parse_list(path: Path, lang: str = "ko") -> list[dict]:
         item_lang = m.group(1).lower() if m else lang
         line = LANG_TAG.sub("", line).strip()
         if line:
-            items.append({"topic": line, "notes": "", "lang": item_lang})
+            items.append({"topic": line, "notes": "", "lang": item_lang, "niche": niche})
     return items
 
 
@@ -143,23 +160,26 @@ def save_queue(q: list[dict]) -> None:
     tmp.replace(f)
 
 
-def enqueue(path: Path, lang: str = "ko") -> list[dict]:
+def enqueue(path: Path, lang: str = "ko", niche: str = "econ") -> list[dict]:
     from . import langs
     q = queue()
     have = {(it.get("lang", "ko"), it["topic"]) for it in q}
     taken = {it["slug"] for it in q}
     added = []
-    for it in parse_list(path, lang):
+    for it in parse_list(path, lang, niche):
         langs.get(it["lang"])                       # ngôn ngữ chưa hỗ trợ -> báo lỗi ngay
+        if it["niche"] == "cook" and it["lang"] != "ko":
+            raise ValueError(f"ngách cook hiện chỉ có tiếng Hàn (ko): '{it['topic']}' đang là {it['lang']}")
         if (it["lang"], it["topic"]) in have:
             continue
         slug = slugify(taken, it["lang"])
         taken.add(slug)
-        rec = {"slug": slug, "lang": it["lang"], "topic": it["topic"], "notes": it["notes"],
-               "status": "pending", "stage": "research", "error": ""}
+        first = "recipe" if it["niche"] == "cook" else "research"
+        rec = {"slug": slug, "lang": it["lang"], "niche": it["niche"], "topic": it["topic"], "notes": it["notes"],
+               "status": "pending", "stage": first, "error": ""}
         q.append(rec)
         added.append(rec)
-        save(slug, "brief.json", {"slug": slug, "lang": it["lang"], "topic": it["topic"],
+        save(slug, "brief.json", {"slug": slug, "lang": it["lang"], "niche": it["niche"], "topic": it["topic"],
                                   "notes": it["notes"], "source_list": str(path)})
     save_queue(q)
     return added

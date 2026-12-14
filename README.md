@@ -80,6 +80,31 @@ cứng `python -m studio check`. Luật chung: `.claude/skills/econ-video/refere
 ngôn ngữ: `references/lang-ko.md`, `lang-ja.md`. Thêm thị trường mới = thêm một mục trong
 `studio/langs.py` + `lang-<mã>.md` + bộ font trong `studio/templates/cards.css`.
 
+## Ngách nấu ăn (cook-video)
+
+Video mẹo nấu ăn tiếng Hàn cho người 50–70+, theo khuôn kênh 오천년의 지혜 (phân tích ở
+`data/analysis/channel-cooking.md`): "đừng làm X nữa, làm '이것'", mỗi video một món, 6–10 phút.
+Dùng chung toàn bộ máy của econ (hàng đợi, giọng ai33, canh câu, dựng, kho stock); ngách được ghi
+trong `brief.json` → `"niche": "cook"` và mọi `studio check` / `produce` tự đổi sang luật nấu ăn (`studio/cook.py`).
+
+```
+.venv\Scripts\python -m studio add mon-an.txt --niche cook     # hoặc dòng "niche: cook" trong file
+```
+Trong Claude Code: "chạy workflow cook-video cho 17-ko" (hoặc "làm video nấu ăn từ danh sách này").
+
+- **Khác econ:** `recipe.json` (công thức lấy từ ít nhất 2 nguồn tin cậy, có quy đổi đời thường, dấu hiệu nhìn
+  bằng mắt, câu an toàn thực phẩm có nguồn chính thức) thay cho `facts.json`; mọi con số đọc ra hoặc hiện trên thẻ
+  phải có trong `recipe.json`; nền là **clip nấu ăn thật, nét, phủ kín khung** (không làm mờ/tối); thẻ nhỏ ở góc
+  (`step`, `mark` ✕/○, `xo`, `meter`, `badge` +1/!, `num`); thumbnail 3–4 dòng chữ màu, `[từ]` trên băng đỏ;
+  mô tả và bình luận ghim là công thức dạng checklist, sinh tự động từ `recipe.json`.
+- **Không tự quay** (chủ kênh chọn 2026-12-15): clip lấy từ kho chung, Pexels, Pixabay, YouTube CC BY.
+  Nên có `PEXELS_API_KEY` / `PIXABAY_API_KEY`.
+- **Agent:** `cook-recipe`, `cook-scriptwriter`, `cook-reviewer`, `cook-visual-director`; tìm clip vẫn là
+  `econ-footage` (tự đọc luật hình nấu ăn khi `niche` là cook). Workflow: `cook-video`. Sách luật:
+  `.claude/skills/cook-video/references/`.
+- **Tên kênh, giọng riêng** (tuỳ chọn, `.env`): `STUDIO_CHANNEL_NAME_COOK_KO`, `STUDIO_VOICE_ID_COOK_KO`
+  (bỏ trống giọng thì dùng `STUDIO_VOICE_ID_KO`; tên kênh mặc định "살림 한 수", không mượn tên kênh kinh tế).
+
 ## Nhạc nền (nhẹ, chỉ đi kèm giọng đọc)
 
 1. Mở YouTube Studio > **Thư viện âm thanh**, lọc *Tâm trạng: Bình tĩnh / Vui vẻ nhẹ*, *Thể loại: Ambient, Classical, Piano*;

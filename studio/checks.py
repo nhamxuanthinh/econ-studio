@@ -428,13 +428,23 @@ def _flat(obj, key=""):
         yield key, obj
 
 
-ALL = {"facts": facts, "script": script, "review": review, "beats": beats, "package": package}
+ALL = {"facts": facts, "recipe": None, "script": script, "review": review, "beats": beats, "package": package}
 
 
 def run(slug: str, what: str, draft: bool = False) -> list[Issue]:
+    """Cổng kiểm theo ngách của video: cook dùng studio/cook.py (recipe thay facts), econ dùng các hàm trên."""
+    from . import cook
+
+    table = {**ALL, "recipe": None}
+    if project.niche(slug) == "cook":
+        table.update(cook.CHECKS)
+        table["facts"] = None
+    fn = table.get(what)
+    if fn is None:
+        return [("error", what, f"ngách {project.niche(slug)} không có bước kiểm '{what}'")]
     try:
         if what in ("beats", "package"):
-            return ALL[what](slug, need_assets=not draft)
-        return ALL[what](slug)
+            return fn(slug, need_assets=not draft)
+        return fn(slug)
     except FileNotFoundError as e:
         return [("error", what, str(e))]

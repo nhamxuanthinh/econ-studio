@@ -4,7 +4,7 @@ Thêm thị trường mới = thêm một Lang + references/lang-<code>.md + b�
 from __future__ import annotations
 
 import os
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 
 from . import project
 
@@ -25,17 +25,28 @@ class Lang:
     title_max: int = 40             # tiêu đề ăn khách của kênh mẫu <= 40 ký tự
     quotes: str = "\"“「『"
     ui: dict = field(default_factory=dict)
+    niche: str = "econ"             # ngách cook: được đặt giọng/tên kênh riêng (STUDIO_*_COOK_<LANG>)
+
+    def _env(self, name: str) -> str:
+        """Biến môi trường riêng cho ngách (STUDIO_VOICE_ID_COOK_KO) nếu có, không thì biến của ngôn ngữ."""
+        if self.niche != "econ":
+            v = os.environ.get(f"{name}_{self.niche.upper()}_{self.code.upper()}", "")
+            if v:
+                return v
+        return os.environ.get(f"{name}_{self.code.upper()}", "")
 
     @property
     def voice_id(self) -> str:
-        v = os.environ.get(f"STUDIO_VOICE_ID_{self.code.upper()}", "")
+        v = self._env("STUDIO_VOICE_ID")
         if not v and self.code == "ko":
             v = os.environ.get("STUDIO_VOICE_ID", "")      # tên cũ
         return v
 
     @property
     def channel(self) -> str:
-        c = os.environ.get(f"STUDIO_CHANNEL_NAME_{self.code.upper()}", "")
+        c = self._env("STUDIO_CHANNEL_NAME")
+        if self.niche != "econ" and not os.environ.get(f"STUDIO_CHANNEL_NAME_{self.niche.upper()}_{self.code.upper()}"):
+            return COOK_CHANNEL.get(self.code, self.default_channel)     # kênh nấu ăn không mượn tên kênh kinh tế
         if not c and self.code == "ko":
             c = os.environ.get("STUDIO_CHANNEL_NAME", "")
         return c or self.default_channel
@@ -69,6 +80,9 @@ LANGS: dict[str, Lang] = {
 }
 
 
+COOK_CHANNEL = {"ko": "살림 한 수"}      # tên mặc định kênh nấu ăn; đặt STUDIO_CHANNEL_NAME_COOK_KO trong .env
+
+
 def get(code: str) -> Lang:
     if code not in LANGS:
         raise ValueError(f"ngôn ngữ '{code}' chưa hỗ trợ (có: {', '.join(LANGS)})")
@@ -77,4 +91,6 @@ def get(code: str) -> Lang:
 
 def of(slug: str) -> Lang:
     """Ngôn ngữ của một video, lấy từ brief.json (video cũ không có trường lang = ko)."""
-    return get(project.load(slug, "brief.json", {}).get("lang", "ko"))
+    brief = project.load(slug, "brief.json", {})
+    lang = get(brief.get("lang", "ko"))
+    return replace(lang, niche=brief["niche"]) if brief.get("niche", "econ") != "econ" else lang

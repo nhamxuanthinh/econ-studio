@@ -234,7 +234,8 @@ def fetch_ref(link: str) -> dict:
     title = yid
     if not out.exists():
         opts = {"format": "bv*[height<=480][ext=mp4]+ba[ext=m4a]/b[height<=480]/b", "merge_output_format": "mp4",
-                "outtmpl": str(ref / f"{yid}.%(ext)s"), "quiet": True, "no_warnings": True, "noprogress": True}
+                "outtmpl": str(ref / f"{yid}.%(ext)s"), "quiet": True, "no_warnings": True, "noprogress": True,
+                "js_runtimes": {"node": {}}}  # thiếu JS runtime thì YouTube trả 403 khi tải
         with yt_dlp.YoutubeDL(opts) as y:
             info = y.extract_info(f"https://www.youtube.com/watch?v={yid}", download=True)
             title = info.get("title") or yid
