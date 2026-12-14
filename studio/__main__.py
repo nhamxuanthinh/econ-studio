@@ -98,15 +98,15 @@ def cmd_voices(a):
 
 
 def cmd_add(a):
-    added = project.enqueue(Path(a.file), a.lang)
+    added = project.enqueue(Path(a.file), a.lang, a.niche)
     print(f"Thêm {len(added)} video vào hàng đợi:")
     for r in added:
-        print(f"  [{r['lang']}] {r['slug']}: {r['topic']}")
+        print(f"  [{r['lang']}/{r['niche']}] {r['slug']}: {r['topic']}")
 
 
 def cmd_queue(a):
     for r in project.queue():
-        print(f"{r['status']:8} {r['stage']:10} {r.get('lang', 'ko')} {r['slug']:40} {r['topic']}" + (f"  !! {r['error']}" if r["error"] else ""))
+        print(f"{r['status']:8} {r['stage']:10} {r.get('lang', 'ko')} {r.get('niche', 'econ'):5} {r['slug']:40} {r['topic']}" + (f"  !! {r['error']}" if r["error"] else ""))
 
 
 def cmd_next(a):
@@ -253,7 +253,7 @@ def main(argv=None):
     sp = ap.add_subparsers(dest="cmd", required=True)
     sp.add_parser("doctor").set_defaults(fn=cmd_doctor)
     p = sp.add_parser("voices"); p.add_argument("--lang", default="ko", choices=list(langs.LANGS)); p.add_argument("--provider", default="elevenlabs"); p.add_argument("--gender", default=""); p.set_defaults(fn=cmd_voices)
-    p = sp.add_parser("add"); p.add_argument("file"); p.add_argument("--lang", default="ko", choices=list(langs.LANGS), help="ngôn ngữ mặc định nếu file không ghi 'lang:'"); p.set_defaults(fn=cmd_add)
+    p = sp.add_parser("add"); p.add_argument("file"); p.add_argument("--lang", default="ko", choices=list(langs.LANGS), help="ngôn ngữ mặc định nếu file không ghi 'lang:'"); p.add_argument("--niche", default="econ", choices=list(project.NICHES), help="ngách mặc định nếu file không ghi 'niche:' (econ | cook)"); p.set_defaults(fn=cmd_add)
     sp.add_parser("queue").set_defaults(fn=cmd_queue)
     sp.add_parser("music", help="nghe và xếp hạng kho nhạc nền (êm nhất trước)").set_defaults(fn=cmd_music)
     p = sp.add_parser("sfx", help="xem trước hiệu ứng âm sẽ đặt ở câu nào (cần frames/frames.json)"); p.add_argument("slug"); p.set_defaults(fn=cmd_sfx)

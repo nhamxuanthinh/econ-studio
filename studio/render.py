@@ -19,6 +19,12 @@ FPS = 30
 # Giống CSS #bg (cards.css): phóng to phủ viền, blur 5px, saturate .85, brightness .55
 BG_FILTER = ("scale=1000:562,crop=960:540,gblur=sigma=2.5,eq=saturation=0.85,"
              "colorchannelmixer=rr=0.55:gg=0.55:bb=0.55,scale=1920:1080")   # làm mờ ở nửa độ phân giải: nhanh gần gấp đôi
+# Ngách nấu ăn: cảnh nấu là nội dung chính -> clip nét, phủ kín khung, không làm mờ/tối (CSS body.cook #bg giống vậy)
+BG_FILTER_COOK = "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,setsar=1"
+
+
+def bg_filter(slug: str) -> str:
+    return BG_FILTER_COOK if project.niche(slug) == "cook" else BG_FILTER
 VIDEO_EXT = (".mp4",)
 CLIP_RECT = (720, 170, 1040, 585)   # thẻ clip: khung video rõ nét (x, y, w, h) bên phải; chú thích bên trái
 
@@ -167,7 +173,8 @@ def frame_specs(slug: str) -> list[dict]:
                       "transition": str(b.get("transition", "") or ""),
                       "beat": {"bg": "", "topic": b.get("topic", sec.get("chapter", "")),
                                "source": b.get("source", ""), "sub": ln["text"],
-                               "logo": lang.channel, "lang": lang.code, "cards": cards}})
+                               "logo": lang.channel, "lang": lang.code, "cards": cards,
+                               **({"niche": "cook"} if project.niche(slug) == "cook" else {})}})
     return specs
 
 
@@ -180,11 +187,12 @@ def _plates(slug: str, ids: set[str], page) -> dict[str, str]:
     tpl, out = _tpl_hash(), {}
     for aid in sorted(ids):
         src = asset_path(slug, aid)
-        h = hashlib.sha1(f"{tpl}|{_file_key(src)}".encode()).hexdigest()[:10]
+        niche = project.niche(slug)
+        h = hashlib.sha1(f"{tpl}|{_file_key(src)}|{niche}".encode()).hexdigest()[:10]
         png = bdir / f"plate_{aid}_{h}.png"
         if not png.is_file():
             img = stock.poster(src, bdir / f"poster_{aid}.jpg") if src.suffix in VIDEO_EXT else src
-            page.evaluate("u => window.renderPlate(u)", img.resolve().as_uri())
+            page.evaluate("([u, n]) => window.renderPlate(u, n)", [img.resolve().as_uri(), niche])
             page.screenshot(path=str(png))
         out[aid] = str(png)
     return out
@@ -327,7 +335,8 @@ def _bg_segment(slug: str, bg: str, plate: str, nframes: int, k: int, clip: str 
     still = csrc is not None and csrc.suffix not in VIDEO_EXT
     if still:                                    # thẻ clip không có video: ảnh rõ nét trong khung
         csrc = _still_path(slug, clip)
-    key = (f"scene3|{BG_FILTER}|{_file_key(src) if src else 'none'}|{Path(plate).name if plate else ''}|{nframes}|{k % 2}"
+    bgf = bg_filter(slug)
+    key = (f"scene3|{bgf}|{_file_key(src) if src else 'none'}|{Path(plate).name if plate else ''}|{nframes}|{k % 2}"
            f"|{_file_key(csrc) if csrc else ''}|{CLIP_RECT}|{[(Path(a).name, n) for a, n in ov or []]}|head{head}")
 
     def name(enc: str) -> Path:              # tên gồm cả thiết lập mã hoá: đổi venc() thì không nối lẫn đoạn cũ
@@ -345,7 +354,7 @@ def _bg_segment(slug: str, bg: str, plate: str, nframes: int, k: int, clip: str 
     inputs, chains = [], []
     if src and src.suffix in VIDEO_EXT:          # video thật chạy MỘT lần (< 6 s), lọc (mờ, tối) rồi giữ khung cuối
         inputs += ["-i", str(src)]
-        chains.append(f"[0:v]fps={FPS},{BG_FILTER},tpad=stop_mode=clone:stop_duration={nframes / FPS + 1:.2f}[b]")
+        chains.append(f"[0:v]fps={FPS},{bgf},tpad=stop_mode=clone:stop_duration={nframes / FPS + 1:.2f}[b]")
     elif plate:                                  # ảnh tĩnh: phóng MỘT lần, lặp, mỗi khung chỉ cắt (trôi chậm)
         d = max(nframes / FPS, 1)
         x = f"96*t/{d:.2f}" if k % 2 == 0 else f"96-96*t/{d:.2f}"
@@ -600,8 +609,9 @@ def thumbnail(slug: str) -> Path:
 
     th = project.load(slug, "package.json")["thumbnail"]
     data = {"images": [_url(slug, a) for a in th.get("images", [])], "arrow": th.get("arrow", False),
-            "line1": th["line1"], "line2": th["line2"], "tag": th.get("tag", ""), "gold": th.get("gold", False),
-            "style": th.get("style", "band"), "arrow_at": th.get("arrow_at"),
+            "line1": th.get("line1", ""), "line2": th.get("line2", ""), "tag": th.get("tag", ""), "gold": th.get("gold", False),
+            "style": "cook" if project.niche(slug) == "cook" else th.get("style", "band"), "arrow_at": th.get("arrow_at"),
+            "lines": th.get("lines", []), "colors": th.get("colors", []),
             "lang": langs.of(slug).code}
     out = project.thumb_path(slug)
     out.parent.mkdir(parents=True, exist_ok=True)

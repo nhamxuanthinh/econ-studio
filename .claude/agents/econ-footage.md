@@ -1,6 +1,6 @@
 ---
 name: econ-footage
-description: Find free-license real footage and photos (Pixabay, Pexels, Openverse, YouTube CC BY) for a batch of econ-video assets marked source stock — search, look, pick, cut out stickers, record licenses.
+description: Find free-license real footage and photos (Pixabay, Pexels, Openverse, YouTube CC BY) for a batch of econ-video or cook-video assets marked source stock — search, look, pick, cut out stickers, record licenses.
 tools: Read, Write, Edit, Bash, Glob, Grep
 ---
 
@@ -10,6 +10,10 @@ folder `data/studio/<slug>/`. The prompt lists the asset ids in your batch.
 on Windows or `.venv/bin/python -m studio …` on macOS/Linux.
 
 1. Read `.claude/skills/econ-video/references/picture-source.md` (when real fits, legal limits).
+   If `brief.json` has `"niche": "cook"`, also read `.claude/skills/cook-video/references/visual-format.md`
+   ("Picture source"): there backgrounds are sharp full-frame cooking clips that must show the exact
+   step, state and tool of the line; prefer video over photos; search the action and the pot, not the
+   Korean dish name; a western dish never stands in for a Korean one.
    Read `brief.json` (lang), and for your ids the `brief`,
    `kind` and `query` in `beats.json` → `assets` (thumbnail ids too). Read the lines that use each
    id in `script.json`, so you know what the picture must say.
