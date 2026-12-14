@@ -100,10 +100,44 @@ powershell -ExecutionPolicy Bypass -File setup.ps1        # Windows (macOS/Linux
 
 `tools/setup.py` kiểm tra từng thứ, thiếu thì tự cài (chạy lại bao nhiêu lần cũng được):
 Python 3.11+, Git, ffmpeg/ffprobe, Node.js (winget / brew), `.venv` + thư viện, trình duyệt Playwright,
-`.env` (tạo từ mẫu, báo khoá nào chưa điền), git hook chặn lộ khoá, nhạc nền, CapCut desktop,
-**CapCut MCP** (VectCutAPI, ghim bản đã kiểm tra mã, tải vào `vendor/`, chỉ lưu nháp trên máy) và đăng ký vào
-Claude Code với tên `capcut`, cuối cùng chạy `studio doctor`.
+`.env` (tạo từ mẫu, báo khoá nào chưa điền), git hook chặn lộ khoá, nhạc nền, cuối cùng chạy `studio doctor`.
 
-- `--check`: chỉ kiểm tra, không cài gì. `--no-capcut`: bỏ qua phần CapCut.
+- `--check`: chỉ kiểm tra, không cài gì.
+- `--capcut` (tuỳ chọn, chủ máy tự quyết): cài thêm CapCut desktop và **CapCut MCP** (VectCutAPI, ghim bản đã kiểm tra mã,
+  tải vào `vendor/`, chỉ lưu nháp trên máy), đăng ký vào Claude Code với tên `capcut`.
+  Ví dụ: `powershell -ExecutionPolicy Bypass -File setup.ps1 --capcut` (macOS/Linux: `./setup.sh --capcut`). Không thêm thì bỏ qua.
 - Khoá API trong `.env` không tự có được: chép `.env` từ máy cũ (không bao giờ đưa lên git).
 - Cài CapCut MCP xong: khởi động lại Claude Code để thấy các công cụ `capcut`.
+
+## Skill, agent, plugin ngoài repo (tuỳ chọn, chủ máy tự quyết)
+
+Làm video **không cần** những thứ dưới đây: skill `econ-video`, 7 agent `econ-*` và 3 workflow đã nằm trong `.claude/` của repo.
+Chúng là đồ nghề phụ, cài ở cấp người dùng (`~/.claude/`), nên mỗi máy phải tự cài. `setup.ps1` **không** cài chúng; CapCut MCP chỉ cài khi chạy với `--capcut`.
+Cài hay không là do chủ máy quyết định. Hãy đọc mã nguồn hoặc `SKILL.md` trước khi cài: skill và plugin của bên thứ ba chạy với quyền của Claude Code trên máy bạn.
+
+Lệnh `/plugin …` gõ trong Claude Code; lệnh `npx skills …` gõ ở terminal (cần Node.js, xem [skills.sh](https://skills.sh/)). Cài xong khởi động lại Claude Code.
+
+**Có ích khi làm video**
+
+| Tên | Loại | Dùng để | Cài |
+|---|---|---|---|
+| `capcut` | MCP | Đưa hình, giọng sang bản nháp CapCut desktop để chỉnh tay | `setup.ps1 --capcut` (không thêm cờ thì không cài). Nguồn: [sun-guannan/VectCutAPI](https://github.com/sun-guannan/VectCutAPI) (ghim commit `7a49974`), [CapCut desktop](https://www.capcut.com/) |
+| `youtube-script-writer` | skill | Thử hook, tiêu đề, khung kịch bản giữ chân người xem | `npx skills add mohitagw15856/pm-claude-skills --skill youtube-script-writer` · [GitHub](https://github.com/mohitagw15856/pm-claude-skills) |
+| `script-writer` | skill | Viết kịch bản YouTube theo sở thích đã lưu | `npx skills add ailabs-393/ai-labs-claude-skills --skill script-writer` · [GitHub](https://github.com/ailabs-393/ai-labs-claude-skills) |
+| `find-skills` | skill | Tìm và cài thêm skill | `npx skills add vercel-labs/skills --skill find-skills` · [GitHub](https://github.com/vercel-labs/skills) |
+| `skill-creator`, `docx`, `pdf` | skill | Viết/sửa skill; đọc danh sách đề tài `.docx`, tài liệu PDF | Có sẵn khi đăng nhập Claude nếu tài khoản/tổ chức bật skill; hoặc `npx skills add anthropics/skills --skill skill-creator` (tương tự `docx`, `pdf`) · [GitHub](https://github.com/anthropics/skills) |
+| `deep-research` | skill | Nghiên cứu sâu nhiều nguồn | Skill đồng bộ từ tài khoản Claude (claude.ai → Settings → Capabilities/Skills); không có bản cài riêng |
+| `claude-in-chrome` | skill + tiện ích Chrome | Xem kênh mẫu, điền mô tả trên YouTube Studio | Có sẵn trong Claude Code; cần cài tiện ích Claude in Chrome · [hướng dẫn](https://code.claude.com/docs/en/chrome) |
+| `voltagent-qa-sec` (agent `ai-writing-auditor`) | plugin | Soát "giọng AI" trong mô tả, bài đăng | `/plugin marketplace add VoltAgent/awesome-claude-code-subagents` rồi `/plugin install voltagent-qa-sec@voltagent-subagents` |
+| `voltagent-data-ai` (agent `data-analyst`) | plugin | Phân tích số liệu thô trước khi chọn đề tài | (cùng marketplace trên) `/plugin install voltagent-data-ai@voltagent-subagents` |
+
+`general-purpose`, `web-fetch`, `dataviz` có sẵn trong Claude Code, không cần cài.
+
+**Đang cài trên máy gốc nhưng không dùng để làm video** (chỉ phục vụ sửa mã nguồn studio)
+
+| Plugin | Cài |
+|---|---|
+| `code-review`, `frontend-design`, `mattpocock-skills` | `/plugin install <tên>@claude-plugins-official` · [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) (marketplace chính thức, thường đã có sẵn; nếu chưa: `/plugin marketplace add anthropics/claude-plugins-official`) |
+| `voltagent-lang`, `voltagent-core-dev` | `/plugin install <tên>@voltagent-subagents` · [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) |
+| `agents-design-experience` | `/plugin marketplace add davepoon/buildwithclaude` rồi `/plugin install agents-design-experience@buildwithclaude` · [GitHub](https://github.com/davepoon/buildwithclaude) |
+| `context-mode` | `/plugin marketplace add mksglu/context-mode` rồi `/plugin install context-mode@context-mode` · [GitHub](https://github.com/mksglu/context-mode) |

@@ -150,6 +150,7 @@ details[open] summary{border-bottom:1px solid var(--line);margin-bottom:12px}
   <li><a href="#sau-khi-chay">Duyệt và đăng</a></li>
   <li><a href="#skill-workflow">Skill và workflow</a></li>
   <li><a href="#agent">Agent</a></li>
+  <li><a href="#tren-may">Cài trên máy</a></li>
   <li><a href="#luat-kenh">Luật kênh</a></li>
   <li><a href="#su-co">Sự cố</a></li>
   <li><a href="#lenh">Bảng lệnh</a></li>
@@ -671,6 +672,54 @@ studio next                # in video kế tiếp, ví dụ 17-ko</code></pre>
   <p>Chạy <code>studio check</code> / <code>studio assets</code>, đặt trạng thái video, cuối cùng gom tiêu đề, thời lượng, điểm review, tỉ lệ hình thật để báo cáo.</p>
 </article>
 </div>
+</section>
+
+
+<section id="tren-may">
+<h2>Skill, agent và MCP cài trên máy (ngoài repo)</h2>
+<p>Ngoài các skill, agent trong <code>.claude/</code> của repo, máy này còn cài thêm một số skill, agent và MCP ở cấp người dùng (<code>~/.claude/</code>, plugin, connector). Pipeline 9 bước <b>không cần</b> chúng; đây là đồ nghề phụ khi muốn làm tay một phần việc hoặc làm video ngoài khuôn kênh. Gọi bằng cách nói thẳng với Claude Code (vd "dùng skill youtube-script-writer viết thử hook cho đề tài X") hoặc gõ <code>/tên-skill</code>.</p>
+<div class="callout"><p><b>Cài trên máy khác: tuỳ chọn, chủ máy tự quyết.</b> Các thứ này nằm ở cấp người dùng nên clone repo về không có sẵn, và <code>setup.ps1</code> không cài chúng; CapCut MCP chỉ cài khi chạy với <code>--capcut</code>. Mỗi dòng dưới có lệnh cài và link nguồn; hãy đọc mã nguồn hoặc <code>SKILL.md</code> trước khi cài, vì skill và plugin bên thứ ba chạy với quyền của Claude Code trên máy. Lệnh <code>/plugin …</code> gõ trong Claude Code; lệnh <code>npx skills …</code> gõ ở terminal (cần Node.js, xem <a href="https://skills.sh/">skills.sh</a>). Cài xong khởi động lại Claude Code.</p></div>
+
+<h3 id="tm-mcp">MCP</h3>
+<div class="grid">
+<article class="card o" id="mcp-capcut">
+  <h4>MCP <code>capcut</code></h4>
+  <span class="tag">VectCutAPI trong <code>vendor/</code> · do <code>setup.ps1</code> cài và đăng ký · chỉ lưu nháp trên máy</span>
+  <p>Cho Claude Code tạo và sửa bản nháp CapCut: <code>create_draft</code>, <code>add_video</code>, <code>add_image</code>, <code>add_audio</code>, <code>add_text</code>, <code>add_subtitle</code>, <code>add_sticker</code>, <code>add_effect</code>, <code>add_video_keyframe</code>, <code>get_video_duration</code>, <code>save_draft</code>. Dùng khi muốn đưa hình, giọng của một video sang CapCut desktop để chỉnh tay (thêm hiệu ứng, cắt lại nhịp). Không thay cho <code>studio produce</code>.</p>
+  <dl><dt>Cài</dt><dd>Tuỳ chọn: <code>powershell -ExecutionPolicy Bypass -File setup.ps1 --capcut</code> (macOS/Linux: <code>./setup.sh --capcut</code>). Không thêm cờ thì không cài. Cài xong khởi động lại Claude Code.</dd><dt>Nguồn</dt><dd><a href="https://github.com/sun-guannan/VectCutAPI">sun-guannan/VectCutAPI</a> (ghim commit <code>7a49974</code>) · <a href="https://www.capcut.com/">CapCut desktop</a></dd></dl>
+</article>
+</div>
+
+<h3 id="tm-skill">Skill</h3>
+<div class="wrap"><table>
+  <tr><th>Skill</th><th>Nằm ở</th><th>Dùng khi làm video để</th><th>Cài trên máy khác</th></tr>
+  <tr><td><code>youtube-script-writer</code></td><td><code>~/.claude/skills/</code></td><td>Viết kịch bản YouTube giữ chân người xem: 3 cặp tiêu đề/thumbnail, 3 kiểu hook, thân bài theo chương có mốc giữ chân, gợi ý hình/âm. Hợp để thử nhanh ý tưởng, hook, tiêu đề trước khi đưa đề tài vào hàng đợi. Kịch bản chính của kênh vẫn do <a href="#ag-scriptwriter"><code>econ-scriptwriter</code></a> viết theo <code>script-format.md</code>.</td><td><code>npx skills add mohitagw15856/pm-claude-skills --skill youtube-script-writer</code><br><a href="https://github.com/mohitagw15856/pm-claude-skills">mohitagw15856/pm-claude-skills</a></td></tr>
+  <tr><td><code>script-writer</code></td><td><code>~/.claude/skills/</code></td><td>Viết kịch bản YouTube theo sở thích đã lưu (lần đầu hỏi thể loại, giọng, khán giả, độ dài…), giữ một kho kịch bản cũ để giọng văn đồng nhất. Dùng cho video ngoài khuôn kênh kinh tế.</td><td><code>npx skills add ailabs-393/ai-labs-claude-skills --skill script-writer</code><br><a href="https://github.com/ailabs-393/ai-labs-claude-skills">ailabs-393/ai-labs-claude-skills</a></td></tr>
+  <tr><td><code>deep-research</code></td><td>skill đồng bộ của Claude</td><td>Nghiên cứu sâu nhiều nguồn, có trích dẫn. Dùng khi muốn đào một đề tài trước, hoặc kiểm thêm một số liệu gây tranh cãi ngoài phần <a href="#ag-researcher"><code>econ-researcher</code></a> đã làm.</td><td>Skill đồng bộ từ tài khoản Claude (claude.ai → Settings → Capabilities); không có bản cài riêng</td></tr>
+  <tr><td><code>docx</code>, <code>pdf</code></td><td>skill đồng bộ của Claude</td><td>Đọc danh sách đề tài dạng <code>.docx</code>; đọc báo cáo, số liệu nguồn dạng PDF.</td><td>Có sẵn khi tài khoản bật skill; hoặc <code>npx skills add anthropics/skills --skill docx</code> (tương tự <code>pdf</code>)<br><a href="https://github.com/anthropics/skills">anthropics/skills</a></td></tr>
+  <tr><td><code>dataviz</code></td><td>skill có sẵn</td><td>Nguyên tắc vẽ biểu đồ (màu, trục, nhãn). Tham khảo khi chỉnh thẻ đường số liệu hoặc so sánh.</td><td>Có sẵn trong Claude Code, không cần cài</td></tr>
+  <tr><td><code>claude-in-chrome</code></td><td>skill + tiện ích Chrome</td><td>Điều khiển Chrome: xem trang kênh mẫu, kiểm tra video sau khi đăng, điền mô tả trên YouTube Studio (bạn vẫn tự bấm đăng và tick "Altered or synthetic content").</td><td>Có sẵn trong Claude Code; cài thêm tiện ích Claude in Chrome theo <a href="https://code.claude.com/docs/en/chrome">hướng dẫn</a></td></tr>
+  <tr><td><code>find-skills</code>, <code>skill-creator</code></td><td><code>~/.claude/skills/</code>, skill đồng bộ</td><td>Tìm và cài thêm skill (vd làm thumbnail, Shorts), hoặc tự viết, sửa, đo skill mới, kể cả khi muốn sửa skill <code>econ-video</code>.</td><td><code>npx skills add vercel-labs/skills --skill find-skills</code> · <a href="https://github.com/vercel-labs/skills">vercel-labs/skills</a><br><code>npx skills add anthropics/skills --skill skill-creator</code> · <a href="https://github.com/anthropics/skills">anthropics/skills</a></td></tr>
+</table></div>
+
+<h3 id="tm-agent">Agent</h3>
+<div class="wrap"><table>
+  <tr><th>Agent</th><th>Nguồn</th><th>Dùng khi làm video để</th><th>Cài trên máy khác</th></tr>
+  <tr><td><code>general-purpose</code></td><td>có sẵn trong Claude Code</td><td>Chính là các <a href="#ag-generic">agent chung</a> mà workflow gọi (soát thẻ hình, soát hình, chạy dựng, QA video, báo cáo) khi không chỉ định agent riêng.</td><td>Có sẵn</td></tr>
+  <tr><td><code>web-fetch</code></td><td>có sẵn</td><td>Đọc một trang nguồn cụ thể (bài báo, thống kê) khi cần kiểm lại một con số.</td><td>Có sẵn</td></tr>
+  <tr><td><code>voltagent-qa-sec:ai-writing-auditor</code></td><td>plugin VoltAgent</td><td>Soát văn bản có "giọng AI" rồi viết lại. Hợp với mô tả video, bài đăng cộng đồng; với lời dẫn tiếng Hàn/Nhật nên ưu tiên <a href="#ag-script-editor"><code>econ-script-editor</code></a>.</td><td><code>/plugin marketplace add VoltAgent/awesome-claude-code-subagents</code><br><code>/plugin install voltagent-qa-sec@voltagent-subagents</code></td></tr>
+  <tr><td><code>voltagent-data-ai:data-analyst</code></td><td>plugin VoltAgent</td><td>Phân tích số liệu thô (CSV, bảng thống kê) để tìm xu hướng, nghịch lý trước khi chọn đề tài.</td><td>(cùng marketplace trên)<br><code>/plugin install voltagent-data-ai@voltagent-subagents</code></td></tr>
+</table></div>
+<h3 id="tm-plugin">Plugin khác trên máy gốc (không dùng để làm video)</h3>
+<p>Chỉ phục vụ việc sửa mã nguồn của studio. Liệt kê để máy khác cài giống máy gốc nếu muốn.</p>
+<div class="wrap"><table>
+  <tr><th>Plugin</th><th>Cài</th></tr>
+  <tr><td><code>code-review</code>, <code>frontend-design</code>, <code>mattpocock-skills</code></td><td><code>/plugin install &lt;tên&gt;@claude-plugins-official</code> · <a href="https://github.com/anthropics/claude-plugins-official">anthropics/claude-plugins-official</a> (marketplace chính thức, thường có sẵn; nếu chưa: <code>/plugin marketplace add anthropics/claude-plugins-official</code>)</td></tr>
+  <tr><td><code>voltagent-lang</code>, <code>voltagent-core-dev</code></td><td><code>/plugin install &lt;tên&gt;@voltagent-subagents</code> · <a href="https://github.com/VoltAgent/awesome-claude-code-subagents">VoltAgent/awesome-claude-code-subagents</a></td></tr>
+  <tr><td><code>agents-design-experience</code></td><td><code>/plugin marketplace add davepoon/buildwithclaude</code> rồi <code>/plugin install agents-design-experience@buildwithclaude</code> · <a href="https://github.com/davepoon/buildwithclaude">davepoon/buildwithclaude</a></td></tr>
+  <tr><td><code>context-mode</code></td><td><code>/plugin marketplace add mksglu/context-mode</code> rồi <code>/plugin install context-mode@context-mode</code> · <a href="https://github.com/mksglu/context-mode">mksglu/context-mode</a></td></tr>
+</table></div>
+<p class="muted small">Các skill AWS và <code>codebase-memory</code> trên máy gốc cũng không liên quan đến làm video, nên không liệt kê.</p>
 </section>
 
 

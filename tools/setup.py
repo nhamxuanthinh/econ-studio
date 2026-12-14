@@ -2,10 +2,11 @@
 
     python tools/setup.py            # kiểm tra, thiếu thì tự cài
     python tools/setup.py --check    # chỉ kiểm tra, không cài gì
-    python tools/setup.py --no-capcut
+    python tools/setup.py --capcut   # thêm CapCut desktop + CapCut MCP (tuỳ chọn)
 
 Các bước: Python, ffmpeg/ffprobe, Node.js, Git, .venv + thư viện, trình duyệt cho Playwright, .env (khoá API),
-git hook chặn lộ khoá, nhạc nền, CapCut desktop, CapCut MCP (VectCutAPI) đăng ký vào Claude Code, rồi `studio doctor`.
+git hook chặn lộ khoá, nhạc nền, rồi `studio doctor`. CapCut desktop + CapCut MCP (VectCutAPI) đăng ký vào Claude Code
+chỉ cài khi thêm `--capcut` (chủ máy tự quyết).
 Trên Windows dùng winget để cài phần mềm hệ thống; macOS dùng brew; Linux in lệnh apt để tự chạy.
 """
 from __future__ import annotations
@@ -258,7 +259,7 @@ def step_capcut(check: bool):
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--check", action="store_true", help="chỉ kiểm tra, không cài")
-    ap.add_argument("--no-capcut", action="store_true", help="bỏ qua CapCut / CapCut MCP")
+    ap.add_argument("--capcut", action="store_true", help="cài/kiểm tra thêm CapCut desktop + CapCut MCP (tuỳ chọn)")
     a = ap.parse_args()
     os.chdir(ROOT)
     refresh_path()
@@ -273,8 +274,10 @@ def main() -> int:
     step_env()
     step_hooks(a.check)
     step_music()
-    if not a.no_capcut:
+    if a.capcut:
         step_capcut(a.check)
+    else:
+        print("  [BỎ QUA] CapCut / CapCut MCP (tuỳ chọn, thêm --capcut nếu muốn cài)")
     if VENV_PY.is_file():
         print("\nstudio doctor:")
         subprocess.run([VENV_PY, "-m", "studio", "doctor"], env=UTF8)
