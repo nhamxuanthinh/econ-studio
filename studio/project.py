@@ -86,8 +86,30 @@ def _docx_text(path: Path) -> str:
 LANG_LINE = re.compile(r"(?i)^\s*(lang|language|ngôn ngữ|thị trường)\s*:\s*([a-z]{2})\s*$")
 NOTE = re.compile(r"(?i)^(ghi chú|note|메모|メモ|備考)\s*[:：]\s*")
 LANG_TAG = re.compile(r"(?i)^\[(ko|ja|[a-z]{2})\]\s*")
+NICHE_TAG = re.compile(r"(?i)^\[(econ|cook|kinh tế|nấu ăn)\]\s*")
 NICHE_LINE = re.compile(r"(?i)^\s*(niche|ngách|ngach)\s*:\s*([a-z]+)\s*$")
 NICHES = ("econ", "cook")          # econ: giải thích kinh tế; cook: mẹo nấu ăn (.claude/skills/cook-video)
+
+# Đoán ngách từ chữ của đề tài khi danh sách không ghi rõ. Chữ kinh tế thắng chữ món ăn:
+# "우유값이 오르는 이유" là kinh tế dù có 우유. Không chắc -> econ, và lệnh add in ra "(đoán)" để soát lại.
+_COOK_WORDS = re.compile(
+    r"요리|레시피|비법|맛있게|맛내|계란|달걀|만드는\s*법|만드는법|끓이|끓는|끓여|볶|굽는|구워|삶|데치|무치|절이|담그|손질|밑간|양념|반찬|"
+    r"찌개|전골|국물|탕$|나물|무침|조림|볶음|구이|장아찌|김치|잡채|불고기|비빔|죽\b|밥\s*짓|"
+    r"[가-힣]{1,4}국(?:\s|$|을|이|은|에|,|!|\?)|"
+    r"nấu|món |công thức|canh |kho |xào|luộc|chiên|muối dưa|"
+    r"料理|レシピ|作り方|味噌汁|煮|炒め|焼き方|下ごしらえ")
+_NOT_DISH = re.compile(r"(한|미|중|전|외|결|당|약|입|출|귀|애|천|본|강|대|왕|제|모|조|타)국")
+_ECON_WORDS = re.compile(
+    r"경제|가격|값이|값은|값\s|물가|금리|연금|세금|대출|투자|주식|부동산|집값|월급|임금|기업|회사|산업|시장|"
+    r"수출|수입|관세|환율|매출|적자|흑자|망하|폐업|파산|인플레|불황|돈을|돈이|원짜리|만원|억|"
+    r"kinh tế|giá |lãi suất|thuế|công ty|thị trường|"
+    r"経済|値段|価格|物価|金利|年金|税|企業|会社|市場|倒産")
+
+
+def guess_niche(text: str) -> str:
+    """Ngách đoán từ đề tài (+ ghi chú): cook khi có chữ nấu nướng và không có chữ kinh tế."""
+    t = _NOT_DISH.sub("", text)
+    return "cook" if _COOK_WORDS.search(t) and not _ECON_WORDS.search(text) else "econ"
 
 
 def niche(slug: str) -> str:
@@ -98,11 +120,12 @@ def niche(slug: str) -> str:
         return "econ"
 
 
-def parse_list(path: Path, lang: str = "ko", niche: str = "econ") -> list[dict]:
+def parse_list(path: Path, lang: str = "ko", niche: str = "auto") -> list[dict]:
     """Mỗi mục là một dòng đề tài (gạch đầu dòng / đánh số / dòng thường).
     Dòng thụt vào hoặc bắt đầu bằng '>' / 'ghi chú:' ngay sau đó = ghi chú cho mục trước.
     Ngôn ngữ: dòng 'lang: ja' đổi mặc định cho các mục bên dưới; '[ja] đề tài' cho riêng một mục.
-    Ngách: dòng 'niche: cook' đổi ngách cho các mục bên dưới (econ | cook).
+    Ngách: 'auto' (mặc định) đoán từng mục bằng guess_niche; dòng 'niche: cook|econ|auto' đổi cho các
+    mục bên dưới; '[cook] đề tài' / '[econ] đề tài' cho riêng một mục. Mục đoán có "niche_guessed": True.
     Bỏ dòng trống, tiêu đề markdown (#), dòng đã gạch (~~...~~) hoặc '[x]'."""
     text = _docx_text(path) if path.suffix.lower() == ".docx" else path.read_text(encoding="utf-8-sig")
     items: list[dict] = []
@@ -116,7 +139,7 @@ def parse_list(path: Path, lang: str = "ko", niche: str = "econ") -> list[dict]:
         m = NICHE_LINE.match(raw)
         if m:
             niche = m.group(2).lower()
-            if niche not in NICHES:
+            if niche not in (*NICHES, "auto"):
                 raise ValueError(f"ngách '{niche}' chưa hỗ trợ (có: {', '.join(NICHES)})")
             continue
         indented = raw[:1] in (" ", "\t") and items and not re.match(r"\s*([-*+]|\d+[.)])\s", raw)
@@ -133,8 +156,15 @@ def parse_list(path: Path, lang: str = "ko", niche: str = "econ") -> list[dict]:
         m = LANG_TAG.match(line)
         item_lang = m.group(1).lower() if m else lang
         line = LANG_TAG.sub("", line).strip()
+        m = NICHE_TAG.match(line)
+        item_niche = {"kinh tế": "econ", "nấu ăn": "cook"}.get(m.group(1).lower(), m.group(1).lower()) if m else niche
+        line = NICHE_TAG.sub("", line).strip()
         if line:
-            items.append({"topic": line, "notes": "", "lang": item_lang, "niche": niche})
+            items.append({"topic": line, "notes": "", "lang": item_lang, "niche": item_niche})
+    for it in items:                       # đoán sau khi gom ghi chú: ghi chú cũng là manh mối
+        it["niche_guessed"] = it["niche"] == "auto"
+        if it["niche_guessed"]:
+            it["niche"] = guess_niche(it["topic"] + " " + it["notes"])
     return items
 
 
@@ -160,7 +190,7 @@ def save_queue(q: list[dict]) -> None:
     tmp.replace(f)
 
 
-def enqueue(path: Path, lang: str = "ko", niche: str = "econ") -> list[dict]:
+def enqueue(path: Path, lang: str = "ko", niche: str = "auto") -> list[dict]:
     from . import langs
     q = queue()
     have = {(it.get("lang", "ko"), it["topic"]) for it in q}
@@ -178,11 +208,30 @@ def enqueue(path: Path, lang: str = "ko", niche: str = "econ") -> list[dict]:
         rec = {"slug": slug, "lang": it["lang"], "niche": it["niche"], "topic": it["topic"], "notes": it["notes"],
                "status": "pending", "stage": first, "error": ""}
         q.append(rec)
-        added.append(rec)
+        added.append({**rec, "niche_guessed": it["niche_guessed"]})
         save(slug, "brief.json", {"slug": slug, "lang": it["lang"], "niche": it["niche"], "topic": it["topic"],
                                   "notes": it["notes"], "source_list": str(path)})
     save_queue(q)
     return added
+
+
+def set_niche(slug: str, niche: str) -> dict:
+    """Sửa ngách của một video còn ở bước đầu (đoán sai): brief.json + hàng đợi, đổi bước đầu theo ngách."""
+    if niche not in NICHES:
+        raise ValueError(f"ngách '{niche}' chưa hỗ trợ (có: {', '.join(NICHES)})")
+    q = queue()
+    rec = next((r for r in q if r["slug"] == slug), None)
+    if rec is None:
+        raise ValueError(f"không có {slug} trong hàng đợi")
+    if niche == "cook" and rec.get("lang", "ko") != "ko":
+        raise ValueError("ngách cook hiện chỉ có tiếng Hàn (ko)")
+    if rec["stage"] not in ("research", "recipe") or rec["status"] == "done":
+        raise ValueError(f"{slug} đã qua bước đầu ({rec['stage']}); làm lại từ đầu thì xoá thư mục rồi add lại")
+    rec.update(niche=niche, stage="recipe" if niche == "cook" else "research")
+    save_queue(q)
+    brief = load(slug, "brief.json", {})
+    save(slug, "brief.json", {**brief, "niche": niche})
+    return rec
 
 
 def set_status(slug: str, *, status: str | None = None, stage: str | None = None,

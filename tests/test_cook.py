@@ -54,6 +54,27 @@ def _script(n_filler=0):
             ]}
 
 
+def test_guess_niche_from_topic(tmp_path):
+    from studio.project import guess_niche
+    for t in ("소고기무국 제대로 끓이는 법", "황태국", "김치찌개", "무생채 만드는법", "계란말이 비법", "삼겹살 굽는 법"):
+        assert guess_niche(t) == "cook", t
+    for t in ("우유값이 오르는 진짜 이유", "한국 출산율", "국민연금 고갈", "미국 금리", "김치 가격이 폭등한 이유", "약국이 사라지는 이유"):
+        assert guess_niche(t) == "econ", t
+    f = tmp_path / "l.txt"
+    f.write_text("황태국\n국민연금 고갈\n[econ] 김치찌개 원가\n[cook] 수육\nniche: econ\n미역국\n", encoding="utf-8")
+    got = [(i["niche"], i["niche_guessed"]) for i in project.parse_list(f)]
+    assert got == [("cook", True), ("econ", True), ("econ", False), ("cook", False), ("econ", False)]
+
+
+def test_set_niche(data, tmp_path):
+    f = tmp_path / "l.txt"
+    f.write_text("수육 삶는 법\n", encoding="utf-8")
+    rec = project.enqueue(f)[0]
+    assert rec["niche"] == "cook" and rec["niche_guessed"]
+    project.set_niche(rec["slug"], "econ")
+    assert project.niche(rec["slug"]) == "econ" and project.queue()[0]["stage"] == "research"
+
+
 def test_parse_list_niche(tmp_path):
     f = tmp_path / "l.txt"
     f.write_text("우유값\nniche: cook\n소고기무국\n[ko] 황태국\n", encoding="utf-8")

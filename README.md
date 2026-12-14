@@ -88,8 +88,15 @@ Dùng chung toàn bộ máy của econ (hàng đợi, giọng ai33, canh câu, d
 trong `brief.json` → `"niche": "cook"` và mọi `studio check` / `produce` tự đổi sang luật nấu ăn (`studio/cook.py`).
 
 ```
-.venv\Scripts\python -m studio add mon-an.txt --niche cook     # hoặc dòng "niche: cook" trong file
+.venv\Scripts\python -m studio add de-tai.txt                  # tự nhận ngách từng đề tài, in "(đoán)"
+.venv\Scripts\python -m studio set-niche 17-ko cook             # sửa khi nhận sai
 ```
+Danh sách được trộn đề tài kinh tế và nấu ăn: `studio add` tự nhận ngách từ chữ của đề tài (tên món, 끓이는 법,
+찌개… → nấu ăn; có chữ giá, 경제, 금리, công ty… → kinh tế, nên "김치 가격이 오른 이유" vẫn là kinh tế). Claude soát lại
+từng đề tài trước khi làm. Đề tài không thuộc ngách nào (thú cưng, trồng cây, sức khoẻ…), hoặc tiền đề có thể không đúng ở
+Hàn/Nhật, thì Claude **không đưa vào hàng đợi** mà hỏi lại: đưa sẵn vài góc để chọn (làm kinh tế theo góc…, làm nấu ăn…,
+bỏ), hoặc xin bạn mô tả ngắn (video giải thích gì, cho ai, nước nào, người xem rút ra gì). Góc đã chọn được ghi
+thành ghi chú `> góc: …` dưới đề tài để agent nghiên cứu bám theo. Muốn ép: `--niche cook|econ`, dòng `niche: cook`, hoặc gắn `[cook]` / `[econ]` trước một đề tài.
 Trong Claude Code: "chạy workflow cook-video cho 17-ko" (hoặc "làm video nấu ăn từ danh sách này").
 
 - **Khác econ:** `recipe.json` (công thức lấy từ ít nhất 2 nguồn tin cậy, có quy đổi đời thường, dấu hiệu nhìn
